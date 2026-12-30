@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns">
+ <act name="criminal-law-amendment-10">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2017-11-04/criminal-law-amendment-10/!main" />
+     <FRBRuri value="/akn/cn/act/2017-11-04/criminal-law-amendment-10" />
+     <FRBRdate date="2017-11-04" name="adoption" />
+     <FRBRauthor href="#npcsc" />
+     <FRBRcountry value="cn" />
+     <FRBRname value="中华人民共和国刑法修正案（十）" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@/!main" />
+     <FRBRuri value="/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@" />
+     <FRBRdate date="2017-11-04" name="adoption" />
+     <FRBRauthor href="#npc" />
+     <FRBRlanguage language="zho" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@/!main.xml" />
+     <FRBRuri value="/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@.akn" />
+     <FRBRdate date="2026-12-22" name="generation" />
+     <FRBRauthor href="#tlx" />
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2017-11-04" source="#original" type="generation" />
+    <eventRef eId="evt_2" date="2017-11-04" source="#original" type="generation" />
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="substitution">
+      <source href="#art_1" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2015-08-29/!main#art_299" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">在公众场合故意以焚烧、毁损、涂划、玷污、践踏等方式侮辱中华人民共和国国旗、国徽的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">在公共场合，故意以焚烧、毁损、涂划、玷污、践踏等方式侮辱中华人民共和国国旗、国徽的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。
+在公共场合，故意篡改中华人民共和国国歌歌词、曲谱，以歪曲、贬损方式奏唱国歌，或者以其他方式侮辱国歌，情节严重的，依照前款的规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_2" refersTo="#inForce" />
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@" showAs="中华人民共和国刑法修正案（十）" />
+    <activeRef eId="target" href="/akn/cn/act/1997-03-14/criminal-law/zho@2015-08-29" showAs="中华人民共和国刑法" />
+    <TLCOrganization eId="npc" href="/ontology/organization/cn/npc" showAs="National People's Congress" />
+    <TLCOrganization eId="npcsc" href="/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress" />
+    <TLCOrganization eId="tlx" href="/ontology/organization/temporallex" showAs="TemporalLex" />
+    <TLCConcept eId="inForce" href="/ontology/concept/inForce" showAs="in force" />
+   </references>
+  </meta>
+  <preface>
+   <p class="title">
+    <docTitle>中华人民共和国刑法修正案（十）</docTitle>
+   </p>
+   <p>（2017-11-04 通过，2017-11-04 施行）</p>
+  </preface>
+  <body>
+   <article eId="art_1">
+    <num>一、</num>
+    <paragraph eId="art_1__para_1">
+     <content>
+      <p>在刑法第二百九十九条中增加一款作为第二款，将该条修改为:</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_1__para_2">
+     <content>
+      <p>在公共场合，故意以焚烧、毁损、涂划、玷污、践踏等方式侮辱中华人民共和国国旗、国徽的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_1__para_3">
+     <content>
+      <p>在公共场合，故意篡改中华人民共和国国歌歌词、曲谱，以歪曲、贬损方式奏唱国歌，或者以其他方式侮辱国歌，情节严重的，依照前款的规定处罚。</p>
+     </content>
+    </paragraph>
+   </article>
+  </body>
+ </act>
+</akomaNtoso>

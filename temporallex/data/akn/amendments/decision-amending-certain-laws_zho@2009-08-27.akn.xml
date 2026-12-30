@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns">
+ <act name="decision-amending-certain-laws">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2009-08-27/decision-amending-certain-laws/!main" />
+     <FRBRuri value="/akn/cn/act/2009-08-27/decision-amending-certain-laws" />
+     <FRBRdate date="2009-08-27" name="adoption" />
+     <FRBRauthor href="#npcsc" />
+     <FRBRcountry value="cn" />
+     <FRBRname value="全国人民代表大会常务委员会关于修改部分法律的决定" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@/!main" />
+     <FRBRuri value="/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@" />
+     <FRBRdate date="2009-08-27" name="adoption" />
+     <FRBRauthor href="#npc" />
+     <FRBRlanguage language="zho" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@/!main.xml" />
+     <FRBRuri value="/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@.akn" />
+     <FRBRdate date="2026-12-22" name="generation" />
+     <FRBRauthor href="#tlx" />
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2009-08-27" source="#original" type="generation" />
+    <eventRef eId="evt_2" date="2009-08-27" source="#original" type="generation" />
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="substitution">
+      <source href="#art_2" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2009-02-28/!main#art_381" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">征用</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">征收、征用</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_2" type="substitution">
+      <source href="#art_2" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2009-02-28/!main#art_410" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">征用</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">征收、征用</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_2" refersTo="#inForce" />
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@" showAs="全国人民代表大会常务委员会关于修改部分法律的决定" />
+    <activeRef eId="target" href="/akn/cn/act/1997-03-14/criminal-law/zho@2009-02-28" showAs="中华人民共和国刑法" />
+    <TLCOrganization eId="npc" href="/ontology/organization/cn/npc" showAs="National People's Congress" />
+    <TLCOrganization eId="npcsc" href="/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress" />
+    <TLCOrganization eId="tlx" href="/ontology/organization/temporallex" showAs="TemporalLex" />
+    <TLCConcept eId="inForce" href="/ontology/concept/inForce" showAs="in force" />
+   </references>
+  </meta>
+  <preface>
+   <p class="title">
+    <docTitle>全国人民代表大会常务委员会关于修改部分法律的决定</docTitle>
+   </p>
+   <p>（2009-08-27 通过，2009-08-27 施行）</p>
+  </preface>
+  <body>
+   <article eId="art_2">
+    <num>二、</num>
+    <paragraph eId="art_2__para_1">
+     <content>
+      <p>12．《中华人民共和国刑法》第三百八十一条、第四百一十条（征用→征收、征用）</p>
+     </content>
+    </paragraph>
+   </article>
+  </body>
+ </act>
+</akomaNtoso>

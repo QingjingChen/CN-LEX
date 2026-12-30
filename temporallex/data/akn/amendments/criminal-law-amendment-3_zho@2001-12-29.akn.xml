@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns">
+ <act name="criminal-law-amendment-3">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2001-12-29/criminal-law-amendment-3/!main" />
+     <FRBRuri value="/akn/cn/act/2001-12-29/criminal-law-amendment-3" />
+     <FRBRdate date="2001-12-29" name="adoption" />
+     <FRBRauthor href="#npcsc" />
+     <FRBRcountry value="cn" />
+     <FRBRname value="中华人民共和国刑法修正案（三）" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@/!main" />
+     <FRBRuri value="/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@" />
+     <FRBRdate date="2001-12-29" name="adoption" />
+     <FRBRauthor href="#npc" />
+     <FRBRlanguage language="zho" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@/!main.xml" />
+     <FRBRuri value="/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@.akn" />
+     <FRBRdate date="2026-12-22" name="generation" />
+     <FRBRauthor href="#tlx" />
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2001-12-29" source="#original" type="generation" />
+    <eventRef eId="evt_2" date="2001-12-29" source="#original" type="generation" />
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="substitution">
+      <source href="#art_1" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_114" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">放火、决水、爆炸、投毒或者以其他危险方法破坏工厂、矿场、油田、港口、河流、水源、仓库、住宅、森林、农场、谷场、牧场、重要管道、公共建筑物或者其他公私财产，危害公共安全，尚未造成严重后果的，处三年以上十年以下有期徒刑。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法危害公共安全，尚未造成严重后果的，处三年以上十年以下有期徒刑。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_2" type="substitution">
+      <source href="#art_2" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_115__para_1" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">放火、决水、爆炸、投毒或者以其他危险方法致人重伤、死亡或者使公私财产遭受重大损失的，处十年以上有期徒刑、无期徒刑或者死刑。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法致人重伤、死亡或者使公私财产遭受重大损失的，处十年以上有期徒刑、无期徒刑或者死刑。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_3" type="substitution">
+      <source href="#art_3" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_120__para_1" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">组织、领导和积极参加恐怖活动组织的，处三年以上十年以下有期徒刑；其他参加的，处三年以下有期徒刑、拘役或者管制。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">组织、领导恐怖活动组织的，处十年以上有期徒刑或者无期徒刑；积极参加的，处三年以上十年以下有期徒刑；其他参加的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_4" type="insertion">
+      <source href="#art_4" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_120_1" />
+      <force period="#tg_1" />
+      <new>
+       <cnlex:words n="1">资助恐怖活动组织或者实施恐怖活动的个人的，处五年以下有期徒刑、拘役、管制或者剥夺政治权利，并处罚金；情节严重的，处五年以上有期徒刑，并处罚金或者没收财产。
+单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照前款的规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_5" type="substitution">
+      <source href="#art_5" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_125__para_2" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">非法买卖、运输核材料的，依照前款的规定处罚。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">非法制造、买卖、运输、储存毒害性、放射性、传染病病原体等物质，危害公共安全的，依照前款的规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_6" type="substitution">
+      <source href="#art_6" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_127" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">盗窃、抢夺枪支、弹药、爆炸物的，处三年以上十年以下有期徒刑；情节严重的，处十年以上有期徒刑、无期徒刑或者死刑。
+抢劫枪支、弹药、爆炸物或者盗窃、抢夺国家机关、军警人员、民兵的枪支、弹药、爆炸物的，处十年以上有期徒刑、无期徒刑或者死刑。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">盗窃、抢夺枪支、弹药、爆炸物的，或者盗窃、抢夺毒害性、放射性、传染病病原体等物质，危害公共安全的，处三年以上十年以下有期徒刑；情节严重的，处十年以上有期徒刑、无期徒刑或者死刑。
+抢劫枪支、弹药、爆炸物的，或者抢劫毒害性、放射性、传染病病原体等物质，危害公共安全的，或者盗窃、抢夺国家机关、军警人员、民兵的枪支、弹药、爆炸物的，处十年以上有期徒刑、无期徒刑或者死刑。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_7" type="substitution">
+      <source href="#art_7" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_191" />
+      <force period="#tg_1" />
+      <old>
+       <cnlex:words n="1">明知是毒品犯罪、黑社会性质的组织犯罪、走私犯罪的违法所得及其产生的收益，为掩饰、隐瞒其来源和性质，有下列行为之一的，没收实施以上犯罪的违法所得及其产生的收益，处五年以下有期徒刑或者拘役，并处或者单处洗钱数额百分之五以上百分之二十以下罚金；情节严重的，处五年以上十年以下有期徒刑，并处洗钱数额百分之五以上百分之二十以下罚金：
+（一）提供资金账户的；
+（二）协助将财产转换为现金或者金融票据的；
+（三）通过转账或者其他结算方式协助资金转移的；
+（四）协助将资金汇往境外的；
+（五）以其他方法掩饰、隐瞒犯罪的违法所得及其收益的性质和来源的。
+单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，处五年以下有期徒刑或者拘役。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">明知是毒品犯罪、黑社会性质的组织犯罪、恐怖活动犯罪、走私犯罪的违法所得及其产生的收益，为掩饰、隐瞒其来源和性质，有下列行为之一的，没收实施以上犯罪的违法所得及其产生的收益，处五年以下有期徒刑或者拘役，并处或者单处洗钱数额百分之五以上百分之二十以下罚金；情节严重的，处五年以上十年以下有期徒刑，并处洗钱数额百分之五以上百分之二十以下罚金：（一）提供资金帐户的；（二）协助将财产转换为现金或者金融票据的；（三）通过转帐或者其他结算方式协助资金转移的；（四）协助将资金汇往境外的；（五）以其他方法掩饰、隐瞒犯罪的违法所得及其收益的来源和性质的。
+单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，处五年以下有期徒刑或者拘役；情节严重的，处五年以上十年以下有期徒刑。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_8" type="insertion">
+      <source href="#art_8" />
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31/!main#art_291_1" />
+      <force period="#tg_1" />
+      <new>
+       <cnlex:words n="1">投放虚假的爆炸性、毒害性、放射性、传染病病原体等物质，或者编造爆炸威胁、生化威胁、放射威胁等恐怖信息，或者明知是编造的恐怖信息而故意传播，严重扰乱社会秩序的，处五年以下有期徒刑、拘役或者管制；造成严重后果的，处五年以上有期徒刑。</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_2" refersTo="#inForce" />
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@" showAs="中华人民共和国刑法修正案（三）" />
+    <activeRef eId="target" href="/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31" showAs="中华人民共和国刑法" />
+    <TLCOrganization eId="npc" href="/ontology/organization/cn/npc" showAs="National People's Congress" />
+    <TLCOrganization eId="npcsc" href="/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress" />
+    <TLCOrganization eId="tlx" href="/ontology/organization/temporallex" showAs="TemporalLex" />
+    <TLCConcept eId="inForce" href="/ontology/concept/inForce" showAs="in force" />
+   </references>
+  </meta>
+  <preface>
+   <p class="title">
+    <docTitle>中华人民共和国刑法修正案（三）</docTitle>
+   </p>
+   <p>（2001-12-29 通过，2001-12-29 施行）</p>
+  </preface>
+  <body>
+   <article eId="art_1">
+    <num>一、</num>
+    <paragraph eId="art_1__para_1">
+     <content>
+      <p>将刑法第一百一十四条修改为：“放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法危害公共安全，尚未造成严重后果的，处三年以上十年以下有期徒刑。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_1__para_2">
+     <content>
+      <p>放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法危害公共安全，尚未造成严重后果的，处三年以上十年以下有期徒刑。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_2">
+    <num>二、</num>
+    <paragraph eId="art_2__para_1">
+     <content>
+      <p>将刑法第一百一十五条第一款修改为：“放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法致人重伤、死亡或者使公私财产遭受重大损失的，处十年以上有期徒刑、无期徒刑或者死刑。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_2__para_2">
+     <content>
+      <p>放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法致人重伤、死亡或者使公私财产遭受重大损失的，处十年以上有期徒刑、无期徒刑或者死刑。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_3">
+    <num>三、</num>
+    <paragraph eId="art_3__para_1">
+     <content>
+      <p>将刑法第一百二十条第一款修改为：“组织、领导恐怖活动组织的，处十年以上有期徒刑或者无期徒刑；积极参加的，处三年以上十年以下有期徒刑；其他参加的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_3__para_2">
+     <content>
+      <p>组织、领导恐怖活动组织的，处十年以上有期徒刑或者无期徒刑；积极参加的，处三年以上十年以下有期徒刑；其他参加的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_4">
+    <num>四、</num>
+    <paragraph eId="art_4__para_1">
+     <content>
+      <p>刑法第一百二十条后增加一条，作为第一百二十条之一：“资助恐怖活动组织或者实施恐怖活动的个人的，处五年以下有期徒刑、拘役、管制或者剥夺政治权利，并处罚金；情节严重的，处五年以上有期徒刑，并处罚金或者没收财产。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_4__para_2">
+     <content>
+      <p>资助恐怖活动组织或者实施恐怖活动的个人的，处五年以下有期徒刑、拘役、管制或者剥夺政治权利，并处罚金；情节严重的，处五年以上有期徒刑，并处罚金或者没收财产。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_4__para_3">
+     <content>
+      <p>单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照前款的规定处罚。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_5">
+    <num>五、</num>
+    <paragraph eId="art_5__para_1">
+     <content>
+      <p>将刑法第一百二十五条第二款修改为：“非法制造、买卖、运输、储存毒害性、放射性、传染病病原体等物质，危害公共安全的，依照前款的规定处罚。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_5__para_2">
+     <content>
+      <p>非法制造、买卖、运输、储存毒害性、放射性、传染病病原体等物质，危害公共安全的，依照前款的规定处罚。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_6">
+    <num>六、</num>
+    <paragraph eId="art_6__para_1">
+     <content>
+      <p>将刑法第一百二十七条修改为：“盗窃、抢夺枪支、弹药、爆炸物的，或者盗窃、抢夺毒害性、放射性、传染病病原体等物质，危害公共安全的，处三年以上十年以下有期徒刑；情节严重的，处十年以上有期徒刑、无期徒刑或者死刑。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_6__para_2">
+     <content>
+      <p>盗窃、抢夺枪支、弹药、爆炸物的，或者盗窃、抢夺毒害性、放射性、传染病病原体等物质，危害公共安全的，处三年以上十年以下有期徒刑；情节严重的，处十年以上有期徒刑、无期徒刑或者死刑。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_6__para_3">
+     <content>
+      <p>抢劫枪支、弹药、爆炸物的，或者抢劫毒害性、放射性、传染病病原体等物质，危害公共安全的，或者盗窃、抢夺国家机关、军警人员、民兵的枪支、弹药、爆炸物的，处十年以上有期徒刑、无期徒刑或者死刑。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_7">
+    <num>七、</num>
+    <paragraph eId="art_7__para_1">
+     <content>
+      <p>将刑法第一百九十一条修改为：“明知是毒品犯罪、黑社会性质的组织犯罪、恐怖活动犯罪、走私犯罪的违法所得及其产生的收益，为掩饰、隐瞒其来源和性质，有下列行为之一的，没收实施以上犯罪的违法所得及其产生的收益，处五年以下有期徒刑或者拘役，并处或者单</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_7__para_2">
+     <content>
+      <p>明知是毒品犯罪、黑社会性质的组织犯罪、恐怖活动犯罪、走私犯罪的违法所得及其产生的收益，为掩饰、隐瞒其来源和性质，有下列行为之一的，没收实施以上犯罪的违法所得及其产生的收益，处五年以下有期徒刑或者拘役，并处或者单处洗钱数额百分之五以上百分之二十以下罚金；情节严重的，处五年以上十年以下有期徒刑，并处洗钱数额百分之五以上百分之二十以下罚金：（一）提供资金帐户的；（二）协助将财产转换为现金或者金融票据的；（三）通过转帐或者其他结算方式协助资金转移的；（四）协助将资金汇往境外的；（五）以其他方法掩饰、隐瞒犯罪的违法所得及其收益的来源和性质的。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_7__para_3">
+     <content>
+      <p>单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，处五年以下有期徒刑或者拘役；情节严重的，处五年以上十年以下有期徒刑。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_8">
+    <num>八、</num>
+    <paragraph eId="art_8__para_1">
+     <content>
+      <p>刑法第二百九十一条后增加一条，作为第二百九十一条之一：“投放虚假的爆炸性、毒害性、放射性、传染病病原体等物质，或者编造爆炸威胁、生化威胁、放射威胁等恐怖信息，或者明知是编造的恐怖信息而故意传播，严重扰乱社会秩序的，处五年以下有期徒刑、拘役或</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_8__para_2">
+     <content>
+      <p>投放虚假的爆炸性、毒害性、放射性、传染病病原体等物质，或者编造爆炸威胁、生化威胁、放射威胁等恐怖信息，或者明知是编造的恐怖信息而故意传播，严重扰乱社会秩序的，处五年以下有期徒刑、拘役或者管制；造成严重后果的，处五年以上有期徒刑。</p>
+     </content>
+    </paragraph>
+   </article>
+  </body>
+ </act>
+</akomaNtoso>
