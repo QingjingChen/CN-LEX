@@ -2,7 +2,7 @@
 
 A temporal extension of CN-LEX. We extracted every amendment to the Criminal Law of the PRC and built point-in-time versions of the Code. The pipeline is hybrid: rule-based (regex) parsing plus a local LLM, Qwen3-8B.
 
-**Start here:** [reports/criminal_law_diff.md](reports/criminal_law_diff.md) is the amendment-by-amendment comparison table. It gives the old and new text of every amended provision, in Chinese.
+**Start here:** the interactive comparison page, https://qingjingchen.github.io/CN-LEX/criminal-law-amendments/, shows the old and new text of every amended provision side by side, with the changes highlighted. The same content is also available as a Markdown table: [reports/criminal_law_diff.md](reports/criminal_law_diff.md).
 
 ## Source and validation
 
