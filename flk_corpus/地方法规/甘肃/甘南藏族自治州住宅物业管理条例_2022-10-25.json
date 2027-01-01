@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181842c261c018537b6ad4b4075",
+ "ossFile": {
+  "ossWordPath": "prod/20221025/0cd5fc9e0424483aa49e9093fedbe29d.docx",
+  "ossWordOfdPath": "prod/20221025/0cd5fc9e0424483aa49e9093fedbe29d.ofd",
+  "ossWordOfdSize": 178075,
+  "ossPdfPath": "prod/20221025/3c01cd5105ab46f39926b8f9aa494473.pdf",
+  "ossPdfOfdPath": "prod/20221025/3c01cd5105ab46f39926b8f9aa494473.ofd",
+  "ossPdfOfdSize": 12112311
+ },
+ "xgwj": [
+  {
+   "bbbs": "44cdb87de44e4adca895639ba30205e5",
+   "title": "甘南藏族自治州人民代表大会常务委员会关于修改《甘南藏族自治州住宅物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181905e6917019072934f6c3b61",
+   "title": "甘南藏族自治州住宅物业管理条例",
+   "gbrq": "2024-06-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c018537b6ad4b4075",
+   "title": "甘南藏族自治州住宅物业管理条例",
+   "gbrq": "2022-10-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc786601854dad693322db",
+   "title": "甘南藏族自治州住宅物业管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854dad209d22d2",
+   "title": "甘南藏族自治州住宅物业管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854dad447922d4",
+   "title": "甘南藏族自治州住宅物业管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854dad33a222d6",
+   "title": "甘南藏族自治州住宅物业管理条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854dad7c1922e0",
+   "title": "甘南藏族自治州住宅物业管理条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘南藏族自治州人大常务委员会",
+ "gbrq": "2022-10-25",
+ "sxrq": "2022-12-01",
+ "title": "甘南藏族自治州住宅物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

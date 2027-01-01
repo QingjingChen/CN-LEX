@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844232f701852a0668da6cfa",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/dbabe6dc70704316a50fa9f9b535400a.docx",
+  "ossWordOfdPath": "prod/20221201/dbabe6dc70704316a50fa9f9b535400a.ofd",
+  "ossWordOfdSize": 156762,
+  "ossPdfPath": "prod/20221201/7326e78c9e3742e193ecc29ab46e0688.pdf",
+  "ossPdfOfdPath": "prod/20221201/7326e78c9e3742e193ecc29ab46e0688.ofd",
+  "ossPdfOfdSize": 293935
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d0185329a277517b3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660185329a428e1784",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市客家文化保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0185329a568517b8",
+   "title": "关于《龙岩市客家文化保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660185329a69fc1789",
+   "title": "关于《龙岩市客家文化保护条例》《龙岩市农村人居环境治理条例》审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "龙岩市客家文化保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

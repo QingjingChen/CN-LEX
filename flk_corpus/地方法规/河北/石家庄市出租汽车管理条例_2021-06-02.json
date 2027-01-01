@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817a388fca017a60ff22802bc3",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/a4dee00b91794fc98e90149755726b80.docx",
+  "ossWordOfdPath": "prod/20210602/a4dee00b91794fc98e90149755726b80.ofd",
+  "ossWordOfdSize": 161280,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3cd1719b1a2a452581c877c4acdca8d3",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市出租汽车管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0196186f439c671a",
+   "title": "石家庄市出租汽车管理条例",
+   "gbrq": "2025-04-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a388fca017a60ff22802bc3",
+   "title": "石家庄市出租汽车管理条例",
+   "gbrq": "2021-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281d3e785e7c",
+   "title": "石家庄市出租汽车管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a861f5a017a99a34c5913b1",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a99a34d161412",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a99a3467b1368",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a99a3499e140d",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a99a347d5140a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-06-02",
+ "title": "石家庄市出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

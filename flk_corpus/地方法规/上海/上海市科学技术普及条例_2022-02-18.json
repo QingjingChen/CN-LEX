@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818364d9030183edbc027831bc",
+ "ossFile": {
+  "ossWordPath": "prod/20220218/0f4754c9db764619b4a8d0af026255d7.docx",
+  "ossWordOfdPath": "prod/20220218/0f4754c9db764619b4a8d0af026255d7.ofd",
+  "ossWordOfdSize": 151739,
+  "ossPdfPath": "prod/20220218/1ef20f2a11114e6c86a3040b6c5fbd83.pdf",
+  "ossPdfOfdPath": "prod/20220218/1ef20f2a11114e6c86a3040b6c5fbd83.ofd",
+  "ossPdfOfdSize": 730535
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183f4c0909d525a",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一百零五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183f4c09ff65253",
+   "title": "关于《上海市科学技术普及条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183f4c0acde5263",
+   "title": "上海市人民代表大会法制委员会关于《上海市科学技术普及条例（草案)》(修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183f4c0bac75266",
+   "title": "上海市人民代表大会法制委员会关于《上海市科学技术普及条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183f4c0c986525c",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市科学技术普及条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-02-18",
+ "sxrq": "2022-03-01",
+ "title": "上海市科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

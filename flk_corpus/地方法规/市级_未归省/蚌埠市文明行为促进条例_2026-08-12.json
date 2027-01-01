@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a0853d46172d80",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/99b17b2733dd417194eec2649e18bccc.docx",
+  "ossWordOfdPath": "prod/20260812/99b17b2733dd417194eec2649e18bccc.ofd",
+  "ossWordOfdSize": 200823,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0853d46172d80",
+   "title": "蚌埠市文明行为促进条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba74201744c4227080678",
+   "title": "蚌埠市文明行为促进条例",
+   "gbrq": "2020-07-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff738065e4c1489c842840d000c3cd22",
+   "title": "蚌埠市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "db6bf93b33cb426ca030aee5167e9d57",
+   "title": "蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ada0356b533c4e5aa31cd4168d9491d4",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff3cc936c4a84ab5803d64d001add4ad",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1c7cd9f396ce463986b0358096eb9eb4",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de60d8590c8a4944a28fd5bc7b882bfc",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "蚌埠市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

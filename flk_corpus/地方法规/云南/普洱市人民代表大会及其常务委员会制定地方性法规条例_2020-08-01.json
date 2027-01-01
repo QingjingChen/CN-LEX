@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8080817467025c017467e3ccb10288",
+ "ossFile": {
+  "ossWordPath": "prod/20200801/214d69c0d348406d8a976c290d58d22a.docx",
+  "ossWordOfdPath": "prod/20200801/214d69c0d348406d8a976c290d58d22a.ofd",
+  "ossWordOfdSize": 130736,
+  "ossPdfPath": "prod/20200801/090468ae8e704f32a6e01f692383cb11.pdf",
+  "ossPdfOfdPath": "prod/20200801/090468ae8e704f32a6e01f692383cb11.ofd",
+  "ossPdfOfdSize": 201464
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01965b6935c36c04",
+   "title": "普洱市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080817467025c017467e3ccb10288",
+   "title": "普洱市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2020-08-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c234de6e40d77",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c234e158c0d7e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c234e2c350d83",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c234dfec60d7a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c234e40330d81",
+   "title": "云常备（2020）43号普洱市人民代表大会及其常务委员会制定地方性法规条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "普洱市人民代表大会",
+ "gbrq": "2020-08-01",
+ "sxrq": "2020-08-01",
+ "title": "普洱市人民代表大会及其常务委员会制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

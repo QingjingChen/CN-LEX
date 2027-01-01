@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a08534833f2d4e",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/e96a9c8f58aa47449040696ad19cbc3d.docx",
+  "ossWordOfdPath": "prod/20260804/e96a9c8f58aa47449040696ad19cbc3d.ofd",
+  "ossWordOfdSize": 154840,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08534833f2d4e",
+   "title": "宿州市饮用水水源地保护条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166f5e7e7fc12b4",
+   "title": "宿州市饮用水水源地保护条例",
+   "gbrq": "2018-10-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "12cec7b51ef24b3f8de1fae2eebe8f7f",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3afd5c89c92d4eb581dbb458565d48d4",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d05a424010ee42458e3345bf8441df00",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c4061217f7624852bad2c922d2bc0da2",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "839316ab75f445999e613174bf19b01a",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "993e0b093b484de0ba5c1c33e13674a2",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "宿州市饮用水水源地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

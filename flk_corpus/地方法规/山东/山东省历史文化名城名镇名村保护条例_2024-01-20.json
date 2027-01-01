@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818def4e1c018df901bec92da9",
+ "ossFile": {
+  "ossWordPath": "prod/20240120/ea8d8ff7c9c24c8199b73444002be7e1.docx",
+  "ossWordOfdPath": "prod/20240120/ea8d8ff7c9c24c8199b73444002be7e1.ofd",
+  "ossWordOfdSize": 171356,
+  "ossPdfPath": "prod/20240120/1f7ce69546484a0bbe6fe6426096fb3e.pdf",
+  "ossPdfOfdPath": "prod/20240120/1f7ce69546484a0bbe6fe6426096fb3e.ofd",
+  "ossPdfOfdSize": 5216512
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018df901bec92da9",
+   "title": "山东省历史文化名城名镇名村保护条例",
+   "gbrq": "2024-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c101702dfd59af4a50",
+   "title": "山东省历史文化名城名镇名村保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf00191916447ca655d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001919163fe5c6552",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191916409015c6b",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019191645ae15db5",
+   "title": "关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191916462896562",
+   "title": "山东省人大法制委员会关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-01-20",
+ "sxrq": "2024-01-20",
+ "title": "山东省历史文化名城名镇名村保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

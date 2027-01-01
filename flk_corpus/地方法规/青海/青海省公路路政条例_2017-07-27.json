@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282e7eb771e1",
+ "ossFile": {
+  "ossWordPath": "prod/20170727/3c8c9cc4f97c4ac29b8dea06682e7710.doc",
+  "ossWordOfdPath": "prod/20170727/3c8c9cc4f97c4ac29b8dea06682e7710.ofd",
+  "ossWordOfdSize": 164347,
+  "ossPdfPath": "prod/20170727/f204371ec168492b83b66774d33e4d65.pdf",
+  "ossPdfOfdPath": "prod/20170727/f204371ec168492b83b66774d33e4d65.ofd",
+  "ossPdfOfdSize": 777530
+ },
+ "xgwj": [
+  {
+   "bbbs": "60c2845581464d71977fbc7858e52227",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101943ae5084b4dfc",
+   "title": "青海省公路路政条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e7eb771e1",
+   "title": "青海省公路路政条例",
+   "gbrq": "2017-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2017-07-27",
+ "sxrq": "2017-10-01",
+ "title": "青海省公路路政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

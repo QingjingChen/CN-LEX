@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24da9e018ca8c8da027ec2",
+ "ossFile": {
+  "ossWordPath": "prod/20231128/4ead5a2896d44e64adf309f0371adfd4.docx",
+  "ossWordOfdPath": "prod/20231128/4ead5a2896d44e64adf309f0371adfd4.ofd",
+  "ossWordOfdSize": 243361,
+  "ossPdfPath": "prod/20231128/91accd8a6bac45b4999413a164525b65.pdf",
+  "ossPdfOfdPath": "prod/20231128/91accd8a6bac45b4999413a164525b65.ofd",
+  "ossPdfOfdSize": 1090475
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d4f9993bb1be9",
+   "title": "甘肃省公路条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f9987e03f4e",
+   "title": "甘肃省公路条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f997f1e3f4c",
+   "title": "甘肃省公路条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d4f999b2a3cf0",
+   "title": "甘肃省公路条例修改情况的报告1",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f997a183f49",
+   "title": "甘肃省公路条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2023-11-28",
+ "sxrq": "2024-01-01",
+ "title": "甘肃省公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

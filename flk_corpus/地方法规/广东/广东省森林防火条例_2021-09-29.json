@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817ca258e9017ca70bfdb90f7a",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/59ade759f2724d1ea793943a476c5d18.docx",
+  "ossWordOfdPath": "prod/20210929/59ade759f2724d1ea793943a476c5d18.ofd",
+  "ossWordOfdSize": 162164,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca258e9017ca70bfdb90f7a",
+   "title": "广东省森林防火条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282b52a86e4d",
+   "title": "广东省森林防火条例",
+   "gbrq": "2017-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac2ab8017cbb3db49f15d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb3db6241550",
+   "title": "决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb3db7131554",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb3db8a815de",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb3db5481540",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "广东省森林防火条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

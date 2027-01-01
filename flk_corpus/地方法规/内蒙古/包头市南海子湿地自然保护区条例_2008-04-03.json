@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161282a69916d53",
+ "ossFile": {
+  "ossWordPath": "prod/20080403/4e6e06f02df64ebf8486b0e592a4e15e.doc",
+  "ossWordOfdPath": "prod/20080403/4e6e06f02df64ebf8486b0e592a4e15e.ofd",
+  "ossWordOfdSize": 115620,
+  "ossPdfPath": "prod/20080403/9a4576d19d674060a9b6f2fdf95ed481.pdf",
+  "ossPdfOfdPath": "prod/20080403/9a4576d19d674060a9b6f2fdf95ed481.ofd",
+  "ossPdfOfdSize": 2633065
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cff4ccc017d3218d3434319",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市南海子湿地自然保护区条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056dcf3c176fc",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907350630190917d44c1762e",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2024-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170d2a4efe47dac",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2019-12-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282a69916d53",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2008-04-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2008-04-03",
+ "sxrq": "2008-06-01",
+ "title": "包头市南海子湿地自然保护区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

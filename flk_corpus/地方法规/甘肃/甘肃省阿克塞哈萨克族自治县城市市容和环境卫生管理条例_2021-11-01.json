@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d5567ce017d6ec4b6886366",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/74fd87a4c8f94e9f89119199b4a6c7a1.docx",
+  "ossWordOfdPath": "prod/20211101/74fd87a4c8f94e9f89119199b4a6c7a1.ofd",
+  "ossWordOfdSize": 161895,
+  "ossPdfPath": "prod/20211101/bdbb3fc23cdf46d689452f74655617d3.pdf",
+  "ossPdfOfdPath": "prod/20211101/bdbb3fc23cdf46d689452f74655617d3.ofd",
+  "ossPdfOfdSize": 6732443
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de0f009662fc1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de0efebb72e6a",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de0eff2a02e6c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de0efe0952e68",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de0f014982e4d",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阿克塞哈萨克族自治县人民代表大会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2021-11-01",
+ "title": "甘肃省阿克塞哈萨克族自治县城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819b697220019bb039a1a935fb",
+ "ossFile": {
+  "ossWordPath": "prod/20060403/2a421a28cb9b4cccb746912ab6408d9b.docx",
+  "ossWordOfdPath": "prod/20060403/2a421a28cb9b4cccb746912ab6408d9b.ofd",
+  "ossWordOfdSize": 123870,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3e3b5acd3c5d4b58b032f4603055883d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ebd04eff449f4d808e282e75dbe7accd",
+   "title": "关于批准《唐山市全民健身条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5efa520629cd459db9be1f2a8e79aa0c",
+   "title": "关于《唐山市全民健身条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2006-04-03",
+ "sxrq": "2006-07-01",
+ "title": "唐山市全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

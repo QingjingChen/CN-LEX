@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808181842c283a01842d6033f60579",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/604d937616c5442d9e2bb725a1b92d91.doc",
+  "ossWordOfdPath": "prod/20220928/604d937616c5442d9e2bb725a1b92d91.ofd",
+  "ossWordOfdSize": 353834,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05ac7e19e123d",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181999a5e270199cd20c5a94d5b",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2025-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c283a01842d6033f60579",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaff9138739c",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288fbcfd465f",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2017-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612865f5ad24cb",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d401847abfedc51971",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401847abf61821965",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01847abfc12d150b",
+   "title": "重庆市人民政府关于提请审议《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01847abfacf6150a",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等二十三件地方性法规审议结果的报告（表决稿）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401847abfd0b8196e",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-11-01",
+ "title": "重庆市环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

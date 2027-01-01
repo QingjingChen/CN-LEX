@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f09310192b3a5f9c30ebb",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/749927108c5a4bd6893e430be55b0c08.docx",
+  "ossWordOfdPath": "prod/20240927/749927108c5a4bd6893e430be55b0c08.ofd",
+  "ossWordOfdSize": 194882,
+  "ossPdfPath": "prod/20240927/936c7b37bb5645448d620b458d7e94a7.pdf",
+  "ossPdfOfdPath": "prod/20240927/936c7b37bb5645448d620b458d7e94a7.ofd",
+  "ossPdfOfdSize": 348119
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192c314ad5f2c2a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c314c1b12c0f",
+   "title": "关于《福建省粮食安全保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c314e8152c2f",
+   "title": "关于《福建省粮食安全保障条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c3150d782c1f",
+   "title": "关于《福建省粮食安全保障条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c314fa842c32",
+   "title": "关于《福建省粮食安全保障条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c314d5c32c2d",
+   "title": "关于《福建省粮食安全保障条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2025-01-01",
+ "title": "福建省粮食安全保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817d3c1e89017d565d15e8239a",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/9c296222a8714c17b84556d2fa23d057.docx",
+  "ossWordOfdPath": "prod/20211101/9c296222a8714c17b84556d2fa23d057.ofd",
+  "ossWordOfdSize": 66813,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d565d444b235c",
+   "title": "公告第40号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d565d34412354",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d565d2a302323",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816ecb2302016ed006e2212ba0",
+   "title": "黑龙江省计量条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2021-11-01",
+ "title": "黑龙江省人民代表大会常务委员会关于修改《黑龙江省计量条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

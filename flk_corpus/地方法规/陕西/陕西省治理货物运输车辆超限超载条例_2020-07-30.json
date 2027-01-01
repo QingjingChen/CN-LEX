@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736ba74201744391be5c021b",
+ "ossFile": {
+  "ossWordPath": "prod/20200730/ab8f9413153147da87d9eca2bf074948.doc",
+  "ossWordOfdPath": "prod/20200730/ab8f9413153147da87d9eca2bf074948.ofd",
+  "ossWordOfdSize": 149706,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8cc5090f77d4479dbe3fc06da166f9cc",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省水路交通管理条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a342975b74144",
+   "title": "陕西省治理货物运输车辆超限超载条例",
+   "gbrq": "2025-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201744391be5c021b",
+   "title": "陕西省治理货物运输车辆超限超载条例",
+   "gbrq": "2020-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2020-07-30",
+ "sxrq": "2021-01-01",
+ "title": "陕西省治理货物运输车辆超限超载条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

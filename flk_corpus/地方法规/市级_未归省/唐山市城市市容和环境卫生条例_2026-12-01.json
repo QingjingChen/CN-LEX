@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff808181a22bc20001a27db6908b0d78",
+ "ossFile": {
+  "ossWordPath": "prod/20261201/6b78a280060e4e55ab995b4be7bda780.docx",
+  "ossWordOfdPath": "prod/20261201/6b78a280060e4e55ab995b4be7bda780.ofd",
+  "ossWordOfdSize": 206048,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27db6908b0d78",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": "2026-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819aedd759019b024ec4d71788",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": "2025-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281cece75e23",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e532117f1e9c4f2e8155e7555e0367d7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "623072aa1dbb4047a9bf39438411eb7e",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市生态环境保护条例》等四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e0c458c26acf46c38e968b054b8268f3",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6550045a98074270adc26d4fe6cf75ab",
+   "title": "关于修改《唐山市生态环境保护条例》等四部法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de59f17225b14d2a9210aac1db1c25ef",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9bf4085d3f754c33b01763923df3640c",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2026-12-01",
+ "sxrq": "2026-12-01",
+ "title": "唐山市城市市容和环境卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

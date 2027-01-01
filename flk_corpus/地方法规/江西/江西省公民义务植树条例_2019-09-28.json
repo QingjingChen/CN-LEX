@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818191d616940191d999085c0873",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/cfe89f4f42664aa99fadd0b5d4f24c7d.docx",
+  "ossWordOfdPath": "prod/20190928/cfe89f4f42664aa99fadd0b5d4f24c7d.ofd",
+  "ossWordOfdSize": 101746,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d616940191d999085c0873",
+   "title": "江西省公民义务植树条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285dd2861d0a",
+   "title": "江西省公民义务植树条例",
+   "gbrq": "1997-08-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db10440192384133e0240d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019238409aeb23d1",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d019238412a03273d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220192384124d724f4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省公民义务植树条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

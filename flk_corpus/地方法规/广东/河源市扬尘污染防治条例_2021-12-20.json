@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817e8f9846017e9592faa9381e",
+ "ossFile": {
+  "ossWordPath": "prod/20211220/30b1ffa5adaa4207886d39210a653e70.doc",
+  "ossWordOfdPath": "prod/20211220/30b1ffa5adaa4207886d39210a653e70.ofd",
+  "ossWordOfdSize": 166009,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ea8ae88c79a04eacbc2a37ee774e44ea",
+   "title": "河源市人民代表大会常务委员会关于修改《河源市农村生活垃圾治理条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a210679fd9369b",
+   "title": "河源市扬尘污染防治条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e8f9846017e9592faa9381e",
+   "title": "河源市扬尘污染防治条例",
+   "gbrq": "2021-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee7a71b561a4f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7a6e45a1a4a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7a706be1e6e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7a6fad51a4b",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7a6f0021e6a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7a721301e76",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2021-12-20",
+ "sxrq": "2022-03-01",
+ "title": "河源市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

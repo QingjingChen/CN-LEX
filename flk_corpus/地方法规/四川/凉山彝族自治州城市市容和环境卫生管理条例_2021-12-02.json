@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e7ac344017e8f1374467ee6",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/9137cc3f996648609ec71512240713d5.doc",
+  "ossWordOfdPath": "prod/20211202/9137cc3f996648609ec71512240713d5.ofd",
+  "ossWordOfdSize": 216468,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2c918a3e55d1457e9c15275c3593cb90",
+   "title": "凉山彝族自治州人民代表大会常务委员会关于修改《凉山彝族自治州城市市容和环境卫生管理条例》、《凉山彝族自治州文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a041f74a0a4eef",
+   "title": "凉山彝族自治州城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e7ac344017e8f1374467ee6",
+   "title": "凉山彝族自治州城市市容和环境卫生管理条例",
+   "gbrq": "2021-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f49b5609b0095",
+   "title": "公告-10号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f49b5453b0085",
+   "title": "批准决定-凉山彝族自治州城市市容和环境卫生管理条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f49b5584c009a",
+   "title": "说明-凉山彝族自治州城市市容和环境卫生管理条例",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f49b55125008f",
+   "title": "审议结果报告-凉山彝族自治州城市市容和环境卫生管理条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "凉山彝族自治州人大常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2022-01-01",
+ "title": "凉山彝族自治州城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

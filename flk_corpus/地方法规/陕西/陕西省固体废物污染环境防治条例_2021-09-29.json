@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff80818190734f1d0190ed1e3a0524ab",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/4e0c2a44dc2446af8465c74970bc4cfc.docx",
+  "ossWordOfdPath": "prod/20210929/4e0c2a44dc2446af8465c74970bc4cfc.ofd",
+  "ossWordOfdSize": 223036,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fc6ef6aaf6530",
+   "title": "陕西省固体废物污染环境防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818190734f1d0190ed1e3a0524ab",
+   "title": "陕西省固体废物污染环境防治条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fc0f0f0017fd4f562ab1232",
+   "title": "陕西省固体废物污染环境防治条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127de60c81d25",
+   "title": "陕西省固体废物污染环境防治条例",
+   "gbrq": "2015-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01938284ad4b3dda",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省节约能源条例〉等七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193828491aa3e3b",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省节约能源条例〉等七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01938284b5a03dde",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省节约能源条例〉等七部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01938284bb723de2",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省节约能源条例〉等七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "陕西省固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

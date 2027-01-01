@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80808174a08f0e0174a0b8d21a009f",
+ "ossFile": {
+  "ossWordPath": "prod/20200828/e55ad747c6f84410a4c53d3b63a232e1.docx",
+  "ossWordOfdPath": "prod/20200828/e55ad747c6f84410a4c53d3b63a232e1.ofd",
+  "ossWordOfdSize": 137410,
+  "ossPdfPath": "prod/20200828/c688f7eb810448a18869812e6de4241b.pdf",
+  "ossPdfOfdPath": "prod/20200828/c688f7eb810448a18869812e6de4241b.ofd",
+  "ossPdfOfdSize": 212966
+ },
+ "xgwj": [
+  {
+   "bbbs": "20dd925b6fdb46118fb75e1d0ca1921d",
+   "title": "楚雄彝族自治州人民代表大会关于修改《楚雄彝族自治州人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196578894c46a3d",
+   "title": "楚雄彝族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174a08f0e0174a0b8d21a009f",
+   "title": "楚雄彝族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2020-08-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c13eb618103ad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13eb78c903b2",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13eb92e203b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13ebbe0903bc",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13eba8d303b9",
+   "title": "云常备（2020）42号楚雄彝族自治州人民代表大会及其常委会委员会立法条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "楚雄彝族自治州人民代表大会",
+ "gbrq": "2020-08-28",
+ "sxrq": "2020-08-28",
+ "title": "楚雄彝族自治州人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

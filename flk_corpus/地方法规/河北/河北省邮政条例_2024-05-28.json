@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819014e99a01902ef2369400f7",
+ "ossFile": {
+  "ossWordPath": "prod/20240528/e4b3b8abe0114967bebcc081f13e00d0.docx",
+  "ossWordOfdPath": "prod/20240528/e4b3b8abe0114967bebcc081f13e00d0.ofd",
+  "ossWordOfdSize": 173757,
+  "ossPdfPath": "prod/20240528/3405bdfcc2714369893d215c7688cd0c.pdf",
+  "ossPdfOfdPath": "prod/20240528/3405bdfcc2714369893d215c7688cd0c.ofd",
+  "ossPdfOfdSize": 1366913
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01902ef2369400f7",
+   "title": "河北省邮政条例",
+   "gbrq": "2024-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b969375017b9f20288a115a",
+   "title": "河北省邮政条例",
+   "gbrq": "2021-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287539f03320",
+   "title": "河北省邮政条例",
+   "gbrq": "2015-07-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0019177c9dd6b5f99",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001917e43ac9a62c3",
+   "title": "关于修改《河北省水利工程管理条例》等三部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019177ca87a157e9",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019177cb123c57ec",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-05-28",
+ "sxrq": "2024-05-28",
+ "title": "河北省邮政条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

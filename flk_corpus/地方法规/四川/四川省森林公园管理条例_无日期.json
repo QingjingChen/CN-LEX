@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612816c35a5766",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/1b96a1d30bff4473baf1b1263d3c3fb7.docx",
+  "ossWordOfdPath": "prod/19700101/1b96a1d30bff4473baf1b1263d3c3fb7.ofd",
+  "ossWordOfdSize": 94553,
+  "ossPdfPath": "prod/19700101/ddd0c866a62e423ead7aabc59c8751c7.pdf",
+  "ossPdfOfdPath": "prod/19700101/ddd0c866a62e423ead7aabc59c8751c7.ofd",
+  "ossPdfOfdSize": 4383899
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7c95f94882",
+   "title": "四川省森林公园管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612816c35a5766",
+   "title": "四川省森林公园管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省森林公园管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

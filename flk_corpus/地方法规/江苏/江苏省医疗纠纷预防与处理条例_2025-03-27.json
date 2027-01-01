@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f127601967b7bd0fd185d",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/3740cdf56f17470494663f7a8a7e191d.docx",
+  "ossWordOfdPath": "prod/20250327/3740cdf56f17470494663f7a8a7e191d.ofd",
+  "ossWordOfdSize": 198943,
+  "ossPdfPath": "prod/20250327/5881aabfb50c4b62934981a0f93595a8.PDF",
+  "ossPdfOfdPath": "prod/20250327/5881aabfb50c4b62934981a0f93595a8.ofd",
+  "ossPdfOfdSize": 9210344
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967b7bd0fd185d",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a9a330e017abc7590930dc1",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281ead606009",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2017-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967f5adc711a04",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967f5ac83d19cf",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967f5ae50d19dd",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967f5aedb71a0b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-03-27",
+ "title": "江苏省医疗纠纷预防与处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081819998eb470199e0c3a7e40e77",
+ "ossFile": {
+  "ossWordPath": "prod/20250925/a3987340964d474684b154e816f2b48b.docx",
+  "ossWordOfdPath": "prod/20250925/a3987340964d474684b154e816f2b48b.ofd",
+  "ossWordOfdSize": 147205,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819998eb470199e0c3a7e40e77",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2025-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181842c27da01842d55af10054e",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebad57cb66c95",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287145e82f5c",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199e159e4e718f0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199e159d75818ec",
+   "title": "重庆市人民政府关于《重庆市水路运输管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199e159d17618e9",
+   "title": "重庆市人大法制委员会关于《重庆市水路运输管理条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199e159cb6418e8",
+   "title": "重庆市人大法制委员会关于《重庆市水路运输管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199e159eaf617e0",
+   "title": "重庆市人大环境与资源保护委员会关于《重庆市水路运输管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2025-09-25",
+ "sxrq": "2026-01-01",
+ "title": "重庆市水路运输管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

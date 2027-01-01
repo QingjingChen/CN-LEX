@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127dafdfe19df",
+ "ossFile": {
+  "ossWordPath": "prod/20101203/b14319efa9384a1ca41c8baeaf0ddf24.doc",
+  "ossWordOfdPath": "prod/20101203/b14319efa9384a1ca41c8baeaf0ddf24.ofd",
+  "ossWordOfdSize": 182576,
+  "ossPdfPath": "prod/20101203/4f6f67ee53b14cb1b6d41a77122a1b47.pdf",
+  "ossPdfOfdPath": "prod/20101203/4f6f67ee53b14cb1b6d41a77122a1b47.ofd",
+  "ossPdfOfdSize": 416195
+ },
+ "xgwj": [
+  {
+   "bbbs": "aee775a8b72c49b799e5c1c2003c9a05",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区突发事件应对条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a2a16bde17f9f",
+   "title": "宁夏回族自治区物业管理条例",
+   "gbrq": "2025-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dafdfe19df",
+   "title": "宁夏回族自治区物业管理条例",
+   "gbrq": "2010-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2010-12-03",
+ "sxrq": "2011-02-01",
+ "title": "宁夏回族自治区物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

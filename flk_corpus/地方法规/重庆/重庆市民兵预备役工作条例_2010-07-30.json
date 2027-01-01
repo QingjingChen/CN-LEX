@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128695f6627fc",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/0ce848ab08164c42899be72180682b18.docx",
+  "ossWordOfdPath": "prod/20100730/0ce848ab08164c42899be72180682b18.ofd",
+  "ossWordOfdSize": 151296,
+  "ossPdfPath": "prod/20100730/dbf00021c8d043758dea46dfcd7d25c5.pdf",
+  "ossPdfOfdPath": "prod/20100730/dbf00021c8d043758dea46dfcd7d25c5.ofd",
+  "ossPdfOfdSize": 2587301
+ },
+ "xgwj": [
+  {
+   "bbbs": "56c84e24404b4fd794994be4438d1e9a",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05acda9da5ccc",
+   "title": "重庆市民兵预备役工作条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128695f6627fc",
+   "title": "重庆市民兵预备役工作条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": null,
+ "title": "重庆市民兵预备役工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

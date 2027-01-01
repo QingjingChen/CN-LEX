@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819c46f9bb019c516119054e35",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/15a3d246f9544572b75221d9667f401f.docx",
+  "ossWordOfdPath": "prod/20251126/15a3d246f9544572b75221d9667f401f.ofd",
+  "ossWordOfdSize": 123093,
+  "ossPdfPath": "prod/20251126/98f377b3a3c34b0eb2c6c20e8a569af4.pdf",
+  "ossPdfOfdPath": "prod/20251126/98f377b3a3c34b0eb2c6c20e8a569af4.ofd",
+  "ossPdfOfdSize": 797691
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46f9bb019c516119054e35",
+   "title": "上海市特种行业和公共场所治安管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612853443812e2",
+   "title": "上海市特种行业和公共场所治安管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9d7a9dc7a55248548fd286d98c2447d3",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第六十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "749b777df3c141a09ab903e55a3e6f36",
+   "title": "关于《上海市特种行业和公共场所治安管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4379275bf3134423aef61e7d30c8d055",
+   "title": "关于《上海市特种行业和公共场所治安管理条例（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2bf6dab275cc41bd84923a901ef7b1fd",
+   "title": "关于《上海市特种行业和公共场所治安管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61b63159366a423387954fb7b1f0b60d",
+   "title": "关于《上海市特种行业和公共场所治安管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-01-01",
+ "title": "上海市特种行业和公共场所治安管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

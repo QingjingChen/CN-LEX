@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818d736dae018dd4eb066547d9",
+ "ossFile": {
+  "ossWordPath": "prod/20240201/9006b17f4d8e4fe8859e5c73d7c8076c.docx",
+  "ossWordOfdPath": "prod/20240201/9006b17f4d8e4fe8859e5c73d7c8076c.ofd",
+  "ossWordOfdSize": 149789,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e8a601aea33bb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8a5fb75c3296",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8a5fe4e032d5",
+   "title": "关于《长治市见义勇为人员奖励和保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8a5fd09032d1",
+   "title": "关于《长治市见义勇为人员奖励和保障条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长治市人民代表大会常务委员会",
+ "gbrq": "2024-02-01",
+ "sxrq": "2024-05-01",
+ "title": "长治市见义勇为人员奖励和保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

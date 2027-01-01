@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844230ec01852a029af801d8",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/7166913f654f48468d0ce40713399c16.docx",
+  "ossWordOfdPath": "prod/20221129/7166913f654f48468d0ce40713399c16.ofd",
+  "ossWordOfdSize": 162736,
+  "ossPdfPath": "prod/20221129/6d1182c91cce47c7ac5811ec2776a8f0.pdf",
+  "ossPdfOfdPath": "prod/20221129/6d1182c91cce47c7ac5811ec2776a8f0.ofd",
+  "ossPdfOfdSize": 297346
+ },
+ "xgwj": [
+  {
+   "bbbs": "024629a36583415fb9989e96e7719b83",
+   "title": "莆田市人民代表大会常务委员会关于修改《莆田市东圳库区水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05588f89e2764",
+   "title": "莆田市城市园林绿化管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01852a029af801d8",
+   "title": "莆田市城市园林绿化管理条例",
+   "gbrq": "2022-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d01853298865b179c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d018532989cc817a2",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市城市园林绿化管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853298b29c17a5",
+   "title": "关于《莆田市城市园林绿化管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853298c8dc17a7",
+   "title": "关于《福州市闽江河口湿地自然保护区管理办法》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2023-01-01",
+ "title": "莆田市城市园林绿化管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

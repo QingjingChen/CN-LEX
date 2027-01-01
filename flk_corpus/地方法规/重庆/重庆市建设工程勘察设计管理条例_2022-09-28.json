@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181842c283a01842d5ef9660565",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/3cb5661e5875423087aefb166907e4db.doc",
+  "ossWordOfdPath": "prod/20220928/3cb5661e5875423087aefb166907e4db.ofd",
+  "ossWordOfdSize": 178788,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a01842d5ef9660565",
+   "title": "重庆市建设工程勘察设计管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbf01c3c303e",
+   "title": "重庆市建设工程勘察设计管理条例",
+   "gbrq": "2016-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d401846a8a5c9211e6",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401846a89e0f811d8",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01846a8a2d130d55",
+   "title": "重庆市人民政府关于提请审议《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401846a8a187611de",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等二十三件地方性法规审议结果的报告（表决稿）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d01846a8a3d3e0d39",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-11-01",
+ "title": "重庆市建设工程勘察设计管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

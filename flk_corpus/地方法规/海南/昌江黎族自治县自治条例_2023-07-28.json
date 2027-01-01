@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818a1cb546018a69b63c655577",
+ "ossFile": {
+  "ossWordPath": "prod/20230728/f991a6b259cf469cbdd2a63871ba309b.docx",
+  "ossWordOfdPath": "prod/20230728/f991a6b259cf469cbdd2a63871ba309b.ofd",
+  "ossWordOfdSize": 201973,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018a69b63c655577",
+   "title": "昌江黎族自治县自治条例",
+   "gbrq": "2023-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612855c3c51523",
+   "title": "昌江黎族自治县自治条例",
+   "gbrq": "2007-01-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c676dde410ca8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d077740514f93",
+   "title": "昌江黎族自治县人民代表大会关于修改《昌江黎族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c676dcc9a0c41",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c676dd60d0c47",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c676dd0bb0ca3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c676de2f70c4e",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昌江黎族自治县人民代表大会",
+ "gbrq": "2023-07-28",
+ "sxrq": "2023-07-28",
+ "title": "昌江黎族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

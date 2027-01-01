@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697249019bc60ad8354ea1",
+ "ossFile": {
+  "ossWordPath": "prod/20260115/7f213610f6fa48a2b3ec6fdd27f0cecc.docx",
+  "ossWordOfdPath": "prod/20260115/7f213610f6fa48a2b3ec6fdd27f0cecc.ofd",
+  "ossWordOfdSize": 117624,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc60ad8354ea1",
+   "title": "海南省农业机械管理条例",
+   "gbrq": "2026-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612811cd8c5251",
+   "title": "海南省农业机械管理条例",
+   "gbrq": "1999-08-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "392fb0f6458843a5a690f5ffd1b8b52f",
+   "title": "公告（海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d8165660aad0416ca8ab7e54f2b4d2a1",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65b6672e70024664bc11a038fa0d640d",
+   "title": "关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27caf76ee6cb4d7e951a8d39df1d3f86",
+   "title": "海南省人大法制委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2cebb65c7f1487aa598f850f6c8035a",
+   "title": "海南省人大常委会法制工作委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-01-15",
+ "sxrq": "2026-01-15",
+ "title": "海南省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

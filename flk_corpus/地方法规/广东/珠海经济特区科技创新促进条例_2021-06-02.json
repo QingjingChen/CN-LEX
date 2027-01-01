@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80818179b2b3250179efbecc9a7093",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/5dbae7e8b212492ea1ccbca3436fd7af.doc",
+  "ossWordOfdPath": "prod/20210602/5dbae7e8b212492ea1ccbca3436fd7af.ofd",
+  "ossWordOfdSize": 195594,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179b2b3250179efbecc9a7093",
+   "title": "珠海经济特区科技创新促进条例",
+   "gbrq": "2021-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128933b6449d5",
+   "title": "珠海经济特区科技创新促进条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179f5da5e017a1929303d35a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a192916fc37b8",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a1929053627f6",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a1928f24d37b1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a1929396e37c6",
+   "title": "法规草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a1929412337cb",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5da5e017a1929478f35ad",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-08-01",
+ "title": "珠海经济特区科技创新促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

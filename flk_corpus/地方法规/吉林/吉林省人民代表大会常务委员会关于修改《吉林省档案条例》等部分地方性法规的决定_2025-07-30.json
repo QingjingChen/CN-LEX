@@ -1,0 +1,81 @@
+{
+ "bbbs": "025609fe32f846a0934c78d8533ee053",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/12195b2d82cb4c1c84403d69923f3a84.docx",
+  "ossWordOfdPath": "prod/20250730/12195b2d82cb4c1c84403d69923f3a84.ofd",
+  "ossWordOfdSize": 109202,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199369a1b8b3cff",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199369a301b3def",
+   "title": "《关于修改〈吉林省档案条例〉等部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199369a5e8f3df6",
+   "title": "吉林省人大法制委员会《关于修改〈吉林省档案条例〉等部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283fcd317f49",
+   "title": "吉林省消防条例"
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01684ffde99f0c12",
+   "title": "吉林省档案条例"
+  },
+  {
+   "bbbs": "ff8081818a1cb709018a2bf66de55470",
+   "title": "吉林市人民代表大会专门委员会工作条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282964006c3b",
+   "title": "吉林省保健用品管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d5191c141c",
+   "title": "珲春边境经济合作区管理条例"
+  },
+  {
+   "bbbs": "ff8081818a1cb546018a2beed91d3e8e",
+   "title": "吉林省人民代表大会议事规则"
+  },
+  {
+   "bbbs": "ff808181907350630190c8d42d364483",
+   "title": "吉林省人民代表大会常务委员会关于促进东北三省一区旅游业协同发展的决定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d4a35813ab",
+   "title": "吉林省公民旁听省人大常委会会议办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "吉林省人民代表大会常务委员会关于修改《吉林省档案条例》等部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

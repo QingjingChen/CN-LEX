@@ -1,0 +1,133 @@
+{
+ "bbbs": "ff808081736ba74201741072d78a5d73",
+ "ossFile": {
+  "ossWordPath": "prod/20200722/727fd48aa4104e15ab7b8c2dcf9db07f.doc",
+  "ossWordOfdPath": "prod/20200722/727fd48aa4104e15ab7b8c2dcf9db07f.ofd",
+  "ossWordOfdSize": 160550,
+  "ossPdfPath": "prod/20200722/9d420d0c5a9b4f69969549300318a478.pdf",
+  "ossPdfOfdPath": "prod/20200722/9d420d0c5a9b4f69969549300318a478.ofd",
+  "ossPdfOfdSize": 723735
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba74201741072d78a5d73",
+   "title": "青海省实施《中华人民共和国城乡规划法》办法",
+   "gbrq": "2020-07-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167cea5bc133a8e",
+   "title": "青海省实施《中华人民共和国城乡规划法》办法",
+   "gbrq": "2011-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d38320d0a43d0",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d3832266e3f4d",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d38328f5c43e7",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d3832868043e4",
+   "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d38327cd43f5d",
+   "title": "青海省人大法制委员会关于对《〈青海省预算管理条例〉等五十四部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d38322dea43d8",
+   "title": "青海省人大财政经济委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中财经方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d3832363f43d9",
+   "title": "青海省人大环境资源保护委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中环境资源保护方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d383240a93f52",
+   "title": "青海省人大监察和司法委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中监察和司法方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d383248f64c3b",
+   "title": "青海省人大教科文卫委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中教科文卫方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d38325f644c3e",
+   "title": "青海省人大民族侨务外事委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中民族侨务外事方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d38326ae43f5a",
+   "title": "青海省人大农牧委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中农牧方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d383273704c40",
+   "title": "青海省人大社会建设委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中社会委职责方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-07-22",
+ "sxrq": "2020-07-22",
+ "title": "青海省实施《中华人民共和国城乡规划法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

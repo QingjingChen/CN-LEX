@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d0c98f0018d16bbc9f23169",
+ "ossFile": {
+  "ossWordPath": "prod/20231228/b23a641121dc4383b01777b004ae0c3a.docx",
+  "ossWordOfdPath": "prod/20231228/b23a641121dc4383b01777b004ae0c3a.ofd",
+  "ossWordOfdSize": 167131,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "de0a876c572b41e5915af243809304f9",
+   "title": "新乡市人民代表大会常务委员会关于修改《新乡市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06f504be655a0",
+   "title": "新乡市卫河保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c98f0018d16bbc9f23169",
+   "title": "新乡市卫河保护条例",
+   "gbrq": "2023-12-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d313b41c55969",
+   "title": "新乡市第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d313af4147d2a",
+   "title": "河南省人民代表大会常务委员会关于批准《新乡市卫河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d313b1b5b5968",
+   "title": "关于《新乡市卫河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d313b08317d2b",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d313b55d77d34",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新乡市人民代表大会常务委员会",
+ "gbrq": "2023-12-28",
+ "sxrq": "2024-05-01",
+ "title": "新乡市卫河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

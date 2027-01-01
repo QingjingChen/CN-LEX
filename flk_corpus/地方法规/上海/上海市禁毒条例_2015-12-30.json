@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127febcd53fef",
+ "ossFile": {
+  "ossWordPath": "prod/20151230/87a6bfc39b8a40b58f485c11d904370b.docx",
+  "ossWordOfdPath": "prod/20151230/87a6bfc39b8a40b58f485c11d904370b.ofd",
+  "ossWordOfdSize": 175689,
+  "ossPdfPath": "prod/20151230/8533a3d5c97144b09619b865b88ad29d.pdf",
+  "ossPdfOfdPath": "prod/20151230/8533a3d5c97144b09619b865b88ad29d.ofd",
+  "ossPdfOfdSize": 254521
+ },
+ "xgwj": [
+  {
+   "bbbs": "0091d79459a44d4f9f6661f0cd2adf71",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市禁毒条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9030183ea86403c2e00",
+   "title": "上海市禁毒条例",
+   "gbrq": "2022-02-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127febcd53fef",
+   "title": "上海市禁毒条例",
+   "gbrq": "2015-12-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2015-12-30",
+ "sxrq": "2016-04-01",
+ "title": "上海市禁毒条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

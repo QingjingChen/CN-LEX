@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181971b86bf01977da8bea65670",
+ "ossFile": {
+  "ossWordPath": "prod/20250528/96aded35eac4452390d7f66acbd4b2ec.docx",
+  "ossWordOfdPath": "prod/20250528/96aded35eac4452390d7f66acbd4b2ec.ofd",
+  "ossWordOfdSize": 160323,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401978707313e3391",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197870707413a53",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019787075b253398",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001978706f0e83a50",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197870747363a5c",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2025-05-28",
+ "sxrq": "2025-07-01",
+ "title": "海南省反间谍工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

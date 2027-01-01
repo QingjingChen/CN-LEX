@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd759019b35685d6130af",
+ "ossFile": {
+  "ossWordPath": "prod/20251124/8894cc76d6c74fbfa66510500561fbf6.docx",
+  "ossWordOfdPath": "prod/20251124/8894cc76d6c74fbfa66510500561fbf6.ofd",
+  "ossWordOfdSize": 166994,
+  "ossPdfPath": "prod/20251124/d650b87c22d446e4b3a32ae2f91ebe7e.pdf",
+  "ossPdfOfdPath": "prod/20251124/d650b87c22d446e4b3a32ae2f91ebe7e.ofd",
+  "ossPdfOfdSize": 3193489
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "11e069c9e30b43d8a4fab9495651456f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c12405c7ba5a4d86b188033be58226ba",
+   "title": "山东省人民代表大会常务委员会关于批准《枣庄市中小学校幼儿园周边环境管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2c9f9a99240b41289774410682667830",
+   "title": "关于《枣庄市中小学校幼儿园周边环境管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba4352d8e1514cdeab73d876db5944e9",
+   "title": "关于《枣庄市中小学校幼儿园周边环境管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "枣庄市人民代表大会常务委员会",
+ "gbrq": "2025-11-24",
+ "sxrq": "2026-01-01",
+ "title": "枣庄市中小学校幼儿园周边环境管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

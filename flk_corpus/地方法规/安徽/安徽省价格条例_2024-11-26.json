@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f127601941afdb9f67646",
+ "ossFile": {
+  "ossWordPath": "prod/20241126/f4c2b3d946dc469b985059d68f76a8bf.docx",
+  "ossWordOfdPath": "prod/20241126/f4c2b3d946dc469b985059d68f76a8bf.ofd",
+  "ossWordOfdSize": 145662,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601941afdb9f67646",
+   "title": "安徽省价格条例",
+   "gbrq": "2024-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cd01fe0d42",
+   "title": "安徽省价格条例",
+   "gbrq": "2011-02-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194d8e046b45585",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194d8dfc191553a",
+   "title": "安徽省人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194d8dfc1905539",
+   "title": "安徽省人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e03bdc268f",
+   "title": "关于修改部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e036c3268b",
+   "title": "关于省人民政府《关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e04c0b2698",
+   "title": "关于省人民政府《关于修改部分地方性法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2024-11-26",
+ "sxrq": "2024-11-26",
+ "title": "安徽省价格条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

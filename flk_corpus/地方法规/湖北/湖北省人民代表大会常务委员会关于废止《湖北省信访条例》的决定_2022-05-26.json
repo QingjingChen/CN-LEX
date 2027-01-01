@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818119c86b0181668c2eea1245",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/c6a97268b8664e33b2a2e960ed5c2c06.docx",
+  "ossWordOfdPath": "prod/20220526/c6a97268b8664e33b2a2e960ed5c2c06.ofd",
+  "ossWordOfdSize": 18259,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c5130181668eb19b1232",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c5130181668e7ce8122d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c5130181668edb4b1234",
+   "title": "审议情况说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181668ec669124e",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128053c3b46dd",
+   "title": "湖北省信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-05-26",
+ "title": "湖北省人民代表大会常务委员会关于废止《湖北省信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

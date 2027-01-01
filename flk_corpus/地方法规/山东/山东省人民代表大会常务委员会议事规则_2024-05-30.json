@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181907351a50190c3b781933bee",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/d7763f5d75ac40ae8e8f3462955b47a5.docx",
+  "ossWordOfdPath": "prod/20240530/d7763f5d75ac40ae8e8f3462955b47a5.ofd",
+  "ossWordOfdSize": 129401,
+  "ossPdfPath": "prod/20240530/a6f1bd9b570e4ff391a99a36b03e2c6a.pdf",
+  "ossPdfOfdPath": "prod/20240530/a6f1bd9b570e4ff391a99a36b03e2c6a.ofd",
+  "ossPdfOfdSize": 3695029
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907351a50190c3b781933bee",
+   "title": "山东省人民代表大会常务委员会议事规则",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa82060165363ddd6801d3",
+   "title": "山东省人民代表大会常务委员会议事规则",
+   "gbrq": "2018-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612846e0e205fc",
+   "title": "山东省人民代表大会常务委员会议事规则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f2238a0ad848425192282da0fa97c06b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cf1cc7abe674aadb8bd299675be1047",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会议事规则》《山东省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61588ec9b41e4d5e8911c414fe6b93c9",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会议事规则》《山东省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d53a567b35f246569668cdea7890c4f8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f1de41a64c1d4b548c2c210ac5c59862",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

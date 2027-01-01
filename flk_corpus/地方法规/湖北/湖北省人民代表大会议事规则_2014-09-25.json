@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285b032b1a5f",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/3b5f5e256620440888ee1b775c71ddcb.docx",
+  "ossWordOfdPath": "prod/20140925/3b5f5e256620440888ee1b775c71ddcb.ofd",
+  "ossWordOfdSize": 132381,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017ee79236fc1ce3",
+   "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会议事规则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e581772017e66cbf0376660",
+   "title": "湖北省人民代表大会议事规则",
+   "gbrq": "2021-12-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b032b1a5f",
+   "title": "湖北省人民代表大会议事规则",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会",
+ "gbrq": "2014-09-25",
+ "sxrq": "2014-09-25",
+ "title": "湖北省人民代表大会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

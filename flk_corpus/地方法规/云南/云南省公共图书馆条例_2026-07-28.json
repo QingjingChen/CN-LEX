@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819fad3f6e019fb5e57cb32bcf",
+ "ossFile": {
+  "ossWordPath": "prod/20260728/6a0a7bffa3244e35bc141382e0445810.docx",
+  "ossWordOfdPath": "prod/20260728/6a0a7bffa3244e35bc141382e0445810.ofd",
+  "ossWordOfdSize": 152638,
+  "ossPdfPath": "prod/20260728/1d1aa393c80444c1ac117c96945d2253.pdf",
+  "ossPdfOfdPath": "prod/20260728/1d1aa393c80444c1ac117c96945d2253.ofd",
+  "ossPdfOfdSize": 318185
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "010381ce8acf4a1c95db9ee5aaed76d4",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0f03e2e02df4156ac911eba1018a530",
+   "title": "关于《云南省公共图书馆条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e50be3c961cb4e86b13c795a667ab2a6",
+   "title": "云南省人民代表大会法制委员会关于《云南省公共图书馆条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9e787268aeb54f68ab85d59b55df507f",
+   "title": "云南省人民代表大会教育科学文化卫生委员会关于《云南省公共图书馆条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-07-28",
+ "sxrq": "2026-09-01",
+ "title": "云南省公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

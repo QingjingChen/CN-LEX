@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817e008c43017e0a546a72250f",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/5a52b7c3f7bf49b3a8d4e60ce56bc87d.docx",
+  "ossWordOfdPath": "prod/20211203/5a52b7c3f7bf49b3a8d4e60ce56bc87d.ofd",
+  "ossWordOfdSize": 153289,
+  "ossPdfPath": "prod/20211203/78f4ddcc134a43bbad3cbd1aa262f52a.pdf",
+  "ossPdfOfdPath": "prod/20211203/78f4ddcc134a43bbad3cbd1aa262f52a.ofd",
+  "ossPdfOfdSize": 2978608
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e2eddd64941c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2edde37f42dc",
+   "title": "关于《山东省南四湖生态保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2edde9de42df",
+   "title": "关于《山东省南四湖生态保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-01-01",
+ "title": "山东省南四湖保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

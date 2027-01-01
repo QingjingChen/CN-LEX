@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697249019b73205ba878ce",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/db49c4de3bfd4d3093c2cc2a5c7bb848.docx",
+  "ossWordOfdPath": "prod/20251208/db49c4de3bfd4d3093c2cc2a5c7bb848.ofd",
+  "ossWordOfdSize": 124445,
+  "ossPdfPath": "prod/20251208/49ec6ae8e4724a98946bca795c43aa5e.PDF",
+  "ossPdfOfdPath": "prod/20251208/49ec6ae8e4724a98946bca795c43aa5e.ofd",
+  "ossPdfOfdSize": 4071934
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b73205ba878ce",
+   "title": "徐州市建筑装饰装修条例",
+   "gbrq": "2025-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c44877052c",
+   "title": "徐州市建筑装饰装修条例",
+   "gbrq": "2011-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2e45565b634e4ef78304a15ace656e27",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a9c4f02bdf04d8c9b06d4741fedb504",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "251f80b64aa64db8b850100d4a956a00",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60dfc3681bea412a831d92a825d2eb56",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31e6519a19524c92b1043566cd855e17",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2025-12-08",
+ "title": "徐州市建筑装饰装修条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

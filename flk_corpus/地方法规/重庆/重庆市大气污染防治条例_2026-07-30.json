@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54ab801a05aba6caa4d0a",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/2ff9a744e4f64bb78de59de90b65d8a8.docx",
+  "ossWordOfdPath": "prod/20260730/2ff9a744e4f64bb78de59de90b65d8a8.ofd",
+  "ossWordOfdSize": 238224,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05aba6caa4d0a",
+   "title": "重庆市大气污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818179faa812017a1790db4f127f",
+   "title": "重庆市大气污染防治条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb0559d67454",
+   "title": "重庆市大气污染防治条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b021c6df6",
+   "title": "重庆市大气污染防治条例",
+   "gbrq": "2017-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "cdbdf2b7860348dca22743bfc8980071",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d7b123ab5024b7db9c6ef6ebd284778",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d4ca0963c30941f1bbd2fda19b6f2b9a",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f5afe32af8a408ea230c246b9cb9f5c",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

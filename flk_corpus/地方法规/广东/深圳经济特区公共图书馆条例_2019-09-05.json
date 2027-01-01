@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf0451303aeb",
+ "ossFile": {
+  "ossWordPath": "prod/20190905/59266393bec64d1e9a2a7dcf4872fa21.docx",
+  "ossWordOfdPath": "prod/20190905/59266393bec64d1e9a2a7dcf4872fa21.ofd",
+  "ossWordOfdSize": 130877,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d01963dd2c68e228c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01963dd244b0227e",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301963dd28b422162",
+   "title": "关于提请审议《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301963dd2b2c62169",
+   "title": "关于《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-09-05",
+ "sxrq": "2019-09-05",
+ "title": "深圳经济特区公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

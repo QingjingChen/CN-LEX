@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181989c88400198a1c934db3275",
+ "ossFile": {
+  "ossWordPath": "prod/20250724/ac3848b21fd44a0bb3e678abc86f7085.docx",
+  "ossWordOfdPath": "prod/20250724/ac3848b21fd44a0bb3e678abc86f7085.ofd",
+  "ossWordOfdSize": 186407,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c88400198a1c934db3275",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2025-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182d3c73b0182d7e5e2060a28",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2022-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ef743e2f45",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2015-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198ac637efb07a2",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第六十四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198ac62f7170792",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公路条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198ac6354970776",
+   "title": "关于《〈内蒙古自治区公路条例〉等4件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198ac633f87079a",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区公路条例〉等4件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2025-07-24",
+ "sxrq": "2025-09-15",
+ "title": "内蒙古自治区高速公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

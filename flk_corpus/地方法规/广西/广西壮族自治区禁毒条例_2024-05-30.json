@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819014efb4019023dfb7804030",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/c1ac04c2da274906bbe01e68c1b4da7b.docx",
+  "ossWordOfdPath": "prod/20240530/c1ac04c2da274906bbe01e68c1b4da7b.ofd",
+  "ossWordOfdSize": 208520,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb4019023dfb7804030",
+   "title": "广西壮族自治区禁毒条例",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127da1c891902",
+   "title": "广西壮族自治区禁毒条例",
+   "gbrq": "2014-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b01912fd279044c9d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901912fd23cc74b0d",
+   "title": "政府说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01930979150767f9",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001912fd228ec53f2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901912fd28d904b18",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-08-01",
+ "title": "广西壮族自治区禁毒条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

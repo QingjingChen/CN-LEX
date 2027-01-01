@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817b5e8945017b60efb74000c3",
+ "ossFile": {
+  "ossWordPath": "prod/20210723/54d274c592cc4eafa0bdbaa1ef4dbdac.docx",
+  "ossWordOfdPath": "prod/20210723/54d274c592cc4eafa0bdbaa1ef4dbdac.ofd",
+  "ossWordOfdSize": 138344,
+  "ossPdfPath": "prod/20210723/9d60dfca6e8144819f903065f52fd44f.pdf",
+  "ossPdfOfdPath": "prod/20210723/9d60dfca6e8144819f903065f52fd44f.ofd",
+  "ossPdfOfdSize": 219047
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b5e8945017b60efb74000c3",
+   "title": "安徽省特种行业治安管理条例",
+   "gbrq": "2021-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0d3c67d12db",
+   "title": "安徽省特种行业治安管理条例",
+   "gbrq": "2017-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d3182b1254",
+   "title": "安徽省特种行业治安管理条例",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bffb5409c74b2",
+   "title": "公告50",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e888fe85c3131",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省特种行业治安管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffb560dc7436",
+   "title": "关于《关于修改〈安徽省特种行业治安管理条例〉的决定》（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffb5833c74b8",
+   "title": "关于修改《安徽省特种行业治安管理条例》的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffb5a80c743b",
+   "title": "关于《关于修改〈安徽省特种行业治安管理条例〉的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2021-07-23",
+ "sxrq": "2021-09-01",
+ "title": "安徽省特种行业治安管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

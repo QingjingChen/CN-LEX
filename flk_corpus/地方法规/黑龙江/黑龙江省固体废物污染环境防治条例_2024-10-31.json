@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f127601936667b5d41015",
+ "ossFile": {
+  "ossWordPath": "prod/20241031/66fd3a3c1ab241a4a3820da78888fa63.docx",
+  "ossWordOfdPath": "prod/20241031/66fd3a3c1ab241a4a3820da78888fa63.ofd",
+  "ossWordOfdSize": 153168,
+  "ossPdfPath": "prod/20241031/3f3dc67d587f4e5da4cc8d4175090544.pdf",
+  "ossPdfOfdPath": "prod/20241031/3f3dc67d587f4e5da4cc8d4175090544.ofd",
+  "ossPdfOfdSize": 324453
+ },
+ "xgwj": [
+  {
+   "bbbs": "e3ac666f1e0847c488644e3ee1cdb558",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止《黑龙江省大气污染防治条例》等二十一部地方性法规和法规性质决定的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03cac11ed3fc7",
+   "title": "黑龙江省固体废物污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601936667b5d41015",
+   "title": "黑龙江省固体废物污染环境防治条例",
+   "gbrq": "2024-10-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019371918fc737b7",
+   "title": "《黑龙江省固体废物污染环境防治条例》公告35号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01937191841f37b2",
+   "title": "《黑龙江省固体废物污染环境防治条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019371917f0c373b",
+   "title": "《黑龙江省固体废物污染环境防治条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193719179c037ae",
+   "title": "《黑龙江省固体废物污染环境防治条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2024-10-31",
+ "sxrq": "2025-01-01",
+ "title": "黑龙江省固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818179f5d2480179f9f347f902e2",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/af12788dbf414210948daa494ffcea72.docx",
+  "ossWordOfdPath": "prod/20210527/af12788dbf414210948daa494ffcea72.ofd",
+  "ossWordOfdSize": 147471,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a1eabec017a2da3be03057d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1eabec017a2da3bb570575",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1ead3b017a2da3b9a40588",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1ead3b017a2da3bf210593",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "北京市反食品浪费规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

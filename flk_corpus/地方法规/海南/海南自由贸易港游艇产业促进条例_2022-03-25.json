@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817fd9862501801cee7cd05c04",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/ceec51af561e456ca1213df7593f3b60.doc",
+  "ossWordOfdPath": "prod/20220325/ceec51af561e456ca1213df7593f3b60.ofd",
+  "ossWordOfdSize": 158309,
+  "ossPdfPath": "prod/20220325/ae90f3ebfcd9445c88c5355fc46578ef.pdf",
+  "ossPdfOfdPath": "prod/20220325/ae90f3ebfcd9445c88c5355fc46578ef.ofd",
+  "ossPdfOfdSize": 693399
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1c5001804f55cef10256",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01804f55c69c0241",
+   "title": "法规草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01804f55bd3e023d",
+   "title": "修改意见报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804f55b42f0253",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-07-01",
+ "title": "海南自由贸易港游艇产业促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

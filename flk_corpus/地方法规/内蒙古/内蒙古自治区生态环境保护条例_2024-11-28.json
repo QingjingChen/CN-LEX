@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f0e7b0193fd58f0077b73",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/56e973b74e8e4a85aa13255a02cdf03c.docx",
+  "ossWordOfdPath": "prod/20241128/56e973b74e8e4a85aa13255a02cdf03c.ofd",
+  "ossWordOfdSize": 186777,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "484f920856e247e0ae6aacb5d99dd561",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区大气污染防治条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056b0c83631f8",
+   "title": "内蒙古自治区生态环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193fd58f0077b73",
+   "title": "内蒙古自治区生态环境保护条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019416742e4e1a00",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第四十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194167441f01a03",
+   "title": "关于《内蒙古自治区生态环境保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194167469a21a09",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区生态环境保护条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194167454c61ad3",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-03-01",
+ "title": "内蒙古自治区生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

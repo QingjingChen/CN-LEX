@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f34bfd333e",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/79a7cc5d9b2244e6a331c71a3a04dc4d.docx",
+  "ossWordOfdPath": "prod/19700101/79a7cc5d9b2244e6a331c71a3a04dc4d.ofd",
+  "ossWordOfdSize": 166146,
+  "ossPdfPath": "prod/19700101/246e1e96a15c4279aae722c24c7aa5ed.pdf",
+  "ossPdfOfdPath": "prod/19700101/246e1e96a15c4279aae722c24c7aa5ed.ofd",
+  "ossPdfOfdSize": 5676977
+ },
+ "xgwj": [
+  {
+   "bbbs": "49963c95df004921b243ee430834ec2c",
+   "title": "榆林市人民代表大会常务委员会关于修改《榆林市地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907351a501914eebb1892743",
+   "title": "榆林市地方立法条例",
+   "gbrq": "2024-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f34bfd333e",
+   "title": "榆林市地方立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "榆林市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "榆林市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

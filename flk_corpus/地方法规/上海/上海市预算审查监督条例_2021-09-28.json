@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e29bcda96638b",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/716c7e5ceec9486ca3ac03cb28bbb7eb.docx",
+  "ossWordOfdPath": "prod/20210928/716c7e5ceec9486ca3ac03cb28bbb7eb.ofd",
+  "ossWordOfdSize": 167540,
+  "ossPdfPath": "prod/20210928/ebed9adbf30240679acf550bdc815fda.pdf",
+  "ossPdfOfdPath": "prod/20210928/ebed9adbf30240679acf550bdc815fda.ofd",
+  "ossPdfOfdSize": 768474
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e4d7b80004fd4",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第八十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e4d7b88051d66",
+   "title": "关于《上海市预算审查监督条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e4d7b91e24e53",
+   "title": "上海市人民代表大会法制委员会关于《上海市预算审查监督条例（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e4d7b99a71d6a",
+   "title": "上海市人民代表大会法制委员会关于《上海市预算审查监督条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "上海市预算审查监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

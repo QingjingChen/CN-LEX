@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364da140183ea635f0432af",
+ "ossFile": {
+  "ossWordPath": "prod/20221009/3ce8f74dbe7f4c4a8d0e6908b8174514.doc",
+  "ossWordOfdPath": "prod/20221009/3ce8f74dbe7f4c4a8d0e6908b8174514.ofd",
+  "ossWordOfdSize": 149600,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101844f9ce7a31e32",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f9cf63e1e34",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101844f9d04091e98",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f9d121d1e39",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101844f9d217b1e9f",
+   "title": "法规草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f9d2ed51e3f",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f9d3d031e43",
+   "title": "初步审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2022-10-09",
+ "sxrq": "2023-01-01",
+ "title": "珠海经济特区市场主体登记管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818196d39acc0196e6a0426e47c8",
+ "ossFile": {
+  "ossWordPath": "prod/20250418/2a984655d7ec4fabb25c73e074a5b809.docx",
+  "ossWordOfdPath": "prod/20250418/2a984655d7ec4fabb25c73e074a5b809.ofd",
+  "ossWordOfdSize": 177289,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "386082770a2f4a01a8e00e7e89be3826",
+   "title": "焦作市人民代表大会常务委员会关于修改《焦作市大气污染防治条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06f31ab9d54d7",
+   "title": "焦作市北山生态环境保护条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818196d39acc0196e6a0426e47c8",
+   "title": "焦作市北山生态环境保护条例",
+   "gbrq": "2025-04-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb690500d6016913f328621002",
+   "title": "焦作市北山生态环境保护条例",
+   "gbrq": "2019-01-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e4ea4023f0",
+   "title": "焦作市北山生态环境保护条例",
+   "gbrq": "2016-12-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196f5af800c6cdd",
+   "title": "焦作市第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f5af5d9f6bc4",
+   "title": "焦作市人民代表大会常务委员会关于修改《焦作市北山生态环境保护条例》、《焦作市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196f5af69db6cce",
+   "title": "河南省人民代表大会常务委员会关于批准《焦作市人民代表大会常务委员会关于修改〈焦作市北山生态环境保护条例〉、〈焦作市地方立法条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f5af74b16bcd",
+   "title": "关于《焦作市人民代表大会常务委员会关于修改〈焦作市北山生态环境保护条例〉、〈焦作市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f5af6faf6bca",
+   "title": "关于郑州、安阳、焦作、濮阳、漯河、商丘六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f5af85136bd5",
+   "title": "关于郑州、安阳、焦作、濮阳、漯河、商丘六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "焦作市人民代表大会常务委员会",
+ "gbrq": "2025-04-18",
+ "sxrq": "2025-04-18",
+ "title": "焦作市北山生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808177e757ac0177fb1935dc117e",
+ "ossFile": {
+  "ossWordPath": "prod/20201201/5c8f8e837f654f0dadaf7e32bcb53b40.docx",
+  "ossWordOfdPath": "prod/20201201/5c8f8e837f654f0dadaf7e32bcb53b40.ofd",
+  "ossWordOfdSize": 133534,
+  "ossPdfPath": "prod/20201201/c4db9702f6c24b5b8abebe4c81fd1236.pdf",
+  "ossPdfOfdPath": "prod/20201201/c4db9702f6c24b5b8abebe4c81fd1236.ofd",
+  "ossPdfOfdSize": 297789
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8d36bdb11874f119dca270b8ec08d4b",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城市绿化条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a56baafcb2cfc",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01852d65a98e30ae",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2022-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fb1935dc117e",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2020-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287847ab3615",
+   "title": "太原市城市供水管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2020-12-01",
+ "sxrq": "2020-12-01",
+ "title": "太原市城市供水管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

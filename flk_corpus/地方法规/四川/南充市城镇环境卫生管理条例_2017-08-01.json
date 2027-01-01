@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161282cbc816fe4",
+ "ossFile": {
+  "ossWordPath": "prod/20170801/1648ecda1a824c09a7ce3968bcea8af3.docx",
+  "ossWordOfdPath": "prod/20170801/1648ecda1a824c09a7ce3968bcea8af3.ofd",
+  "ossWordOfdSize": 158364,
+  "ossPdfPath": "prod/20170801/fff806e9d8934faf91ec42dea01f1df2.pdf",
+  "ossPdfOfdPath": "prod/20170801/fff806e9d8934faf91ec42dea01f1df2.ofd",
+  "ossPdfOfdSize": 2826854
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017beccbb9b9037b",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0473a7d3e7d2b",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191def7eaec1d47",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2024-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd661017a759b6d470ae1",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2021-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282cbc816fe4",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2017-08-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2017-08-01",
+ "sxrq": "2017-12-01",
+ "title": "南充市城镇环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

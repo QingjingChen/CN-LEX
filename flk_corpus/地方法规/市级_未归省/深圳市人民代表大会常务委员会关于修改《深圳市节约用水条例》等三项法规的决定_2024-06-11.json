@@ -1,0 +1,77 @@
+{
+ "bbbs": "2c85ef9914fc40b6b34ecc3d31ba3834",
+ "ossFile": {
+  "ossWordPath": "prod/20240611/1552cf261648440689fdbc92007366e7.docx",
+  "ossWordOfdPath": "prod/20240611/1552cf261648440689fdbc92007366e7.ofd",
+  "ossWordOfdSize": 53279,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "78938351fd984306b9e0095c5cfa5249",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9caacf147bbd4f83bf9cd9fb78c415db",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e531a6ce34794d528fc3f3f4a9f1d320",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b046702fd1a84d7485a4989a2a6c789c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3e7fe48d90cc486fb3840267ae18d4f7",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736ba74201740ff1a2455796",
+   "title": "深圳市食用农产品安全条例"
+  },
+  {
+   "bbbs": "ff808081736bb19d01740aa2a4595211",
+   "title": "深圳市海上交通安全条例"
+  },
+  {
+   "bbbs": "ff8081817e8f99c0017e952bb6612f1c",
+   "title": "深圳市节约用水条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2024-06-11",
+ "sxrq": "2024-06-11",
+ "title": "深圳市人民代表大会常务委员会关于修改《深圳市节约用水条例》等三项法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

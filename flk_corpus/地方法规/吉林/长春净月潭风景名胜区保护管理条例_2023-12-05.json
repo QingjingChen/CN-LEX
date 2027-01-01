@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818c24da9e018c8a400ae96bd5",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/e3d9eb9d12da4750be270c214cb4fba3.docx",
+  "ossWordOfdPath": "prod/20231205/e3d9eb9d12da4750be270c214cb4fba3.ofd",
+  "ossWordOfdSize": 162856,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018c8a400ae96bd5",
+   "title": "长春净月潭风景名胜区保护管理条例",
+   "gbrq": "2023-12-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167ab6f7c7e208f",
+   "title": "长春净月潭风景名胜区保护管理条例",
+   "gbrq": "2018-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec7dae2c38",
+   "title": "长春净月潭风景名胜区保护管理条例",
+   "gbrq": "2015-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cd31357f31575",
+   "title": "公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cdf32c3e21af9",
+   "title": "长春市人民代表大会常务委员会关于修改《长春市电梯安全管理条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd3131d3f156d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd31344cd3891",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd31331ac388e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2023-12-05",
+ "title": "长春净月潭风景名胜区保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

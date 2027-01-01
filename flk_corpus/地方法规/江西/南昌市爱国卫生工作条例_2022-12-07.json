@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181857bca5e01857be5a6200102",
+ "ossFile": {
+  "ossWordPath": "prod/20221207/ee4c9432f9424d928941e3ae0902f019.docx",
+  "ossWordOfdPath": "prod/20221207/ee4c9432f9424d928941e3ae0902f019.ofd",
+  "ossWordOfdSize": 152486,
+  "ossPdfPath": "prod/20221207/4d1b0e3299904df6bb4714380f10d9aa.pdf",
+  "ossPdfOfdPath": "prod/20221207/4d1b0e3299904df6bb4714380f10d9aa.ofd",
+  "ossPdfOfdSize": 928474
+ },
+ "xgwj": [
+  {
+   "bbbs": "91c2bb1028894d8190441aad59384e05",
+   "title": "南昌市人民代表大会常务委员会关于修改《南昌市爱国卫生工作条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197c4c154991779",
+   "title": "南昌市爱国卫生工作条例",
+   "gbrq": "2025-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bca5e01857be5a6200102",
+   "title": "南昌市爱国卫生工作条例",
+   "gbrq": "2022-12-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185f69b35f34586",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f69ac96d4589",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f69b0d1a4591",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f69af8ef458f",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f69ae38b4578",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f69b4ab2458b",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f69b7457459b",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2022-12-07",
+ "sxrq": "2023-01-01",
+ "title": "南昌市爱国卫生工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

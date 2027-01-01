@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f0931019300cb68b26824",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/bb66b89ab9e347598f046e6f81450e16.docx",
+  "ossWordOfdPath": "prod/20200925/bb66b89ab9e347598f046e6f81450e16.ofd",
+  "ossWordOfdSize": 149808,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019ef2562a217390",
+   "title": "贵州省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2026-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0931019300cb68b26824",
+   "title": "贵州省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288a7c9c413b",
+   "title": "贵州省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2012-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193154d1b3d6fbd",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193154cbed66fb4",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193154d53956fc6",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193154d413b6fc2",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193154d2e956fc1",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省实施《中华人民共和国村民委员会组织法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

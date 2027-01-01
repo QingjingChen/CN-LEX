@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f3b9178017f404f37066644",
+ "ossFile": {
+  "ossWordPath": "prod/20210413/50cffccec1954e3eac0a0bd5de8d6bc9.docx",
+  "ossWordOfdPath": "prod/20210413/50cffccec1954e3eac0a0bd5de8d6bc9.ofd",
+  "ossWordOfdSize": 172621,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fb0dd5f62021e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb0dd7c0c25e0",
+   "title": "批准决定 ",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb0dd6d4111c7",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb0dd723d25dc",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb0dd771811cb",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "景德镇市人民代表大会常务委员会",
+ "gbrq": "2021-04-13",
+ "sxrq": "2021-05-01",
+ "title": "景德镇市城市地下管线管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

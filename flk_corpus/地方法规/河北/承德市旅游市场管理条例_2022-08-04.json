@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182fddda5018315f634933209",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/a0b48d89f88d491d8ebcc827eec142c7.doc",
+  "ossWordOfdPath": "prod/20220804/a0b48d89f88d491d8ebcc827eec142c7.ofd",
+  "ossWordOfdSize": 152103,
+  "ossPdfPath": "prod/20220804/b963eb7c9d4d497f93aeb97ef43c2916.pdf",
+  "ossPdfOfdPath": "prod/20220804/b963eb7c9d4d497f93aeb97ef43c2916.ofd",
+  "ossPdfOfdSize": 404112
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb114018368fad40c18ff",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018368fa91691988",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018368fab91d198b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018368faa5e31976",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-09-01",
+ "title": "承德市旅游市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

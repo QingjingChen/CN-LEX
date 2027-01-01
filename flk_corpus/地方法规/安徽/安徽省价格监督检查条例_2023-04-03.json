@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818187c29b140187efef432c0670",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/1a55c350dee94e20998ce9cd30db0acd.docx",
+  "ossWordOfdPath": "prod/20230403/1a55c350dee94e20998ce9cd30db0acd.ofd",
+  "ossWordOfdSize": 162092,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c29b140187efef432c0670",
+   "title": "安徽省价格监督检查条例",
+   "gbrq": "2023-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016cdad19c2a4e55",
+   "title": "安徽省价格监督检查条例",
+   "gbrq": "2019-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb2201889887711b3cc5",
+   "title": "公告1",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889886997b3ddd",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018898874b993dec",
+   "title": "关于修改《安徽省价格监督检查条例》《安徽省道路运输管理条例》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188988739b83d18",
+   "title": "关于修改《安徽省价格监督检查条例》《安徽省道路运输管理条例》的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188988784ab3df4",
+   "title": "关于省人民政府《关于修改〈安徽省价格监督检查条例〉〈安徽省道路运输管理条例〉的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-04-03",
+ "title": "安徽省价格监督检查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

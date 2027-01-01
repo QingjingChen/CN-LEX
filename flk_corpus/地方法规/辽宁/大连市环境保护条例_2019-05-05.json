@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736ba7420173f0ac72014014",
+ "ossFile": {
+  "ossWordPath": "prod/20190505/855378229d7041cb94e0bb018dfe4e13.doc",
+  "ossWordOfdPath": "prod/20190505/855378229d7041cb94e0bb018dfe4e13.ofd",
+  "ossWordOfdSize": 208811,
+  "ossPdfPath": "prod/20190505/0e5aca26d69b4ce69afc706a353cacca.pdf",
+  "ossPdfOfdPath": "prod/20190505/0e5aca26d69b4ce69afc706a353cacca.ofd",
+  "ossPdfOfdSize": 716824
+ },
+ "xgwj": [
+  {
+   "bbbs": "61303fc76e674076a01be48cd08d5ba5",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932acef5ad0be4",
+   "title": "大连市环境保护条例",
+   "gbrq": "2024-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420173f0ac72014014",
+   "title": "大连市环境保护条例",
+   "gbrq": "2019-05-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612868ae792755",
+   "title": "大连市环境保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2019-05-05",
+ "sxrq": "2019-06-01",
+ "title": "大连市环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

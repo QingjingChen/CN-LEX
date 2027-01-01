@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818198a7eafa019908385010263a",
+ "ossFile": {
+  "ossWordPath": "prod/20250822/157c7b1f087b49aa85b5b64fa480e1b5.docx",
+  "ossWordOfdPath": "prod/20250822/157c7b1f087b49aa85b5b64fa480e1b5.ofd",
+  "ossWordOfdSize": 190550,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019960da699d63bf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da4be56482",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da5ea4648c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da576b6488",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da51e46484",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da6efa6497",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2025-08-22",
+ "sxrq": "2025-10-01",
+ "title": "江门市居家社区养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

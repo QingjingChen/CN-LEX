@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8080816fbc57c10170f0b27dce526f",
+ "ossFile": {
+  "ossWordPath": "prod/20191210/8b0c8302329244c0a8be2d0fbb3966aa.docx",
+  "ossWordOfdPath": "prod/20191210/8b0c8302329244c0a8be2d0fbb3966aa.ofd",
+  "ossWordOfdSize": 194114,
+  "ossPdfPath": "prod/20191210/ebd39447733f4bb5864b920d3f7c1ee3.pdf",
+  "ossPdfOfdPath": "prod/20191210/ebd39447733f4bb5864b920d3f7c1ee3.ofd",
+  "ossPdfOfdSize": 354126
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181c3bceb461581",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c3bd0dfd15cb",
+   "title": "江西省人大常委会的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c3bd469b158c",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181c3bd311a0e45",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c3bcfc8f15c8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c3bd1f7d1589",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c3bd590015d3",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2019-12-10",
+ "sxrq": "2020-01-01",
+ "title": "南昌市居家养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

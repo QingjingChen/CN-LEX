@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff80818181951d9b0181a2f4b4e118ea",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/ddbcc8e4a8904ef4ab4d0f4e8cade51b.doc",
+  "ossWordOfdPath": "prod/20220531/ddbcc8e4a8904ef4ab4d0f4e8cade51b.ofd",
+  "ossWordOfdSize": 162305,
+  "ossPdfPath": "prod/20220531/83dd6f7c1bc048ca99313d4d9e88716a.pdf",
+  "ossPdfOfdPath": "prod/20220531/83dd6f7c1bc048ca99313d4d9e88716a.ofd",
+  "ossPdfOfdSize": 851754
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181951d9b0181a2f4b4e118ea",
+   "title": "海南省自然保护区条例",
+   "gbrq": "2022-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ef06468f4e00",
+   "title": "海南省自然保护区条例",
+   "gbrq": "2018-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fc736d3d70",
+   "title": "海南省自然保护区条例",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181a99055170198",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181a990731f0955",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f58edc4d0974",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181a9908f210956",
+   "title": "海南省司法厅关于《〈海南省自然保护区条例〉等八件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181a990a260095a",
+   "title": "海南省人大法制委员会关于《海南省自然保护区条例等八件法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181a990b5120959",
+   "title": "海南省人大常委会法制工作委员会关于《海南省自然保护区条例等八件法规修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "海南省自然保护区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818194a5cf290194ded504a6697f",
+ "ossFile": {
+  "ossWordPath": "prod/20250123/bcab7567c92441f6954c2e50a9b4abe5.docx",
+  "ossWordOfdPath": "prod/20250123/bcab7567c92441f6954c2e50a9b4abe5.ofd",
+  "ossWordOfdSize": 148268,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196808eec7a1ef6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196808e8a941f3a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196808ec6de1ef2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196808eb3291eef",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196808e9eea1eec",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196808f00541f50",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "梅州市人民代表大会常务委员会",
+ "gbrq": "2025-01-23",
+ "sxrq": "2025-03-01",
+ "title": "梅州市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb2f72e75bfe",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/8e92f8b9fc5c43a08aa0ff5f6cb54570.doc",
+  "ossWordOfdPath": "prod/20210929/8e92f8b9fc5c43a08aa0ff5f6cb54570.ofd",
+  "ossWordOfdSize": 172414,
+  "ossPdfPath": "prod/20210929/52f477fe6e9c47188b6c06cfe02d17f7.PDF",
+  "ossPdfOfdPath": "prod/20210929/52f477fe6e9c47188b6c06cfe02d17f7.ofd",
+  "ossPdfOfdSize": 5138848
+ },
+ "xgwj": [
+  {
+   "bbbs": "97b0c74ca74b4f6599b119acc4b6b153",
+   "title": "江苏省人民代表大会常务委员会关于废止《江苏省特种行业治安管理条例》等十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb2f72e75bfe",
+   "title": "江苏省特种行业治安管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb112b957739",
+   "title": "江苏省特种行业治安管理条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128925bbc48fa",
+   "title": "江苏省特种行业治安管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb896a0bd9",
+   "title": "江苏省特种行业治安管理条例",
+   "gbrq": "2009-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d1c93e63c19ac",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c93fc6b0c74",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c93ef070c6f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c93f5a70c72",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省特种行业治安管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

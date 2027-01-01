@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f0e7b0194064cadc9219c",
+ "ossFile": {
+  "ossWordPath": "prod/20241210/1105d1b3f62d4c428ecd652bf4ff5749.docx",
+  "ossWordOfdPath": "prod/20241210/1105d1b3f62d4c428ecd652bf4ff5749.ofd",
+  "ossWordOfdSize": 173211,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cbd70fde2617456abf4dc6e6702c9564",
+   "title": "眉山市人民代表大会常务委员会关于修改《眉山市集中式饮用水水源地保护条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a04787aa5506e1",
+   "title": "眉山市大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0194064cadc9219c",
+   "title": "眉山市大气污染防治条例",
+   "gbrq": "2024-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01940e1998ac1278",
+   "title": "《眉山市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01940e1948bb126a",
+   "title": "关于批准《眉山市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01940e1971a71271",
+   "title": "关于《眉山市大气污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01940e195d97126d",
+   "title": "关于《眉山市大气污染防治条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "眉山市人民代表大会常务委员会",
+ "gbrq": "2024-12-10",
+ "sxrq": "2025-03-01",
+ "title": "眉山市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

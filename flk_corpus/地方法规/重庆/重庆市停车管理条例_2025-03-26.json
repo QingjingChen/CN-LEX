@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f0e7b019647f8d0e71540",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/826faa1b58bd4d4a8068e250420b4b6a.docx",
+  "ossWordOfdPath": "prod/20250326/826faa1b58bd4d4a8068e250420b4b6a.ofd",
+  "ossWordOfdSize": 193861,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1101301965d3c45312de3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301965d3c39e62de0",
+   "title": "重庆市人民政府关于《重庆市停车管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301965d3c34882ddc",
+   "title": "重庆市人大法制委员会关于《重庆市停车管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01965d3c4a642ed2",
+   "title": "重庆市人大法制委员会关于《重庆市停车管理条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301965d3c2f722dd8",
+   "title": "重庆市人大法制委员会关于《重庆市停车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01965d3c4fd22ed6",
+   "title": "重庆市人大环境与资源保护委员会关于《重庆市停车管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-07-01",
+ "title": "重庆市停车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

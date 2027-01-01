@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181842c261c0185762b26441ac1",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/21dd3f4eb03d468cb80e21fa0780eaa3.docx",
+  "ossWordOfdPath": "prod/20221129/21dd3f4eb03d468cb80e21fa0780eaa3.ofd",
+  "ossWordOfdSize": 203891,
+  "ossPdfPath": "prod/20221129/69936da506e44eaaa23c9ce9be588fcb.pdf",
+  "ossPdfOfdPath": "prod/20221129/69936da506e44eaaa23c9ce9be588fcb.ofd",
+  "ossPdfOfdSize": 806440
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185b38581dd1c17",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3855bfe1c10",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b38547bd1c0d",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3852d381c0b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b38596e81ba8",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b385ab821c1b",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2023-01-01",
+ "title": "河北省退役军人保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

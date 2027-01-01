@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a0241bbf5d7f79",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/0b5f4b2d8b764895af72e34944b3ded5.docx",
+  "ossWordOfdPath": "prod/20260723/0b5f4b2d8b764895af72e34944b3ded5.ofd",
+  "ossWordOfdSize": 156066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0241bbf5d7f79",
+   "title": "临沂市大气污染防治条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b6c6d95f45cc",
+   "title": "临沂市大气污染防治条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c25d7b8d4c7c46339cae9280bcc8a3b6",
+   "title": "临沂市人民代表大会常务委员会公告第133号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2e1b3486defc4b4491ca1dbfea1b7167",
+   "title": "临沂市人民代表大会常务委员会关于修改《临沂市大气污染防治条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "67807b8a972c48a9baacbb7f32fd778d",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市人民代表大会常务委员会关于修改〈临沂市大气污染防治条例〉等五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "30c8cdb748aa4c88b56b6cd9a61d7848",
+   "title": "关于《〈临沂市大气污染防治条例〉等五件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "09173c5de8494214a6fd0eb50abb02d6",
+   "title": "关于《〈临沂市大气污染防治条例〉等五件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "临沂市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

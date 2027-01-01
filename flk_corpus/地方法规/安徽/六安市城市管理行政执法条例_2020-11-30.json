@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081752b7d430176cc507b69534b",
+ "ossFile": {
+  "ossWordPath": "prod/20201130/dd85e7efe6e344b1b7f82d819217af1a.docx",
+  "ossWordOfdPath": "prod/20201130/dd85e7efe6e344b1b7f82d819217af1a.ofd",
+  "ossWordOfdSize": 147721,
+  "ossPdfPath": "prod/20201130/567ba0e8cb584c509c153d4580c70d71.pdf",
+  "ossPdfOfdPath": "prod/20201130/567ba0e8cb584c509c153d4580c70d71.ofd",
+  "ossPdfOfdSize": 224944
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c38ad6c4a16c3",
+   "title": "六安市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c38ad379216c3",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c38adb07e16c8",
+   "title": "关于《六安市城市管理行政执法条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c38ad968416d2",
+   "title": "关于《六安市城市管理行政执法条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c38ad804f16cd",
+   "title": "关于《六安市城市管理行政执法条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2020-11-30",
+ "sxrq": "2021-01-01",
+ "title": "六安市城市管理行政执法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844230ec01856243182e7bae",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/df6e170d04fc4372b80c885652c33b31.docx",
+  "ossWordOfdPath": "prod/20221201/df6e170d04fc4372b80c885652c33b31.ofd",
+  "ossWordOfdSize": 105729,
+  "ossPdfPath": "prod/20221201/9419eb224f9143c899472caf216eedf1.pdf",
+  "ossPdfOfdPath": "prod/20221201/9419eb224f9143c899472caf216eedf1.ofd",
+  "ossPdfOfdSize": 649065
+ },
+ "xgwj": [
+  {
+   "bbbs": "c9b3b57d82384dbfaa0c35fffb518a1c",
+   "title": "曲靖市人民代表大会常务委员会关于修改《曲靖市建设工程施工现场管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29ca1ff05274b",
+   "title": "曲靖市乡村清洁条例",
+   "gbrq": "2026-12-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01856243182e7bae",
+   "title": "曲靖市乡村清洁条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185a9e58aa11586",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a9e547ee1542",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a9e562601510",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a9e59e0a1589",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "曲靖市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "曲靖市乡村清洁条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

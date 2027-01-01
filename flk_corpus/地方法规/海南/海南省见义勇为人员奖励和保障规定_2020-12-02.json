@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818181cdceb30181d686767431c9",
+ "ossFile": {
+  "ossWordPath": "prod/20201202/cdde09a6b52a432a958af58db6fcffb3.doc",
+  "ossWordOfdPath": "prod/20201202/cdde09a6b52a432a958af58db6fcffb3.ofd",
+  "ossWordOfdSize": 125496,
+  "ossPdfPath": "prod/20201202/40733d54bcd44f6180f3dec37ff84768.pdf",
+  "ossPdfOfdPath": "prod/20201202/40733d54bcd44f6180f3dec37ff84768.ofd",
+  "ossPdfOfdSize": 366817
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181cdceb30181d686767431c9",
+   "title": "海南省见义勇为人员奖励和保障规定",
+   "gbrq": "2020-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128073b474906",
+   "title": "海南省见义勇为人员奖励和保障规定",
+   "gbrq": "2012-07-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea0182153c90f70052",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be430182153cab2a0040",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省见义勇为人员奖励和保障规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c6690182153cee010045",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省见义勇为人员奖励和保障规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c6690182153cd7d40042",
+   "title": "关于《海南省见义勇为人员奖励和保障规定修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c6690182153cc239003e",
+   "title": "海南省人大法制委员会关于《海南省见义勇为人员奖励和保障规定修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-12-02",
+ "sxrq": "2021-01-01",
+ "title": "海南省见义勇为人员奖励和保障规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

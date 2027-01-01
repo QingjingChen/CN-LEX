@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817ca258e9017ca6fa12540ed1",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/aaca0e80ef414bb8bd9703036a286d6b.docx",
+  "ossWordOfdPath": "prod/20210929/aaca0e80ef414bb8bd9703036a286d6b.ofd",
+  "ossWordOfdSize": 149164,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca258e9017ca6fa12540ed1",
+   "title": "广东省海域使用管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ce10e80e14",
+   "title": "广东省海域使用管理条例",
+   "gbrq": "2007-01-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac3b2d017cbb2531ad149f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb2532fd147b",
+   "title": "决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb2534ef147f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb2536031482",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb2533f6147d",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "广东省海域使用管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

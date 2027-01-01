@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54ab801a05ad737734f79",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/a594ff2ce74e4839a771281ac7334b23.docx",
+  "ossWordOfdPath": "prod/20260729/a594ff2ce74e4839a771281ac7334b23.ofd",
+  "ossWordOfdSize": 130582,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ad737734f79",
+   "title": "贵州省森林林木林地流转条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d0c9751018d116cc29811ab",
+   "title": "贵州省森林林木林地流转条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c62fdb106448",
+   "title": "贵州省森林林木林地流转条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c2d916f41",
+   "title": "贵州省森林林木林地流转条例",
+   "gbrq": "2010-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c241a91471d246df9459e49beed65bce",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6b6c240e1f614516ac8c761067e2dea1",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "141e2598d8864761b1c382632d38b697",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "476d9f0d487d405eb71af4855c101324",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省森林林木林地流转条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181809e313801809e6724b700bd",
+ "ossFile": {
+  "ossWordPath": "prod/20220122/8a1ee64e3b8c4f4bb8d8f5ccf4a586de.doc",
+  "ossWordOfdPath": "prod/20220122/8a1ee64e3b8c4f4bb8d8f5ccf4a586de.ofd",
+  "ossWordOfdSize": 211913,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180b100f5f11687",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b100c383167e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b100de7d1684",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b100d372173a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b10100de173f",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2022-01-22",
+ "sxrq": "2022-06-05",
+ "title": "广州市生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f12760193f26410c94c7c",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/7ee810301a714646b423756304f5b533.docx",
+  "ossWordOfdPath": "prod/20241129/7ee810301a714646b423756304f5b533.ofd",
+  "ossWordOfdSize": 140595,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0477feb0b3711",
+   "title": "湖南省渔业条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193f26410c94c7c",
+   "title": "湖南省渔业条例",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612888b4063fc9",
+   "title": "湖南省渔业条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "eee0e7d2cee043eaa996ae948f62d0c9",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第40号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c6651612317d48128c34770561aacd26",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f3efdc2eccb4ca4bfebd1b7c37777a1",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad509c901265459291e4dd117f172fb9",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "da9f81eabb62457c9faba07ca6d8158d",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2024-11-29",
+ "title": "湖南省渔业条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54ab801a05ad4eae34f53",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/d5f864b2701941eb9a3b88d6bb42438a.docx",
+  "ossWordOfdPath": "prod/20260729/d5f864b2701941eb9a3b88d6bb42438a.ofd",
+  "ossWordOfdSize": 201576,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ad4eae34f53",
+   "title": "贵州省大气污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d0c93b6018d116b4fd91ca1",
+   "title": "贵州省大气污染防治条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb5ae4a30819",
+   "title": "贵州省大气污染防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281e359b5f82",
+   "title": "贵州省大气污染防治条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c021453cccbe4f1cad0b82fad3f52ceb",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3af7d867d37e4d8286bf4ddf1fc3c933",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fa69bbd5f01e4421a57cb4bae97672d1",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8b3627865424b5f9cc54bb3a0b8e9df",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

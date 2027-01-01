@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d283644017d2b57c461040b",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/3ac8917df8c14ae7808d71d8a9ca0a63.docx",
+  "ossWordOfdPath": "prod/20211020/3ac8917df8c14ae7808d71d8a9ca0a63.ofd",
+  "ossWordOfdSize": 97684,
+  "ossPdfPath": "prod/20211020/955a82cc307e4327ae72bd6889ea6285.pdf",
+  "ossPdfOfdPath": "prod/20211020/955a82cc307e4327ae72bd6889ea6285.ofd",
+  "ossPdfOfdSize": 168059
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d78b922dc11a4",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d78b8dedf0029",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d78b91156002f",
+   "title": "关于《宿州市非物质文化遗产保护规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d78b9026d11a3",
+   "title": "关于《宿州市非物质文化遗产保护规定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d78b931d21143",
+   "title": "关于《宿州市非物质文化遗产保护规定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2021-12-01",
+ "title": "宿州市非物质文化遗产保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

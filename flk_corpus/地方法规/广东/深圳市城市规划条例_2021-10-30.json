@@ -1,0 +1,107 @@
+{
+ "bbbs": "ff8081817d283474017d30eafd591681",
+ "ossFile": {
+  "ossWordPath": "prod/20211030/4a9cc9c2da864993bca213d8ea78471c.doc",
+  "ossWordOfdPath": "prod/20211030/4a9cc9c2da864993bca213d8ea78471c.ofd",
+  "ossWordOfdSize": 195225,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d30eafd591681",
+   "title": "深圳市城市规划条例",
+   "gbrq": "2021-10-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170a97cf4f84b08",
+   "title": "深圳市城市规划条例",
+   "gbrq": "2019-11-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287b35293786",
+   "title": "深圳市城市规划条例",
+   "gbrq": "2001-03-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d75a1e0017d7f02bff00586",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7f02caa01698",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7f02d1c3058d",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市城市规划条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7f02dc55171c",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市城市规划条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7f02ae7e1717",
+   "title": "深圳市人民政府关于提请审议《〈深圳经济特区道路交通安全管理条例〉等7项法规修正案（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7f02b9cd0583",
+   "title": "深圳市人民政府关于提请审议《〈深圳经济特区道路交通安全管理条例〉等7项法规修正案（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7f029e14168c",
+   "title": "关于《〈深圳经济特区道路交通安全管理条例〉等7项法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7f02a7a61714",
+   "title": "关于《〈深圳经济特区道路交通安全管理条例〉等7项法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2021-10-30",
+ "sxrq": "2021-10-30",
+ "title": "深圳市城市规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

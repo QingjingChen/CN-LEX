@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181806a84f101806fc9765744a6",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/5393635d49b24f10b43a106a9ff86549.doc",
+  "ossWordOfdPath": "prod/20220329/5393635d49b24f10b43a106a9ff86549.ofd",
+  "ossWordOfdSize": 168822,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818071f235018073765fcb00ac",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818071fafb018073766a3b00c2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc01807376815700c4",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc01807376753c00c2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-07-01",
+ "title": "内蒙古自治区燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

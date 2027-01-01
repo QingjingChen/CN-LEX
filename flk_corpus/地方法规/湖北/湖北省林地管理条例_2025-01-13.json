@@ -1,0 +1,103 @@
+{
+ "bbbs": "ff808181927f0e7b019487af93d85acd",
+ "ossFile": {
+  "ossWordPath": "prod/20250113/4c15dace567a4ad8bb9c75ca131640e4.docx",
+  "ossWordOfdPath": "prod/20250113/4c15dace567a4ad8bb9c75ca131640e4.ofd",
+  "ossWordOfdSize": 120589,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019487af93d85acd",
+   "title": "湖北省林地管理条例",
+   "gbrq": "2025-01-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd9834101806008371e4177",
+   "title": "湖北省林地管理条例",
+   "gbrq": "2022-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b826c87017b86e625fb0909",
+   "title": "湖北省林地管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb14ce97961c7",
+   "title": "湖北省林地管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286cd1da2b32",
+   "title": "湖北省林地管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201948bb2a3273db5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948bb21a423da1",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948bb27da60b07",
+   "title": "《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948bb2691e0b05",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948bb2b63b3dba",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948bb2c8dd0b13",
+   "title": "湖北省人民政府关于提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2025-01-13",
+ "sxrq": "2025-01-13",
+ "title": "湖北省林地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

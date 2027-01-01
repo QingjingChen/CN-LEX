@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a0853433a41389",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/eac1a05da4b54ec583951433db076121.docx",
+  "ossWordOfdPath": "prod/20260804/eac1a05da4b54ec583951433db076121.ofd",
+  "ossWordOfdSize": 161308,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0853433a41389",
+   "title": "宿州市农村垃圾治理条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c5154205e9",
+   "title": "宿州市农村垃圾治理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3f9b6a981bb94ec590b936a5a13186fa",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a825fbc5e0ee4f3dabd753164bff2fc3",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a12c3db4c3e4f9daeea906fd5e51ec0",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8190062c0094a42941d2e7c26f57411",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "da6e5ed69af24054a2dcc1ecc1fbb26d",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fd2d7c68c7a44bf4b69b1f69c454b252",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "宿州市农村垃圾治理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

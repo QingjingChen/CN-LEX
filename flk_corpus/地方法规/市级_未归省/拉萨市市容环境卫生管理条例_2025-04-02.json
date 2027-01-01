@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181927f0e7b019657bdba8a5808",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/fd03505d383241278c278e04497b8bae.docx",
+  "ossWordOfdPath": "prod/20250402/fd03505d383241278c278e04497b8bae.ofd",
+  "ossWordOfdSize": 198901,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "13901d9eacd64f7fba8e98269285f0f6",
+   "title": "拉萨市人民代表大会常务委员会关于修改《拉萨市市容环境卫生管理条例》等5件地方性法规和废止《拉萨市水资源条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019657bdba8a5808",
+   "title": "拉萨市市容环境卫生管理条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127feef064026",
+   "title": "拉萨市市容环境卫生管理条例",
+   "gbrq": "2011-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01966cb9444e0587",
+   "title": "拉萨市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966cb8d821053f",
+   "title": "拉萨市人民代表大会常务委员会关于修改《拉萨市水利工程管理条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966cb92db4057b",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966cb93abc0529",
+   "title": "关于《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966cb935b10525",
+   "title": "西藏自治区人民代表大会法制委员会关于《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1766ed6cac764f6face9cb8073d4220a",
+   "title": "拉萨市人民代表大会常务委员会关于报请批准《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "拉萨市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-04-02",
+ "title": "拉萨市市容环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

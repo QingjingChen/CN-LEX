@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818186024e960186160e172e60a8",
+ "ossFile": {
+  "ossWordPath": "prod/20230118/5c365de6e2c344f696560a849f9f875b.doc",
+  "ossWordOfdPath": "prod/20230118/5c365de6e2c344f696560a849f9f875b.ofd",
+  "ossWordOfdSize": 177199,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024e960186160e172e60a8",
+   "title": "西藏自治区人民代表大会常务委员会议事规则",
+   "gbrq": "2023-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eabd915641ebf",
+   "title": "西藏自治区人民代表大会常务委员会议事规则",
+   "gbrq": "2018-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285d57851c90",
+   "title": "西藏自治区人民代表大会常务委员会议事规则",
+   "gbrq": "2008-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01885177cf8824df",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201885177aa4823d4",
+   "title": "关于《西藏自治区人民代表大会常务委员会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188517798112413",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区人民代表大会常务委员会议事规则（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188517783972412",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区人民代表大会常务委员会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201885177e29723d9",
+   "title": "西藏自治区人民代表大会常务委员会主任会议关于提请审议《西藏自治区人民代表大会常务委员会议事规则（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2023-01-18",
+ "sxrq": "2023-03-01",
+ "title": "西藏自治区人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

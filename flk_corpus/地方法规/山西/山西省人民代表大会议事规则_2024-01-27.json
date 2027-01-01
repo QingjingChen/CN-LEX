@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8081818def527b018e2c7b60683e6b",
+ "ossFile": {
+  "ossWordPath": "prod/20240127/51fa68c193e54090ad14a750527d3643.docx",
+  "ossWordOfdPath": "prod/20240127/51fa68c193e54090ad14a750527d3643.ofd",
+  "ossWordOfdSize": 135955,
+  "ossPdfPath": "prod/20240127/68b5f6db1ce34739a779aca337c4cd73.pdf",
+  "ossPdfOfdPath": "prod/20240127/68b5f6db1ce34739a779aca337c4cd73.ofd",
+  "ossPdfOfdSize": 4695839
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def527b018e2c7b60683e6b",
+   "title": "山西省人民代表大会议事规则",
+   "gbrq": "2024-01-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa68b23b32",
+   "title": "山西省人民代表大会议事规则",
+   "gbrq": "2004-02-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f097b9ccf6a1d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f097bd80769a1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f097bb0ef698b",
+   "title": "关于《山西省人民代表大会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f097bb8066a27",
+   "title": "关于《山西省人民代表大会议事规则（修订草案）》的说明(2)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f097bbd756a2b",
+   "title": "关于《山西省人民代表大会议事规则（修订草案）》的说明 (2)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f097bc34b6a2d",
+   "title": "关于《山西省人民代表大会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f097ba47e6985",
+   "title": "山西省人大法制委员会关于《山西省人民代表大会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f097baab96a22",
+   "title": "山西省人大法制委员会关于《山西省人民代表大会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会",
+ "gbrq": "2024-01-27",
+ "sxrq": "2024-01-27",
+ "title": "山西省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

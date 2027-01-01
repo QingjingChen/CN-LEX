@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a22bc96801a29bc76f0b6b34",
+ "ossFile": {
+  "ossWordPath": "prod/20261126/b38e43ba35864fd2a8081eff91563f85.docx",
+  "ossWordOfdPath": "prod/20261126/b38e43ba35864fd2a8081eff91563f85.ofd",
+  "ossWordOfdSize": 175957,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "75876842229c4b4d9428e808a014d0c0",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6b1a0507d2c74d7786b93c89f84d2d10",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市节约用水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "370652c66636459dae9ac7605fad0ad1",
+   "title": "关于《青岛市节约用水条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f137ebdeb3e9438c976ebfb7450db658",
+   "title": "关于《青岛市节约用水条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "725555a8ad7d49e29359b26b36285ff6",
+   "title": "关于《青岛市节约用水条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-11-26",
+ "sxrq": "2027-01-01",
+ "title": "青岛市节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

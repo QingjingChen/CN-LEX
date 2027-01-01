@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817a9a330e017abc7590930dc1",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/fccfd7f7b19943a6b11c17e2f6693811.doc",
+  "ossWordOfdPath": "prod/20210527/fccfd7f7b19943a6b11c17e2f6693811.ofd",
+  "ossWordOfdSize": 199570,
+  "ossPdfPath": "prod/20210527/a5c9dfca070d4a36bd53646c173747e6.PDF",
+  "ossPdfOfdPath": "prod/20210527/a5c9dfca070d4a36bd53646c173747e6.ofd",
+  "ossPdfOfdSize": 7762585
+ },
+ "xgwj": [
+  {
+   "bbbs": "d0abf57db2224fe69a3ea26c16d909d1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967b7bd0fd185d",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a9a330e017abc7590930dc1",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281ead606009",
+   "title": "江苏省医疗纠纷预防与处理条例",
+   "gbrq": "2017-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ac25198017ac368c2321fa0",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省老年人权益保障条例》等九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac24bda017ac368c952211b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省老年人权益保障条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac24bda017ac368cccb211d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省老年人权益保障条例》等九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac24e08017ac368d11f2107",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省老年人权益保障条例》等九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "江苏省医疗纠纷预防与处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

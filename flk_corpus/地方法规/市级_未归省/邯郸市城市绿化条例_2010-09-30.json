@@ -1,0 +1,51 @@
+{
+ "bbbs": "4028abcc6127779301612869527e27f0",
+ "ossFile": {
+  "ossWordPath": "prod/20100930/7ae78cacf64b43b5b4cff1b22364de39.docx",
+  "ossWordOfdPath": "prod/20100930/7ae78cacf64b43b5b4cff1b22364de39.ofd",
+  "ossWordOfdSize": 144525,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc6127779301612869527e27f0",
+   "title": "邯郸市城市绿化条例",
+   "gbrq": "2010-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f497441112939",
+   "title": "邯郸市城市绿化条例",
+   "gbrq": "2006-04-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f49702fdc7892",
+   "title": "邯郸市城市绿化条例",
+   "gbrq": "2002-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "27dbbb9ee81840c5b4692747dc0c5b0f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2010-09-30",
+ "sxrq": "2010-09-30",
+ "title": "邯郸市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

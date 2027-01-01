@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80808174a08a160174bf3c5abf10d0",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/a443a0afb989442eb0ed7263383df7fb.doc",
+  "ossWordOfdPath": "prod/20200731/a443a0afb989442eb0ed7263383df7fb.ofd",
+  "ossWordOfdSize": 220036,
+  "ossPdfPath": "prod/20200731/17a685be55274e64915237ef8f957791.PDF",
+  "ossPdfOfdPath": "prod/20200731/17a685be55274e64915237ef8f957791.ofd",
+  "ossPdfOfdSize": 14483161
+ },
+ "xgwj": [
+  {
+   "bbbs": "e47a76ecd3f94d88ac0127958d8007e5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a520c49ed0d11",
+   "title": "江苏省消费者权益保护条例",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174a08a160174bf3c5abf10d0",
+   "title": "江苏省消费者权益保护条例",
+   "gbrq": "2020-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282bc8266ecf",
+   "title": "江苏省消费者权益保护条例",
+   "gbrq": "2017-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dc2f399b12134",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2f3a1b22050",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2f3bcba2051",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2f3ae162083",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-07-31",
+ "title": "江苏省消费者权益保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

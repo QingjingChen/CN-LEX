@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818345d25801835a0e4e2b3c80",
+ "ossFile": {
+  "ossWordPath": "prod/20220615/5f943006e63e4f25b46ff6b7bfb941a4.docx",
+  "ossWordOfdPath": "prod/20220615/5f943006e63e4f25b46ff6b7bfb941a4.ofd",
+  "ossWordOfdSize": 147373,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f018367c5a0e91928",
+   "title": "《绵阳市养犬管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018367c55e6118f0",
+   "title": "关于批准《绵阳市养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018367c58849186c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018367c5765618f2",
+   "title": "四川省人大法制委员会关于《绵阳市养犬管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绵阳市人民代表大会常务委员会",
+ "gbrq": "2022-06-15",
+ "sxrq": "2022-12-01",
+ "title": "绵阳市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

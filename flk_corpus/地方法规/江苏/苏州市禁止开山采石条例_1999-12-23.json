@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cf58630f3d",
+ "ossFile": {
+  "ossWordPath": "prod/19991223/2b04bee4683f4820be52097a18b15f8b.docx",
+  "ossWordOfdPath": "prod/19991223/2b04bee4683f4820be52097a18b15f8b.ofd",
+  "ossWordOfdSize": 73967,
+  "ossPdfPath": "prod/19991223/d71b3109237f43d28dc4a395569fbd2e.PDF",
+  "ossPdfOfdPath": "prod/19991223/d71b3109237f43d28dc4a395569fbd2e.ofd",
+  "ossPdfOfdSize": 1196729
+ },
+ "xgwj": [
+  {
+   "bbbs": "3561813176a148e4af9c2bc2d2710bd4",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c27da018435dd08fd1786",
+   "title": "苏州市禁止开山采石条例",
+   "gbrq": "2022-10-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cf58630f3d",
+   "title": "苏州市禁止开山采石条例",
+   "gbrq": "1999-12-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "1999-12-23",
+ "sxrq": "2000-02-01",
+ "title": "苏州市禁止开山采石条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

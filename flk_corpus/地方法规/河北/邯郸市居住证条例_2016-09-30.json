@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817d283644017d3212658d25e0",
+ "ossFile": {
+  "ossWordPath": "prod/20160930/47278e81295c4ab98c21cd3848c9e421.doc",
+  "ossWordOfdPath": "prod/20160930/47278e81295c4ab98c21cd3848c9e421.ofd",
+  "ossWordOfdSize": 147299,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce31f018cfcee7a1e4c13",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市绿化条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019d9081a9ed6948",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2026-04-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f499e8dd0009b",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283644017d3212658d25e0",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2016-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a5701809d0f5dff03f5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809d0f2c340350",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809d0f46c50354",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809d0f3be50352",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2016-09-30",
+ "sxrq": "2016-12-01",
+ "title": "邯郸市居住证条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

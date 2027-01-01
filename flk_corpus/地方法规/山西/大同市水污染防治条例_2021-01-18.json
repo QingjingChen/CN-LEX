@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808177e757ac01781a211586347b",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/4b92a22e92a943099ed52b39183c520f.docx",
+  "ossWordOfdPath": "prod/20210118/4b92a22e92a943099ed52b39183c520f.ofd",
+  "ossWordOfdSize": 145103,
+  "ossPdfPath": "prod/20210118/ddbcde95c3a34cebaa57423648eb0e3d.pdf",
+  "ossPdfOfdPath": "prod/20210118/ddbcde95c3a34cebaa57423648eb0e3d.ofd",
+  "ossPdfOfdSize": 728463
+ },
+ "xgwj": [
+  {
+   "bbbs": "93c29febd88f4535a9486bb9c6acb41b",
+   "title": "大同市人民代表大会常务委员会关于修改《大同市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1a94434514ee8",
+   "title": "大同市水污染防治条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e757ac01781a211586347b",
+   "title": "大同市水污染防治条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-05-01",
+ "title": "大同市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

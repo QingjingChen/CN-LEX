@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24df58018c660e621058d0",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/5af899bd8fdd486fb7bcdeb0696ce04f.docx",
+  "ossWordOfdPath": "prod/20231129/5af899bd8fdd486fb7bcdeb0696ce04f.ofd",
+  "ossWordOfdSize": 248481,
+  "ossPdfPath": "prod/20231129/79df0412c50945c1ad26a80d71cd0e94.pdf",
+  "ossPdfOfdPath": "prod/20231129/79df0412c50945c1ad26a80d71cd0e94.ofd",
+  "ossPdfOfdSize": 13464752
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196a96afa723327",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196a96b49a13333",
+   "title": "关于《天津市食品安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196a96b21b733b0",
+   "title": "关于《天津市食品安全条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196a96b0e2b332a",
+   "title": "关于《天津市食品安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-05-01",
+ "title": "天津市食品安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

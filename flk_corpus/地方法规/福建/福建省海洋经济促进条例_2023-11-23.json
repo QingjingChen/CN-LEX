@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818c24df58018c6753008d634f",
+ "ossFile": {
+  "ossWordPath": "prod/20231123/f393326ea781441e881e8dd3335470f6.docx",
+  "ossWordOfdPath": "prod/20231123/f393326ea781441e881e8dd3335470f6.ofd",
+  "ossWordOfdSize": 177565,
+  "ossPdfPath": "prod/20231123/fff1304331bd4f21a7991c55b1d7f621.pdf",
+  "ossPdfOfdPath": "prod/20231123/fff1304331bd4f21a7991c55b1d7f621.ofd",
+  "ossPdfOfdSize": 309746
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d00b2cd4c4ef1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d00b29fbc2b38",
+   "title": "关于《福建省海洋经济促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d00b2b5152b3d",
+   "title": "关于《福建省海洋经济促进条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d00b2c8d24dee",
+   "title": "关于《福建省海洋经济促进条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d00b2bb752b3f",
+   "title": "关于《福建省海洋经济促进条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d00b2aaf74eea",
+   "title": "关于《福建省海洋经济促进条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-11-23",
+ "sxrq": "2024-01-01",
+ "title": "福建省海洋经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

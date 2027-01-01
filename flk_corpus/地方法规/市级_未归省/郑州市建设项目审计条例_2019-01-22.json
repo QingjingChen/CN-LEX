@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0e7195d1644",
+ "ossFile": {
+  "ossWordPath": "prod/20190122/bed9ce6b30d24821970f5f69f9f643df.docx",
+  "ossWordOfdPath": "prod/20190122/bed9ce6b30d24821970f5f69f9f643df.ofd",
+  "ossWordOfdSize": 112035,
+  "ossPdfPath": "prod/20190122/c10946402f304952b11632f6eb808983.PDF",
+  "ossPdfOfdPath": "prod/20190122/c10946402f304952b11632f6eb808983.ofd",
+  "ossPdfOfdSize": 2956761
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017ef61cd15225c3",
+   "title": "郑州市人民代表大会常务委员会关于废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec0e7195d1644",
+   "title": "郑州市建设项目审计条例",
+   "gbrq": "2019-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d26f2311c8",
+   "title": "郑州市建设项目审计条例",
+   "gbrq": "2001-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2019-01-22",
+ "sxrq": "2019-01-22",
+ "title": "郑州市建设项目审计条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

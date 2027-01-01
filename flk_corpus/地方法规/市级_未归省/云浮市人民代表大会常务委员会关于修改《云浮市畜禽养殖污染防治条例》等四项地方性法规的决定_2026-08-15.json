@@ -1,0 +1,73 @@
+{
+ "bbbs": "b02c4ea3a78847289078fab89772d7f6",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/992f0a20089c4ec99e6eb2cf012e3f59.docx",
+  "ossWordOfdPath": "prod/20260815/992f0a20089c4ec99e6eb2cf012e3f59.ofd",
+  "ossWordOfdSize": 154327,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8d7c141279cd4720b032fbfba40f33bf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "febe344fc12d4537aeeb97bf5566b9db",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba2c4744931c4fdfb7f12c458df51f6c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b95a9637c2f4d2e9077c1f1586bf5d1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818a22132f018a6eecdb5b2b28",
+   "title": "云浮市生活垃圾分类管理条例"
+  },
+  {
+   "bbbs": "ff80808177e75f880177f74992fb0f5b",
+   "title": "云浮市石材生产加工污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5bb681ce12801683a60932209aa",
+   "title": "云浮市畜禽养殖污染防治条例"
+  },
+  {
+   "bbbs": "ff808181927f0e7b01944915e1396f8f",
+   "title": "云浮市排水与污水处理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "云浮市人民代表大会常务委员会关于修改《云浮市畜禽养殖污染防治条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

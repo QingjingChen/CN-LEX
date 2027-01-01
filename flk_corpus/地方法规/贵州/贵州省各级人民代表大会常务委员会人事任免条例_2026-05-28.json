@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819e48b493019efc7614d231e4",
+ "ossFile": {
+  "ossWordPath": "prod/20260528/a0ce3795eed14281a812c488ad105e6f.docx",
+  "ossWordOfdPath": "prod/20260528/a0ce3795eed14281a812c488ad105e6f.ofd",
+  "ossWordOfdSize": 100247,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019efc7614d231e4",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2026-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364da140183b6b1366f5b1f",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2022-05-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c179a6f26",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2012-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9658242dda7a40b2813443aa3ae61657",
+   "title": "《贵州省人民代表大会常务委员会关于修改＜贵州省各级人民代表大会常务委员会人事任免条例＞的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "03e1c5d48c5f47eea80fc0737270c06a",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省各级人民代表大会常务委员会人事任免条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4cb8fa9b3bc54d5caa1174dfe26125af",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省各级人民代表大会常务委员会人事任免条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42c151d83d734a6c8c5dc84f510823ad",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省各级人民代表大会常务委员会人事任免条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-05-28",
+ "sxrq": "2026-05-29",
+ "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

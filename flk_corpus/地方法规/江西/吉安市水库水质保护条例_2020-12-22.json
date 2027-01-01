@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808081777d07c50177dd6190a867fa",
+ "ossFile": {
+  "ossWordPath": "prod/20201222/4c8bf93504624988aed20ea0d55c65c5.docx",
+  "ossWordOfdPath": "prod/20201222/4c8bf93504624988aed20ea0d55c65c5.ofd",
+  "ossWordOfdSize": 186002,
+  "ossPdfPath": "prod/20201222/f76553ec5b614db3aba7571cb28af9dc.pdf",
+  "ossPdfOfdPath": "prod/20201222/f76553ec5b614db3aba7571cb28af9dc.ofd",
+  "ossPdfOfdSize": 240105
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d07c50177dd6190a867fa",
+   "title": "吉安市水库水质保护条例",
+   "gbrq": "2020-12-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9688824190168abfdcec209f6",
+   "title": "吉安市水库水质保护条例",
+   "gbrq": "2018-06-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201952656d2340d1d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201952656b48c0d0e",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01952656b0146ac0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201952656cccd0d1b",
+   "title": "关于《涉及机构改革的地方性法规修正案（草案）》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201952656c76a0d18",
+   "title": "关于《涉及机构改革的地方性法规修正案(草案)》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01952656c2456acf",
+   "title": "关于《涉及机构改革的地方性法规修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201952656b91a0d11",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201952656bd7d0d13",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉安市人民代表大会常务委员会",
+ "gbrq": "2020-12-22",
+ "sxrq": "2020-12-22",
+ "title": "吉安市水库水质保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

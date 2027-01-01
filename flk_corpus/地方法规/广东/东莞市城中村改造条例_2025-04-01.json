@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f127601965c736aaa18a3",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/8f0ec3859c394ab38121ee78622ef1b1.docx",
+  "ossWordOfdPath": "prod/20250401/8f0ec3859c394ab38121ee78622ef1b1.ofd",
+  "ossWordOfdSize": 141387,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019672557af00944",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019672551e2d0938",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967255540209a5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967255428a093c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019672553074093a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019672558d6a0948",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-06-01",
+ "title": "东莞市城中村改造条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

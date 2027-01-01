@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff541ea019ff8f49a15101e",
+ "ossFile": {
+  "ossWordPath": "prod/20260802/c0ab3321cf424d749497664c9f6e99f5.docx",
+  "ossWordOfdPath": "prod/20260802/c0ab3321cf424d749497664c9f6e99f5.ofd",
+  "ossWordOfdSize": 167211,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3b4e934c006c4353b813bdf3dd8f3871",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "71d9543b73664ccd98243d27b250f62c",
+   "title": "关于批准《邯郸市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "10ca621584c04be780b34b50e478dcb1",
+   "title": "关于《邯郸市地方立法条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "abb7274c3f58490397db4bbdacc946ae",
+   "title": "关于《邯郸市地方立法条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6e5491dfeaab4ef38911bf7d8ff627d8",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会",
+ "gbrq": "2026-08-02",
+ "sxrq": "2026-09-01",
+ "title": "邯郸市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

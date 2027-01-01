@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818198a7eafa01990810ee9b252e",
+ "ossFile": {
+  "ossWordPath": "prod/20250804/77d16a643fa44997af83fdb0da6c644a.docx",
+  "ossWordOfdPath": "prod/20250804/77d16a643fa44997af83fdb0da6c644a.ofd",
+  "ossWordOfdSize": 152053,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3522373666df4435a3f982fae17fbcb6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5357c2147fee4818959394fa6beea85e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7d64e7cf06a947dabc29c472f59a17d6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5397a701799f4d04b5c1802885cbd6a3",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cb38eed319748f5b30781fc1a048815",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fc8255abea6b4546a8ac0b5f040c42fd",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2025-08-04",
+ "sxrq": "2025-10-01",
+ "title": "佛山市经营性自建房使用安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

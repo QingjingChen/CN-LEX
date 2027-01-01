@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818199e72c4f019a24e7041a72e0",
+ "ossFile": {
+  "ossWordPath": "prod/20250930/aecf2dab04124607a7af67d76668ba16.docx",
+  "ossWordOfdPath": "prod/20250930/aecf2dab04124607a7af67d76668ba16.ofd",
+  "ossWordOfdSize": 151124,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7d3c6f488c",
+   "title": "宜宾三江新区条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72c4f019a24e7041a72e0",
+   "title": "宜宾三江新区条例",
+   "gbrq": "2025-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a28d24b3948f6",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第78号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a28d1f5b048e8",
+   "title": "关于《宜宾三江新区条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a28d2157248ee",
+   "title": "四川省人大法制委员会关于《宜宾三江新区条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a28d1d73849f4",
+   "title": "四川省人大法制委员会关于《宜宾三江新区条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2025-09-30",
+ "sxrq": "2025-12-01",
+ "title": "宜宾三江新区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

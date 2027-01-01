@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819aedd63e019b074ff47d38b1",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/4a98e266487c45799849c6022c4a80b9.docx",
+  "ossWordOfdPath": "prod/20251127/4a98e266487c45799849c6022c4a80b9.ofd",
+  "ossWordOfdSize": 141689,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b074ff47d38b1",
+   "title": "广西壮族自治区道路运输管理条例",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f09310193d3e265bb2aa5",
+   "title": "广西壮族自治区道路运输管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb13375015ca4",
+   "title": "广西壮族自治区道路运输管理条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb50462541ff6",
+   "title": "广西壮族自治区道路运输管理条例",
+   "gbrq": "2016-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b6bdc93566ce424da40350b29a062599",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bca6fbf308fe4de88f4446c1d7e55309",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区水利工程管理条例》等九件地方性法规的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7dbfdb749fcb41f58c4cd896c37e1a4c",
+   "title": "自治区人大常委会主任会议关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "061b1f5a018e4d85b7e885351149f29b",
+   "title": "自治区人大法制委员会关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2025-11-27",
+ "title": "广西壮族自治区道路运输管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

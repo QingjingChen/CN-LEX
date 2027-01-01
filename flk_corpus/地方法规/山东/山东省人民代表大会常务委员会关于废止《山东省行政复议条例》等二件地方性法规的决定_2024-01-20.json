@@ -1,0 +1,57 @@
+{
+ "bbbs": "cf0a3a834fb74a709700d086ecdaf6fb",
+ "ossFile": {
+  "ossWordPath": "prod/20240120/305493208dba410d915bf0c4803d8a59.docx",
+  "ossWordOfdPath": "prod/20240120/305493208dba410d915bf0c4803d8a59.ofd",
+  "ossWordOfdSize": 41737,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f150b464a73b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f150b1ebf73ac",
+   "title": "关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f150b086973a7",
+   "title": "山东省人大法制委员会关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128489f4d07ac",
+   "title": "山东省行政复议条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612872205d3028",
+   "title": "山东省实施《中华人民共和国反不正当竞争法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-01-20",
+ "sxrq": "2024-01-20",
+ "title": "山东省人民代表大会常务委员会关于废止《山东省行政复议条例》等二件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

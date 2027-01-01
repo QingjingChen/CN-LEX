@@ -1,0 +1,45 @@
+{
+ "bbbs": "ff8081818a21e8b2018bdbd5b5fe5cfd",
+ "ossFile": {
+  "ossWordPath": "prod/20180530/fc2b602a2ab841ba8c3bbca4228011bb.docx",
+  "ossWordOfdPath": "prod/20180530/fc2b602a2ab841ba8c3bbca4228011bb.ofd",
+  "ossWordOfdSize": 52948,
+  "ossPdfPath": "prod/20180530/0183c2f3ed8d4d22b84fcba1273f13ef.pdf",
+  "ossPdfOfdPath": "prod/20180530/0183c2f3ed8d4d22b84fcba1273f13ef.ofd",
+  "ossPdfOfdSize": 104003
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bdbd5fd635d05",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bdbd66b6d5cca",
+   "title": "关于《云南省人民代表大会常务委员会关于修改〈云南省实行宪法宣誓制度组织办法〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181889561590188b76b51381c03",
+   "title": "云南省实行宪法宣誓制度组织办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2018-05-30",
+ "sxrq": "2018-05-30",
+ "title": "云南省人民代表大会常务委员会关于修改《云南省实行宪法宣誓制度组织办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

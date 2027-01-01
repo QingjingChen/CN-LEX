@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a22bc20001a2a719639425ff",
+ "ossFile": {
+  "ossWordPath": "prod/20261216/8fcad658e6f74a7aa8e89d4f0a78db38.docx",
+  "ossWordOfdPath": "prod/20261216/8fcad658e6f74a7aa8e89d4f0a78db38.ofd",
+  "ossWordOfdSize": 161354,
+  "ossPdfPath": "prod/20261216/dea8685cd4c24188abf67749dd2019e2.pdf",
+  "ossPdfOfdPath": "prod/20261216/dea8685cd4c24188abf67749dd2019e2.ofd",
+  "ossPdfOfdSize": 335091
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2a719639425ff",
+   "title": "绥化市城市供水用水管理条例",
+   "gbrq": "2026-12-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24e05b018d0acd229f39d9",
+   "title": "绥化市城市供水用水管理条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a0050f92643a4c9dbbba1178fc1892e2",
+   "title": "绥化市第五届人民代表大会常务委员会公告第48号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e182a7a3a6f548ae8c68950b5ef1ca55",
+   "title": "绥化市人民代表大会常务委员会关于集中修改、废止部分地方性法规的决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3386253454bb417b9f9d9dca5b0ffdc3",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《绥化市人民代表大会常务委员会关于集中修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0d33c58e6ea40398d7950411b544fbb",
+   "title": "关于《绥化市人民代表大会常务委员会关于集中修改、废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6cf7cfe1f2cb410e86d89895e7a88d21",
+   "title": "关于《绥化市人民代表大会常务委员会关于集中修改、废止部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绥化市人民代表大会常务委员会",
+ "gbrq": "2026-12-16",
+ "sxrq": "2026-12-16",
+ "title": "绥化市城市供水用水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

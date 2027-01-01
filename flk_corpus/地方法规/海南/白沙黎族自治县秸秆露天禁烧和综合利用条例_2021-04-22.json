@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181798d809101798e907e470277",
+ "ossFile": {
+  "ossWordPath": "prod/20210422/8957d747a2b74ac7a0baf71fc1e92ea7.docx",
+  "ossWordOfdPath": "prod/20210422/8957d747a2b74ac7a0baf71fc1e92ea7.ofd",
+  "ossWordOfdSize": 106977,
+  "ossPdfPath": "prod/20210422/a9e3ff70299f4df492ee6295e01dc071.pdf",
+  "ossPdfOfdPath": "prod/20210422/a9e3ff70299f4df492ee6295e01dc071.ofd",
+  "ossPdfOfdSize": 1387162
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a1f13a0179a7de9e2b0b6a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a1f4640179a7de94d20b6f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a1f4640179a7de99e50b77",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a1f2ea0179a7de97ee0b83",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a1f4640179a7de92bf0b6b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白沙黎族自治县人民代表大会",
+ "gbrq": "2021-04-22",
+ "sxrq": "2021-05-07",
+ "title": "白沙黎族自治县秸秆露天禁烧和综合利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

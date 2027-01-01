@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e00906b017e29b28c7c65d9",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/c23f3c771daf4b819f20f92530335972.docx",
+  "ossWordOfdPath": "prod/20210928/c23f3c771daf4b819f20f92530335972.ofd",
+  "ossWordOfdSize": 129070,
+  "ossPdfPath": "prod/20210928/f9fff0689a674b35a91b0f2961cf7cc2.pdf",
+  "ossPdfOfdPath": "prod/20210928/f9fff0689a674b35a91b0f2961cf7cc2.ofd",
+  "ossPdfOfdSize": 443401
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e4d6a13414fac",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第八十一号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e4d6a2d4a4e28",
+   "title": "关于《上海市水上搜寻救助条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e4d6a393d1d45",
+   "title": "上海市人民代表大会法制委员会关于《上海市水上搜寻救助条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e4d6a45894fb8",
+   "title": "上海市人民代表大会法制委员会关于《上海市水上搜寻救助条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e4d6a54984e31",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市水上搜寻救助条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-10-01",
+ "title": "上海市水上搜寻救助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181844230ec01853f284bfa2ea0",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/baa4bb0fdbf44678a40001fef55d61bb.doc",
+  "ossWordOfdPath": "prod/20220930/baa4bb0fdbf44678a40001fef55d61bb.ofd",
+  "ossWordOfdSize": 111491,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818576477801857663ec310016",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185764778018576640a570018",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185764778018576642108001b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185764650018576643ab10024",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185764650018576644fef0026",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通辽市人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2022-11-01",
+ "title": "通辽市极端天气应对条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

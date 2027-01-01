@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80808172b5fee801730d17896d2513",
+ "ossFile": {
+  "ossWordPath": "prod/20200616/c3d54a13bc4c487d91fbbc8940defd4e.docx",
+  "ossWordOfdPath": "prod/20200616/c3d54a13bc4c487d91fbbc8940defd4e.ofd",
+  "ossWordOfdSize": 141142,
+  "ossPdfPath": "prod/20200616/62682ce7158940b2ad15b06b43e49005.pdf",
+  "ossPdfOfdPath": "prod/20200616/62682ce7158940b2ad15b06b43e49005.ofd",
+  "ossPdfOfdSize": 500240
+ },
+ "xgwj": [
+  {
+   "bbbs": "3bdcd08d953d43d2bfdeafb83f1a5e7c",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省红树林保护规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c90aa306b7e74",
+   "title": "海南省红树林保护规定",
+   "gbrq": "2023-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5fee801730d17896d2513",
+   "title": "海南省红树林保护规定",
+   "gbrq": "2020-06-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba379c90631d",
+   "title": "海南省红树林保护规定",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285f27cd1e5b",
+   "title": "海南省红树林保护规定",
+   "gbrq": "2011-07-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180a7b51a450aa3",
+   "title": "公告（红树林等四件法规修改决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a7b544fc0aab",
+   "title": "公布文本（红树林等四件法规修改决定）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7b55f1a0ab0",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省红树林保护规定》等四件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7b551e50b70",
+   "title": "政府议案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7b538620aaa",
+   "title": "关于修改《海南省红树林保护规定》等4件法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7b526dd0aa7",
+   "title": "省人大常委会环境资源工作委员会关于红树林修正审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-06-16",
+ "sxrq": "2020-08-01",
+ "title": "海南省红树林保护规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff80818188c8b06b01892a13ba7e4b50",
+ "ossFile": {
+  "ossWordPath": "prod/20210824/06d1fc24fc7949b183ef6fde647e83a5.docx",
+  "ossWordOfdPath": "prod/20210824/06d1fc24fc7949b183ef6fde647e83a5.ofd",
+  "ossWordOfdSize": 136756,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eab6562af0924a8dadd993300d24dab5",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市节约用水管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056be4e2f335a",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a2d72f2ca0e68",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b01892a13ba7e4b50",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2021-08-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288645493de6",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2014-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c43bcb6c604fb",
+   "title": "呼和浩特市第十五届人民代表大会常务委员会公告第十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c43bcfe9b050e",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c43d0ad3605d7",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c43bcf80f050a",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c43bcd2fa05b1",
+   "title": "关于《呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c43bcddd40503",
+   "title": "关于《呼和浩特市人民代表大会常务委员会关于修改 部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c43bcec7005b8",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2021-08-24",
+ "sxrq": "2021-08-24",
+ "title": "呼和浩特市城市房地产交易管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

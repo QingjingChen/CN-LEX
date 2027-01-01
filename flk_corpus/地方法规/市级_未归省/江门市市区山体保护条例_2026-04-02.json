@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819dba1254019dd2e9129b47e8",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/7af692eb42bd4a45a7920102a191c0d3.docx",
+  "ossWordOfdPath": "prod/20260402/7af692eb42bd4a45a7920102a191c0d3.ofd",
+  "ossWordOfdSize": 121748,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dd2e9129b47e8",
+   "title": "江门市市区山体保护条例",
+   "gbrq": "2026-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282bbcef6ec1",
+   "title": "江门市市区山体保护条例",
+   "gbrq": "2017-04-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3347f05c930c4cc8bf0fb6fc91eab863",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4b2be02d2bfc4e49ab733360ffbf2b34",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5feb46ebafb54914a56bb0286f552ad7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74cc532873744a1ca0a713f99c5486f1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6282b4e0aed04477b5059cbce5107108",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "56703e0389e14059b0d9aa9b468dbb92",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-04-02",
+ "title": "江门市市区山体保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

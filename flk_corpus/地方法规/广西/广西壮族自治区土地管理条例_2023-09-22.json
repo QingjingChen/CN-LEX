@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b1e3847018b22dd887a0c35",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/2ca3b74c924f45039dccfa94eee7f715.docx",
+  "ossWordOfdPath": "prod/20230922/2ca3b74c924f45039dccfa94eee7f715.ofd",
+  "ossWordOfdSize": 210925,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b943401aa0e2a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9433d1803614",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9433bd2f3610",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9433a1830e1c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b943440a2361b",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2024-01-01",
+ "title": "广西壮族自治区土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

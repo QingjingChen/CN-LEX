@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081752b7d430176cc65f77e5394",
+ "ossFile": {
+  "ossWordPath": "prod/20201211/2236166976eb4024b295bbf2dbc3d0ac.docx",
+  "ossWordOfdPath": "prod/20201211/2236166976eb4024b295bbf2dbc3d0ac.ofd",
+  "ossWordOfdSize": 122707,
+  "ossPdfPath": "prod/20201211/7ed48a6972fa4f919079a2af67664b9b.pdf",
+  "ossPdfOfdPath": "prod/20201211/7ed48a6972fa4f919079a2af67664b9b.ofd",
+  "ossPdfOfdSize": 196822
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c3413a3bb1501",
+   "title": "安庆市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c3413cfb214d7",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3414157a1512",
+   "title": "关于《安庆市长江江豚保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c3413fd6a14dc",
+   "title": "关于《安庆市长江江豚保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c3413ba3514d5",
+   "title": "关于《安庆市长江江豚保护条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安庆市人民代表大会常务委员会",
+ "gbrq": "2020-12-11",
+ "sxrq": "2021-01-01",
+ "title": "安庆市长江江豚保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

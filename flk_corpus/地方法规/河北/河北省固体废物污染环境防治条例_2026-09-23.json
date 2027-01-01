@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a1440cda01a1535edfb1349b",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/1a4146e2d4574f31971eaf626ec90f08.docx",
+  "ossWordOfdPath": "prod/20260923/1a4146e2d4574f31971eaf626ec90f08.ofd",
+  "ossWordOfdSize": 214464,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1535edfb1349b",
+   "title": "河北省固体废物污染环境防治条例",
+   "gbrq": "2026-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364d903018407f6c4887544",
+   "title": "河北省固体废物污染环境防治条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281353cc53df",
+   "title": "河北省固体废物污染环境防治条例",
+   "gbrq": "2015-03-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "754f230664724e078240d20c427965c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4bc59c83c4f84f7d88e61c476df8d932",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省水污染防治条例》等九部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0dc0929574f94548bb313ddb5b79fa1a",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省水污染防治条例〉等九部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e8faecf04f4403cb3435a66952ec5aa",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省水污染防治条例〉等九部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2026-09-23",
+ "title": "河北省固体废物污染环境防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

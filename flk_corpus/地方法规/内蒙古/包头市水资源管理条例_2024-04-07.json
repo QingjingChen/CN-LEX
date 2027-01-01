@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818f19d3bc018f6038d6d54d36",
+ "ossFile": {
+  "ossWordPath": "prod/20240407/fb89ec5b810e4d6984c1d9891e2374ca.docx",
+  "ossWordOfdPath": "prod/20240407/fb89ec5b810e4d6984c1d9891e2374ca.ofd",
+  "ossWordOfdSize": 128898,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e27bba217c294cf9bfc4194f7a76543a",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市大气污染防治条例》等9件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056dc1f7676d6",
+   "title": "包头市水资源管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d3bc018f6038d6d54d36",
+   "title": "包头市水资源管理条例",
+   "gbrq": "2024-04-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128566ecd15c5",
+   "title": "包头市水资源管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018f6147e2c91adf",
+   "title": "包头市第十六届人民代表大会常务委员会公告第十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f614838b312a2",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《包头市水资源管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6147f7ec1ae4",
+   "title": "关于修订《包头市水资源管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f61480e95129d",
+   "title": "包头市人民代表大会法制委员会关于《包头市水资源管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f6148230512a0",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《包头市水资源管理条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2024-04-07",
+ "sxrq": "2024-06-01",
+ "title": "包头市水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

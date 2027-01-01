@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819150458d01916919262f31ac",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/112c6e29e88a4a8f98cc28fb4707e784.docx",
+  "ossWordOfdPath": "prod/20240731/112c6e29e88a4a8f98cc28fb4707e784.ofd",
+  "ossWordOfdSize": 129047,
+  "ossPdfPath": "prod/20240731/8a0c685e680e4262ae72e08b8f2eb021.pdf",
+  "ossPdfOfdPath": "prod/20240731/8a0c685e680e4262ae72e08b8f2eb021.ofd",
+  "ossPdfOfdSize": 321455
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d0192282ce81519ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191deedf143008c",
+   "title": "关于批准《承德市节约用水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191deee1ec90092",
+   "title": "关于制定《承德市节约用水条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191deee040400a7",
+   "title": "关于《承德市节约用水条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-08-10",
+ "title": "承德市节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286f91fa2db6",
+ "ossFile": {
+  "ossWordPath": "prod/20160930/9e2b04cb18564f36a3d9ee2d3772e7a9.docx",
+  "ossWordOfdPath": "prod/20160930/9e2b04cb18564f36a3d9ee2d3772e7a9.ofd",
+  "ossWordOfdSize": 190191,
+  "ossPdfPath": "prod/20160930/947512bdf01e494a980ca92e41d7dbff.pdf",
+  "ossPdfOfdPath": "prod/20160930/947512bdf01e494a980ca92e41d7dbff.ofd",
+  "ossPdfOfdSize": 6987723
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017de6573acf31de",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市万绿园保护管理规定》等三件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d99878a017dbd74d8076093",
+   "title": "海口市城镇园林绿化条例",
+   "gbrq": "2021-06-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f91fa2db6",
+   "title": "海口市城镇园林绿化条例",
+   "gbrq": "2016-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2016-09-30",
+ "sxrq": "2016-11-01",
+ "title": "海口市城镇园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

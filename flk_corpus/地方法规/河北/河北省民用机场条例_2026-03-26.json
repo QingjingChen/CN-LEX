@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819cf9f588019d90620eff6800",
+ "ossFile": {
+  "ossWordPath": "prod/20260326/8b8515138794432081a94136ef9f07fe.docx",
+  "ossWordOfdPath": "prod/20260326/8b8515138794432081a94136ef9f07fe.ofd",
+  "ossWordOfdSize": 180387,
+  "ossPdfPath": "prod/20260326/d050c798f14d46ea97f726a24eba9964.pdf",
+  "ossPdfOfdPath": "prod/20260326/d050c798f14d46ea97f726a24eba9964.ofd",
+  "ossPdfOfdSize": 1610652
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "7505c2e302ac46f4a6fa758623c62f9a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "01116a2be3a04c59b8e6fdcd24412c6e",
+   "title": "关于《河北省民用机场管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f9c08fe90144436b8758c90eebff94d7",
+   "title": "关于《河北省民用机场条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5fc6fbab6b504371a25f9c6ae29d93d9",
+   "title": "关于《河北省民用机场管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8368387409d64592b3034d725b90d249",
+   "title": "关于《河北省民用机场条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-03-26",
+ "sxrq": "2026-07-01",
+ "title": "河北省民用机场条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

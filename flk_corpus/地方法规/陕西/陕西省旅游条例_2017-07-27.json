@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612891527347fc",
+ "ossFile": {
+  "ossWordPath": "prod/20170727/9a537db3f7634c2984504a6c524e14e4.docx",
+  "ossWordOfdPath": "prod/20170727/9a537db3f7634c2984504a6c524e14e4.ofd",
+  "ossWordOfdSize": 240067,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017434b9cef97fe3",
+   "title": "陕西省旅游条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612891527347fc",
+   "title": "陕西省旅游条例",
+   "gbrq": "2017-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284546b9049a",
+   "title": "陕西省旅游条例",
+   "gbrq": "2015-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2017-07-27",
+ "sxrq": "2017-07-27",
+ "title": "陕西省旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

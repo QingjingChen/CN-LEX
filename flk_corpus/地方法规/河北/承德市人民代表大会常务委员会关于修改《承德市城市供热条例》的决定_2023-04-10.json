@@ -1,0 +1,61 @@
+{
+ "bbbs": "eb0135fa07d04a9e90e7b95dce618bb8",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/07dbf9d91ac647d78d0f78d3542ed723.docx",
+  "ossWordOfdPath": "prod/20230410/07dbf9d91ac647d78d0f78d3542ed723.ofd",
+  "ossWordOfdSize": 82214,
+  "ossPdfPath": "prod/20230410/1bb06a42385041cb91d341a05c90777a.pdf",
+  "ossPdfOfdPath": "prod/20230410/1bb06a42385041cb91d341a05c90777a.ofd",
+  "ossPdfOfdSize": 844633
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187c20b52990674",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187c20b0d17414d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c20b2ef477a5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187c20b1dda066f",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808172b5f6e30173084818ea256b",
+   "title": "承德市城市供热条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-04-10",
+ "title": "承德市人民代表大会常务委员会关于修改《承德市城市供热条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

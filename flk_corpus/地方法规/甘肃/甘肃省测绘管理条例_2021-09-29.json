@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817cea682c017cf94661462b19",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/b052276d79d1485da3c254f504ce0030.docx",
+  "ossWordOfdPath": "prod/20210929/b052276d79d1485da3c254f504ce0030.ofd",
+  "ossWordOfdSize": 129515,
+  "ossPdfPath": "prod/20210929/4d63b170544e4c868b62f7b8ed450389.pdf",
+  "ossPdfOfdPath": "prod/20210929/4d63b170544e4c868b62f7b8ed450389.ofd",
+  "ossPdfOfdSize": 552842
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea682c017cf94661462b19",
+   "title": "甘肃省测绘管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288ecd764519",
+   "title": "甘肃省测绘管理条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d55bca1f12137",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d55bc8c062131",
+   "title": "条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d55bc81292130",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d55bc73e8212d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-01",
+ "title": "甘肃省测绘管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

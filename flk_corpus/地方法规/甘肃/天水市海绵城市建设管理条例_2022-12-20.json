@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818185c455590185c9117185259f",
+ "ossFile": {
+  "ossWordPath": "prod/20221220/c0f08b153515465e8cecb152be820f4e.docx",
+  "ossWordOfdPath": "prod/20221220/c0f08b153515465e8cecb152be820f4e.ofd",
+  "ossWordOfdSize": 121998,
+  "ossPdfPath": "prod/20221220/e267b8330aeb4741adc81313b81b4aa6.pdf",
+  "ossPdfOfdPath": "prod/20221220/e267b8330aeb4741adc81313b81b4aa6.ofd",
+  "ossPdfOfdSize": 4938665
+ },
+ "xgwj": [
+  {
+   "bbbs": "7729606d92be45b5ad3838f1d894e291",
+   "title": "天水市人民代表大会常务委员会关于修改《天水市文明行为促进条例》《天水市海绵城市建设管理条例》《天水市渭河流域生态保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0667d377b190e",
+   "title": "天水市海绵城市建设管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185c455590185c9117185259f",
+   "title": "天水市海绵城市建设管理条例",
+   "gbrq": "2022-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862f94a6370f8d",
+   "title": "天水市海绵城市建设管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f9432e20f75",
+   "title": "天水市海绵城市建设管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f9476210f81",
+   "title": "天水市海绵城市建设管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f945b600f7b",
+   "title": "天水市海绵城市建设管理条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f94ba2d0f93",
+   "title": "天水市海绵城市建设管理条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天水市人民代表大会常务委员会",
+ "gbrq": "2022-12-20",
+ "sxrq": "2023-01-01",
+ "title": "天水市海绵城市建设管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

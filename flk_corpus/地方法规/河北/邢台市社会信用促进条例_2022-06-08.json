@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818180929401818aa15b876041",
+ "ossFile": {
+  "ossWordPath": "prod/20220608/84f63d78b67f406dba16a4c5549c028c.docx",
+  "ossWordOfdPath": "prod/20220608/84f63d78b67f406dba16a4c5549c028c.ofd",
+  "ossWordOfdSize": 171064,
+  "ossPdfPath": "prod/20220608/f59e09f7fad04648b58a1967fcdca3f9.pdf",
+  "ossPdfOfdPath": "prod/20220608/f59e09f7fad04648b58a1967fcdca3f9.ofd",
+  "ossPdfOfdSize": 8325509
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dd1fce971f1b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dd1d83d21f05",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dd1faa8025bd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dd1f985b25ba",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2022-06-08",
+ "sxrq": "2022-07-01",
+ "title": "邢台市社会信用促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

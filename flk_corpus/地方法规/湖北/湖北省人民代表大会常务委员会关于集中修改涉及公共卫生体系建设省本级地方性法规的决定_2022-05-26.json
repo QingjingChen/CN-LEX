@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff80818181eb5b8f0181f1460cdd02e1",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/ad15d21392934e01826d41127c1c41e1.doc",
+  "ossWordOfdPath": "prod/20220526/ad15d21392934e01826d41127c1c41e1.ofd",
+  "ossWordOfdSize": 104436,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181eb65270181f146355602ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb5b8f0181f1466d3802ec",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb5b8f0181f1467fd502ef",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65630181f14696c802cb",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181f146ad0a02f8",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb129bea75b12",
+   "title": "湖北省实施《中华人民共和国母婴保健法》办法"
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2d3a96d0fff",
+   "title": "湖北省实施《中华人民共和国老年人权益保障法》办法"
+  },
+  {
+   "bbbs": "ff80808172b5f6e301730ece981829b4",
+   "title": "湖北省药品管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286d649a2bc0",
+   "title": "湖北省城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb130d5045c49",
+   "title": "湖北省实验动物管理条例"
+  },
+  {
+   "bbbs": "ff80808172b5fee801730edb25bf27a7",
+   "title": "湖北省中医药条例"
+  },
+  {
+   "bbbs": "ff8081817b8269ff017b86d8a32b0c42",
+   "title": "湖北省邮政条例"
+  },
+  {
+   "bbbs": "ff8081817dc68c03017ddc2907cc23b6",
+   "title": "湖北省人口与计划生育条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161280f056d4f64",
+   "title": "湖北省畜牧条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-05-26",
+ "title": "湖北省人民代表大会常务委员会关于集中修改涉及公共卫生体系建设省本级地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "1170402d3ee14a62abd8240568119332",
+ "ossFile": {
+  "ossWordPath": "prod/20230803/afb2829b61d44161930827bb5d20866e.docx",
+  "ossWordOfdPath": "prod/20230803/afb2829b61d44161930827bb5d20866e.ofd",
+  "ossWordOfdSize": 91124,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018bb873940f21fa",
+   "title": "长治市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb872bef94a35",
+   "title": "山西省人民代表大会常务委员会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb872ed4621f1",
+   "title": "关于《长治市人民代表大会常务委员会关于修改〈长治市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bb872d5f24a84",
+   "title": "关于《长治市人民代表大会常务委员会关于修改〈长治市地方立法条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612828d0516b9e",
+   "title": "长治市地方立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "长治市人民代表大会常务委员会",
+ "gbrq": "2023-08-03",
+ "sxrq": "2023-08-03",
+ "title": "长治市人民代表大会常务委员会关于修改《长治市地方立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

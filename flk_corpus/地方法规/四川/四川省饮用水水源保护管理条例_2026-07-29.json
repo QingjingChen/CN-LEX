@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54ab801a03d7604393e40",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/02cb45b0e2de4fda98473a6d02a8d237.docx",
+  "ossWordOfdPath": "prod/20260729/02cb45b0e2de4fda98473a6d02a8d237.ofd",
+  "ossWordOfdSize": 164156,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d7604393e40",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819e48b44c019ed9a49ca04f78",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": "2019-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612881c2ac3ae8",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f0aad816bbed4ed287805510486b8a73",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第114号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b81732c1fd145c3adca8567ffa8d5f1",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "adb5a3b530944687b8a4d4e165e8638b",
+   "title": "关于修改和废止部分地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3692a30294674bad9343bb0961c3428a",
+   "title": "关于《四川省人民政府关于提请审议修改和废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省饮用水水源保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

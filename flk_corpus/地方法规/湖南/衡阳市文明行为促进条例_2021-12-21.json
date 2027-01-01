@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e00906b017e0f98a1f43888",
+ "ossFile": {
+  "ossWordPath": "prod/20211221/b41c38a745204004aca38274e59235fe.docx",
+  "ossWordOfdPath": "prod/20211221/b41c38a745204004aca38274e59235fe.ofd",
+  "ossWordOfdSize": 195458,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9f2adbd5ec874df298aa0a1a144daea5",
+   "title": "衡阳市人民代表大会常务委员会关于修改《衡阳市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b89730197e3cd01aa79cb",
+   "title": "衡阳市文明行为促进条例",
+   "gbrq": "2025-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e0f98a1f43888",
+   "title": "衡阳市文明行为促进条例",
+   "gbrq": "2021-12-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e66d76a0d53ff",
+   "title": "衡阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e66d734c3230b",
+   "title": "湖南省人民代表大会常务委员会关于批准《衡阳市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e66d750312310",
+   "title": "关于《衡阳市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e66d74304230d",
+   "title": "湖南省人民代表大会法制委员会关于《衡阳市文明行为促进条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡阳市人民代表大会常务委员会",
+ "gbrq": "2021-12-21",
+ "sxrq": "2022-03-01",
+ "title": "衡阳市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

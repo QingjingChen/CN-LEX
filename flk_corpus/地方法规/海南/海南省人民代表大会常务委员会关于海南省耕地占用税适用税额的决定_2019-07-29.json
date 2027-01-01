@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818073c95d01807486e16411e8",
+ "ossFile": {
+  "ossWordPath": "prod/20190729/795ceac8db53485da6d5dac2177a1839.doc",
+  "ossWordOfdPath": "prod/20190729/795ceac8db53485da6d5dac2177a1839.ofd",
+  "ossWordOfdSize": 38408,
+  "ossPdfPath": "prod/20190729/0b72fb6eb5d24d898a125b5a98f58df1.pdf",
+  "ossPdfOfdPath": "prod/20190729/0b72fb6eb5d24d898a125b5a98f58df1.ofd",
+  "ossPdfOfdSize": 379132
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f2360180abd2f41f0f58",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180abd2e5ed0f54",
+   "title": "关于《海南省耕地占用税适用税额（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180abd3012e1066",
+   "title": "海南省人大法制委员会关于《海南省耕地占用税适用税额 （草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180abd30e251067",
+   "title": "海南省人大常委会财政经济工作委员会关于《海南省耕地占用税适用税额（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-07-29",
+ "sxrq": "2019-09-01",
+ "title": "海南省人民代表大会常务委员会关于海南省耕地占用税适用税额的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

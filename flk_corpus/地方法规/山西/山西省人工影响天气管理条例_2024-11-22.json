@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f093101941a979b7465f5",
+ "ossFile": {
+  "ossWordPath": "prod/20241122/f75166f185bc4e79b23cc35fea702519.docx",
+  "ossWordOfdPath": "prod/20241122/f75166f185bc4e79b23cc35fea702519.ofd",
+  "ossWordOfdSize": 126811,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01946d1653867061",
+   "title": "山西省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201946d16197626e1",
+   "title": "关于《山西省人工影响天气管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201946d16063826de",
+   "title": "山西省人大法制委员会关于《山西省人工影响天气管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01946d1666157062",
+   "title": "山西省人大常委会农村工作委员会关于《山西省人工影响天气管理条例（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-11-22",
+ "sxrq": "2025-01-01",
+ "title": "山西省人工影响天气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

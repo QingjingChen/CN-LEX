@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817bbfc866017bc02340270461",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/a0e305980149471ebf1a3ebbf2edf409.docx",
+  "ossWordOfdPath": "prod/20210331/a0e305980149471ebf1a3ebbf2edf409.ofd",
+  "ossWordOfdSize": 131864,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196a4bfed8a17f1",
+   "title": "湖南省人力资源市场条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bbfc866017bc02340270461",
+   "title": "湖南省人力资源市场条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612826eae36991",
+   "title": "湖南省人力资源市场条例",
+   "gbrq": "2014-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c118fbed0297f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c118f7bd128fb",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c118fac172956",
+   "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c118f970128fc",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省人力资源市场条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

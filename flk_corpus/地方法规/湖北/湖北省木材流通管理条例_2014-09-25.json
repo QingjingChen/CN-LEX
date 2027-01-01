@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612865082023ef",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/ff74968735b447ab9526464ef82d9775.docx",
+  "ossWordOfdPath": "prod/20140925/ff74968735b447ab9526464ef82d9775.ofd",
+  "ossWordOfdSize": 92488,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb151a66262e9",
+   "title": "湖北省木材流通管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612865082023ef",
+   "title": "湖北省木材流通管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": "2014-09-25",
+ "title": "湖北省木材流通管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

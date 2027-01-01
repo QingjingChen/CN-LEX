@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8081817e9b1ec8017ea5365fab7dcc",
+ "ossFile": {
+  "ossWordPath": "prod/20220117/87fc3c5c440646028e9d4243b4433403.docx",
+  "ossWordOfdPath": "prod/20220117/87fc3c5c440646028e9d4243b4433403.ofd",
+  "ossWordOfdSize": 110912,
+  "ossPdfPath": "prod/20220117/53ec3d4b4afa42fb9005e79807961dc0.pdf",
+  "ossPdfOfdPath": "prod/20220117/53ec3d4b4afa42fb9005e79807961dc0.ofd",
+  "ossPdfOfdSize": 224290
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017eddb328ff04aa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eddb2ed2a0142",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-01-17",
+ "sxrq": "2022-01-17",
+ "title": "云南省人民代表大会常务委员会关于加强国有资产管理情况监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

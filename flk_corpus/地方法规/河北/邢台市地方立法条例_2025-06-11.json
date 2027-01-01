@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181971b83ab019781f445150fcc",
+ "ossFile": {
+  "ossWordPath": "prod/20250611/d70bfc10cda349438921465e1c4f2dc2.docx",
+  "ossWordOfdPath": "prod/20250611/d70bfc10cda349438921465e1c4f2dc2.ofd",
+  "ossWordOfdSize": 165010,
+  "ossPdfPath": "prod/20250611/7abdbcfc5380402abd5638644a724659.pdf",
+  "ossPdfOfdPath": "prod/20250611/7abdbcfc5380402abd5638644a724659.ofd",
+  "ossPdfOfdSize": 1450484
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab019781f445150fcc",
+   "title": "邢台市地方立法条例",
+   "gbrq": "2025-06-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cd26152fa16f8",
+   "title": "邢台市地方立法条例",
+   "gbrq": "2019-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818197af9ccc0197d37a3739141a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d379ff076b5d",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001986183529a34a4",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市地方立法条例》的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d37a175d6b66",
+   "title": "关于批准《邢台市人民代表大会常务委员会关于修改〈邢台市地方立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d37a297c6b6b",
+   "title": "关于《邢台市人民代表大会常务委员会关于修改〈邢台市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d37a1de36b69",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197d37a24701415",
+   "title": "关于《邢台市人民代表大会常务委员会关于修改〈邢台市地方立法条例〉的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会",
+ "gbrq": "2025-06-11",
+ "sxrq": "2025-07-01",
+ "title": "邢台市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

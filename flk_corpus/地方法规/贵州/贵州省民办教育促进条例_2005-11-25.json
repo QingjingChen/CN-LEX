@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127c339970414",
+ "ossFile": {
+  "ossWordPath": "prod/20051125/6b6764264de84caf893f4a3e30958d7b.docx",
+  "ossWordOfdPath": "prod/20051125/6b6764264de84caf893f4a3e30958d7b.ofd",
+  "ossWordOfdSize": 100742,
+  "ossPdfPath": "prod/20051125/40e7f10282e14712a052e4888dc1181f.pdf",
+  "ossPdfOfdPath": "prod/20051125/40e7f10282e14712a052e4888dc1181f.ofd",
+  "ossPdfOfdSize": 173373
+ },
+ "xgwj": [
+  {
+   "bbbs": "9ae5a314e653479190ff1923c6c68402",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c86500198a7cf349d0535",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192b3270ec60a71",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c339970414",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2005-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2005-11-25",
+ "sxrq": "2006-01-01",
+ "title": "贵州省民办教育促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

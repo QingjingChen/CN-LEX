@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff8081818ba420dc018bb2b9c37c5345",
+ "ossFile": {
+  "ossWordPath": "prod/20231020/d664b2142f1f4b5b95c1df38ebb0c4f9.docx",
+  "ossWordOfdPath": "prod/20231020/d664b2142f1f4b5b95c1df38ebb0c4f9.ofd",
+  "ossWordOfdSize": 171594,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981b4d9801982fff63406a1e",
+   "title": "武汉市企业和企业经营者权益保护条例",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba420dc018bb2b9c37c5345",
+   "title": "武汉市企业和企业经营者权益保护条例",
+   "gbrq": "2023-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612810bb4a5121",
+   "title": "武汉市企业和企业经营者权益保护条例",
+   "gbrq": "2007-02-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bc6dc0fe64fcf",
+   "title": "武汉市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc6dbc8d84fc4",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市企业和企业经营者权益保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc6dbf5144fc7",
+   "title": "武汉市人民代表大会常务委员会关于修订后的《武汉市企业和企业经营者权益保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc6dbd8395033",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市企业和企业经营者权益保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bc6dbe5bd2785",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市企业和企业经营者权益保护条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc6dc1ce34fd2",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准修订后的《武汉市企业和企业经营者权益保护条例》的请示批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc6dc2d494fd4",
+   "title": "武汉市人民代表大会常务委员会关于报请批准修订后的《武汉市企业和企业经营者权益保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2023-10-20",
+ "sxrq": "2023-12-01",
+ "title": "武汉市企业和企业经营者权益保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

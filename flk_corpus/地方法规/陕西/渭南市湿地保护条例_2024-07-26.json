@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081819150458d01919717d74124ad",
+ "ossFile": {
+  "ossWordPath": "prod/20240726/4c8e70e24bfd4d1182737f13cc6c61b1.docx",
+  "ossWordOfdPath": "prod/20240726/4c8e70e24bfd4d1182737f13cc6c61b1.ofd",
+  "ossWordOfdSize": 150214,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eac1a24610444fcab3f221abd148c3e5",
+   "title": "渭南市人民代表大会常务委员会关于修改《渭南市湿地保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fd66a6de53554",
+   "title": "渭南市湿地保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150458d01919717d74124ad",
+   "title": "渭南市湿地保护条例",
+   "gbrq": "2024-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d62db00191eac46c795772",
+   "title": "渭南市湿地保护条例",
+   "gbrq": "2017-02-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db1044019231d5cbbe1d46",
+   "title": "《渭南市湿地保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db5522019231d5a44a1dad",
+   "title": "《渭南市湿地保护条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db5522019231d5e0041db5",
+   "title": "《渭南市湿地保护条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019231d5f21e1d48",
+   "title": "《渭南市湿地保护条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "渭南市人民代表大会常务委员会",
+ "gbrq": "2024-07-26",
+ "sxrq": "2024-10-01",
+ "title": "渭南市湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

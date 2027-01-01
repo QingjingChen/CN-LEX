@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b0193f795ed435dd4",
+ "ossFile": {
+  "ossWordPath": "prod/20241120/e74d728590e8470f8b75ae224af966b3.docx",
+  "ossWordOfdPath": "prod/20241120/e74d728590e8470f8b75ae224af966b3.ofd",
+  "ossWordOfdSize": 157341,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194024a652509d9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194024ac9df0a64",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市消防条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194024a8d0909de",
+   "title": "关于《济宁市消防条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194024aa20b09e0",
+   "title": "关于《济宁市消防条例（草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194024ab52c0a61",
+   "title": "关于《济宁市消防条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2024-11-20",
+ "sxrq": "2025-03-01",
+ "title": "济宁市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

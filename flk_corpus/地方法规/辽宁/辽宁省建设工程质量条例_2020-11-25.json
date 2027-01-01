@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff80808176d5cbce0176d660d04a0149",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/ed68d0667e264d67ba0d3aa1baf9e7a1.doc",
+  "ossWordOfdPath": "prod/20201125/ed68d0667e264d67ba0d3aa1baf9e7a1.ofd",
+  "ossWordOfdSize": 157588,
+  "ossPdfPath": "prod/20201125/6a5961661db445698d1b9acbedef9fbb.pdf",
+  "ossPdfOfdPath": "prod/20201125/6a5961661db445698d1b9acbedef9fbb.ofd",
+  "ossPdfOfdSize": 737539
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818a21e8b2018c2316c5600ce0",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省食品安全条例》等10件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301979693d62b4d17",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a441018113f18dfe0d6d",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2022-04-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d660d04a0149",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e1810171f1f144400d88",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128691e2727c0",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2004-06-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501826dc95b631a7a",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826dc920470221",
+   "title": "关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501826dc9945f1a7d",
+   "title": "关于提请审议修改和废止《辽宁省商品质量监督条例》等12件地方性法规（草案）议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826dc978140227",
+   "title": "关于《〈辽宁省城镇房地产交易管理条例〉等9件地方性法规修正案（草案）》《〈辽宁省实施《中华人民共和国工会法》规定〉等3件地方性法规修正案（草案）》和《〈辽宁省商品质量监督条例〉等3件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2021-01-01",
+ "title": "辽宁省建设工程质量条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

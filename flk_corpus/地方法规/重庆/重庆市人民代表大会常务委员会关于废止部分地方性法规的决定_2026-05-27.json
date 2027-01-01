@@ -1,0 +1,65 @@
+{
+ "bbbs": "22cdff7461d342ff93751431ab22234c",
+ "ossFile": {
+  "ossWordPath": "prod/20260527/f6c081ce13744e49b3c14aaa0fa8704f.docx",
+  "ossWordOfdPath": "prod/20260527/f6c081ce13744e49b3c14aaa0fa8704f.ofd",
+  "ossWordOfdSize": 48922,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8a8efacb4be848c8b63ebaf4476b5c51",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d68f3031610475690ed19454c8b9c1b",
+   "title": "关于《重庆市人民代表大会常务委员会关于废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ba771d706ff4db0a6ef721594ce71fe",
+   "title": "关于《重庆市人民代表大会常务委员会关于废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba6a291d8f016c83bd89ec3eff",
+   "title": "重庆市人民代表大会常务委员会关于加强广阳岛片区规划管理的决定"
+  },
+  {
+   "bbbs": "4028abcc612777930161287c74413817",
+   "title": "重庆市农业投资条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbe140c42d5f",
+   "title": "重庆市体育市场管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612800e6f74255",
+   "title": "重庆市人民代表大会常务委员会关于重庆两江新区行政管理事项的决定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-05-27",
+ "sxrq": "2026-05-27",
+ "title": "重庆市人民代表大会常务委员会关于废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

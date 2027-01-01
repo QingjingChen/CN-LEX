@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff808181868d696401869275dcfb083c",
+ "ossFile": {
+  "ossWordPath": "prod/20221028/a902ca35e5f949df932e7f868068e59e.docx",
+  "ossWordOfdPath": "prod/20221028/a902ca35e5f949df932e7f868068e59e.ofd",
+  "ossWordOfdSize": 225387,
+  "ossPdfPath": "prod/20221028/686b544c122141ba8358300025e08ad5.pdf",
+  "ossPdfOfdPath": "prod/20221028/686b544c122141ba8358300025e08ad5.ofd",
+  "ossPdfOfdSize": 891040
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018d786cda671707",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181868d696401869275dcfb083c",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2022-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a333243017a3843af7607be",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2020-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168db7543880b93",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2018-11-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285516fc147f",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0187124b38b631d8",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一三六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140187124ac1ea337c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140187124ad4fa337f",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0187124b6aba31de",
+   "title": "关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187124b47223485",
+   "title": "上海市人民代表大会法制委员会关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0187124b59d531dc",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-10-28",
+ "sxrq": "2022-10-28",
+ "title": "上海市住宅物业管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612803166144bc",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/2e110e16645b4a5fb2d8930449bac131.docx",
+  "ossWordOfdPath": "prod/19700101/2e110e16645b4a5fb2d8930449bac131.ofd",
+  "ossWordOfdSize": 160404,
+  "ossPdfPath": "prod/19700101/eb55e26819df46f2a0699f3682249fab.pdf",
+  "ossPdfOfdPath": "prod/19700101/eb55e26819df46f2a0699f3682249fab.ofd",
+  "ossPdfOfdSize": 1145023
+ },
+ "xgwj": [
+  {
+   "bbbs": "e199f72f16044df08b33cee7ee9f20ec",
+   "title": "本溪市人民代表大会常务委员会关于修改《本溪市殡葬管理条例》和《本溪市安全生产条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01933e1a0b8b2b69",
+   "title": "本溪市安全生产条例",
+   "gbrq": "2024-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193cecd57071143",
+   "title": "本溪市安全生产条例",
+   "gbrq": "2015-08-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612803166144bc",
+   "title": "本溪市安全生产条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "本溪市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2006-01-01",
+ "title": "本溪市安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

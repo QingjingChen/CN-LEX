@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818996dd3d0189a0b8e1bf0119",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/3b526e35eac44bc799f4f56f45c0d5a9.docx",
+  "ossWordOfdPath": "prod/20230530/3b526e35eac44bc799f4f56f45c0d5a9.ofd",
+  "ossWordOfdSize": 161618,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0f86a050569e4ba9b2c4dd091d2713b7",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省道路运输条例》等11部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192ade5628c623a",
+   "title": "吉林省人力资源市场条例",
+   "gbrq": "2024-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818996dd3d0189a0b8e1bf0119",
+   "title": "吉林省人力资源市场条例",
+   "gbrq": "2023-05-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ce7c792ca1c2b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ce7c76de43ed9",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ce7c758273f4d",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ce7c73ebd1c24",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-08-01",
+ "title": "吉林省人力资源市场条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181844230ec01848aa8b69d78be",
+ "ossFile": {
+  "ossWordPath": "prod/20220815/67a0df4d06c840de8d80aa4e08ea676f.docx",
+  "ossWordOfdPath": "prod/20220815/67a0df4d06c840de8d80aa4e08ea676f.ofd",
+  "ossWordOfdSize": 192215,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7d6e2f57a39b4d66b290a2f148bdea85",
+   "title": "贵阳市人民代表大会常务委员会关于修改《贵阳市城市节约用水管理条例》等九件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a065602dfa6626",
+   "title": "贵阳市城镇生活垃圾分类管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01848aa8b69d78be",
+   "title": "贵阳市城镇生活垃圾分类管理条例",
+   "gbrq": "2022-08-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fae550184c255afbf103f",
+   "title": "黔常备〔2022〕18号--《贵阳市城镇生活垃圾分类管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184c255692d0faf",
+   "title": "黔常备〔2022〕18号--贵州省人民代表大会常务委员会关于批准《贵阳市城镇生活垃圾分类管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184c2557c520fb1",
+   "title": "黔常备〔2022〕18号--关于《贵阳市城镇生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184c2558cfb0fb3",
+   "title": "黔常备〔2022〕18号--贵州省人民代表大会法制委员会关于《贵阳市城镇生活垃圾分类管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184c2559ec1103d",
+   "title": "黔常备〔2022〕18号--关于《贵阳市城镇生活垃圾分类管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2022-08-15",
+ "sxrq": "2022-09-15",
+ "title": "贵阳市城镇生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

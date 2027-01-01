@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818194a5cf290194de326f21619f",
+ "ossFile": {
+  "ossWordPath": "prod/20250122/351a71da671a40dc81030fe255f19940.docx",
+  "ossWordOfdPath": "prod/20250122/351a71da671a40dc81030fe255f19940.ofd",
+  "ossWordOfdSize": 138761,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194e4c37d673177",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4c31bc93168",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4c357793171",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194e4c342205dff",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4c32f19316a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4c3918e317b",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2025-01-22",
+ "sxrq": "2025-02-28",
+ "title": "广州市数据条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

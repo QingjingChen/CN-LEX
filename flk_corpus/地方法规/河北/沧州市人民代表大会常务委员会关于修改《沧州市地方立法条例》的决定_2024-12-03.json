@@ -1,0 +1,69 @@
+{
+ "bbbs": "20b4ed3d2ebc414c91685e51572b1eca",
+ "ossFile": {
+  "ossWordPath": "prod/20241203/0cf8f0d45fea469dae8a59c187ea05cd.docx",
+  "ossWordOfdPath": "prod/20241203/0cf8f0d45fea469dae8a59c187ea05cd.ofd",
+  "ossWordOfdSize": 92519,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01940223ed7109a8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019402239afa099b",
+   "title": "关于批准《沧州市人民代表大会常务委员会关于修改〈沧州市地方立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01940223daa10931",
+   "title": "关于《沧州市人民代表大会常务委员会关于修改〈沧州市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01940223b1840929",
+   "title": "关于《沧州市人民代表大会常务委员会关于修改〈沧州市地方立法条例〉的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01940223c631092f",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba6200715a01648c6892b902b6",
+   "title": "沧州市地方立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2024-12-03",
+ "sxrq": "2025-01-01",
+ "title": "沧州市人民代表大会常务委员会关于修改《沧州市地方立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

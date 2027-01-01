@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf247b7b3f61",
+ "ossFile": {
+  "ossWordPath": "prod/20181122/cf80f4c6373649338a615b39e53da633.docx",
+  "ossWordOfdPath": "prod/20181122/cf80f4c6373649338a615b39e53da633.ofd",
+  "ossWordOfdSize": 113656,
+  "ossPdfPath": "prod/20181122/d1bf5352ef1e41148d76fe25f219ac26.pdf",
+  "ossPdfOfdPath": "prod/20181122/d1bf5352ef1e41148d76fe25f219ac26.ofd",
+  "ossPdfOfdSize": 289478
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d1e4f9d4bf24930ab43479c99485719",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181868d6808018692768bf90004",
+   "title": "上海市计量监督管理条例",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf247b7b3f61",
+   "title": "上海市计量监督管理条例",
+   "gbrq": "2018-11-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb5887cc075c",
+   "title": "上海市计量监督管理条例",
+   "gbrq": "2017-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285cd5011c10",
+   "title": "上海市计量监督管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2018-11-22",
+ "sxrq": "2019-01-01",
+ "title": "上海市计量监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

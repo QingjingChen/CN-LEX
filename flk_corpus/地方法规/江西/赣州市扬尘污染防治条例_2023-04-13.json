@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff8081818a1cb709018a2c1de7e15842",
+ "ossFile": {
+  "ossWordPath": "prod/20230413/7f9bdc6aaaeb446a92d411806591e8c1.docx",
+  "ossWordOfdPath": "prod/20230413/7f9bdc6aaaeb446a92d411806591e8c1.ofd",
+  "ossWordOfdSize": 165153,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0abb42fd24ea4675b083eaa02b428d27",
+   "title": "赣州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a1e8b379017f24",
+   "title": "赣州市扬尘污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a1cb709018a2c1de7e15842",
+   "title": "赣州市扬尘污染防治条例",
+   "gbrq": "2023-04-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01948c9f84680da1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9f637b0d93",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f79af3fff",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9f6e5b0d97",
+   "title": "（草案二次审议稿）修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f73f33ffa",
+   "title": "（草案）修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9f68a70d95",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f8a43400b",
+   "title": "江西省人大法制委员会关于《南昌市梅岭风景名胜区条例（修订）》等4件地方性法规审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f8fce400f",
+   "title": "江西省人大法制委员会关于《南昌市梅岭风景名胜区条例（修订）》等4件地方性法规审查意见的补充报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2023-04-13",
+ "sxrq": "2023-05-01",
+ "title": "赣州市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

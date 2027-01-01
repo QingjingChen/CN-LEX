@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817e00906b017e2efa3fb37c94",
+ "ossFile": {
+  "ossWordPath": "prod/20211215/9571c50c063c4d08b3afcaa5c1e7a147.docx",
+  "ossWordOfdPath": "prod/20211215/9571c50c063c4d08b3afcaa5c1e7a147.ofd",
+  "ossWordOfdSize": 111085,
+  "ossPdfPath": "prod/20211215/5a48169b35a8462487486520a0b081fd.pdf",
+  "ossPdfOfdPath": "prod/20211215/5a48169b35a8462487486520a0b081fd.ofd",
+  "ossPdfOfdSize": 707915
+ },
+ "xgwj": [
+  {
+   "bbbs": "e757589fcc5748af9533c451718a946f",
+   "title": "阜新市人民代表大会常务委员会关于修改《阜新市农村垃圾治理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0d850eb250499",
+   "title": "阜新市农村垃圾治理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e2efa3fb37c94",
+   "title": "阜新市农村垃圾治理条例",
+   "gbrq": "2021-12-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017edda929530480",
+   "title": "阜新市农村垃圾治理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edda8e53c00e7",
+   "title": "阜新市农村垃圾治理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edda9064a047b",
+   "title": "阜新市农村垃圾治理条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edda913300452",
+   "title": "阜新市农村垃圾治理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edda8feac0478",
+   "title": "阜新市农村垃圾治理条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edda8ed7f0475",
+   "title": "阜新市农村垃圾治理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜新市人民代表大会常务委员会",
+ "gbrq": "2021-12-15",
+ "sxrq": "2022-01-01",
+ "title": "阜新市农村垃圾治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

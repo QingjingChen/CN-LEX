@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff8081817cac46cf017cbb3628c814c7",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/916ff6bb7e484188bdad44b34106e736.docx",
+  "ossWordOfdPath": "prod/20210929/916ff6bb7e484188bdad44b34106e736.ofd",
+  "ossWordOfdSize": 137867,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac46cf017cbb362cb314cd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb362ecb14d0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb36300e1563",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb362d6914e1",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127ce10e80e14",
+   "title": "广东省海域使用管理条例"
+  },
+  {
+   "bbbs": "ff808081736ba74201740a0503be518f",
+   "title": "广东省建设工程质量管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612837183d769c",
+   "title": "广东省城镇房屋租赁条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282b52a86e4d",
+   "title": "广东省森林防火条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285715e61664",
+   "title": "广东省建设工程监理条例"
+  },
+  {
+   "bbbs": "ff80808175265dd40175641a70fe2f49",
+   "title": "广东省粮食安全保障条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e4b61d23bc",
+   "title": "广东省道路运输条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127efa4412f72",
+   "title": "广东省华侨权益保护条例"
+  },
+  {
+   "bbbs": "ff808081752b7d4301766ac04f4f7f04",
+   "title": "广东省水污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省城镇房屋租赁条例》等九项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

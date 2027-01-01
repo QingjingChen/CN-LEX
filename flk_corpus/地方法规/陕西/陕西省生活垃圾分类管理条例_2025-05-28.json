@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181971b83ab01975e85d812082b",
+ "ossFile": {
+  "ossWordPath": "prod/20250528/fbea23ca6177452a83cc64a758c601fe.docx",
+  "ossWordOfdPath": "prod/20250528/fbea23ca6177452a83cc64a758c601fe.ofd",
+  "ossWordOfdSize": 174151,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60f1037c033744598896fb331857f371",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省渭河保护条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a15dd2748c10ac",
+   "title": "陕西省生活垃圾分类管理条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab01975e85d812082b",
+   "title": "陕西省生活垃圾分类管理条例",
+   "gbrq": "2025-05-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197688c017b2b90",
+   "title": "《陕西省生活垃圾分类管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197688beb512b8b",
+   "title": "《陕西省生活垃圾分类管理条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197688bb97c24dc",
+   "title": "《陕西省生活垃圾分类管理条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197688bd6d924df",
+   "title": "《陕西省生活垃圾分类管理条例》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197688ba3b224da",
+   "title": "《陕西省生活垃圾分类管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2025-05-28",
+ "sxrq": "2025-07-01",
+ "title": "陕西省生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

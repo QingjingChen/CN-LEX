@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818187aa33300187bc6fc99f550c",
+ "ossFile": {
+  "ossWordPath": "prod/20230330/dbcc0d6b1b15499dbc8295fcf1c65f50.docx",
+  "ossWordOfdPath": "prod/20230330/dbcc0d6b1b15499dbc8295fcf1c65f50.ofd",
+  "ossWordOfdSize": 189409,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d768bf53e4c",
+   "title": "四川省土壤污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187aa33300187bc6fc99f550c",
+   "title": "四川省土壤污染防治条例",
+   "gbrq": "2023-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187eb34969a0a88",
+   "title": "土壤条例第十四届第2号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187eb346fd97ba0",
+   "title": "关于《四川省土壤污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187eb345caa0a82",
+   "title": "关于《四川省土壤污染防治条例（草案修改稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187eb3446b37b9d",
+   "title": "四川省人大法制委员会关于《四川省土壤污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2023-03-30",
+ "sxrq": "2023-07-01",
+ "title": "四川省土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

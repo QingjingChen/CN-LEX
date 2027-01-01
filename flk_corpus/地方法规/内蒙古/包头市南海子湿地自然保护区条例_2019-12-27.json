@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8080816fbc57c10170d2a4efe47dac",
+ "ossFile": {
+  "ossWordPath": "prod/20191227/6983441b45a84dbf980b896fb6b4228a.doc",
+  "ossWordOfdPath": "prod/20191227/6983441b45a84dbf980b896fb6b4228a.ofd",
+  "ossWordOfdSize": 129281,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fe97f6222e774627b37eab7180e5418f",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市未成年人保护条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056dcf3c176fc",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907350630190917d44c1762e",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2024-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170d2a4efe47dac",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2019-12-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282a69916d53",
+   "title": "包头市南海子湿地自然保护区条例",
+   "gbrq": "2008-04-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d321930793ab7",
+   "title": "公告第10号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d321938993aba",
+   "title": "关于修改包头市南海子湿地自然保护区条例的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d321949704334",
+   "title": "关于批准修改包头市南海子湿地自然保护区条例的决定的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d321950b63ac0",
+   "title": "关于修改包头市南海子湿地自然保护区条例的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d321942b03630",
+   "title": "关于包头市南海子湿地自然保护区条例修正案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d32195918433b",
+   "title": "关于修改包头市南海子湿地自然保护区条例的决定审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2019-12-27",
+ "sxrq": "2019-12-27",
+ "title": "包头市南海子湿地自然保护区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

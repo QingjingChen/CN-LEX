@@ -1,0 +1,124 @@
+{
+ "bbbs": "ff808181821b2629018223715a5123c1",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/ce2636126deb469eb96e193701c72534.doc",
+  "ossWordOfdPath": "prod/20220623/ce2636126deb469eb96e193701c72534.ofd",
+  "ossWordOfdSize": 167779,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17342a8144db48c9a015516bc2409f8a",
+   "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0478cd57a7948",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b2629018223715a5123c1",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f88017862398ed6095e",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+   "gbrq": "2021-02-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebba67bcf1e4f",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280acbe14bf7",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+   "gbrq": "2013-11-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183cab1964833e8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cab12c2533db",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cab1689933e0",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cab1792a33e9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cab1a3dc33ea",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cab1af7933f8",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cab1bbe733fc",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cab1c8a733f1",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市实施《中华人民共和国循环经济促进法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

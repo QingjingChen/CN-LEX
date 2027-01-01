@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817fbb5c82017fd8c8e6b7580e",
+ "ossFile": {
+  "ossWordPath": "prod/20220118/d6e56242e19b4ea885df85588fe3a20d.docx",
+  "ossWordOfdPath": "prod/20220118/d6e56242e19b4ea885df85588fe3a20d.ofd",
+  "ossWordOfdSize": 109455,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe93264017fe96f6dee011c",
+   "title": "忻州市机动车停车管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93264017fe96f3cd0010d",
+   "title": "忻州市机动车停车管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe96f54f707c6",
+   "title": "忻州市机动车停车管理条例（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93264017fe96f4d600113",
+   "title": "忻州市机动车停车管理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "忻州市人民代表大会常务委员会",
+ "gbrq": "2022-01-18",
+ "sxrq": "2022-05-01",
+ "title": "忻州市机动车停车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

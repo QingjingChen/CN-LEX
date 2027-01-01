@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24e05b018caf4821d62c6d",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/91f74fa098d24432becc7be237196090.docx",
+  "ossWordOfdPath": "prod/20231201/91f74fa098d24432becc7be237196090.ofd",
+  "ossWordOfdSize": 155499,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cd36c36a9390e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd36c8a9e15ee",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市城乡供水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd36c5f5015eb",
+   "title": "关于《德州市城乡供水条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd36c769738cb",
+   "title": "关于《德州市城乡供水条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-01-01",
+ "title": "德州市城乡供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

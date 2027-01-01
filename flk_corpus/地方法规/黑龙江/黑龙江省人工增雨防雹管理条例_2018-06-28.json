@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808081752b7d430176181dd0d242e8",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/b4faa093f3fa4b8eb492f1e22decfd65.docx",
+  "ossWordOfdPath": "prod/20180628/b4faa093f3fa4b8eb492f1e22decfd65.ofd",
+  "ossWordOfdSize": 119039,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "78c04fc5b1ac406da5b6f44a2333f7a4",
+   "title": "黑龙江省人民代表大会常务委员会关于修改和废止《黑龙江省体育发展条例》等15部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d430176181dd0d242e8",
+   "title": "黑龙江省人工增雨防雹管理条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d43017617f7b53c425c",
+   "title": "黑龙江省人工增雨防雹管理条例",
+   "gbrq": "2013-12-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612842a81a0221",
+   "title": "黑龙江省人工增雨防雹管理条例",
+   "gbrq": "2002-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d99571baa58b4dc8a1d351220ba23d92",
+   "title": "公告第7号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "10cd15d317364c0a9f10c418fd814968",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fc36adc1e8de4a7d832b660702f2ae16",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28112927c4d6459a9f93585727f1b0b7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e25777208ca4268a35955efd779134d",
+   "title": "法规清理审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "黑龙江省人工增雨防雹管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

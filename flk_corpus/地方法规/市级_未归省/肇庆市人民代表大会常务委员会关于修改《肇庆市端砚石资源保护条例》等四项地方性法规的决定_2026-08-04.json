@@ -1,0 +1,73 @@
+{
+ "bbbs": "41ac20d2f5154d9b8bf47cd95abfa45d",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/2c5136bc1ef0400ab48d8b58c88cc6ec.docx",
+  "ossWordOfdPath": "prod/20260804/2c5136bc1ef0400ab48d8b58c88cc6ec.ofd",
+  "ossWordOfdSize": 100060,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "10cac88ecdde4157b8694448a52905d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f2e75852f8e848d59df51c79724c84bd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "68a28f09fa9544359d6533f3bd8598bb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dbfea5808288428ab670b7836bf0767c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e75f880178fd8a0faf4f89",
+   "title": "肇庆市城市生活垃圾分类管理条例"
+  },
+  {
+   "bbbs": "ff808181927f0e7b01965c83078177a8",
+   "title": "肇庆市农业水污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5b965c6ae1301673fbe5a4a17e2",
+   "title": "肇庆市端砚石资源保护条例"
+  },
+  {
+   "bbbs": "ff808181927f127601965c8eae8e1b14",
+   "title": "肇庆市扬尘污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市端砚石资源保护条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

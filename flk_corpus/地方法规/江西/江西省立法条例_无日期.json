@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612860fe3d2020",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a8d84abcc8ba4ed0972b5ca2253e748c.docx",
+  "ossWordOfdPath": "prod/19700101/a8d84abcc8ba4ed0972b5ca2253e748c.ofd",
+  "ossWordOfdSize": 139358,
+  "ossPdfPath": "prod/19700101/ac08a09eee3c46bcbf8db4bd4d91f506.pdf",
+  "ossPdfOfdPath": "prod/19700101/ac08a09eee3c46bcbf8db4bd4d91f506.ofd",
+  "ossPdfOfdSize": 3917787
+ },
+ "xgwj": [
+  {
+   "bbbs": "89152f6df91a4400b1c07e5b507210ce",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01960f19f7e73062",
+   "title": "江西省立法条例",
+   "gbrq": "2025-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d4101920aa58da83b6e",
+   "title": "江西省立法条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612860fe3d2020",
+   "title": "江西省立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "江西省立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

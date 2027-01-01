@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec02ea66a702a",
+ "ossFile": {
+  "ossWordPath": "prod/20180123/fa78cb3b9489459089c510765dd89b14.docx",
+  "ossWordOfdPath": "prod/20180123/fa78cb3b9489459089c510765dd89b14.ofd",
+  "ossWordOfdSize": 122191,
+  "ossPdfPath": "prod/20180123/03e06f465b9e42cdb87bcb2d19de14bb.pdf",
+  "ossPdfOfdPath": "prod/20180123/03e06f465b9e42cdb87bcb2d19de14bb.ofd",
+  "ossPdfOfdSize": 2722531
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba742017423e232ce6fac",
+   "title": "山东省农业机械管理条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec02ea66a702a",
+   "title": "山东省农业机械管理条例",
+   "gbrq": "2018-01-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612842ed880268",
+   "title": "山东省农业机械管理条例",
+   "gbrq": "2005-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-01-23",
+ "sxrq": "2018-01-23",
+ "title": "山东省农业机械管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

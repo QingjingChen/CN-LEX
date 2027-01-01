@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d283644017d371245e73a3c",
+ "ossFile": {
+  "ossWordPath": "prod/20211026/7feef1af45134f64a9d105c3455f493e.doc",
+  "ossWordOfdPath": "prod/20211026/7feef1af45134f64a9d105c3455f493e.ofd",
+  "ossWordOfdSize": 167723,
+  "ossPdfPath": "prod/20211026/6a189b91fd384ef2aaa09f9cb08102f7.pdf",
+  "ossPdfOfdPath": "prod/20211026/6a189b91fd384ef2aaa09f9cb08102f7.ofd",
+  "ossPdfOfdSize": 316162
+ },
+ "xgwj": [
+  {
+   "bbbs": "2080d2c8ddf54a94a9ea86e5fc44aa68",
+   "title": "龙岩市人民代表大会常务委员会关于修改《龙岩市文明行为促进条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a19b7af4e40aff",
+   "title": "龙岩市扬尘污染防治条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283644017d371245e73a3c",
+   "title": "龙岩市扬尘污染防治条例",
+   "gbrq": "2021-10-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f82fc017d7acfa26c139d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7acf83a213f0",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市扬尘污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7acf8f301399",
+   "title": "关于《龙岩市扬尘污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7acfb011139f",
+   "title": "关于《福州市脱胎漆技艺保护规定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2021-10-26",
+ "sxrq": "2021-12-01",
+ "title": "龙岩市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

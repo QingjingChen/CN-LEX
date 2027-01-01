@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818793dad60187977a62601d59",
+ "ossFile": {
+  "ossWordPath": "prod/20230330/9f51a224e18a4a9f9a41138e0d112d1a.docx",
+  "ossWordOfdPath": "prod/20230330/9f51a224e18a4a9f9a41138e0d112d1a.ofd",
+  "ossWordOfdSize": 160897,
+  "ossPdfPath": "prod/20230330/1ac830c2dcfe47ddb823b1b9a4487e48.pdf",
+  "ossPdfOfdPath": "prod/20230330/1ac830c2dcfe47ddb823b1b9a4487e48.ofd",
+  "ossPdfOfdSize": 3515110
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187977a62601d59",
+   "title": "临沂市供热条例",
+   "gbrq": "2023-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282a7c026d67",
+   "title": "临沂市供热条例",
+   "gbrq": "2017-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187e4225e2f087c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fdbe66247646b",
+   "title": "临沂市人民代表大会常务委员会关于修改《临沂市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018be0897f843678",
+   "title": "临沂市人民代表大会常务委员会关于修改《临沂市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187e41fae27799d",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市人民代表大会常务委员会关于修改〈临沂市供热条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187e421434579a2",
+   "title": "关于《临沂市供热条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187e4203c3c432b",
+   "title": "关于《临沂市供热条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2023-03-30",
+ "sxrq": "2023-05-01",
+ "title": "临沂市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

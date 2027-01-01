@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818180929401818a94ad265fc0",
+ "ossFile": {
+  "ossWordPath": "prod/20220527/0579e562165649fe8280e08857166b2c.docx",
+  "ossWordOfdPath": "prod/20220527/0579e562165649fe8280e08857166b2c.ofd",
+  "ossWordOfdSize": 71403,
+  "ossPdfPath": "prod/20220527/82af3c20f6d9431695e60b9ffde04f3f.pdf",
+  "ossPdfOfdPath": "prod/20220527/82af3c20f6d9431695e60b9ffde04f3f.ofd",
+  "ossPdfOfdSize": 833891
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181a876f6dc0044",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181a876cdab0040",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181a876b2dd07f1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-05-27",
+ "sxrq": "2022-05-27",
+ "title": "河北省餐饮服务从业人员佩戴口罩规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

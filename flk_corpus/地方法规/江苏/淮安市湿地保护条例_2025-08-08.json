@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818198a7eafa0198f3a898e86a3b",
+ "ossFile": {
+  "ossWordPath": "prod/20250808/e291f3d30c634cdc8ee8579bfeaae550.docx",
+  "ossWordOfdPath": "prod/20250808/e291f3d30c634cdc8ee8579bfeaae550.ofd",
+  "ossWordOfdSize": 150254,
+  "ossPdfPath": "prod/20250808/684226306e5a49c8a501af9614566b18.PDF",
+  "ossPdfOfdPath": "prod/20250808/684226306e5a49c8a501af9614566b18.ofd",
+  "ossPdfOfdSize": 4319110
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198f3a898e86a3b",
+   "title": "淮安市湿地保护条例",
+   "gbrq": "2025-08-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181d821ec0181fa9065e66be0",
+   "title": "淮安市湿地保护条例",
+   "gbrq": "2021-06-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01990828b1822979",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市湿地保护条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01990827634e28d4",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市湿地保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01990828b810297d",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市湿地保护条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301990828bdb728eb",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市湿地保护条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301990828c56c28f0",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市湿地保护条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2025-08-08",
+ "sxrq": "2025-08-08",
+ "title": "淮安市湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

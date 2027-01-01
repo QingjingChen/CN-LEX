@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff8081818703df1a018708805eb921ce",
+ "ossFile": {
+  "ossWordPath": "prod/20230222/07e71dc0840d43ff9fbb6840d2ad1b84.doc",
+  "ossWordOfdPath": "prod/20230222/07e71dc0840d43ff9fbb6840d2ad1b84.ofd",
+  "ossWordOfdSize": 111976,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a2af05341b89488f8f3a2579bf8977b0",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门经济特区水资源条例》等三部法规和废止《厦门大屿岛白鹭自然保护区管理办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a0d2fff63e7264",
+   "title": "厦门经济特区机动车排气污染防治条例",
+   "gbrq": "2026-08-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818703df1a018708805eb921ce",
+   "title": "厦门经济特区机动车排气污染防治条例",
+   "gbrq": "2023-02-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eac3b1b0c2587",
+   "title": "厦门经济特区机动车排气污染防治条例",
+   "gbrq": "2019-10-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e736d12661",
+   "title": "厦门经济特区机动车排气污染防治条例",
+   "gbrq": "2011-10-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187ac26422a7213",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187ac255c433bdc",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门经济特区机动车排气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa6e31cc0140",
+   "title": "厦门市人民政府关于提请审议《厦门经济特区机动车排气污染防治条例（修正草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa6e1ad4013e",
+   "title": "厦门市人民代表大会法制委员会关于《厦门经济特区机动车排气污染防治条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa6e6ee60148",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改厦门经济特区机动车排气污染防治条例的决定》中变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187ac26722c3bfb",
+   "title": "厦门市人民代表大会城市建设环境资源委员会关于《厦门经济特区机动车排气污染防治条例（修正草案）》的初审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187ac26876d721b",
+   "title": "厦门市人民代表大会法制委员会关于《厦门市人民代表大会常务委员会关于修改厦门经济特区机动车排气污染防治条例的决定(草案表决稿)》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2023-02-22",
+ "sxrq": "2023-02-22",
+ "title": "厦门经济特区机动车排气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba688825240168e0e317d70cfd",
+ "ossFile": {
+  "ossWordPath": "prod/20100113/e4da72bda0e54e9282c524bf60389861.docx",
+  "ossWordOfdPath": "prod/20100113/e4da72bda0e54e9282c524bf60389861.ofd",
+  "ossWordOfdSize": 133029,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4fb90781b55b401e99a58c7eecac4c3a",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1f7df1fa13014",
+   "title": "杭州市环境噪声管理条例",
+   "gbrq": "2026-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168e0e317d70cfd",
+   "title": "杭州市环境噪声管理条例",
+   "gbrq": "2010-01-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2010-01-13",
+ "sxrq": null,
+ "title": "杭州市环境噪声管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

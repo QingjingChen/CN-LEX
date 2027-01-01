@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818187c29b500187e4c1e3294c29",
+ "ossFile": {
+  "ossWordPath": "prod/20230418/b6b09c84933c4fda9684699bd21592c0.docx",
+  "ossWordOfdPath": "prod/20230418/b6b09c84933c4fda9684699bd21592c0.ofd",
+  "ossWordOfdSize": 209950,
+  "ossPdfPath": "prod/20230418/6d96ad2d101442eaaa15e4e723ec8c13.pdf",
+  "ossPdfOfdPath": "prod/20230418/6d96ad2d101442eaaa15e4e723ec8c13.ofd",
+  "ossPdfOfdSize": 1259188
+ },
+ "xgwj": [
+  {
+   "bbbs": "9ea9fa39a04c42bf9b555fbd8f3e2692",
+   "title": "嘉峪关市人民代表大会常务委员会关于修改《嘉峪关市物业服务管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0190918f222706d6",
+   "title": "嘉峪关市物业服务管理条例",
+   "gbrq": "2024-06-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500187e4c1e3294c29",
+   "title": "嘉峪关市物业服务管理条例",
+   "gbrq": "2023-04-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d018870fe98a935e2",
+   "title": "嘉峪关市物业服务管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018870fe3c1e35d4",
+   "title": "嘉峪关市物业服务管理条例的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018870fe63783504",
+   "title": "嘉峪关市物业服务管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018870fe4ea535d6",
+   "title": "嘉峪关市物业服务管理条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018870fe866934f3",
+   "title": "嘉峪关市物业服务管理条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "嘉峪关市人民代表大会常务委员会",
+ "gbrq": "2023-04-18",
+ "sxrq": "2023-05-01",
+ "title": "嘉峪关市物业服务管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80808176f4df370176f548c21f00ab",
+ "ossFile": {
+  "ossWordPath": "prod/20201204/a83855b9483f42a6b153a14e4e8a4cc1.doc",
+  "ossWordOfdPath": "prod/20201204/a83855b9483f42a6b153a14e4e8a4cc1.ofd",
+  "ossWordOfdSize": 161490,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01854c722d8a580f",
+   "title": "珠海经济特区安全生产条例",
+   "gbrq": "2022-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176f4df370176f548c21f00ab",
+   "title": "珠海经济特区安全生产条例",
+   "gbrq": "2020-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612826437968c5",
+   "title": "珠海经济特区安全生产条例",
+   "gbrq": "2016-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac2ab8017cbb864e3d1718",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb8650ed169c",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb864ff41699",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb864f8f171a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2020-12-04",
+ "sxrq": "2020-12-04",
+ "title": "珠海经济特区安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

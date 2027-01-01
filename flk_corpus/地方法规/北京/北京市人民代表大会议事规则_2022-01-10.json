@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8081817e768578017e7687758400de",
+ "ossFile": {
+  "ossWordPath": "prod/20220110/95884d81520b4bf5a235b7444d33374b.doc",
+  "ossWordOfdPath": "prod/20220110/95884d81520b4bf5a235b7444d33374b.ofd",
+  "ossWordOfdSize": 144843,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e768578017e7687758400de",
+   "title": "北京市人民代表大会议事规则",
+   "gbrq": "2022-01-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612877bb5d35ae",
+   "title": "北京市人民代表大会议事规则",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b6cd8017ed3759d570ada",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017ed369907d0acb",
+   "title": "常委会修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed3751d7d0ae7",
+   "title": "人代会修订草案的说明 ",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017ed3757e200ad5",
+   "title": "人代会修订草案的说明 ",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed36984770ade",
+   "title": "常委会修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed36978880ada",
+   "title": "人代会审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed375b57c0aef",
+   "title": "人代会表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed36ac1017ed375b7090012",
+   "title": "人代会表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会",
+ "gbrq": "2022-01-10",
+ "sxrq": "2022-01-10",
+ "title": "北京市人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127ca05950ac1",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/89f7fcfdb04e475eb9e6cd38b87b79ac.docx",
+  "ossWordOfdPath": "prod/20100917/89f7fcfdb04e475eb9e6cd38b87b79ac.ofd",
+  "ossWordOfdSize": 215810,
+  "ossPdfPath": "prod/20100917/c62209f2033f4d7c9572c538160c8328.pdf",
+  "ossPdfOfdPath": "prod/20100917/c62209f2033f4d7c9572c538160c8328.ofd",
+  "ossPdfOfdSize": 965211
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150444501915a3da75418da",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2024-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300f309650768",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ca05950ac1",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": "2011-01-01",
+ "title": "贵州省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818225750b01826831bad744f2",
+ "ossFile": {
+  "ossWordPath": "prod/20220729/f1aaac83b6c442c2a82f64beed74d108.doc",
+  "ossWordOfdPath": "prod/20220729/f1aaac83b6c442c2a82f64beed74d108.ofd",
+  "ossWordOfdSize": 230638,
+  "ossPdfPath": "prod/20220729/e42cc006e4c74aba96bb8d71ef3dd46f.pdf",
+  "ossPdfOfdPath": "prod/20220729/e42cc006e4c74aba96bb8d71ef3dd46f.ofd",
+  "ossPdfOfdSize": 3558625
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818225750b01826831bad744f2",
+   "title": "浙江省道路运输条例",
+   "gbrq": "2022-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f7c7ef3852",
+   "title": "浙江省道路运输条例",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb114018363feea4d0300",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省道路运输条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018363fe94a5032b",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省道路运输条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018363fed2780304",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省道路运输条例》的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2022-07-29",
+ "sxrq": "2022-10-01",
+ "title": "浙江省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

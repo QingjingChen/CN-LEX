@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818774f7500187884414935ba5",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/e00b665b97974d4d9abfa0ab237ce999.doc",
+  "ossWordOfdPath": "prod/20230403/e00b665b97974d4d9abfa0ab237ce999.ofd",
+  "ossWordOfdSize": 89266,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187a34be2c37048",
+   "title": "山南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187a34bb0b13a31",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《山南市沙棘林保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187a34bc0187042",
+   "title": "关于《山南市沙棘林保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187a34bf6613a35",
+   "title": "关于《山南市沙棘林保护条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187a34c04ee704c",
+   "title": "山南市人大常委会关于报请批准《山南市沙棘林保护条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山南市人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-05-01",
+ "title": "山南市沙棘林保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

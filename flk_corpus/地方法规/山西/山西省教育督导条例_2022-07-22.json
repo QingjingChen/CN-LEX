@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818185c0c24e0185c417cd591ba3",
+ "ossFile": {
+  "ossWordPath": "prod/20220722/9505860933954bfabd69b97c0dcecb1d.docx",
+  "ossWordOfdPath": "prod/20220722/9505860933954bfabd69b97c0dcecb1d.ofd",
+  "ossWordOfdSize": 155459,
+  "ossPdfPath": "prod/20220722/87a568ad8fb540a2844fff7c072306f2.pdf",
+  "ossPdfOfdPath": "prod/20220722/87a568ad8fb540a2844fff7c072306f2.ofd",
+  "ossPdfOfdSize": 2191780
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6ee018638d09f0305d0",
+   "title": "山西省人民代表大会常务委员会公告（第一百一十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed619018638d0af500600",
+   "title": "山西省人民代表大会常务委员会公告（第一百一十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018638d061d605cc",
+   "title": "关于《山西省教育督导条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed619018638d0721905f7",
+   "title": "关于《山西省教育督导条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed674018638d0453f05ba",
+   "title": "山西省人大法制委员会关于《山西省教育督导条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018638d052ce05cb",
+   "title": "山西省人大法制委员会关于《山西省教育督导条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2022-07-22",
+ "sxrq": "2022-10-01",
+ "title": "山西省教育督导条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818199e72d6e019a3255fc4929dd",
+ "ossFile": {
+  "ossWordPath": "prod/20251017/f3c9daa6492f41d389baad7f4aaec292.docx",
+  "ossWordOfdPath": "prod/20251017/f3c9daa6492f41d389baad7f4aaec292.ofd",
+  "ossWordOfdSize": 191707,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bb46f334f1194a8ebe9455d4ed8168e5",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市生态环境保护条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05721d74947aa",
+   "title": "鄂尔多斯市生态环境保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a3255fc4929dd",
+   "title": "鄂尔多斯市生态环境保护条例",
+   "gbrq": "2025-10-17",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbadfae017cbb9179de0778",
+   "title": "鄂尔多斯市环境保护条例",
+   "gbrq": "2021-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161289302c7499c",
+   "title": "鄂尔多斯市环境保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a57fd6c430cf1",
+   "title": "鄂尔多斯市第五届人民代表大会常务委员会公告第七十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fd4cb40cd2",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市绿色矿山建设管理条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fd5a390cdf",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市绿色矿山建设管理条例〉等4件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fd665f0ceb",
+   "title": "关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市绿色矿山建设管理条例〉等4件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fd61120ce5",
+   "title": "鄂尔多斯市人民代表大会法制委员会关于《鄂尔多斯市绿色矿山建设管理条例》等4件地方性法规（修正草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fd72660cf7",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市绿色矿山建设管理条例〉等4件地方性法规的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2025-10-17",
+ "sxrq": "2025-10-17",
+ "title": "鄂尔多斯市生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

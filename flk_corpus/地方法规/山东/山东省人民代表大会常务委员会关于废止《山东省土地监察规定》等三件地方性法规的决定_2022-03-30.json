@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818093af5c0180db8dea7a2ca7",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/994aed02e9d445eeb81dc7b8f35b365c.docx",
+  "ossWordOfdPath": "prod/20220330/994aed02e9d445eeb81dc7b8f35b365c.ofd",
+  "ossWordOfdSize": 29943,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ad8e2b0180db907f771455",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180db9099422d9b",
+   "title": "关于《〈山东省机动车排气污染防治条例〉等四件地方性法规修正案（草案）》和《〈山东省土地监察规定〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612826c0c9695d",
+   "title": "山东省农村集体经济承包合同管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161284af6ae09ce",
+   "title": "山东省城市国有土地使用权出让转让规划管理办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d890851783",
+   "title": "山东省土地监察规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "山东省人民代表大会常务委员会关于废止《山东省土地监察规定》等三件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

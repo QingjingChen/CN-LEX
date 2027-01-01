@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818182b5a31a0182c4393ed21316",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/aef276b9f7064b559347d9ad30fea8aa.docx",
+  "ossWordOfdPath": "prod/20220728/aef276b9f7064b559347d9ad30fea8aa.ofd",
+  "ossWordOfdSize": 110235,
+  "ossPdfPath": "prod/20220728/4ab20d11f3e94e06b4969b06ddbdc69d.pdf",
+  "ossPdfOfdPath": "prod/20220728/4ab20d11f3e94e06b4969b06ddbdc69d.ofd",
+  "ossPdfOfdSize": 1888923
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c220182d377e86d02aa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182d3782bac02be",
+   "title": "关于《山东省人民代表大会常务委员会关于加强山东现代水网建设的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182d3785e8202c1",
+   "title": "关于《山东省人民代表大会常务委员会关于加强山东现代水网建设的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-07-28",
+ "title": "山东省人民代表大会常务委员会关于加强山东现代水网建设的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

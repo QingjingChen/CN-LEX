@@ -1,0 +1,37 @@
+{
+ "bbbs": "4028abcc61277793016128600ce51f31",
+ "ossFile": {
+  "ossWordPath": "prod/20101226/0302e18e2df54f05aef417f96cd10d0f.docx",
+  "ossWordOfdPath": "prod/20101226/0302e18e2df54f05aef417f96cd10d0f.ofd",
+  "ossWordOfdSize": 142375,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183cb3dec4c34a8",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2010-12-26",
+ "sxrq": "2010-12-26",
+ "title": "武汉市外商投资企业管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818996d8fa0189a0bffc0e0cf9",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/8e21c921b37f4e249d18587d0b5073ce.docx",
+  "ossWordOfdPath": "prod/20230530/8e21c921b37f4e249d18587d0b5073ce.ofd",
+  "ossWordOfdSize": 116905,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b65a96261197b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b65a930df1885",
+   "title": "草案说明 ",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b65a905a11884",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-05-30",
+ "title": "吉林省人民代表大会常务委员会关于促进肉牛产业发展的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

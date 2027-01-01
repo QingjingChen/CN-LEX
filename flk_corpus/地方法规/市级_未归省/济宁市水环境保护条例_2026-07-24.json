@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a023e561335f3a",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/faa4162b9adf42d488431713de0e56fe.docx",
+  "ossWordOfdPath": "prod/20260724/faa4162b9adf42d488431713de0e56fe.ofd",
+  "ossWordOfdSize": 189899,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023e561335f3a",
+   "title": "济宁市水环境保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880177ec840cbb06b0",
+   "title": "济宁市水环境保护条例",
+   "gbrq": "2021-01-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a738f9357f814f39a4fb85ebbc3b7e66",
+   "title": "济宁市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e98393d554a742dda5ba7a1158708e4a",
+   "title": "济宁市人民代表大会常务委员会关于修改《济宁市泗河保护管理条例》《济宁市大气污染防治条例》《济宁市水环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "857865b0347e4baa9e9b206c577d8d10",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市人民代表大会常务委员会关于修改〈济宁市泗河保护管理条例〉〈济宁市大气污染防治条例〉〈济宁市水环境保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d15718b143c14611a5c5a40f169a2161",
+   "title": "关于《〈济宁市泗河保护管理条例〉等三件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5caf2e5b60954ccd87cc468f0cee8c27",
+   "title": "关于《〈济宁市泗河保护管理条例〉等三件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "济宁市水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

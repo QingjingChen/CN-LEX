@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081713927d10171871cb72b63d1",
+ "ossFile": {
+  "ossWordPath": "prod/20200320/06d4592b4e184be5be302fa98b7f996d.docx",
+  "ossWordOfdPath": "prod/20200320/06d4592b4e184be5be302fa98b7f996d.ofd",
+  "ossWordOfdSize": 127449,
+  "ossPdfPath": "prod/20200320/2861122f546e498aa8136c4984cf9d85.pdf",
+  "ossPdfOfdPath": "prod/20200320/2861122f546e498aa8136c4984cf9d85.ofd",
+  "ossPdfOfdSize": 262520
+ },
+ "xgwj": [
+  {
+   "bbbs": "9b24fb89e5f3411fa9709f13770acdf3",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省科学技术普及条例》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0460d7c5f1f70",
+   "title": "福建省实施《中华人民共和国会计法》办法",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d10171871cb72b63d1",
+   "title": "福建省实施《中华人民共和国会计法》办法",
+   "gbrq": "2020-03-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2020-03-20",
+ "sxrq": "2020-03-20",
+ "title": "福建省实施《中华人民共和国会计法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

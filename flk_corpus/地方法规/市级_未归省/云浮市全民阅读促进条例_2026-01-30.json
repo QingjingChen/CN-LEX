@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819c46fcc5019c4fcaeaf63241",
+ "ossFile": {
+  "ossWordPath": "prod/20260130/2787ec8455ff4db3847a32983304edc4.docx",
+  "ossWordOfdPath": "prod/20260130/2787ec8455ff4db3847a32983304edc4.ofd",
+  "ossWordOfdSize": 132564,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "46658a0c70144af0a815c3927821a651",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2ee6c99f5374430b9f6a420c1168374",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d35c1a1b76c74996bbc34e9ceac8f921",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f598ff9dead4a2492f1ebc150efac62",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2a2aa8a3e974d4ebf845b85d7beaab1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8fa628b984f94fc98f1605c80ce883cc",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2026-01-30",
+ "sxrq": "2026-02-01",
+ "title": "云浮市全民阅读促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

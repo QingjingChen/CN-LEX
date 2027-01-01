@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb93f29a1a7c",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/bdfeb69bb4624016b604be0320c07aee.doc",
+  "ossWordOfdPath": "prod/20181123/bdfeb69bb4624016b604be0320c07aee.ofd",
+  "ossWordOfdSize": 125233,
+  "ossPdfPath": "prod/20181123/858bb95a304b44c6b43d18791bcfb83d.PDF",
+  "ossPdfOfdPath": "prod/20181123/858bb95a304b44c6b43d18791bcfb83d.ofd",
+  "ossPdfOfdSize": 11273134
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bba3b1a1606",
+   "title": "江苏省湖泊保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccac579f14a3c",
+   "title": "江苏省湖泊保护条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb93f29a1a7c",
+   "title": "江苏省湖泊保护条例",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612835f92875df",
+   "title": "江苏省湖泊保护条例",
+   "gbrq": "2012-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2018-11-23",
+ "title": "江苏省湖泊保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

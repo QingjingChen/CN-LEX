@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf04ce01a20b18305163e8",
+ "ossFile": {
+  "ossWordPath": "prod/20261009/d223fd17317544f9b3392899700f83ff.docx",
+  "ossWordOfdPath": "prod/20261009/d223fd17317544f9b3392899700f83ff.ofd",
+  "ossWordOfdSize": 139374,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b18305163e8",
+   "title": "惠州市西枝江水系水质保护条例",
+   "gbrq": "2026-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016bdb6f56c83092",
+   "title": "惠州市西枝江水系水质保护条例",
+   "gbrq": "2019-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e53f5b2448",
+   "title": "惠州市西枝江水系水质保护条例",
+   "gbrq": "2016-04-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "97ff1a54523745bbb0c9c593a51d2e88",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7e18c7e8e5894063a4c3fb86b639130a",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1058a84cad5946aeadbe814779f06f9f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c152bb5262d1402c8d78e7909b53c4b5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27d68612d31f4f4d9999695cef56e120",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "惠州市人民代表大会",
+ "gbrq": "2026-10-09",
+ "sxrq": "2026-10-09",
+ "title": "惠州市西枝江水系水质保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

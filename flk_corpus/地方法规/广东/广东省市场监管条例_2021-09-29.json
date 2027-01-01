@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817ca25a70017ca5d4e60c08c6",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/168dc4b69ff349d2ad88cc48fb4f67db.docx",
+  "ossWordOfdPath": "prod/20210929/168dc4b69ff349d2ad88cc48fb4f67db.ofd",
+  "ossWordOfdSize": 172539,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca25a70017ca5d4e60c08c6",
+   "title": "广东省市场监管条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e3b36e22be",
+   "title": "广东省市场监管条例",
+   "gbrq": "2016-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac3b2d017cba68061813a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cba6808631436",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cba6809ac1439",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-12-01",
+ "title": "广东省市场监管条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

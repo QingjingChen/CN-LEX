@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818199e72c4f019a75f609d67a5e",
+ "ossFile": {
+  "ossWordPath": "prod/20251015/f747b6bac66d491d991890ecc6ec42bf.docx",
+  "ossWordOfdPath": "prod/20251015/f747b6bac66d491d991890ecc6ec42bf.ofd",
+  "ossWordOfdSize": 213588,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "d5c0eab659064ea2855387e4060fdff5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e7f0f3c4abfb4f0faca72c2a064ca9f8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6c7578ea68644536ba9d8b3cbbfa8895",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "509cef86bbd0449bae046454d0dade14",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "25434dacbe3f4a1c804ace7e71114f4e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dd6a10d6395e4f87882a9a505304f434",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2025-10-15",
+ "sxrq": "2025-12-01",
+ "title": "广州市国土空间规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

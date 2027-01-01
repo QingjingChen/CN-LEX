@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816f21a161016f279274cd1025",
+ "ossFile": {
+  "ossWordPath": "prod/20171204/f8b57b90d5654caf86720936c1158ee8.doc",
+  "ossWordOfdPath": "prod/20171204/f8b57b90d5654caf86720936c1158ee8.ofd",
+  "ossWordOfdSize": 173400,
+  "ossPdfPath": "prod/20171204/5954e8eb735f47ddaf0505b13b196eb5.pdf",
+  "ossPdfOfdPath": "prod/20171204/5954e8eb735f47ddaf0505b13b196eb5.ofd",
+  "ossPdfOfdSize": 467790
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817dea9c18017deb0ffe85004d",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市客运出租汽车服务管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68a44017dc74e2ed80530",
+   "title": "太原市客运出租汽车服务管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f21a161016f279274cd1025",
+   "title": "太原市客运出租汽车服务管理条例",
+   "gbrq": "2017-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2017-12-04",
+ "sxrq": "2017-12-04",
+ "title": "太原市客运出租汽车服务管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

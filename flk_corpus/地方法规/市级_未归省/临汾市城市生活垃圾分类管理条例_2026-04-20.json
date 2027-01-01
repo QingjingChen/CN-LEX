@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819e48b44c019e6ddb2b4238c9",
+ "ossFile": {
+  "ossWordPath": "prod/20260420/e264dc88b98345079fd98fbae3e2593d.docx",
+  "ossWordOfdPath": "prod/20260420/e264dc88b98345079fd98fbae3e2593d.ofd",
+  "ossWordOfdSize": 155657,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "44a9f24245f04e70aa9ed5f365ac02b4",
+   "title": "临汾市人民代表大会常务委员会公告（第27号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9c47178d5d1c4f228fd8bc3d6e9073c3",
+   "title": "省人大常委会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b7964cdb570c4a13868b63abc76c1215",
+   "title": "关于《临汾市城市生活垃圾分类管理条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4dc8501a9df4b3faa4f77cd5b0d53aa",
+   "title": "省人大法制委审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a0df1b5571e74e8b96606dccee055c74",
+   "title": "市人大法制委审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临汾市人民代表大会常务委员会",
+ "gbrq": "2026-04-20",
+ "sxrq": "2026-07-01",
+ "title": "临汾市城市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

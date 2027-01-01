@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081819150415e019192c9031a3ff4",
+ "ossFile": {
+  "ossWordPath": "prod/20240805/b6164a1ed309493cad336985b7b63b65.docx",
+  "ossWordOfdPath": "prod/20240805/b6164a1ed309493cad336985b7b63b65.ofd",
+  "ossWordOfdSize": 170136,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bb6523f2fd16428db141717cf64a10f3",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市供水条例》《包头市供热条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056db4adc76bf",
+   "title": "包头市供水条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019bda52928f4285",
+   "title": "包头市供水条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150415e019192c9031a3ff4",
+   "title": "包头市供水条例",
+   "gbrq": "2024-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287d62f4388b",
+   "title": "包头市供水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901919cfc817e676e",
+   "title": "包头市第十六届人民代表大会常务委员会公告第二十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01919cfa2e81684f",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市水土保持条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901919cfc8799676f",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《包头市人民代表大会常务委员会关于修改〈包头市水土保持条例〉等3件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901919cfc8cf96774",
+   "title": "关于《包头市人民代表大会常务委员会关于修改〈包头市水土保持条例〉等3件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001919cfc945970c6",
+   "title": "包头市人民代表大会法制委员会关于《包头市水土保持条例》等3件地方性法规（修正草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01919cfc97eb6916",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《包头市人民代表大会常务委员会关于修改〈包头市水土保持条例〉等3件地方性法规的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2024-08-05",
+ "sxrq": "2024-08-05",
+ "title": "包头市供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181a22bc20001a28331f0502504",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/25b18fbf26c64d34b7627b619a5a75bc.docx",
+  "ossWordOfdPath": "prod/20261127/25b18fbf26c64d34b7627b619a5a75bc.ofd",
+  "ossWordOfdSize": 113352,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a28331f0502504",
+   "title": "北京市实施《中华人民共和国渔业法》办法",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286efc9d2d2c",
+   "title": "北京市实施《中华人民共和国渔业法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e531fe052b7d4148b63ee00213ac1030",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9601b2197364e6ba0b5ee325a13c7df",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2a969ff73ff14b6db840ac53b93acf02",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7bc2c3b874194332b1ad298325144644",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2026-11-27",
+ "title": "北京市实施《中华人民共和国渔业法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

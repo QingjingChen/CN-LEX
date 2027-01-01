@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff8081817e3404aa017e43ef73081581",
+ "ossFile": {
+  "ossWordPath": "prod/20211213/2d61e1b9d32e4115b7aa0c548903f37c.docx",
+  "ossWordOfdPath": "prod/20211213/2d61e1b9d32e4115b7aa0c548903f37c.ofd",
+  "ossWordOfdSize": 176450,
+  "ossPdfPath": "prod/20211213/bf3fee1daf8045bca99738bccd8978ed.pdf",
+  "ossPdfOfdPath": "prod/20211213/bf3fee1daf8045bca99738bccd8978ed.ofd",
+  "ossPdfOfdSize": 4863318
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e3404aa017e43ef73081581",
+   "title": "三亚市山体保护条例",
+   "gbrq": "2021-12-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280c952e4d0d",
+   "title": "三亚市山体保护条例",
+   "gbrq": "2016-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e6c4d1f017e768b477705fd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e768b54d70603",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e768afb6a05f7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e768b2ea805f7",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4949017e768b1ea505c2",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e768b0e0b05f2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2c63a1c1a24",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2021-12-13",
+ "sxrq": "2021-12-13",
+ "title": "三亚市山体保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

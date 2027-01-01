@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817ca77d41017cb653b5e912dd",
+ "ossFile": {
+  "ossWordPath": "prod/20211009/8594fdcb986842f9a3b3b518abebf6fb.doc",
+  "ossWordOfdPath": "prod/20211009/8594fdcb986842f9a3b3b518abebf6fb.ofd",
+  "ossWordOfdSize": 237556,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cbc73b2017cbc7dfce10005",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cbc7e2c130011",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cbc7e247c0006",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc5d24017cbc7e2aa80010",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cbc7e2658000b",
+   "title": "草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc5d24017cbc7e28e4000c",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-10-09",
+ "sxrq": "2021-12-01",
+ "title": "珠海经济特区突发公共卫生事件应急条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

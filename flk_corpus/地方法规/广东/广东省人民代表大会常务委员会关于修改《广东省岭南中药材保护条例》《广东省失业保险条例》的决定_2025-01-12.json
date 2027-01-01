@@ -1,0 +1,65 @@
+{
+ "bbbs": "ad91ed4f1878430fa076a73563422ced",
+ "ossFile": {
+  "ossWordPath": "prod/20250112/a4f82c1bad1f47e8aa6c47ee50508a09.docx",
+  "ossWordOfdPath": "prod/20250112/a4f82c1bad1f47e8aa6c47ee50508a09.ofd",
+  "ossWordOfdSize": 67497,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197f82abba67cd8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197f82ad3f82557",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f82afe617cdd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f82aea0d7cda",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818181668bed0181709be70746c0",
+   "title": "广东省失业保险条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e89b1e27de",
+   "title": "广东省岭南中药材保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-01-12",
+ "sxrq": "2025-01-12",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省岭南中药材保护条例》《广东省失业保险条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d2837d2017d370d055d4476",
+ "ossFile": {
+  "ossWordPath": "prod/20211026/775c12747f16456bb4f3888c23c0a232.doc",
+  "ossWordOfdPath": "prod/20211026/775c12747f16456bb4f3888c23c0a232.ofd",
+  "ossWordOfdSize": 196125,
+  "ossPdfPath": "prod/20211026/03b206ad02f44690986de837bd96d39f.pdf",
+  "ossPdfOfdPath": "prod/20211026/03b206ad02f44690986de837bd96d39f.ofd",
+  "ossPdfOfdSize": 338245
+ },
+ "xgwj": [
+  {
+   "bbbs": "024629a36583415fb9989e96e7719b83",
+   "title": "莆田市人民代表大会常务委员会关于修改《莆田市东圳库区水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a055881f36350f",
+   "title": "莆田市木兰溪流域保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d370d055d4476",
+   "title": "莆田市木兰溪流域保护条例",
+   "gbrq": "2021-10-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f82fc017d7ac549e41381",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7ac533970290",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市木兰溪流域保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7ac5399f137d",
+   "title": "关于《莆田市木兰溪流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7ac552b41383",
+   "title": "关于《福州市脱胎漆技艺保护规定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2021-10-26",
+ "sxrq": "2021-12-01",
+ "title": "莆田市木兰溪流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "4028abcc6127779301612853ae761345",
+ "ossFile": {
+  "ossWordPath": "prod/20050109/30501af2844545cfbdd6cac268945d1b.docx",
+  "ossWordOfdPath": "prod/20050109/30501af2844545cfbdd6cac268945d1b.ofd",
+  "ossWordOfdSize": 121423,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "483a5565b1014e00ba525cddc1aec9d6",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ca4f9c95f5147",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018cce2eeade62b2",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612853ae761345",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2005-01-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d283474017d457f361c652f",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2002-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f23601809c4a5e5d023a",
+   "title": "公告36号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809c4a6e440266",
+   "title": "河北省人民代表大会常务委员会关于第二批废止地方性法规中若干行政许可规定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f23601809c4a3ef60234",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a5701809c4a2dc80304",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2005-01-09",
+ "sxrq": "2005-01-09",
+ "title": "河北省实施《中华人民共和国气象法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181798d3c3b01799c37fccc071d",
+ "ossFile": {
+  "ossWordPath": "prod/20210430/f66b83cc86a14beaaaf66702e0988a5c.doc",
+  "ossWordOfdPath": "prod/20210430/f66b83cc86a14beaaaf66702e0988a5c.ofd",
+  "ossWordOfdSize": 123088,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f03f5aaf3198431196511cdeae896ab1",
+   "title": "黄石市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a032bcc8df2953",
+   "title": "黄石市矿山生态修复条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181798d3c3b01799c37fccc071d",
+   "title": "黄石市矿山生态修复条例",
+   "gbrq": "2021-04-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b4e9497017b57190e160184",
+   "title": "附件1 黄石市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b571906fc0178",
+   "title": "附件3 湖北省人民代表大会常务委员会关于批准《黄石市矿山生态修复条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b57190b5201aa",
+   "title": "附件4 黄石市人民代表大会常务委员会关于《黄石市矿山生态修复条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b57190948017b",
+   "title": "附件5 湖北省人民代表大会法制委员会关于《黄石市矿山生态修复条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b57190a84017e",
+   "title": "附件6 湖北省人民代表大会法制委员会关于《黄石市矿山生态修复条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b57190f2c0187",
+   "title": "附件8 湖北省人民代表大会常务委员会关于黄石市人民代表大会常务委员会报请批准《黄石市矿山生态修复条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b57190ff501af",
+   "title": "附件7 黄石市人民代表大会常务委员会关于报请批准《黄石市矿山生态修复条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄石市人民代表大会常务委员会",
+ "gbrq": "2021-04-30",
+ "sxrq": "2021-07-01",
+ "title": "黄石市矿山生态修复条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

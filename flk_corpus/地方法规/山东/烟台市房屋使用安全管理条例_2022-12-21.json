@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181862eda2a01863534b74f26a5",
+ "ossFile": {
+  "ossWordPath": "prod/20221221/f4a1fce9451d480184ec8c07e652dfe6.docx",
+  "ossWordOfdPath": "prod/20221221/f4a1fce9451d480184ec8c07e652dfe6.ofd",
+  "ossWordOfdSize": 147196,
+  "ossPdfPath": "prod/20221221/72457a42ed804b77a485e7da459aa85a.pdf",
+  "ossPdfOfdPath": "prod/20221221/72457a42ed804b77a485e7da459aa85a.ofd",
+  "ossPdfOfdSize": 3593246
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818648dfdd01864a3d2b3300cd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a3d6f8400d7",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市房屋使用安全管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a3d4e8f00e8",
+   "title": "关于《烟台市房屋使用安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a3d609c00d4",
+   "title": "关于《烟台市房屋使用安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2022-12-21",
+ "sxrq": "2023-01-01",
+ "title": "烟台市房屋使用安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081818234ccb501828aae1ff72531",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/8b722db9877645e6a903759bfff88ce9.docx",
+  "ossWordOfdPath": "prod/20220601/8b722db9877645e6a903759bfff88ce9.ofd",
+  "ossWordOfdSize": 96716,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181826bc2d001828aae7d230cc6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828aae9caa0cca",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828aaed9270ccd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828aaebdae2538",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817cbae2b2017cbfa1683d10fd",
+   "title": "广东省公路条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8b8c82801",
+   "title": "广东省全民义务植树条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285059fe101e",
+   "title": "广东省土地权属纠纷处理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127eabb702a3d",
+   "title": "广东省林木林地权属争议调解处理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-06-01",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省土地权属纠纷处理条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818180641f88018064f5f99206f8",
+ "ossFile": {
+  "ossWordPath": "prod/20211019/db9c07c3f5da4c7f93690320f58dbbbd.doc",
+  "ossWordOfdPath": "prod/20211019/db9c07c3f5da4c7f93690320f58dbbbd.ofd",
+  "ossWordOfdSize": 172769,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c2e4b88c8acd4d2d9f59cbc4593a7710",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市大气污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05722a4b93a4f",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01940089fcf0023e",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2024-12-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180641f88018064f5f99206f8",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2021-10-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016db4ac5fd466ad",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2019-09-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181eb65630181ebce3898005c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181ebd0b70d006a",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65630181ebd0a18a006c",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181ebce6e94005f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb5b8f0181ebd089340062",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb5b8f0181ebce85aa005e",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2021-10-19",
+ "sxrq": "2021-10-19",
+ "title": "鄂尔多斯市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

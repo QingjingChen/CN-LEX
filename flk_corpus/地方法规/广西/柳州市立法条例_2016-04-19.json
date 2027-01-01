@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c3406a041c",
+ "ossFile": {
+  "ossWordPath": "prod/20160419/c97f44dffdc44d56bfb1b048c20bcf32.docx",
+  "ossWordOfdPath": "prod/20160419/c97f44dffdc44d56bfb1b048c20bcf32.ofd",
+  "ossWordOfdSize": 129614,
+  "ossPdfPath": "prod/20160419/4855071532d74092b84763813ec909bb.pdf",
+  "ossPdfOfdPath": "prod/20160419/4855071532d74092b84763813ec909bb.ofd",
+  "ossPdfOfdSize": 7351551
+ },
+ "xgwj": [
+  {
+   "bbbs": "17cd5bda39264fff86768cf077714d7c",
+   "title": "柳州市人民代表大会关于修改《柳州市立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b89730197bff6ab767c11",
+   "title": "柳州市立法条例",
+   "gbrq": "2025-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3406a041c",
+   "title": "柳州市立法条例",
+   "gbrq": "2016-04-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "柳州市人民代表大会",
+ "gbrq": "2016-04-19",
+ "sxrq": "2016-04-19",
+ "title": "柳州市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

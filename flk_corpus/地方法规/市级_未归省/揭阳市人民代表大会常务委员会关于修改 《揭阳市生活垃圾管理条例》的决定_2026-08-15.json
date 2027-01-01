@@ -1,0 +1,61 @@
+{
+ "bbbs": "03a11213600a48c698164360560fc41f",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/3c72214fc284486c96573fe1e36efd9f.docx",
+  "ossWordOfdPath": "prod/20260815/3c72214fc284486c96573fe1e36efd9f.ofd",
+  "ossWordOfdSize": 169474,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8c8ba090062f4f928043d205495ec69f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b428d373abb34a47ae06941ab60fa691",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ffe285af60b64817a7f6e4f5ecf653f0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2e4197db601f4422b3fb3384d68b26e4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb6200722a01646ec7aa4a00f2",
+   "title": "揭阳市生活垃圾管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "揭阳市人民代表大会常务委员会关于修改 《揭阳市生活垃圾管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

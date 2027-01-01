@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819cf9f588019db9443b824df0",
+ "ossFile": {
+  "ossWordPath": "prod/20260331/a88897a9776243b49f440c5b88f8b7d3.docx",
+  "ossWordOfdPath": "prod/20260331/a88897a9776243b49f440c5b88f8b7d3.ofd",
+  "ossWordOfdSize": 221783,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019db9443b824df0",
+   "title": "青岛市旅游条例",
+   "gbrq": "2026-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f245c9f017f24bc0e7b080f",
+   "title": "青岛市旅游条例",
+   "gbrq": "2022-01-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127df439e1e1e",
+   "title": "青岛市旅游条例",
+   "gbrq": "2010-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "17fb81fc1abc4180849eac5c02eca59d",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8f4be4bb5f734dbfaaf73a733aab615b",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市旅游条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cae8d1cd42184187b46b9b6a52fdfc47",
+   "title": "关于《青岛市旅游条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf4bc0df92f94364b3120351d7c6edc1",
+   "title": "关于《青岛市旅游条例（修订草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "79eacf566f6940148ae35054cc8eced5",
+   "title": "关于《青岛市旅游条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-03-31",
+ "sxrq": "2026-05-01",
+ "title": "青岛市旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

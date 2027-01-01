@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818182fddabe018315fc53da2904",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/191d8aa4844940e782a2a20f7c101e21.docx",
+  "ossWordOfdPath": "prod/20220728/191d8aa4844940e782a2a20f7c101e21.ofd",
+  "ossWordOfdSize": 168669,
+  "ossPdfPath": "prod/20220728/492f9a76ab1b4ca7a184e01b8efc4a0c.pdf",
+  "ossPdfOfdPath": "prod/20220728/492f9a76ab1b4ca7a184e01b8efc4a0c.ofd",
+  "ossPdfOfdSize": 965588
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8c08ad8a0f54f11a8ea6110b38dd8b6",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省大气污染防治条例》等十一部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0196dbe1f233f",
+   "title": "河北省港口污染防治条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182fddabe018315fc53da2904",
+   "title": "河北省港口污染防治条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818340093f01834109273b009e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b4701834108df3c0089",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340069e01834108bd900094",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340069e0183410898890092",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "河北省港口污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

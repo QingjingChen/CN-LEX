@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818187c29620018804e1f1834749",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/cab6522eaa8047ed916c9c34827e73c7.docx",
+  "ossWordOfdPath": "prod/20230410/cab6522eaa8047ed916c9c34827e73c7.ofd",
+  "ossWordOfdSize": 226981,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188666663fe2bec",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886666000e2b7c",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018866662d7d2aca",
+   "title": "关于《太原市历史文化名城保护条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188666619c42ab0",
+   "title": "关于《太原市历史文化名城保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-05-01",
+ "title": "太原市历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819fad31e2019feebe18a718c1",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/6075fc6d9f6148fc916cc64744e1239e.docx",
+  "ossWordOfdPath": "prod/20260811/6075fc6d9f6148fc916cc64744e1239e.ofd",
+  "ossWordOfdSize": 210162,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019feebe18a718c1",
+   "title": "西安市大气污染防治条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f88017863ef72b0118b",
+   "title": "西安市大气污染防治条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420174588e8c6e1201",
+   "title": "西安市大气污染防治条例",
+   "gbrq": "2018-02-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7efb68d8fdc34dd1b46c83457ff5df69",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bb145449b08e4eb2aa00321a7cd2564f",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e442b0f7584d44d781db4c1ea482cb4f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f17351ab82e540509ecafbbd07073cd3",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "55cb5dc1afc64ac4b59e0a1143ffca1f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "西安市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

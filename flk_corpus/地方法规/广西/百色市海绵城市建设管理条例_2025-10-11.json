@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818199e72aa4019a255dc4127fb9",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/f8eac21033724b168dce84f2dbf243ae.docx",
+  "ossWordOfdPath": "prod/20251011/f8eac21033724b168dce84f2dbf243ae.ofd",
+  "ossWordOfdSize": 111313,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a4762eaef629d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4762beac627d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4762de956294",
+   "title": "百色市人大常委会关于《百色市海绵城市建设管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4762d609628e",
+   "title": "关于《百色市海绵城市建设管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4762c8576283",
+   "title": "自治区人大法制委员会关于《百色市海绵城市建设管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4762cf406289",
+   "title": "关于《百色市海绵城市建设管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "百色市人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2026-01-01",
+ "title": "百色市海绵城市建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

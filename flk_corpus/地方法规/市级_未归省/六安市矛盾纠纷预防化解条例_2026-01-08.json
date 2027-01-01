@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c230ff2019c4556873f7e18",
+ "ossFile": {
+  "ossWordPath": "prod/20260108/3a9830f4ac34478485fa5a88471f76ad.docx",
+  "ossWordOfdPath": "prod/20260108/3a9830f4ac34478485fa5a88471f76ad.ofd",
+  "ossWordOfdSize": 107449,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4eaae3556a734521840ae4ef0e95afad",
+   "title": "六安市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a0d00a3da3264c65912fc672fcaddcf9",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5bfa76dd67e4cbdacba681c1ce1d16e",
+   "title": "关于《六安市矛盾纠纷预防化解条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a21c5bda1ac348ada44a0e69fadd4d40",
+   "title": "关于《六安市矛盾纠纷预防化解条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d46e2d9c3da4dc99b710222db10e461",
+   "title": "关于《六安市矛盾纠纷预防化解条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2026-01-08",
+ "sxrq": "2026-05-01",
+ "title": "六安市矛盾纠纷预防化解条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

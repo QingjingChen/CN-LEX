@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec086a65800fd",
+ "ossFile": {
+  "ossWordPath": "prod/20190121/9db41063e0174fe3a82e68a01c97b25f.docx",
+  "ossWordOfdPath": "prod/20190121/9db41063e0174fe3a82e68a01c97b25f.ofd",
+  "ossWordOfdSize": 179561,
+  "ossPdfPath": "prod/20190121/c5761dbf97bb4d1c9748bc1d3bc88882.PDF",
+  "ossPdfOfdPath": "prod/20190121/c5761dbf97bb4d1c9748bc1d3bc88882.ofd",
+  "ossPdfOfdSize": 4772280
+ },
+ "xgwj": [
+  {
+   "bbbs": "97f0e32ec6bc4105909e29966b381f85",
+   "title": "开封市人民代表大会常务委员会关于修改《开封市扬尘污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a080880aa91dff",
+   "title": "开封市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec086a65800fd",
+   "title": "开封市城市市容和环境卫生管理条例",
+   "gbrq": "2019-01-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d76c801666",
+   "title": "开封市城市市容和环境卫生管理条例",
+   "gbrq": "2016-08-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "开封市人民代表大会常务委员会",
+ "gbrq": "2019-01-21",
+ "sxrq": "2019-01-21",
+ "title": "开封市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

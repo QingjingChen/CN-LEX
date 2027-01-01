@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817c79349c017c8323dd86381e",
+ "ossFile": {
+  "ossWordPath": "prod/20210924/7ce2cdf5b40a4179b42b62718ca927a2.docx",
+  "ossWordOfdPath": "prod/20210924/7ce2cdf5b40a4179b42b62718ca927a2.ofd",
+  "ossWordOfdSize": 146969,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c9b51d9c6099f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b51efd90890",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b51ec63088f",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b51e930088d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b51f843089b",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9b51de7109a4",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-09-24",
+ "sxrq": "2021-09-24",
+ "title": "北京市接诉即办工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

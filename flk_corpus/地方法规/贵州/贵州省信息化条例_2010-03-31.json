@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc61277793016127dcd9521b9e",
+ "ossFile": {
+  "ossWordPath": "prod/20100331/50811954e83e4139b0ded3cf414466ad.docx",
+  "ossWordOfdPath": "prod/20100331/50811954e83e4139b0ded3cf414466ad.ofd",
+  "ossWordOfdSize": 122816,
+  "ossPdfPath": "prod/20100331/41537a9b03ac4a87851a1964e97f2923.pdf",
+  "ossPdfOfdPath": "prod/20100331/41537a9b03ac4a87851a1964e97f2923.ofd",
+  "ossPdfOfdSize": 325485
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf23b98e3f2a",
+   "title": "贵州省信息化条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dcd9521b9e",
+   "title": "贵州省信息化条例",
+   "gbrq": "2010-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-03-31",
+ "sxrq": null,
+ "title": "贵州省信息化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

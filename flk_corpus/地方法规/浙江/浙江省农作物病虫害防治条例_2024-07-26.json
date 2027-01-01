@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818191d62db00191ef69184668c5",
+ "ossFile": {
+  "ossWordPath": "prod/20240726/92adaf35b98a4fef868fe7c41278e392.docx",
+  "ossWordOfdPath": "prod/20240726/92adaf35b98a4fef868fe7c41278e392.ofd",
+  "ossWordOfdSize": 139737,
+  "ossPdfPath": "prod/20240726/0e27a63cb1c747cb827c8fad0132f97c.pdf",
+  "ossPdfOfdPath": "prod/20240726/0e27a63cb1c747cb827c8fad0132f97c.ofd",
+  "ossPdfOfdSize": 11137728
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191ef69184668c5",
+   "title": "浙江省农作物病虫害防治条例",
+   "gbrq": "2024-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859e0981944",
+   "title": "浙江省农作物病虫害防治条例",
+   "gbrq": "2011-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d5eb77ea3a53",
+   "title": "浙江省农作物病虫害防治条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b868b9101b6d",
+   "title": "关于《浙江省农作物病虫害防治条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b868b3541b79",
+   "title": "关于《浙江省农作物病虫害防治条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2024-07-26",
+ "sxrq": "2024-09-01",
+ "title": "浙江省农作物病虫害防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

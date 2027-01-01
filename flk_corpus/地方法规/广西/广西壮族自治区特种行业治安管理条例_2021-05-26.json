@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff80818179faa362017a177ef62a0fb4",
+ "ossFile": {
+  "ossWordPath": "prod/20210526/78a1093faafc4e6c92599157653c608b.docx",
+  "ossWordOfdPath": "prod/20210526/78a1093faafc4e6c92599157653c608b.ofd",
+  "ossWordOfdSize": 154719,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d09241b588264a5289ade91c425340fd",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区水利工程管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b074e00033866",
+   "title": "广西壮族自治区特种行业治安管理条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179faa362017a177ef62a0fb4",
+   "title": "广西壮族自治区特种行业治安管理条例",
+   "gbrq": "2021-05-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb1599ca364bf",
+   "title": "广西壮族自治区特种行业治安管理条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127da11f118f8",
+   "title": "广西壮族自治区特种行业治安管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a38cdf73705ec",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a38cdf5ae0563",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区实施〈中华人民共和国水法〉办法》等四件地方性法规和废止《广西壮族自治区木材运输管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a38cdfd5a056b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a38cdfebb05f5",
+   "title": "审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38ce00f305d7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2021-05-26",
+ "sxrq": "2021-05-26",
+ "title": "广西壮族自治区特种行业治安管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

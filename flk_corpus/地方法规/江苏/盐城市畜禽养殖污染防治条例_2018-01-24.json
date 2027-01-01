@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba617a3f5b0161c66d69980621",
+ "ossFile": {
+  "ossWordPath": "prod/20180124/877fd81ed31e4a52b016c2ea0c7775a5.doc",
+  "ossWordOfdPath": "prod/20180124/877fd81ed31e4a52b016c2ea0c7775a5.ofd",
+  "ossWordOfdSize": 130824,
+  "ossPdfPath": "prod/20180124/3fddd467b81f452bb9d86aa8cbdfd1c3.PDF",
+  "ossPdfOfdPath": "prod/20180124/3fddd467b81f452bb9d86aa8cbdfd1c3.ofd",
+  "ossPdfOfdSize": 3028025
+ },
+ "xgwj": [
+  {
+   "bbbs": "7ee64e981355433f91363175a62f37aa",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084d934f50cf5",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697249019b737ba745025c",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba617a3f5b0161c66d69980621",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2018-01-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2018-01-24",
+ "sxrq": "2018-05-01",
+ "title": "盐城市畜禽养殖污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

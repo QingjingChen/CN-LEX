@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c77e450859",
+ "ossFile": {
+  "ossWordPath": "prod/20160331/129cd84e0540449d8456aad36425acfb.docx",
+  "ossWordOfdPath": "prod/20160331/129cd84e0540449d8456aad36425acfb.ofd",
+  "ossWordOfdSize": 152832,
+  "ossPdfPath": "prod/20160331/83e47ed0936e487a9428d0130a540690.pdf",
+  "ossPdfOfdPath": "prod/20160331/83e47ed0936e487a9428d0130a540690.ofd",
+  "ossPdfOfdSize": 209862
+ },
+ "xgwj": [
+  {
+   "bbbs": "f786979e3bbc4db69dedc3be237c1835",
+   "title": "钦州市人民代表大会常务委员会关于修改《钦州市立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba0be4019dbdb700850c5b",
+   "title": "钦州市立法条例",
+   "gbrq": "2026-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c77e450859",
+   "title": "钦州市立法条例",
+   "gbrq": "2016-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "钦州市人民代表大会",
+ "gbrq": "2016-03-31",
+ "sxrq": "2016-04-01",
+ "title": "钦州市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

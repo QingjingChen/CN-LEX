@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818d736e08018de49f3bed10d5",
+ "ossFile": {
+  "ossWordPath": "prod/20240131/1a770a84e2824dd9bb3ab6e6e2a7b909.docx",
+  "ossWordOfdPath": "prod/20240131/1a770a84e2824dd9bb3ab6e6e2a7b909.ofd",
+  "ossWordOfdSize": 151520,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e645792b626dd",
+   "title": "岳阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e645745b826d2",
+   "title": "湖南省人民代表大会常务委员会关于批准《岳阳市居家养老服务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e64576ca62755",
+   "title": "关于《岳阳市居家养老服务条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e645759f126a9",
+   "title": "湖南省人民代表大会法制委员会关于《岳阳市居家养老服务条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "岳阳市人民代表大会常务委员会",
+ "gbrq": "2024-01-31",
+ "sxrq": "2024-03-01",
+ "title": "岳阳市居家养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

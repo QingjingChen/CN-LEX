@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d9e2664017db81482cd49eb",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/7221cf1bf8a34bf4ad42bd05b8429a2a.doc",
+  "ossWordOfdPath": "prod/20211126/7221cf1bf8a34bf4ad42bd05b8429a2a.ofd",
+  "ossWordOfdSize": 130686,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017de0ff37902e78",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de0ff1f892e72",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de0ff18672fe1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de0ff47632fe3",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de0ff4f652e7c",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "北京市国际交往语言环境建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

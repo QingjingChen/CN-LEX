@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081819b697220019b8d40d5fa282b",
+ "ossFile": {
+  "ossWordPath": "prod/20251216/5b54d8a1ba68418fb46446797b7d7321.docx",
+  "ossWordOfdPath": "prod/20251216/5b54d8a1ba68418fb46446797b7d7321.ofd",
+  "ossWordOfdSize": 139571,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c945bf161f3445ee87e0b406fea1ff09",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feecbf4be369c",
+   "title": "西安市地下水条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019b8d40d5fa282b",
+   "title": "西安市地下水条例",
+   "gbrq": "2025-12-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "543d731219204eb0861783dd5e163fa0",
+   "title": "《西安市地下水条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "edc11ac96b1244049fa699ff5228b0bd",
+   "title": "《西安市地下水条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a30ee1804d774fdd92e07b8f1a9a46ee",
+   "title": "《西安市地下水条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7c6e4c795ec34b17818f3f7a27160f85",
+   "title": "《西安市地下水条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3e8dac0c2f1c4613b46df139453cd467",
+   "title": "《西安市地下水条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3b144d9e53a48729101c7fb30aa24dc",
+   "title": "《西安市地下水条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2025-12-16",
+ "sxrq": "2026-02-01",
+ "title": "西安市地下水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181927f12760193f775e0215e96",
+ "ossFile": {
+  "ossWordPath": "prod/20241120/8293a20089aa44d68e5c4ebbd6446535.docx",
+  "ossWordOfdPath": "prod/20241120/8293a20089aa44d68e5c4ebbd6446535.ofd",
+  "ossWordOfdSize": 136983,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0194024ef1980a70",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194024f1ac70a76",
+   "title": "关于《山东省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194024f2f3a0a7a",
+   "title": "山东省人大法制委员会关于《山东省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-11-20",
+ "sxrq": "2025-01-01",
+ "title": "山东省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

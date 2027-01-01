@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54a6401a040d0dffd7dab",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/dc89bd15a661463f800a55763e0ae33d.docx",
+  "ossWordOfdPath": "prod/20260730/dc89bd15a661463f800a55763e0ae33d.ofd",
+  "ossWordOfdSize": 129286,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d0dffd7dab",
+   "title": "湖北省地质环境管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb08c913d4810",
+   "title": "湖北省地质环境管理条例",
+   "gbrq": "2018-11-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612864e46e23ce",
+   "title": "湖北省地质环境管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ac5dea75a59d4d9ea3f17da86f1639a1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d49d3cba3e8844749b7630b56b7b7a3f",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "55975017ae234c82b662fcff293630eb",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "58136a9e42a443d9b6b32fc0918b6ee7",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2b7f2a957f043a880f634df2b5ca543",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "149619bc1881457db5ae92bd72bdf9b3",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省地质环境管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

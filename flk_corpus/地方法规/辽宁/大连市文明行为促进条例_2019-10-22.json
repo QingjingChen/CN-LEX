@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081713927d1017186d5d4a96093",
+ "ossFile": {
+  "ossWordPath": "prod/20191022/fffaa4b5e28c44ca86d4605ae4508ee5.doc",
+  "ossWordOfdPath": "prod/20191022/fffaa4b5e28c44ca86d4605ae4508ee5.ofd",
+  "ossWordOfdSize": 197780,
+  "ossPdfPath": "prod/20191022/7d8004024430436aa71c7ac478ec9f08.pdf",
+  "ossPdfOfdPath": "prod/20191022/7d8004024430436aa71c7ac478ec9f08.ofd",
+  "ossPdfOfdSize": 697765
+ },
+ "xgwj": [
+  {
+   "bbbs": "61303fc76e674076a01be48cd08d5ba5",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601932ad3246c5350",
+   "title": "大连市文明行为促进条例",
+   "gbrq": "2024-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017186d5d4a96093",
+   "title": "大连市文明行为促进条例",
+   "gbrq": "2019-10-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2019-10-22",
+ "sxrq": "2020-01-01",
+ "title": "大连市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

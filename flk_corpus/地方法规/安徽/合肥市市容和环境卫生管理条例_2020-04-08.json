@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808081713927d101719693c1ca7254",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/76fc4669e7b44f019d960d4edfb8477b.docx",
+  "ossWordOfdPath": "prod/20200408/76fc4669e7b44f019d960d4edfb8477b.ofd",
+  "ossWordOfdSize": 206260,
+  "ossPdfPath": "prod/20200408/efa0432d7db24c51991345cc12c34e96.pdf",
+  "ossPdfOfdPath": "prod/20200408/efa0432d7db24c51991345cc12c34e96.ofd",
+  "ossPdfOfdSize": 308898
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e64c53e77404bef88f2d178e76b70e0",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084f95c802a38",
+   "title": "合肥市市容和环境卫生管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d101719693c1ca7254",
+   "title": "合肥市市容和环境卫生管理条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ecfe08e121373",
+   "title": "合肥市市容和环境卫生管理条例",
+   "gbrq": "2018-06-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283b7cf37ae8",
+   "title": "合肥市市容和环境卫生管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bffde1a4b7644",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e04acd85016ca",
+   "title": "合肥市人民代表大会常务委员会关于修改《合肥市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffde2f587648",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffde5f0575f4",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改〈合肥市市容和环境卫生管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffde4750764a",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改〈合肥市市容和环境卫生管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffde759e75f8",
+   "title": "关于《合肥市市容和环境卫生管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-05-01",
+ "title": "合肥市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

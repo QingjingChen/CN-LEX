@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818f19d70e018f61ed54f35ab8",
+ "ossFile": {
+  "ossWordPath": "prod/20240407/baa1300cf81649188230ff4c00c2c535.docx",
+  "ossWordOfdPath": "prod/20240407/baa1300cf81649188230ff4c00c2c535.ofd",
+  "ossWordOfdSize": 168954,
+  "ossPdfPath": "prod/20240407/c50abb88b63b4bbb933d17097fd75c96.PDF",
+  "ossPdfOfdPath": "prod/20240407/c50abb88b63b4bbb933d17097fd75c96.ofd",
+  "ossPdfOfdSize": 9381004
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d70e018f61ed54f35ab8",
+   "title": "镇江市制定地方性法规条例",
+   "gbrq": "2024-04-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3c02504a5",
+   "title": "镇江市制定地方性法规条例",
+   "gbrq": "2016-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f6fc693fe19d3",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f7a4c605226be",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f6fc699df19d5",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f6fc6a43b1995",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f6fc69e1f1993",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会",
+ "gbrq": "2024-04-07",
+ "sxrq": "2024-04-15",
+ "title": "镇江市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

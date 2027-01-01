@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0931019375f595000605",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/12c1648050af44af9bc2e70aff4d5997.docx",
+  "ossWordOfdPath": "prod/20231205/12c1648050af44af9bc2e70aff4d5997.ofd",
+  "ossWordOfdSize": 149144,
+  "ossPdfPath": "prod/20231205/30a50d59bd8c4cc4a6877f8106bd926f.pdf",
+  "ossPdfOfdPath": "prod/20231205/30a50d59bd8c4cc4a6877f8106bd926f.ofd",
+  "ossPdfOfdSize": 5233759
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019681e5d0272584",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019681e582d42539",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市地方公路条例〉和〈唐山市城市绿化管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019681e5aa8b257d",
+   "title": "关于修改《唐山市地方公路条例》和《唐山市城市绿化管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019681e596d6253b",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市地方公路条例〉和〈唐山市城市绿化管理条例〉的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019681e5e31c2586",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市地方公路条例》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-01-01",
+ "title": "唐山市农村公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

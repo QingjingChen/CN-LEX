@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818181669d240181801604430f6e",
+ "ossFile": {
+  "ossWordPath": "prod/20220525/c989a903467d4f9ea9363fb8c3c1ed5e.docx",
+  "ossWordOfdPath": "prod/20220525/c989a903467d4f9ea9363fb8c3c1ed5e.ofd",
+  "ossWordOfdSize": 145365,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181971b83ab01977ccc43836f4b",
+   "title": "北京中轴线世界文化遗产保护条例"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818e90e7018194fa445701f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea404018194fa1d0901ea",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea404018194fa0cd601e5",
+   "title": "修改情况的报告 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea404018194f9f7c801e4",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a5018194fa57f201fb",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818e90e7018194fa6c2701f6",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2022-05-25",
+ "sxrq": "2022-10-01",
+ "title": "北京中轴线文化遗产保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

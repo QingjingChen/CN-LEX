@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0558a1d112787",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/b873525aabd64815bba5ab48a5ec23e2.docx",
+  "ossWordOfdPath": "prod/20260815/b873525aabd64815bba5ab48a5ec23e2.ofd",
+  "ossWordOfdSize": 119312,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0558a1d112787",
+   "title": "莆田市河湖林田长制条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193f8134d6261c8",
+   "title": "莆田市河湖林田长制条例",
+   "gbrq": "2024-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "daa52d9bbdf04caa851d31bec2005454",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "931a969f3c144ea9a47aeec0489bce4e",
+   "title": "莆田市人民代表大会常务委员会关于修改《莆田市东圳库区水环境保护条例》等九项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "447c69d2772b419db489d37778b6fda5",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市人民代表大会常务委员会关于修改〈莆田市东圳库区水环境保护条例〉等九项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60836c3e80ec47f8aec35b55142095dd",
+   "title": "关于《莆田市人民代表大会常务委员会关于修改〈莆田市东圳库区水环境保护条例〉等九项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "87a47fd23af24ef3a4083dbe64c7abae",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市城市内河管理办法〉的决定》等三项决定审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "莆田市河湖林田长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

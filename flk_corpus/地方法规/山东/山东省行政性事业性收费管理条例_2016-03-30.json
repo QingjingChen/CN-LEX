@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283f30077eaa",
+ "ossFile": {
+  "ossWordPath": "prod/20160330/2c4e7b4ce6a44fafb187ffb89909fa68.docx",
+  "ossWordOfdPath": "prod/20160330/2c4e7b4ce6a44fafb187ffb89909fa68.ofd",
+  "ossWordOfdSize": 96077,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f8368158b63a4e269bf2440f47763c30",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def544c018df91634095415",
+   "title": "山东省行政事业性收费管理条例",
+   "gbrq": "2024-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283f30077eaa",
+   "title": "山东省行政性事业性收费管理条例",
+   "gbrq": "2016-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2016-03-30",
+ "sxrq": null,
+ "title": "山东省行政性事业性收费管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

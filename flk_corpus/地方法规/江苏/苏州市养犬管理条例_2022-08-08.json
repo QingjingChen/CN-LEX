@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818182ee3ce70182f18ce28a0634",
+ "ossFile": {
+  "ossWordPath": "prod/20220808/03a65c68f3a64d7b97016d64e30c78ce.doc",
+  "ossWordOfdPath": "prod/20220808/03a65c68f3a64d7b97016d64e30c78ce.ofd",
+  "ossWordOfdSize": 169187,
+  "ossPdfPath": "prod/20220808/908aec0e83674e1881aeef8efdb0c68c.PDF",
+  "ossPdfOfdPath": "prod/20220808/908aec0e83674e1881aeef8efdb0c68c.ofd",
+  "ossPdfOfdSize": 6098378
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182ee3ce70182f18ce28a0634",
+   "title": "苏州市养犬管理条例",
+   "gbrq": "2022-08-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b965c6ae130166a3c1441f0648",
+   "title": "苏州市养犬管理条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d08a751047",
+   "title": "苏州市养犬管理条例",
+   "gbrq": "2006-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d6001831c2c8d362ad1",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市养犬管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c01831c2af9770cf9",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d6001831c2cb2762ad3",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市养犬管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d6001831c2cd8ff2ad5",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市养犬管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c01831c2d02e30d1b",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市养犬管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2022-08-08",
+ "sxrq": "2022-10-01",
+ "title": "苏州市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

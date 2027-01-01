@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181927f12760193b49e40ac64ed",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/5a352b8a79ec43039df2d899778598fe.docx",
+  "ossWordOfdPath": "prod/20241129/5a352b8a79ec43039df2d899778598fe.ofd",
+  "ossWordOfdSize": 235882,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193b49e40ac64ed",
+   "title": "北京市优化营商环境条例",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181831d248b018320de62150586",
+   "title": "北京市优化营商环境条例",
+   "gbrq": "2022-08-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e181017234eaa9d45570",
+   "title": "北京市优化营商环境条例",
+   "gbrq": "2020-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193beba0a9a5c1a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193beb9fe355c13",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193beb9f8fe5b85",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2024-11-29",
+ "title": "北京市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

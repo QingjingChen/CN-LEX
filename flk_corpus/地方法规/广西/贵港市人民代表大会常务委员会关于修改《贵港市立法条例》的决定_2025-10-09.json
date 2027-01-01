@@ -1,0 +1,77 @@
+{
+ "bbbs": "76176a0d0da246d48cfc8f30ec4a045a",
+ "ossFile": {
+  "ossWordPath": "prod/20251009/23add97c7584435597f75bb2e0146b51.docx",
+  "ossWordOfdPath": "prod/20251009/23add97c7584435597f75bb2e0146b51.ofd",
+  "ossWordOfdSize": 140722,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a6bfbf9019a71cf7c90096b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a6bfbf9019a71ced4220957",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a6bfbf9019a71cf3f740963",
+   "title": "贵港市人大常委会关于《贵港市人民代表大会常务委员会关于修改〈贵港市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a6bfbf9019a71cf54230966",
+   "title": "关于《贵港市立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a71cf169f30c2",
+   "title": "关于《贵港市立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a71cf2b5530c5",
+   "title": "自治区人大法制委员会关于《贵港市人民代表大会常务委员会关于修改〈贵港市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127eb46972adc",
+   "title": "贵港市立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "贵港市人民代表大会常务委员会",
+ "gbrq": "2025-10-09",
+ "sxrq": "2025-10-09",
+ "title": "贵港市人民代表大会常务委员会关于修改《贵港市立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

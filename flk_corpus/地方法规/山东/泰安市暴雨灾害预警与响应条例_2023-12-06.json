@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24e05b018cafaecc523120",
+ "ossFile": {
+  "ossWordPath": "prod/20231206/d84102fe02344f8480df0fa95a49b8d3.docx",
+  "ossWordOfdPath": "prod/20231206/d84102fe02344f8480df0fa95a49b8d3.ofd",
+  "ossWordOfdSize": 150292,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cd379438038f7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd379aa853906",
+   "title": "山东省人民代表大会常务委员会关于批准《泰安市暴雨灾害预警与响应条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd3796c3338fe",
+   "title": "关于《泰安市暴雨灾害预警与响应条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd3797c8d3956",
+   "title": "泰安市人大法制委员会关于《泰安市暴雨灾害预警与响应条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd3799280395b",
+   "title": "泰安市人大法制委员会关于《泰安市暴雨灾害预警与响应条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泰安市人民代表大会常务委员会",
+ "gbrq": "2023-12-06",
+ "sxrq": "2024-01-01",
+ "title": "泰安市暴雨灾害预警与响应条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

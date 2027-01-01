@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760192b6f35b6c25bc",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/dd9f0f15329c4eb48ba123596a0d170c.docx",
+  "ossWordOfdPath": "prod/20240927/dd9f0f15329c4eb48ba123596a0d170c.ofd",
+  "ossWordOfdSize": 135102,
+  "ossPdfPath": "prod/20240927/36c0b0069fe84d549a4fe907d38ca5d4.pdf",
+  "ossPdfOfdPath": "prod/20240927/36c0b0069fe84d549a4fe907d38ca5d4.ofd",
+  "ossPdfOfdSize": 262532
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b6f35b6c25bc",
+   "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017424b81d63744e",
+   "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c3241a122c5d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192cd27aa9430ca",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省各级人民代表大会常务委员会规范性文件备案审查条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001972009ffa70de8",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省各级人民代表大会常务委员会规范性文件备案审查条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c3242d852c6b",
+   "title": "关于《福建省各级人民代表大会常务委员会规范性文件备案审查条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c32440342c6c",
+   "title": "关于《福建省各级人民代表大会常务委员会规范性文件备案审查条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2024-09-27",
+ "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

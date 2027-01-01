@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f093101929ee820855f74",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/e84daeadea124a8a9d097a1682e65c77.docx",
+  "ossWordOfdPath": "prod/20240926/e84daeadea124a8a9d097a1682e65c77.ofd",
+  "ossWordOfdSize": 131044,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193477fe0ab19f0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193477fcd681a4a",
+   "title": "关于《湖北省内部审计条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193477fb51d1a44",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省内部审计条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193477fa0d61a43",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省内部审计条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193477ff3ea1a52",
+   "title": "湖北省人民政府关于提请审议《湖北省内部审计条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193478007aa19f6",
+   "title": "湖北省人民代表大会财政经济委员会关于《湖北省内部审计条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2025-01-01",
+ "title": "湖北省内部审计条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

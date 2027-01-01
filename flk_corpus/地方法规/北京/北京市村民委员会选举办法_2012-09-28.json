@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286018ec1f3a",
+ "ossFile": {
+  "ossWordPath": "prod/20120928/eba1bce149804782b8a67c70a0b0cb39.docx",
+  "ossWordOfdPath": "prod/20120928/eba1bce149804782b8a67c70a0b0cb39.ofd",
+  "ossWordOfdSize": 128131,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081819f691991019f6f0b60af1c97",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市实施〈中华人民共和国节约能源法〉办法》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f691a4a019f6e2740271873",
+   "title": "北京市村民委员会选举办法",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286018ec1f3a",
+   "title": "北京市村民委员会选举办法",
+   "gbrq": "2012-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2012-09-28",
+ "sxrq": "2012-11-01",
+ "title": "北京市村民委员会选举办法",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

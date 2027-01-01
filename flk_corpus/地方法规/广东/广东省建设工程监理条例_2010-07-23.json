@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285715e61664",
+ "ossFile": {
+  "ossWordPath": "prod/20100723/401b17d39d4e4902ac49f7c1f3f747aa.docx",
+  "ossWordOfdPath": "prod/20100723/401b17d39d4e4902ac49f7c1f3f747aa.ofd",
+  "ossWordOfdSize": 118706,
+  "ossPdfPath": "prod/20100723/46e26301168d4fdabe70f685a7e304d0.pdf",
+  "ossPdfOfdPath": "prod/20100723/46e26301168d4fdabe70f685a7e304d0.ofd",
+  "ossPdfOfdSize": 168389
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cac46cf017cbb3628c814c7",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省城镇房屋租赁条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca258e9017ca70076250f12",
+   "title": "广东省建设工程监理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285715e61664",
+   "title": "广东省建设工程监理条例",
+   "gbrq": "2010-07-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2010-07-23",
+ "sxrq": null,
+ "title": "广东省建设工程监理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d283644017d2b649a9f0459",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/003f9e4edf9243ebbe17016bbeebb614.docx",
+  "ossWordOfdPath": "prod/20211020/003f9e4edf9243ebbe17016bbeebb614.ofd",
+  "ossWordOfdSize": 160786,
+  "ossPdfPath": "prod/20211020/7f621fe4c68546e1ac01032bf6322331.pdf",
+  "ossPdfOfdPath": "prod/20211020/7f621fe4c68546e1ac01032bf6322331.ofd",
+  "ossPdfOfdSize": 241008
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c2482ac6f0f82",
+   "title": "池州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c248255480f91",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c24827f2d0f7e",
+   "title": "关于《池州市古建筑保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c24826bec0f94",
+   "title": "关于《池州市古建筑保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c2482c64f0fa1",
+   "title": "关于《池州市古建筑保护条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "池州市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2022-01-01",
+ "title": "池州市古建筑保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

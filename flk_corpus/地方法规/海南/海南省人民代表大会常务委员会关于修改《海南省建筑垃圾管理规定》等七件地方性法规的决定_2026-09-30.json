@@ -1,0 +1,93 @@
+{
+ "bbbs": "0e6214312221459abe83af63b4bb29f8",
+ "ossFile": {
+  "ossWordPath": "prod/20260930/e256e6b228664f8880cb381db35be7fc.docx",
+  "ossWordOfdPath": "prod/20260930/e256e6b228664f8880cb381db35be7fc.ofd",
+  "ossWordOfdSize": 235062,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0cc33e8cd278466a944c8a8776f4af3f",
+   "title": "公告（海南省人民代表大会常务委员会关于修改〈海南省建筑垃圾管理规定〉等七件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "95405e3d112b40a0bda1a326f046c382",
+   "title": "关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d16c0bc6f7c40c99852d376a3ab4cb8",
+   "title": "海南省人大法制委员会关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "332b6d1d5e574a0aa30f3fbb52d23928",
+   "title": "变通说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4563619f272d48928863d760a809a605",
+   "title": "海南省人大常委会环境资源工作委员会关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161288d35fb439b",
+   "title": "海南省城乡容貌和环境卫生管理条例"
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01682ce003d40656",
+   "title": "海南省大气污染防治条例"
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccc0442855507",
+   "title": "海南省生活垃圾管理条例"
+  },
+  {
+   "bbbs": "ff808181907350630191253308de2779",
+   "title": "海南省建筑垃圾管理规定"
+  },
+  {
+   "bbbs": "ff8081817d99878a017dc1198bc864a1",
+   "title": "海南省机动车排气污染防治规定"
+  },
+  {
+   "bbbs": "ff8081819150458d0191a24ffe005058",
+   "title": "海南经济特区排污许可管理条例"
+  },
+  {
+   "bbbs": "ff808181923a4d0c019271611f113d7a",
+   "title": "海南经济特区禁止一次性不可降解塑料制品规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-09-30",
+ "sxrq": "2026-09-30",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

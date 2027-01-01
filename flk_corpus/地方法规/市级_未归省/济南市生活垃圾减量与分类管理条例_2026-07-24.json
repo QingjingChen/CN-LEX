@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a022aa61f64f19",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/4a97a758ef094d689d3a90855ddbecb1.docx",
+  "ossWordOfdPath": "prod/20260724/4a97a758ef094d689d3a90855ddbecb1.ofd",
+  "ossWordOfdSize": 186291,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a022aa61f64f19",
+   "title": "济南市生活垃圾减量与分类管理条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b689176044ad",
+   "title": "济南市生活垃圾减量与分类管理条例",
+   "gbrq": "2020-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f7b4d9427009487599588543c8519d52",
+   "title": "济南市人民代表大会常务委员会公告第41号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "417242bdc99449a78b1703d2f4f7cc0c",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "08d1d16fd3e64103b3211e2c653f79d0",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市人民代表大会常务委员会关于修改〈济南市大气污染防治条例〉等八件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "afd1cbd08cad495b8a06d120b92a064f",
+   "title": "关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》和《〈济南市城市建筑垃圾管理条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "424b3c31d0214ce4af36bd629d256a4a",
+   "title": "济南市人民代表大会法制委员会关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "济南市生活垃圾减量与分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

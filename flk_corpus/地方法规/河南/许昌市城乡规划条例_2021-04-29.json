@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181798d3c3b01799d9bf8b808d1",
+ "ossFile": {
+  "ossWordPath": "prod/20210429/62b1070792e24494936e425b3230780a.docx",
+  "ossWordOfdPath": "prod/20210429/62b1070792e24494936e425b3230780a.ofd",
+  "ossWordOfdSize": 155094,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17025fe7c3694acf831f768d0f510344",
+   "title": "许昌市人民代表大会常务委员会关于修改《许昌市城乡规划条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b9cc971603837",
+   "title": "许昌市城乡规划条例",
+   "gbrq": "2025-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181798d3c3b01799d9bf8b808d1",
+   "title": "许昌市城乡规划条例",
+   "gbrq": "2021-04-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba688825240168ad61fc420adf",
+   "title": "许昌市城乡规划条例",
+   "gbrq": "2019-01-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179eca1ec0179f3cb3f242247",
+   "title": "许昌市人民代表大会常务委员会关于修改《许昌市城乡规划条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f3cb40c6224c",
+   "title": "许昌市人民代表大会常务委员会关于修改《许昌市城乡规划条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f3cb34c22131",
+   "title": "河南省人民代表大会常务委员会关于批准《许昌市人民代表大会常务委员会关于修改〈许昌市城乡规划条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f3cb3b192241",
+   "title": "关于《许昌市人民代表大会常务委员会关于修改〈许昌市城乡规划条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f3cb395b218e",
+   "title": "关于许昌、漯河、商丘三个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f3cb3738223d",
+   "title": "关于许昌、漯河、商丘三个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "许昌市人民代表大会常务委员会",
+ "gbrq": "2021-04-29",
+ "sxrq": "2021-04-29",
+ "title": "许昌市城乡规划条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

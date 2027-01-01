@@ -1,0 +1,65 @@
+{
+ "bbbs": "e8916d4d6145450d9a84e69c2b92e85c",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/a441bbac01b445d88abf6205dc82a781.docx",
+  "ossWordOfdPath": "prod/20210729/a441bbac01b445d88abf6205dc82a781.ofd",
+  "ossWordOfdSize": 97618,
+  "ossPdfPath": "prod/20210729/ceac2ab9e36247708006b14473c9982c.pdf",
+  "ossPdfOfdPath": "prod/20210729/ceac2ab9e36247708006b14473c9982c.ofd",
+  "ossPdfOfdSize": 207802
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200184f0135a9405ec",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第七十六号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f01339a705f9",
+   "title": "关于《〈上海市街道办事处条例〉等2件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f013283a05df",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民政府关于提请审议〈上海市街道办事处条例〉等2件地方性法规修正案（草案）的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f0136a7805ef",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《上海市人民政府关于提请审议〈上海市街道办事处条例〉等2件地方性法规修正案（草案）的议案》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebc0ec9d133c9",
+   "title": "上海市城市管理行政执法条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebc023b3e3185",
+   "title": "上海市街道办事处条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-08-01",
+ "title": "上海市人民代表大会常务委员会关于修改《上海市街道办事处条例》等2件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

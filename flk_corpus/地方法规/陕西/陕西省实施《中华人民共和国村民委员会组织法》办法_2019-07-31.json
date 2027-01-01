@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817fbb5c82017fd50321f048a1",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/2a29e9a13f184e1db240cb8cbd6d40f2.doc",
+  "ossWordOfdPath": "prod/20190731/2a29e9a13f184e1db240cb8cbd6d40f2.ofd",
+  "ossWordOfdSize": 158512,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fbb5c82017fd50321f048a1",
+   "title": "陕西省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612835c28e75ae",
+   "title": "陕西省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2011-05-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe2c259017fe4a618860513",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe4a6236504da",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2c259017fe4a61d750517",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省实施《中华人民共和国村民委员会组织法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

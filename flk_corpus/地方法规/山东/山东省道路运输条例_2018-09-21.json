@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbdc74ae2c3e",
+ "ossFile": {
+  "ossWordPath": "prod/20180921/755ef6a8161b42498b7cec714d5cafa2.docx",
+  "ossWordOfdPath": "prod/20180921/755ef6a8161b42498b7cec714d5cafa2.ofd",
+  "ossWordOfdSize": 212445,
+  "ossPdfPath": "prod/20180921/c5cf7f0b13d6485e8f1e37df1b0b00a3.pdf",
+  "ossPdfOfdPath": "prod/20180921/c5cf7f0b13d6485e8f1e37df1b0b00a3.ofd",
+  "ossPdfOfdSize": 8805141
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865edc140186d8920a3423b2",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省清洁生产促进条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180adcc8a0180d11251fc6d8d",
+   "title": "山东省道路运输条例",
+   "gbrq": "2022-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176b82df1804be3",
+   "title": "山东省道路运输条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbdc74ae2c3e",
+   "title": "山东省道路运输条例",
+   "gbrq": "2018-09-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-09-21",
+ "sxrq": "2018-09-21",
+ "title": "山东省道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

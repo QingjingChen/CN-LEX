@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817e9b2546017ed8d0f4100ba4",
+ "ossFile": {
+  "ossWordPath": "prod/20220101/f02c483f9033412e9ff0663c2a58171b.docx",
+  "ossWordOfdPath": "prod/20220101/f02c483f9033412e9ff0663c2a58171b.ofd",
+  "ossWordOfdSize": 208082,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5280abfda58d4e0d88cd8741dde96fb9",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0809965d51239",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bc62f01858153a7320a4a",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2022-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b2546017ed8d0f4100ba4",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2022-01-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dcb6bc1b7e",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2015-10-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f53dfd34906be",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f53dfdd6106c0",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f53dfa69c06cc",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f53dfb54a06ba",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f53dfb00806b8",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f53dfe45e06de",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2022-01-01",
+ "sxrq": "2022-01-01",
+ "title": "郑州市轨道交通条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

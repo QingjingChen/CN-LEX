@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818a1cb709018a24ff766d20df",
+ "ossFile": {
+  "ossWordPath": "prod/20230810/efaac01f0bc14e30acfcda40cb730b5c.docx",
+  "ossWordOfdPath": "prod/20230810/efaac01f0bc14e30acfcda40cb730b5c.ofd",
+  "ossWordOfdSize": 197274,
+  "ossPdfPath": "prod/20230810/30dfc571112241db8be29ce5deeb90cb.PDF",
+  "ossPdfOfdPath": "prod/20230810/30dfc571112241db8be29ce5deeb90cb.ofd",
+  "ossPdfOfdSize": 8669328
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb709018a24ff766d20df",
+   "title": "南京市固体废物污染环境防治条例",
+   "gbrq": "2023-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfec484f6334",
+   "title": "南京市固体废物污染环境防治条例",
+   "gbrq": "2018-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ead6682a5c",
+   "title": "南京市固体废物污染环境防治条例",
+   "gbrq": "2009-04-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018a259d93c001fe",
+   "title": "南京市固体废物污染环境防治条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a259daaa801ff",
+   "title": "南京市固体废物污染环境防治条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a259de6a10200",
+   "title": "南京市固体废物污染环境防治条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a259dce7701e9",
+   "title": "南京市固体废物污染环境防治条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南京市人民代表大会常务委员会",
+ "gbrq": "2023-08-10",
+ "sxrq": "2023-10-01",
+ "title": "南京市固体废物污染环境防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

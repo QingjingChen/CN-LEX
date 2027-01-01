@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817b5e8945017b6280f56c093e",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/59ef8caa8f354749b27b0ccddca64103.docx",
+  "ossWordOfdPath": "prod/20210730/59ef8caa8f354749b27b0ccddca64103.ofd",
+  "ossWordOfdSize": 185759,
+  "ossPdfPath": "prod/20210730/249c952e0e844363a160d9e4d6173562.pdf",
+  "ossPdfOfdPath": "prod/20210730/249c952e0e844363a160d9e4d6173562.ofd",
+  "ossPdfOfdSize": 4254063
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817b6472a3017b804eae020a69",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6471a2017b804eb2160a0a",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市文物保护管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6471a2017b804eb0e40a08",
+   "title": "关于《聊城市文物保护管理条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6472a3017b804eb3120a73",
+   "title": "关于《聊城市文物保护管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-10-01",
+ "title": "聊城市文物保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

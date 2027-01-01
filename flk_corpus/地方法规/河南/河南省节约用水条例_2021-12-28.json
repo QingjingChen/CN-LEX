@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e9b236f017ed854df40772a",
+ "ossFile": {
+  "ossWordPath": "prod/20211228/80d08100083c4e5eba8415d8f755b4cb.doc",
+  "ossWordOfdPath": "prod/20211228/80d08100083c4e5eba8415d8f755b4cb.ofd",
+  "ossWordOfdSize": 167654,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3db97067e3d147998815e84ef873b68e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b4e0e39c738a0",
+   "title": "河南省节约用水条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b236f017ed854df40772a",
+   "title": "河南省节约用水条例",
+   "gbrq": "2021-12-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017eec9a6e622143",
+   "title": "河南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eec9a4f991d01",
+   "title": "关于《河南省节约用水条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eec9a41d01cff",
+   "title": "关于《河南省节约用水条例（修订草案）》审议修改情况的报告 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eec9a574f203a",
+   "title": "关于《河南省节约用水条例（修订草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eec9a390a1cfe",
+   "title": "关于《河南省节约用水条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2021-12-28",
+ "sxrq": "2022-03-01",
+ "title": "河南省节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

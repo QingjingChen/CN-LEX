@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128494faf084c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/34b26e8c80ce488c900dcf5caf245570.docx",
+  "ossWordOfdPath": "prod/19700101/34b26e8c80ce488c900dcf5caf245570.ofd",
+  "ossWordOfdSize": 166891,
+  "ossPdfPath": "prod/19700101/704cbc2c29844ed79f6df3ddf4a7f869.pdf",
+  "ossPdfOfdPath": "prod/19700101/704cbc2c29844ed79f6df3ddf4a7f869.ofd",
+  "ossPdfOfdSize": 13536082
+ },
+ "xgwj": [
+  {
+   "bbbs": "4174b116795049ad8ae80567427e8209",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市水环境保护条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191504445019193468dcc1283",
+   "title": "西安市出租汽车管理条例",
+   "gbrq": "2024-07-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128494faf084c",
+   "title": "西安市出租汽车管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "西安市出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

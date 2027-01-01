@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181971b89730197e3c5a0b37929",
+ "ossFile": {
+  "ossWordPath": "prod/20250621/e42a78212d6547faa5c8e41d08e5d8e1.docx",
+  "ossWordOfdPath": "prod/20250621/e42a78212d6547faa5c8e41d08e5d8e1.ofd",
+  "ossWordOfdSize": 146320,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b89730197e3c5a0b37929",
+   "title": "益阳市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2025-06-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176f48c2240163a",
+   "title": "益阳市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2020-04-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197f8a212d376e9",
+   "title": "益阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f8a1e8cd7d87",
+   "title": "益阳市人民代表大会常务委员会关于修改《益阳市人民代表大会及其常务委员会制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f8a1fa2c7d8a",
+   "title": "关于批准《益阳市人民代表大会常务委员会关于修改〈益阳市人民代表大会及其常务委员会制定地方性法规条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197f8a206ea261f",
+   "title": "关于《益阳市人民代表大会常务委员会关于修改〈益阳市人民代表大会及其常务委员会 制定地方性法规条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197f8a2005f76e1",
+   "title": "关于《益阳市人民代表大会常务委员会关于修改〈益阳市人民代表大会及其常务委员会制定地方性法规条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "益阳市人民代表大会",
+ "gbrq": "2025-06-21",
+ "sxrq": "2025-06-21",
+ "title": "益阳市人民代表大会及其常务委员会制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

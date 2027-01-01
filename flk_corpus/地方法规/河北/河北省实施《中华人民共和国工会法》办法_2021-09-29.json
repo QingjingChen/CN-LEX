@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817cbadfae017ccb19eff15082",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/72c19aba140b4d1fba09564beed7719e.docx",
+  "ossWordOfdPath": "prod/20210929/72c19aba140b4d1fba09564beed7719e.ofd",
+  "ossWordOfdSize": 155227,
+  "ossPdfPath": "prod/20210929/4fc594a09e4247fbbf3cdbf53cec5d35.pdf",
+  "ossPdfOfdPath": "prod/20210929/4fc594a09e4247fbbf3cdbf53cec5d35.ofd",
+  "ossPdfOfdSize": 1604796
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b8ac132c75cd",
+   "title": "河北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbadfae017ccb19eff15082",
+   "title": "河北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859ab3f190d",
+   "title": "河北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2002-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d13beca3f0f76",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bed1b71839",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff59c6fb54d7",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bebe301833",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13beb3a80f6d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省实施《中华人民共和国工会法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

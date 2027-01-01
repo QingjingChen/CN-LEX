@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016cd0e444b94788",
+ "ossFile": {
+  "ossWordPath": "prod/20190815/4aad3f17a7134bd187507d7e051185f7.docx",
+  "ossWordOfdPath": "prod/20190815/4aad3f17a7134bd187507d7e051185f7.ofd",
+  "ossWordOfdSize": 105185,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4fb90781b55b401e99a58c7eecac4c3a",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "2c90e5ba6a291d8f016cd0e444b94788",
+   "title": "杭州市机动车排气污染防治条例",
+   "gbrq": "2019-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed9e102d5a",
+   "title": "杭州市机动车排气污染防治条例",
+   "gbrq": "2010-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2019-08-15",
+ "sxrq": "2019-08-15",
+ "title": "杭州市机动车排气污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

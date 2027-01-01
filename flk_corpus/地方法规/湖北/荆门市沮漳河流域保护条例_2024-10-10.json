@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181927f0e7b0192d25e35e75728",
+ "ossFile": {
+  "ossWordPath": "prod/20241010/c468873a99464c929a417f643fa2b0ee.docx",
+  "ossWordOfdPath": "prod/20241010/c468873a99464c929a417f643fa2b0ee.ofd",
+  "ossWordOfdSize": 192500,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b2a34f4821449f090152371f5374010",
+   "title": "荆门市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a04768d8947626",
+   "title": "荆门市沮漳河流域保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0192d25e35e75728",
+   "title": "荆门市沮漳河流域保护条例",
+   "gbrq": "2024-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019343cf9d3b189d",
+   "title": "荆门市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cf4d3c18fb",
+   "title": "湖北省人民代表大会常务委员会关于批准《荆门市沮漳河流域保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cf75671901",
+   "title": "荆门市人民代表大会常务委员会关于《荆门市沮漳河流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019343cf62641898",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市沮漳河流域保护条例》修改建议的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019343cfb07918a0",
+   "title": "荆门市人民代表大会常务委员会关于报请批准《荆门市沮漳河流域保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cfc3c21911",
+   "title": "湖北省人民代表大会常务委员会关于荆门市人民代表大会常务委员会报请批准《荆门市沮漳河流域保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cfd6b81915",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市沮漳河流域保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2024-10-10",
+ "sxrq": "2025-01-01",
+ "title": "荆门市沮漳河流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

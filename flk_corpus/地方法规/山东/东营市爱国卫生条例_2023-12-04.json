@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24da9e018caf65b28c2854",
+ "ossFile": {
+  "ossWordPath": "prod/20231204/ca40abc189ac4723a652b88e6853aa76.docx",
+  "ossWordOfdPath": "prod/20231204/ca40abc189ac4723a652b88e6853aa76.ofd",
+  "ossWordOfdSize": 158310,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ccd0f4ef11085",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ccd0fb21c108f",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市爱国卫生条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ccd0f77f81088",
+   "title": "关于《东营市爱国卫生工作管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ccd0f8b9633bb",
+   "title": "关于《东营市爱国卫生工作条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ccd0f9f4c108b",
+   "title": "关于《东营市爱国卫生工作管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2023-12-04",
+ "sxrq": "2024-03-01",
+ "title": "东营市爱国卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286f5f4b2d85",
+ "ossFile": {
+  "ossWordPath": "prod/20140926/683f1408a1194e8daf25448397e71cbf.docx",
+  "ossWordOfdPath": "prod/20140926/683f1408a1194e8daf25448397e71cbf.ofd",
+  "ossWordOfdSize": 150461,
+  "ossPdfPath": "prod/20140926/91e8626474ec4035b222ab3843c8464c.pdf",
+  "ossPdfOfdPath": "prod/20140926/91e8626474ec4035b222ab3843c8464c.ofd",
+  "ossPdfOfdSize": 3737383
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181826bc2d001826d77360e0165",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808176d5d4d80176d603836f001f",
+   "title": "辽宁省城镇房地产交易管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f5f4b2d85",
+   "title": "辽宁省城镇房地产交易管理条例",
+   "gbrq": "2014-09-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2014-09-26",
+ "sxrq": "2014-09-26",
+ "title": "辽宁省城镇房地产交易管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

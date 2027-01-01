@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818188c8b06b0189293694344693",
+ "ossFile": {
+  "ossWordPath": "prod/20230608/8be9c7d87e5a4e1ca003d15ef4988270.docx",
+  "ossWordOfdPath": "prod/20230608/8be9c7d87e5a4e1ca003d15ef4988270.ofd",
+  "ossWordOfdSize": 240656,
+  "ossPdfPath": "prod/20230608/fa130652df47466c85b18de2eb9ba42f.PDF",
+  "ossPdfOfdPath": "prod/20230608/fa130652df47466c85b18de2eb9ba42f.ofd",
+  "ossPdfOfdSize": 13429310
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0189293694344693",
+   "title": "无锡市安全生产条例",
+   "gbrq": "2023-06-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb617a3f0f01618cd1f08702d5",
+   "title": "无锡市安全生产条例",
+   "gbrq": "2017-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a15ebdec231f0",
+   "title": "无锡市安全生产条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15ebf3fc31f1",
+   "title": "无锡市安全生产条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a15ec207e1e50",
+   "title": "无锡市安全生产条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15ec0b4c31f3",
+   "title": "无锡市安全生产条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2023-06-08",
+ "sxrq": "2023-07-01",
+ "title": "无锡市安全生产条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

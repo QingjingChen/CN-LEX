@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181844232f70185565e51862dad",
+ "ossFile": {
+  "ossWordPath": "prod/20221215/00ac7510fe234587b294db58777634d8.docx",
+  "ossWordOfdPath": "prod/20221215/00ac7510fe234587b294db58777634d8.ofd",
+  "ossWordOfdSize": 128162,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd1d1d99f59641a0a39d47f82c8cbba6",
+   "title": "东莞市人民代表大会常务委员会关于修改《东莞市生态文明建设促进与保障条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a2106e89543733",
+   "title": "东莞市零散工业废水管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f70185565e51862dad",
+   "title": "东莞市零散工业废水管理条例",
+   "gbrq": "2022-12-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818185567186018556efb81b0117",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556ef965e012a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018556efc9480118",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018556efda3f011c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018556efebf00120",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556efa735012d",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2022-12-15",
+ "sxrq": "2023-04-01",
+ "title": "东莞市零散工业废水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

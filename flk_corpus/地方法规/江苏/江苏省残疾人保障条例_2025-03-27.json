@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f0e7b01967b81693c48bb",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/80c83da74f9f44878ddc48137700fd0f.docx",
+  "ossWordOfdPath": "prod/20250327/80c83da74f9f44878ddc48137700fd0f.ofd",
+  "ossWordOfdSize": 186073,
+  "ossPdfPath": "prod/20250327/be0d6d8aaea24f57bb9ca4db0d7801f2.PDF",
+  "ossPdfOfdPath": "prod/20250327/be0d6d8aaea24f57bb9ca4db0d7801f2.ofd",
+  "ossPdfOfdSize": 7532575
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01967b81693c48bb",
+   "title": "江苏省残疾人保障条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb27286e51bb",
+   "title": "江苏省残疾人保障条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c877280956",
+   "title": "江苏省残疾人保障条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001967d93ce2b195f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d93784b196f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967d93e0bc1963",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d93f2d5197e",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-03-27",
+ "title": "江苏省残疾人保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817a2e2abe017a31a290d60543",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/52b82f4ab8a5412880b7e4b3cc020dd8.docx",
+  "ossWordOfdPath": "prod/20201230/52b82f4ab8a5412880b7e4b3cc020dd8.ofd",
+  "ossWordOfdSize": 137966,
+  "ossPdfPath": "prod/20201230/f978e8bca6ff454dbfdc5d85c14d7acc.pdf",
+  "ossPdfOfdPath": "prod/20201230/f978e8bca6ff454dbfdc5d85c14d7acc.ofd",
+  "ossPdfOfdSize": 418742
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a389b18630560",
+   "title": "上海市人民代表大会常务委员会公告（第五十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a389b15140545",
+   "title": "关于《上海市知识产权保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a389b13a804b6",
+   "title": "上海市人民代表大会法制委员会关于《上海市知识产权保护条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a389b114c04b4",
+   "title": "上海市人民代表大会法制委员会关于《上海市知识产权保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a389b1b54054d",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市知识产权保护条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-03-01",
+ "title": "上海市知识产权保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

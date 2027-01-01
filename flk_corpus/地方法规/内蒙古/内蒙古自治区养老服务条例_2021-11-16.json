@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817d7e729d017d9433ccb53223",
+ "ossFile": {
+  "ossWordPath": "prod/20211116/70e6035e4d8c4dfbac6f5a00b9d5a556.doc",
+  "ossWordOfdPath": "prod/20211116/70e6035e4d8c4dfbac6f5a00b9d5a556.ofd",
+  "ossWordOfdSize": 190276,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dd737b5ec2b43",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd737c7ab2b44",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dd737d9b12b52",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd737cee52b45",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-11-16",
+ "sxrq": "2022-01-01",
+ "title": "内蒙古自治区养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

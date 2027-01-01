@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081819dba1254019dcdc391302b09",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/c4ec169bbe0841b296672a4e73b94679.docx",
+  "ossWordOfdPath": "prod/20260401/c4ec169bbe0841b296672a4e73b94679.ofd",
+  "ossWordOfdSize": 252399,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dcdc391302b09",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2026-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818f19d3bc018f2cbd7ebc3f69",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2024-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b9fa4e9017bbdf2d8f35a87",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2021-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612852f0c71295",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2013-12-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d69767cc438c452797058deaccdb201c",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》《杭州市道路交通安全管理条例》两件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b68410c708f4d50b532c91cda1eebc1",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》《杭州市道路交通安全管理条例》两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "08c795c315414e50a0b21a6a150a6d2f",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》《杭州市道路交通安全管理条例》两件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "15ac8267fe5b482cac0c3663fd63bd1f",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》《杭州市道路交通安全管理条例》两件地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca96a104959048e596a18a1bb4e12944",
+   "title": "关于《杭州市促进具身智能机器人产业发展条例》等十五件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-04-01",
+ "title": "杭州市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

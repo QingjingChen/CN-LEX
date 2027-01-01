@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80808177e75f880178fc383bd547ad",
+ "ossFile": {
+  "ossWordPath": "prod/20210121/f92ee05d0b674ee1a6ae8b3cb00208db.doc",
+  "ossWordOfdPath": "prod/20210121/f92ee05d0b674ee1a6ae8b3cb00208db.ofd",
+  "ossWordOfdSize": 40524,
+  "ossPdfPath": "prod/20210121/306cf3a9891d400bb0d3a97cbe969cd7.pdf",
+  "ossPdfOfdPath": "prod/20210121/306cf3a9891d400bb0d3a97cbe969cd7.ofd",
+  "ossPdfOfdSize": 125616
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6a0501796a7d1ca0001d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796a7d20790020",
+   "title": "关于《福建省餐馆服务从业人员在呼吸传染病流行期间佩戴口罩的规定(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796a7d22580018",
+   "title": "关于《福建省餐馆服务从业人员在呼吸传染病流行期间佩戴口罩的规定(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-01-21",
+ "sxrq": "2021-02-01",
+ "title": "福建省餐饮服务从业人员佩戴口罩的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

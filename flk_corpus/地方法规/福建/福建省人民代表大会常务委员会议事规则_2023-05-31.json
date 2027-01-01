@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818188c8adb80188dcfcb1ee56e9",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/2d12e98cca3447e3bc0a2a6c041bb8c7.docx",
+  "ossWordOfdPath": "prod/20230531/2d12e98cca3447e3bc0a2a6c041bb8c7.ofd",
+  "ossWordOfdSize": 134666,
+  "ossPdfPath": "prod/20230531/96e9ea3095f54a90ae17ce67801d1f1a.pdf",
+  "ossPdfOfdPath": "prod/20230531/96e9ea3095f54a90ae17ce67801d1f1a.ofd",
+  "ossPdfOfdSize": 260263
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8adb80188dcfcb1ee56e9",
+   "title": "福建省人民代表大会常务委员会议事规则",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed13132cd2",
+   "title": "福建省人民代表大会常务委员会议事规则",
+   "gbrq": "2005-11-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445401893dcfcd9c0f8b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893dcfe4ff0f8d",
+   "title": "关于《福建省人民代表大会常务委员会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893dcffce60f91",
+   "title": "关于《福建省人民代表大会常务委员会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "福建省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

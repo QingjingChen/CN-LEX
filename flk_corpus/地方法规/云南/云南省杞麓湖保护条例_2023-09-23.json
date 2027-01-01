@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818b1e3847018b26b10050165d",
+ "ossFile": {
+  "ossWordPath": "prod/20230923/1db526bc682440a3977dda553b989762.docx",
+  "ossWordOfdPath": "prod/20230923/1db526bc682440a3977dda553b989762.ofd",
+  "ossWordOfdSize": 251517,
+  "ossPdfPath": "prod/20230923/fc9c58ff9c844a4b8ef70db8347505f6.pdf",
+  "ossPdfOfdPath": "prod/20230923/fc9c58ff9c844a4b8ef70db8347505f6.ofd",
+  "ossPdfOfdSize": 395263
+ },
+ "xgwj": [
+  {
+   "bbbs": "b0d056832f1e4e71924247ad4b8ea4a2",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省曲靖独木水库保护条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13457a065787d",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b1e3847018b26b10050165d",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2023-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba67fb093a01681166247a00f1",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e7b9b226ea",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b7b6359072458",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b7b632166231b",
+   "title": "关于《云南省杞麓湖保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b7b62fbb52432",
+   "title": "云南省人民代表大会法制委员会关于《云南省杞麓湖保护条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b7b62df36244f",
+   "title": "云南省人民代表大会法制委员会关于《云南省杞麓湖保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2023-09-23",
+ "sxrq": "2024-01-01",
+ "title": "云南省杞麓湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

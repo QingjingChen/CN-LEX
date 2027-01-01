@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612843cafc0348",
+ "ossFile": {
+  "ossWordPath": "prod/20040626/7a76421e357b4112a110264ebb2b5e41.docx",
+  "ossWordOfdPath": "prod/20040626/7a76421e357b4112a110264ebb2b5e41.ofd",
+  "ossWordOfdSize": 134036,
+  "ossPdfPath": "prod/20040626/d78ec738366544efa9131fa336479c6d.pdf",
+  "ossPdfOfdPath": "prod/20040626/d78ec738366544efa9131fa336479c6d.ofd",
+  "ossPdfOfdSize": 344009
+ },
+ "xgwj": [
+  {
+   "bbbs": "97a78dae95f8420a85b53aa037542ca4",
+   "title": "安徽省人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d1f52045e21b6",
+   "title": "安徽省基本农田保护条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612843cafc0348",
+   "title": "安徽省基本农田保护条例",
+   "gbrq": "2004-06-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2004-06-26",
+ "sxrq": "2004-07-01",
+ "title": "安徽省基本农田保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

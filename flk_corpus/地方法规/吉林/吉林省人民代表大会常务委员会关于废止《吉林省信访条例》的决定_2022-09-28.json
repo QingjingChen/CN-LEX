@@ -1,0 +1,53 @@
+{
+ "bbbs": "3bf91f608b644bcf8a23990a48f3f2a4",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/3ae195a3e72d453796f956bdb9d5ee7f.doc",
+  "ossWordOfdPath": "prod/20220928/3ae195a3e72d453796f956bdb9d5ee7f.ofd",
+  "ossWordOfdSize": 20294,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc78660184e18c498c043f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184e18c58970441",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184e18c24c40431",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283fe1fe7f60",
+   "title": "吉林省信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-09-28",
+ "title": "吉林省人民代表大会常务委员会关于废止《吉林省信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

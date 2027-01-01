@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199855afd0199933e54721edf",
+ "ossFile": {
+  "ossWordPath": "prod/20250925/4ad34b0d37854ed6a2868fbe62c882dd.docx",
+  "ossWordOfdPath": "prod/20250925/4ad34b0d37854ed6a2868fbe62c882dd.ofd",
+  "ossWordOfdSize": 101203,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019993799d970014",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019993798f867fee",
+   "title": "自治区人民政府关于《广西壮族自治区社会保障卡居民服务一卡通条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199937989eb000a",
+   "title": "自治区人大法制委员会关于《广西壮族自治区社会保障卡居民服务一卡通条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301999379a3660016",
+   "title": "自治区人大社会建设委员会关于《广西壮族自治区社会保障卡居民服务一卡通条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301999379a94a001c",
+   "title": "自治区人大法制委员会关于《广西壮族自治区社会保障卡居民服务一卡通条例（草案二次审议稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2025-09-25",
+ "sxrq": "2025-12-01",
+ "title": "广西壮族自治区社会保障卡居民服务一卡通条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

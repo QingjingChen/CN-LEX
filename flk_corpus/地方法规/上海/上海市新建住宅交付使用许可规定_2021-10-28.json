@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817f420ac8017f4f67a4f90295",
+ "ossFile": {
+  "ossWordPath": "prod/20211028/568faa63214c4697b280a0221fc7904b.docx",
+  "ossWordOfdPath": "prod/20211028/568faa63214c4697b280a0221fc7904b.ofd",
+  "ossWordOfdSize": 79247,
+  "ossPdfPath": "prod/20211028/10ac60ebefc745f4b1cc3e0855ae8417.pdf",
+  "ossPdfOfdPath": "prod/20211028/10ac60ebefc745f4b1cc3e0855ae8417.ofd",
+  "ossPdfOfdSize": 149741
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d786d36d81ab1",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4f67a4f90295",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2021-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612862bced21c8",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2016-02-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d4018464b35f8510ba",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第九十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018464b36ec30bef",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018464b3501e10b8",
+   "title": "关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018464b3410c0c1b",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-10-28",
+ "sxrq": "2021-11-01",
+ "title": "上海市新建住宅交付使用许可规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

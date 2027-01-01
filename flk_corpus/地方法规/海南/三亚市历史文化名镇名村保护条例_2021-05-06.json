@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181799df4000179b256fbbe23a4",
+ "ossFile": {
+  "ossWordPath": "prod/20210506/3c3ce3931f9747f5911adbb2b9f399e2.docx",
+  "ossWordOfdPath": "prod/20210506/3c3ce3931f9747f5911adbb2b9f399e2.ofd",
+  "ossWordOfdSize": 162565,
+  "ossPdfPath": "prod/20210506/2a7dff75ac014d0dbf7baf5a44f7066b.pdf",
+  "ossPdfOfdPath": "prod/20210506/2a7dff75ac014d0dbf7baf5a44f7066b.ofd",
+  "ossPdfOfdSize": 3622777
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179da35f9455653",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da35f0835645",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da35f66020af",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da35f44c5649",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da35f2435646",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2021-05-06",
+ "sxrq": "2021-06-01",
+ "title": "三亚市历史文化名镇名村保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081713927d1017180bbec2656b2",
+ "ossFile": {
+  "ossWordPath": "prod/20191210/81ce847678eb485e9c561020a22dbdee.docx",
+  "ossWordOfdPath": "prod/20191210/81ce847678eb485e9c561020a22dbdee.ofd",
+  "ossWordOfdSize": 130437,
+  "ossPdfPath": "prod/20191210/e076080e467b4f7cb02bac8788fb0dd9.pdf",
+  "ossPdfOfdPath": "prod/20191210/e076080e467b4f7cb02bac8788fb0dd9.ofd",
+  "ossPdfOfdSize": 2084949
+ },
+ "xgwj": [
+  {
+   "bbbs": "c5fcb821db8540c48595e173cd4f8267",
+   "title": "运城市人民代表大会常务委员会关于修改《运城市涑水河流域生态修复与保护条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a181b352f71fec",
+   "title": "运城市大气污染防治条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017180bbec2656b2",
+   "title": "运城市大气污染防治条例",
+   "gbrq": "2019-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "运城市人民代表大会常务委员会",
+ "gbrq": "2019-12-10",
+ "sxrq": "2020-03-01",
+ "title": "运城市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

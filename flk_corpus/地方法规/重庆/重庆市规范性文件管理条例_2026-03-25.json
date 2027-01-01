@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819cf9f396019d7523ab185b37",
+ "ossFile": {
+  "ossWordPath": "prod/20260325/756eb27fa310472ca60b86c8c603b908.docx",
+  "ossWordOfdPath": "prod/20260325/756eb27fa310472ca60b86c8c603b908.ofd",
+  "ossWordOfdSize": 135636,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "363d85646af149d3aaeb6fac85e548ea",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77842fd484bd4a13949ce869377f8f16",
+   "title": "重庆市人大常委会主任会议关于《重庆市规范性文件管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1ac95b0a7914f0a8164d4fc4f7c71f3",
+   "title": "重庆市人大法制委员会关于《重庆市规范性文件管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "db72f751bfff4c3592a167019b964c1c",
+   "title": "重庆市人大法制委员会关于《重庆市规范性文件管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-03-25",
+ "sxrq": "2026-06-01",
+ "title": "重庆市规范性文件管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e33524932027a",
+ "ossFile": {
+  "ossWordPath": "prod/20211228/860e1e2af7e64b4e8b4700d2891cc5b7.docx",
+  "ossWordOfdPath": "prod/20211228/860e1e2af7e64b4e8b4700d2891cc5b7.ofd",
+  "ossWordOfdSize": 108911,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017ed844bce40bde",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed844660c0bd7",
+   "title": "齐市燃气条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ed84483350082",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ed8447632007e",
+   "title": "齐市燃气条例审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "齐齐哈尔市人民代表大会常务委员会",
+ "gbrq": "2021-12-28",
+ "sxrq": "2022-02-01",
+ "title": "齐齐哈尔市城镇燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

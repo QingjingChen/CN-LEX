@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818d736e08018dcafead855f2c",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/a4953b34ca0e47b0aca1608e3d0e7a00.docx",
+  "ossWordOfdPath": "prod/20231130/a4953b34ca0e47b0aca1608e3d0e7a00.ofd",
+  "ossWordOfdSize": 135455,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3207c5f35b894ddc8a497e4427ad1d24",
+   "title": "湖南省十四届人民代表大会常务委员会公告（第13号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b9dc3bc296641f3a7f42c1b048f258f",
+   "title": "关于《湖南省测绘地理信息条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bae452771361471fb4fcb2c72fa61938",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省测绘地理信息条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cb668bbd7cc41498e9bc7e586c97ba3",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省测绘地理信息条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "湖南省测绘地理信息条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

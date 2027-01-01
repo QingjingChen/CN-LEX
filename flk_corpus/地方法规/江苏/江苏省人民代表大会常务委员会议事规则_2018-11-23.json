@@ -1,0 +1,61 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167df100b0f4047",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/7cfb404c120b44cc82109af211e2de79.doc",
+  "ossWordOfdPath": "prod/20181123/7cfb404c120b44cc82109af211e2de79.ofd",
+  "ossWordOfdSize": 167260,
+  "ossPdfPath": "prod/20181123/87a2cac777d34781bbe56d0073a16d03.PDF",
+  "ossPdfOfdPath": "prod/20181123/87a2cac777d34781bbe56d0073a16d03.ofd",
+  "ossPdfOfdSize": 8098267
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182d99bf60182edb71e8c2d2e",
+   "title": "江苏省人民代表大会常务委员会议事规则",
+   "gbrq": "2022-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167df100b0f4047",
+   "title": "江苏省人民代表大会常务委员会议事规则",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe93571018016b527650aa5",
+   "title": "江苏省人民代表大会常务委员会议事规则公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018016b53e110aa9",
+   "title": "江苏省人民代表大会常务委员会议事规则说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018016b532da0aa7",
+   "title": "江苏省人民代表大会常务委员会议事规则审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2019-01-01",
+ "title": "江苏省人民代表大会常务委员会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

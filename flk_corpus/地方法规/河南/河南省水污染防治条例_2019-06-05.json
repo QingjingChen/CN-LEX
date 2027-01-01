@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb6a291f86016bba9f72752d48",
+ "ossFile": {
+  "ossWordPath": "prod/20190605/d6f414ee81954eadaab4c146e5c49f24.docx",
+  "ossWordOfdPath": "prod/20190605/d6f414ee81954eadaab4c146e5c49f24.ofd",
+  "ossWordOfdSize": 220152,
+  "ossPdfPath": "prod/20190605/3cc02d29ae324b15b022f3f971f184db.pdf",
+  "ossPdfOfdPath": "prod/20190605/3cc02d29ae324b15b022f3f971f184db.ofd",
+  "ossPdfOfdSize": 413290
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040dc2f6e7ea8",
+   "title": "河南省水污染防治条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016bba9f72752d48",
+   "title": "河南省水污染防治条例",
+   "gbrq": "2019-06-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2019-06-05",
+ "sxrq": "2019-10-01",
+ "title": "河南省水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

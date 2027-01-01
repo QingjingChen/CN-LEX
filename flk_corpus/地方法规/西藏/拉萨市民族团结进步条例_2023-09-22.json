@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818a1cb709018b134d27a44b89",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/2cfd17aa92984a7ba7a666e841bd3810.docx",
+  "ossWordOfdPath": "prod/20230922/2cfd17aa92984a7ba7a666e841bd3810.ofd",
+  "ossWordOfdSize": 124268,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb709018b134d27a44b89",
+   "title": "拉萨市民族团结进步条例",
+   "gbrq": "2023-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e1810171f79f64ad23e4",
+   "title": "拉萨市民族团结进步条例",
+   "gbrq": "2019-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612825a5b6680f",
+   "title": "拉萨市民族团结进步条例",
+   "gbrq": "2012-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b8b5ee1c32f06",
+   "title": "拉萨市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8b5e94462eac",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《拉萨市民族团结进步条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b8b5eb07b06dd",
+   "title": "关于《拉萨市民族团结进步条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8b5ef56d2eb8",
+   "title": "拉萨市人民代表大会常务委员会关于报请批准《拉萨市民族团结进步条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b8b5f0c0306e5",
+   "title": "西藏自治区人民代表大会法制委员会关于《拉萨市民族团结进步条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "拉萨市人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2023-11-01",
+ "title": "拉萨市民族团结进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

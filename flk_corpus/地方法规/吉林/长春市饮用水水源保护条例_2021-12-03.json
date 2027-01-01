@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817e581772017e754f370278ba",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/6704a5d5b8b746dca773593e59ba1b78.docx",
+  "ossWordOfdPath": "prod/20211203/6704a5d5b8b746dca773593e59ba1b78.ofd",
+  "ossWordOfdSize": 182657,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e581772017e754f370278ba",
+   "title": "长春市饮用水水源保护条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818190734f1d0190ddc1b9a15b0f",
+   "title": "长春市饮用水水源保护条例",
+   "gbrq": "2021-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e18101727927a6837721",
+   "title": "长春市饮用水水源保护条例",
+   "gbrq": "2020-04-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b01917e6409995b39",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01917e64193f5b3d",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917e6441605a02",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917e6446845a06",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

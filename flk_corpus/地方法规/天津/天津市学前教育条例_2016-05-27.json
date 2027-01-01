@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c411f304f6",
+ "ossFile": {
+  "ossWordPath": "prod/20160527/0b5a719d2f3b4a43822d22b59c5c2060.doc",
+  "ossWordOfdPath": "prod/20160527/0b5a719d2f3b4a43822d22b59c5c2060.ofd",
+  "ossWordOfdSize": 129105,
+  "ossPdfPath": "prod/20160527/ae414c86574543c7be6a0d6d81da181c.pdf",
+  "ossPdfOfdPath": "prod/20160527/ae414c86574543c7be6a0d6d81da181c.ofd",
+  "ossPdfOfdSize": 4289425
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e0e26fe003a00",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市供电用电条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301753099f8ed03b8",
+   "title": "天津市学前教育条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c411f304f6",
+   "title": "天津市学前教育条例",
+   "gbrq": "2016-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2016-05-27",
+ "sxrq": null,
+ "title": "天津市学前教育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

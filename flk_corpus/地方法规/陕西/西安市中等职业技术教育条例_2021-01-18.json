@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181927f127601944a4e42f10ba5",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/5c20b1f05a9d4db1865645bec97d8c41.docx",
+  "ossWordOfdPath": "prod/20210118/5c20b1f05a9d4db1865645bec97d8c41.ofd",
+  "ossWordOfdSize": 125180,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601944f1cf4092a00",
+   "title": "西安市中等职业技术教育条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601944a4e42f10ba5",
+   "title": "西安市中等职业技术教育条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f79c0f7505d0f",
+   "title": "西安市中等职业技术教育条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a012e08ed",
+   "title": "西安市中等职业技术教育条例",
+   "gbrq": "2010-11-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201944e16daa40b2e",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e165d1f50de",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等65部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944e16a39f0b27",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e16b55a50f0",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195942541600447",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e16c7c650f4",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市中等职业技术教育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

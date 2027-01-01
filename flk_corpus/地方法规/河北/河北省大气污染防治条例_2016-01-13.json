@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016128135f5253ec",
+ "ossFile": {
+  "ossWordPath": "prod/20160113/02c908207769470d9b6ec5ed4801acb1.docx",
+  "ossWordOfdPath": "prod/20160113/02c908207769470d9b6ec5ed4801acb1.ofd",
+  "ossWordOfdSize": 244073,
+  "ossPdfPath": "prod/20160113/07e568ae2a4b422abe0184e74e94c3e7.pdf",
+  "ossPdfOfdPath": "prod/20160113/07e568ae2a4b422abe0184e74e94c3e7.ofd",
+  "ossPdfOfdSize": 17980206
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818184cc7b200184f15ed6a5080a",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0196b7b0b26ba",
+   "title": "河北省大气污染防治条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccafae2304d31",
+   "title": "河北省大气污染防治条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128135f5253ec",
+   "title": "河北省大气污染防治条例",
+   "gbrq": "2016-01-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会",
+ "gbrq": "2016-01-13",
+ "sxrq": "2016-03-01",
+ "title": "河北省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

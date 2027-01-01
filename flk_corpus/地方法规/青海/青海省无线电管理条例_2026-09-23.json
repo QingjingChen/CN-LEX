@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a1440cda01a16182d79b0c22",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/8cebfc1e75e74449830f59dc52a4db33.docx",
+  "ossWordOfdPath": "prod/20260923/8cebfc1e75e74449830f59dc52a4db33.ofd",
+  "ossWordOfdSize": 118363,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "69cfcfd552664b8ba1493580b780a3ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "54b834cf97b34b98b4e6e7721dfacf10",
+   "title": "关于《青海省无线电管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a58823d478d34434a2f8ee20a067b215",
+   "title": "青海省人大法制委员会关于《青海省无线电管理条例（草案二次审议稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ef202b815baf4e4fb60c6ace90d2afa6",
+   "title": "青海省人大法制委员会关于《青海省无线电管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5b077afa9dc43d58c73e764893dda5d",
+   "title": "青海省人大财政经济委员会关于《青海省无线电管理条例（草案）》的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2027-01-01",
+ "title": "青海省无线电管理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181927f0e7b01955fd990b06f69",
+ "ossFile": {
+  "ossWordPath": "prod/20241231/20c4543cb5e041c9a01f4e57dc38330f.docx",
+  "ossWordOfdPath": "prod/20241231/20c4543cb5e041c9a01f4e57dc38330f.ofd",
+  "ossWordOfdSize": 134971,
+  "ossPdfPath": "prod/20241231/9d978ff506d648e98fd69555088b6edd.pdf",
+  "ossPdfOfdPath": "prod/20241231/9d978ff506d648e98fd69555088b6edd.ofd",
+  "ossPdfOfdSize": 629583
+ },
+ "xgwj": [
+  {
+   "bbbs": "80a490fea3c84938ac897098fd62dc3e",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市浦东新区促进张江生物医药产业创新高地建设规定》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819951e18701995c47e69d4a3a",
+   "title": "上海市浦东新区促进张江生物医药产业创新高地建设规定",
+   "gbrq": "2025-04-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01955fd990b06f69",
+   "title": "上海市浦东新区促进张江生物医药产业创新高地建设规定",
+   "gbrq": "2024-12-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f4fa032e40c42",
+   "title": "上海市浦东新区促进张江生物医药产业创新高地建设规定",
+   "gbrq": "2021-12-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201956e12345e4d18",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e1227e34d11",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e1234bc2d7d",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e123e842d83",
+   "title": "关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e1242e12d85",
+   "title": "上海市人民代表大会法制委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e12471a4d23",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-12-31",
+ "sxrq": "2025-01-01",
+ "title": "上海市浦东新区促进张江生物医药产业创新高地建设规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

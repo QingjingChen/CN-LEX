@@ -1,0 +1,61 @@
+{
+ "bbbs": "2c2267b724334dd3baa87cd0aad0e28a",
+ "ossFile": {
+  "ossWordPath": "prod/20230407/e045ec812f1942e3951cb0cab8b9fa0c.docx",
+  "ossWordOfdPath": "prod/20230407/e045ec812f1942e3951cb0cab8b9fa0c.ofd",
+  "ossWordOfdSize": 23039,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187e617ab397a50",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187e618b7b543e7",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会常务委员会关于废止〈福州市劳动争议处理若干规定〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187e619bdbe0939",
+   "title": "关于《福州市人民代表大会常务委员会关于废止〈福州市劳动争议处理若干规定〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187e61a4eef43eb",
+   "title": "关于《福州市人民代表大会议事规则》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280693b0484d",
+   "title": "福州市劳动争议处理若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2023-04-07",
+ "sxrq": "2023-04-07",
+ "title": "福州市人民代表大会常务委员会关于废止《福州市劳动争议处理若干规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

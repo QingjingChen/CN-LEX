@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612842b7b60232",
+ "ossFile": {
+  "ossWordPath": "prod/20151120/29e7f74a1fcd45d1b203077912f6a2b9.docx",
+  "ossWordOfdPath": "prod/20151120/29e7f74a1fcd45d1b203077912f6a2b9.ofd",
+  "ossWordOfdSize": 148041,
+  "ossPdfPath": "prod/20151120/86fc0a482e8940e9b63daa264351f2ab.pdf",
+  "ossPdfOfdPath": "prod/20151120/86fc0a482e8940e9b63daa264351f2ab.ofd",
+  "ossPdfOfdSize": 221842
+ },
+ "xgwj": [
+  {
+   "bbbs": "1568b96faf8e47bfb5ca9bc884aa946f",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d0191b188bf29607e",
+   "title": "安徽省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2024-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612842b7b60232",
+   "title": "安徽省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2015-11-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会",
+ "gbrq": "2015-11-20",
+ "sxrq": "2016-01-01",
+ "title": "安徽省人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

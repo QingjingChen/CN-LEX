@@ -1,0 +1,57 @@
+{
+ "bbbs": "ff8081817a8619ef017a9955798513ad",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/b713586fc48b4d529a26173e3280cb3a.docx",
+  "ossWordOfdPath": "prod/20210331/b713586fc48b4d529a26173e3280cb3a.ofd",
+  "ossWordOfdSize": 24306,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a862291017a9955819e12fe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a9955800d12fa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a99557e0112f8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280f1fb24f80",
+   "title": "甘肃省基础设施建设征用土地办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016128124d9a52e0",
+   "title": "甘肃省土地监督检查条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "甘肃省人民代表大会常务委员会关于废止《甘肃省土地监督检查条例》《甘肃省基础设施建设征用土地办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

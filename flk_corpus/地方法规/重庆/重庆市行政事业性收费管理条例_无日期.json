@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028855b61cc679a0161cc7accb90002",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/379c708574654984a0c3b59c3e04fe03.docx",
+  "ossWordOfdPath": "prod/19700101/379c708574654984a0c3b59c3e04fe03.ofd",
+  "ossWordOfdSize": 141277,
+  "ossPdfPath": "prod/19700101/63b3d4906b3547119cbee56f5c36d01c.pdf",
+  "ossPdfOfdPath": "prod/19700101/63b3d4906b3547119cbee56f5c36d01c.ofd",
+  "ossPdfOfdSize": 2991001
+ },
+ "xgwj": [
+  {
+   "bbbs": "6b7e1b32e6354270b874047fd2a4b581",
+   "title": "重庆市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a019048a229811302",
+   "title": "重庆市行政事业性收费管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7accb90002",
+   "title": "重庆市行政事业性收费管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "重庆市行政事业性收费管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

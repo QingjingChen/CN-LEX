@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101702e073f244a81",
+ "ossFile": {
+  "ossWordPath": "prod/20191204/0bfaabb098044688bbf9c74db6e400f6.docx",
+  "ossWordOfdPath": "prod/20191204/0bfaabb098044688bbf9c74db6e400f6.ofd",
+  "ossWordOfdSize": 217861,
+  "ossPdfPath": "prod/20191204/b665d691309b4217a0b403ceb5179932.pdf",
+  "ossPdfOfdPath": "prod/20191204/b665d691309b4217a0b403ceb5179932.ofd",
+  "ossPdfOfdSize": 570429
+ },
+ "xgwj": [
+  {
+   "bbbs": "5fb1e008b247408ca33cb78955c8051e",
+   "title": "聊城市人民代表大会常务委员会关于修改《聊城市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a02430e3606adc",
+   "title": "聊城市文明行为促进条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101702e073f244a81",
+   "title": "聊城市文明行为促进条例",
+   "gbrq": "2019-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2019-12-04",
+ "sxrq": "2020-01-01",
+ "title": "聊城市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818a22132f018a2bbe8b7134f6",
+ "ossFile": {
+  "ossWordPath": "prod/20230426/19887cb10a564f5e9e400af287b9dcae.docx",
+  "ossWordOfdPath": "prod/20230426/19887cb10a564f5e9e400af287b9dcae.ofd",
+  "ossWordOfdSize": 196395,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6001344c821d483c9ef92e8f8b402af6",
+   "title": "铜川市人民代表大会常务委员会关于修改《铜川市大气污染防治条例》、《铜川市生活垃圾分类管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fd656d4923479",
+   "title": "铜川市生活垃圾分类管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a2bbe8b7134f6",
+   "title": "铜川市生活垃圾分类管理条例",
+   "gbrq": "2023-04-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b471601250a15",
+   "title": "《铜川市生活垃圾分类管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b4715d9dd0a5c",
+   "title": "《铜川市生活垃圾分类管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b4715ef3e08fa",
+   "title": "《铜川市生活垃圾分类管理条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b4715e7530a60",
+   "title": "《铜川市生活垃圾分类管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b471609470a17",
+   "title": "《铜川市生活垃圾分类管理条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b471610e70a19",
+   "title": "《铜川市生活垃圾分类管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜川市人民代表大会常务委员会",
+ "gbrq": "2023-04-26",
+ "sxrq": "2023-10-01",
+ "title": "铜川市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

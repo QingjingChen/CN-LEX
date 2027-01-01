@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819b697220019ba06aca404bb6",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/a6fe911da81844f5a9bf9639be9acce6.docx",
+  "ossWordOfdPath": "prod/20251208/a6fe911da81844f5a9bf9639be9acce6.ofd",
+  "ossWordOfdSize": 109109,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3d829621afb2488380659305bf4bfa6c",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "933c8e16432243bfb5b1e54321f53049",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "14acb1d7f33d4452bb12af7c0211351d",
+   "title": "关于《宿州市砀山酥梨产业发展条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2cac2209384f421f84ce14d4d55c2bff",
+   "title": "关于《宿州市砀山酥梨产业发展条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "082c3fd9904a4a9f969ea902d3243641",
+   "title": "关于《宿州市砀山酥梨产业发展条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2026-03-01",
+ "title": "宿州市砀山酥梨产业发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

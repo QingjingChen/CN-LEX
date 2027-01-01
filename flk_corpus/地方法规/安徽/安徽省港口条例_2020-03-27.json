@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808081713927d1017186e31e5d6118",
+ "ossFile": {
+  "ossWordPath": "prod/20200327/4f50279b3ba74870a465d1fcd3518d1e.docx",
+  "ossWordOfdPath": "prod/20200327/4f50279b3ba74870a465d1fcd3518d1e.ofd",
+  "ossWordOfdSize": 181427,
+  "ossPdfPath": "prod/20200327/ff83f8b148ea44e3a23d164f2fece18a.pdf",
+  "ossPdfOfdPath": "prod/20200327/ff83f8b148ea44e3a23d164f2fece18a.ofd",
+  "ossPdfOfdSize": 253973
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c77c01807447e46f0c91",
+   "title": "安徽省港口条例",
+   "gbrq": "2022-03-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017186e31e5d6118",
+   "title": "安徽省港口条例",
+   "gbrq": "2020-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfb21d0f8a",
+   "title": "安徽省港口条例",
+   "gbrq": "2009-06-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bffe6a4c37652",
+   "title": "公告23",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffe6f1587659",
+   "title": "关于《安徽省港口条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffe6ba517656",
+   "title": "关于《安徽省港口条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffe7079c765a",
+   "title": "关于《安徽省港口条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffe71f7876c4",
+   "title": "港口条例审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-03-27",
+ "sxrq": "2020-07-01",
+ "title": "安徽省港口条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

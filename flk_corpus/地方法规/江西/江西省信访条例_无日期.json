@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc6127779301612805ab644750",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/051af558534c4b829777c325ada89011.docx",
+  "ossWordOfdPath": "prod/19700101/051af558534c4b829777c325ada89011.ofd",
+  "ossWordOfdSize": 183938,
+  "ossPdfPath": "prod/19700101/c88d53e7de2b4130bddafa4635872862.pdf",
+  "ossPdfOfdPath": "prod/19700101/c88d53e7de2b4130bddafa4635872862.ofd",
+  "ossPdfOfdSize": 4130930
+ },
+ "xgwj": [
+  {
+   "bbbs": "67fdc56c5f5049a3811b1c6d67fc47da",
+   "title": "江西省人民代表大会常务委员会关于废止《江西省信访条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183bc44be2d2d1d",
+   "title": "江西省人民代表大会常务委员会关于废止《江西省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183bc44cb012ca5",
+   "title": "江西省人民代表大会常务委员会关于废止《江西省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "江西省信访条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

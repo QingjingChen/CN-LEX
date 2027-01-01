@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ec0f812bc2",
+ "ossFile": {
+  "ossWordPath": "prod/20160131/acc4e1a6c5a044fb9aa52d6e7f3efbc8.docx",
+  "ossWordOfdPath": "prod/20160131/acc4e1a6c5a044fb9aa52d6e7f3efbc8.ofd",
+  "ossWordOfdSize": 137890,
+  "ossPdfPath": "prod/20160131/cea1a084206e4b44a9d3b664c54160b4.PDF",
+  "ossPdfOfdPath": "prod/20160131/cea1a084206e4b44a9d3b664c54160b4.ofd",
+  "ossPdfOfdSize": 8516223
+ },
+ "xgwj": [
+  {
+   "bbbs": "ef7e98cf1e774464b6c4c6369c49ec1d",
+   "title": "河南省人民代表大会关于修改《河南省地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018dc48c44085066",
+   "title": "河南省地方立法条例",
+   "gbrq": "2024-02-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec0f812bc2",
+   "title": "河南省地方立法条例",
+   "gbrq": "2016-01-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会",
+ "gbrq": "2016-01-31",
+ "sxrq": "2016-01-31",
+ "title": "河南省地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

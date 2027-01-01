@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817fd986250180274f5ae17c86",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/2f9e71bf56fc441ea38d6505fedf5612.docx",
+  "ossWordOfdPath": "prod/20220330/2f9e71bf56fc441ea38d6505fedf5612.ofd",
+  "ossWordOfdSize": 99776,
+  "ossPdfPath": "prod/20220330/33201efb89e5489d9fd1af18e7343686.pdf",
+  "ossPdfOfdPath": "prod/20220330/33201efb89e5489d9fd1af18e7343686.ofd",
+  "ossPdfOfdSize": 712128
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181802d1fd601803b52c8e80105",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803b52abb300f4",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803b52b8480102",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d285301803b52cfc40105",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德宏傣族景颇族自治州人大常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-05-01",
+ "title": "德宏傣族景颇族自治州芒市城中田园保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f880178fcd4f2704b4e",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/101df074eacb458f9ca7c97483d93375.doc",
+  "ossWordOfdPath": "prod/20210406/101df074eacb458f9ca7c97483d93375.ofd",
+  "ossWordOfdSize": 115347,
+  "ossPdfPath": "prod/20210406/d6b62c25dcb54710a723b1d1ec0626e1.pdf",
+  "ossPdfOfdPath": "prod/20210406/d6b62c25dcb54710a723b1d1ec0626e1.ofd",
+  "ossPdfOfdSize": 235314
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179cbdb3cb22178",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179cbdb40646c02",
+   "title": "关于《福建省沿海防护林条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179cbdb4ab26c05",
+   "title": "关于《福建省沿海防护林条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179cbdb4e786c08",
+   "title": "关于《福建省沿海防护林条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179cbdb51866cba",
+   "title": "关于《福建省沿海防护林条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-07-01",
+ "title": "福建省沿海防护林条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

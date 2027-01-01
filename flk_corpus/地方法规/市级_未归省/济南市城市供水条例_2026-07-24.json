@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a022a3a1f34ee3",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/69978cb6130d4821be67a58412d5e930.docx",
+  "ossWordOfdPath": "prod/20260724/69978cb6130d4821be67a58412d5e930.ofd",
+  "ossWordOfdSize": 149082,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a022a3a1f34ee3",
+   "title": "济南市城市供水条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0dba988147f",
+   "title": "济南市城市供水条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7f583fd63d4b4427bdce44dc3bdfa4b0",
+   "title": "济南市人民代表大会常务委员会公告第41号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "24bcb98a38c849ef95524e584e846965",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f01bb2ffbf6b4f2c9cdd84b806b7c6ee",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市人民代表大会常务委员会关于修改〈济南市大气污染防治条例〉等八件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74e3b93848c64bceaf6be541ae995109",
+   "title": "关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》和《〈济南市城市建筑垃圾管理条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90e5c9b750d5477fbb2d3f4cf4b95ce4",
+   "title": "济南市人民代表大会法制委员会关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "济南市城市供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

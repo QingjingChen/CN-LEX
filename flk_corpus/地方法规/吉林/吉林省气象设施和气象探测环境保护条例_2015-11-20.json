@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127dfe8041ecd",
+ "ossFile": {
+  "ossWordPath": "prod/20151120/9f3236cfec404319a8e0335adf8ae678.docx",
+  "ossWordOfdPath": "prod/20151120/9f3236cfec404319a8e0335adf8ae678.ofd",
+  "ossWordOfdSize": 136393,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b6bb9094195844719bb9b2c675e45287",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省森林管理条例》等9部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc6127779301612892bef4495c",
+   "title": "吉林省气象设施和气象探测环境保护条例",
+   "gbrq": "2017-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dfe8041ecd",
+   "title": "吉林省气象设施和气象探测环境保护条例",
+   "gbrq": "2015-11-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2015-11-20",
+ "sxrq": null,
+ "title": "吉林省气象设施和气象探测环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

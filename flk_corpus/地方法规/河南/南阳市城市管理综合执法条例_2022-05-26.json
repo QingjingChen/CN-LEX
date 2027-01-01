@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818180a22501818e991f3d6638",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/ff7883357f254cb798c96964daf08392.docx",
+  "ossWordOfdPath": "prod/20220526/ff7883357f254cb798c96964daf08392.ofd",
+  "ossWordOfdSize": 145513,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181b3ce26a004fb",
+   "title": "南阳市第六届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181b3cdc62c0c76",
+   "title": "河南省人民代表大会常务委员会关于批准《南阳市城市管理综合执法条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b3ce000e0c4c",
+   "title": "关于《南阳市城市管理综合执法条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b3cde9e904f6",
+   "title": "关于《南阳市城市管理综合执法条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b3cdd7c404f5",
+   "title": "关于《南阳市城市管理综合执法条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南阳市人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-07-01",
+ "title": "南阳市城市管理综合执法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

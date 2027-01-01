@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181842c261c01847ad57d573753",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/c0839c40fc214f21bcdf9668282e96ea.docx",
+  "ossWordOfdPath": "prod/20220930/c0839c40fc214f21bcdf9668282e96ea.ofd",
+  "ossWordOfdSize": 141696,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d0184f155da5b0807",
+   "title": "河南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f155b8f907ee",
+   "title": "关于《河南省科学技术协会条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f155a77c0800",
+   "title": "关于《河南省科学技术协会条例（修订草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f15592ef07e9",
+   "title": "关于《河南省科学技术协会条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2022-11-01",
+ "title": "河南省科学技术协会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

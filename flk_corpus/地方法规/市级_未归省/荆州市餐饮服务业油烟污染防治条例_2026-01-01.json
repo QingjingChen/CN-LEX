@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081819b697220019bbf534bbe55ae",
+ "ossFile": {
+  "ossWordPath": "prod/20260101/23ead3b94ec2429c8b2ddf384b190bab.docx",
+  "ossWordOfdPath": "prod/20260101/23ead3b94ec2429c8b2ddf384b190bab.ofd",
+  "ossWordOfdSize": 97902,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e1b13e1d6995413d99dd3a1262d980f4",
+   "title": "荆州市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a047585b0b0346",
+   "title": "荆州市餐饮服务业油烟污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019bbf534bbe55ae",
+   "title": "荆州市餐饮服务业油烟污染防治条例",
+   "gbrq": "2026-01-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "73444a6764154aec8a86b22e90659403",
+   "title": "荆州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3b365bf5abfd4827950e59f22728b956",
+   "title": "湖北省人民代表大会常务委员会关于批准《荆州市餐饮服务业油烟污染防治条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "41d6d322fd764e56b42e5ffa1ec8a5ae",
+   "title": "荆州市人民代表大会常务委员会关于《荆州市餐饮服务业油烟污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bcc5161408614a1796fcae4b8fe634b2",
+   "title": "湖北省人民代表大会法制委员会关于《荆州市餐饮服务业油烟污染防治条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "107dbcfc1e534b5f863f5f856c5e18b7",
+   "title": "湖北省人民代表大会常务委员会关于荆州市人民代表大会常务委员会报请批准《荆州市餐饮服务业油烟污染防治条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6981f37d50e43f38aa553988ff2c21b",
+   "title": "荆州市人民代表大会常务委员会关于报请批准《荆州市餐饮服务业油烟污染防治条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "94b7167c8db14ec7be6e527f78e68bf0",
+   "title": "湖北省人民代表大会法制委员会关于《荆州市餐饮服务业油烟污染防治条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆州市人民代表大会常务委员会",
+ "gbrq": "2026-01-01",
+ "sxrq": "2026-03-05",
+ "title": "荆州市餐饮服务业油烟污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

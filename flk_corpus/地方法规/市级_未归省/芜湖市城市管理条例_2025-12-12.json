@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697249019ba07ea7494d78",
+ "ossFile": {
+  "ossWordPath": "prod/20251212/18c22c53bd6c4a178852230f8b9c870e.docx",
+  "ossWordOfdPath": "prod/20251212/18c22c53bd6c4a178852230f8b9c870e.ofd",
+  "ossWordOfdSize": 155543,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019ba07ea7494d78",
+   "title": "芜湖市城市管理条例",
+   "gbrq": "2025-12-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282e041c715a",
+   "title": "芜湖市城市管理条例",
+   "gbrq": "2017-11-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4aa69ac18aed40c3bcedc9d85d548fcd",
+   "title": "芜湖市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c4cf82b8130f4cfcb175993a55e1ef86",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "273a88f84d084e58a4902490be5ca425",
+   "title": "关于《芜湖市城市管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0869ad7f8f054fc8b7c25ac7d10c39f7",
+   "title": "关于《芜湖市城市管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d9ccc25f09fb4fec894c99cb2c19cd0c",
+   "title": "关于《芜湖市城市管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2025-12-12",
+ "sxrq": "2026-05-01",
+ "title": "芜湖市城市管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

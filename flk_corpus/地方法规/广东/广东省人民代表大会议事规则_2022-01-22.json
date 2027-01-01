@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817e9b236f017ee173276a5fc5",
+ "ossFile": {
+  "ossWordPath": "prod/20220122/19a8fd14b7d2488e8c8f9483518f830f.docx",
+  "ossWordOfdPath": "prod/20220122/19a8fd14b7d2488e8c8f9483518f830f.ofd",
+  "ossWordOfdSize": 140653,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017ee173276a5fc5",
+   "title": "广东省人民代表大会议事规则",
+   "gbrq": "2022-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e932ae288b",
+   "title": "广东省人民代表大会议事规则",
+   "gbrq": "1999-02-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee6d3b54218ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee6d3bbc91c20",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee6d3c9841d13",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会",
+ "gbrq": "2022-01-22",
+ "sxrq": "2022-01-22",
+ "title": "广东省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

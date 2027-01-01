@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181a1cf000801a2068e9d027a74",
+ "ossFile": {
+  "ossWordPath": "prod/20261009/679b333704494a298d6444d716a088a7.docx",
+  "ossWordOfdPath": "prod/20261009/679b333704494a298d6444d716a088a7.ofd",
+  "ossWordOfdSize": 250138,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a2068e9d027a74",
+   "title": "潮州市城市市容和环境卫生管理条例",
+   "gbrq": "2026-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba74201741ebfdf0f6bea",
+   "title": "潮州市城市市容和环境卫生管理条例",
+   "gbrq": "2019-08-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "cfc6b982245a4bde86130e862440417a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f48f710f90794d16aafa807df7dd153a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27f0f92e9b1a458b9ae9899cb89b87ea",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a41c2c0510144bae8148fc6d7ecbce45",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会常务委员会",
+ "gbrq": "2026-10-09",
+ "sxrq": "2026-10-15",
+ "title": "潮州市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

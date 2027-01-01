@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181813cacea01814b925dfd4fb7",
+ "ossFile": {
+  "ossWordPath": "prod/20220524/d61be856ecbb4d9fa9657294efa42a35.docx",
+  "ossWordOfdPath": "prod/20220524/d61be856ecbb4d9fa9657294efa42a35.ofd",
+  "ossWordOfdSize": 95467,
+  "ossPdfPath": "prod/20220524/77567a24cd544130bde8faab34d0cee8.pdf",
+  "ossPdfOfdPath": "prod/20220524/77567a24cd544130bde8faab34d0cee8.ofd",
+  "ossPdfOfdSize": 610392
+ },
+ "xgwj": [
+  {
+   "bbbs": "3c6a0e670d844997bb6f96661fca88ad",
+   "title": "锦州市人民代表大会常务委员会关于修改《锦州市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0bd9efd157d2b",
+   "title": "锦州市生活垃圾分类管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181813cacea01814b925dfd4fb7",
+   "title": "锦州市生活垃圾分类管理条例",
+   "gbrq": "2022-05-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181814c94c201815c2aca62015e",
+   "title": "锦州市生活垃圾分类管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301815c2a68020f19",
+   "title": "锦州市生活垃圾分类管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01815c2a924f0f39",
+   "title": "锦州市生活垃圾分类管理条例有关情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c201815c2aa5980158",
+   "title": "锦州市生活垃圾分类管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01815c2a7ee60f36",
+   "title": "锦州市生活垃圾分类条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "锦州市人民代表大会常务委员会",
+ "gbrq": "2022-05-24",
+ "sxrq": "2022-08-01",
+ "title": "锦州市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

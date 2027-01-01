@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818189b5c330018a17582f296a50",
+ "ossFile": {
+  "ossWordPath": "prod/20230426/13dedce3713241e4af4511465586c365.docx",
+  "ossWordOfdPath": "prod/20230426/13dedce3713241e4af4511465586c365.ofd",
+  "ossWordOfdSize": 164064,
+  "ossPdfPath": "prod/20230426/a61a3843e4af487caa22d4d981510203.pdf",
+  "ossPdfOfdPath": "prod/20230426/a61a3843e4af487caa22d4d981510203.ofd",
+  "ossPdfOfdSize": 693028
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01955f2223e93f6e",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5c330018a17582f296a50",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": "2023-04-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859ca46192c",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018a5e2261cd0e30",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b37dd47017d5c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a5e210bc30eb8",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a5e2273400eaa",
+   "title": "关于《上海市制定地方性法规条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a5e22799c0eac",
+   "title": "上海市人民代表大会法制委员会关于《上海市制定地方性法规条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-04-26",
+ "sxrq": "2023-05-01",
+ "title": "上海市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

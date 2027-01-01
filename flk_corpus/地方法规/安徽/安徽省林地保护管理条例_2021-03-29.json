@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817a388fca017a5036d0711296",
+ "ossFile": {
+  "ossWordPath": "prod/20210329/3f42cecf0ad142afb4e8bc5ee75035a6.docx",
+  "ossWordOfdPath": "prod/20210329/3f42cecf0ad142afb4e8bc5ee75035a6.ofd",
+  "ossWordOfdSize": 131435,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a388fca017a5036d0711296",
+   "title": "安徽省林地保护管理条例",
+   "gbrq": "2021-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612839f19e795d",
+   "title": "安徽省林地保护管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4ef8c6d4aee34c1f804459b8fef62f1d",
+   "title": "公告43",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b59cfb285d5341c28314b7390d1c423a",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ee0f44b26c6a464486226eebf322e3f4",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42c92ba78de840a1ade95b176aeb5c7e",
+   "title": "关于拟对民法典涉及部分地方性法规进行修改和废止的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fe47a4c6b69d46f9be4c610fcf49e989",
+   "title": "关于省人民政府《关于对民法典涉及部分地方  性法规进行修改和废止的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "38dfa7bf311f473f8205835e133835b9",
+   "title": "关于安徽省人民政府《关于对民法典涉及部分地方性法规进行修改和废止的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2021-03-29",
+ "sxrq": "2021-03-29",
+ "title": "安徽省林地保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

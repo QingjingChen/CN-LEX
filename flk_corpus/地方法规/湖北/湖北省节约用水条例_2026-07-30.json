@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a040d25b8e51cb",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/6897d1d4268e4b6bb311c41c0793825d.docx",
+  "ossWordOfdPath": "prod/20260730/6897d1d4268e4b6bb311c41c0793825d.ofd",
+  "ossWordOfdSize": 148086,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040d25b8e51cb",
+   "title": "湖北省节约用水条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbadfae017cc5d21955372a",
+   "title": "湖北省节约用水条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "aeb49381efd5416eb5c357f7a5c952c0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "887f165e88e848dd849ff758cd4d3485",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f238e3d33ad046c0a18b5f55932cb367",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bff0de3153ba4a609b40fe94988ebff4",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44bf6077dcb248de875fac793334e0be",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "78f83b3646274eb489a14be239360ba1",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

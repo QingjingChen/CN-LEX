@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c296200187f9005ab601eb",
+ "ossFile": {
+  "ossWordPath": "prod/20230411/9858caf1873045049c9d66ce36c3b3e5.docx",
+  "ossWordOfdPath": "prod/20230411/9858caf1873045049c9d66ce36c3b3e5.ofd",
+  "ossWordOfdSize": 140423,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189a129cb392086",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189a1298d282131",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189a129b4132136",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a129a1340dac",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189a129dbf7213a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2023-04-11",
+ "sxrq": "2023-05-01",
+ "title": "江门市侨乡广府菜传承发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

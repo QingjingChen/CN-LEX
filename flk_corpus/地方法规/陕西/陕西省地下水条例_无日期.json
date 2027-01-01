@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127e919ed286d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/571526a66ca440b3a4d9dcfb298e09a5.docx",
+  "ossWordOfdPath": "prod/19700101/571526a66ca440b3a4d9dcfb298e09a5.ofd",
+  "ossWordOfdSize": 170624,
+  "ossPdfPath": "prod/19700101/0c70d3789613485c9c80c40d26cb8f6b.pdf",
+  "ossPdfOfdPath": "prod/19700101/0c70d3789613485c9c80c40d26cb8f6b.ofd",
+  "ossPdfOfdSize": 7417614
+ },
+ "xgwj": [
+  {
+   "bbbs": "b94d8337e56f432eb7c1879dea0c9885",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省地下水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a15dd2041f778a",
+   "title": "陕西省地下水条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750aac018eb66a4e0247b8",
+   "title": "陕西省地下水条例",
+   "gbrq": "2024-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e919ed286d",
+   "title": "陕西省地下水条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省地下水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

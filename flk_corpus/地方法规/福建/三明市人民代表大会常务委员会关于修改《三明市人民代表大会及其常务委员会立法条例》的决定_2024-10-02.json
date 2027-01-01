@@ -1,0 +1,61 @@
+{
+ "bbbs": "3c51a2a9936c43e4853a605d4ff7d0d4",
+ "ossFile": {
+  "ossWordPath": "prod/20241002/fd76fe10b4ae468b9218a67591460073.docx",
+  "ossWordOfdPath": "prod/20241002/fd76fe10b4ae468b9218a67591460073.ofd",
+  "ossWordOfdSize": 110987,
+  "ossPdfPath": "prod/20241002/7de4c2b82d1e4e3d96c37e2334b2e4d5.pdf",
+  "ossPdfOfdPath": "prod/20241002/7de4c2b82d1e4e3d96c37e2334b2e4d5.ofd",
+  "ossPdfOfdSize": 215918
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c354ab212ce8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c354bfc52cec",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市人民代表大会常务委员会关于修改〈三明市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c354d3b32ce9",
+   "title": "关于《三明市人民代表大会常务委员会关于修改〈三明市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c354e6d72cf4",
+   "title": "关于《漳州市海绵城市建设管理条例》等七部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127fa93123b63",
+   "title": "三明市人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2024-10-02",
+ "sxrq": "2024-10-02",
+ "title": "三明市人民代表大会常务委员会关于修改《三明市人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

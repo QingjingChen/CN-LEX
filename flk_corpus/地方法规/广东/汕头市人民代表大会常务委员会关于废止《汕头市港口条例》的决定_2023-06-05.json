@@ -1,0 +1,69 @@
+{
+ "bbbs": "7a1ad8cbc62943709ef88f8db4e78d16",
+ "ossFile": {
+  "ossWordPath": "prod/20230605/1cf5a316852e48e38247ba004744221d.docx",
+  "ossWordOfdPath": "prod/20230605/1cf5a316852e48e38247ba004744221d.ofd",
+  "ossWordOfdSize": 37482,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d5601897278bc3103ac",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018972785c6916e7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018972788a7303aa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601897278752903a8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601897278d30103af",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127deb25c1d7b",
+   "title": "汕头市港口条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2023-06-05",
+ "sxrq": "2023-06-05",
+ "title": "汕头市人民代表大会常务委员会关于废止《汕头市港口条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

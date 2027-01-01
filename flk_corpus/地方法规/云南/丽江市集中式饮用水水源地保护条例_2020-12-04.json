@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808175265dd40176641d07c16d70",
+ "ossFile": {
+  "ossWordPath": "prod/20201204/20084fc0a2644901aa373418f2222cdb.docx",
+  "ossWordOfdPath": "prod/20201204/20084fc0a2644901aa373418f2222cdb.ofd",
+  "ossWordOfdSize": 152190,
+  "ossPdfPath": "prod/20201204/c6f38f3fa9774c7ba844ca72c9f4d18f.pdf",
+  "ossPdfOfdPath": "prod/20201204/c6f38f3fa9774c7ba844ca72c9f4d18f.ofd",
+  "ossPdfOfdSize": 225028
+ },
+ "xgwj": [
+  {
+   "bbbs": "87b1aa0668ff459d8c433fffefbe6b23",
+   "title": "丽江市人民代表大会常务委员会关于修改《丽江市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a2a1c46f110b5f",
+   "title": "丽江市集中式饮用水水源地保护条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176641d07c16d70",
+   "title": "丽江市集中式饮用水水源地保护条例",
+   "gbrq": "2020-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c3dfbc54d025d",
+   "title": "云常备（2020）80号 - 公   告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3dfb6ca1027b",
+   "title": "云常备（2020）80号 - 决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3dfb9bd9027e",
+   "title": "云常备（2020）80号 -说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3dfb88e10258",
+   "title": "云常备（2020）80号 -审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2020-12-04",
+ "sxrq": "2021-01-01",
+ "title": "丽江市集中式饮用水水源地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

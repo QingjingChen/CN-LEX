@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a05aee5d735fa1",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/6d47373cb98843d4b3102a22542b5fc4.docx",
+  "ossWordOfdPath": "prod/20260729/6d47373cb98843d4b3102a22542b5fc4.ofd",
+  "ossWordOfdSize": 220114,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05aee5d735fa1",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd4cfdb2962",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282dd0067123",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "be78c35098f142a196296c97769a5edf",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a03ac0b95c9425a9a9af020015e89a3",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5620936634d431095aacb8a9a15a159",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "066edc2751eb4113aa417bbb4baf813f",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

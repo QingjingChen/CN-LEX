@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181971b83ab01979abd17a36917",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/88be95e71b9b427dacdfcd75c8f0bb1e.docx",
+  "ossWordOfdPath": "prod/20250603/88be95e71b9b427dacdfcd75c8f0bb1e.ofd",
+  "ossWordOfdSize": 197396,
+  "ossPdfPath": "prod/20250603/d1f28814715a4905a1d9cb2f7431b77b.pdf",
+  "ossPdfOfdPath": "prod/20250603/d1f28814715a4905a1d9cb2f7431b77b.ofd",
+  "ossPdfOfdSize": 6866431
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01979abd17a36917",
+   "title": "唐山市防震减灾条例",
+   "gbrq": "2025-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f5031f06d3018",
+   "title": "唐山市防震减灾条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197c4f973845d35",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c4f923ca5d1b",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c4f92e4d0cab",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c4f953dc0cb2",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c4f966546429",
+   "title": "关于修改、废止部分地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c4f95b450cb4",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c4f961110cb8",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改、废止部分地方性法的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-03",
+ "title": "唐山市防震减灾条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

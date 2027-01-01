@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161287ca3b7382d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/bdf0d97f5e8443a98f0b10783398c1ac.docx",
+  "ossWordOfdPath": "prod/19700101/bdf0d97f5e8443a98f0b10783398c1ac.ofd",
+  "ossWordOfdSize": 139343,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea4040181dc8fb9ce230d",
+   "title": "邯郸市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd401765a10309d665c",
+   "title": "邯郸市水土保持管理条例",
+   "gbrq": "2020-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287ca3b7382d",
+   "title": "邯郸市水土保持管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "邯郸市水土保持管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

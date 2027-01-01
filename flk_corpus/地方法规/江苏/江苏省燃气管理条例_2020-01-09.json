@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101709904978925a8",
+ "ossFile": {
+  "ossWordPath": "prod/20200109/13ca717589d74be598d1914930c98783.doc",
+  "ossWordOfdPath": "prod/20200109/13ca717589d74be598d1914930c98783.ofd",
+  "ossWordOfdSize": 201158,
+  "ossPdfPath": "prod/20200109/a12bdab8909c4bc48b9dc38fe379b2cf.PDF",
+  "ossPdfOfdPath": "prod/20200109/a12bdab8909c4bc48b9dc38fe379b2cf.ofd",
+  "ossPdfOfdSize": 7693167
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01953c29103a4a11",
+   "title": "江苏省燃气管理条例",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101709904978925a8",
+   "title": "江苏省燃气管理条例",
+   "gbrq": "2020-01-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-01-09",
+ "sxrq": "2020-05-01",
+ "title": "江苏省燃气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

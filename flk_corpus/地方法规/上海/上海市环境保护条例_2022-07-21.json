@@ -1,0 +1,111 @@
+{
+ "bbbs": "ff808181844230ec0184e0e08477363c",
+ "ossFile": {
+  "ossWordPath": "prod/20220721/99b0a2617b174cfc8eac3c734e96c537.docx",
+  "ossWordOfdPath": "prod/20220721/99b0a2617b174cfc8eac3c734e96c537.ofd",
+  "ossWordOfdSize": 246024,
+  "ossPdfPath": "prod/20220721/341d98ae24ce4cb6b5dba30aeaf66bc3.pdf",
+  "ossPdfOfdPath": "prod/20220721/341d98ae24ce4cb6b5dba30aeaf66bc3.ofd",
+  "ossPdfOfdSize": 718933
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844230ec0184e0e08477363c",
+   "title": "上海市环境保护条例",
+   "gbrq": "2022-07-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f542dacee26e7",
+   "title": "上海市环境保护条例",
+   "gbrq": "2021-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfcdf59f5b8c",
+   "title": "上海市环境保护条例",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb9a823d1c28",
+   "title": "上海市环境保护条例",
+   "gbrq": "2017-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b77731acc",
+   "title": "上海市环境保护条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200184f088139c06c3",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一一九号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f08718b606bd",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f087293806cf",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f08834ef06e9",
+   "title": "关于《上海市环境保护条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f088581206f0",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改〈上海市环境保护条例〉的决定（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f088462e06ee",
+   "title": "上海市人民代表大会法制委员会关于《上海市环境保护条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f088258c06d3",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市环境保护条例修正案（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-07-21",
+ "sxrq": "2022-08-01",
+ "title": "上海市环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

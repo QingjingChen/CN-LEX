@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081736ba74201744c4227080678",
+ "ossFile": {
+  "ossWordPath": "prod/20200710/0c08388ff82047e8bbf88ebd720fd1fb.docx",
+  "ossWordOfdPath": "prod/20200710/0c08388ff82047e8bbf88ebd720fd1fb.ofd",
+  "ossWordOfdSize": 199907,
+  "ossPdfPath": "prod/20200710/f2f8443093f24d37bd0cffc1cf2c6f1d.pdf",
+  "ossPdfOfdPath": "prod/20200710/f2f8443093f24d37bd0cffc1cf2c6f1d.ofd",
+  "ossPdfOfdSize": 285885
+ },
+ "xgwj": [
+  {
+   "bbbs": "771d4e840117476b9a2868cd32ea8429",
+   "title": "蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0853d46172d80",
+   "title": "蚌埠市文明行为促进条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201744c4227080678",
+   "title": "蚌埠市文明行为促进条例",
+   "gbrq": "2020-07-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c246c96730eb6",
+   "title": "蚌埠市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c246bcfec0eae",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c246c21b60eb1",
+   "title": "关于《蚌埠市文明促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c246b99590eac",
+   "title": "关于《蚌埠市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c246b7ed10e85",
+   "title": "关于《蚌埠市文明行为促进条例》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2020-07-10",
+ "sxrq": "2020-08-01",
+ "title": "蚌埠市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

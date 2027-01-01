@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818b1e7932018b2694258e1e47",
+ "ossFile": {
+  "ossWordPath": "prod/20230923/777c5da78f0a4d579ac8ee729e861292.docx",
+  "ossWordOfdPath": "prod/20230923/777c5da78f0a4d579ac8ee729e861292.ofd",
+  "ossWordOfdSize": 254776,
+  "ossPdfPath": "prod/20230923/eff77c7349a14e88b16c5b995a319a0c.pdf",
+  "ossPdfOfdPath": "prod/20230923/eff77c7349a14e88b16c5b995a319a0c.ofd",
+  "ossPdfOfdSize": 405632
+ },
+ "xgwj": [
+  {
+   "bbbs": "b0d056832f1e4e71924247ad4b8ea4a2",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省曲靖独木水库保护条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13458bb4f78b4",
+   "title": "云南省星云湖保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b1e7932018b2694258e1e47",
+   "title": "云南省星云湖保护条例",
+   "gbrq": "2023-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dd7cb46397cdb",
+   "title": "云南省星云湖保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b8fceba24324d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8fce8b6531f7",
+   "title": "云南省人民代表大会环境与资源保护委员会关于《云南省星云湖保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8fce75f43248",
+   "title": "云南省人民代表大会法制委员会关于《云南省星云湖保护条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8fce58ad3247",
+   "title": "云南省人民代表大会法制委员会关于《云南省星云湖保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2023-09-23",
+ "sxrq": "2024-01-01",
+ "title": "云南省星云湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

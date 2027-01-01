@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a084f9de4436bd",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/b31bbb6fc2f24682bb7313369ffe4ff7.docx",
+  "ossWordOfdPath": "prod/20260810/b31bbb6fc2f24682bb7313369ffe4ff7.ofd",
+  "ossWordOfdSize": 125595,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084f9de4436bd",
+   "title": "合肥市制止餐饮浪费行为条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301761ceeeac84803",
+   "title": "合肥市制止餐饮浪费行为条例",
+   "gbrq": "2020-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6ca52bcc7fe14c529217560e9255973c",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2523daec98734cdd930acd2d8c196185",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b0335dd6274447a3aa3fe2188f7d030f",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ded434c58d13461392078af0ede23d96",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6424429679b44425aea3b9f012dc322e",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be3c97d03bf3480db19f0b98887052a8",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "合肥市制止餐饮浪费行为条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

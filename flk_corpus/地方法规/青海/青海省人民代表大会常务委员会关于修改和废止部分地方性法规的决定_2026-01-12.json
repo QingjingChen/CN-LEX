@@ -1,0 +1,77 @@
+{
+ "bbbs": "ec2a46bbf3aa47f7b9f8b6f7668c201a",
+ "ossFile": {
+  "ossWordPath": "prod/20260112/1291ab9594714c31b2e3aeb9f36649a3.docx",
+  "ossWordOfdPath": "prod/20260112/1291ab9594714c31b2e3aeb9f36649a3.ofd",
+  "ossWordOfdSize": 48432,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "514912af22414840b9cab61c06a567da",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "11c98d2a916b43df8af86e3d0130f6a8",
+   "title": "关于修改和废止部分省级地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c8298a49d4964e75aaf538e5d301476a",
+   "title": "青海省人大法制委员会关于《青海省物业管理条例》（修正草案）和废止《青海省实施〈中华人民共和国政府采购法〉办法》等二部地方性法规的建议（草案）审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fe88d668988471ab175db5e00de576c",
+   "title": "青海省人大财政经济委员会关于《青海省人民政府关于提请审议修改和废止部分省级地方性法规的议案》中涉及财经方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c100bd1adf734d128abe0396b70c9bdb",
+   "title": "青海省人大环境资源保护委员会关于《青海省人民政府关于提请审议修改和废止部分省级地方性法规的议案》中涉及环资方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818d170bdb018d1b49f41f1039",
+   "title": "青海省物业管理条例"
+  },
+  {
+   "bbbs": "ff8081817e8f9b80017e997f610f0162",
+   "title": "青海省实施《中华人民共和国政府采购法》办法"
+  },
+  {
+   "bbbs": "ff808081736bb19d0174107100ab6175",
+   "title": "青海省市政公用事业特许经营管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2026-01-12",
+ "sxrq": "2026-01-12",
+ "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

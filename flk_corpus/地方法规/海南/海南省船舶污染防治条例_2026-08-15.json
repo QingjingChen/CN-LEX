@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a066a66d8b748a",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/17ce83130f25428b9af19354dc133569.docx",
+  "ossWordOfdPath": "prod/20260815/17ce83130f25428b9af19354dc133569.ofd",
+  "ossWordOfdSize": 172804,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a066a66d8b748a",
+   "title": "海南省船舶污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f12760196cc69ad4e2f73",
+   "title": "海南省船舶污染防治条例",
+   "gbrq": "2025-04-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "30aab628537546a488f28bafe85c7b2e",
+   "title": "海南省人民代表大会常务委员会公告第111号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "525a0a50fe2d48c383a090dc1221f895",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省船舶污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c175dfffd5ab4eefacca2acf9ff40c3f",
+   "title": "关于《海南省船舶污染防治条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b662265d4ebf4e07997e8405e1833d5e",
+   "title": "海南省人大法制委员会关于《海南省船舶污染防治条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a9bf7335c9b24fc3aa066abd4e7face3",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省船舶污染防治条例（修正草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "海南省船舶污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

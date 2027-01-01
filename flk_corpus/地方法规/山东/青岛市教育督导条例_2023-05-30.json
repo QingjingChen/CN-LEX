@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818188c8adb801891aa3d6a90590",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/cb9c56e08a96426e88935157d168dcca.docx",
+  "ossWordOfdPath": "prod/20230530/cb9c56e08a96426e88935157d168dcca.ofd",
+  "ossWordOfdSize": 137306,
+  "ossPdfPath": "prod/20230530/0457f3400e484ca68cb3e16e9c61b169.pdf",
+  "ossPdfOfdPath": "prod/20230530/0457f3400e484ca68cb3e16e9c61b169.ofd",
+  "ossPdfOfdSize": 3066128
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8adb801891aa3d6a90590",
+   "title": "青岛市教育督导条例",
+   "gbrq": "2023-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127de20dd1ce4",
+   "title": "青岛市教育督导条例",
+   "gbrq": "2000-08-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a0111f6c92d5f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a01120ef92c6d",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市教育督导条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a01124c8a2c73",
+   "title": "关于《青岛市教育督导条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a011236472d64",
+   "title": "关于《青岛市教育督导条例（修订草案修改稿）》修改情况的书面说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a011221b82d63",
+   "title": "关于《青岛市教育督导条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-07-01",
+ "title": "青岛市教育督导条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

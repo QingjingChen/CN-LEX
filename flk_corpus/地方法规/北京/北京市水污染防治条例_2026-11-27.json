@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181a22bc96801a283230cff2427",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/bab7e78e073e4eca94d3e0382ec96f6e.docx",
+  "ossWordOfdPath": "prod/20261127/bab7e78e073e4eca94d3e0382ec96f6e.ofd",
+  "ossWordOfdSize": 217302,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a283230cff2427",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817c7932cd017c82fa4fb036be",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2021-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819f691a4a019f6e28d3f21876",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eed9dc2c802d5",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2018-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9df2c735924f440b85e2e6ab1574e2a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f2328d712b0246b791af57a87d3b2a2d",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "35bc14472d2341f9959b74d5334707cf",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7b86f17db35f4f2aba911edfbbe49ead",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2026-11-27",
+ "title": "北京市水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

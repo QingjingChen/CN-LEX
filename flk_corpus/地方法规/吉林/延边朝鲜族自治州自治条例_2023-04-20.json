@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818187c29b14018829412af11def",
+ "ossFile": {
+  "ossWordPath": "prod/20230420/723df4c94ab54bd7a1e588d053d6ff65.docx",
+  "ossWordOfdPath": "prod/20230420/723df4c94ab54bd7a1e588d053d6ff65.ofd",
+  "ossWordOfdSize": 209755,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c29b14018829412af11def",
+   "title": "延边朝鲜族自治州自治条例",
+   "gbrq": "2023-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128503cb31006",
+   "title": "延边朝鲜族自治州自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed5501889e9095264188",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501889e902fb5417d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501889e906e2f4186",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201889e9059704118",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501889e9046ff4180",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "延边朝鲜族自治州人民代表大会",
+ "gbrq": "2023-04-20",
+ "sxrq": "2023-04-20",
+ "title": "延边朝鲜族自治州自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

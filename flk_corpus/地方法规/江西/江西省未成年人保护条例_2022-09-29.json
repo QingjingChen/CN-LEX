@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181844232f70185392545ff0461",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/cd400f338bb44e86ae9d6947083f2eb9.docx",
+  "ossWordOfdPath": "prod/20220929/cd400f338bb44e86ae9d6947083f2eb9.ofd",
+  "ossWordOfdSize": 280189,
+  "ossPdfPath": "prod/20220929/258ec8889cca491591c55c7341cd516b.PDF",
+  "ossPdfOfdPath": "prod/20220929/258ec8889cca491591c55c7341cd516b.ofd",
+  "ossPdfOfdSize": 507575
+ },
+ "xgwj": [
+  {
+   "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc4d6b7f1365f",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f70185392545ff0461",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2022-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d6169401920aa794140ca4",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d89304dfd",
+   "title": "江西省未成年人保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0195acfb73556eb3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195acfb778a0bb6",
+   "title": "关于《江西省未成年人保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195acfb86d76ec0",
+   "title": "江西省人大法制委员会关于《江西省未成年人保护条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195acfb81c86ebc",
+   "title": "江西省人大法制委员会关于《江西省未成年人保护条例（修订草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195acfb7cd50bb9",
+   "title": "江西省人大社会建设委员会关于《江西省未成年人保护条例（修订草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-12-01",
+ "title": "江西省未成年人保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

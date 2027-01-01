@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808172b5f24f017336a7dff9413f",
+ "ossFile": {
+  "ossWordPath": "prod/20200623/0fcb79ba14164c9eb21e49679f2bbc41.docx",
+  "ossWordOfdPath": "prod/20200623/0fcb79ba14164c9eb21e49679f2bbc41.ofd",
+  "ossWordOfdSize": 55179,
+  "ossPdfPath": "prod/20200623/f32c0c5628aa4d338808131b7dc368c9.pdf",
+  "ossPdfOfdPath": "prod/20200623/f32c0c5628aa4d338808131b7dc368c9.ofd",
+  "ossPdfOfdSize": 449375
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180b26534e919a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b2654b3319aa",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b2651b440390",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b2650e97038d",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b26540ed0398",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2020-06-23",
+ "sxrq": "2020-06-23",
+ "title": "三亚市人民代表大会常务委员会关于市人民政府机构改革涉及本市地方性法规规定的行政机关职责调整问题的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

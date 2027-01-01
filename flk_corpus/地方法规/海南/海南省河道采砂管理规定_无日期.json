@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612805d4d2477f",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/82a909c6bfc041d6b04814109f1250c0.docx",
+  "ossWordOfdPath": "prod/19700101/82a909c6bfc041d6b04814109f1250c0.ofd",
+  "ossWordOfdSize": 122373,
+  "ossPdfPath": "prod/19700101/85f1082cea674b3e8e80362e4bbaaaef.pdf",
+  "ossPdfOfdPath": "prod/19700101/85f1082cea674b3e8e80362e4bbaaaef.ofd",
+  "ossPdfOfdSize": 3390506
+ },
+ "xgwj": [
+  {
+   "bbbs": "76760ec3b8b54681b912e83f7c65bb8b",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc5cc33ee46b1",
+   "title": "海南省河道采砂管理规定",
+   "gbrq": "2026-01-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612805d4d2477f",
+   "title": "海南省河道采砂管理规定",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "海南省河道采砂管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

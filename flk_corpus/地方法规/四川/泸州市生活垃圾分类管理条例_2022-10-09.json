@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844232f701855ccba77b38bc",
+ "ossFile": {
+  "ossWordPath": "prod/20221009/0399c6ef56dc4e7a9a52ed09308abb8f.doc",
+  "ossWordOfdPath": "prod/20221009/0399c6ef56dc4e7a9a52ed09308abb8f.ofd",
+  "ossWordOfdSize": 153490,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4702589e0b404bb4b88285e5fea75df7",
+   "title": "泸州市人民代表大会常务委员会关于修改《泸州市生活垃圾分类管理条例》、《泸州市中心城区山体保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a04244f0420c47",
+   "title": "泸州市生活垃圾分类管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f701855ccba77b38bc",
+   "title": "泸州市生活垃圾分类管理条例",
+   "gbrq": "2022-10-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818594800701859e94df6e04fa",
+   "title": "市州公告-泸州市生活垃圾分类管理条例",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859e9483d00528",
+   "title": "批准决定-泸州市生活垃圾分类管理条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859e94b4ab04f3",
+   "title": "条例说明-泸州市生活垃圾分类管理条例",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859e94a21304ef",
+   "title": "审议报告-泸州市生活垃圾分类管理条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泸州市人民代表大会常务委员会",
+ "gbrq": "2022-10-09",
+ "sxrq": "2023-01-01",
+ "title": "泸州市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181971b83ab01975ddc64ae02b1",
+ "ossFile": {
+  "ossWordPath": "prod/20250513/cf0a1a660eec4c8bbabc134aee0f2f55.docx",
+  "ossWordOfdPath": "prod/20250513/cf0a1a660eec4c8bbabc134aee0f2f55.ofd",
+  "ossWordOfdSize": 101590,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01975ddc64ae02b1",
+   "title": "吉林省肉牛种业管理条例",
+   "gbrq": "2025-05-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef3f4e7ca2172",
+   "title": "吉林省肉牛种业管理条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199987ffe55036c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199987f5cc80321",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省城镇饮用水水源保护条例》等3部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199987f5cdc0322",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省城镇饮用水水源保护条例》等3部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199987ff62b0353",
+   "title": "《关于修改〈吉林省城镇饮用水水源保护条例〉等3部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199987ff02a0368",
+   "title": "吉林省人大法制委员会《关于修改〈吉林省城镇饮用水水源保护条例〉等3部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-05-13",
+ "sxrq": "2025-05-13",
+ "title": "吉林省肉牛种业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

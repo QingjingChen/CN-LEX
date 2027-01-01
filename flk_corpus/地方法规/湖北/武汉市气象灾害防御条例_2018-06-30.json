@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6200715a0164b08464d30409",
+ "ossFile": {
+  "ossWordPath": "prod/20180630/f41445490f354f5ea25f53ab4267c5d8.docx",
+  "ossWordOfdPath": "prod/20180630/f41445490f354f5ea25f53ab4267c5d8.ofd",
+  "ossWordOfdSize": 137410,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981cf0ec01982fff8f345317",
+   "title": "武汉市气象灾害防御条例",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164b08464d30409",
+   "title": "武汉市气象灾害防御条例",
+   "gbrq": "2018-06-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2018-06-30",
+ "sxrq": "2018-08-01",
+ "title": "武汉市气象灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

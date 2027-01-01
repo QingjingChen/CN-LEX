@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff808181a22bc96801a273b2d7a75997",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/cb644ce47e5344f486803004250f7888.docx",
+  "ossWordOfdPath": "prod/20261127/cb644ce47e5344f486803004250f7888.ofd",
+  "ossWordOfdSize": 212109,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a273b2d7a75997",
+   "title": "天津市大气污染防治条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401752ad5daa3046b",
+   "title": "天津市大气污染防治条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb7cce09131c",
+   "title": "天津市大气污染防治条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb4cdb4a03b4",
+   "title": "天津市大气污染防治条例",
+   "gbrq": "2017-12-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c547dc061d",
+   "title": "天津市大气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "22957a55f255418e90ac5f266ece9304",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2442d422c25747709b5898d8ea6c8333",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市生态环境保护条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5534c9cc318347078d1e37e3d8ab1ad5",
+   "title": "决定草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de60ed92f8b241adbd93d2f3d822ab9c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2026-11-27",
+ "title": "天津市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

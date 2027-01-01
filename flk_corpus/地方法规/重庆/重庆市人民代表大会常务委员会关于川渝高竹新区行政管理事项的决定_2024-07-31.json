@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818191504445019172ea08645496",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/0b1b08e9ca61485295a00ad79ced8752.docx",
+  "ossWordOfdPath": "prod/20240731/0b1b08e9ca61485295a00ad79ced8752.ofd",
+  "ossWordOfdSize": 90573,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "56c84e24404b4fd794994be4438d1e9a",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ad261c05d20",
+   "title": "重庆市人民代表大会常务委员会关于川渝高竹新区行政管理事项的决定",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191504445019172ea08645496",
+   "title": "重庆市人民代表大会常务委员会关于川渝高竹新区行政管理事项的决定",
+   "gbrq": "2024-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401922ce81311191c",
+   "title": "《重庆市人民代表大会常务委员会关于川渝高竹新区行政管理事项的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01922ce83d701bfc",
+   "title": "重庆市人民政府《关于川渝高竹新区行政管理事项的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201922ce8520c195f",
+   "title": "重庆市人大法制委员会关于《关于川渝高竹新区行政管理事项的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201922ce864831961",
+   "title": "重庆市人大财政经济委员会关于《关于川渝高竹新区行政管理事项的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-08-01",
+ "title": "重庆市人民代表大会常务委员会关于川渝高竹新区行政管理事项的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

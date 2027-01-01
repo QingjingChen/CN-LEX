@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818187c29b140187e9c80e1b63f6",
+ "ossFile": {
+  "ossWordPath": "prod/20230328/ad6716253d6041229eebc10a503cefbf.doc",
+  "ossWordOfdPath": "prod/20230328/ad6716253d6041229eebc10a503cefbf.ofd",
+  "ossWordOfdSize": 229831,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01881ebf41a01903",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01881ebf042918ff",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201881ebee31b1840",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201881ebec07e183d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201881ebf5f06184b",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01881ebf7c451908",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2023-03-28",
+ "sxrq": "2023-05-01",
+ "title": "广西壮族自治区社会信用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

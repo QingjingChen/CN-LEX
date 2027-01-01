@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819b697249019bda59f7946ef8",
+ "ossFile": {
+  "ossWordPath": "prod/20251210/352628abafe841819b0a337bbf7348b8.docx",
+  "ossWordOfdPath": "prod/20251210/352628abafe841819b0a337bbf7348b8.ofd",
+  "ossWordOfdSize": 179204,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f4cde26d17364b5898d5fc3e10fdd08a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c46813a1a24d48cdb77c751e2e1ac2ff",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd700af5b99f4811a79efa62e81a9ea1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b0651267c50d466c8fcfa56c602e9fba",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "248fba21d49e49bba0ccf588a59ac91c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0ed381d01ed34485bb8602929f864c7f",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2025-12-10",
+ "sxrq": "2026-03-01",
+ "title": "茂名市气象灾害防御条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

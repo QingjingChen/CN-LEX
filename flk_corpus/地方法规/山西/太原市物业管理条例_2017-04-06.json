@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028855b61cc679a0161cc7b19df0051",
+ "ossFile": {
+  "ossWordPath": "prod/20170406/c3b147c1e9ee4f438a0b34cd7e9364c4.docx",
+  "ossWordOfdPath": "prod/20170406/c3b147c1e9ee4f438a0b34cd7e9364c4.ofd",
+  "ossWordOfdSize": 224031,
+  "ossPdfPath": "prod/20170406/c33af1caed564c46be220d1e3be6cf6b.pdf",
+  "ossPdfOfdPath": "prod/20170406/c33af1caed564c46be220d1e3be6cf6b.ofd",
+  "ossPdfOfdSize": 6416628
+ },
+ "xgwj": [
+  {
+   "bbbs": "0b17b2af8a984fcf9c229e0e39410679",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市立法条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a56bc5b092f57",
+   "title": "太原市物业管理条例",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819223a8f50192274039730f01",
+   "title": "太原市物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7b19df0051",
+   "title": "太原市物业管理条例",
+   "gbrq": "2017-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2017-04-06",
+ "sxrq": "2017-05-01",
+ "title": "太原市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

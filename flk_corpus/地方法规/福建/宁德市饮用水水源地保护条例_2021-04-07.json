@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808177e75f880178fd4219a54dd8",
+ "ossFile": {
+  "ossWordPath": "prod/20210407/27c5a621f8cd44c5a23ff40819c530a2.doc",
+  "ossWordOfdPath": "prod/20210407/27c5a621f8cd44c5a23ff40819c530a2.ofd",
+  "ossWordOfdSize": 126088,
+  "ossPdfPath": "prod/20210407/9615269bb58348b88e9a4010976ef4f0.pdf",
+  "ossPdfOfdPath": "prod/20210407/9615269bb58348b88e9a4010976ef4f0.ofd",
+  "ossPdfOfdSize": 249713
+ },
+ "xgwj": [
+  {
+   "bbbs": "06b26cc4d2034012818bcef4b19acab4",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a19bab34a30cc4",
+   "title": "宁德市饮用水水源地保护条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fd4219a54dd8",
+   "title": "宁德市饮用水水源地保护条例",
+   "gbrq": "2021-04-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181796a636a017983821c731056",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01798382209d100f",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市饮用水水源地保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a050179838222a21002",
+   "title": "关于《宁德市饮用水水源地保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a017983821f69105c",
+   "title": "关于《泉州市机动车停车管理条例》等法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会常务委员会",
+ "gbrq": "2021-04-07",
+ "sxrq": "2021-07-01",
+ "title": "宁德市饮用水水源地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

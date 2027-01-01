@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f12760193fba1100672ad",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/d41717832e8b4dc48d7af34476b4ff39.docx",
+  "ossWordOfdPath": "prod/20241129/d41717832e8b4dc48d7af34476b4ff39.ofd",
+  "ossWordOfdSize": 123947,
+  "ossPdfPath": "prod/20241129/2e7bb6bd195140939c0c689eb33c954a.pdf",
+  "ossPdfOfdPath": "prod/20241129/2e7bb6bd195140939c0c689eb33c954a.ofd",
+  "ossPdfOfdSize": 384481
+ },
+ "xgwj": [
+  {
+   "bbbs": "7b6489bde4fc492ea92262fe4dde6a91",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a041fe95854f24",
+   "title": "甘肃省噪声污染防治若干规定",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193fba1100672ad",
+   "title": "甘肃省噪声污染防治若干规定",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019406cdefce0d5b",
+   "title": "甘肃省噪声污染防治若干规定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019406cdc6b80d55",
+   "title": "甘肃省噪声污染防治若干规定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019406cdb3610cb6",
+   "title": "甘肃省噪声污染防治若干规定修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019406cd9e910d4b",
+   "title": "甘肃省噪声污染防治若干规定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-01-01",
+ "title": "甘肃省噪声污染防治若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818185c0c24e0185c3a374ae132a",
+ "ossFile": {
+  "ossWordPath": "prod/20221229/d05e9ef1d27d4b4499ea0be4aa61ca95.doc",
+  "ossWordOfdPath": "prod/20221229/d05e9ef1d27d4b4499ea0be4aa61ca95.ofd",
+  "ossWordOfdSize": 200009,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c0c24e0185c3a374ae132a",
+   "title": "重庆市大足石刻保护条例",
+   "gbrq": "2022-12-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb523a4e059a",
+   "title": "重庆市大足石刻保护条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282fc41e7343",
+   "title": "重庆市大足石刻保护条例",
+   "gbrq": "2017-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185f77eee6a4818",
+   "title": "重庆市大足石刻保护条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f77d9a754822",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市大足石刻保护条例》的决定  ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f77e66084808",
+   "title": "重庆市人民政府关于提请审议《重庆市大足石刻保护条例（修正草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f77eab6d4810",
+   "title": "重庆市人大法制委员会关于《重庆市大足石刻保护条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f77ecdeb4844",
+   "title": "重庆市人大教育科学文化卫生委员会关于《重庆市大足石刻保护条例（修正草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-12-29",
+ "sxrq": "2022-12-29",
+ "title": "重庆市大足石刻保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

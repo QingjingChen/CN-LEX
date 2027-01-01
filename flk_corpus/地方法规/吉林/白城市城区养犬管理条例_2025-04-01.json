@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f0e7b01966a84616c652a",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/fd5e58efc28743cf80302d1a9f781814.docx",
+  "ossWordOfdPath": "prod/20250401/fd5e58efc28743cf80302d1a9f781814.ofd",
+  "ossWordOfdSize": 147565,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019677b4d1e30fc5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019677b483460f4f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019677b4aa9f0f59",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019677b497410f55",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白城市人民代表大会常务委员会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-08-01",
+ "title": "白城市城区养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a0428620e46154",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/61bd5d6b456f4a8db88fca151109adc2.docx",
+  "ossWordOfdPath": "prod/20260724/61bd5d6b456f4a8db88fca151109adc2.ofd",
+  "ossWordOfdSize": 183016,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0428620e46154",
+   "title": "福建省拥军优属条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167c569b4582fe4",
+   "title": "福建省拥军优属条例",
+   "gbrq": "2018-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f87d79391a",
+   "title": "福建省拥军优属条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "73adcb3a39ce45678be3a94f442de49d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e56ef6b8df7e4792a2ddcc6e4a13f75c",
+   "title": "关于《福建省拥军优属条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c6eb303c0a248629cea4b82a3262fec",
+   "title": "关于《福建省拥军优属条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1453ceaa3c924e4eba907a722d313a62",
+   "title": "关于《福建省拥军优属条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-11-01",
+ "title": "福建省拥军优属条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

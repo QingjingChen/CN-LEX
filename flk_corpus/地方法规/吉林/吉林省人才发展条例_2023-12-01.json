@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818c24e05b018c8a27048e0663",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/ff6d351785ee459497e119bccad2e0b7.docx",
+  "ossWordOfdPath": "prod/20231201/ff6d351785ee459497e119bccad2e0b7.ofd",
+  "ossWordOfdSize": 176596,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a9e681c7c83482d89f3ae1693ef8632",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省人才发展条例》等部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a29b6cbd036684",
+   "title": "吉林省人才发展条例",
+   "gbrq": "2026-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018c8a27048e0663",
+   "title": "吉林省人才发展条例",
+   "gbrq": "2023-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d368112200375",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3680ff400374",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3680ebe70371",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d3680c35a614e",
+   "title": "审议结果报告（三审）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3680d70004c2",
+   "title": "审议结果报告（二审）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-03-01",
+ "title": "吉林省人才发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b83ab0197d46178170e61",
+ "ossFile": {
+  "ossWordPath": "prod/20210312/455f1a53b9d14fc28540aa1e0172cd16.docx",
+  "ossWordOfdPath": "prod/20210312/455f1a53b9d14fc28540aa1e0172cd16.ofd",
+  "ossWordOfdSize": 131346,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401982a95d4940e7c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401982a95e1920e83",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001982a95da76156a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401982a95e7750e86",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-03-12",
+ "sxrq": "2021-03-12",
+ "title": "北京市实施《中华人民共和国母婴保健法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

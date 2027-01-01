@@ -1,0 +1,61 @@
+{
+ "bbbs": "67fdc56c5f5049a3811b1c6d67fc47da",
+ "ossFile": {
+  "ossWordPath": "prod/20220726/7b411dfc9b8a43388d8d8bc93a618cca.doc",
+  "ossWordOfdPath": "prod/20220726/7b411dfc9b8a43388d8d8bc93a618cca.ofd",
+  "ossWordOfdSize": 17941,
+  "ossPdfPath": "prod/20220726/8097062193544300a0be78add41c9e01.pdf",
+  "ossPdfOfdPath": "prod/20220726/8097062193544300a0be78add41c9e01.ofd",
+  "ossPdfOfdSize": 762329
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183bc450a712cb0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183bc44ed0d2d25",
+   "title": "关于废止《江西省信访条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183bc44dc632ca9",
+   "title": "江西省人大法制委员会关于废止《江西省信访条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183bc45152a2d32",
+   "title": "江西省人大法制委员会关于废止《江西省信访条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612805ab644750",
+   "title": "江西省信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2022-07-26",
+ "sxrq": "2022-07-26",
+ "title": "江西省人民代表大会常务委员会关于废止《江西省信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b01965cd92bdf7ec0",
+ "ossFile": {
+  "ossWordPath": "prod/20250422/dd0a96065e114ec4bb406b7b0a075129.docx",
+  "ossWordOfdPath": "prod/20250422/dd0a96065e114ec4bb406b7b0a075129.ofd",
+  "ossWordOfdSize": 153158,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01965cd92bdf7ec0",
+   "title": "德阳市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612827751c6a31",
+   "title": "德阳市地方立法条例",
+   "gbrq": "2017-04-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01971ab46f0f0c93",
+   "title": "德阳市第九届人民代表大会常务委员会公告(18号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01971ab42c4f0c8e",
+   "title": "关于批准《德阳市人民代表大会关于修改〈德阳市地方立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01971ab458730c91",
+   "title": "关于《德阳市人民代表大会关于修改〈德阳市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971ab445060b2c",
+   "title": "关于《德阳市人民代表大会关于修改〈德阳市地方立法条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01971ab483f50c97",
+   "title": "德阳市人民代表大会关于修改《德阳市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德阳市人民代表大会",
+ "gbrq": "2025-04-22",
+ "sxrq": "2025-04-22",
+ "title": "德阳市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

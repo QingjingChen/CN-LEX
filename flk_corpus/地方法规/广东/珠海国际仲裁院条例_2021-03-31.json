@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80808177e75f880178b59f4fac6862",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/1da4d820e2fe4bcbb17a818d9a273ba1.doc",
+  "ossWordOfdPath": "prod/20210331/1da4d820e2fe4bcbb17a818d9a273ba1.ofd",
+  "ossWordOfdSize": 107227,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017ca5c46b33229f",
+   "title": "施行公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5c4825c218a",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017ca5c4770822a8",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017ca5c4938321af",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5c47fee2189",
+   "title": "法规草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5c4845a218e",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-05-01",
+ "title": "珠海国际仲裁院条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

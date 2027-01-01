@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819cf9f396019db9204a2d6908",
+ "ossFile": {
+  "ossWordPath": "prod/20260408/f8b9755b63334bc38ab5d92ae3b44b07.docx",
+  "ossWordOfdPath": "prod/20260408/f8b9755b63334bc38ab5d92ae3b44b07.ofd",
+  "ossWordOfdSize": 155563,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "409ab912682741d28b88467d46b4c913",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第100号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05fb35f5572a44708e586410fd47824d",
+   "title": "关于《四川省档案条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3951f18fd23a463dba4aa1281d355cb2",
+   "title": "关于《四川省档案条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "508b04410e274ac5b9772563d7dfd4b6",
+   "title": "关于《四川省档案条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-04-08",
+ "sxrq": "2026-06-09",
+ "title": "四川省档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

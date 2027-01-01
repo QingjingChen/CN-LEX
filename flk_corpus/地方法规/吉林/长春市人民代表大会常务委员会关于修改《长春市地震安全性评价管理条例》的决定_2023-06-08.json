@@ -1,0 +1,61 @@
+{
+ "bbbs": "74b9f21dd71d45d7b750117bae3bd320",
+ "ossFile": {
+  "ossWordPath": "prod/20230608/997fa8cef703437ba40899944da76d4f.docx",
+  "ossWordOfdPath": "prod/20230608/997fa8cef703437ba40899944da76d4f.ofd",
+  "ossWordOfdSize": 80651,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b581d594211c3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b581d06c8128a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b581d2f86133f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b581d1be5133e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612886ab023e38",
+   "title": "长春市地震安全性评价管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2023-06-08",
+ "sxrq": "2023-06-08",
+ "title": "长春市人民代表大会常务委员会关于修改《长春市地震安全性评价管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

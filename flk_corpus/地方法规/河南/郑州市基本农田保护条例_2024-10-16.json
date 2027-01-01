@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff808181927f09310193094c000b03ae",
+ "ossFile": {
+  "ossWordPath": "prod/20241016/5fe11f57a791468a89731e987bc280b0.docx",
+  "ossWordOfdPath": "prod/20241016/5fe11f57a791468a89731e987bc280b0.ofd",
+  "ossWordOfdSize": 130326,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e8405edb38a04311b5f92716936f8045",
+   "title": "郑州市人民代表大会常务委员会关于废止《郑州市基本农田保护条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193094c000b03ae",
+   "title": "郑州市基本农田保护条例",
+   "gbrq": "2024-10-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174bf92f10174c3589ca80233",
+   "title": "郑州市基本农田保护条例",
+   "gbrq": "2020-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284cfcba0bc1",
+   "title": "郑州市基本农田保护条例",
+   "gbrq": "2010-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193aa0d867a505b",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193aa0cf7c15010",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193aa0cf8085012",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa0d67344fe3",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193aa0d74505053",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa0d6d144fe5",
+   "title": "关于郑州、开封、洛阳、新乡、许昌、漯河、南阳、驻马店八个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa0d801f4ff0",
+   "title": "关于郑州、开封、洛阳、平顶山、新乡、许昌、漯河、南阳、驻马店九个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2024-10-16",
+ "sxrq": "2024-10-16",
+ "title": "郑州市基本农田保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

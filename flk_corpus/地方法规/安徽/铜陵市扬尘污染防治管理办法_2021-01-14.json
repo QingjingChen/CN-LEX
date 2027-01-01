@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808176f4df3701773d940d255e6b",
+ "ossFile": {
+  "ossWordPath": "prod/20210114/7112f0cdfb404a6fb1444314417b203e.docx",
+  "ossWordOfdPath": "prod/20210114/7112f0cdfb404a6fb1444314417b203e.ofd",
+  "ossWordOfdSize": 185966,
+  "ossPdfPath": "prod/20210114/1ddecc361f224948b7cb52b1b31448c7.pdf",
+  "ossPdfOfdPath": "prod/20210114/1ddecc361f224948b7cb52b1b31448c7.ofd",
+  "ossPdfOfdSize": 256344
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c33a7337b1387",
+   "title": "铜陵市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33a70925137f",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33a6f3cb137b",
+   "title": "关于《铜陵市扬尘污染防治管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33a746c6133d",
+   "title": "关于《铜陵市扬尘污染防治管理办法》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33a71c7f1337",
+   "title": "关于《铜陵市扬尘污染防治管理办法》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜陵市人民代表大会常务委员会",
+ "gbrq": "2021-01-14",
+ "sxrq": "2021-04-01",
+ "title": "铜陵市扬尘污染防治管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

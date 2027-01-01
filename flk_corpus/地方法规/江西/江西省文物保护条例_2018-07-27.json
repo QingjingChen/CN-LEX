@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb8c39ac185b",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/332bea5708d74f20862ab1b0d126a673.docx",
+  "ossWordOfdPath": "prod/20180727/332bea5708d74f20862ab1b0d126a673.ofd",
+  "ossWordOfdSize": 153609,
+  "ossPdfPath": "prod/20180727/25951af166ec4699a6188d89d4fd45ce.pdf",
+  "ossPdfOfdPath": "prod/20180727/25951af166ec4699a6188d89d4fd45ce.ofd",
+  "ossPdfOfdSize": 582213
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d410191d9ad1b2a098a",
+   "title": "江西省文物保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb8c39ac185b",
+   "title": "江西省文物保护条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612856cf6c161d",
+   "title": "江西省文物保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d01923cd818452cda",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923cd80d9a296a",
+   "title": "江西省人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923cd8253e297e",
+   "title": "关于《一揽子修改部分地方性法规的修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923cd81cc12975",
+   "title": "江西省人大法制委员会关于《一揽子修改部分地方性法规的修正案（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923cd820f7297a",
+   "title": "江西省人大法制委员会关于《一揽子修改部分地方性法规的修正案（草案）》审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-07-27",
+ "title": "江西省文物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

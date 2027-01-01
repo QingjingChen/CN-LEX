@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a040dbe0b57e91",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/139d8633891f49d6be359d8d0dc28b1d.docx",
+  "ossWordOfdPath": "prod/20260730/139d8633891f49d6be359d8d0dc28b1d.ofd",
+  "ossWordOfdSize": 205176,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040dbe0b57e91",
+   "title": "湖北省铁路安全管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181907351a501912f7117765ae3",
+   "title": "湖北省铁路安全管理条例",
+   "gbrq": "2024-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ca940fed1f534b02932d8247450fc17f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aeec860331bd463caa06d3ab8e9c5a76",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c699407a36ae4bf5940f8c85942bc5f0",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9338ea2d917347bb896bf1c8d6451e6f",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d98f456ed0f4c41856193e004076ef3",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99dbd27a826c456eabd935a40e7b62d7",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省铁路安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

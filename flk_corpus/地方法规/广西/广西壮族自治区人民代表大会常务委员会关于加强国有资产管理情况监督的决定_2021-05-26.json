@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818179faa362017a176ec3b60f5e",
+ "ossFile": {
+  "ossWordPath": "prod/20210526/64b366ad23d1482b893aa54375340a58.doc",
+  "ossWordOfdPath": "prod/20210526/64b366ad23d1482b893aa54375340a58.ofd",
+  "ossWordOfdSize": 127087,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a38b4af83050b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38b4b59a058f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a38b4b8140514",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2021-05-26",
+ "sxrq": "2021-05-26",
+ "title": "广西壮族自治区人民代表大会常务委员会关于加强国有资产管理情况监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

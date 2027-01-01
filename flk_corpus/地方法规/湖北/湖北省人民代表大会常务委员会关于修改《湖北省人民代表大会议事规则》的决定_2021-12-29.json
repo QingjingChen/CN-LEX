@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817ed76995017ee79236fc1ce3",
+ "ossFile": {
+  "ossWordPath": "prod/20211229/52e04ab3a69845188be72156b319953c.doc",
+  "ossWordOfdPath": "prod/20211229/52e04ab3a69845188be72156b319953c.ofd",
+  "ossWordOfdSize": 104968,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee79254571de0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee79272ad19c8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee792795d1de6",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7925ae019c3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee79266fd19c6",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285b032b1a5f",
+   "title": "湖北省人民代表大会议事规则"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-12-29",
+ "sxrq": "2021-12-29",
+ "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会议事规则》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818ba42296018ba778c2fc09ef",
+ "ossFile": {
+  "ossWordPath": "prod/20231010/d8082a378b4447d7b9dff1cdbc87c26b.docx",
+  "ossWordOfdPath": "prod/20231010/d8082a378b4447d7b9dff1cdbc87c26b.ofd",
+  "ossWordOfdSize": 158972,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1cd3f3c5028247f79cbaa0e9b5b0c4a3",
+   "title": "遂宁市人民代表大会常务委员会关于修改《遂宁市集中式饮用水水源保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0427d4f61547a",
+   "title": "遂宁市集中式饮用水水源保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba42296018ba778c2fc09ef",
+   "title": "遂宁市集中式饮用水水源保护条例",
+   "gbrq": "2023-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bae086dc3449c",
+   "title": "遂宁市人民代表大会常务委员会公告（第11号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bae084af84493",
+   "title": "四川省人民代表大会常务委员会关于批准《遂宁市集中式饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bae085b3144b2",
+   "title": "关于《遂宁市集中式饮用水水源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bae0854f54496",
+   "title": "关于《遂宁市集中式饮用水水源保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遂宁市人民代表大会常务委员会",
+ "gbrq": "2023-10-10",
+ "sxrq": "2024-01-01",
+ "title": "遂宁市集中式饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

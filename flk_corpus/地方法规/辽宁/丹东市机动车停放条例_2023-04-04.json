@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818187c29b140187cb5ba6932b02",
+ "ossFile": {
+  "ossWordPath": "prod/20230404/cb8e5a728b3b4c96b868f6af981dcf25.doc",
+  "ossWordOfdPath": "prod/20230404/cb8e5a728b3b4c96b868f6af981dcf25.ofd",
+  "ossWordOfdSize": 180140,
+  "ossPdfPath": "prod/20230404/bbf478603add48c4b2d42eabc262b3a5.pdf",
+  "ossPdfOfdPath": "prod/20230404/bbf478603add48c4b2d42eabc262b3a5.ofd",
+  "ossPdfOfdSize": 625772
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed5501881de6247308dc",
+   "title": "丹东市机动车停放条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501880a238e7c00ed",
+   "title": "丹东市机动车停放条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501880a23d52600f3",
+   "title": "丹东市机动车停放条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01880a23b61000e2",
+   "title": "丹东市机动车停放条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501880a23a45100f0",
+   "title": "丹东市机动车停放条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201880a240d3100dd",
+   "title": "丹东市机动车停放条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丹东市人民代表大会常务委员会",
+ "gbrq": "2023-04-04",
+ "sxrq": "2023-05-01",
+ "title": "丹东市机动车停放条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff808081752b7d4301753091910c0391",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/d48dec95c1cb480c838745b38dc47ec3.doc",
+  "ossWordOfdPath": "prod/20200925/d48dec95c1cb480c838745b38dc47ec3.ofd",
+  "ossWordOfdSize": 206643,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a273b456e8590b",
+   "title": "天津市水污染防治条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d4301753091910c0391",
+   "title": "天津市水污染防治条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd8ed772acc",
+   "title": "天津市水污染防治条例",
+   "gbrq": "2018-11-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb51fc580581",
+   "title": "天津市水污染防治条例",
+   "gbrq": "2017-12-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127da7aa51961",
+   "title": "天津市水污染防治条例",
+   "gbrq": "2016-01-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e0e273b0a3a0d",
+   "title": "天津市人民代表大会常务委员会公告（第五十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e0e27466c0807",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市供电用电条例》等七部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e0e2761923a12",
+   "title": "关于《关于修改〈天津市供电用电条例〉等九部地方性法规和废止〈天津市社会办医机构管理条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e0e272d100801",
+   "title": "关于《关于修改〈天津市供电用电条例〉等九部地方性法规和废止〈天津市社会办医机构管理条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "天津市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

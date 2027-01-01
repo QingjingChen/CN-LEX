@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818198a7eafa0198ca6b7df4361f",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/60ee8cf1a3794d0d9f560a3bb734b9ea.docx",
+  "ossWordOfdPath": "prod/20250731/60ee8cf1a3794d0d9f560a3bb734b9ea.ofd",
+  "ossWordOfdSize": 175582,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040dc29d57ea7",
+   "title": "湖北省长江船舶污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818198a7eafa0198ca6b7df4361f",
+   "title": "湖北省长江船舶污染防治条例",
+   "gbrq": "2025-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198f076e65b2040",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198f076da271fd9",
+   "title": "关于《湖北省长江船舶污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198f076d4ec1fd4",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省长江船舶污染防治条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198f076cf2a2035",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省长江船舶污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198f076ebcb2043",
+   "title": "湖北省人民代表大会财政经济委员会关于《湖北省长江船舶污染防治条例(草案)》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198f076f1392047",
+   "title": "湖北省人民政府关于提请审议《湖北省长江船舶污染防治条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-10-01",
+ "title": "湖北省长江船舶污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

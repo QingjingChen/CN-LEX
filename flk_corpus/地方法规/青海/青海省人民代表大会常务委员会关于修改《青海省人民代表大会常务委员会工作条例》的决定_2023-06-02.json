@@ -1,0 +1,53 @@
+{
+ "bbbs": "f750a9b74ab94f62b4376e57cc844640",
+ "ossFile": {
+  "ossWordPath": "prod/20230602/4da3b78e4db0477eadb49d3891e5659c.docx",
+  "ossWordOfdPath": "prod/20230602/4da3b78e4db0477eadb49d3891e5659c.ofd",
+  "ossWordOfdSize": 94715,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b82df0bbb0142",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b82df287e0143",
+   "title": "关于《青海省人民代表大会常务委员会关于修改〈青海省人民代表大会常务委员会工作条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b82df41760146",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会常务委员会关于修改〈青海省人民代表大会常务委员会工作条例〉的决定（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612867e656269b",
+   "title": "青海省人民代表大会常务委员会工作条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2023-06-02",
+ "sxrq": "2023-06-02",
+ "title": "青海省人民代表大会常务委员会关于修改《青海省人民代表大会常务委员会工作条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "cc5135dae1354e2a8a0ecb3677d544a5",
+ "ossFile": {
+  "ossWordPath": "prod/20250320/7dcfa0ed29c840dea58ea15fb6dc017e.docx",
+  "ossWordOfdPath": "prod/20250320/7dcfa0ed29c840dea58ea15fb6dc017e.ofd",
+  "ossWordOfdSize": 106568,
+  "ossPdfPath": "prod/20250320/3d18d420b591488f94f069065b6ad63e.pdf",
+  "ossPdfOfdPath": "prod/20250320/3d18d420b591488f94f069065b6ad63e.ofd",
+  "ossPdfOfdSize": 1861757
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001966c0d4fd40289",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966c0d049302cd",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市人民代表大会常务委员会关于修改〈临沂市优化营商环境条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966c0d299902d1",
+   "title": "关于《临沂市优化营商环境条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c0d17540280",
+   "title": "关于《临沂市优化营商环境条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181869cd6290186a11ea4315d4b",
+   "title": "临沂市优化营商环境条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2025-03-20",
+ "sxrq": "2025-03-20",
+ "title": "临沂市人民代表大会常务委员会关于修改《临沂市优化营商环境条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

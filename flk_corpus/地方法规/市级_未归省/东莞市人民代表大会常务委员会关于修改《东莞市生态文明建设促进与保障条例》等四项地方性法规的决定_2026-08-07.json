@@ -1,0 +1,73 @@
+{
+ "bbbs": "cd1d1d99f59641a0a39d47f82c8cbba6",
+ "ossFile": {
+  "ossWordPath": "prod/20260807/ed22c3e8d33f4379a0227e4880591756.docx",
+  "ossWordOfdPath": "prod/20260807/ed22c3e8d33f4379a0227e4880591756.ofd",
+  "ossWordOfdSize": 115720,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "5be40eb672e14277bb3fd03adedfee15",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99e23e09e9be4d68a77b221cbb30a50b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b227e63c00f5409db4e03e9b98691a0e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21956cdebbf64c0a9ca958b3b4d15faa",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818364d90301838e18bf806e42",
+   "title": "东莞市饮用水源水质保护条例"
+  },
+  {
+   "bbbs": "ff8081819b697249019bde3d00e40e74",
+   "title": "东莞市建筑垃圾管理条例"
+  },
+  {
+   "bbbs": "ff808181844232f70185565e51862dad",
+   "title": "东莞市零散工业废水管理条例"
+  },
+  {
+   "bbbs": "2c90e5b965c6ae1301672ef1fb4015ec",
+   "title": "东莞市生态文明建设促进与保障条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2026-08-07",
+ "sxrq": "2026-08-15",
+ "title": "东莞市人民代表大会常务委员会关于修改《东莞市生态文明建设促进与保障条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

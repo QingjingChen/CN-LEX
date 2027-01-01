@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817fd9862501801b5c531c1120",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/a3b6d6baebf74bf48a7129ae7090a24c.doc",
+  "ossWordOfdPath": "prod/20220331/a3b6d6baebf74bf48a7129ae7090a24c.ofd",
+  "ossWordOfdSize": 173720,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818044f775018044fe0e700129",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044f775018044fde9b10123",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fa23018044fdd9090006",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044f775018044fe1cb0012e",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fa23018044fe44d70012",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-05-01",
+ "title": "中国（北京）自由贸易试验区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

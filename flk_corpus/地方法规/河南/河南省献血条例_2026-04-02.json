@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819cf9f588019d993323e518e0",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/8610b07c3d3544a8a6768871b2fdbb51.docx",
+  "ossWordOfdPath": "prod/20260402/8610b07c3d3544a8a6768871b2fdbb51.ofd",
+  "ossWordOfdSize": 162436,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fdc3b85173ef4917b76d08250b49b721",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "efa2d4905ff54908bef6507d66631aa1",
+   "title": "关于《河南省献血条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5d1dc4c22144ad38741236d66accf8a",
+   "title": "关于《河南省献血条例（草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "13022e614cce4b86b5609e07070062ab",
+   "title": "关于《河南省献血条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f9243596f0774bfa928e607939b3a89b",
+   "title": "关于《河南省献血条例（草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-06-01",
+ "title": "河南省献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

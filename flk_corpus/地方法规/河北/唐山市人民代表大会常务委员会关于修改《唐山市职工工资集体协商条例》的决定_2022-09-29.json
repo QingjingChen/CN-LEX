@@ -1,0 +1,61 @@
+{
+ "bbbs": "bd306a78380249e9acde32a9a11430e2",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/92942798ee044af28ea8c8a9d34656bc.doc",
+  "ossWordOfdPath": "prod/20220929/92942798ee044af28ea8c8a9d34656bc.ofd",
+  "ossWordOfdSize": 80351,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d4018460c46ba80fb2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018460c416160b0e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018460c43a2c0afc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018460c429bf0af9",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161281ccd255dff",
+   "title": "唐山市职工工资集体协商条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-09-29",
+ "title": "唐山市人民代表大会常务委员会关于修改《唐山市职工工资集体协商条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

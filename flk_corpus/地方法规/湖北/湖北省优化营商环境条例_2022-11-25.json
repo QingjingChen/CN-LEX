@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181844230ec01855297551950f1",
+ "ossFile": {
+  "ossWordPath": "prod/20221125/1ed7418382c44119b11410de781afbe5.doc",
+  "ossWordOfdPath": "prod/20221125/1ed7418382c44119b11410de781afbe5.ofd",
+  "ossWordOfdSize": 218972,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1f6ba6febc6a47a3b5eda0a4fd96c9c8",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019614a0ea9c54bc",
+   "title": "湖北省优化营商环境条例",
+   "gbrq": "2025-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01855297551950f1",
+   "title": "湖北省优化营商环境条例",
+   "gbrq": "2022-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b2018600d04f4a4d45",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600d0bef14d94",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d096ba4d4c",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d0727a4d48",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d0dbdf4d50",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d0fb0f4d53",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-11-25",
+ "sxrq": "2023-03-01",
+ "title": "湖北省优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

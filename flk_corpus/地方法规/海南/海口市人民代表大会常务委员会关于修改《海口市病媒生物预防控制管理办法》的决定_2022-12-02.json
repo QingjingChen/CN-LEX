@@ -1,0 +1,69 @@
+{
+ "bbbs": "50087d0d9429452fbf1eed86eee3b433",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/cd228e4d848c48469daa7d9d4e9c88a9.doc",
+  "ossWordOfdPath": "prod/20221202/cd228e4d848c48469daa7d9d4e9c88a9.ofd",
+  "ossWordOfdSize": 87597,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200185139884830f6c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b2001851394a0ff0f5c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601851394d8950f78",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b2001851394b70a0f5e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601851394c7e00f74",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280bfbaf4ca7",
+   "title": "海口市病媒生物预防控制管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2022-12-02",
+ "title": "海口市人民代表大会常务委员会关于修改《海口市病媒生物预防控制管理办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd494019b356bfe890b46",
+ "ossFile": {
+  "ossWordPath": "prod/20251121/39d1ab85e9ec4bbcb51952e55c3982e4.docx",
+  "ossWordOfdPath": "prod/20251121/39d1ab85e9ec4bbcb51952e55c3982e4.ofd",
+  "ossWordOfdSize": 197226,
+  "ossPdfPath": "prod/20251121/b7fd400e26234ab4951603b0c36fb21c.pdf",
+  "ossPdfOfdPath": "prod/20251121/b7fd400e26234ab4951603b0c36fb21c.ofd",
+  "ossPdfOfdSize": 5984223
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "51f57ff5c8c4439986a8abac2f5d6c67",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d0109c3af6a9438f821b4e45676cf7f2",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市全民健身条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cfaa3e09bac04b47bf2f819198ddca2b",
+   "title": "关于《东营市全民健身条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2f82ca8a2c1140dbb27e0a96225f85e6",
+   "title": "关于《东营市全民健身条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0dded864bce14f969ce55ef8a57f6427",
+   "title": "关于《东营市全民健身条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2025-11-21",
+ "sxrq": "2026-01-01",
+ "title": "东营市全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

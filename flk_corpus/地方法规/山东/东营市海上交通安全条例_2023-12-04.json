@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24df58018caf515b290380",
+ "ossFile": {
+  "ossWordPath": "prod/20231204/5441e21f62bd470d88a457d454f74d03.docx",
+  "ossWordOfdPath": "prod/20231204/5441e21f62bd470d88a457d454f74d03.ofd",
+  "ossWordOfdSize": 176410,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e6dee63cb28ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e6deec9bc2991",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市海上交通安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e6dee8e00298a",
+   "title": "关于《东营市海上交通安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e6deea21628b4",
+   "title": "关于《东营市海上交通安全条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e6deeb5c928b6",
+   "title": "关于《东营市海上交通安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2023-12-04",
+ "sxrq": "2024-03-01",
+ "title": "东营市海上交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0afebde0956",
+ "ossFile": {
+  "ossWordPath": "prod/20190115/51d5b9972a344d61b6a8cdffed751aaf.docx",
+  "ossWordOfdPath": "prod/20190115/51d5b9972a344d61b6a8cdffed751aaf.ofd",
+  "ossWordOfdSize": 167622,
+  "ossPdfPath": "prod/20190115/3ba7f870b8a341518954a3ec2f6f719b.PDF",
+  "ossPdfOfdPath": "prod/20190115/3ba7f870b8a341518954a3ec2f6f719b.ofd",
+  "ossPdfOfdSize": 4506209
+ },
+ "xgwj": [
+  {
+   "bbbs": "680404ec281d44bf909426f70679a55b",
+   "title": "三门峡市人民代表大会常务委员会关于修改《三门峡市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0804fb1a31ace",
+   "title": "三门峡市城市环境卫生管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0afebde0956",
+   "title": "三门峡市城市环境卫生管理条例",
+   "gbrq": "2019-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c9052b09db",
+   "title": "三门峡市城市环境卫生管理条例",
+   "gbrq": "2016-10-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三门峡市人民代表大会常务委员会",
+ "gbrq": "2019-01-15",
+ "sxrq": "2019-01-15",
+ "title": "三门峡市城市环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

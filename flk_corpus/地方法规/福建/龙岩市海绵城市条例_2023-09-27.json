@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b2884d0018b425562295fc9",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/1f0519958c674c568e0c213fa8ab2d99.docx",
+  "ossWordOfdPath": "prod/20230927/1f0519958c674c568e0c213fa8ab2d99.ofd",
+  "ossWordOfdSize": 154333,
+  "ossPdfPath": "prod/20230927/f0500e7bb73448d7b05113e9d5878449.pdf",
+  "ossPdfOfdPath": "prod/20230927/f0500e7bb73448d7b05113e9d5878449.ofd",
+  "ossPdfOfdSize": 278322
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b5b90238814fc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5b9039591500",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市海绵城市条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b9067e3138d",
+   "title": "关于《龙岩市海绵城市条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5b9053261438",
+   "title": "关于《福州市城市养犬管理条例》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "龙岩市海绵城市条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

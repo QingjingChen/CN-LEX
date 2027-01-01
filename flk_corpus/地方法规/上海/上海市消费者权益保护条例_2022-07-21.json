@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181844230ec0184e0d927f33617",
+ "ossFile": {
+  "ossWordPath": "prod/20220721/5095f952b9cc4267a3e9e86b593feea5.docx",
+  "ossWordOfdPath": "prod/20220721/5095f952b9cc4267a3e9e86b593feea5.ofd",
+  "ossWordOfdSize": 237619,
+  "ossPdfPath": "prod/20220721/05f4ee9c8f6d4310848f0ac10ce0c368.pdf",
+  "ossPdfOfdPath": "prod/20220721/05f4ee9c8f6d4310848f0ac10ce0c368.ofd",
+  "ossPdfOfdSize": 688600
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844230ec0184e0d927f33617",
+   "title": "上海市消费者权益保护条例",
+   "gbrq": "2022-07-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285368e61306",
+   "title": "上海市消费者权益保护条例",
+   "gbrq": "2014-11-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01931aa144a776de",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一一八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931aa158bb76e2",
+   "title": "关于《上海市消费者权益保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931aa1938f76e9",
+   "title": "上海市人民代表大会法制委员会关于《上海市消费者权益保护条例（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931aa16cdd7810",
+   "title": "上海市人民代表大会法制委员会关于《上海市消费者权益保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931aa1807476e4",
+   "title": "上海市人民代表大会财政经济委员会关于《上海市消费者权益保护条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-07-21",
+ "sxrq": "2022-08-01",
+ "title": "上海市消费者权益保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

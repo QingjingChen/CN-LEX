@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808176d5d4d80176d603836f001f",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/8cb4abb20ce44caf9b460abae14a39f4.doc",
+  "ossWordOfdPath": "prod/20201125/8cb4abb20ce44caf9b460abae14a39f4.ofd",
+  "ossWordOfdSize": 149439,
+  "ossPdfPath": "prod/20201125/aa6dc7b896894a18ae5e5db432da80cb.pdf",
+  "ossPdfOfdPath": "prod/20201125/aa6dc7b896894a18ae5e5db432da80cb.ofd",
+  "ossPdfOfdSize": 738346
+ },
+ "xgwj": [
+  {
+   "bbbs": "74f175a39baa420da0b44a9e77295d3d",
+   "title": "辽宁省人民代表大会常务委员会关于废止《辽宁省城镇房地产交易管理条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808176d5d4d80176d603836f001f",
+   "title": "辽宁省城镇房地产交易管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286f5f4b2d85",
+   "title": "辽宁省城镇房地产交易管理条例",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501826d7826a619d3",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826d94e7d30197",
+   "title": "关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826d95054f0183",
+   "title": "关于提请审议修改和废止《辽宁省商品质量监督条例》等12件地方性法规（草案）议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501826d783e8f19d4",
+   "title": "关于《〈辽宁省城镇房地产交易管理条例〉等9件地方性法规修正案（草案）》《〈辽宁省实施《中华人民共和国工会法》规定〉等3件地方性法规修正案（草案）》和《〈辽宁省商品质量监督条例〉等3件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2021-01-01",
+ "title": "辽宁省城镇房地产交易管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

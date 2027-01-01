@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844232f70185763129b05cc1",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/a63c471fa547433bb1a6b98576a81832.doc",
+  "ossWordOfdPath": "prod/20221212/a63c471fa547433bb1a6b98576a81832.ofd",
+  "ossWordOfdSize": 111980,
+  "ossPdfPath": "prod/20221212/feaa20d532fd4abaa637acfb6cb05e8e.pdf",
+  "ossPdfOfdPath": "prod/20221212/feaa20d532fd4abaa637acfb6cb05e8e.ofd",
+  "ossPdfOfdSize": 260827
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185b3d051c91c44",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3d014f51c36",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3d0338b1c3d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b3d024ae1bd1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2023-01-01",
+ "title": "衡水市快递条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

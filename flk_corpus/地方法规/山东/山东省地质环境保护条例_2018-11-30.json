@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebba6f3221e73",
+ "ossFile": {
+  "ossWordPath": "prod/20181130/4a47f43f9d094429b4f4a7def4b00a96.docx",
+  "ossWordOfdPath": "prod/20181130/4a47f43f9d094429b4f4a7def4b00a96.ofd",
+  "ossWordOfdSize": 128845,
+  "ossPdfPath": "prod/20181130/c8fab98112eb44e48f9fd67c127b42a8.pdf",
+  "ossPdfOfdPath": "prod/20181130/c8fab98112eb44e48f9fd67c127b42a8.ofd",
+  "ossPdfOfdSize": 3474474
+ },
+ "xgwj": [
+  {
+   "bbbs": "9587c555a1bb4945a62f748b8041119b",
+   "title": "山东省人民代表大会常务委员会关于废止《山东省环境噪声污染防治条例》等十一件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebba6f3221e73",
+   "title": "山东省地质环境保护条例",
+   "gbrq": "2018-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128458d1304cd",
+   "title": "山东省地质环境保护条例",
+   "gbrq": "2004-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-11-30",
+ "sxrq": "2018-11-30",
+ "title": "山东省地质环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

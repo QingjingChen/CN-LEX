@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f1276019666479cfe74e9",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/159c5f777c1b4aa3b0a5a1e8c7ddc021.docx",
+  "ossWordOfdPath": "prod/20250326/159c5f777c1b4aa3b0a5a1e8c7ddc021.ofd",
+  "ossWordOfdSize": 203834,
+  "ossPdfPath": "prod/20250326/0e025103892149398539b0383157fc71.pdf",
+  "ossPdfOfdPath": "prod/20250326/0e025103892149398539b0383157fc71.ofd",
+  "ossPdfOfdSize": 365440
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019666479cfe74e9",
+   "title": "福建省道路运输条例",
+   "gbrq": "2025-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f28c1e3267",
+   "title": "福建省道路运输条例",
+   "gbrq": "2013-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019674c1da0c0a72",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c1b8a90ab7",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省农业机械管理条例》《福建省道路运输条例》两项地方性法规的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197f8a5a86e2656",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省农业机械管理条例》《福建省道路运输条例》两项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c1dfe00a75",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c1ee710a7b",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c1e8e50ad2",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-03-26",
+ "title": "福建省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

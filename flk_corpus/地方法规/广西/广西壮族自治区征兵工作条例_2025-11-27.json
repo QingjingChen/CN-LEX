@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819aedd759019b0096fd437b00",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/80c49175185f4339bde30d38ef37ed4b.docx",
+  "ossWordOfdPath": "prod/20251127/80c49175185f4339bde30d38ef37ed4b.ofd",
+  "ossWordOfdSize": 131335,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b0096fd437b00",
+   "title": "广西壮族自治区征兵工作条例",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612847f89b0709",
+   "title": "广西壮族自治区征兵工作条例",
+   "gbrq": "2006-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b0b46af2c19e1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b0b46873d19d5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b0b4673ba19cf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b0b46c3b219e7",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b0b46d73c19ed",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2026-01-01",
+ "title": "广西壮族自治区征兵工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817d99a39f017dae795d230d0d",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/e31b388a75bb42659d058ab3cd2f121a.doc",
+  "ossWordOfdPath": "prod/20211129/e31b388a75bb42659d058ab3cd2f121a.ofd",
+  "ossWordOfdSize": 36607,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dae7982020d31",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae796c100d2b",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市盐业管理条例〉等五部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae797afb0d10",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市盐业管理条例〉等五部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283cf6c27c6e",
+   "title": "天津经济技术开发区土地管理规定"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebadeb1986e64",
+   "title": "天津市盐业管理条例"
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef8a0b9642ed2",
+   "title": "天津市基本菜田保护管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612820b50a625f",
+   "title": "天津市市场和质量监督管理若干规定"
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef8a808832eff",
+   "title": "天津市农村集体经济承包合同管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2021-11-29",
+ "title": "天津市人民代表大会常务委员会关于废止《天津市盐业管理条例》等五部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

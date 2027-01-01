@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f0e7b01967b7dcc354893",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/e4c6383e52eb4046bb204deff88c8786.docx",
+  "ossWordOfdPath": "prod/20250327/e4c6383e52eb4046bb204deff88c8786.ofd",
+  "ossWordOfdSize": 181198,
+  "ossPdfPath": "prod/20250327/13025fb669984ca7b7bdeb4d18b67691.PDF",
+  "ossPdfOfdPath": "prod/20250327/13025fb669984ca7b7bdeb4d18b67691.ofd",
+  "ossPdfOfdSize": 7474896
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01967b7dcc354893",
+   "title": "江苏省食品小作坊和食品摊贩管理条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a333243017a36c4d72f03b9",
+   "title": "江苏省食品小作坊和食品摊贩管理条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c57dc50654",
+   "title": "江苏省食品小作坊和食品摊贩管理条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967d66aed518e7",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d66584d18dc",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d66c0cb18ea",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967d66d2ed18f0",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-03-27",
+ "title": "江苏省食品小作坊和食品摊贩管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

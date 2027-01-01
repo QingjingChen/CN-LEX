@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f09310193d24fd04a1dbb",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/067b8225826a4945956f05e817322fbf.docx",
+  "ossWordOfdPath": "prod/20241128/067b8225826a4945956f05e817322fbf.ofd",
+  "ossWordOfdSize": 107388,
+  "ossPdfPath": "prod/20241128/10b8d219c36346ce9716038390965ede.pdf",
+  "ossPdfOfdPath": "prod/20241128/10b8d219c36346ce9716038390965ede.ofd",
+  "ossPdfOfdSize": 1602593
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193d24fd04a1dbb",
+   "title": "河北省商品条码管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f21a161016f2695b51e0b3f",
+   "title": "河北省商品条码管理条例",
+   "gbrq": "2019-07-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ff2228405b",
+   "title": "河北省商品条码管理条例",
+   "gbrq": "1997-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193e1b5f6ec6ce7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193e1b5e12f6ca8",
+   "title": "关于修改《河北省食盐加碘消除碘缺乏危害监督管理条例》等九部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193e1b5fccd6cb6",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省食盐加碘消除碘缺乏危害监督管理条例〉等九部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193e1b603d96cba",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省食盐加碘消除碘缺乏危害监督管理条例〉等九部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2024-11-28",
+ "title": "河北省商品条码管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

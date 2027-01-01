@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817bf35433017c2103824e1564",
+ "ossFile": {
+  "ossWordPath": "prod/20210823/8f102ad183164156b597996391dd8508.doc",
+  "ossWordOfdPath": "prod/20210823/8f102ad183164156b597996391dd8508.ofd",
+  "ossWordOfdSize": 183706,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fdc5c1b31c7b43709296004cd00166cf",
+   "title": "牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a143908c4511f4",
+   "title": "牡丹江市文明行为促进条例",
+   "gbrq": "2026-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bf35433017c2103824e1564",
+   "title": "牡丹江市文明行为促进条例",
+   "gbrq": "2021-08-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c30cc72b9526c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30cc660b51ef",
+   "title": "牡丹江市文明行为促进条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30cc6d0f51f9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30cc6b9551f3",
+   "title": "牡丹江市文明行为促进条例审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "牡丹江市人民代表大会常务委员会",
+ "gbrq": "2021-08-23",
+ "sxrq": "2021-10-01",
+ "title": "牡丹江市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

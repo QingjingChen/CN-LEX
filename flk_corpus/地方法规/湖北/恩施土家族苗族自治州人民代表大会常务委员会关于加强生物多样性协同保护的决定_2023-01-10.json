@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181862ee2eb01863551430b28ab",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/454893ccb749408db1861c3d30c712c8.doc",
+  "ossWordOfdPath": "prod/20230110/454893ccb749408db1861c3d30c712c8.ofd",
+  "ossWordOfdSize": 119339,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b02ccb9eb4a4bfb9515377934ae9eda",
+   "title": "恩施土家族苗族自治州人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e01e79b6c5d",
+   "title": "恩施土家族苗族自治州人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181862ee2eb01863551430b28ab",
+   "title": "恩施土家族苗族自治州人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2023-01-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb22018828fad44f1d1a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018828faa8951de1",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018828fac3ab1d3c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018828fae7d81d1c",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018828fafaab1d1f",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018828fb0fcb1d47",
+   "title": "审议情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018828fb20db1ded",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "恩施土家族苗族自治州人大常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-01-10",
+ "title": "恩施土家族苗族自治州人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

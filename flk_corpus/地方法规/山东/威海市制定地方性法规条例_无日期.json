@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6200715a0163c90b98bc6c71",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/553f8e919c7743edb71be4ffba158fd2.doc",
+  "ossWordOfdPath": "prod/19700101/553f8e919c7743edb71be4ffba158fd2.ofd",
+  "ossWordOfdSize": 135500,
+  "ossPdfPath": "prod/19700101/88d2c57b46654a54a8591ac96e49e679.pdf",
+  "ossPdfOfdPath": "prod/19700101/88d2c57b46654a54a8591ac96e49e679.ofd",
+  "ossPdfOfdSize": 6038996
+ },
+ "xgwj": [
+  {
+   "bbbs": "36930f91f8bc48e3bf024ccb5a6b302a",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193f7aa011b6077",
+   "title": "威海市制定地方性法规条例",
+   "gbrq": "2024-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163c90b98bc6c71",
+   "title": "威海市制定地方性法规条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "威海市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

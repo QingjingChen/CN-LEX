@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817cbae136017cd9182fdd5c6a",
+ "ossFile": {
+  "ossWordPath": "prod/20211008/07854fac06af45e2b2ad8b513f1a4773.docx",
+  "ossWordOfdPath": "prod/20211008/07854fac06af45e2b2ad8b513f1a4773.ofd",
+  "ossWordOfdSize": 266209,
+  "ossPdfPath": "prod/20211008/5a7ccdfbe6f04f9d94a2fbbfe45a4962.pdf",
+  "ossPdfOfdPath": "prod/20211008/5a7ccdfbe6f04f9d94a2fbbfe45a4962.ofd",
+  "ossPdfOfdSize": 10885941
+ },
+ "xgwj": [
+  {
+   "bbbs": "30dd3c71b9574649beb908cbee285775",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b356356360837",
+   "title": "淄博市物业管理条例",
+   "gbrq": "2025-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017cd9182fdd5c6a",
+   "title": "淄博市物业管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d2d2621b627ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2d25689b233f",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2d26315e308d",
+   "title": "关于《淄博市物业管理条例（草案）》的情况说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2d2637e327c7",
+   "title": "淄博市人大法制委员会关于《淄博市物业管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2d263f6c308e",
+   "title": "淄博市人大法制委员会关于《淄博市物业管理条例（草案三次修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2021-10-08",
+ "sxrq": "2021-12-01",
+ "title": "淄博市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

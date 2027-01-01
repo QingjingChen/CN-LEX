@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819c46f9bb019c54a21d1458ba",
+ "ossFile": {
+  "ossWordPath": "prod/20260126/fd6b1fa2ed774cf4a595995f7d1a4e19.docx",
+  "ossWordOfdPath": "prod/20260126/fd6b1fa2ed774cf4a595995f7d1a4e19.ofd",
+  "ossWordOfdSize": 161485,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "6631b3b8dc8d41f9a3d817271567e7a8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9daf66229c71401f9d03725e9cbc7d9f",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市大运河文化遗产保护传承利用条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63b2ee3e9abc4b078cc6e0edd3f1e072",
+   "title": "关于《德州市大运河文化遗产保护利用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "daf634d7e95845b6b95461c7cd58fd47",
+   "title": "关于《德州市大运河文化遗产保护传承利用条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2026-01-26",
+ "sxrq": "2026-03-01",
+ "title": "德州市大运河文化遗产保护传承利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

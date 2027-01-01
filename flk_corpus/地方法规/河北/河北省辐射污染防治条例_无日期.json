@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281a6bcd5b66",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/de9254a6001343118cd5915d2553189d.docx",
+  "ossWordOfdPath": "prod/19700101/de9254a6001343118cd5915d2553189d.ofd",
+  "ossWordOfdSize": 128525,
+  "ossPdfPath": "prod/19700101/0cacc93ffcb84f0fa8079d305191e0a5.pdf",
+  "ossPdfOfdPath": "prod/19700101/0cacc93ffcb84f0fa8079d305191e0a5.ofd",
+  "ossPdfOfdSize": 430202
+ },
+ "xgwj": [
+  {
+   "bbbs": "0b0fca198c6d43f9a9cd2b8acf5f1bdb",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省辐射污染防治条例》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174681d4a01746c7ab9010c77",
+   "title": "河北省辐射污染防治条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281a6bcd5b66",
+   "title": "河北省辐射污染防治条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "河北省辐射污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

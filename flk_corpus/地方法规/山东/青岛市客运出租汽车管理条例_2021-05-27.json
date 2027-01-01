@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d4c44fc017d54b1ea92185d",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/7f5a020590e74dd2ad01f9caa2f962a4.docx",
+  "ossWordOfdPath": "prod/20210527/7f5a020590e74dd2ad01f9caa2f962a4.ofd",
+  "ossWordOfdSize": 177030,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d552548a11bdf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5524ef071b49",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市客运出租汽车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5525319d1bd9",
+   "title": "关于《青岛市客运出租汽车管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d552521bd1b4c",
+   "title": "关于《青岛市客运出租汽车管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d552512071b99",
+   "title": "关于《青岛市客运出租汽车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-06-15",
+ "title": "青岛市客运出租汽车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

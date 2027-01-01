@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818124a72101813c25aaca32fa",
+ "ossFile": {
+  "ossWordPath": "prod/20220513/00a195d83a6543dbbba2e1b4425d4263.doc",
+  "ossWordOfdPath": "prod/20220513/00a195d83a6543dbbba2e1b4425d4263.ofd",
+  "ossWordOfdSize": 174578,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c86b018141ed8be80af8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c513018141ed6a4f0ae4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018141ed45480aed",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c135018141ed585e0ae6",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c513018141ed33b70adf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2022-05-13",
+ "sxrq": "2022-08-01",
+ "title": "广西壮族自治区公安机关警务辅助人员条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

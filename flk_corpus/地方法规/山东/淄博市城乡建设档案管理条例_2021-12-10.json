@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817e00906b017e0e1603612daf",
+ "ossFile": {
+  "ossWordPath": "prod/20211210/83a26ea03ccc4f9d91ac9e38521b7be5.docx",
+  "ossWordOfdPath": "prod/20211210/83a26ea03ccc4f9d91ac9e38521b7be5.ofd",
+  "ossWordOfdSize": 155739,
+  "ossPdfPath": "prod/20211210/00fcf68586d94b82bb300aba9575900d.pdf",
+  "ossPdfOfdPath": "prod/20211210/00fcf68586d94b82bb300aba9575900d.ofd",
+  "ossPdfOfdSize": 3056294
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e00906b017e0e1603612daf",
+   "title": "淄博市城乡建设档案管理条例",
+   "gbrq": "2021-12-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb681ce12801685fe1c2f71290",
+   "title": "淄博市城乡建设档案管理条例",
+   "gbrq": "2018-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e5c90b6f852e7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c90af3b52e3",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市电梯安全条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180dd28d1a5302f",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市电梯安全条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c90d4db204f",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于修改〈淄博市电梯安全条例〉等两件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c90c479204b",
+   "title": "关于《〈淄博市田庄水库保护管理条例〉等七件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c90ce0052ed",
+   "title": "淄博市人大法制委员会关于《〈淄博市电梯安全条例〉等两件地方性法规修正案（草案）》__审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2021-12-10",
+ "sxrq": "2021-12-10",
+ "title": "淄博市城乡建设档案管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

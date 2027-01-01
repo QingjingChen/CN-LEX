@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818364d9f60183c9d42ac6718c",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/a0056a6b08e147b6a0a8a3ed7c3e19e9.docx",
+  "ossWordOfdPath": "prod/20210607/a0056a6b08e147b6a0a8a3ed7c3e19e9.ofd",
+  "ossWordOfdSize": 170085,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7d6e2f57a39b4d66b290a2f148bdea85",
+   "title": "贵阳市人民代表大会常务委员会关于修改《贵阳市城市节约用水管理条例》等九件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0655ed8bd6615",
+   "title": "贵阳市大气污染防治办法",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183c9d42ac6718c",
+   "title": "贵阳市大气污染防治办法",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161289098304734",
+   "title": "贵阳市大气污染防治办法",
+   "gbrq": "2017-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812d19f535a",
+   "title": "贵阳市大气污染防治办法",
+   "gbrq": "2005-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188b38523f745cd",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b384971045bf",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b384fc0344c3",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b38510ff45cb",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市大气污染防治办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

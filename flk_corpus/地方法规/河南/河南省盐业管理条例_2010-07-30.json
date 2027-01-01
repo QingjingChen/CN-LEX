@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283b28cd7a95",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/50b457f7b91742cf944abc51d8669852.docx",
+  "ossWordOfdPath": "prod/20100730/50b457f7b91742cf944abc51d8669852.ofd",
+  "ossWordOfdSize": 118121,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2de9e364f4e149e7b2e29e1b0d498210",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》《河南省母婴保健条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750883018f03c5ad8c1ec5",
+   "title": "河南省盐业管理条例",
+   "gbrq": "2024-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283b28cd7a95",
+   "title": "河南省盐业管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": "2010-07-30",
+ "title": "河南省盐业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

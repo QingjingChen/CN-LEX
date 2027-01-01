@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819dba1254019dcde082a82d4b",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/54ffd276f9d54cbd900eb32ca433aa78.docx",
+  "ossWordOfdPath": "prod/20260402/54ffd276f9d54cbd900eb32ca433aa78.ofd",
+  "ossWordOfdSize": 268577,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dcde082a82d4b",
+   "title": "宁波市住宅小区物业管理条例",
+   "gbrq": "2026-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cdd483f017ce364e4611760",
+   "title": "宁波市住宅小区物业管理条例",
+   "gbrq": "2021-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286b84312a01",
+   "title": "宁波市住宅小区物业管理条例",
+   "gbrq": "2009-10-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0cf4746d5e4d4986ad2aa9cd5e95628f",
+   "title": "宁波市人民代表大会常务委员会关于修改《宁波市住宅小区物业管理条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a48727999a1b4e2db7ce32c3185b72b9",
+   "title": "宁波市人民代表大会常务委员会关于修改《宁波市住宅小区物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f3c62b6430d4a628398305e7b8f4eea",
+   "title": "宁波市人民代表大会常务委员会关于修改《宁波市住宅小区物业管理条例》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9e4f496bf4ca4a269b2e937b5693a884",
+   "title": "宁波市人民代表大会常务委员会关于修改《宁波市住宅小区物业管理条例》的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0719c2d08286474c9d3bb3bd90feef28",
+   "title": "关于《杭州市促进具身智能机器人产业发展条例》等十五件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁波市人民代表大会常务委员会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-04-02",
+ "title": "宁波市住宅小区物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

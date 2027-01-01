@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54a6401a0d26853e47e3a",
+ "ossFile": {
+  "ossWordPath": "prod/20260911/db5c146532224c7dbce6bc92d1ed8847.docx",
+  "ossWordOfdPath": "prod/20260911/db5c146532224c7dbce6bc92d1ed8847.ofd",
+  "ossWordOfdSize": 76970,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0d26853e47e3a",
+   "title": "北京市无人驾驶航空器管理规定",
+   "gbrq": "2026-09-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819cf9f588019d6b2210797d0e",
+   "title": "北京市无人驾驶航空器管理规定",
+   "gbrq": "2026-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "68d01b2e443444dd8801af19a97a3ec9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0bf0a59e97014230a9c25ea6b518ab2d",
+   "title": "修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bb0f9f00ba224550b1a51ce7642965fe",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cde7def7efb4caaa49fc42ca094bf48",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-09-11",
+ "sxrq": "2026-11-15",
+ "title": "北京市无人驾驶航空器管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

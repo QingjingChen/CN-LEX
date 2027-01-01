@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808081777d07c501777f713ffd02b6",
+ "ossFile": {
+  "ossWordPath": "prod/20210115/b48e98b9fba84b968b44e2ef25a9afb9.doc",
+  "ossWordOfdPath": "prod/20210115/b48e98b9fba84b968b44e2ef25a9afb9.ofd",
+  "ossWordOfdSize": 216960,
+  "ossPdfPath": "prod/20210115/ae6ce6cc7629453cafa4e3bc99deba6f.PDF",
+  "ossPdfOfdPath": "prod/20210115/ae6ce6cc7629453cafa4e3bc99deba6f.ofd",
+  "ossPdfOfdSize": 10482701
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d07c501777f713ffd02b6",
+   "title": "江苏省土地管理条例",
+   "gbrq": "2021-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f135f46016f1c557ce2104d",
+   "title": "江苏省土地管理条例",
+   "gbrq": "2004-04-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dc30893f221cb",
+   "title": "江苏省土地管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc30888922286",
+   "title": "江苏省土地管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc308994b2188",
+   "title": "江苏省土地管理条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc30883522181",
+   "title": "江苏省土地管理条例审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-01-15",
+ "sxrq": "2021-05-01",
+ "title": "江苏省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

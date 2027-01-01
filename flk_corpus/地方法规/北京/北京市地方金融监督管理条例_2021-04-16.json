@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181791b839c017964ab103e50f5",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/f8d5e143594c4f6d9483b9ae7835ca51.docx",
+  "ossWordOfdPath": "prod/20210416/f8d5e143594c4f6d9483b9ae7835ca51.ofd",
+  "ossWordOfdSize": 172638,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6e2b01796a9cb2a3006a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501796a9cae9f0076",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796a9cacec0062",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796a9ca9a70060",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796a9cb4ae006f",
+   "title": "有关立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796a9cb7030086",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-07-01",
+ "title": "北京市地方金融监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

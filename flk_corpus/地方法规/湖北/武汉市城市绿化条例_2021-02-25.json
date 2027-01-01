@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808177e75f880178623cd30709a9",
+ "ossFile": {
+  "ossWordPath": "prod/20210225/941f3a52835e49ab908d1ee08f463b6a.doc",
+  "ossWordOfdPath": "prod/20210225/941f3a52835e49ab908d1ee08f463b6a.ofd",
+  "ossWordOfdSize": 172295,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17342a8144db48c9a015516bc2409f8a",
+   "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478e4d140779",
+   "title": "武汉市城市绿化条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178623cd30709a9",
+   "title": "武汉市城市绿化条例",
+   "gbrq": "2021-02-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280ad87b4c01",
+   "title": "武汉市城市绿化条例",
+   "gbrq": "2014-04-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2021-02-25",
+ "sxrq": "2021-02-25",
+ "title": "武汉市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

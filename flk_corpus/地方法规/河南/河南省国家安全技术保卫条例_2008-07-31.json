@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e33019222e",
+ "ossFile": {
+  "ossWordPath": "prod/20080731/569bf8d3e6294e42a9dd840e7b89cdab.docx",
+  "ossWordOfdPath": "prod/20080731/569bf8d3e6294e42a9dd840e7b89cdab.ofd",
+  "ossWordOfdSize": 83098,
+  "ossPdfPath": "prod/20080731/4c99d4223a344b0c967bb9532de47a8f.PDF",
+  "ossPdfOfdPath": "prod/20080731/4c99d4223a344b0c967bb9532de47a8f.ofd",
+  "ossPdfOfdSize": 2483294
+ },
+ "xgwj": [
+  {
+   "bbbs": "dd068d2f2ca64a66b294d8ade78a88fe",
+   "title": "河南省人民代表大会常务委员会关于修改《郑州航空港经济综合实验区条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bca5e018594c8793d3301",
+   "title": "河南省国家安全技术保卫条例",
+   "gbrq": "2022-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e33019222e",
+   "title": "河南省国家安全技术保卫条例",
+   "gbrq": "2008-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2008-07-31",
+ "sxrq": "2008-10-01",
+ "title": "河南省国家安全技术保卫条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

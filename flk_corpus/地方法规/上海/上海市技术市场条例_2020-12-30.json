@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817a332fe2017a38157edb075b",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/a26d3f999a064acba469669e76875690.docx",
+  "ossWordOfdPath": "prod/20201230/a26d3f999a064acba469669e76875690.ofd",
+  "ossWordOfdSize": 100297,
+  "ossPdfPath": "prod/20201230/9eb837853a9947e9910eb2dfd1288134.pdf",
+  "ossPdfOfdPath": "prod/20201230/9eb837853a9947e9910eb2dfd1288134.ofd",
+  "ossPdfOfdSize": 228660
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a332fe2017a38157edb075b",
+   "title": "上海市技术市场条例",
+   "gbrq": "2020-12-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285b08321a63",
+   "title": "上海市技术市场条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9ef267017aa834222607ae",
+   "title": "上海市人民代表大会常务委员会公告（第六十号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa834231c0807",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9f23c2017aa8341f3a0795",
+   "title": "关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa8341e4e07fc",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市技术市场条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

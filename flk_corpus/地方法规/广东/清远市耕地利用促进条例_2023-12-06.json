@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818c24da9e018ce6e2c98f386c",
+ "ossFile": {
+  "ossWordPath": "prod/20231206/39273fb9aae14939a360acd8978394e1.docx",
+  "ossWordOfdPath": "prod/20231206/39273fb9aae14939a360acd8978394e1.ofd",
+  "ossWordOfdSize": 129688,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d03417ce32c70",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d034115ec2c68",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0341599e4ef0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d034142b32c6c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d034132894ee9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d034190232c72",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "清远市人民代表大会常务委员会",
+ "gbrq": "2023-12-06",
+ "sxrq": "2024-03-01",
+ "title": "清远市耕地利用促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

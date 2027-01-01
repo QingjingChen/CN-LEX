@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1ec5ef54b6f09",
+ "ossFile": {
+  "ossWordPath": "prod/20200420/66d269ddb7ca494b8be6389b13b52efa.docx",
+  "ossWordOfdPath": "prod/20200420/66d269ddb7ca494b8be6389b13b52efa.ofd",
+  "ossWordOfdSize": 175597,
+  "ossPdfPath": "prod/20200420/de235011c65b4d2d9833f2b33a557b4d.pdf",
+  "ossPdfOfdPath": "prod/20200420/de235011c65b4d2d9833f2b33a557b4d.ofd",
+  "ossPdfOfdSize": 377508
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1ec5ef54b6f09",
+   "title": "赣州市城市道路车辆通行管理规定",
+   "gbrq": "2020-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa831301657a81424e0aef",
+   "title": "赣州市城市道路车辆通行管理规定",
+   "gbrq": "2018-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7a95ff5f9e7e4bd6b67602d663600b75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5df460b95ffd4c65a065d77a30b805b2",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be6883f3bb124961a6f7d7d4b058a2c2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "251e2a26c8ef45448e35700d77ec810e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c4e065a69374f72b0e242ece88a6ddb",
+   "title": "草案修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6df5d67ec2df43ebb4445cb55f99de02",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "11fc3b455c7c4f2fa4405c11543cb836",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "48a9897aeae942f0b8e15031f6d3d081",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2020-04-20",
+ "sxrq": "2020-04-20",
+ "title": "赣州市城市道路车辆通行管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

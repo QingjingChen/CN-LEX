@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f265013237",
+ "ossFile": {
+  "ossWordPath": "prod/20160405/73a28e54585346a0bab1ba806064c394.docx",
+  "ossWordOfdPath": "prod/20160405/73a28e54585346a0bab1ba806064c394.ofd",
+  "ossWordOfdSize": 122598,
+  "ossPdfPath": "prod/20160405/fb22d0d24b0d4cf593d6a75d6d74705e.pdf",
+  "ossPdfOfdPath": "prod/20160405/fb22d0d24b0d4cf593d6a75d6d74705e.ofd",
+  "ossPdfOfdSize": 194701
+ },
+ "xgwj": [
+  {
+   "bbbs": "8a914344d541427fa084181229bef6c7",
+   "title": "中山市人民代表大会常务委员会关于修改《中山市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001921ce7672c53cc",
+   "title": "中山市制定地方性法规条例",
+   "gbrq": "2024-08-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f265013237",
+   "title": "中山市制定地方性法规条例",
+   "gbrq": "2016-04-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会",
+ "gbrq": "2016-04-05",
+ "sxrq": "2016-05-01",
+ "title": "中山市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

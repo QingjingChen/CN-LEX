@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081819ff54ab801a05ae1a94050bc",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/b4a32a9b5ca24e3b9325747dc11ac063.docx",
+  "ossWordOfdPath": "prod/20260729/b4a32a9b5ca24e3b9325747dc11ac063.ofd",
+  "ossWordOfdSize": 142443,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ae1a94050bc",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364d9030183c6415014718e",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019352fc49b367b5",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd0434727d4",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280a23514b95",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2016-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e8966760acc24459aeb0eed238f0773f",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "95aaed89228b49cfa0a2efdbb072d91f",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d584b326191a486a9f5f316f490b00c5",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dd0ae627d5c746c9b4290f8b0515fd64",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省水资源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

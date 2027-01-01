@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818187aa33300187bb15ed1049a5",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/caef91e29bd946f8b174e2ed25d63727.docx",
+  "ossWordOfdPath": "prod/20230410/caef91e29bd946f8b174e2ed25d63727.ofd",
+  "ossWordOfdSize": 204819,
+  "ossPdfPath": "prod/20230410/599aa04f82a748e889f4c389c04a4260.PDF",
+  "ossPdfOfdPath": "prod/20230410/599aa04f82a748e889f4c389c04a4260.ofd",
+  "ossPdfOfdSize": 8325894
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187aa33300187bb15ed1049a5",
+   "title": "无锡市公路条例",
+   "gbrq": "2023-04-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612838e9987867",
+   "title": "无锡市公路条例",
+   "gbrq": "2012-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f6e0187c7c82adb4265",
+   "title": "无锡市公路条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187c7c83c904267",
+   "title": "无锡市公路条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c7c85cf978d6",
+   "title": "无锡市公路条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c7c84b4278d5",
+   "title": "无锡市公路条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-06-01",
+ "title": "无锡市公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

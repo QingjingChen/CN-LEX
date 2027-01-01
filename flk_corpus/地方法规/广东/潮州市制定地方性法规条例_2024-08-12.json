@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818191d6169401921cebf6d33aee",
+ "ossFile": {
+  "ossWordPath": "prod/20240812/6f4e31cffce5432d850875793c15bef5.docx",
+  "ossWordOfdPath": "prod/20240812/6f4e31cffce5432d850875793c15bef5.ofd",
+  "ossWordOfdSize": 150249,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d6169401921cebf6d33aee",
+   "title": "潮州市制定地方性法规条例",
+   "gbrq": "2024-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127eeb8be2e86",
+   "title": "潮州市制定地方性法规条例",
+   "gbrq": "2016-04-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019960da05496398",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960d9d4d2644b",
+   "title": "潮州市人民代表大会常务委员会关于修改《潮州市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960d9e8f36450",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960d9f7cd6454",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019960d9f0c1638e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019960da0ba4639b",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会",
+ "gbrq": "2024-08-12",
+ "sxrq": "2024-08-12",
+ "title": "潮州市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

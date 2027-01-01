@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819aedd759019b4e0e39c738a0",
+ "ossFile": {
+  "ossWordPath": "prod/20251205/38fd520584534d4dab32b9be28bf065e.docx",
+  "ossWordOfdPath": "prod/20251205/38fd520584534d4dab32b9be28bf065e.ofd",
+  "ossWordOfdSize": 167672,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b4e0e39c738a0",
+   "title": "河南省节约用水条例",
+   "gbrq": "2025-12-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e9b236f017ed854df40772a",
+   "title": "河南省节约用水条例",
+   "gbrq": "2021-12-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "21711425275541e2bb23c98f17ab3d05",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9433a1670cd44dafb3601ea1df6c7e0b",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e42df9251a6d42298f83a32f33691f4d",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5af6ce096eb54d9a9ce87e4a79bfb286",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2025-12-05",
+ "sxrq": "2025-12-05",
+ "title": "河南省节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

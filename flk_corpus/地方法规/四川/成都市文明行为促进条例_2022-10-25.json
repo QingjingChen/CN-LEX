@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844232f701855ceb0a4639eb",
+ "ossFile": {
+  "ossWordPath": "prod/20221025/4b01d8ff123c4599bc99d19f441edabc.docx",
+  "ossWordOfdPath": "prod/20221025/4b01d8ff123c4599bc99d19f441edabc.ofd",
+  "ossWordOfdSize": 211954,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185a1147b1304f7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a114236204ee",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a11453c90540",
+   "title": "关于《成都市文明行为促进条例》的说明（书面）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a1143e78053b",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2022-10-25",
+ "sxrq": "2022-12-01",
+ "title": "成都市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

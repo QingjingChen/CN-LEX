@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081819150415e0191550f4b5a0a92",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/25db99602cb642f7ba275c13aace06cb.docx",
+  "ossWordOfdPath": "prod/20240731/25db99602cb642f7ba275c13aace06cb.ofd",
+  "ossWordOfdSize": 112487,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e0191550f4b5a0a92",
+   "title": "广东省民用核设施核事故预防和应急管理条例",
+   "gbrq": "2024-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf6fecb65096",
+   "title": "广东省民用核设施核事故预防和应急管理条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612850df4b109f",
+   "title": "广东省民用核设施核事故预防和应急管理条例",
+   "gbrq": "2012-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf00191c6a827fc03d0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c6a83be37c2b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c6a850087a74",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-09-01",
+ "title": "广东省民用核设施核事故预防和应急管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

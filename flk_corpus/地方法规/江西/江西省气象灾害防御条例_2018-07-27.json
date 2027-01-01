@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb70f2540e6c",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/03c11cbef0e14d3cb7a1d7e3445d0d91.docx",
+  "ossWordOfdPath": "prod/20180727/03c11cbef0e14d3cb7a1d7e3445d0d91.ofd",
+  "ossWordOfdSize": 171278,
+  "ossPdfPath": "prod/20180727/9a0f2af1a5a74deaad637dafa43f3e08.pdf",
+  "ossPdfOfdPath": "prod/20180727/9a0f2af1a5a74deaad637dafa43f3e08.ofd",
+  "ossPdfOfdSize": 609408
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183776ca66a3d78",
+   "title": "江西省气象灾害防御条例",
+   "gbrq": "2022-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9a39b7108e7",
+   "title": "江西省气象灾害防御条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb70f2540e6c",
+   "title": "江西省气象灾害防御条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f9cb113a8d",
+   "title": "江西省气象灾害防御条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-07-27",
+ "title": "江西省气象灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

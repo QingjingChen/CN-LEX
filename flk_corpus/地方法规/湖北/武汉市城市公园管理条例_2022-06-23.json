@@ -1,0 +1,112 @@
+{
+ "bbbs": "ff808181821b26290182236899aa231f",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/b4eed70d7b214aebaf0a34e83a9a77fe.doc",
+  "ossWordOfdPath": "prod/20220623/b4eed70d7b214aebaf0a34e83a9a77fe.ofd",
+  "ossWordOfdSize": 145252,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17342a8144db48c9a015516bc2409f8a",
+   "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478f141a0780",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b26290182236899aa231f",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612843beb4033b",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2010-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501828adc71b925de",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828adbc9b225d2",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828adc1f940d5d",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828adc3df80d5f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828adc8d3c0d63",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828adcb31b0d67",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828adcd31925ec",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828adcf2b40d6c",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市城市公园管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

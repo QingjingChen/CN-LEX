@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54a6401a040cee9ad7d67",
+ "ossFile": {
+  "ossWordPath": "prod/20260801/5a47270291a448c9b5a0f119a3c6666e.docx",
+  "ossWordOfdPath": "prod/20260801/5a47270291a448c9b5a0f119a3c6666e.ofd",
+  "ossWordOfdSize": 250918,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040cee9ad7d67",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2026-08-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750bc6018f03c3eb624ed0",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2024-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b2f490f017b335155a00606",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282fdd8d7360",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2017-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "555d149757f34738ab00a3b6f6197fa1",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "baf9335564684b45ae53d1a99d724779",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "acf510b0f96a49d49f6e44e4a10c4ba8",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f025240c2f64e0d982c838fd019f069",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2026-08-01",
+ "sxrq": "2026-08-15",
+ "title": "河南省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

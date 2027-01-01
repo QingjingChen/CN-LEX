@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818198a7eafa0198cbe3797c45c8",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/8c76a6ea8ece46de872b3d54f23ae735.docx",
+  "ossWordOfdPath": "prod/20250731/8c76a6ea8ece46de872b3d54f23ae735.ofd",
+  "ossWordOfdSize": 153912,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198cbe3797c45c8",
+   "title": "湖南省价格监督管理条例",
+   "gbrq": "2025-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281aea7e5bfb",
+   "title": "湖南省价格监督管理条例",
+   "gbrq": "2009-01-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "04a84b16e73c4d5185a9e35cc7fa72a5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f1657a5e1e1412ba001f58bca6bf403",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0660c1eb4f0a43288c5f4a808f07b1ad",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省环境保护条例》等地方性法规、废止《湖南省技术市场条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c0e64c3baa945489c5ba5a29a7acd7f",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6c9af22e97f04d2086727b8274d7a1cf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-07-31",
+ "title": "湖南省价格监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

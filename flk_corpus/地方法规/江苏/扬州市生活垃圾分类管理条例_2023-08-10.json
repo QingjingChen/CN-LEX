@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818a22132f018a25323058081f",
+ "ossFile": {
+  "ossWordPath": "prod/20230810/5df3abfbe20545e1921c0c720d22aa8a.docx",
+  "ossWordOfdPath": "prod/20230810/5df3abfbe20545e1921c0c720d22aa8a.ofd",
+  "ossWordOfdSize": 178627,
+  "ossPdfPath": "prod/20230810/e2233f5e993f4232b2093d91434e3ed8.PDF",
+  "ossPdfOfdPath": "prod/20230810/e2233f5e993f4232b2093d91434e3ed8.ofd",
+  "ossPdfOfdSize": 7307979
+ },
+ "xgwj": [
+  {
+   "bbbs": "d81936928ff04dc5ac56e108aa5ce1bf",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084e591d43507",
+   "title": "扬州市生活垃圾分类管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a25323058081f",
+   "title": "扬州市生活垃圾分类管理条例",
+   "gbrq": "2023-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818180a225018193a30df10a89",
+   "title": "扬州市生活垃圾分类管理条例",
+   "gbrq": "2022-06-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018a5e207c6b0e8b",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a932dc6c721c3",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a5e208c280e59",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a5e20991a0de1",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a5e2092210ddf",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2023-08-10",
+ "sxrq": "2023-08-10",
+ "title": "扬州市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

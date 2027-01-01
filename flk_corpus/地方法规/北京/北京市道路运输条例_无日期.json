@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280c9b294d15",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/12c0d0572d704fe9926488fb193951fa.docx",
+  "ossWordOfdPath": "prod/19700101/12c0d0572d704fe9926488fb193951fa.ofd",
+  "ossWordOfdSize": 188493,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0bb7806a009148479f93e5fbe9945df6",
+   "title": "北京市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c793497017c81fd159234bc",
+   "title": "北京市道路运输条例",
+   "gbrq": "2021-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280c9b294d15",
+   "title": "北京市道路运输条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "北京市道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

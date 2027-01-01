@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364da140183ea32e13c1777",
+ "ossFile": {
+  "ossWordPath": "prod/20220922/75d7d2411b4e44a196dbaf7fec42c7a6.docx",
+  "ossWordOfdPath": "prod/20220922/75d7d2411b4e44a196dbaf7fec42c7a6.ofd",
+  "ossWordOfdSize": 162594,
+  "ossPdfPath": "prod/20220922/b80251e541f745e0abe8df36737d9e4a.pdf",
+  "ossPdfOfdPath": "prod/20220922/b80251e541f745e0abe8df36737d9e4a.ofd",
+  "ossPdfOfdSize": 4319978
+ },
+ "xgwj": [
+  {
+   "bbbs": "c437ce3f4a084f8d8c477edda103a085",
+   "title": "烟台市人民代表大会常务委员会关于修改《烟台市海洋生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023d3ff8b5eea",
+   "title": "烟台市海洋生态环境保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183ea32e13c1777",
+   "title": "烟台市海洋生态环境保护条例",
+   "gbrq": "2022-09-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183ee63de154550",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ee640feb455d",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市海洋生态环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee63f701454c",
+   "title": "关于《烟台市海洋生态环境保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee64038e454f",
+   "title": "关于《烟台市海洋生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2022-09-22",
+ "sxrq": "2022-12-01",
+ "title": "烟台市海洋生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

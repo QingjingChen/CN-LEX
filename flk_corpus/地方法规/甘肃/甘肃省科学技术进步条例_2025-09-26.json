@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818199e72c4f019a10cf3ec62a2f",
+ "ossFile": {
+  "ossWordPath": "prod/20250926/ed37187f6a594687aa7fe06e60a0827c.docx",
+  "ossWordOfdPath": "prod/20250926/ed37187f6a594687aa7fe06e60a0827c.ofd",
+  "ossWordOfdSize": 188271,
+  "ossPdfPath": "prod/20250926/42a2944d96d34348b039b623ce8cb93d.pdf",
+  "ossPdfOfdPath": "prod/20250926/42a2944d96d34348b039b623ce8cb93d.ofd",
+  "ossPdfOfdSize": 677459
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a10cf3ec62a2f",
+   "title": "甘肃省科学技术进步条例",
+   "gbrq": "2025-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285d95ce1cce",
+   "title": "甘肃省科学技术进步条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a14c55bca39cc",
+   "title": "甘肃省科学技术进步条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a14c5509a39c9",
+   "title": "甘肃省科学技术进步条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a14c54b8f39c6",
+   "title": "甘肃省科学技术进步条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a14c5446d39c2",
+   "title": "甘肃省科学技术进步条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2025-09-26",
+ "sxrq": "2025-12-01",
+ "title": "甘肃省科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

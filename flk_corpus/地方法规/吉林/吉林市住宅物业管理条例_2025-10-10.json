@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72aa4019a04603d7b5bd9",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/60a685ef5fb64ddd964d1ac1d1a3f253.docx",
+  "ossWordOfdPath": "prod/20251010/60a685ef5fb64ddd964d1ac1d1a3f253.ofd",
+  "ossWordOfdSize": 139888,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a098288e02eb4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a09826eb92da7",
+   "title": "吉林省人民代表大会常务委员会关于批准《吉林市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a09827c482dae",
+   "title": "关于《吉林市住宅物业管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a0982743c2daa",
+   "title": "吉林市人大法制委员会关于《吉林市住宅物业管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-10-10",
+ "title": "吉林市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

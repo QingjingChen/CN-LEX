@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b9681cdbbd01688352e3d11988",
+ "ossFile": {
+  "ossWordPath": "prod/20190123/223b5e4687184fd3a015dfcf2aec9e05.docx",
+  "ossWordOfdPath": "prod/20190123/223b5e4687184fd3a015dfcf2aec9e05.ofd",
+  "ossWordOfdSize": 157994,
+  "ossPdfPath": "prod/20190123/2202e6ba0ad842859512b8287912f473.pdf",
+  "ossPdfOfdPath": "prod/20190123/2202e6ba0ad842859512b8287912f473.ofd",
+  "ossPdfOfdSize": 3348972
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf43815305464504a7fd9d5be253d5e8",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市河道采砂管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27e0df5421190",
+   "title": "邢台市城乡生活垃圾处理一体化管理条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01688352e3d11988",
+   "title": "邢台市城乡生活垃圾处理一体化管理条例",
+   "gbrq": "2019-01-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2019-01-23",
+ "sxrq": "2019-01-01",
+ "title": "邢台市城乡生活垃圾处理一体化管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

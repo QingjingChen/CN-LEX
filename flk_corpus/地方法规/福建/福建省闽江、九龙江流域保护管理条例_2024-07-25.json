@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819150444501916a66e8e439bc",
+ "ossFile": {
+  "ossWordPath": "prod/20240725/3876b6079efa41e8962611be1fc7973e.docx",
+  "ossWordOfdPath": "prod/20240725/3876b6079efa41e8962611be1fc7973e.ofd",
+  "ossWordOfdSize": 200798,
+  "ossPdfPath": "prod/20240725/8fee010e977c454c86438f75f6b2238b.pdf",
+  "ossPdfOfdPath": "prod/20240725/8fee010e977c454c86438f75f6b2238b.ofd",
+  "ossPdfOfdSize": 358318
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901919bff62c963f0",
+   "title": "公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191b21610f06e83",
+   "title": "关于《福建省闽江、九龙江流域保护管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191b21650556cd4",
+   "title": "关于《福建省闽江、九龙江流域保护管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191b21685c16cd7",
+   "title": "关于《福建省闽江、九龙江流域保护管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191b216cdfa6cda",
+   "title": "关于《福建省闽江、九龙江流域保护管理条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2024-07-25",
+ "sxrq": "2024-10-01",
+ "title": "福建省闽江、九龙江流域保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

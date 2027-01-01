@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b019614a0ea9c54bc",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/879dd0c85baa41ce9f5eb491b3dbe3a2.docx",
+  "ossWordOfdPath": "prod/20250326/879dd0c85baa41ce9f5eb491b3dbe3a2.ofd",
+  "ossWordOfdSize": 213570,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019614a0ea9c54bc",
+   "title": "湖北省优化营商环境条例",
+   "gbrq": "2025-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844230ec01855297551950f1",
+   "title": "湖北省优化营商环境条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1101301961980fcbd1611",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0196198072b016d2",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01961980d40a16e0",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01961980bf0816dc",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d019619810f8216e8",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-03-26",
+ "title": "湖北省优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

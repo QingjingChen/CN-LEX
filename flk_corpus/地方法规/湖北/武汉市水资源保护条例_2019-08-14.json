@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbb34d052190",
+ "ossFile": {
+  "ossWordPath": "prod/20190814/ec94b8f9b60e4d00ad886d7c2333d7de.doc",
+  "ossWordOfdPath": "prod/20190814/ec94b8f9b60e4d00ad886d7c2333d7de.ofd",
+  "ossWordOfdSize": 164960,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478d26080744",
+   "title": "武汉市水资源保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b2dcc0182237342d026d2",
+   "title": "武汉市水资源保护条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbb34d052190",
+   "title": "武汉市水资源保护条例",
+   "gbrq": "2019-08-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280488ee4628",
+   "title": "武汉市水资源保护条例",
+   "gbrq": "2011-06-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2019-08-14",
+ "sxrq": "2019-08-14",
+ "title": "武汉市水资源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

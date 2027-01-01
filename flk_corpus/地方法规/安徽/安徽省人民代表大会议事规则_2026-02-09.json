@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819c46fdc3019c4a2bb8cb0959",
+ "ossFile": {
+  "ossWordPath": "prod/20260209/d5a6990c913f445ea964e10ff120d3a5.docx",
+  "ossWordOfdPath": "prod/20260209/d5a6990c913f445ea964e10ff120d3a5.ofd",
+  "ossWordOfdSize": 166483,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c4a2bb8cb0959",
+   "title": "安徽省人民代表大会议事规则",
+   "gbrq": "2026-02-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284086230006",
+   "title": "安徽省人民代表大会议事规则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1edb3e43aced48839f295fa771d23815",
+   "title": "安徽省人民代表大会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d7fda42411174b4cb43c8f16567bc897",
+   "title": "关于《安徽省人民代表大会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c26c373f4f7c4a68b230665ea46a95ed",
+   "title": "关于《安徽省人民代表大会议事规则（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36a46df2406148b4bea58dd78454146e",
+   "title": "关于《安徽省人民代表大会议事规则（修订草案）》的说明2",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae122ca9cc504cee92039265d69f0f94",
+   "title": "第二次主席团会上审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e031f01b5d53435499727a4bed3ecfdd",
+   "title": "关于《安徽省人民代表大会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会",
+ "gbrq": "2026-02-09",
+ "sxrq": "2026-03-01",
+ "title": "安徽省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

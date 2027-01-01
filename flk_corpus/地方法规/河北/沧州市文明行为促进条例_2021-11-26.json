@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008eb5017e051e977d0c44",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/9a59711fe19645138be7555a709d0b9f.doc",
+  "ossWordOfdPath": "prod/20211126/9a59711fe19645138be7555a709d0b9f.ofd",
+  "ossWordOfdSize": 157477,
+  "ossPdfPath": "prod/20211126/e0f6432052c74ce08b2efb6398bc2283.pdf",
+  "ossPdfOfdPath": "prod/20211126/e0f6432052c74ce08b2efb6398bc2283.ofd",
+  "ossPdfOfdSize": 305188
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e3902b80747a7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e39029af3464c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3902a95347a4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3902a2ed47a1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-12-01",
+ "title": "沧州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

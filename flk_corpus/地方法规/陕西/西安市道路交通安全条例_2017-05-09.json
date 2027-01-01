@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081817fd9859b017fda6bd4dd225a",
+ "ossFile": {
+  "ossWordPath": "prod/20170509/a9539d5354a14f079f3d21bdd20d5e0d.docx",
+  "ossWordOfdPath": "prod/20170509/a9539d5354a14f079f3d21bdd20d5e0d.ofd",
+  "ossWordOfdSize": 200976,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d0173c33d7af9289a",
+   "title": "西安市道路交通安全条例",
+   "gbrq": "2020-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9859b017fda6bd4dd225a",
+   "title": "西安市道路交通安全条例",
+   "gbrq": "2017-05-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e152a7203d",
+   "title": "西安市道路交通安全条例",
+   "gbrq": "2014-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fdf66acdf1fb1",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddab91017fdf66b3f90344",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fdf6694dd1fab",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fdf669e2b0390",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fdf66b9300397",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fdf66c1a9039a",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2017-05-09",
+ "sxrq": "2017-05-09",
+ "title": "西安市道路交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,57 @@
+{
+ "bbbs": "ffd37606319f41abaa51f2171999626e",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/b0b3732fa8274617b4bee640e5cde636.docx",
+  "ossWordOfdPath": "prod/20240530/b0b3732fa8274617b4bee640e5cde636.ofd",
+  "ossWordOfdSize": 99027,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d1136a1b3362",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192756bca38478c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192756bb7af4789",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818191d616940191d9d83b380b3f",
+   "title": "江西省物业管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612854164d139f",
+   "title": "江西省实施《中华人民共和国道路交通安全法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-06-01",
+ "title": "江西省人民代表大会常务委员会关于修改《江西省物业管理条例》等2件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

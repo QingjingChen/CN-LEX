@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818188c8b06b01890b108bec6636",
+ "ossFile": {
+  "ossWordPath": "prod/20230608/b84c7ad003e24b3e8d6dd07bf49d2bc4.docx",
+  "ossWordOfdPath": "prod/20230608/b84c7ad003e24b3e8d6dd07bf49d2bc4.ofd",
+  "ossWordOfdSize": 150695,
+  "ossPdfPath": "prod/20230608/90b27839844a406c9b75a8412980dfb8.pdf",
+  "ossPdfOfdPath": "prod/20230608/90b27839844a406c9b75a8412980dfb8.ofd",
+  "ossPdfOfdSize": 429383
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cce1822263713",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cce17e81413e4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cce17fbec370d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cce17d66936c9",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青龙满族自治县人民代表大会",
+ "gbrq": "2023-06-08",
+ "sxrq": "2023-06-08",
+ "title": "青龙满族自治县农村公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

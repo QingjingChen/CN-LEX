@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817b63b679017b7105eb6f07cb",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/2af8215183ae4eee9dc70889ce78a4fc.doc",
+  "ossWordOfdPath": "prod/20201209/2af8215183ae4eee9dc70889ce78a4fc.ofd",
+  "ossWordOfdSize": 177581,
+  "ossPdfPath": "prod/20201209/5c91cfd0083947c5928fb1e5f09fdba3.pdf",
+  "ossPdfOfdPath": "prod/20201209/5c91cfd0083947c5928fb1e5f09fdba3.ofd",
+  "ossPdfOfdSize": 396450
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017ce3a7a92002b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017ce3a7af3c02dc",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce3a7aa4902b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017ce3a7ab3e02d8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce3a7ae3902ba",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-03-01",
+ "title": "呼和浩特市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

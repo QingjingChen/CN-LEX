@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1ed7e1efc795a",
+ "ossFile": {
+  "ossWordPath": "prod/20261101/5e5ec286d1704698a86f65f18199e566.docx",
+  "ossWordOfdPath": "prod/20261101/5e5ec286d1704698a86f65f18199e566.ofd",
+  "ossWordOfdSize": 158914,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1ed7e1efc795a",
+   "title": "邵阳市武冈历史文化名城保护条例",
+   "gbrq": "2026-11-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819a7c996b019a961a384a513c",
+   "title": "邵阳市武冈历史文化名城保护条例",
+   "gbrq": "2025-10-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ec8f1571362e41ee9017f445aff79dc6",
+   "title": "邵阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0bd1e747ce0f4bef9f7d69321a5c5979",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市城市公园广场管理条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9832eb618aa34b7582911fffeb740eb7",
+   "title": "湖南省人民代表大会常务委员会关于批准《邵阳市人民代表大会常务委员会关于修改〈邵阳市城市公园广场管理条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d79895525f24f4387c7272bbd6f38fd",
+   "title": "关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市城市公园广场管理条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "41698a8be0834f87952874081cd88a82",
+   "title": "湖南省人民代表大会法制委员会关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市城市公园广场管理条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邵阳市人民代表大会常务委员会",
+ "gbrq": "2026-11-01",
+ "sxrq": "2026-11-01",
+ "title": "邵阳市武冈历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

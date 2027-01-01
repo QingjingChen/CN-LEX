@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181986536cb019872f0399b1bc5",
+ "ossFile": {
+  "ossWordPath": "prod/20250723/780953dbcbfd44c1a98f99f35aab15f9.docx",
+  "ossWordOfdPath": "prod/20250723/780953dbcbfd44c1a98f99f35aab15f9.ofd",
+  "ossWordOfdSize": 114513,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181986536cb019872f0399b1bc5",
+   "title": "广西壮族自治区档案管理条例",
+   "gbrq": "2025-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128525f6a1214",
+   "title": "广西壮族自治区档案管理条例",
+   "gbrq": "2007-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199937a654a003b",
+   "title": "（十四届第41号）档案管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199937a58450055",
+   "title": "自治区人大教育科学文化卫生委员会关于《广西壮族自治区档案管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199937a52a00053",
+   "title": "自治区人大法制委员会关于《广西壮族自治区档案管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199937a6aae003e",
+   "title": "自治区人大法制委员会关于《广西壮族自治区档案管理条例（修订草案二次审议稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2025-07-23",
+ "sxrq": "2025-10-01",
+ "title": "广西壮族自治区档案管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

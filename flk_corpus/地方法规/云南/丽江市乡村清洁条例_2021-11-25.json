@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d9e2664017dc163a17f5a72",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/8a6623e5b00b48af933a86446f5ffd6e.docx",
+  "ossWordOfdPath": "prod/20211125/8a6623e5b00b48af933a86446f5ffd6e.ofd",
+  "ossWordOfdSize": 112227,
+  "ossPdfPath": "prod/20211125/fb7bc961e85d4259a7b8fe5a0fc70a69.pdf",
+  "ossPdfOfdPath": "prod/20211125/fb7bc961e85d4259a7b8fe5a0fc70a69.ofd",
+  "ossPdfOfdSize": 626366
+ },
+ "xgwj": [
+  {
+   "bbbs": "87b1aa0668ff459d8c433fffefbe6b23",
+   "title": "丽江市人民代表大会常务委员会关于修改《丽江市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2a1c5460e42ac",
+   "title": "丽江市乡村清洁条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d9e2664017dc163a17f5a72",
+   "title": "丽江市乡村清洁条例",
+   "gbrq": "2021-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017de13e9ff62f3b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de13e7b8d2f6e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de13e8c9d308e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de13e86722f35",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2022-01-01",
+ "title": "丽江市乡村清洁条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

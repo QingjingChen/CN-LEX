@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817fc0f0f0017fd50423bc14f4",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/a526ecc84b25471f9a5f3c1058a60ef7.doc",
+  "ossWordOfdPath": "prod/20190731/a526ecc84b25471f9a5f3c1058a60ef7.ofd",
+  "ossWordOfdSize": 141997,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "98238fb5d73f457ea456e9f0e4371994",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省农业机械管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019400cb53d07f96",
+   "title": "陕西省建筑市场管理条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fc0f0f0017fd50423bc14f4",
+   "title": "陕西省建筑市场管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba5c63376594",
+   "title": "陕西省建筑市场管理条例",
+   "gbrq": "2015-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe2df95017fe8c3692805bb",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe8c378c905c4",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fe8c3738410a6",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省建筑市场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

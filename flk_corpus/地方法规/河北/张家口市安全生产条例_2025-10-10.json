@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199e72c4f019a049a998d60d4",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/d93e0f8deee74c35b3edecb8cd70312c.docx",
+  "ossWordOfdPath": "prod/20251010/d93e0f8deee74c35b3edecb8cd70312c.ofd",
+  "ossWordOfdSize": 225819,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a24c51ed0476e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c4fef74687",
+   "title": "关于批准《张家口市安全生产条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c511be4691",
+   "title": "张家口市人民代表大会常务委员会关于《张家口市安全生产条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c506874763",
+   "title": "关于《张家口市安全生产条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c50cc54765",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张家口市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-10-15",
+ "title": "张家口市安全生产条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

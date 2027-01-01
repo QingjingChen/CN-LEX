@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a11e11cb460f7c",
+ "ossFile": {
+  "ossWordPath": "prod/20120331/dd0291f0c791473eba5f833c34aabafa.docx",
+  "ossWordOfdPath": "prod/20120331/dd0291f0c791473eba5f833c34aabafa.ofd",
+  "ossWordOfdSize": 141178,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a119166e120193",
+   "title": "内蒙古自治区地质环境保护条例",
+   "gbrq": "2021-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a0bc9b0a01a11e11cb460f7c",
+   "title": "内蒙古自治区地质环境保护条例",
+   "gbrq": "2012-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181a0bc9b0a01a11aa24b250a6a",
+   "title": "内蒙古自治区地质环境保护条例",
+   "gbrq": "2003-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5149bd5fbc1747aa8d0a563e705263fc",
+   "title": "内蒙古自治区第十一届人民代表大会常务委员会公告第三十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5729dd17a21c488f9600c37992fdf3d0",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改部分地方性法规的决定（五）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f659a3e0a7314f47b7ab1d4004550642",
+   "title": "关于《修改部分地方性法规建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9db708840bdb44cc9fe303806653ee79",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区人民政府关于修改部分地方性法规建议》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2012-03-31",
+ "sxrq": "2012-03-31",
+ "title": "内蒙古自治区地质环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,122 @@
+{
+ "bbbs": "ff808181915044450191970647f51a03",
+ "ossFile": {
+  "ossWordPath": "prod/20240705/05bdbe647ecc4c34a502ae1c4d585daf.docx",
+  "ossWordOfdPath": "prod/20240705/05bdbe647ecc4c34a502ae1c4d585daf.ofd",
+  "ossWordOfdSize": 159261,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c945bf161f3445ee87e0b406fea1ff09",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feec8665f19f5",
+   "title": "西安市城市供水用水条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181915044450191970647f51a03",
+   "title": "西安市城市供水用水条例",
+   "gbrq": "2024-07-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f88017863d141de100a",
+   "title": "西安市城市供水用水条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193e357a6962b03",
+   "title": "西安市城市供水用水条例",
+   "gbrq": "2018-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193e22ef8871ea0",
+   "title": "西安市城市供水用水条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e1913d2080",
+   "title": "西安市城市供水用水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0195641904c723d5",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956418d9294394",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市水环境保护条例》等九部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956418eaf4439c",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019564190af123d9",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956418f12143a2",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956418f79a23ce",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956418febe43a6",
+   "title": "《西安市人民代表大会常务委员会关于修改<西安市水环境保护条例>等九部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2024-07-05",
+ "sxrq": "2024-07-05",
+ "title": "西安市城市供水用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

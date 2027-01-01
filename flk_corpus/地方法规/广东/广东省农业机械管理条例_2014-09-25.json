@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612839ce78793c",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/8293c31ee1214bad996c0f6820ccead7.docx",
+  "ossWordOfdPath": "prod/20140925/8293c31ee1214bad996c0f6820ccead7.ofd",
+  "ossWordOfdSize": 116680,
+  "ossPdfPath": "prod/20140925/77f962615b664dde8eb458d4747f28c1.pdf",
+  "ossPdfOfdPath": "prod/20140925/77f962615b664dde8eb458d4747f28c1.ofd",
+  "ossPdfOfdSize": 3896543
+ },
+ "xgwj": [
+  {
+   "bbbs": "e52ec94e789f43c88c4171b233ebccad",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省实施〈中华人民共和国价格法〉办法》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a4905d0c1738f",
+   "title": "广东省农业机械管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612839ce78793c",
+   "title": "广东省农业机械管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": null,
+ "title": "广东省农业机械管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

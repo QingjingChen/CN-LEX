@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612834cf8974d9",
+ "ossFile": {
+  "ossWordPath": "prod/19970501/1038e13ac46b4b7c833628a5f13f7f93.docx",
+  "ossWordOfdPath": "prod/19970501/1038e13ac46b4b7c833628a5f13f7f93.ofd",
+  "ossWordOfdSize": 90903,
+  "ossPdfPath": "prod/19970501/704eac539e134b7d89f6d9b56bc2a993.pdf",
+  "ossPdfOfdPath": "prod/19970501/704eac539e134b7d89f6d9b56bc2a993.ofd",
+  "ossPdfOfdSize": 9272391
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cbc73b2017cc04913cf00bd",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省促进科学技术进步条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd4017660af46066c45",
+   "title": "广东省城镇房地产转让条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612834cf8974d9",
+   "title": "广东省城镇房地产转让条例",
+   "gbrq": "1997-05-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "1997-05-01",
+ "sxrq": null,
+ "title": "广东省城镇房地产转让条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

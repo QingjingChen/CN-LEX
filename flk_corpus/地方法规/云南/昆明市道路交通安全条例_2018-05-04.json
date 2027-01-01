@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96214c50101634e3422c62d5c",
+ "ossFile": {
+  "ossWordPath": "prod/20180504/bc599c9f595b42bd81b2c67ecf4682a0.docx",
+  "ossWordOfdPath": "prod/20180504/bc599c9f595b42bd81b2c67ecf4682a0.ofd",
+  "ossWordOfdSize": 214125,
+  "ossPdfPath": "prod/20180504/af30ed5871b746ce8feb19944f1dfa74.pdf",
+  "ossPdfOfdPath": "prod/20180504/af30ed5871b746ce8feb19944f1dfa74.ofd",
+  "ossPdfOfdSize": 7857177
+ },
+ "xgwj": [
+  {
+   "bbbs": "1f3fe5133e634ec7ae5d82490c34682c",
+   "title": "昆明市人民代表大会常务委员会关于修改《昆明市轿子山国家级自然保护区条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1394bfb19184c",
+   "title": "昆明市道路交通安全条例",
+   "gbrq": "2021-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96214c50101634e3422c62d5c",
+   "title": "昆明市道路交通安全条例",
+   "gbrq": "2018-05-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2018-05-04",
+ "sxrq": "2018-07-01",
+ "title": "昆明市道路交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

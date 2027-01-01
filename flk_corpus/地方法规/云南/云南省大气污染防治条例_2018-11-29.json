@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba65c68cf70167876aa9861bcc",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/4f3831c8797844018e254bc4f19c84a8.docx",
+  "ossWordOfdPath": "prod/20181129/4f3831c8797844018e254bc4f19c84a8.ofd",
+  "ossWordOfdSize": 158395,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b3c3a0f6efc422eb80f5cc58c4b6716",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13806c4530999",
+   "title": "云南省大气污染防治条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167876aa9861bcc",
+   "title": "云南省大气污染防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2019-01-01",
+ "title": "云南省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

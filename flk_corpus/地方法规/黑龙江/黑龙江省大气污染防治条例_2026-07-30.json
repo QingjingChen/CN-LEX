@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a03cab51ef35c7",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/b7ccf29011fc4822bf49d6e4cc0295c1.docx",
+  "ossWordOfdPath": "prod/20260730/b7ccf29011fc4822bf49d6e4cc0295c1.ofd",
+  "ossWordOfdSize": 197484,
+  "ossPdfPath": "prod/20260730/c9419e2a8d424c04a0b18b5ca11534a5.pdf",
+  "ossPdfOfdPath": "prod/20260730/c9419e2a8d424c04a0b18b5ca11534a5.ofd",
+  "ossPdfOfdSize": 390823
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03cab51ef35c7",
+   "title": "黑龙江省大气污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d4016827360e99011f",
+   "title": "黑龙江省大气污染防治条例",
+   "gbrq": "2018-12-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281b399c5c55",
+   "title": "黑龙江省大气污染防治条例",
+   "gbrq": "2017-01-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "eeef4618a808483e997d2e31ec2962c1",
+   "title": "《黑龙江省人民代表大会常务委员会关于修改、废止〈黑龙江省大气污染防治条例〉等二十一部地方性法规和法规性质决定的决定》公告70号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4ae7d1619c34110a4c7a12660eca225",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止《黑龙江省大气污染防治条例》等二十一部地方性法规和法规性质决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c97dca0315414441b35f0bc041aaeb32",
+   "title": "关于《关于修改、废止〈黑龙江省大气污染防治条例〉等十二部省级地方性法规的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5236d46b90644491a141cfd97ea8fd13",
+   "title": "关于《关于修改、废止〈黑龙江省森林植物园保护条例〉等六部地方性法规和〈黑龙江省人大常委会关于进一步加强“三北”防护林体系工程建设的决定〉等三项法规性质决定的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca0e2d2934154a11a483d12a8b0f52a9",
+   "title": "关于清理涉及生态环境法典省级地方性法规和法规性质决定相关议案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-07-30",
+ "title": "黑龙江省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

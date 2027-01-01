@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24e05b018ca56c3102049a",
+ "ossFile": {
+  "ossWordPath": "prod/20231208/f34cb9b270464128a92398c3af2b7927.docx",
+  "ossWordOfdPath": "prod/20231208/f34cb9b270464128a92398c3af2b7927.ofd",
+  "ossWordOfdSize": 112975,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cf7dc49fa490b",
+   "title": "雅安市第五届人民代表大会常务委员会公告（第11号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7dbfa124822",
+   "title": "四川省人民代表大会常务委员会关于批准《雅安市城区公共停车场管理若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cf7dc220a4903",
+   "title": "关于《雅安市城区公共停车场管理若干规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cf7dc0daf4900",
+   "title": "关于《雅安市城区公共停车场管理若干规定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "雅安市人民代表大会常务委员会",
+ "gbrq": "2023-12-08",
+ "sxrq": "2024-01-01",
+ "title": "雅安市城区公共停车场管理若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

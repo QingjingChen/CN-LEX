@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818181951e170181a405aac23712",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/d30e10815601448cb089da0c2919e7ce.doc",
+  "ossWordOfdPath": "prod/20220531/d30e10815601448cb089da0c2919e7ce.ofd",
+  "ossWordOfdSize": 161340,
+  "ossPdfPath": "prod/20220531/8720fb5e27b6490487c8040a1fac49c3.pdf",
+  "ossPdfOfdPath": "prod/20220531/8720fb5e27b6490487c8040a1fac49c3.ofd",
+  "ossPdfOfdSize": 860063
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181951e170181a405aac23712",
+   "title": "海南省土地权属确定与争议处理条例",
+   "gbrq": "2022-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612803eebd458f",
+   "title": "海南省土地权属确定与争议处理条例",
+   "gbrq": "2008-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181dce9d5fd246f",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dce9f04c1db5",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f584f8240939",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dcea05661db9",
+   "title": "海南省司法厅关于《〈海南省自然保护区条例〉等八件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dcea18682479",
+   "title": "海南省人大法制委员会关于《海南省自然保护区条例等八件法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dcea2ad62507",
+   "title": "海南省人大常委会法制工作委员会关于《海南省自然保护区条例等八件法规修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "海南省土地权属确定与争议处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818d736ac1018d786d36d81ab1",
+ "ossFile": {
+  "ossWordPath": "prod/20231228/db8540a7ef024b6d91e687fa692bdeb9.docx",
+  "ossWordOfdPath": "prod/20231228/db8540a7ef024b6d91e687fa692bdeb9.ofd",
+  "ossWordOfdSize": 93743,
+  "ossPdfPath": "prod/20231228/ee83a15da07048cfba689fcc96ba8bc5.pdf",
+  "ossPdfOfdPath": "prod/20231228/ee83a15da07048cfba689fcc96ba8bc5.ofd",
+  "ossPdfOfdSize": 755637
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d786d36d81ab1",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2023-12-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4f67a4f90295",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2021-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612862bced21c8",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2016-02-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e8d2c4eee3444",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ec5f2dee54931",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d2befd133fc",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d2c612b3405",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d2c74003408",
+   "title": "上海市人民代表大会法制委员会关于《关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d2c87da340c",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-12-28",
+ "sxrq": "2023-12-28",
+ "title": "上海市新建住宅交付使用许可规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

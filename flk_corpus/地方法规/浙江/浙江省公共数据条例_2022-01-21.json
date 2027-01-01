@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff8081817e9b236f017ee7c85e8345eb",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/f4ad0d912ce843cabe089f893f868d41.docx",
+  "ossWordOfdPath": "prod/20220121/f4ad0d912ce843cabe089f893f868d41.ofd",
+  "ossWordOfdSize": 153596,
+  "ossPdfPath": "prod/20220121/9a7ca473f7124cc3b542220cfbab0a38.pdf",
+  "ossPdfOfdPath": "prod/20220121/9a7ca473f7124cc3b542220cfbab0a38.ofd",
+  "ossPdfOfdSize": 2504167
+ },
+ "xgwj": [
+  {
+   "bbbs": "537d52521de8451f9283683cca529d4b",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省港口管理条例》《浙江省公共数据条例》两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b9134da5a40a3",
+   "title": "浙江省公共数据条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b236f017ee7c85e8345eb",
+   "title": "浙江省公共数据条例",
+   "gbrq": "2022-01-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ee83998a11ed1",
+   "title": "浙江省公共数据条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee839808b1baf",
+   "title": "浙江省公共数据条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee83975581fca",
+   "title": "浙江省公共数据条例（审议结果的报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-03-01",
+ "title": "浙江省公共数据条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

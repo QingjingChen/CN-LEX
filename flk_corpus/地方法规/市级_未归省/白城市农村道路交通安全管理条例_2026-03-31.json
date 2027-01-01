@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819cf9f396019d89b8f13252ed",
+ "ossFile": {
+  "ossWordPath": "prod/20260331/a436f7acb07f47aabe199f41cecf37fe.docx",
+  "ossWordOfdPath": "prod/20260331/a436f7acb07f47aabe199f41cecf37fe.ofd",
+  "ossWordOfdSize": 111078,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "04b0b9627b674033b71ec97f2bb470b6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "abe0f3f09d6e4250bdda4c9c24fa5538",
+   "title": "吉林省人民代表大会常务委员会关于批准《白城市农村道路交通安全管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf98120aaedc4b94b3344f550a8b60b9",
+   "title": "关于《白城市农村道路交通安全管理条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a9408d68b0c48788815f681376073f5",
+   "title": "关于《白城市农村道路交通安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9f7e61a0afb7469c9bbabb0569385196",
+   "title": "吉林省人大法制委员会关于《白城市农村道路交通安全管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白城市人民代表大会常务委员会",
+ "gbrq": "2026-03-31",
+ "sxrq": "2026-05-01",
+ "title": "白城市农村道路交通安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

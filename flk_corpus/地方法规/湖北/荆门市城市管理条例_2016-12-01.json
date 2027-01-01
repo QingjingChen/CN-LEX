@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc6127779301612817676457f6",
+ "ossFile": {
+  "ossWordPath": "prod/20161201/dd6e9f7a30814f8ea53e3c65fa34d8dd.docx",
+  "ossWordOfdPath": "prod/20161201/dd6e9f7a30814f8ea53e3c65fa34d8dd.ofd",
+  "ossWordOfdSize": 197971,
+  "ossPdfPath": "prod/20161201/3e38016473c148deaaa27f625b95be8e.pdf",
+  "ossPdfOfdPath": "prod/20161201/3e38016473c148deaaa27f625b95be8e.ofd",
+  "ossPdfOfdSize": 22647229
+ },
+ "xgwj": [
+  {
+   "bbbs": "586f937bdc364532b00f9f7984e4fb3e",
+   "title": "荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0476854dc761d",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019bbf4d55775513",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2025-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818beaa195018bfebe265e5984",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2023-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612817676457f6",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2016-12-01",
+ "sxrq": null,
+ "title": "荆门市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

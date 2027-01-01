@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb67e5ca0c11",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/c8acab0e211f48349dfb8e5840bfbbb8.doc",
+  "ossWordOfdPath": "prod/20180330/c8acab0e211f48349dfb8e5840bfbbb8.ofd",
+  "ossWordOfdSize": 150420,
+  "ossPdfPath": "prod/20180330/38e01712d3494de394599cc9c4e11fbb.pdf",
+  "ossPdfOfdPath": "prod/20180330/38e01712d3494de394599cc9c4e11fbb.ofd",
+  "ossPdfOfdSize": 750144
+ },
+ "xgwj": [
+  {
+   "bbbs": "6e90a8ab214d4074814d36ce21dec66b",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省邮政条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1b4cb6920eb5",
+   "title": "青海省气象条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185c967e20185cd3f6ba93242",
+   "title": "青海省气象条例",
+   "gbrq": "2022-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb67e5ca0c11",
+   "title": "青海省气象条例",
+   "gbrq": "2018-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286f32972d62",
+   "title": "青海省气象条例",
+   "gbrq": "2006-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-03-30",
+ "title": "青海省气象条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

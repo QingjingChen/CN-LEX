@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e00906b017e0abdc27028dc",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/a64baae8b8f249f2bda818bfb69e5ee7.doc",
+  "ossWordOfdPath": "prod/20211209/a64baae8b8f249f2bda818bfb69e5ee7.ofd",
+  "ossWordOfdSize": 84243,
+  "ossPdfPath": "prod/20211209/3efc2363126c464cb1d2c5f7d06449b7.PDF",
+  "ossPdfOfdPath": "prod/20211209/3efc2363126c464cb1d2c5f7d06449b7.ofd",
+  "ossPdfOfdSize": 1403971
+ },
+ "xgwj": [
+  {
+   "bbbs": "325e63e76af24c12984f4394ae911914",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019eee70afa103bb",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定",
+   "gbrq": "2026-06-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e0abdc27028dc",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定",
+   "gbrq": "2021-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e38da96e645b5",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e38da9cf44706",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38daac2d149b",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38daa59a45b7",
+   "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2022-01-01",
+ "title": "镇江市人民代表大会常务委员会关于加强跨市域轨道交通运营和执法管理若干问题的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

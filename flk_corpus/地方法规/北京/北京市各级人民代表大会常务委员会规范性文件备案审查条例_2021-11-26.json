@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817db1b755017dbcf642be1ec5",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/1f54278020ba4e47b911c72c02f744ee.docx",
+  "ossWordOfdPath": "prod/20211126/1f54278020ba4e47b911c72c02f744ee.ofd",
+  "ossWordOfdSize": 111964,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181922891870192795ec52c0fbb",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817db1b755017dbcf642be1ec5",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280888b34a83",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017de12432182ed2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de124262a3003",
+   "title": "修订草案的说明 ",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de1241e222eab",
+   "title": "审议结果的报告 ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de1243a043007",
+   "title": "表决稿的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

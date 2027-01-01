@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161288cbc8f4327",
+ "ossFile": {
+  "ossWordPath": "prod/20160131/17473fce9c7c43bb8093e3f0e5c86a24.docx",
+  "ossWordOfdPath": "prod/20160131/17473fce9c7c43bb8093e3f0e5c86a24.ofd",
+  "ossWordOfdSize": 123267,
+  "ossPdfPath": "prod/20160131/6ddb07dadd7743e289aa7b5ea8d33a96.pdf",
+  "ossPdfOfdPath": "prod/20160131/6ddb07dadd7743e289aa7b5ea8d33a96.ofd",
+  "ossPdfOfdSize": 432586
+ },
+ "xgwj": [
+  {
+   "bbbs": "ef2faecf7443453393a5c05eb02b617f",
+   "title": "贵州省人民代表大会关于修改《贵州省地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d780aad2b14c2",
+   "title": "贵州省地方立法条例",
+   "gbrq": "2024-01-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288cbc8f4327",
+   "title": "贵州省地方立法条例",
+   "gbrq": "2016-01-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会",
+ "gbrq": "2016-01-31",
+ "sxrq": null,
+ "title": "贵州省地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

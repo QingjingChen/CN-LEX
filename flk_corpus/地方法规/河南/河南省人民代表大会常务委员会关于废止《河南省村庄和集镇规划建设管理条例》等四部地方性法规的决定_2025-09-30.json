@@ -1,0 +1,65 @@
+{
+ "bbbs": "912e638621e74fc5a2160779578b9a2f",
+ "ossFile": {
+  "ossWordPath": "prod/20250930/dbd3890e7a0b47169b72c89c4ba7936b.docx",
+  "ossWordOfdPath": "prod/20250930/dbd3890e7a0b47169b72c89c4ba7936b.ofd",
+  "ossWordOfdSize": 38157,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199eb996da31fc6",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199eb9960401fbf",
+   "title": "关于《河南省人民代表大会常务委员会关于废止〈河南省村庄和集镇规划建设管理条例〉等四部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199eb9957951fbc",
+   "title": "关于《河南省人民代表大会常务委员会关于废止〈河南省村庄和集镇规划建设管理条例〉等四部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283b62357acf",
+   "title": "河南省村庄和集镇规划建设管理条例"
+  },
+  {
+   "bbbs": "ff8081818e750bc6018f03c68ac04f03",
+   "title": "河南省城市人民警察巡察条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612843fbf80374",
+   "title": "河南省企业负担监督管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128351dfb7525",
+   "title": "河南省严禁卖淫嫖娼条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2025-09-30",
+ "sxrq": "2025-09-30",
+ "title": "河南省人民代表大会常务委员会关于废止《河南省村庄和集镇规划建设管理条例》等四部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

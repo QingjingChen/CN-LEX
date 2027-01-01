@@ -1,0 +1,42 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb6fda240df6",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/6e5f2882ae8647b799313f4b5396cad5.docx",
+  "ossWordOfdPath": "prod/20181129/6e5f2882ae8647b799313f4b5396cad5.ofd",
+  "ossWordOfdSize": 123239,
+  "ossPdfPath": "prod/20181129/1a2c9ab59826421ab5de4d3c5f86b370.pdf",
+  "ossPdfOfdPath": "prod/20181129/1a2c9ab59826421ab5de4d3c5f86b370.ofd",
+  "ossPdfOfdSize": 575063
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d116c27d91ca9",
+   "title": "贵州省绿化条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb6fda240df6",
+   "title": "贵州省绿化条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284675860593",
+   "title": "贵州省绿化条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

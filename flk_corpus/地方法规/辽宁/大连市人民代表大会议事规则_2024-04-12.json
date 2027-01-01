@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818f958fb8018fa57d7d986c57",
+ "ossFile": {
+  "ossWordPath": "prod/20240412/7dbd7a2c05d74f2c990fc351d95de38b.docx",
+  "ossWordOfdPath": "prod/20240412/7dbd7a2c05d74f2c990fc351d95de38b.ofd",
+  "ossWordOfdSize": 156501,
+  "ossPdfPath": "prod/20240412/3061f63562ea48ad91556467cc8f558b.pdf",
+  "ossPdfOfdPath": "prod/20240412/3061f63562ea48ad91556467cc8f558b.ofd",
+  "ossPdfOfdSize": 659200
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018fb42f0cb54431",
+   "title": "大连市人民代表大会议事规则公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fb42ea2484424",
+   "title": "大连市人民代表大会议事规则批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fb42ee7f84c5d",
+   "title": "关于大连市人民代表大会议事规则草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fb42ebe0b4c58",
+   "title": "关于《大连市人民代表大会议事规则（草案）》修改该情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fb42ed0834449",
+   "title": "关于《大连市人民代表大会议事规则（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fb42f20554433",
+   "title": "大连市人民代表大会议事规则审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fb42f335f4436",
+   "title": "关于《大连市人民代表大会议事规则（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会",
+ "gbrq": "2024-04-12",
+ "sxrq": "2024-04-12",
+ "title": "大连市人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

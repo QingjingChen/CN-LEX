@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817b9646f4017b99f703aa018a",
+ "ossFile": {
+  "ossWordPath": "prod/20210801/b01fc3d04db14c1d93ca47b05bdf1504.doc",
+  "ossWordOfdPath": "prod/20210801/b01fc3d04db14c1d93ca47b05bdf1504.ofd",
+  "ossWordOfdSize": 107810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817b96447d017b99f70c7301b5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b9642c8017b99f7071b017e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b9642c8017b99f70a090181",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b9646f4017b99f70e420196",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b96447d017b99f708b101ab",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b96447d017b99f70d7f01b7",
+   "title": "省人大审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96c128b4c016c6603cbc80377",
+   "title": "连南瑶族自治县森林资源保护管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "连南瑶族自治县人民代表大会",
+ "gbrq": "2021-08-01",
+ "sxrq": "2021-08-01",
+ "title": "连南瑶族自治县人民代表大会关于修改《连南瑶族自治县森林资源保护管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

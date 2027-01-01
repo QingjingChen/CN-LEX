@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818073c85f018092079fe85aa9",
+ "ossFile": {
+  "ossWordPath": "prod/20220406/e4b4f85a5da140fe8ea10222fef8d515.doc",
+  "ossWordOfdPath": "prod/20220406/e4b4f85a5da140fe8ea10222fef8d515.ofd",
+  "ossWordOfdSize": 184934,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c5130181369abe40076c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c1350181369b00b3075e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181369aee5d0795",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181369b137d079a",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c1350181369b23d50760",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2022-04-06",
+ "sxrq": "2022-05-01",
+ "title": "鄂尔多斯市电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

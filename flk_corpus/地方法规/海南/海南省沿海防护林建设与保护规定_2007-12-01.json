@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fe1ea53f39",
+ "ossFile": {
+  "ossWordPath": "prod/20071201/b5d54342c2364cfd865eabde79fad9bd.docx",
+  "ossWordOfdPath": "prod/20071201/b5d54342c2364cfd865eabde79fad9bd.ofd",
+  "ossWordOfdSize": 112432,
+  "ossPdfPath": "prod/20071201/a0aa131912c24dfe81fc87853311b1fe.pdf",
+  "ossPdfOfdPath": "prod/20071201/a0aa131912c24dfe81fc87853311b1fe.ofd",
+  "ossPdfOfdSize": 3327884
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818184cc7d4d0184f5978096097f",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181951e170181a3fd91883618",
+   "title": "海南省沿海防护林建设与保护规定",
+   "gbrq": "2022-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe1ea53f39",
+   "title": "海南省沿海防护林建设与保护规定",
+   "gbrq": "2007-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2007-12-01",
+ "sxrq": "2008-03-01",
+ "title": "海南省沿海防护林建设与保护规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

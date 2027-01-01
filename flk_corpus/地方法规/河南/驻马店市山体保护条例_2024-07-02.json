@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818190734f1d0190a45947726f71",
+ "ossFile": {
+  "ossWordPath": "prod/20240702/f2639ea2aec246ab9bea7fcb39cc3c4e.docx",
+  "ossWordOfdPath": "prod/20240702/f2639ea2aec246ab9bea7fcb39cc3c4e.ofd",
+  "ossWordOfdSize": 147114,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "14f2afab38c94ec0941841505c34ee2a",
+   "title": "驻马店市人民代表大会常务委员会关于修改《驻马店市大气污染防治条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a080744f230f8e",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818190734f1d0190a45947726f71",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2024-07-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c7627ffb40991",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2019-07-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194395484b73706",
+   "title": "驻马店市第五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01943953da753870",
+   "title": "驻马店市人民代表大会常务委员会关于修改《驻马店市城市市容和环境卫生管理条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194395430f1387a",
+   "title": "河南省人民代表大会常务委员会关于批准《驻马店市人民代表大会常务委员会关于修改〈驻马店市城市市容和环境卫生管理条例〉等三部地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019439545a843703",
+   "title": "关于《驻马店市人民代表大会常务委员会关于修改〈驻马店市城市市容和环境卫生管理条例〉等三部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194395446a33701",
+   "title": "关于洛阳、安阳、许昌、商丘、驻马店五个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019439549964388b",
+   "title": "关于洛阳、安阳、许昌、商丘、驻马店五个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "驻马店市人民代表大会常务委员会",
+ "gbrq": "2024-07-02",
+ "sxrq": "2024-07-02",
+ "title": "驻马店市山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

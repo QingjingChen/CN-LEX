@@ -1,0 +1,82 @@
+{
+ "bbbs": "4028abcc61277793016128256fcb67d2",
+ "ossFile": {
+  "ossWordPath": "prod/20170329/8887b354c9c2413ba31ee68794288e87.docx",
+  "ossWordOfdPath": "prod/20170329/8887b354c9c2413ba31ee68794288e87.ofd",
+  "ossWordOfdSize": 135924,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "499481c3922b4d8284c345ced28882f2",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区技术市场管理条例》等十五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193d3e2674b2ab4",
+   "title": "广西壮族自治区农业机械化促进条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128256fcb67d2",
+   "title": "广西壮族自治区农业机械化促进条例",
+   "gbrq": "2017-03-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "76c4c2b2d52c4b308b9eb7aaaf6f0311",
+   "title": "广西壮族自治区农业机械化促进条例公告（十二届第68号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b75624d994444f70b764e49cc2a452bf",
+   "title": "关于《广西壮族自治区农业机械化促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bdfced04991a455c9da13176543b1d7b",
+   "title": "关于《广西壮族自治区农业机械化促进条例（草案二次审议稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e5bb1f2d1b864751a05c4bf11b2c9c34",
+   "title": "关于《广西壮族自治区农业机械化促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3efb268ae115414882e0cbded9675cb6",
+   "title": "关于《广西壮族自治区农业机械化促进条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2017-03-29",
+ "sxrq": "2017-06-01",
+ "title": "广西壮族自治区农业机械化促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

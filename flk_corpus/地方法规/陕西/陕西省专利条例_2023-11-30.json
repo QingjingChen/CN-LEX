@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818d170bdb018d1b7ec7b31242",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/2600429aff9e4a13a4bebf07e0c3cd2c.docx",
+  "ossWordOfdPath": "prod/20231130/2600429aff9e4a13a4bebf07e0c3cd2c.ofd",
+  "ossWordOfdSize": 165516,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170bdb018d1b7ec7b31242",
+   "title": "陕西省专利条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612847c2ba06d4",
+   "title": "陕西省专利条例",
+   "gbrq": "2012-07-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018eee9011c95a98",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省专利条例〉等六部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fb4c16748452b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省专利条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018eee90043a5a93",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省专利条例〉等六部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018eee8ffa945973",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省专利条例〉等六部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2023-11-30",
+ "title": "陕西省专利条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebeff25193a8f",
+ "ossFile": {
+  "ossWordPath": "prod/20190905/36b64f6551c947fcaf0bcbcf0d0de914.docx",
+  "ossWordOfdPath": "prod/20190905/36b64f6551c947fcaf0bcbcf0d0de914.ofd",
+  "ossWordOfdSize": 136844,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "54b2613b7fa64bf2b277f313a5f5f274",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区水土保持条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d70e018f7f5c597807dd",
+   "title": "深圳经济特区水土保持条例",
+   "gbrq": "2024-05-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebeff25193a8f",
+   "title": "深圳经济特区水土保持条例",
+   "gbrq": "2019-09-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288fa7f8464b",
+   "title": "深圳经济特区水土保持条例",
+   "gbrq": "2017-05-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281a47fc5b41",
+   "title": "深圳经济特区水土保持条例",
+   "gbrq": "1997-02-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d0196482e2ee72700",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196482da9a225ee",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0196482e1b4d26ff",
+   "title": "关于提请审议《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196482e075925f8",
+   "title": "关于《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-09-05",
+ "sxrq": "2019-09-05",
+ "title": "深圳经济特区水土保持条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

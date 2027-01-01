@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181865edc140186d8aa01f32459",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/fc2f7ae947b5405bb536cda5665b2f68.docx",
+  "ossWordOfdPath": "prod/20210531/fc2f7ae947b5405bb536cda5665b2f68.ofd",
+  "ossWordOfdSize": 203010,
+  "ossPdfPath": "prod/20210531/0b8fd349a6eb4d47a001be262941f1f3.pdf",
+  "ossPdfOfdPath": "prod/20210531/0b8fd349a6eb4d47a001be262941f1f3.ofd",
+  "ossPdfOfdSize": 5450759
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186d8aa8c302464",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d8aa3753251a",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于修改〈淄博市田庄水库保护管理条例〉等四件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186d8aa6c2822ee",
+   "title": "关于《〈淄博市田庄水库保护管理条例〉等七件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d8aa59752520",
+   "title": "淄博市人大法制委员会关于《〈淄博市田庄水库保护管理条例〉等四件地方性法规修正案（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d8aa48922460",
+   "title": "淄博市人大法制委员会关于《〈淄博市田庄水库保护管理条例〉等七件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec0ac4763086f",
+   "title": "淄博市田庄水库保护管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e671492594",
+   "title": "淄博市院前医疗急救管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0b311840a9d",
+   "title": "淄博市燃气管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0a35fe40648",
+   "title": "淄博市太河水库饮用水源地保护管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2021-05-31",
+ "title": "淄博市人民代表大会常务委员会关于修改《淄博市田庄水库保护管理条例》等四件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

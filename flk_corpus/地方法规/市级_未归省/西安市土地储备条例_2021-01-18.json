@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081819ff541ea019ffa47d2eb1a7e",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/d2deb9c15d85443a90d562c0775eba7e.docx",
+  "ossWordOfdPath": "prod/20210118/d2deb9c15d85443a90d562c0775eba7e.ofd",
+  "ossWordOfdSize": 111088,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019feecf99dc19df",
+   "title": "西安市土地储备条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a22bcb4901a24e3084166674",
+   "title": "西安市土地储备条例",
+   "gbrq": "2022-04-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff541ea019ffa47d2eb1a7e",
+   "title": "西安市土地储备条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f79b231d75cbe",
+   "title": "西安市土地储备条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849f2db08df",
+   "title": "西安市土地储备条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5f1834c26f894078a26210de966b4372",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e004f0a81314da7b7fc7b732487de92",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等65部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42829ad42b4147c994c9efecb1c46188",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c47d0e683e8643c28552b5936b8452b3",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市土地储备条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

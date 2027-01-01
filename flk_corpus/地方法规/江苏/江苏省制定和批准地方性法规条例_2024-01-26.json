@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818d736e08018dc59da2e2017e",
+ "ossFile": {
+  "ossWordPath": "prod/20240126/52ee3015f1de4bc593695070c8a29e45.docx",
+  "ossWordOfdPath": "prod/20240126/52ee3015f1de4bc593695070c8a29e45.ofd",
+  "ossWordOfdSize": 185495,
+  "ossPdfPath": "prod/20240126/63aa1ec53c134ca49ccf3a7015f7ef14.PDF",
+  "ossPdfOfdPath": "prod/20240126/63aa1ec53c134ca49ccf3a7015f7ef14.ofd",
+  "ossPdfOfdSize": 11716020
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018dc59da2e2017e",
+   "title": "江苏省制定和批准地方性法规条例",
+   "gbrq": "2024-01-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d170a71018d1bd6384312c5",
+   "title": "江苏省制定和批准地方性法规条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e88a8aaa73152",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e9723bde838b8",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e88a8baa33157",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e88a8b2ac3104",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定修改意见报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e88a8ae4a3100",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会",
+ "gbrq": "2024-01-26",
+ "sxrq": "2024-03-01",
+ "title": "江苏省制定和批准地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

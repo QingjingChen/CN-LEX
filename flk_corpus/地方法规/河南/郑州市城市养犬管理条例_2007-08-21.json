@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ea800829ff",
+ "ossFile": {
+  "ossWordPath": "prod/20070821/dcd65b1138204aa7830221b388adaded.docx",
+  "ossWordOfdPath": "prod/20070821/dcd65b1138204aa7830221b388adaded.ofd",
+  "ossWordOfdSize": 125793,
+  "ossPdfPath": "prod/20070821/4a966febea0043b0a4b987ff0a6bc299.pdf",
+  "ossPdfOfdPath": "prod/20070821/4a966febea0043b0a4b987ff0a6bc299.ofd",
+  "ossPdfOfdSize": 369044
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017eed4261f6220b",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017ed8b0dadb503c",
+   "title": "郑州市城市养犬管理条例",
+   "gbrq": "2022-01-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ea800829ff",
+   "title": "郑州市城市养犬管理条例",
+   "gbrq": "2007-08-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2007-08-21",
+ "sxrq": "2007-10-01",
+ "title": "郑州市城市养犬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

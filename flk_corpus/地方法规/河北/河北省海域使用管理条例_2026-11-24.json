@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a22bc96801a278a76b0272ea",
+ "ossFile": {
+  "ossWordPath": "prod/20261124/d956a98642a641c9b969135a7a1ea0e2.docx",
+  "ossWordOfdPath": "prod/20261124/d956a98642a641c9b969135a7a1ea0e2.ofd",
+  "ossWordOfdSize": 149013,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a278a76b0272ea",
+   "title": "河北省海域使用管理条例",
+   "gbrq": "2026-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174681d4a01746c5cf4530c54",
+   "title": "河北省海域使用管理条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286831f226e3",
+   "title": "河北省海域使用管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "83b5a9d3f05c468e92840e93c7668414",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dfb19ff6a3044f30b914f83a2d451ba2",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省海域使用管理条例》等六部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3eef5b30579f4479b75c7a73892eec91",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省海域使用管理条例〉等六部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5136681d19f47f78b8b66cdd301223c",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省海域使用管理条例〉等六部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-11-24",
+ "sxrq": "2026-11-24",
+ "title": "河北省海域使用管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

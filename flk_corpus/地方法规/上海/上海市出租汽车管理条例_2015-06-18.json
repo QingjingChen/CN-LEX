@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285b7ae01ad0",
+ "ossFile": {
+  "ossWordPath": "prod/20150618/24aca47fc29149cb88f58a133a4edc89.docx",
+  "ossWordOfdPath": "prod/20150618/24aca47fc29149cb88f58a133a4edc89.ofd",
+  "ossWordOfdSize": 159029,
+  "ossPdfPath": "prod/20150618/2a265d192c664f858f143a6542e76f26.pdf",
+  "ossPdfOfdPath": "prod/20150618/2a265d192c664f858f143a6542e76f26.ofd",
+  "ossPdfOfdSize": 288552
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018d78741f571793",
+   "title": "上海市出租汽车管理条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b7ae01ad0",
+   "title": "上海市出租汽车管理条例",
+   "gbrq": "2015-06-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2015-06-18",
+ "sxrq": "2015-07-01",
+ "title": "上海市出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

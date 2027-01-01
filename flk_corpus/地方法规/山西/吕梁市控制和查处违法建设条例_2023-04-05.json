@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c29b5001882ce922143eb5",
+ "ossFile": {
+  "ossWordPath": "prod/20230405/5d328d1e7d454f3b9909f02220ebf042.docx",
+  "ossWordOfdPath": "prod/20230405/5d328d1e7d454f3b9909f02220ebf042.ofd",
+  "ossWordOfdSize": 120728,
+  "ossPdfPath": "prod/20230405/935be156c71442e89c01990cc8eda669.pdf",
+  "ossPdfOfdPath": "prod/20230405/935be156c71442e89c01990cc8eda669.ofd",
+  "ossPdfOfdSize": 456960
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018dbfc81cb20651",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc7f59f0641",
+   "title": "关于批准《吕梁市控制和查处违法建设条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc8034c0646",
+   "title": "关于《吕梁市控制和查处违法建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc7fd8f06b3",
+   "title": "关于《吕梁市控制和查处违法建设条例（草案）》修改情况及审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018dbfc8258d0652",
+   "title": "关于《吕梁市控制和查处违法建设条例（草案）》第二十五条——第二十七条行政处罚创设的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吕梁市人民代表大会常务委员会",
+ "gbrq": "2023-04-05",
+ "sxrq": "2023-05-01",
+ "title": "吕梁市控制和查处违法建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

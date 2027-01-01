@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612821d80963ad",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/eb1622df8b15485683317c24a1805e66.docx",
+  "ossWordOfdPath": "prod/19700101/eb1622df8b15485683317c24a1805e66.ofd",
+  "ossWordOfdSize": 155951,
+  "ossPdfPath": "prod/19700101/a1309841ec8e49cd980dc232b7e1a0e0.pdf",
+  "ossPdfOfdPath": "prod/19700101/a1309841ec8e49cd980dc232b7e1a0e0.ofd",
+  "ossPdfOfdSize": 308560
+ },
+ "xgwj": [
+  {
+   "bbbs": "269142e5461948eca629e67a402656af",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a139e755032518",
+   "title": "成都市环城生态区保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612821d80963ad",
+   "title": "成都市环城生态区保护条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "成都市环城生态区保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

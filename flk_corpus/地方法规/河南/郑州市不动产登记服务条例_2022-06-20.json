@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818181d8254f018210f19a222918",
+ "ossFile": {
+  "ossWordPath": "prod/20220620/c41d563572ab4cd98b82869a85a1f2c1.docx",
+  "ossWordOfdPath": "prod/20220620/c41d563572ab4cd98b82869a85a1f2c1.ofd",
+  "ossWordOfdSize": 114640,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c66901821fa79daa15fa",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821fa73d93155b",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市不动产登记服务条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c66901821fa76fef15f4",
+   "title": "关于《郑州市不动产登记服务条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821fa756e9155f",
+   "title": "关于郑州、开封、平顶山、安阳、新乡、驻马店六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821fa7b3411565",
+   "title": "关于郑州、开封、平顶山、安阳、新乡、驻马店六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2022-06-20",
+ "sxrq": "2022-10-01",
+ "title": "郑州市不动产登记服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

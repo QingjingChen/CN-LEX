@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a04268aaea535b",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/4d1f2b31c8314e378637ca14f097a6d6.docx",
+  "ossWordOfdPath": "prod/20260804/4d1f2b31c8314e378637ca14f097a6d6.ofd",
+  "ossWordOfdSize": 180273,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a04268aaea535b",
+   "title": "绵阳市农村人居环境治理条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601965d0006b223ba",
+   "title": "绵阳市农村人居环境治理条例",
+   "gbrq": "2025-04-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9ce8136ab0fe447b91ebaed9b771ea83",
+   "title": "绵阳市第八届人民代表大会常务委员会公告（第22号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1aa2d7da77ed44a885c104c5beb5bc36",
+   "title": "关于修改《绵阳市城市市容和环境卫生管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8276c8cdc57a49da8ba953abb33f372d",
+   "title": "关于批准《绵阳市人民代表大会常务委员会关于修改〈绵阳市城市市容和环境卫生管理条例〉等四件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d371e2da1b8842cb98f1622856defc35",
+   "title": "关于《绵阳市人民代表大会常务委员会关于修改〈绵阳市城市市容和环境卫生管理条例〉等四件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1740f28f2e2043fb8f25babbb10aa23b",
+   "title": "关于《绵阳市人民代表大会常务委员会关于修改〈绵阳市城市市容和环境卫生管理条例〉等四件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绵阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "绵阳市农村人居环境治理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

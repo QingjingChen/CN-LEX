@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f880178fdc796ea546d",
+ "ossFile": {
+  "ossWordPath": "prod/20210409/aaed596701614c9d9d5b63fb8625f230.doc",
+  "ossWordOfdPath": "prod/20210409/aaed596701614c9d9d5b63fb8625f230.ofd",
+  "ossWordOfdSize": 212943,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a636a01796adf8c190180",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796adf8a46017e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501796adf8d020172",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796adf8871017b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501796adf854e0169",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-04-09",
+ "sxrq": "2021-06-01",
+ "title": "广州市幼儿园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

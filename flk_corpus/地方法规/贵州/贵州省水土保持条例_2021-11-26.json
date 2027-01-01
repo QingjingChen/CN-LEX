@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff8081818364da140183c64175b7670b",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/18945a2514a045bb9375dabb3985e980.docx",
+  "ossWordOfdPath": "prod/20211126/18945a2514a045bb9375dabb3985e980.ofd",
+  "ossWordOfdSize": 152300,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05ae26c8414fb",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c64175b7670b",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f1276019300e60a834779",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbab99e41fb5",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfc7100f9f",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019497b66fef1784",
+   "title": "黔常备〔2021〕41号--《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497b62a7347c9",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省水资源保护条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497b6973047d4",
+   "title": "黔常备〔2021〕41号--关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497b6ac6347d7",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-12-01",
+ "title": "贵州省水土保持条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

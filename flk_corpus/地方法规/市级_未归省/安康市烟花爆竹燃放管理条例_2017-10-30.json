@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081819ff54a64019ff91345ff1664",
+ "ossFile": {
+  "ossWordPath": "prod/20171030/62387bc3747a47c9bd79a271b499ebc4.docx",
+  "ossWordOfdPath": "prod/20171030/62387bc3747a47c9bd79a271b499ebc4.ofd",
+  "ossWordOfdSize": 111050,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ef8ab32fff4419ab979ba0fae840ffb",
+   "title": "安康市人民代表大会常务委员会关于修改《安康市烟花爆竹燃放管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feae5a39a1af1",
+   "title": "安康市烟花爆竹燃放管理条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff54a64019ff91345ff1664",
+   "title": "安康市烟花爆竹燃放管理条例",
+   "gbrq": "2017-10-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a0fc85a2126a403e996455ff1241c720",
+   "title": "《安康市烟花爆竹燃放管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36d12615f5714df09625a232c1d1899d",
+   "title": "《安康市烟花爆竹燃放管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba3d621aaa8449caad637df7b54e8e65",
+   "title": "《安康市烟花爆竹燃放管理条例》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6961ee0d95bf4f80bcb26ab27865c03f",
+   "title": "《安康市烟花爆竹燃放管理条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "469a3ca08a2f41679a6c391ce8743392",
+   "title": "《安康市烟花爆竹燃放管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fc193cabf9f4475aaab0441940dfedcb",
+   "title": "《安康市烟花爆竹燃放管理条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e01c04a68544d82a931b9319c6dd8f4",
+   "title": "《安康市烟花爆竹燃放管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安康市人民代表大会常务委员会",
+ "gbrq": "2017-10-30",
+ "sxrq": "2018-02-01",
+ "title": "安康市烟花爆竹燃放管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

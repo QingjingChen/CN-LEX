@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818225750b018286ef5f173fdd",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/358f93422c954bd6b1f8add2fee570f5.docx",
+  "ossWordOfdPath": "prod/20220728/358f93422c954bd6b1f8add2fee570f5.ofd",
+  "ossWordOfdSize": 88959,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818225750b018286ef5f173fdd",
+   "title": "广东省各级人民代表大会常务委员会人事任免办法",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285722711672",
+   "title": "广东省各级人民代表大会常务委员会人事任免办法",
+   "gbrq": "2007-01-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818268074901828a98daf00ce7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828a98fd2f0c96",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901828a9919460cec",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-07-28",
+ "title": "广东省各级人民代表大会常务委员会人事任免办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

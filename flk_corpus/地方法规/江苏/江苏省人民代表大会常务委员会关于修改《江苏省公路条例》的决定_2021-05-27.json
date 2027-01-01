@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181927b2d1a019399b15cd24e12",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/7fe59746072146ff923e8a16c98e8a37.docx",
+  "ossWordOfdPath": "prod/20210527/7fe59746072146ff923e8a16c98e8a37.ofd",
+  "ossWordOfdSize": 142376,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019399b1a12e4e18",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019399b1b6a64d84",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019399b1cac74e20",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019399b1dfb74d8a",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba692e7f820169c31a2e936be0",
+   "title": "江苏省公路条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-08-01",
+ "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

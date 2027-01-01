@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818c24da9e018ca3fd1f665440",
+ "ossFile": {
+  "ossWordPath": "prod/20231212/81e8dc33c1c14b39a2ae01df9e7a7ac7.docx",
+  "ossWordOfdPath": "prod/20231212/81e8dc33c1c14b39a2ae01df9e7a7ac7.ofd",
+  "ossWordOfdSize": 189981,
+  "ossPdfPath": "prod/20231212/4860b1b271864e1a8b97df8bcef46d64.PDF",
+  "ossPdfOfdPath": "prod/20231212/4860b1b271864e1a8b97df8bcef46d64.ofd",
+  "ossPdfOfdSize": 6650016
+ },
+ "xgwj": [
+  {
+   "bbbs": "d80728f3b80340b48170c109ec4b2160",
+   "title": "无锡市人民代表大会常务委员会关于废止《无锡市实施〈江苏省大气污染防治条例〉办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018ca3fd1f665440",
+   "title": "无锡市实施《江苏省大气污染防治条例》办法",
+   "gbrq": "2023-12-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d505bf140a",
+   "title": "无锡市实施《江苏省大气污染防治条例》办法",
+   "gbrq": "2016-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cfd82fac74d82",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0154aa804e54",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfd830aab2adb",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfd832f962ade",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfd831d352add",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2023-12-12",
+ "sxrq": "2023-12-12",
+ "title": "无锡市实施《江苏省大气污染防治条例》办法",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817b63b935017b814da62f139c",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/7af68e3988834dd88f006e3c089aace4.doc",
+  "ossWordOfdPath": "prod/20210527/7af68e3988834dd88f006e3c089aace4.ofd",
+  "ossWordOfdSize": 156624,
+  "ossPdfPath": "prod/20210527/70a5a38a719a48378c0d21b6af2096be.pdf",
+  "ossPdfOfdPath": "prod/20210527/70a5a38a719a48378c0d21b6af2096be.ofd",
+  "ossPdfOfdSize": 329488
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f6cf019dad8e80f715d2",
+   "title": "内蒙古自治区实施《中华人民共和国森林法》办法",
+   "gbrq": "2026-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b935017b814da62f139c",
+   "title": "内蒙古自治区实施《中华人民共和国森林法》办法",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed59bfa4158a1",
+   "title": "内蒙古自治区实施《中华人民共和国森林法》办法",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282a5ca56d45",
+   "title": "内蒙古自治区实施《中华人民共和国森林法》办法",
+   "gbrq": "2000-08-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817bb8f81a017bbf036c8d066c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f4fb017bbf03736c0600",
+   "title": "4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f81a017bbf036ed20671",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f727017bbf03700a0620",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "内蒙古自治区实施《中华人民共和国森林法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

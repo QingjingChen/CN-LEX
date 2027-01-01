@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb6165a6ae016168b745290079",
+ "ossFile": {
+  "ossWordPath": "prod/20171214/9bddcbe46e59440196cdf505d814ee27.docx",
+  "ossWordOfdPath": "prod/20171214/9bddcbe46e59440196cdf505d814ee27.ofd",
+  "ossWordOfdSize": 121554,
+  "ossPdfPath": "prod/20171214/9def2f2f886c49bb821d6a969c699239.pdf",
+  "ossPdfOfdPath": "prod/20171214/9def2f2f886c49bb821d6a969c699239.ofd",
+  "ossPdfOfdSize": 4914953
+ },
+ "xgwj": [
+  {
+   "bbbs": "014a01c1ec294de4b9f8d14fab1646c5",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市信安湖保护条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a215b09eca55da",
+   "title": "衢州市信安湖保护条例",
+   "gbrq": "2026-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6165a6ae016168b745290079",
+   "title": "衢州市信安湖保护条例",
+   "gbrq": "2017-12-14",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2017-12-14",
+ "sxrq": "2018-03-01",
+ "title": "衢州市信安湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

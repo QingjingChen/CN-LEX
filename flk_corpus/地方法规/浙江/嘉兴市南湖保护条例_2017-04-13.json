@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282cc15e6fe9",
+ "ossFile": {
+  "ossWordPath": "prod/20170413/52f233275c3f4bdcacbd5e173bab85ef.docx",
+  "ossWordOfdPath": "prod/20170413/52f233275c3f4bdcacbd5e173bab85ef.ofd",
+  "ossWordOfdSize": 113544,
+  "ossPdfPath": "prod/20170413/10889f7f8e0d4cc8bc65f840714bebec.pdf",
+  "ossPdfOfdPath": "prod/20170413/10889f7f8e0d4cc8bc65f840714bebec.ofd",
+  "ossPdfOfdSize": 267605
+ },
+ "xgwj": [
+  {
+   "bbbs": "dbd88bf16e0144ec85235e7a1aed4827",
+   "title": "嘉兴市人民代表大会常务委员会关于修改《嘉兴市南湖保护条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb401905e064ea35ba1",
+   "title": "嘉兴市南湖保护条例",
+   "gbrq": "2024-06-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282cc15e6fe9",
+   "title": "嘉兴市南湖保护条例",
+   "gbrq": "2017-04-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "嘉兴市人民代表大会常务委员会",
+ "gbrq": "2017-04-13",
+ "sxrq": "2017-07-01",
+ "title": "嘉兴市南湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

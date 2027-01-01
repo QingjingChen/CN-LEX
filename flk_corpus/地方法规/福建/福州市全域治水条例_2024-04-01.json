@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818e750bc6018f0a3a7cf06f6a",
+ "ossFile": {
+  "ossWordPath": "prod/20240401/7f60a9f6bcbd4e54b6f19b59dbfca93b.docx",
+  "ossWordOfdPath": "prod/20240401/7f60a9f6bcbd4e54b6f19b59dbfca93b.ofd",
+  "ossWordOfdSize": 201801,
+  "ossPdfPath": "prod/20240401/6424883cf57a49988b70d0906eebd0cb.pdf",
+  "ossPdfOfdPath": "prod/20240401/6424883cf57a49988b70d0906eebd0cb.ofd",
+  "ossPdfOfdSize": 346199
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f0fdf31fe7006",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fdf45c96f85",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市全域治水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fdf58eb6f87",
+   "title": "关于《福州市全域治水条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0fdf6c7b7011",
+   "title": "关于《福州市全域治水条例》《厦门市人民代表大会常务委员会关于修改〈厦门市农村集体财务审计条例〉的决定》审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2024-04-01",
+ "sxrq": "2024-07-01",
+ "title": "福州市全域治水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

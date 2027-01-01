@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808081736bb19d017434d20ef400e4",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/8edcd110016441e09c4fac6b2d7a05f9.doc",
+  "ossWordOfdPath": "prod/20190731/8edcd110016441e09c4fac6b2d7a05f9.ofd",
+  "ossWordOfdSize": 107761,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017434d20ef400e4",
+   "title": "陕西省质量检验机构管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d30ce01247",
+   "title": "陕西省质量检验机构管理条例",
+   "gbrq": "2007-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017fce9ef8802d62",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fce9f0c590987",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fce9f061918e0",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省质量检验机构管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

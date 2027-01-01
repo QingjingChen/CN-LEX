@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808081777d0c940177c9e275c94aea",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/bf87d3567d87489db7b4f428aba2fe5d.doc",
+  "ossWordOfdPath": "prod/20210122/bf87d3567d87489db7b4f428aba2fe5d.ofd",
+  "ossWordOfdSize": 113943,
+  "ossPdfPath": "prod/20210122/0f490ceeca8a46aaaa0dcea63ab0ebc7.pdf",
+  "ossPdfOfdPath": "prod/20210122/0f490ceeca8a46aaaa0dcea63ab0ebc7.ofd",
+  "ossPdfOfdSize": 519816
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d0c940177c9e275c94aea",
+   "title": "湖北省计量监督管理条例",
+   "gbrq": "2021-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286767f32622",
+   "title": "湖北省计量监督管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181dc66840e21d4",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc66526621d2",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc66f56f21e0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc66c8bc2285",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc669aec21d7",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc66df6221dd",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc66b1eb21d8",
+   "title": "湖北省人民政府关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省计量监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

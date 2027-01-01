@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f12760196561690e44c66",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/15669c28f1c9439c9894d44ce97289a1.docx",
+  "ossWordOfdPath": "prod/20250326/15669c28f1c9439c9894d44ce97289a1.ofd",
+  "ossWordOfdSize": 259263,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196561690e44c66",
+   "title": "北京市消防条例",
+   "gbrq": "2025-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287646b1342f",
+   "title": "北京市消防条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197204c0dbd0e63",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0197204bbc940ffe",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197204ba7380e5d",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0197204b94480ffc",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197204be514078c",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197204bf8fd078f",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-05-01",
+ "title": "北京市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612846938805b1",
+ "ossFile": {
+  "ossWordPath": "prod/19900108/2bc39a07c2224ce68135294bcbcae7ea.docx",
+  "ossWordOfdPath": "prod/19900108/2bc39a07c2224ce68135294bcbcae7ea.ofd",
+  "ossWordOfdSize": 192325,
+  "ossPdfPath": "prod/19900108/8d9593bb35bd4f44900055bd1ea88b05.pdf",
+  "ossPdfOfdPath": "prod/19900108/8d9593bb35bd4f44900055bd1ea88b05.ofd",
+  "ossPdfOfdSize": 14272723
+ },
+ "xgwj": [
+  {
+   "bbbs": "252322dc163d4a4d9a10413dadf1bc28",
+   "title": "洛阳市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d612018f623a49e22e59",
+   "title": "洛阳市《文物保护法》实施细则",
+   "gbrq": "2024-04-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612846938805b1",
+   "title": "洛阳市《文物保护法》实施细则",
+   "gbrq": "1990-01-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "1990-01-08",
+ "sxrq": "1990-01-08",
+ "title": "洛阳市《文物保护法》实施细则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

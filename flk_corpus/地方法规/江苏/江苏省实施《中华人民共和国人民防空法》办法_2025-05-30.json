@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181971b83ab0197c3ca799d3ba4",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/29558d0078014568bbfb6b70b0e52e51.docx",
+  "ossWordOfdPath": "prod/20250530/29558d0078014568bbfb6b70b0e52e51.ofd",
+  "ossWordOfdSize": 170669,
+  "ossPdfPath": "prod/20250530/98cd62463b4d4a33b534dce58bbc0f2b.PDF",
+  "ossPdfOfdPath": "prod/20250530/98cd62463b4d4a33b534dce58bbc0f2b.ofd",
+  "ossPdfOfdSize": 7257708
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c3ca799d3ba4",
+   "title": "江苏省实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2025-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a332fe2017a36b3ebc902ef",
+   "title": "江苏省实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96214c5010163969d90f0447f",
+   "title": "江苏省实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "091221ba8f7c4ff18b6c50d94ce24231",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cb6635f62ac4481a8424aa8de216835f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "96de17cbc5c84ba3b0b70956222411be",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9f2560669ba4682a43aaa7f50ab644d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-05-30",
+ "title": "江苏省实施《中华人民共和国人民防空法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

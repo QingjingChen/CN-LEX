@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817cff4ccc017d2bf891e02f2b",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/0acb7c4bf6c64145886df11722d144d1.doc",
+  "ossWordOfdPath": "prod/20210930/0acb7c4bf6c64145886df11722d144d1.ofd",
+  "ossWordOfdSize": 161040,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d2bf8c34321f6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2bf8b65d2642",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2bf8af18263e",
+   "title": "南渡江审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2bf8a4292f2f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612870549f2e6d",
+   "title": "海南省产品质量监督管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed71b12d32",
+   "title": "海南经济特区旅游价格管理规定"
+  },
+  {
+   "bbbs": "ff80808172b5f24f01730d5bad8f2678",
+   "title": "海南省矿产资源管理条例"
+  },
+  {
+   "bbbs": "2c90e5b96214c5010162b7d9b6a12152",
+   "title": "海南省南渡江生态环境保护规定"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba84290e67be",
+   "title": "海南省无规定动物疫病区管理条例"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f31bd5954167e",
+   "title": "海南省生活垃圾管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817a9a330e017a9eda8c101a55",
+ "ossFile": {
+  "ossWordPath": "prod/20210609/53400dee9afc4ac984a0a01a787fdbea.doc",
+  "ossWordOfdPath": "prod/20210609/53400dee9afc4ac984a0a01a787fdbea.ofd",
+  "ossWordOfdSize": 165382,
+  "ossPdfPath": "prod/20210609/5d1650697f504cfcba08ff0748fb85d3.pdf",
+  "ossPdfOfdPath": "prod/20210609/5d1650697f504cfcba08ff0748fb85d3.ofd",
+  "ossPdfOfdSize": 2931983
+ },
+ "xgwj": [
+  {
+   "bbbs": "c7d6b85e1717460ebc1f62f2854d4e23",
+   "title": "长治市人民代表大会常务委员会关于修改《长治市沁河流域生态修复与保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a186ab915d7819",
+   "title": "长治市沁河流域生态保护与修复条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819dba0be4019dd204e1264f2d",
+   "title": "长治市沁河流域生态修复与保护条例",
+   "gbrq": "2024-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a9a330e017a9eda8c101a55",
+   "title": "长治市沁河流域生态修复与保护条例",
+   "gbrq": "2021-06-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc5dc5017acc6a45ba0098",
+   "title": "长治市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017acc6a33650087",
+   "title": "省人大批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017acc6a3ba40009",
+   "title": "《长治市沁河流域生态修复与保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017acc6a37980008",
+   "title": "长治市人民代表大会法制委员会关于《长治市沁河流域生态修复与保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长治市人民代表大会常务委员会",
+ "gbrq": "2021-06-09",
+ "sxrq": "2021-10-01",
+ "title": "长治市沁河流域生态修复与保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818179faa812017a178e8d97123e",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/d55befe220544fb39fa29b7cdc3883f0.docx",
+  "ossWordOfdPath": "prod/20210527/d55befe220544fb39fa29b7cdc3883f0.ofd",
+  "ossWordOfdSize": 172787,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0428308180ed9",
+   "title": "湖南省洞庭湖保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179faa812017a178e8d97123e",
+   "title": "湖南省洞庭湖保护条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a38d1869805fe",
+   "title": "湖南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38d1893105e0",
+   "title": "关于《湖南省洞庭湖保护条例（草案）》 的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38d18b0f05e5",
+   "title": "湖南省人民代表大会法制委员会关于 《湖南省洞庭湖保护条例（草案）》 修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a38d18cb40607",
+   "title": "湖南省人民代表大会法制委员会关于 《湖南省洞庭湖保护条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38d18efb05ea",
+   "title": "湖南省人民代表大会法制委员会 关于《湖南省洞庭湖保护条例（草案）》 修改情况的再说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-09-01",
+ "title": "湖南省洞庭湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818e750883018f03d2deed1fba",
+ "ossFile": {
+  "ossWordPath": "prod/20240329/110045bca26947b2b1cd2428684e2479.docx",
+  "ossWordOfdPath": "prod/20240329/110045bca26947b2b1cd2428684e2479.ofd",
+  "ossWordOfdSize": 112822,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f125a493970c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f125a1a29714e",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f125a5c5d7157",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2024-03-29",
+ "sxrq": "2024-03-29",
+ "title": "北京市人民代表大会常务委员会关于进一步加强本市检察公益诉讼工作的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

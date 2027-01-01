@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f127601940715761336d3",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/e99f0a1a580e4c808430149f6d872b1b.docx",
+  "ossWordOfdPath": "prod/20241128/e99f0a1a580e4c808430149f6d872b1b.ofd",
+  "ossWordOfdSize": 196144,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "05a9c5b8101440149bd14b127155c3ae",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区生态环境保护条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a036bb5b3c3993",
+   "title": "宁夏回族自治区生态环境保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601940715761336d3",
+   "title": "宁夏回族自治区生态环境保护条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019411f5a4621378",
+   "title": "公告（宁夏回族自治区生态环境保护条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019411f57a4013d5",
+   "title": "说明（宁夏回族自治区生态环境保护条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019411f566ef1371",
+   "title": "修改情况的报告（宁夏回族自治区生态环境保护条例）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019411f55400136d",
+   "title": "审议结果的报告（宁夏回族自治区生态环境保护条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-01-01",
+ "title": "宁夏回族自治区生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

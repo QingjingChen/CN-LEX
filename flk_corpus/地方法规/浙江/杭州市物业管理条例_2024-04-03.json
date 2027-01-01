@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081818f19d3bc018f2cbd7ebc3f69",
+ "ossFile": {
+  "ossWordPath": "prod/20240403/03a3854eb74b4beeab1654bdee2e0be4.docx",
+  "ossWordOfdPath": "prod/20240403/03a3854eb74b4beeab1654bdee2e0be4.ofd",
+  "ossWordOfdSize": 256959,
+  "ossPdfPath": "prod/20240403/51c5efc7761143fc90754493afb15bf5.pdf",
+  "ossPdfOfdPath": "prod/20240403/51c5efc7761143fc90754493afb15bf5.ofd",
+  "ossPdfOfdSize": 23512330
+ },
+ "xgwj": [
+  {
+   "bbbs": "4e0d5e7f3e6d4b70a312a2b807be7db0",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》《杭州市道路交通安全管理条例》两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dcdc391302b09",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2026-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d3bc018f2cbd7ebc3f69",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2024-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b9fa4e9017bbdf2d8f35a87",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2021-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612852f0c71295",
+   "title": "杭州市物业管理条例",
+   "gbrq": "2013-12-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018fa310ddf54424",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa4069363454d",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019758c917e01681",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa310c866441f",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市物业管理条例》等三件地方性法规的决定（批准决定)",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fa310d2c23c76",
+   "title": "杭州市人民代表大会常务委员会关于修改〈杭州市物业管理条例〉等三件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa310cddf3c2f",
+   "title": "关于《杭州市智能网联车辆测试与应用促进条例》等十一件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2024-04-03",
+ "sxrq": "2024-04-03",
+ "title": "杭州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

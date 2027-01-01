@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a1380dc5450a11",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/6ba59f7b3a6247819b86fb308717e7e2.docx",
+  "ossWordOfdPath": "prod/20260918/6ba59f7b3a6247819b86fb308717e7e2.ofd",
+  "ossWordOfdSize": 251156,
+  "ossPdfPath": "prod/20260918/421040f0ce0b49af906f7a5d00415777.pdf",
+  "ossPdfOfdPath": "prod/20260918/421040f0ce0b49af906f7a5d00415777.ofd",
+  "ossPdfOfdSize": 457385
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1380dc5450a11",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24da9e018c90809ac413aa",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128412b4400b2",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1f2908f31cf441e09ecf06e4920d73e2",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9e1d7d6418084276b0a01d1553c52c6b",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d893f8c24524bec915786c3d5796639",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f81283d5fcb4ae9950b705ad96183c2",
+   "title": "云南省人民代表大会法制委员会关于《修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c0f519ae450f4be0b47cd7b62306f00c",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《修改和废止部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省抚仙湖保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

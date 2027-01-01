@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819cf9f588019d85c3f9b81e40",
+ "ossFile": {
+  "ossWordPath": "prod/20260323/01247a7ec6b5494e888cc5ccfc2d4242.docx",
+  "ossWordOfdPath": "prod/20260323/01247a7ec6b5494e888cc5ccfc2d4242.ofd",
+  "ossWordOfdSize": 103193,
+  "ossPdfPath": "prod/20260323/9e7738102b454cfca532d05fa0ec3fa3.pdf",
+  "ossPdfOfdPath": "prod/20260323/9e7738102b454cfca532d05fa0ec3fa3.ofd",
+  "ossPdfOfdSize": 188914
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019d85c3f9b81e40",
+   "title": "齐齐哈尔市档案条例",
+   "gbrq": "2026-03-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eca72f31f3ae3",
+   "title": "齐齐哈尔市档案管理条例",
+   "gbrq": "2018-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612804f72346a1",
+   "title": "齐齐哈尔市档案管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "264d2272f4214435a92826ba3d749774",
+   "title": "《齐齐哈尔市档案条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e90f5b92ff7462e9ffc9a08ec7c9c72",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《齐齐哈尔市档案条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "85a0f909515746f5b34647b84c474def",
+   "title": "关于《齐齐哈尔市档案条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d627231edddd457a8375979e66f5d95d",
+   "title": "关于《齐齐哈尔市档案条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "齐齐哈尔市人民代表大会常务委员会",
+ "gbrq": "2026-03-23",
+ "sxrq": "2026-05-01",
+ "title": "齐齐哈尔市档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

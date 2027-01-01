@@ -1,0 +1,59 @@
+{
+ "bbbs": "2c90e5ba688825240168db7543880b93",
+ "ossFile": {
+  "ossWordPath": "prod/20181122/a97f0bfb07f7454ea157dfc86b12612d.docx",
+  "ossWordOfdPath": "prod/20181122/a97f0bfb07f7454ea157dfc86b12612d.ofd",
+  "ossWordOfdSize": 219508,
+  "ossPdfPath": "prod/20181122/da891a5a17af4afc99f0b944ca26a0d3.pdf",
+  "ossPdfOfdPath": "prod/20181122/da891a5a17af4afc99f0b944ca26a0d3.ofd",
+  "ossPdfOfdSize": 1216285
+ },
+ "xgwj": [
+  {
+   "bbbs": "ae33f069b3d540fda0035f55cce1e853",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018d786cda671707",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181868d696401869275dcfb083c",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a333243017a3843af7607be",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2020-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168db7543880b93",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2018-11-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285516fc147f",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2018-11-22",
+ "sxrq": "2019-03-01",
+ "title": "上海市住宅物业管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181842c261c01855675a52e6bdd",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/f2b1857cd8b34185b84f2c63db9ccc58.docx",
+  "ossWordOfdPath": "prod/20221202/f2b1857cd8b34185b84f2c63db9ccc58.ofd",
+  "ossWordOfdSize": 147006,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859482c50185960ec57500bd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859480070185960e91f500a6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c50185960edc9000bf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c50185960ef2ae00c4",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859480070185960f069b00b6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859480070185960ea8ae00a9",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "韶关市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-05-01",
+ "title": "韶关市红色资源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

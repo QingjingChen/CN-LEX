@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96c128b4c016cad2d6d070e46",
+ "ossFile": {
+  "ossWordPath": "prod/20190801/e972fe4deaa84f2b9d596a8aecba4334.doc",
+  "ossWordOfdPath": "prod/20190801/e972fe4deaa84f2b9d596a8aecba4334.ofd",
+  "ossWordOfdSize": 154144,
+  "ossPdfPath": "prod/20190801/97b3853bbc644dcb81bbb90b497638a2.PDF",
+  "ossPdfOfdPath": "prod/20190801/97b3853bbc644dcb81bbb90b497638a2.ofd",
+  "ossPdfOfdSize": 4958405
+ },
+ "xgwj": [
+  {
+   "bbbs": "d3da61f828374a048afe8c56e7c7047a",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084d7e3ed271c",
+   "title": "盐城市黄海湿地保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cad2d6d070e46",
+   "title": "盐城市黄海湿地保护条例",
+   "gbrq": "2019-08-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2019-08-01",
+ "sxrq": "2019-09-01",
+ "title": "盐城市黄海湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

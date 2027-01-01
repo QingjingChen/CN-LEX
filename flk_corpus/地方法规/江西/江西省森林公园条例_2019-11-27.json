@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818191d60d410191d9d702670b3c",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/070311b91b524ce682c6dfe2a4bae257.docx",
+  "ossWordOfdPath": "prod/20191127/070311b91b524ce682c6dfe2a4bae257.ofd",
+  "ossWordOfdSize": 149633,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d410191d9d702670b3c",
+   "title": "江西省森林公园条例",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01644f0e79f378ca",
+   "title": "江西省森林公园条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286d22562b7f",
+   "title": "江西省森林公园条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db10440191e505e99c05d5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923232615720ee",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191e505dfa605d2",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e505db910862",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e505d83405b0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "江西省森林公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

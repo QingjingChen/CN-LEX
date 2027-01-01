@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818199e72c4f019a0fe55d6822ab",
+ "ossFile": {
+  "ossWordPath": "prod/20250925/d01ebbb7d9c448869831ac5ea342ebeb.docx",
+  "ossWordOfdPath": "prod/20250925/d01ebbb7d9c448869831ac5ea342ebeb.ofd",
+  "ossWordOfdSize": 146763,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a0fe55d6822ab",
+   "title": "西藏自治区测绘条例",
+   "gbrq": "2025-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280e18734e83",
+   "title": "西藏自治区测绘条例",
+   "gbrq": "2010-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a798107b46d04dec9a6e3bebe970b84d",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a1ac5d8bf3d4056bba443f50846f319",
+   "title": "关于《西藏自治区测绘管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "412a9be721cf47fc8d2c79d2b7387cd9",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区测绘条例（修订草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aea1ded33aba443ea278e54ef0baa66f",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区测绘管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6efb9c6b5afa43eda381fefd1fa38dc8",
+   "title": "西藏自治区人民政府关于提请审议《西藏自治区测绘管理条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dbf5ab1b14de4ce596b520f0de02f03d",
+   "title": "西藏自治区人大农业农村和环境资源委员会关于《西藏自治区测绘管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2025-09-25",
+ "sxrq": "2026-01-01",
+ "title": "西藏自治区测绘条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

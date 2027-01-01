@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818188c8b06b01890b97d34e6b5c",
+ "ossFile": {
+  "ossWordPath": "prod/20230525/f7fe6ddb39064da9a76d7d058194c7b4.docx",
+  "ossWordOfdPath": "prod/20230525/f7fe6ddb39064da9a76d7d058194c7b4.ofd",
+  "ossWordOfdSize": 232955,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "69d2a8ff80184fa4b52a5232424dc6ea",
+   "title": "乐山市人民代表大会常务委员会关于修改《乐山市集中式饮用水水源保护管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13eb1db2e3eab",
+   "title": "乐山市文明行为促进条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b01890b97d34e6b5c",
+   "title": "乐山市文明行为促进条例",
+   "gbrq": "2023-05-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b67792df11ad5",
+   "title": "市州公告-乐山市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b6778d06119a5",
+   "title": "批准决定-乐山市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b6778ff7e1ad1",
+   "title": "起草说明-乐山市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b6778ec421aa2",
+   "title": "审查结果的报告-乐山市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乐山市人民代表大会常务委员会",
+ "gbrq": "2023-05-25",
+ "sxrq": "2023-09-01",
+ "title": "乐山市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

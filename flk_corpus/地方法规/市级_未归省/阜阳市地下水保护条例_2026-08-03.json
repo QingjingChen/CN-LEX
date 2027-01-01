@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a085512b852e5e",
+ "ossFile": {
+  "ossWordPath": "prod/20260803/99a626b1453342d2aa916765c688004a.docx",
+  "ossWordOfdPath": "prod/20260803/99a626b1453342d2aa916765c688004a.ofd",
+  "ossWordOfdSize": 144839,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a085512b852e5e",
+   "title": "阜阳市地下水保护条例",
+   "gbrq": "2026-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127df22501df9",
+   "title": "阜阳市地下水保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d38db0e5e08b475baebec73b10abe448",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad3ec4699b48425eb740c4d696a84258",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "24a8587b540141eba4dca84cfe65241d",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7832afb7a1c942aa88753dcd801fe888",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ac1a65a5e4847dbbf361b4bbdfdf710",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e75c825b9bb045399916954689d40345",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-03",
+ "sxrq": "2026-08-15",
+ "title": "阜阳市地下水保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

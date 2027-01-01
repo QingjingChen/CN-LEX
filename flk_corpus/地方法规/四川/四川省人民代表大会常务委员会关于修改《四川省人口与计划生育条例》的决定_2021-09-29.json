@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817d99a39f017e388659db4628",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/da5c3b29dc154228b0e1484d590ed743.doc",
+  "ossWordOfdPath": "prod/20210929/da5c3b29dc154228b0e1484d590ed743.ofd",
+  "ossWordOfdSize": 114406,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e3886858313e1",
+   "title": "公告（计划生育）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e388679d14631",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e38867140462e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128734c2b3144",
+   "title": "四川省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "四川省人民代表大会常务委员会关于修改《四川省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

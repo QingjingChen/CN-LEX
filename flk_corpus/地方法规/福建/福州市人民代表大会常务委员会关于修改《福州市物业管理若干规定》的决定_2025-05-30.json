@@ -1,0 +1,61 @@
+{
+ "bbbs": "9d35c69bacee4a42b08d4ad5a6aae7e5",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/5dbe96d174ff4bda966bc3b263039935.docx",
+  "ossWordOfdPath": "prod/20250530/5dbe96d174ff4bda966bc3b263039935.ofd",
+  "ossWordOfdSize": 108451,
+  "ossPdfPath": "prod/20250530/08bb3462370346e594deaeb4f67d6697.pdf",
+  "ossPdfOfdPath": "prod/20250530/08bb3462370346e594deaeb4f67d6697.ofd",
+  "ossPdfOfdSize": 210863
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197ab4ebd32490b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ab4ed4455040",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ab4ee989490f",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ab4f02354912",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285e359d1d6b",
+   "title": "福州市物业管理若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-05-30",
+ "title": "福州市人民代表大会常务委员会关于修改《福州市物业管理若干规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

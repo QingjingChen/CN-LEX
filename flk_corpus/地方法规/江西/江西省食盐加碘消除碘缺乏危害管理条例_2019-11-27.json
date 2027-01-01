@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818191d62db00191d9d7bbfb0a93",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/ec9a6b020fe34b5f8f34e7421af5af73.docx",
+  "ossWordOfdPath": "prod/20191127/ec9a6b020fe34b5f8f34e7421af5af73.ofd",
+  "ossWordOfdSize": 115271,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d9d7bbfb0a93",
+   "title": "江西省食盐加碘消除碘缺乏危害管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612853dc38136f",
+   "title": "江西省食盐加碘消除碘缺乏危害管理条例",
+   "gbrq": "2011-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d0191e01e2eff05b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192327255b81e4d",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e01e098705af",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191e01df5dd0364",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e01de53c0335",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "江西省食盐加碘消除碘缺乏危害管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

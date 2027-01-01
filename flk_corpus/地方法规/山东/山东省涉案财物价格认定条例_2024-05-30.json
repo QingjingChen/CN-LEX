@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818190734f1d0190c3e94dc97b38",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/ae8b569b8aa74153afaf9c1adf7a93f4.docx",
+  "ossWordOfdPath": "prod/20240530/ae8b569b8aa74153afaf9c1adf7a93f4.ofd",
+  "ossWordOfdSize": 104132,
+  "ossPdfPath": "prod/20240530/5d0288a8fd344f97beb1306db0a97044.pdf",
+  "ossPdfOfdPath": "prod/20240530/5d0288a8fd344f97beb1306db0a97044.ofd",
+  "ossPdfOfdSize": 2297794
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0190c3e94dc97b38",
+   "title": "山东省涉案财物价格认定条例",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288638163ddc",
+   "title": "山东省涉案物品价格鉴证条例",
+   "gbrq": "2002-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ad64da7aa51347a4963092a88b0671ad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d76aeb57b364f8f98b2f133f3e74aad",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省涉案物品价格鉴证条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9da0354ddbc84f97998feaf878a1baf6",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省涉案物品价格鉴证条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d121cef84b85425898e80c384438c8c1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3e9728724f5443dd9de0bba0f0b92f02",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省涉案财物价格认定条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

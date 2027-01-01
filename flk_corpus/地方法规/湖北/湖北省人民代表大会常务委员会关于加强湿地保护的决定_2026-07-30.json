@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a040d973fe525c",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/5544a5503256446b90a433cd04eb9278.docx",
+  "ossWordOfdPath": "prod/20260730/5544a5503256446b90a433cd04eb9278.ofd",
+  "ossWordOfdSize": 119896,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040d973fe525c",
+   "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601929eacc539652b",
+   "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+   "gbrq": "2024-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7d29952e47a540b38fea7d52f28e2ad1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "784d3dee1d8d4c46b4760e2941f39f31",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "07bec774227a431aabf831393c744844",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61d8313bdb5743c68fad21308822fadd",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d62434550ffb4844a40fa9b331af4ab5",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "84be1cd790574964b6993de50802f08f",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

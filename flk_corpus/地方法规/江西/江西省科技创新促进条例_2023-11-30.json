@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818d170a71018d1a5d4e120877",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/5ced9e25447b47feab52c69db7441bd7.docx",
+  "ossWordOfdPath": "prod/20231130/5ced9e25447b47feab52c69db7441bd7.ofd",
+  "ossWordOfdSize": 190415,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1a5d4e120877",
+   "title": "江西省科技创新促进条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d62db001920ac86fb9249b",
+   "title": "江西省科技创新促进条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96214c50101644efe4ba161b8",
+   "title": "江西省科技创新促进条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fcfd643dfd",
+   "title": "江西省科技创新促进条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193fd47c279029d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fd47978c0298",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fd47818c0345",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fd476d6e028f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "江西省科技创新促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

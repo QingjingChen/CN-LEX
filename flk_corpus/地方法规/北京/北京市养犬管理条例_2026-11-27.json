@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181a22bc96801a282ba9bdb20f6",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/bc220ff8175f43ce9957cfc26123ddea.docx",
+  "ossWordOfdPath": "prod/20261127/bc220ff8175f43ce9957cfc26123ddea.ofd",
+  "ossWordOfdSize": 186386,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e4e75361f3f743128e7c50e42510be7a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7628ecb1edd441bbb6b29d2b44431ac1",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "974c19e23f844007bd2b5e1aef22c90c",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3796889155ee4ef2b7720420226d9db5",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bc3c8fb8c2234b0da637462f27fcecb4",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "338c781e56df48fca4813835626a3647",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2027-04-01",
+ "title": "北京市养犬管理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

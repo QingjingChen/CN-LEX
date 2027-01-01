@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a042142b770a84",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/53a9ab04169c40458957d6b7d5815b02.docx",
+  "ossWordOfdPath": "prod/20260731/53a9ab04169c40458957d6b7d5815b02.ofd",
+  "ossWordOfdSize": 165091,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a042142b770a84",
+   "title": "成都市三岔湖水环境保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174861d1101748f7d504f063b",
+   "title": "成都市三岔湖水环境保护条例",
+   "gbrq": "2020-08-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0f822e2d5cf44c75adef8a3fd3fa02b8",
+   "title": "成都市第十八届人民代表大会常务委员会公告（40号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b8ffd873ecee49c982a5e245b5fb7967",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9cf737bc0c644c9cab5e41911775440d",
+   "title": "关于批准《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "20c870e597ac45cf8f493398afd36544",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e66345534bd8445c81d205ad3cceca73",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "成都市三岔湖水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

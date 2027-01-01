@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d0e9df5017d224ca6de1b10",
+ "ossFile": {
+  "ossWordPath": "prod/20211029/3911e196867a49d9984ad2d1097937c8.docx",
+  "ossWordOfdPath": "prod/20211029/3911e196867a49d9984ad2d1097937c8.ofd",
+  "ossWordOfdSize": 107617,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fee6ed608bfc402e985975c2e40a7a73",
+   "title": "鹤岗市人民代表大会常务委员会关于修改《鹤岗市饮用水水源保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a143c8a1166cda",
+   "title": "鹤岗市农村人居环境卫生管理条例",
+   "gbrq": "2026-09-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d0e9df5017d224ca6de1b10",
+   "title": "鹤岗市农村人居环境卫生管理条例",
+   "gbrq": "2021-10-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f82fc017d6a46e7b1021c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d6a46bfb20211",
+   "title": "鹤岗市农村人居环境决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d6a46d2570219",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d6a46c9390217",
+   "title": "鹤岗市农村人居环境审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤岗市人民代表大会常务委员会",
+ "gbrq": "2021-10-29",
+ "sxrq": "2022-01-01",
+ "title": "鹤岗市农村人居环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

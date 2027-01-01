@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbd0d0d22812",
+ "ossFile": {
+  "ossWordPath": "prod/20180921/b930d76f5aec4f8695282d31881f34a8.docx",
+  "ossWordOfdPath": "prod/20180921/b930d76f5aec4f8695282d31881f34a8.ofd",
+  "ossWordOfdSize": 159109,
+  "ossPdfPath": "prod/20180921/856bc7910db045119e79f09b266bc121.pdf",
+  "ossPdfOfdPath": "prod/20180921/856bc7910db045119e79f09b266bc121.ofd",
+  "ossPdfOfdSize": 5830225
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e24b14de7408a",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e0e3b08712fa6",
+   "title": "山东省供热条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd0d0d22812",
+   "title": "山东省供热条例",
+   "gbrq": "2018-09-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d1405610e8",
+   "title": "山东省供热条例",
+   "gbrq": "2014-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-09-21",
+ "sxrq": "2018-09-21",
+ "title": "山东省供热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

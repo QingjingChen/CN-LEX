@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818a22132f018a6eecdb5b2b28",
+ "ossFile": {
+  "ossWordPath": "prod/20230807/2475bce32e1345e8a54318e48349f4d1.docx",
+  "ossWordOfdPath": "prod/20230807/2475bce32e1345e8a54318e48349f4d1.ofd",
+  "ossWordOfdSize": 142168,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b02c4ea3a78847289078fab89772d7f6",
+   "title": "云浮市人民代表大会常务委员会关于修改《云浮市畜禽养殖污染防治条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a2107fb38f0948",
+   "title": "云浮市生活垃圾分类管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a6eecdb5b2b28",
+   "title": "云浮市生活垃圾分类管理条例",
+   "gbrq": "2023-08-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01968597888029dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01968597255b29d3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001968597624729a0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019685974e3029d8",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196859739e129d6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019685979bef29e1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2023-08-07",
+ "sxrq": "2023-09-01",
+ "title": "云浮市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

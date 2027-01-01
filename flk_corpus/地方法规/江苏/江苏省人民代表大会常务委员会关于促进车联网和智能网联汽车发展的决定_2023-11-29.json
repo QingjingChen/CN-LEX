@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24da9e018ca3d23f125157",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/0df64a56884f47aa920d6a2d51050bdf.docx",
+  "ossWordOfdPath": "prod/20231129/0df64a56884f47aa920d6a2d51050bdf.ofd",
+  "ossWordOfdSize": 121202,
+  "ossPdfPath": "prod/20231129/a1e517bbe2e14cc9a8e192a47d2112d6.PDF",
+  "ossPdfOfdPath": "prod/20231129/a1e517bbe2e14cc9a8e192a47d2112d6.ofd",
+  "ossPdfOfdSize": 3290262
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cd7808b553b8e",
+   "title": "江苏省人民代表大会常务委员会关于促进车联网和智能网联汽车发展的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd7809d623bf8",
+   "title": "江苏省人民代表大会常务委员会关于促进车联网和智能网联汽车发展的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd780c47f1904",
+   "title": "江苏省人民代表大会常务委员会关于促进车联网和智能网联汽车发展的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd780b0511900",
+   "title": "江苏省人民代表大会常务委员会关于促进车联网和智能网联汽车发展的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "江苏省人民代表大会常务委员会关于促进车联网和智能网联汽车发展的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

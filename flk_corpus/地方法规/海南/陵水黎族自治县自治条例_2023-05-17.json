@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818188321ae1018852a15d115e51",
+ "ossFile": {
+  "ossWordPath": "prod/20230517/d63a8f16d90a499aa9ae0e8f464812bb.docx",
+  "ossWordOfdPath": "prod/20230517/d63a8f16d90a499aa9ae0e8f464812bb.ofd",
+  "ossWordOfdSize": 194006,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188321ae1018852a15d115e51",
+   "title": "陵水黎族自治县自治条例",
+   "gbrq": "2023-05-17",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286cbb432b1e",
+   "title": "陵水黎族自治县自治条例",
+   "gbrq": "2006-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189a193503421a2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189cae080f92656",
+   "title": "陵水黎族自治县人民代表大会关于修改《陵水黎族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189a192e64520ea",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a193255d0e28",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a192fb690e25",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a1930fec0e27",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陵水黎族自治县人民代表大会",
+ "gbrq": "2023-05-17",
+ "sxrq": "2023-06-01",
+ "title": "陵水黎族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

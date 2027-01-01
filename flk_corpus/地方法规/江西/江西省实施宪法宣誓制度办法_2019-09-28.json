@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818191d62db001920aa7502e2472",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/8551cf9f61d4480ab5017acc4cc81013.docx",
+  "ossWordOfdPath": "prod/20190928/8551cf9f61d4480ab5017acc4cc81013.ofd",
+  "ossWordOfdSize": 63677,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920aa7502e2472",
+   "title": "江西省实施宪法宣誓制度办法",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fc77123d74",
+   "title": "江西省实施宪法宣誓制度办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194d8e203a32740",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e1b5ae270d",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e1b5c4270e",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e1b6462711",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e1f8c52739",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d8e1f3472736",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省实施宪法宣誓制度办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

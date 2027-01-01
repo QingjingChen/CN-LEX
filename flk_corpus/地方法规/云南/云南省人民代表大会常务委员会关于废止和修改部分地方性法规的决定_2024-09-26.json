@@ -1,0 +1,88 @@
+{
+ "bbbs": "ea5d476c5f1e4cbd8bea6ae532866d60",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/29552a8a5bfa4cc3abac27cf29b2f53e.docx",
+  "ossWordOfdPath": "prod/20240926/29552a8a5bfa4cc3abac27cf29b2f53e.ofd",
+  "ossWordOfdSize": 58702,
+  "ossPdfPath": "prod/20240926/09f6b2964aff41cc80a279fe1457f5d5.pdf",
+  "ossPdfOfdPath": "prod/20240926/09f6b2964aff41cc80a279fe1457f5d5.ofd",
+  "ossPdfOfdSize": 636951
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ea5d476c5f1e4cbd8bea6ae532866d60",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b01928daee12516c7",
+   "title": "云南省文化市场管理条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849d7de08c4",
+   "title": "云南省文化市场管理条例",
+   "gbrq": "2004-06-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01931e34af2f785b",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931e3486837855",
+   "title": "对《关于废止和修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931e3471577929",
+   "title": "云南省人民代表大会法制委员会关于《废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931e34c3917860",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《废止和修改部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127e6dc2a2603",
+   "title": "云南省司法鉴定管理条例"
+  },
+  {
+   "bbbs": "ff808181927f0e7b01928daee12516c7",
+   "title": "云南省文化市场管理条例"
+  },
+  {
+   "bbbs": "ff808181907350630191019acafc56dc",
+   "title": "云南省城市建设管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-09-26",
+ "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

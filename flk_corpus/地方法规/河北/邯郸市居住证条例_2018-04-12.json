@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817f3b9178017f499e8dd0009b",
+ "ossFile": {
+  "ossWordPath": "prod/20180412/26d0d169ab294371b58994fa2095676c.doc",
+  "ossWordOfdPath": "prod/20180412/26d0d169ab294371b58994fa2095676c.ofd",
+  "ossWordOfdSize": 149662,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "146fb49e7ae24e1fafbbe8c8fab7e806",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市燃气管理条例》等四件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019d9081a9ed6948",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2026-04-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f499e8dd0009b",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2018-04-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d283644017d3212658d25e0",
+   "title": "邯郸市居住证条例",
+   "gbrq": "2016-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181ad6878d00b21",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181ad688ade0b1b",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181ad683d8d0b1a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181ad6853fa039c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181ad689fd903a5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2018-04-12",
+ "sxrq": "2018-05-01",
+ "title": "邯郸市居住证条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

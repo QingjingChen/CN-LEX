@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f12760194d9fc20126210",
+ "ossFile": {
+  "ossWordPath": "prod/20241223/625f7bcc7d884f818ea6bc0dc5a8896c.docx",
+  "ossWordOfdPath": "prod/20241223/625f7bcc7d884f818ea6bc0dc5a8896c.ofd",
+  "ossWordOfdSize": 104848,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760194d9fc20126210",
+   "title": "安徽省实施《中华人民共和国森林法》办法",
+   "gbrq": "2024-12-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec071b5457d4f",
+   "title": "安徽省实施《中华人民共和国森林法》办法",
+   "gbrq": "2017-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612844f8c4045e",
+   "title": "安徽省实施《中华人民共和国森林法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01950338f6554ee0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195033872404ece",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201950338cf477664",
+   "title": "关于修改和废止部分地方性法规决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201950338bc407662",
+   "title": "关于省人民政府《关于修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201950339092c766f",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2024-12-23",
+ "sxrq": "2024-12-23",
+ "title": "安徽省实施《中华人民共和国森林法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

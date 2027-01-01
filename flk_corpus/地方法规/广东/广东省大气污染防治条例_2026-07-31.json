@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181a1cf000801a21098d5353a21",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/42377cccb01c4ed0b0abec75b636b677.docx",
+  "ossWordOfdPath": "prod/20260731/42377cccb01c4ed0b0abec75b636b677.ofd",
+  "ossWordOfdSize": 233837,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a21098d5353a21",
+   "title": "广东省大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844232f70185054be72d39b1",
+   "title": "广东省大气污染防治条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ba0cfe11252b",
+   "title": "广东省大气污染防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "54ef8a7a5ee043dda3f84c8e4ed5cb34",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "185a2fb7ea1844cb8d62f94963db7873",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed22d88a0ecb41c3a038f742db049292",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "广东省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

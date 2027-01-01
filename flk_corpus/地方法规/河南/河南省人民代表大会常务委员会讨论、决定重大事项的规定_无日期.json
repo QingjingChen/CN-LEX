@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612845246c047c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/94d39f525193406fbd64bec36bb479e9.docx",
+  "ossWordOfdPath": "prod/19700101/94d39f525193406fbd64bec36bb479e9.ofd",
+  "ossWordOfdSize": 95488,
+  "ossPdfPath": "prod/19700101/c55017f359794e93b7afbcd64ff2ebdb.PDF",
+  "ossPdfOfdPath": "prod/19700101/c55017f359794e93b7afbcd64ff2ebdb.ofd",
+  "ossPdfOfdSize": 3247775
+ },
+ "xgwj": [
+  {
+   "bbbs": "1c5b389355534df1860544642a2571e7",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会讨论决定重大事项的规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c296200187c5d0b46b12e2",
+   "title": "河南省人民代表大会常务委员会讨论决定重大事项的规定",
+   "gbrq": "2023-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612845246c047c",
+   "title": "河南省人民代表大会常务委员会讨论、决定重大事项的规定",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "河南省人民代表大会常务委员会讨论、决定重大事项的规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

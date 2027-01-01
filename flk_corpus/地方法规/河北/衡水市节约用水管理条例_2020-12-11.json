@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808081752b7d430176991bbf762bdf",
+ "ossFile": {
+  "ossWordPath": "prod/20201211/39eaecd6e88449caa49802fb4ff0a215.docx",
+  "ossWordOfdPath": "prod/20201211/39eaecd6e88449caa49802fb4ff0a215.ofd",
+  "ossWordOfdSize": 144843,
+  "ossPdfPath": "prod/20201211/96d29e069cf04205b262416ea8cbf3c9.pdf",
+  "ossPdfOfdPath": "prod/20201211/96d29e069cf04205b262416ea8cbf3c9.ofd",
+  "ossPdfOfdSize": 386482
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817dea9c18017e4d4d033b1d22",
+   "title": "衡水市人民代表大会常务委员会关于修改《衡水市养犬管理条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181987f0dd7019888d5753454f1",
+   "title": "衡水市节约用水管理条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e056956b40e6c",
+   "title": "衡水市节约用水管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176991bbf762bdf",
+   "title": "衡水市节约用水管理条例",
+   "gbrq": "2020-12-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181c3468fa90df8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181c346b19c0dfc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c346c3e3158f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c346a0af153c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2020-12-11",
+ "sxrq": "2021-03-22",
+ "title": "衡水市节约用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

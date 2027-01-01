@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f127601931e4c0ee416c2",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/7dea9b6f286c49bf830a3b1b3e1063c0.docx",
+  "ossWordOfdPath": "prod/20200925/7dea9b6f286c49bf830a3b1b3e1063c0.ofd",
+  "ossWordOfdSize": 153481,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601931e4c0ee416c2",
+   "title": "贵州省气象条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d706a815fb",
+   "title": "贵州省气象条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01931f0dc52e7ac0",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f0d64f27ab5",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f0dfed37aca",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f0dec1b7ac6",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f0dd9957ac4",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省气象条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

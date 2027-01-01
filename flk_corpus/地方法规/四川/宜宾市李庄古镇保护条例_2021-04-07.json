@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808177e75f880178fd9359905027",
+ "ossFile": {
+  "ossWordPath": "prod/20210407/3ebc4ccfe9374ccb9c7e02bd17f575d0.docx",
+  "ossWordOfdPath": "prod/20210407/3ebc4ccfe9374ccb9c7e02bd17f575d0.ofd",
+  "ossWordOfdSize": 152655,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ffbd6fee79b4d79ad432b31ca49a364",
+   "title": "宜宾市人民代表大会常务委员会关于修改《宜宾市翠屏山保护条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0475494ec74ca",
+   "title": "宜宾市李庄古镇保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fd9359905027",
+   "title": "宜宾市李庄古镇保护条例",
+   "gbrq": "2021-04-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6a05017983c0bfe2118a",
+   "title": "2 宜宾市李庄古镇保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a017983c0c3a011d2",
+   "title": "1 关于批准《宜宾市李庄古镇保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a017983c0bce611c6",
+   "title": "4 关于《宜宾市李庄古镇保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017983c0c176118d",
+   "title": "5《宜宾市李庄古镇保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜宾市人民代表大会常务委员会",
+ "gbrq": "2021-04-07",
+ "sxrq": "2021-06-01",
+ "title": "宜宾市李庄古镇保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

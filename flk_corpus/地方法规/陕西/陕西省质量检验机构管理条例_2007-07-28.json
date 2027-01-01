@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d30ce01247",
+ "ossFile": {
+  "ossWordPath": "prod/20070728/0fd16153aae046058c2de603d2b049e3.docx",
+  "ossWordOfdPath": "prod/20070728/0fd16153aae046058c2de603d2b049e3.ofd",
+  "ossWordOfdSize": 121064,
+  "ossPdfPath": "prod/20070728/bafafff112c242dfa6b55074aa52c006.pdf",
+  "ossPdfOfdPath": "prod/20070728/bafafff112c242dfa6b55074aa52c006.ofd",
+  "ossPdfOfdSize": 3801315
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017434d20ef400e4",
+   "title": "陕西省质量检验机构管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d30ce01247",
+   "title": "陕西省质量检验机构管理条例",
+   "gbrq": "2007-07-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2007-07-28",
+ "sxrq": "2007-10-01",
+ "title": "陕西省质量检验机构管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

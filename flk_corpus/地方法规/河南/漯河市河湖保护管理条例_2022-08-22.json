@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818364d9f601838331b0f3529c",
+ "ossFile": {
+  "ossWordPath": "prod/20220822/619b29680c164739bf913e6b1d5f7e55.docx",
+  "ossWordOfdPath": "prod/20220822/619b29680c164739bf913e6b1d5f7e55.ofd",
+  "ossWordOfdSize": 128964,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "79362f6238974265b3c2a06b9c4dff6c",
+   "title": "漯河市人民代表大会常务委员会关于修改《漯河市扬尘污染防治条例》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e26688d4c7f",
+   "title": "漯河市河湖保护管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f601838331b0f3529c",
+   "title": "漯河市河湖保护管理条例",
+   "gbrq": "2022-08-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fa4200183bc056bac2d35",
+   "title": "漯河市第七届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183bc0539f12d2a",
+   "title": "河南省人民代表大会常务委员会关于批准《漯河市河湖保护管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183bc05540c2d30",
+   "title": "关于《漯河市河湖保护管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183bc0547ba2d2c",
+   "title": "关于郑州、洛阳、安阳、鹤壁、焦作、濮阳、许昌、漯河、南阳、商丘、信阳、周口十二个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183bc05778b2d39",
+   "title": "关于郑州、洛阳、安阳、鹤壁、焦作、濮阳、许昌、漯河、南阳、商丘、信阳、周口十二个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漯河市人民代表大会常务委员会",
+ "gbrq": "2022-08-22",
+ "sxrq": "2022-12-01",
+ "title": "漯河市河湖保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

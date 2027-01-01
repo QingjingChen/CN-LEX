@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e008eb5017e0a13bfa82317",
+ "ossFile": {
+  "ossWordPath": "prod/20211206/3bf8e7ff43d24440ac3fd9a65a42bc4e.docx",
+  "ossWordOfdPath": "prod/20211206/3bf8e7ff43d24440ac3fd9a65a42bc4e.ofd",
+  "ossWordOfdSize": 156269,
+  "ossPdfPath": "prod/20211206/22ddfb84e3f543d7832773ab466ddae9.pdf",
+  "ossPdfOfdPath": "prod/20211206/22ddfb84e3f543d7832773ab466ddae9.ofd",
+  "ossPdfOfdSize": 3210333
+ },
+ "xgwj": [
+  {
+   "bbbs": "4c725f705f614e269b6bc32aa94c653b",
+   "title": "德州市人民代表大会常务委员会关于修改《德州市生活垃圾分类管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a02423e3be6aa4",
+   "title": "德州市生活垃圾分类管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008eb5017e0a13bfa82317",
+   "title": "德州市生活垃圾分类管理条例",
+   "gbrq": "2021-12-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e2e622d334125",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2e6245cd412c",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市生活垃圾分类管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2e6239cb4227",
+   "title": "关于《德州市生活垃圾分类管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2e623f97412a",
+   "title": "关于《德州市生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2021-12-06",
+ "sxrq": "2022-05-01",
+ "title": "德州市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

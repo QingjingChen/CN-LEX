@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf065401a20b892c716968",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/f03d49b7ffa7433a877e5adb3c6c15b8.docx",
+  "ossWordOfdPath": "prod/20260805/f03d49b7ffa7433a877e5adb3c6c15b8.ofd",
+  "ossWordOfdSize": 170014,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b892c716968",
+   "title": "中山市水环境保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016bdb76e1e73049",
+   "title": "中山市水环境保护条例",
+   "gbrq": "2019-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ee128c2dd9",
+   "title": "中山市水环境保护条例",
+   "gbrq": "2016-02-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2250679f1c3e4286870c74e925b1e2d2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a2169a23870145b59dc40f9180b563c3",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9780d5ef0ff3476992eb1a31318d1f87",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a40a06150115471aa58d38567c033878",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fbe0bc61b5f4f52b22202ed83632e61",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "中山市水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a20bad23de6f30",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/ed42ebc7b9d541748e0e27adec008300.docx",
+  "ossWordOfdPath": "prod/20260805/ed42ebc7b9d541748e0e27adec008300.ofd",
+  "ossWordOfdSize": 151529,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20bad23de6f30",
+   "title": "茂名市烟花爆竹安全管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017405bb30304e2a",
+   "title": "茂名市烟花爆竹安全管理条例",
+   "gbrq": "2020-07-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9b7d02d6d6c84abd9c7c3180ce203730",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b97dd41f61724b9cb825759519d8291a",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c20d48d0d05c49f193c606e40cd17398",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7212ca20c8c64374a4525caa6d2b8df7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "91722abea5e94ee2b3dddcc7cc7e5d3d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "茂名市烟花爆竹安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

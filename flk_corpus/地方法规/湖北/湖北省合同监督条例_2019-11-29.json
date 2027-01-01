@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816facb59c016fb2e0dce2108f",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/08e387185747419293da1f3684ba860d.doc",
+  "ossWordOfdPath": "prod/20191129/08e387185747419293da1f3684ba860d.ofd",
+  "ossWordOfdSize": 102933,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea1a50181dbd3ac351f2c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d07c50177c9d1c7744fd2",
+   "title": "湖北省合同监督条例",
+   "gbrq": "2021-01-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2e0dce2108f",
+   "title": "湖北省合同监督条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ee41b32e0e",
+   "title": "湖北省合同监督条例",
+   "gbrq": "2003-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2019-11-29",
+ "title": "湖北省合同监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

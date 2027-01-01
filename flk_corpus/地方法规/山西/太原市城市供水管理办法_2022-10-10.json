@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181842c261c01852d65a98e30ae",
+ "ossFile": {
+  "ossWordPath": "prod/20221010/7e7cbd57ca82414d84d2e5f837fee4d5.docx",
+  "ossWordOfdPath": "prod/20221010/7e7cbd57ca82414d84d2e5f837fee4d5.ofd",
+  "ossWordOfdSize": 141197,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5223f2f48c3147ebbc451af1c20f4e5d",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城乡建设档案管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a56baafcb2cfc",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01852d65a98e30ae",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2022-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fb1935dc117e",
+   "title": "太原市城市供水管理办法",
+   "gbrq": "2020-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287847ab3615",
+   "title": "太原市城市供水管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d560189723536840344",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189fc306d3118f9",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城市绿化条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01897234e3b91687",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018972350aa9168a",
+   "title": "关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01897234f7e21688",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）审议结果的报告》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2022-10-10",
+ "sxrq": "2022-10-10",
+ "title": "太原市城市供水管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

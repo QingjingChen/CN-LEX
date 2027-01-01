@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280295bd4432",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/9392fa0a455746a2b42d866f418bfca0.docx",
+  "ossWordOfdPath": "prod/19700101/9392fa0a455746a2b42d866f418bfca0.ofd",
+  "ossWordOfdSize": 132372,
+  "ossPdfPath": "prod/19700101/5c12be2fd29e404bb463e2629279e5d6.pdf",
+  "ossPdfOfdPath": "prod/19700101/5c12be2fd29e404bb463e2629279e5d6.ofd",
+  "ossPdfOfdSize": 453671
+ },
+ "xgwj": [
+  {
+   "bbbs": "61d2f6367de04281b0a46d8c5953ec39",
+   "title": "漳州市人民代表大会关于修改《漳州市人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01966738fb75542a",
+   "title": "漳州市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280295bd4432",
+   "title": "漳州市人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "漳州市人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

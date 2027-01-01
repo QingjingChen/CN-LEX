@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80808177e757ac0177fc4d2dde15b3",
+ "ossFile": {
+  "ossWordPath": "prod/20201215/74682e0551a443fab9d925bc701e0434.docx",
+  "ossWordOfdPath": "prod/20201215/74682e0551a443fab9d925bc701e0434.ofd",
+  "ossWordOfdSize": 153943,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e88b99e1b3284cd6be2e63131baf3dbe",
+   "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190a667d4dd58a3",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2024-06-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fc4d2dde15b3",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2020-12-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282d185e704a",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2017-06-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193d36c031762b7",
+   "title": "阳泉市人大常委会公告（10号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193d36c54bf62c2",
+   "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市道路交通安全管理条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193d36c18186228",
+   "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市道路交通安全管理条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193d36c68ed6235",
+   "title": "山西省人民代表大会常务委员会批准决定（修改决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193d36c7d4062c9",
+   "title": "阳泉市六部法规打包修改请审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会",
+ "gbrq": "2020-12-15",
+ "sxrq": "2020-12-15",
+ "title": "阳泉市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

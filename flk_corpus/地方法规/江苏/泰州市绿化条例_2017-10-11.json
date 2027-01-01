@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282991b86c6d",
+ "ossFile": {
+  "ossWordPath": "prod/20171011/de20c887be944e759bbb18fae350e839.doc",
+  "ossWordOfdPath": "prod/20171011/de20c887be944e759bbb18fae350e839.ofd",
+  "ossWordOfdSize": 177914,
+  "ossPdfPath": "prod/20171011/d10fe634830948548fd2fa68f0e3b91a.PDF",
+  "ossPdfOfdPath": "prod/20171011/d10fe634830948548fd2fa68f0e3b91a.ofd",
+  "ossPdfOfdSize": 5116562
+ },
+ "xgwj": [
+  {
+   "bbbs": "ee4d512ce7bd416496f0705dbf443cee",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084fe1dbf36dc",
+   "title": "泰州市绿化条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282991b86c6d",
+   "title": "泰州市绿化条例",
+   "gbrq": "2017-10-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泰州市人民代表大会常务委员会",
+ "gbrq": "2017-10-11",
+ "sxrq": "2018-01-01",
+ "title": "泰州市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808176f4de080176f963a690039c",
+ "ossFile": {
+  "ossWordPath": "prod/20201202/f2228983a02d4af8a631282527d65fa3.docx",
+  "ossWordOfdPath": "prod/20201202/f2228983a02d4af8a631282527d65fa3.ofd",
+  "ossWordOfdSize": 121454,
+  "ossPdfPath": "prod/20201202/cd682e9fd51d4511a0131a27ff7c2b8f.pdf",
+  "ossPdfOfdPath": "prod/20201202/cd682e9fd51d4511a0131a27ff7c2b8f.ofd",
+  "ossPdfOfdSize": 420200
+ },
+ "xgwj": [
+  {
+   "bbbs": "56b935060988466baea827fb0855a00d",
+   "title": "常德市人民代表大会常务委员会关于修改《常德市城市河湖环境保护条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0610709ce45f0",
+   "title": "常德市大气污染防治若干规定",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176f4de080176f963a690039c",
+   "title": "常德市大气污染防治若干规定",
+   "gbrq": "2020-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常德市人民代表大会常务委员会",
+ "gbrq": "2020-12-02",
+ "sxrq": "2021-01-01",
+ "title": "常德市大气污染防治若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

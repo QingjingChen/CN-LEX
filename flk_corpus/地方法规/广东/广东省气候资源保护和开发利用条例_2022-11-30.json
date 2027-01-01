@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181842c261c018533afc5e13a5f",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/622272ef47224dbeb3598a18807a1a73.docx",
+  "ossWordOfdPath": "prod/20221130/622272ef47224dbeb3598a18807a1a73.ofd",
+  "ossWordOfdSize": 110932,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc786601853e4c0ee51cb7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601853e4c23061cbb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853e4c352e1cb8",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853e4c47ed1cba",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2023-03-01",
+ "title": "广东省气候资源保护和开发利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817f9062c8017fc00ad3eb1685",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/067a58b173a845139bc216efdeb97fe8.docx",
+  "ossWordOfdPath": "prod/20211201/067a58b173a845139bc216efdeb97fe8.ofd",
+  "ossWordOfdSize": 123187,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fc00ae34706ff",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fc00af1da168d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fc00aeb432ac9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081752b7d4301766ab7b06f7eca",
+   "title": "广东省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2021-12-01",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

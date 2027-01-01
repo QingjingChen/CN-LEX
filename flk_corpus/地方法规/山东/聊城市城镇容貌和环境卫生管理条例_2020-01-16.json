@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1017075c954707cad",
+ "ossFile": {
+  "ossWordPath": "prod/20200116/b784a266981c40cdbfdd3f91978dfb5f.docx",
+  "ossWordOfdPath": "prod/20200116/b784a266981c40cdbfdd3f91978dfb5f.ofd",
+  "ossWordOfdSize": 240361,
+  "ossPdfPath": "prod/20200116/7120325991b3484ca5714f1c72fdac18.pdf",
+  "ossPdfOfdPath": "prod/20200116/7120325991b3484ca5714f1c72fdac18.ofd",
+  "ossPdfOfdSize": 930726
+ },
+ "xgwj": [
+  {
+   "bbbs": "4b3b316c0a144a9990c2c1382ac2078c",
+   "title": "聊城市人民代表大会常务委员会关于修改《聊城市城镇容貌和环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ce8091daa37d6",
+   "title": "聊城市城镇容貌和环境卫生管理条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017075c954707cad",
+   "title": "聊城市城镇容貌和环境卫生管理条例",
+   "gbrq": "2020-01-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2020-01-16",
+ "sxrq": "2020-03-01",
+ "title": "聊城市城镇容貌和环境卫生管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

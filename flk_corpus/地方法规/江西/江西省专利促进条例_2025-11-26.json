@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819b697220019bc4de32681496",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/5d6bb107fe3841d69d7be45476bc6ba6.docx",
+  "ossWordOfdPath": "prod/20251126/5d6bb107fe3841d69d7be45476bc6ba6.ofd",
+  "ossWordOfdSize": 140796,
+  "ossPdfPath": "prod/20251126/22352e36be7e482da518156ef3567d12.pdf",
+  "ossPdfOfdPath": "prod/20251126/22352e36be7e482da518156ef3567d12.ofd",
+  "ossPdfOfdSize": 868356
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4de32681496",
+   "title": "江西省专利促进条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d62db001920ac984aa24a4",
+   "title": "江西省专利促进条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280ccd544d4a",
+   "title": "江西省专利促进条例",
+   "gbrq": "2009-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c2429b584e534c91a126360db84ffa84",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "15cb5651f60b49d392327993b6947dd2",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6efc482504164fbebc7de413c70ed71f",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b76231c3708454ab7d66c2dcd628857",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b52acb041f542f286ea6eddb61e45e1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-12-01",
+ "title": "江西省专利促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

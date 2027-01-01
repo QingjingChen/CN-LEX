@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff80818184cc7d4d0184f5978096097f",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/f20efe8e329c4d3ea314ef7589510a2d.doc",
+  "ossWordOfdPath": "prod/20220531/f20efe8e329c4d3ea314ef7589510a2d.ofd",
+  "ossWordOfdSize": 54363,
+  "ossPdfPath": "prod/20220531/b9099094a8274c4b80a9f1160b329d78.pdf",
+  "ossPdfOfdPath": "prod/20220531/b9099094a8274c4b80a9f1160b329d78.ofd",
+  "ossPdfOfdSize": 812465
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc78660184f597bb200972",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f59800350980",
+   "title": "海南省司法厅关于《〈海南省自然保护区条例〉等八件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f597df940983",
+   "title": "海南省人大法制委员会关于《海南省自然保护区条例等八件法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f597f06f097b",
+   "title": "海南省人大常委会法制工作委员会关于《海南省自然保护区条例等八件法规修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161286eacde2ce1",
+   "title": "海南省森林保护管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8abbf394c",
+   "title": "海南省古树名木保护管理规定"
+  },
+  {
+   "bbbs": "4028abcc6127779301612803eebd458f",
+   "title": "海南省土地权属确定与争议处理条例"
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ef06468f4e00",
+   "title": "海南省自然保护区条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612805c9c74772",
+   "title": "海南经济特区换地权益书管理办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe1ea53f39",
+   "title": "海南省沿海防护林建设与保护规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

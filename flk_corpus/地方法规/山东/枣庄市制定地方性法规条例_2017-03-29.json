@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612824d2ba6722",
+ "ossFile": {
+  "ossWordPath": "prod/20170329/7fd2c68b41a141c5a7c6e589cb978c5f.docx",
+  "ossWordOfdPath": "prod/20170329/7fd2c68b41a141c5a7c6e589cb978c5f.ofd",
+  "ossWordOfdSize": 123859,
+  "ossPdfPath": "prod/20170329/e062d443075a438a840c491f666d9dff.pdf",
+  "ossPdfOfdPath": "prod/20170329/e062d443075a438a840c491f666d9dff.ofd",
+  "ossPdfOfdSize": 446654
+ },
+ "xgwj": [
+  {
+   "bbbs": "8ed52b4ccda14e63bb6ff31c29730218",
+   "title": "枣庄市人民代表大会常务委员会关于修改《枣庄市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019ed8bc42ba4b27",
+   "title": "枣庄市制定地方性法规条例",
+   "gbrq": "2026-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612824d2ba6722",
+   "title": "枣庄市制定地方性法规条例",
+   "gbrq": "2017-03-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "枣庄市人民代表大会",
+ "gbrq": "2017-03-29",
+ "sxrq": "2017-03-29",
+ "title": "枣庄市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

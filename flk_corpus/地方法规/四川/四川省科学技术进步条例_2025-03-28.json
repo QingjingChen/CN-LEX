@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f127601965d17097024de",
+ "ossFile": {
+  "ossWordPath": "prod/20250328/e9ef5722bfc748fd9870417f656ac095.docx",
+  "ossWordOfdPath": "prod/20250328/e9ef5722bfc748fd9870417f656ac095.ofd",
+  "ossWordOfdSize": 190925,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601965d17097024de",
+   "title": "四川省科学技术进步条例",
+   "gbrq": "2025-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287f973039a2",
+   "title": "四川省科学技术进步条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019676d163b70f13",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第67号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019676d13cde0f80",
+   "title": "关于《四川省科学技术进步条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019676d129e10f0b",
+   "title": "关于《四川省科学技术进步条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019676d112d80f09",
+   "title": "关于《四川省科学技术进步条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2025-03-28",
+ "sxrq": "2025-05-01",
+ "title": "四川省科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

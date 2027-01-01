@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a084e53b27285d",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/36b989c7c75f46a2ae60dcfeb89a81e3.docx",
+  "ossWordOfdPath": "prod/20260812/36b989c7c75f46a2ae60dcfeb89a81e3.ofd",
+  "ossWordOfdSize": 158001,
+  "ossPdfPath": "prod/20260812/c9ce7c2f00e14daab357f8ff8bcc2ca5.PDF",
+  "ossPdfOfdPath": "prod/20260812/c9ce7c2f00e14daab357f8ff8bcc2ca5.ofd",
+  "ossPdfOfdSize": 5604772
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084e53b27285d",
+   "title": "扬州市公园条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818a1cb546018a2529df6a16ec",
+   "title": "扬州市公园条例",
+   "gbrq": "2023-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282eec4a7257",
+   "title": "扬州市公园条例",
+   "gbrq": "2017-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "35045d3c30c5492490971b94c42f31a1",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e10310a7e2524422b74c5751c32a0992",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "54542462d0dd4dbf8c8fab087c373ca6",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d32658045d404980a5305523ee0c6094",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b76870c86c4459a9c2ec4fcb62d09dd",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "扬州市公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

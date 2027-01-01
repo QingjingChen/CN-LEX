@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817f420ac8017f4f61691001f0",
+ "ossFile": {
+  "ossWordPath": "prod/20211028/55af81e31b7e44ca9fcf0c5dd406da2f.docx",
+  "ossWordOfdPath": "prod/20211028/55af81e31b7e44ca9fcf0c5dd406da2f.ofd",
+  "ossWordOfdSize": 129227,
+  "ossPdfPath": "prod/20211028/beaafbd3d5014ec99150cd74593fe621.pdf",
+  "ossPdfOfdPath": "prod/20211028/beaafbd3d5014ec99150cd74593fe621.ofd",
+  "ossPdfOfdSize": 418713
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f4f61691001f0",
+   "title": "上海市供水管理条例",
+   "gbrq": "2021-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba530c6264f4",
+   "title": "上海市供水管理条例",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbadcc29206a",
+   "title": "上海市供水管理条例",
+   "gbrq": "2017-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285c830f1bc4",
+   "title": "上海市供水管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459fb0c018464b7e7ba0c58",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第九十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018464b7f7e810fc",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018464b7d8ba10f6",
+   "title": "关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018464b7c4da0c2c",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-10-28",
+ "sxrq": "2021-11-01",
+ "title": "上海市供水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

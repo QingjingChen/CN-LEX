@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819b697249019b6e1c753721ed",
+ "ossFile": {
+  "ossWordPath": "prod/20251212/5f7a24e7c4144efcac7f5123a1241680.docx",
+  "ossWordOfdPath": "prod/20251212/5f7a24e7c4144efcac7f5123a1241680.ofd",
+  "ossWordOfdSize": 119883,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "11c75a51475141cda864a03bce6d61c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8bbf541b94ae49b98b922ab12cb25d48",
+   "title": "吉林省人民代表大会常务委员会关于批准《白城市城市公园管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ee7f01eaa694102939eb7216e29e4f2",
+   "title": "关于《白城市城市公园管理条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3b85702f5ee481c8e37997ae13fd58b",
+   "title": "关于《白城市城市公园管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b4f0e8c15b2740fea93ecb4ef01c0572",
+   "title": "吉林省人大法制委员会关于《白城市城市公园管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白城市人民代表大会常务委员会",
+ "gbrq": "2025-12-12",
+ "sxrq": "2026-01-01",
+ "title": "白城市城市公园管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

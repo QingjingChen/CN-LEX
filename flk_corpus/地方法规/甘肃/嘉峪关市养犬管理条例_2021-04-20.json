@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818179b2ae250179d60d9cfe2d41",
+ "ossFile": {
+  "ossWordPath": "prod/20210420/3bff5b2fddd648f89b147910ec70c126.doc",
+  "ossWordOfdPath": "prod/20210420/3bff5b2fddd648f89b147910ec70c126.ofd",
+  "ossWordOfdSize": 113920,
+  "ossPdfPath": "prod/20210420/8b33b6a69b9c40f7abccfac22d4e2beb.pdf",
+  "ossPdfOfdPath": "prod/20210420/8b33b6a69b9c40f7abccfac22d4e2beb.ofd",
+  "ossPdfOfdSize": 3672038
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179d9d660c555b2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d9d652f12067",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d9d65b29206b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d9d6571a2068",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179d9d663981fff",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "嘉峪关市人民代表大会常务委员会",
+ "gbrq": "2021-04-20",
+ "sxrq": "2021-07-01",
+ "title": "嘉峪关市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

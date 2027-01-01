@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f0e7b01967ffa28d366ad",
+ "ossFile": {
+  "ossWordPath": "prod/20250407/6133563f490a440983c978a6915b7a48.docx",
+  "ossWordOfdPath": "prod/20250407/6133563f490a440983c978a6915b7a48.ofd",
+  "ossWordOfdSize": 130764,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019685affbc029e2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019685af961a29d1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019685afd2ef29db",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019685afbe7c29d6",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019685afaa0c2a13",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019685b00efa29e5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2025-04-07",
+ "sxrq": "2025-07-01",
+ "title": "佛山市窨井盖安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081713927d101719f9dd9e27d06",
+ "ossFile": {
+  "ossWordPath": "prod/20191211/fa9c000f7b924e2aa67a404543215633.docx",
+  "ossWordOfdPath": "prod/20191211/fa9c000f7b924e2aa67a404543215633.ofd",
+  "ossWordOfdSize": 204400,
+  "ossPdfPath": "prod/20191211/79d5be26e647461689c619a1b49756f8.pdf",
+  "ossPdfOfdPath": "prod/20191211/79d5be26e647461689c619a1b49756f8.ofd",
+  "ossPdfOfdSize": 10984107
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017edd292e9f0299",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市城市市容和环境卫生管理办法》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017de4e5dd2d356d",
+   "title": "兰州市城乡规划条例",
+   "gbrq": "2021-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d101719f9dd9e27d06",
+   "title": "兰州市城乡规划条例",
+   "gbrq": "2019-12-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2019-12-11",
+ "sxrq": "2020-04-01",
+ "title": "兰州市城乡规划条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

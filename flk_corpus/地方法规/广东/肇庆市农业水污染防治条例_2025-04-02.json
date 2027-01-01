@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f0e7b01965c83078177a8",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/a8995bc9b14f48f5bdd36c6e525d28a9.docx",
+  "ossWordOfdPath": "prod/20250402/a8995bc9b14f48f5bdd36c6e525d28a9.ofd",
+  "ossWordOfdSize": 131464,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "41ac20d2f5154d9b8bf47cd95abfa45d",
+   "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市端砚石资源保护条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a206826a914bfb",
+   "title": "肇庆市农业水污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01965c83078177a8",
+   "title": "肇庆市农业水污染防治条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197c161e5e2581a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c1617ae35ee2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c161b154079a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c16194235810",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c161fcf907a2",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-05-01",
+ "title": "肇庆市农业水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

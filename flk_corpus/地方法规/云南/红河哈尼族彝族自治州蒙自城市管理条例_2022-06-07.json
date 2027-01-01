@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818181951ad50181952544700092",
+ "ossFile": {
+  "ossWordPath": "prod/20220607/c234e8b6291d41698ce4bb2e31b3fafc.docx",
+  "ossWordOfdPath": "prod/20220607/c234e8b6291d41698ce4bb2e31b3fafc.ofd",
+  "ossWordOfdSize": 218550,
+  "ossPdfPath": "prod/20220607/2f140de8aa334ae896c8f46c5f821f9a.pdf",
+  "ossPdfOfdPath": "prod/20220607/2f140de8aa334ae896c8f46c5f821f9a.ofd",
+  "ossPdfOfdSize": 620798
+ },
+ "xgwj": [
+  {
+   "bbbs": "282e326e835a45658a56aaffa3d7882b",
+   "title": "红河哈尼族彝族自治州人民代表大会常务委员会关于修改《红河哈尼族彝族自治州蒙自城市管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019655dfe8a84600",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181951ad50181952544700092",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2022-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816e4e1a67016e5ac62d8735a8",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2019-10-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea01823302429c1af7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182255851018233025a3400c9",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818225585101823301d97d00ba",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818225624c01823301f4e200b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818225624c01823302707600c0",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "红河哈尼族彝族自治州人大常务委员会",
+ "gbrq": "2022-06-07",
+ "sxrq": "2022-06-20",
+ "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817d7e729d017d9449ede5329b",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/cfaab3b54ec94b9ba00cd724aeb8259a.doc",
+  "ossWordOfdPath": "prod/20211126/cfaab3b54ec94b9ba00cd724aeb8259a.ofd",
+  "ossWordOfdSize": 146303,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60cc6964b0e44cc4bd79b8df6c5b6119",
+   "title": "呼伦贝尔市人民代表大会常务委员会关于修改《呼伦贝尔市城镇绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b4946fe5211ed",
+   "title": "呼伦贝尔市城镇绿化条例",
+   "gbrq": "2025-12-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d7e729d017d9449ede5329b",
+   "title": "呼伦贝尔市城镇绿化条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017ddb6ad2d72c30",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddb6afceb2c44",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddb6ae19d2d87",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddb6ae96c2c33",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddb6af5f52d8a",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼伦贝尔市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "呼伦贝尔市城镇绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

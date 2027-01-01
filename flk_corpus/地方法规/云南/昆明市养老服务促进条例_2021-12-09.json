@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e058f62be131e",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/b1b662ceb4834ef9b7bcbe3708f91fc0.docx",
+  "ossWordOfdPath": "prod/20211209/b1b662ceb4834ef9b7bcbe3708f91fc0.ofd",
+  "ossWordOfdSize": 189827,
+  "ossPdfPath": "prod/20211209/3b950cf8134b4e0eafdedccb5c426c54.pdf",
+  "ossPdfOfdPath": "prod/20211209/3b950cf8134b4e0eafdedccb5c426c54.ofd",
+  "ossPdfOfdSize": 663151
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e6c466b017e7abba964067a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e7abb5a3f0671",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4949017e7abb78a20620",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e7abbb83f0670",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2022-01-01",
+ "title": "昆明市养老服务促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818181a9352f0181b34d642610ce",
+ "ossFile": {
+  "ossWordPath": "prod/20220513/556b5bdc51bc4274926b9549ebdd4b18.docx",
+  "ossWordOfdPath": "prod/20220513/556b5bdc51bc4274926b9549ebdd4b18.ofd",
+  "ossWordOfdSize": 233456,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181a9352f0181b34d642610ce",
+   "title": "长春市物业管理条例",
+   "gbrq": "2022-05-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f81f8238b0",
+   "title": "长春市物业管理条例",
+   "gbrq": "2007-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dbc7fe6c1836",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dbc78aa81fab",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dbc7d0b41fb0",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dbc7a7c61f18",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2022-05-13",
+ "sxrq": "2022-07-01",
+ "title": "长春市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

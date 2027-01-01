@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818197ef49f70197f1fae9cb07ac",
+ "ossFile": {
+  "ossWordPath": "prod/20250528/74c189e24a464d26837da8f1f80f77e4.docx",
+  "ossWordOfdPath": "prod/20250528/74c189e24a464d26837da8f1f80f77e4.ofd",
+  "ossWordOfdSize": 126021,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818197ef49f70197f1fae9cb07ac",
+   "title": "天津市征兵工作若干规定",
+   "gbrq": "2025-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612834f04f74fb",
+   "title": "天津市征兵工作若干规定",
+   "gbrq": "2002-09-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197f8832f5276af",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197f883601d76b1",
+   "title": "关于《天津市征兵工作若干规定（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f883754b7d5d",
+   "title": "关于《天津市征兵工作若干规定（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2025-05-28",
+ "sxrq": "2025-07-01",
+ "title": "天津市征兵工作若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

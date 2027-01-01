@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181927f0e7b019300db943e06eb",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/db759470e48e47a88bee2772d2341725.docx",
+  "ossWordOfdPath": "prod/20200925/db759470e48e47a88bee2772d2341725.ofd",
+  "ossWordOfdSize": 166552,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "166c697f3f7f43f9af5d71e017c5ed05",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省中小企业促进条例》、《贵州省湿地保护条例》、《贵州省邮政条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b11d604a61f61",
+   "title": "贵州省邮政条例",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300db943e06eb",
+   "title": "贵州省邮政条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127de86611d4d",
+   "title": "贵州省邮政条例",
+   "gbrq": "2014-05-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193151101716eae",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019315109f986fe3",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019315113c636ff7",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193151128e86eb5",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193151114956ff2",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

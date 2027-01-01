@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817cac2ab8017cba197f4013a0",
+ "ossFile": {
+  "ossWordPath": "prod/20210413/c40d93e4663346bf8aede373dabac018.doc",
+  "ossWordOfdPath": "prod/20210413/c40d93e4663346bf8aede373dabac018.ofd",
+  "ossWordOfdSize": 26739,
+  "ossPdfPath": "prod/20210413/d8a0bd08beba46beabc732c20817d78a.pdf",
+  "ossPdfOfdPath": "prod/20210413/d8a0bd08beba46beabc732c20817d78a.ofd",
+  "ossPdfOfdSize": 243279
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac2ab8017cba1989c513ac",
+   "title": "苏州市人民代表大会常务委员会关于废止《苏州市食用农产品安全监督管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cba198b5b13ad",
+   "title": "苏州市人民代表大会常务委员会关于废止《苏州市食用农产品安全监督管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cba198c591317",
+   "title": "苏州市人民代表大会常务委员会关于废止《苏州市食用农产品安全监督管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cba198e7913b2",
+   "title": "苏州市人民代表大会常务委员会关于废止《苏州市食用农产品安全监督管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127c86fd6094e",
+   "title": "苏州市食用农产品安全监督管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2021-04-13",
+ "sxrq": "2021-04-13",
+ "title": "苏州市人民代表大会常务委员会关于废止《苏州市食用农产品安全监督管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

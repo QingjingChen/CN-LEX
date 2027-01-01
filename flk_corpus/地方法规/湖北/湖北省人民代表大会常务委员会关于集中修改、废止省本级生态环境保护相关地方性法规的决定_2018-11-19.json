@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818d6a4639018f09e15df46ac0",
+ "ossFile": {
+  "ossWordPath": "prod/20181119/b7349af6fce24c2aba85048ce70c35e7.docx",
+  "ossWordOfdPath": "prod/20181119/b7349af6fce24c2aba85048ce70c35e7.ofd",
+  "ossWordOfdSize": 140696,
+  "ossPdfPath": "prod/20181119/4693fe8f568642de90ffaf89874968fd.pdf",
+  "ossPdfOfdPath": "prod/20181119/4693fe8f568642de90ffaf89874968fd.ofd",
+  "ossPdfOfdSize": 2311950
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f09e1f7c36b6e",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f09e1cd5c6aca",
+   "title": "关于《湖北省人民代表大会常务委员会关于集中修改、废止省本级生态环境保护相关地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f09e1b7006b64",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于集中修改、废止省本级生态环境保护相关地方性法规的决定（草案）》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f09e19fbc6b61",
+   "title": "关于提请审议《湖北省人民代表大会常务委员会关于集中修改、废止省本级生态环境保护相关地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016eb4b5ae1e175c",
+   "title": "湖北省城市环境噪声管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612858986217ea",
+   "title": "湖北省环境保护条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4d490731ab3",
+   "title": "湖北省实施《中华人民共和国野生动物保护法》办法"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4d0948d1a23",
+   "title": "湖北省神农架自然资源保护条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612864e46e23ce",
+   "title": "湖北省地质环境管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128115bad51cf",
+   "title": "湖北省水污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2018-11-19",
+ "sxrq": "2018-11-20",
+ "title": "湖北省人民代表大会常务委员会关于集中修改、废止省本级生态环境保护相关地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817fd9834101803b7488c553ce",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/f806a3492add4a95a8f9975b38cdebca.doc",
+  "ossWordOfdPath": "prod/20220329/f806a3492add4a95a8f9975b38cdebca.ofd",
+  "ossWordOfdSize": 148218,
+  "ossPdfPath": "prod/20220329/b9d20c8413184ff9b5f929bf562e40bf.pdf",
+  "ossPdfOfdPath": "prod/20220329/b9d20c8413184ff9b5f929bf562e40bf.ofd",
+  "ossPdfOfdSize": 805995
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9834101803b7488c553ce",
+   "title": "江西省征收土地管理办法",
+   "gbrq": "2022-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286d395d2b99",
+   "title": "江西省征收土地管理办法",
+   "gbrq": "2011-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181802d2853018044adbe1c048e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a80018044adcf250496",
+   "title": "关于《江西省征收土地管理办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd6018044add60704a4",
+   "title": "江西省人大法制委员会关于《江西省征收土地管理办法（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a80018044adddce0498",
+   "title": "江西省人大法制委员会关于《江西省征收土地管理办法（修订草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd6018044ade38804a8",
+   "title": "江西省人大农业和农村委员会关于《江西省征收土地管理办法（修订草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-06-01",
+ "title": "江西省征收土地管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

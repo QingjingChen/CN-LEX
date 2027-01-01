@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ad93f33019ae84ef45739b0",
+ "ossFile": {
+  "ossWordPath": "prod/20251128/07bf2129e14e413a9f5aa582baf095d8.docx",
+  "ossWordOfdPath": "prod/20251128/07bf2129e14e413a9f5aa582baf095d8.ofd",
+  "ossWordOfdSize": 178873,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019aed39c81b03f0",
+   "title": "天津市人民代表大会常务委员会公告（第五十号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aed398ad903de",
+   "title": "关于《天津市永定河保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aed399f0c03e4",
+   "title": "关于《天津市永定河保护条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aed39b39d03ea",
+   "title": "关于《天津市永定河保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2025-11-28",
+ "sxrq": "2026-01-01",
+ "title": "天津市永定河保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

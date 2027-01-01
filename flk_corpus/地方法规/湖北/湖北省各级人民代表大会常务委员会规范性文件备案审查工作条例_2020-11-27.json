@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80808175265dd401768cee6e790dba",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/8dc9b1a1f173445da417f9cd325c07e0.doc",
+  "ossWordOfdPath": "prod/20201127/8dc9b1a1f173445da417f9cd325c07e0.ofd",
+  "ossWordOfdSize": 131095,
+  "ossPdfPath": "prod/20201127/847366c8cc714c8a89d33bbf8bc62b5b.pdf",
+  "ossPdfOfdPath": "prod/20201127/847366c8cc714c8a89d33bbf8bc62b5b.ofd",
+  "ossPdfOfdSize": 4770287
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd401768cee6e790dba",
+   "title": "湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例",
+   "gbrq": "2020-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286f569f2d7c",
+   "title": "湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例",
+   "gbrq": "2015-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234d9ee018248df6aa908dc",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248df843d08de",
+   "title": "关于《湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248df998708de",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248dfc01408e3",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-02-01",
+ "title": "湖北省各级人民代表大会常务委员会规范性文件备案审查工作条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

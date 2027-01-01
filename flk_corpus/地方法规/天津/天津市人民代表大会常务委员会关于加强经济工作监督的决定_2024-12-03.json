@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181927f12760193d8e4ef975871",
+ "ossFile": {
+  "ossWordPath": "prod/20241203/3b1ac86db4ba455c9f5610e818c3bcf9.docx",
+  "ossWordOfdPath": "prod/20241203/3b1ac86db4ba455c9f5610e818c3bcf9.ofd",
+  "ossWordOfdSize": 116416,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193dda75c2469c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dda770076984",
+   "title": "关于《天津市人民代表大会常务委员会关于加强经济工作监督的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dda786826987",
+   "title": "关于《天津市人民代表大会常务委员会关于加强经济工作监督的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2024-12-03",
+ "sxrq": "2024-12-03",
+ "title": "天津市人民代表大会常务委员会关于加强经济工作监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

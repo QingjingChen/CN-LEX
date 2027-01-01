@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818187c29b1401882e179dca451e",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/5c2ce3f84ac744e2be9b21db6b941668.docx",
+  "ossWordOfdPath": "prod/20230410/5c2ce3f84ac744e2be9b21db6b941668.ofd",
+  "ossWordOfdSize": 189597,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e260939780654657b2a103effbe76b53",
+   "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0191360341b52dd6",
+   "title": "阳泉市物业管理条例",
+   "gbrq": "2024-04-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b1401882e179dca451e",
+   "title": "阳泉市物业管理条例",
+   "gbrq": "2023-04-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb2201886a47569b32fe",
+   "title": "阳泉市人大常委会公告（16号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201886a46f12232f8",
+   "title": "《阳泉市物业管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886a471c4f33bc",
+   "title": "《阳泉市物业管理条例》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501886a4708a93308",
+   "title": "《阳泉市物业管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-07-01",
+ "title": "阳泉市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

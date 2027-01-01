@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b9688824190168daaea61e0bb3",
+ "ossFile": {
+  "ossWordPath": "prod/20190125/c75780535dde436db93e30e7aa68afd6.doc",
+  "ossWordOfdPath": "prod/20190125/c75780535dde436db93e30e7aa68afd6.ofd",
+  "ossWordOfdSize": 161350,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cac46cf017cbb9d1b9e16b5",
+   "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区物业管理条例》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca77d41017cb63aea6a1265",
+   "title": "珠海经济特区旅游条例",
+   "gbrq": "2021-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9688824190168daaea61e0bb3",
+   "title": "珠海经济特区旅游条例",
+   "gbrq": "2019-01-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2019-01-25",
+ "sxrq": "2018-03-01",
+ "title": "珠海经济特区旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

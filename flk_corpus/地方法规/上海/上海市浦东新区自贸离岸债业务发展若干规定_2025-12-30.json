@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819c46fdc3019cb163d3850811",
+ "ossFile": {
+  "ossWordPath": "prod/20251230/0ad7771b7425429a8bd0d2b52ed91b3e.docx",
+  "ossWordOfdPath": "prod/20251230/0ad7771b7425429a8bd0d2b52ed91b3e.ofd",
+  "ossWordOfdSize": 93932,
+  "ossPdfPath": "prod/20251230/4f553b45a4294f9796e6fc37b516b04a.pdf",
+  "ossPdfOfdPath": "prod/20251230/4f553b45a4294f9796e6fc37b516b04a.ofd",
+  "ossPdfOfdSize": 470636
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff06711d73c340c9ac83980c3c78b97e",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3d24b66d6bc409198b592cda2319c6f",
+   "title": "关于《上海市浦东新区自贸离岸债业务发展若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a6efdf6e5be4b7ca8f8a3708030add1",
+   "title": "《上海市浦东新区自贸离岸债业务发展若干规定（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a3f3b8018674f0cb2b167d27cbb54b6",
+   "title": "《上海市浦东新区自贸离岸债业务发展若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "440459f000534ca7a65bb3e844280fed",
+   "title": "《上海市浦东新区自贸离岸债业务发展若干规定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "788cdfa064154f3dba99648c269b11ae",
+   "title": "自贸离岸债变通创新情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-12-30",
+ "sxrq": "2026-03-01",
+ "title": "上海市浦东新区自贸离岸债业务发展若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

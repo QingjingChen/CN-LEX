@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817d9e2664017dc15fcb435a5a",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/cfe23cd3e0a7443589e6edb7ac5deea4.docx",
+  "ossWordOfdPath": "prod/20211129/cfe23cd3e0a7443589e6edb7ac5deea4.ofd",
+  "ossWordOfdSize": 102784,
+  "ossPdfPath": "prod/20211129/f9f692c58d8b43489a515cbd0ecfe5c3.pdf",
+  "ossPdfOfdPath": "prod/20211129/f9f692c58d8b43489a515cbd0ecfe5c3.ofd",
+  "ossPdfOfdSize": 628581
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017de1470e752f55",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de146e0712f83",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de146f6f330af",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de146f0fb2f52",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保山市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2022-01-01",
+ "title": "保山市乡村清洁条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

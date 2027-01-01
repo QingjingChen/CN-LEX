@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612834f84c7503",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a5549a4a76064e64884e42aa7b08c332.docx",
+  "ossWordOfdPath": "prod/19700101/a5549a4a76064e64884e42aa7b08c332.ofd",
+  "ossWordOfdSize": 127729,
+  "ossPdfPath": "prod/19700101/a2f2facc061745b8acab2db1d721ea3f.pdf",
+  "ossPdfOfdPath": "prod/19700101/a2f2facc061745b8acab2db1d721ea3f.ofd",
+  "ossPdfOfdSize": 3748737
+ },
+ "xgwj": [
+  {
+   "bbbs": "8cc5090f77d4479dbe3fc06da166f9cc",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省水路交通管理条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a29a5036874b5",
+   "title": "陕西省地方病防治条例",
+   "gbrq": "2025-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612834f84c7503",
+   "title": "陕西省地方病防治条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省地方病防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

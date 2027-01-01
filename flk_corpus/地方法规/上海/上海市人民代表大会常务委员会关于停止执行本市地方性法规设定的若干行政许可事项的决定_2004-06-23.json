@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081819f12cdb7019f173d82161a13",
+ "ossFile": {
+  "ossWordPath": "prod/20040623/91fe47c22b334cd2b9e82ee01f9d33fd.docx",
+  "ossWordOfdPath": "prod/20040623/91fe47c22b334cd2b9e82ee01f9d33fd.ofd",
+  "ossWordOfdSize": 88091,
+  "ossPdfPath": "prod/20040623/f0920c3396de413a927d85bfa7e18a2a.pdf",
+  "ossPdfOfdPath": "prod/20040623/f0920c3396de413a927d85bfa7e18a2a.ofd",
+  "ossPdfOfdSize": 816366
+ },
+ "xgwj": [
+  {
+   "bbbs": "6be3760f0dfc4bd0b80d365700ffac3c",
+   "title": "上海市人民代表大会常务委员会关于对部分法律性问题的决定和地方性法规解释宣告失效的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f5836b107b6c42619bab0fd8391826a9",
+   "title": "上海市人民代表大会常务委员会公告〔十二届〕第三十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a5828e3bda14be0a115a91e1a51a1c9",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fa99358db76d4904be2777993b3bc9c9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2004-06-23",
+ "sxrq": "2004-07-01",
+ "title": "上海市人民代表大会常务委员会关于停止执行本市地方性法规设定的若干行政许可事项的决定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818186266fdc01862ed92b7e229c",
+ "ossFile": {
+  "ossWordPath": "prod/20221018/e40b56cc0cdb4ba1afdb64a8e2c4cc34.docx",
+  "ossWordOfdPath": "prod/20221018/e40b56cc0cdb4ba1afdb64a8e2c4cc34.ofd",
+  "ossWordOfdSize": 162080,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "94192796868d4f2fa8e61443161ad226",
+   "title": "六盘水市人民代表大会常务委员会关于修改《六盘水市水城河保护条例》等七件地方性法规和《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06612ff3d14bc",
+   "title": "六盘水市城镇生活垃圾分类管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186266fdc01862ed92b7e229c",
+   "title": "六盘水市城镇生活垃圾分类管理条例",
+   "gbrq": "2022-10-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188b2691d3a4484",
+   "title": "《六盘水市城镇生活垃圾分类管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b26974794362",
+   "title": "贵州省人民代表大会常务委员会关于批准《六盘水市城镇生活垃圾分类管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b2694962448b",
+   "title": "关于《六盘水市城镇生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b26960104397",
+   "title": "贵州省人民代表大会法制委员会关于《六盘水市城镇生活垃圾分类管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b2698a184365",
+   "title": "关于《六盘水市城镇生活垃圾分类管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六盘水市人民代表大会常务委员会",
+ "gbrq": "2022-10-18",
+ "sxrq": "2023-01-01",
+ "title": "六盘水市城镇生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

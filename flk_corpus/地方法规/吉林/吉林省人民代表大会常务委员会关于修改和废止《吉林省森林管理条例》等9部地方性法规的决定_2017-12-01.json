@@ -1,0 +1,85 @@
+{
+ "bbbs": "b6bb9094195844719bb9b2c675e45287",
+ "ossFile": {
+  "ossWordPath": "prod/20171201/7ccf32141cf24b07a08cb215c91924a6.docx",
+  "ossWordOfdPath": "prod/20171201/7ccf32141cf24b07a08cb215c91924a6.ofd",
+  "ossWordOfdSize": 134677,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "31b29c134e3342598355908ec6808f03",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b4d09175f1364767b8cce5bd1a50eeee",
+   "title": "关于《关于修改和废止〈吉林省森林管理条例〉等9部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "81e119a6a129495b8698abbf6c4520a9",
+   "title": "吉林省人大法制委员会关于《关于修改和废止〈吉林省森林管理条例〉等9部地方性法规的决定》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284c67830b30",
+   "title": "吉林省森林管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285850c917a5",
+   "title": "吉林省土地登记条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0d611309c",
+   "title": "吉林省实施《中华人民共和国农业技术推广法》办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0defe30a6",
+   "title": "吉林省防汛条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127dfdba71ebe",
+   "title": "吉林省气象灾害防御条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161288dbdd14420",
+   "title": "吉林省河道管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127dfe8041ecd",
+   "title": "吉林省气象设施和气象探测环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161283eeea77e68",
+   "title": "吉林省土地管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ea47e929c0",
+   "title": "吉林省气象条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2017-12-01",
+ "sxrq": "2017-12-01",
+ "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省森林管理条例》等9部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

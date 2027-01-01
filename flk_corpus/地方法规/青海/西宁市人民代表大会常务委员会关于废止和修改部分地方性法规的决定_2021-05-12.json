@@ -1,0 +1,149 @@
+{
+ "bbbs": "ff8081817a66b816017a80248ffc168e",
+ "ossFile": {
+  "ossWordPath": "prod/20210512/19f8e051a34b44df8f00ca0970ce8d53.doc",
+  "ossWordOfdPath": "prod/20210512/19f8e051a34b44df8f00ca0970ce8d53.ofd",
+  "ossWordOfdSize": 185833,
+  "ossPdfPath": "prod/20210512/05aa06b1ece449e591e59804317c579e.pdf",
+  "ossPdfOfdPath": "prod/20210512/05aa06b1ece449e591e59804317c579e.ofd",
+  "ossPdfOfdSize": 546202
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a66b816017a80249bac16a1",
+   "title": "96号   公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a8024948b156c",
+   "title": "96号  青海省人民代表大会常务委员会关于批准《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b20f017a8024995116e4",
+   "title": "96号  关于《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b816017a802497811695",
+   "title": "96号  青海省人大法制委员会关于对《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b816017a80249ced16a6",
+   "title": "96号  青海省人大农牧委员会关于《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》中农牧方面法规的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a80249e45157f",
+   "title": "96号  青海省人大社会建设委员会关于《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》中社会建设方面法规的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a80249fe01585",
+   "title": "96号  青海省人大环境资源保护委员会关于《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》中环境资源保护方面地方性法规的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a8024a14c1587",
+   "title": "96号  青海省人大教科文卫委员会关于《西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定》中教科文卫方面地方性法规的审查报告(书面)",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612802c2494461",
+   "title": "西宁市服务行业环境保护管理条例"
+  },
+  {
+   "bbbs": "ff80818179b2b3250179cac9f572113b",
+   "title": "西宁市大气污染防治条例"
+  },
+  {
+   "bbbs": "ff8081817a763e08017a79568c2d0132",
+   "title": "西宁市水资源管理条例"
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd016680e1f70805f9",
+   "title": "西宁市林业管理条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016d24a8df155a88",
+   "title": "西宁市城市房地产交易管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286882d1272c",
+   "title": "西宁市保护学校教学环境维护教学秩序的规定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8742e3910",
+   "title": "西宁市城乡规划管理条例"
+  },
+  {
+   "bbbs": "ff80818179c0e42e0179cb87dad010a8",
+   "title": "西宁市防御雷电灾害条例"
+  },
+  {
+   "bbbs": "ff80818179b2b3250179cb9036af138c",
+   "title": "西宁市建设工程抗震设防要求和地震安全性评价管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285ab7c31a13",
+   "title": "西宁市公共餐饮具卫生监督管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286285f72192",
+   "title": "西宁市殡葬管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286717cf25d9",
+   "title": "西宁市餐厨垃圾管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161280759bc492c",
+   "title": "西宁市控制吸烟条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161280bb9974c89",
+   "title": "西宁市南北山绿化管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f5fb503642",
+   "title": "西宁市城市房地产开发经营管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": "2021-05-12",
+ "sxrq": "2021-05-12",
+ "title": "西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

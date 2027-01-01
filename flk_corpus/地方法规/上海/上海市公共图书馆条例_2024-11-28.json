@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f09310193f2d0494b4028",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/7db8b4782d654ac6a89b0f78a73a11c4.docx",
+  "ossWordOfdPath": "prod/20241128/7db8b4782d654ac6a89b0f78a73a11c4.ofd",
+  "ossWordOfdSize": 131426,
+  "ossPdfPath": "prod/20241128/5abda82687c74b56ad0c83a71e6de7ee.pdf",
+  "ossPdfOfdPath": "prod/20241128/5abda82687c74b56ad0c83a71e6de7ee.ofd",
+  "ossPdfOfdSize": 492243
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0194077056020f96",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第四十二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019407707d7f0f9c",
+   "title": "关于《上海市公共图书馆条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01940770921d0fa1",
+   "title": "上海市人民代表大会法制委员会关于《上海市公共图书馆条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01940770a7c00f3b",
+   "title": "上海市人民代表大会法制委员会关于《上海市公共图书馆条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01940770bc9c0fa6",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市公共图书馆条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-01-01",
+ "title": "上海市公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

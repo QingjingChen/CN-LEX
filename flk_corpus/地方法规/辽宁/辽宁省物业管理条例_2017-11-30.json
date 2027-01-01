@@ -1,0 +1,53 @@
+{
+ "bbbs": "2c90e5bb6a291f86016ae978bef213c2",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/71d9f8914a9441f194a04f59707a7f70.doc",
+  "ossWordOfdPath": "prod/20171130/71d9f8914a9441f194a04f59707a7f70.ofd",
+  "ossWordOfdSize": 236391,
+  "ossPdfPath": "prod/20171130/3d20396aa55042c0bef8b0b514f20523.pdf",
+  "ossPdfOfdPath": "prod/20171130/3d20396aa55042c0bef8b0b514f20523.ofd",
+  "ossPdfOfdSize": 12762215
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181826bc2d001826d77360e0165",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197969848642f65",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5beeb018a1b1777c364fa",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2023-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d62d04030063",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016ae978bef213c2",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-02-01",
+ "title": "辽宁省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

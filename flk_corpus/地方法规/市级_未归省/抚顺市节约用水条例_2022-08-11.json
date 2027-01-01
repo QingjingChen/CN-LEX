@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818364d903018377abf639250e",
+ "ossFile": {
+  "ossWordPath": "prod/20220811/be2d3a31e13c4610b91ec8285f04fdd7.docx",
+  "ossWordOfdPath": "prod/20220811/be2d3a31e13c4610b91ec8285f04fdd7.ofd",
+  "ossWordOfdSize": 122328,
+  "ossPdfPath": "prod/20220811/2728cc5f671248d58529b0094222083a.pdf",
+  "ossPdfOfdPath": "prod/20220811/2728cc5f671248d58529b0094222083a.ofd",
+  "ossPdfOfdSize": 610472
+ },
+ "xgwj": [
+  {
+   "bbbs": "bf2efbf8e1cb40458ad86cb2c08d687b",
+   "title": "抚顺市人民代表大会常务委员会关于废止《抚顺市节约用水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d903018377abf639250e",
+   "title": "抚顺市节约用水条例",
+   "gbrq": "2022-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fdbb4c3ec8",
+   "title": "抚顺市节约用水条例",
+   "gbrq": "2008-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183cfbe5a543725",
+   "title": "抚顺市人大常委会关于修改《抚顺市节约用水条例》的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019043a3505c062e",
+   "title": "抚顺市人大常委会关于修改《抚顺市节约用水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cfbe28773717",
+   "title": "关于修改《抚顺市节约用水条例》的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cfbe4202371d",
+   "title": "关于修改《抚顺市节约用水条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cfbe354a3701",
+   "title": "关于修改《抚顺市节约用水条例》的决定的审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cfbe67143727",
+   "title": "关于修改《抚顺市节约用水条例》的决定审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚顺市人民代表大会常务委员会",
+ "gbrq": "2022-08-11",
+ "sxrq": "2022-08-11",
+ "title": "抚顺市节约用水条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

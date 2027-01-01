@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167bff1a8b229c0",
+ "ossFile": {
+  "ossWordPath": "prod/20181119/31017dff62344f65a86a3e84706f3967.doc",
+  "ossWordOfdPath": "prod/20181119/31017dff62344f65a86a3e84706f3967.ofd",
+  "ossWordOfdSize": 236505,
+  "ossPdfPath": "prod/20181119/45353bec48604eeda93fb8b893529dfd.pdf",
+  "ossPdfOfdPath": "prod/20181119/45353bec48604eeda93fb8b893529dfd.ofd",
+  "ossPdfOfdSize": 7997063
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040cff0e77d93",
+   "title": "湖北省大气污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167bff1a8b229c0",
+   "title": "湖北省大气污染防治条例",
+   "gbrq": "2018-11-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286762c7261e",
+   "title": "湖北省大气污染防治条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2018-11-19",
+ "sxrq": "2019-06-01",
+ "title": "湖北省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

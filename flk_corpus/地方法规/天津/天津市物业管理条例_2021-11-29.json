@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817d7e735a017d8eb6da6420dc",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/23c5b22ff5334046b48cd860d236d073.doc",
+  "ossWordOfdPath": "prod/20211129/23c5b22ff5334046b48cd860d236d073.ofd",
+  "ossWordOfdSize": 185473,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e735a017d8eb6da6420dc",
+   "title": "天津市物业管理条例",
+   "gbrq": "2021-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0014a3167c8",
+   "title": "天津市物业管理条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163c99e14796c93",
+   "title": "天津市物业管理条例",
+   "gbrq": "2018-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128357956756d",
+   "title": "天津市物业管理条例",
+   "gbrq": "2008-09-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dd6b3c4962a64",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd6b3cb5e2b94",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市促进科技成果转化条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd6b3d5c12b98",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市促进科技成果转化条例〉等五部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd6b3dfc42b9c",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市促进科技成果转化条例〉等五部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2021-11-29",
+ "title": "天津市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

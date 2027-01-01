@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8081819ff54a6401a08a9b10cb3cdb",
+ "ossFile": {
+  "ossWordPath": "prod/20260407/9895f60c2da641cdbae93d8395e2ed3f.docx",
+  "ossWordOfdPath": "prod/20260407/9895f60c2da641cdbae93d8395e2ed3f.ofd",
+  "ossWordOfdSize": 233599,
+  "ossPdfPath": "prod/20260407/0d62fbc3cadc45629f4fd82f0636962e.pdf",
+  "ossPdfOfdPath": "prod/20260407/0d62fbc3cadc45629f4fd82f0636962e.ofd",
+  "ossPdfOfdSize": 7567797
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08a9b10cb3cdb",
+   "title": "宜春市住宅物业管理条例",
+   "gbrq": "2026-04-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b1c84017f43404ecf6928",
+   "title": "宜春市住宅物业管理条例",
+   "gbrq": "2021-08-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ae0b7e5e47544466830cbf8a308f0200",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a998f3382fa64eefbe9516de5c0d54c0",
+   "title": "决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90dc1f5ec810427e90f873fc56f41076",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c746f3993efc40d2bab03ac1f2fdad44",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "26bc03a025d54fff8dfe887c0075dd8e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d7a024f8207f4d1b9ef0c59a50bece51",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ad1765ae1914d32a6ee06da9d19ab5f",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7ef2d470c47d40f28fa1d2e0fce061a0",
+   "title": "决定的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜春市人民代表大会常务委员会",
+ "gbrq": "2026-04-07",
+ "sxrq": "2026-04-07",
+ "title": "宜春市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

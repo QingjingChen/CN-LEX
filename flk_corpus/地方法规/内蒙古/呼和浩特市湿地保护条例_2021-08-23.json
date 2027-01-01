@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817ca77b71017cba87e1c21c6b",
+ "ossFile": {
+  "ossWordPath": "prod/20210823/703e47d259f14675a7045bac04366b6f.doc",
+  "ossWordOfdPath": "prod/20210823/703e47d259f14675a7045bac04366b6f.ofd",
+  "ossWordOfdSize": 110133,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "10c00fa00670485ebd9e318b0bfd72a4",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市古树名木保护条例》《呼和浩特市湿地保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019ed8d11474229c",
+   "title": "呼和浩特市湿地保护条例",
+   "gbrq": "2026-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ca77b71017cba87e1c21c6b",
+   "title": "呼和浩特市湿地保护条例",
+   "gbrq": "2021-08-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd473a017ce9139b5c09ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d31dfe381361a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce913a0ab09bd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce913a6c609be",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce913aaf609c1",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce913ac7509c2",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2021-08-23",
+ "sxrq": "2021-10-01",
+ "title": "呼和浩特市湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

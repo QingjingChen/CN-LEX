@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f20f69f017f24ca98523f64",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/fe725cfaaaad467a9500f6fe05522478.docx",
+  "ossWordOfdPath": "prod/20220121/fe725cfaaaad467a9500f6fe05522478.ofd",
+  "ossWordOfdSize": 146789,
+  "ossPdfPath": "prod/20220121/4cba8e468ded4cbeacc8234d954355a5.pdf",
+  "ossPdfOfdPath": "prod/20220121/4cba8e468ded4cbeacc8234d954355a5.ofd",
+  "ossPdfOfdSize": 2649655
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f2fe9106a220c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fe96408221e",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市海洋牧场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fe934b12214",
+   "title": "关于《青岛市海洋牧场管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fe94eb605e1",
+   "title": "关于《青岛市海洋牧场管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fe9584605e4",
+   "title": "关于《青岛市海洋牧场管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-05-01",
+ "title": "青岛市海洋牧场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

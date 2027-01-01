@@ -1,0 +1,73 @@
+{
+ "bbbs": "b96c5e897f674c969483af84fc11b61e",
+ "ossFile": {
+  "ossWordPath": "prod/20260806/24d9119d01d949429ec38d6ff7631162.docx",
+  "ossWordOfdPath": "prod/20260806/24d9119d01d949429ec38d6ff7631162.ofd",
+  "ossWordOfdSize": 82390,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "cca41bd7dac3408ebdc25ed3802f50e5",
+   "title": "永州市人大常委会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "79ae00e9bc9848e4a5bd691900d26316",
+   "title": "湖南省人民代表大会常务委员会关于批准《永州市人民代表大会常务委员会关于修改〈永州市公园广场管理条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c55cdf67421b43068afa769edaad001d",
+   "title": "关于《永州市人民代表大会常务委员会关于修改〈永州市公园广场管理条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "25dd3460e70c46938aaf62c5f7646b54",
+   "title": "湖南省人民代表大会法制委员会关于《永州市人民代表大会常务委员会关于修改〈永州市公园广场管理条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808176f4df370176f9ab795b05ba",
+   "title": "永州市饮用水水源地保护规定"
+  },
+  {
+   "bbbs": "ff80818188c8b06b018900f26ece3bbf",
+   "title": "永州市生活垃圾分类管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282b95e26e93",
+   "title": "永州市城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612828883c6b53",
+   "title": "永州市公园广场管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "永州市人民代表大会常务委员会",
+ "gbrq": "2026-08-06",
+ "sxrq": "2026-08-15",
+ "title": "永州市人民代表大会常务委员会关于修改《永州市公园广场管理条例》等地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

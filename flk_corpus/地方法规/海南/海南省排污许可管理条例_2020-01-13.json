@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8080816fbc57c1016fc5ddd1240e36",
+ "ossFile": {
+  "ossWordPath": "prod/20200113/dd93ce31cf1e4786a39bb435e9cc3116.docx",
+  "ossWordOfdPath": "prod/20200113/dd93ce31cf1e4786a39bb435e9cc3116.ofd",
+  "ossWordOfdSize": 141406,
+  "ossPdfPath": "prod/20200113/9d973db7044d4c0f805c79aa81e17630.pdf",
+  "ossPdfOfdPath": "prod/20200113/9d973db7044d4c0f805c79aa81e17630.ofd",
+  "ossPdfOfdSize": 694830
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f2360180a7d10ac30b11",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7d132010b0c",
+   "title": "关于《海南省排污许可管理条例（草案）》 的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a7d125ad0b13",
+   "title": "海南省人大法制委员会关于《海南省排污许可管理条例（草案 二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7d116e70bd2",
+   "title": "海南省人大法制委员会关于《海南省排污许可管理条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7d13d790bd8",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省排污许可管理条例（草案）》 的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-01-13",
+ "sxrq": "2020-03-01",
+ "title": "海南省排污许可管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819b697220019b87d8c5cf72c0",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/5146ee16285643d88fbfeb431f57b472.docx",
+  "ossWordOfdPath": "prod/20200820/5146ee16285643d88fbfeb431f57b472.ofd",
+  "ossWordOfdSize": 150409,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b87d8c5cf72c0",
+   "title": "广州市科学技术普及条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128423d8a01c2",
+   "title": "广州市科学技术普及条例",
+   "gbrq": "2015-12-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "247f258a6a4b44be8f44e2028ab66d97",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8bd2202c23b74d6fbae1421e972900c0",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c7d397986bc84de788f0851e84f70b26",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eaddbb5f5d464ea68ee648b49a49bf41",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad6c190c442442e487a9d214c1be94b2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ebaf5c20ffd14b7b836126edc698fe48",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

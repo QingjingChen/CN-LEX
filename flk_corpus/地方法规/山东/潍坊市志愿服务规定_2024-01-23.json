@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818def527b018e072919484aa6",
+ "ossFile": {
+  "ossWordPath": "prod/20240123/03bf51e17de14bb1aaf16b762145c96d.docx",
+  "ossWordOfdPath": "prod/20240123/03bf51e17de14bb1aaf16b762145c96d.ofd",
+  "ossWordOfdSize": 101210,
+  "ossPdfPath": "prod/20240123/0694e98dd8d44b12a657a481526e70a9.pdf",
+  "ossPdfOfdPath": "prod/20240123/0694e98dd8d44b12a657a481526e70a9.ofd",
+  "ossPdfOfdSize": 1403025
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e72d71bc22917",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e72d6c7b7290d",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市志愿服务规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e72d6f4182911",
+   "title": "关于《潍坊市志愿服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e72d6dfbc29f6",
+   "title": "关于《潍坊市志愿服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2024-01-23",
+ "sxrq": "2024-03-01",
+ "title": "潍坊市志愿服务规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

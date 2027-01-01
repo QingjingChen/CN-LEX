@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808081736bb19d017424e8a2de7498",
+ "ossFile": {
+  "ossWordPath": "prod/20200724/3a9b4c60ef7d42a7a603595c7f56ea16.DOC",
+  "ossWordOfdPath": "prod/20200724/3a9b4c60ef7d42a7a603595c7f56ea16.ofd",
+  "ossWordOfdSize": 141598,
+  "ossPdfPath": "prod/20200724/ee087e8db83e4ad28b47288c3890d7ad.pdf",
+  "ossPdfOfdPath": "prod/20200724/ee087e8db83e4ad28b47288c3890d7ad.ofd",
+  "ossPdfOfdSize": 318314
+ },
+ "xgwj": [
+  {
+   "bbbs": "01cff2d4c356425d9a638eafb4e095da",
+   "title": "三明市人民代表大会常务委员会关于修改《三明市城市市容和环境卫生管理条例》等六项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a1857aa70a6c24",
+   "title": "三明市城市扬尘污染防治条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017424e8a2de7498",
+   "title": "三明市城市扬尘污染防治条例",
+   "gbrq": "2020-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182f8528c982239",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f8525a13045f",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市城市扬尘污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f852b2e02227",
+   "title": "关于《三明市城市扬尘污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f852d4540463",
+   "title": "关于《福州市文明行为促进条例》等法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2020-07-24",
+ "sxrq": "2020-10-01",
+ "title": "三明市城市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

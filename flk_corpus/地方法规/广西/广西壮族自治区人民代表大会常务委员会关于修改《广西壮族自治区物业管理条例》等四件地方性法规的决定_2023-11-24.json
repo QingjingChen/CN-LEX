@@ -1,0 +1,73 @@
+{
+ "bbbs": "9c8cce3cbcae40fbb55baab362b1fea2",
+ "ossFile": {
+  "ossWordPath": "prod/20231124/da546255783345c786cf0453dd6b1f25.docx",
+  "ossWordOfdPath": "prod/20231124/da546255783345c786cf0453dd6b1f25.ofd",
+  "ossWordOfdSize": 116876,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d5a10dfb52e54",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5a10b7832e4f",
+   "title": "自治区人民政府关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5a10a4752e4c",
+   "title": "自治区人大法制委员会关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d5a2b02be5352",
+   "title": "自治区人大法制委员会关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736ba74201744443c03802e0",
+   "title": "广西壮族自治区物业管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282986066c60",
+   "title": "广西壮族自治区边防治安管理条例"
+  },
+  {
+   "bbbs": "ff80818179faa812017a175ed6c710fd",
+   "title": "广西壮族自治区劳动人事争议调解仲裁条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d5d5e614d7",
+   "title": "广西壮族自治区道路交通安全条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2023-11-24",
+ "sxrq": "2023-11-24",
+ "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区物业管理条例》等四件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

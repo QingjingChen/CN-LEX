@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081819ff54ab801a064ef3a70097b",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/865b8b30836b40c6912ed4e6ff11ed77.docx",
+  "ossWordOfdPath": "prod/20260731/865b8b30836b40c6912ed4e6ff11ed77.ofd",
+  "ossWordOfdSize": 185127,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a064ef3a70097b",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817c92e0b4017ca1b0a8b303a6",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb42d7e10168",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4f74c968bb1a4a5fba3c4e7bb8ab657e",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c2d970a15ac34699bf2532af39b2de72",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e150d34da33948b594adbe1748fda595",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "浙江省城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

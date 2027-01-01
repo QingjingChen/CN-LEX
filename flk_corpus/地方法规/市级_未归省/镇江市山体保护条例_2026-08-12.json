@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a084f165343603",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/d9aba90bb2ef44168cd378635d1867d9.docx",
+  "ossWordOfdPath": "prod/20260812/d9aba90bb2ef44168cd378635d1867d9.ofd",
+  "ossWordOfdSize": 151845,
+  "ossPdfPath": "prod/20260812/becfd1cb97c4481ca2da4c116da351e3.PDF",
+  "ossPdfOfdPath": "prod/20260812/becfd1cb97c4481ca2da4c116da351e3.ofd",
+  "ossPdfOfdSize": 4854463
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084f165343603",
+   "title": "镇江市山体保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016cad2ac7174245",
+   "title": "镇江市山体保护条例",
+   "gbrq": "2019-08-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4b1a589098b5442e818011f84790137f",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ea8859485c2a45f6a1de48c08a6a0542",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e8c0af0987e43108466ecab61c19d97",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7d5fd17451c947809b1ce46704f1115d",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "95639dd5fde04f10951d5b8ee6ae3710",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "镇江市山体保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

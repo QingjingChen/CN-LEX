@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817c92df1f017ca1c03f327b2a",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/b78149fe537947b988b2cff135c284df.docx",
+  "ossWordOfdPath": "prod/20210930/b78149fe537947b988b2cff135c284df.ofd",
+  "ossWordOfdSize": 43944,
+  "ossPdfPath": "prod/20210930/dfd91f91f5e3462ea8220296c4cb5ac5.pdf",
+  "ossPdfOfdPath": "prod/20210930/dfd91f91f5e3462ea8220296c4cb5ac5.ofd",
+  "ossPdfOfdSize": 343208
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c92df1f017ca1c03f327b2a",
+   "title": "浙江省人民代表大会常务委员会关于政府规章设定罚款限额的规定",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285a86b919e4",
+   "title": "浙江省人民代表大会常务委员会关于政府规章设定罚款限额的规定",
+   "gbrq": "2015-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cc77460017ccb5527ff0569",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017ccb552b590515",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc952a0a22a6",
+   "title": "关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定(草案)的说明",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc953d8722aa",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017ccb552dcd053d",
+   "title": "关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定(草案)的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "浙江省人民代表大会常务委员会关于政府规章设定罚款限额的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

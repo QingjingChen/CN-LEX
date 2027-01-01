@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817b63b679017b76f7ccc225a8",
+ "ossFile": {
+  "ossWordPath": "prod/20210130/9e3ed4a480934a4295fd89837278add3.doc",
+  "ossWordOfdPath": "prod/20210130/9e3ed4a480934a4295fd89837278add3.ofd",
+  "ossWordOfdSize": 213731,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dd727fe9f2c4f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd728053a2c51",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd72817cb2b1d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-01-30",
+ "sxrq": "2021-05-01",
+ "title": "内蒙古自治区促进民族团结进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

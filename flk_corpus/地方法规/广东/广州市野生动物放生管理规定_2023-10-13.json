@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818ba42296018bb72537fd1ab8",
+ "ossFile": {
+  "ossWordPath": "prod/20231013/90e5f038993c4562a4db20fc70140c00.docx",
+  "ossWordOfdPath": "prod/20231013/90e5f038993c4562a4db20fc70140c00.ofd",
+  "ossWordOfdSize": 92673,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c19ae83980657",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c19ae215b0648",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c19ae55b2064f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c19ae3c54061b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c19ae9f0d0624",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2023-10-13",
+ "sxrq": "2023-11-01",
+ "title": "广州市野生动物放生管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

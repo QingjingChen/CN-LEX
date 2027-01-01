@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f373a73369",
+ "ossFile": {
+  "ossWordPath": "prod/20161223/b94df7dfc7834a63bafdf4b23d3cde90.docx",
+  "ossWordOfdPath": "prod/20161223/b94df7dfc7834a63bafdf4b23d3cde90.ofd",
+  "ossWordOfdSize": 151563,
+  "ossPdfPath": "prod/20161223/48c2d55722244dccad8189d30a782c72.pdf",
+  "ossPdfOfdPath": "prod/20161223/48c2d55722244dccad8189d30a782c72.ofd",
+  "ossPdfOfdSize": 367299
+ },
+ "xgwj": [
+  {
+   "bbbs": "553483598c67489d91e3341ba774ac3a",
+   "title": "河池市人民代表大会常务委员会关于修改《河池市立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dbda3b6f90bb2",
+   "title": "河池市立法条例",
+   "gbrq": "2026-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f373a73369",
+   "title": "河池市立法条例",
+   "gbrq": "2016-12-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河池市人民代表大会",
+ "gbrq": "2016-12-23",
+ "sxrq": null,
+ "title": "河池市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

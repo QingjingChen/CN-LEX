@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80808174a08a160174bf3e9e6f10e5",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/b758d152de96421f8ea3d7b397534968.doc",
+  "ossWordOfdPath": "prod/20200731/b758d152de96421f8ea3d7b397534968.ofd",
+  "ossWordOfdSize": 186152,
+  "ossPdfPath": "prod/20200731/416b4ea59f94413ebe83d16390b567eb.PDF",
+  "ossPdfOfdPath": "prod/20200731/416b4ea59f94413ebe83d16390b567eb.ofd",
+  "ossPdfOfdSize": 8788178
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198f36ecf976597",
+   "title": "江苏省妇女权益保障条例",
+   "gbrq": "2025-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174a08a160174bf3e9e6f10e5",
+   "title": "江苏省妇女权益保障条例",
+   "gbrq": "2020-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c501016306207b3e2783",
+   "title": "江苏省妇女权益保障条例",
+   "gbrq": "2018-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dc2edd1ec20e4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2eddd3720e5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2edaa8f2006",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2ede5772030",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-07-31",
+ "title": "江苏省妇女权益保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

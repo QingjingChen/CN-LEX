@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0a447ec2b5f5c",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/364ba9be69414a31b4cd523c5f10c865.docx",
+  "ossWordOfdPath": "prod/20260815/364ba9be69414a31b4cd523c5f10c865.ofd",
+  "ossWordOfdSize": 131665,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0a447ec2b5f5c",
+   "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d30c6a432164b",
+   "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8695bae3afd1487eac75136023dd0b15",
+   "title": "长沙市人民代表大会常务委员会第7号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b1bc9895f63448f852d6858a794a889",
+   "title": "《长沙市人民代表大会常务委员会关于修改〈长沙市湘江流域水污染防治条例〉等地方性法规的决定》",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eec673d8acd7424b8b9c3af432e3b4da",
+   "title": "湖南省人民代表大会常务委员会关于批准《长沙市人民代表大会常务委员会关于修改〈长沙市湘江流域水污染防治  条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf465729d13549019b5ac386b2bcb6bb",
+   "title": "关于《长沙市人民代表大会常务委员会关于修改〈长沙市湘江流域水污染防治条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3eb5c3e9a20e405d81465f36f6830de7",
+   "title": "关于《长沙市人民代表大会常务委员会关于修改〈长沙市湘江流域水污染防治条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长沙市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

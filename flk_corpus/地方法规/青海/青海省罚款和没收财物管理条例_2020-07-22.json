@@ -1,0 +1,144 @@
+{
+ "bbbs": "ff808081736ba7420174100537215874",
+ "ossFile": {
+  "ossWordPath": "prod/20200722/b32743f661174b30a074163bd37e633d.doc",
+  "ossWordOfdPath": "prod/20200722/b32743f661174b30a074163bd37e633d.ofd",
+  "ossWordOfdSize": 112639,
+  "ossPdfPath": "prod/20200722/42194a597fb74bc7bf92650d0fe11e54.pdf",
+  "ossPdfOfdPath": "prod/20200722/42194a597fb74bc7bf92650d0fe11e54.ofd",
+  "ossPdfOfdSize": 692104
+ },
+ "xgwj": [
+  {
+   "bbbs": "79e6b9b7061c4653a09a2145a29cfc76",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省罚款和没收财物管理条例》等3部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1b48ae810e90",
+   "title": "青海省罚款和没收财物管理条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420174100537215874",
+   "title": "青海省罚款和没收财物管理条例",
+   "gbrq": "2020-07-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbfd1a3cf0",
+   "title": "青海省罚款和没收财物管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d5c4da9de317b",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c4d39083168",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c4db65b3127",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c4d93e43174",
+   "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c4d8a10311d",
+   "title": "青海省人大法制委员会关于对《〈青海省预算管理条例〉等五十四部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c4d2bf13166",
+   "title": "青海省人大环境资源保护委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中环境资源保护方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c4d470f310c",
+   "title": "青海省人大财政经济委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中财经方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c4d539f3111",
+   "title": "青海省人大监察和司法委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中监察和司法方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c4d5f87304b",
+   "title": "青海省人大教科文卫委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中教科文卫方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c4d6a2a304e",
+   "title": "青海省人大民族侨务外事委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中民族侨务外事方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c4d7509304f",
+   "title": "青海省人大农牧委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中农牧方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c4d7e173172",
+   "title": "青海省人大社会建设委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中社会委职责方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-07-22",
+ "sxrq": "2020-07-22",
+ "title": "青海省罚款和没收财物管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

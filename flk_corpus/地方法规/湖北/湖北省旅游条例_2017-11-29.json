@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ea719d7016eb138504d5df7",
+ "ossFile": {
+  "ossWordPath": "prod/20171129/16689560f43b449db37c2939035027ec.doc",
+  "ossWordOfdPath": "prod/20171129/16689560f43b449db37c2939035027ec.ofd",
+  "ossWordOfdSize": 185433,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d40b077de5",
+   "title": "湖北省旅游条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb138504d5df7",
+   "title": "湖北省旅游条例",
+   "gbrq": "2017-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286b5dce29de",
+   "title": "湖北省旅游条例",
+   "gbrq": "2015-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2017-11-29",
+ "sxrq": "2017-11-29",
+ "title": "湖北省旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

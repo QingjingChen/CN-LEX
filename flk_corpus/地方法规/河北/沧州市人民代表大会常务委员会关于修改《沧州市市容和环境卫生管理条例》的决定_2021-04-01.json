@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817d99a651017dae4fc7b00cdd",
+ "ossFile": {
+  "ossWordPath": "prod/20210401/af6a6872cd144c72bcfb8692aa56b13f.doc",
+  "ossWordOfdPath": "prod/20210401/af6a6872cd144c72bcfb8692aa56b13f.ofd",
+  "ossWordOfdSize": 25572,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dae4fe5890cbd",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae4ffd680ce4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae500ecb0ce9",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae4fefc60cc0",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96c128b4c016cd25e47c516ed",
+   "title": "沧州市市容和环境卫生管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2021-04-01",
+ "sxrq": "2021-05-01",
+ "title": "沧州市人民代表大会常务委员会关于修改《沧州市市容和环境卫生管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

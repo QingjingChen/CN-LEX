@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817cbae136017ccb1f3e7a50af",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/ff701fd523ef46dd8acc21f55da2185f.docx",
+  "ossWordOfdPath": "prod/20210929/ff701fd523ef46dd8acc21f55da2185f.ofd",
+  "ossWordOfdSize": 142456,
+  "ossPdfPath": "prod/20210929/e8bcb3780b434922a40a8d9ab039ec6f.pdf",
+  "ossPdfOfdPath": "prod/20210929/e8bcb3780b434922a40a8d9ab039ec6f.ofd",
+  "ossPdfOfdSize": 1574144
+ },
+ "xgwj": [
+  {
+   "bbbs": "8348325ed2034d1caa491105ec12a635",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省水利工程管理条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb401902e789e6f10ae",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2024-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb1f3e7a50af",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612876fa6c34e6",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2011-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d13c05e540b68",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13c063100fa3",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff5c403454f3",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d13c04e960b63",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13c04663186a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

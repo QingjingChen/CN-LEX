@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b019318d454c439b3",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/f4e0a81307cb4acdb053450e4b43e489.docx",
+  "ossWordOfdPath": "prod/20240927/f4e0a81307cb4acdb053450e4b43e489.ofd",
+  "ossWordOfdSize": 149954,
+  "ossPdfPath": "prod/20240927/58130246b2b3446aa4d01e147d1451d2.pdf",
+  "ossPdfOfdPath": "prod/20240927/58130246b2b3446aa4d01e147d1451d2.ofd",
+  "ossPdfOfdSize": 609683
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01931a95571a77ea",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第三十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931a956b4e77ee",
+   "title": "关于《上海市绿色建筑条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931a957ec776cb",
+   "title": "上海市人民代表大会法制委员会关于《上海市绿色建筑条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931a95929c76cf",
+   "title": "上海市人民代表大会法制委员会关于《上海市绿色建筑条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931a95a4f077f8",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市绿色建筑条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2025-01-01",
+ "title": "上海市绿色建筑条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

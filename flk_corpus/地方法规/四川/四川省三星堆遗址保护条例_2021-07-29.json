@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817bdd7e17017bde266b4c2af4",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/19314e1c38044bab8d5ccc683eec6722.docx",
+  "ossWordOfdPath": "prod/20210729/19314e1c38044bab8d5ccc683eec6722.ofd",
+  "ossWordOfdSize": 130174,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017bf33a2f7f0b6a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf33a2a670b8a",
+   "title": "四川省人大教育科学文化卫生委员会关于《四川省三星堆遗址保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf33a28920b62",
+   "title": "四川省人大法制委员会关于《四川省三星堆遗址保护条例（草案修改稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf33a25740b85",
+   "title": "四川省人大法制委员会关于《四川省三星堆遗址保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-09-01",
+ "title": "四川省三星堆遗址保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

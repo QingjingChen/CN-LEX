@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181983198da0198551b47994ae5",
+ "ossFile": {
+  "ossWordPath": "prod/20250630/85f86ddef8bc4e7b8e33ae04adb890b0.docx",
+  "ossWordOfdPath": "prod/20250630/85f86ddef8bc4e7b8e33ae04adb890b0.ofd",
+  "ossWordOfdSize": 237311,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181983198da0198551b47994ae5",
+   "title": "珠海经济特区道路交通安全管理条例",
+   "gbrq": "2025-06-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288cb2ea431f",
+   "title": "珠海经济特区道路交通安全管理条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198d107f1fb0d2d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d13e94230d2f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d107e66d0d26",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d107de6a0d1a",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d107d74e0d1e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-06-30",
+ "sxrq": "2025-06-30",
+ "title": "珠海经济特区道路交通安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181857bbb76018584f36493113d",
+ "ossFile": {
+  "ossWordPath": "prod/20221226/806e1647201e4761b34e5719a0696b77.docx",
+  "ossWordOfdPath": "prod/20221226/806e1647201e4761b34e5719a0696b77.ofd",
+  "ossWordOfdSize": 153526,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185c378070f4037",
+   "title": "公告58号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c377e6994035",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c377d2974014",
+   "title": "省土地管理条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c377b863400f",
+   "title": "土地管理条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2022-12-26",
+ "sxrq": "2023-03-01",
+ "title": "黑龙江省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ec1a442bce",
+ "ossFile": {
+  "ossWordPath": "prod/20161202/21fcd70416e9437085aed00812b269a4.docx",
+  "ossWordOfdPath": "prod/20161202/21fcd70416e9437085aed00812b269a4.ofd",
+  "ossWordOfdSize": 143377,
+  "ossPdfPath": "prod/20161202/e1b2361982194b61b5a007c13470b6e9.PDF",
+  "ossPdfOfdPath": "prod/20161202/e1b2361982194b61b5a007c13470b6e9.ofd",
+  "ossPdfOfdSize": 3787809
+ },
+ "xgwj": [
+  {
+   "bbbs": "57b3c39730b64ce4a1acc28fe8508c9c",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省黄河防汛条例》《河南省黄河工程管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019405f7e3251c18",
+   "title": "河南省黄河防汛条例",
+   "gbrq": "2024-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec1a442bce",
+   "title": "河南省黄河防汛条例",
+   "gbrq": "2016-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2016-12-02",
+ "sxrq": null,
+ "title": "河南省黄河防汛条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

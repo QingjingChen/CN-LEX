@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286d91e42be5",
+ "ossFile": {
+  "ossWordPath": "prod/20101031/47e123f870bf4a6a86f3b92fd5cfcd17.docx",
+  "ossWordOfdPath": "prod/20101031/47e123f870bf4a6a86f3b92fd5cfcd17.ofd",
+  "ossWordOfdSize": 156210,
+  "ossPdfPath": "prod/20101031/9885b862e3b2468cba4852226ff7cec6.pdf",
+  "ossPdfOfdPath": "prod/20101031/9885b862e3b2468cba4852226ff7cec6.ofd",
+  "ossPdfOfdSize": 6734533
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981cf0ec019830004f12531d",
+   "title": "武汉市实施《中华人民共和国残疾人保障法》办法",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286d91e42be5",
+   "title": "武汉市实施《中华人民共和国残疾人保障法》办法",
+   "gbrq": "2010-10-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2010-10-31",
+ "sxrq": null,
+ "title": "武汉市实施《中华人民共和国残疾人保障法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

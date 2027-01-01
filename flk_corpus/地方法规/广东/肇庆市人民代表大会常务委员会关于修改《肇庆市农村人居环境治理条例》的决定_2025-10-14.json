@@ -1,0 +1,69 @@
+{
+ "bbbs": "b587fd37e5724535a82a998df14bb64b",
+ "ossFile": {
+  "ossWordPath": "prod/20251014/ece63963b5834cec9c647841f592b9cf.docx",
+  "ossWordOfdPath": "prod/20251014/ece63963b5834cec9c647841f592b9cf.ofd",
+  "ossWordOfdSize": 102267,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a805eae050f2d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a805e636e0f15",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a805e88cd0f21",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a805e75fb0f1b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a805ec0ed0f33",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817cdd483f017ce5b8b08f2faf",
+   "title": "肇庆市农村人居环境治理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2025-10-14",
+ "sxrq": "2025-10-14",
+ "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市农村人居环境治理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

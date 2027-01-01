@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181922894c501922d75a2850c03",
+ "ossFile": {
+  "ossWordPath": "prod/20240725/09f484259e1b41a8a00671d2378a7d54.docx",
+  "ossWordOfdPath": "prod/20240725/09f484259e1b41a8a00671d2378a7d54.ofd",
+  "ossWordOfdSize": 163468,
+  "ossPdfPath": "prod/20240725/669b47870f1f4cc1b2bf4a8b1aa5a082.pdf",
+  "ossPdfOfdPath": "prod/20240725/669b47870f1f4cc1b2bf4a8b1aa5a082.ofd",
+  "ossPdfOfdSize": 908035
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192d1e802c433dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b86611471a53",
+   "title": "关于《江西省献血条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b8660b991a6d",
+   "title": "江西省人大法制委员会关于《江西省献血条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b86605f11a6a",
+   "title": "江西省人大法制委员会关于《江西省献血条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b866220f1a7a",
+   "title": "江西省人大教育科学文化卫生委员会关于《江西省献血条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2024-07-25",
+ "sxrq": "2025-01-01",
+ "title": "江西省献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

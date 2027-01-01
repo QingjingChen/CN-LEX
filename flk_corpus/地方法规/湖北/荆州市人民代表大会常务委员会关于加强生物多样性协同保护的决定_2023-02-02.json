@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff80818187c296200187c5854738093e",
+ "ossFile": {
+  "ossWordPath": "prod/20230202/d8fe66989dde4f36a97e5382a9a0452f.doc",
+  "ossWordOfdPath": "prod/20230202/d8fe66989dde4f36a97e5382a9a0452f.ofd",
+  "ossWordOfdSize": 122877,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e1b13e1d6995413d99dd3a1262d980f4",
+   "title": "荆州市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0475accd6037e",
+   "title": "荆州市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c296200187c5854738093e",
+   "title": "荆州市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2023-02-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed55018828f5536b1cec",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018828f5197f1d89",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018828f52c9f1cca",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018828f5657b1cef",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018828f575631cd0",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018828f589811cf2",
+   "title": "审议情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018828f5996c1d99",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "荆州市人民代表大会常务委员会",
+ "gbrq": "2023-02-02",
+ "sxrq": "2023-02-02",
+ "title": "荆州市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

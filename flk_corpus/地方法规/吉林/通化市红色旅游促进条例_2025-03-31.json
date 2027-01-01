@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f127601966a7ccd7f1b3b",
+ "ossFile": {
+  "ossWordPath": "prod/20250331/f982c69de171447eb4e67243ccf54ca1.docx",
+  "ossWordOfdPath": "prod/20250331/f982c69de171447eb4e67243ccf54ca1.ofd",
+  "ossWordOfdSize": 132114,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967690c4ba0f0b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196769064000e9e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019676909e820ea8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019676908a4e0f00",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196769077750ea1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通化市人民代表大会常务委员会",
+ "gbrq": "2025-03-31",
+ "sxrq": "2025-09-01",
+ "title": "通化市红色旅游促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

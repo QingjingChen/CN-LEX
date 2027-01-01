@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f127601934dce5ffd53b5",
+ "ossFile": {
+  "ossWordPath": "prod/20191029/cf5ef6f63680487bba50c2b480243d34.docx",
+  "ossWordOfdPath": "prod/20191029/cf5ef6f63680487bba50c2b480243d34.ofd",
+  "ossWordOfdSize": 145642,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8d05d0c9eaa6499d8153b02d3592b789",
+   "title": "铜川市人民代表大会常务委员会关于修改《铜川市河道管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019348e3feb67dab",
+   "title": "铜川市河道管理条例",
+   "gbrq": "2024-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601934dce5ffd53b5",
+   "title": "铜川市河道管理条例",
+   "gbrq": "2019-10-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019351a97ac72053",
+   "title": "《铜川市河道管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019351a98f721fe9",
+   "title": "《铜川市河道管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019351a9a5551fed",
+   "title": "《铜川市河道管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019351a9b9c81ff1",
+   "title": "《铜川市河道管理条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜川市人民代表大会常务委员会",
+ "gbrq": "2019-10-29",
+ "sxrq": "2019-12-01",
+ "title": "铜川市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

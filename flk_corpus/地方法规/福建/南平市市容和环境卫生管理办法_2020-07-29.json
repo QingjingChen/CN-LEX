@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808081736bb19d017424f1735474ac",
+ "ossFile": {
+  "ossWordPath": "prod/20200729/1479af1b124f40b5951d6cc8fc5a3abe.DOC",
+  "ossWordOfdPath": "prod/20200729/1479af1b124f40b5951d6cc8fc5a3abe.ofd",
+  "ossWordOfdSize": 181979,
+  "ossPdfPath": "prod/20200729/7aa453baeb61440781e91a4b38ba3c6d.pdf",
+  "ossPdfOfdPath": "prod/20200729/7aa453baeb61440781e91a4b38ba3c6d.ofd",
+  "ossPdfOfdSize": 325740
+ },
+ "xgwj": [
+  {
+   "bbbs": "538298a70f424ae0af8e4e9ebd3c83a2",
+   "title": "南平市人民代表大会常务委员会关于修改《南平市市容和环境卫生管理办法》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a19b65652a0b38",
+   "title": "南平市市容和环境卫生管理办法",
+   "gbrq": "2026-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017424f1735474ac",
+   "title": "南平市市容和环境卫生管理办法",
+   "gbrq": "2020-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612827dd556aa8",
+   "title": "南平市市容和环境卫生管理办法",
+   "gbrq": "2017-10-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c220182f8625871226f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182f8627e84227b",
+   "title": "南平市人民代表大会常务委员会关于修改《南平市市容和环境卫生管理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f8629c7604b1",
+   "title": "福建省人民代表大会常务委员会关于批准《南平市人民代表大会常务委员会关于修改＜南平市市容和环境卫生管理办法＞的决定》的决定　",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f862bad5227a",
+   "title": "关于《南平市人民代表大会常务委员会关于修改＜南平市市容和环境卫生管理办法＞的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f862fb0604b7",
+   "title": "关于《福州市文明行为促进条例》等法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南平市人民代表大会常务委员会",
+ "gbrq": "2020-07-29",
+ "sxrq": "2020-10-01",
+ "title": "南平市市容和环境卫生管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

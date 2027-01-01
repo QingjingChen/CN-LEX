@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff808181a22bcb4901a24e3084166674",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/461a8c34331e4f029ce91078326508d2.docx",
+  "ossWordOfdPath": "prod/20220421/461a8c34331e4f029ce91078326508d2.ofd",
+  "ossWordOfdSize": 118940,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c945bf161f3445ee87e0b406fea1ff09",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019feecf99dc19df",
+   "title": "西安市土地储备条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a22bcb4901a24e3084166674",
+   "title": "西安市土地储备条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819ff541ea019ffa47d2eb1a7e",
+   "title": "西安市土地储备条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f79b231d75cbe",
+   "title": "西安市土地储备条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849f2db08df",
+   "title": "西安市土地储备条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b23d2db469c24a58a0c614d7aca475e9",
+   "title": "《西安市土地储备条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4788e5f2e5464daaa37c4210f1ccd1f5",
+   "title": "《西安市土地储备条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5a4092e3b834381ad8b3d16f3856f04",
+   "title": "《西安市土地储备条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "428aa9c9ed8346e9a6603a4eb7c4d5e8",
+   "title": "《西安市土地储备条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-06-01",
+ "title": "西安市土地储备条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

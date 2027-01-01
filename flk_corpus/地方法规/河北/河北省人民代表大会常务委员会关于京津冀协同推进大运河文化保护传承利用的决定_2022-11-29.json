@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181842c261c01857625af651aa4",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/e23808e9aaca4c51975e203d73dfe66a.docx",
+  "ossWordOfdPath": "prod/20221129/e23808e9aaca4c51975e203d73dfe66a.ofd",
+  "ossWordOfdSize": 88624,
+  "ossPdfPath": "prod/20221129/8cd9576c90514fd3a35b65d963e48bb3.pdf",
+  "ossPdfOfdPath": "prod/20221129/8cd9576c90514fd3a35b65d963e48bb3.ofd",
+  "ossPdfOfdSize": 744292
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185b37e2b121b78",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b37df9481b72",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b37ddc691b6e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2023-01-01",
+ "title": "河北省人民代表大会常务委员会关于京津冀协同推进大运河文化保护传承利用的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

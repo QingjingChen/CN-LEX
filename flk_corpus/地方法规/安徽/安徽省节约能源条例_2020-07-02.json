@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808081736bb19d01744c32d8c408ba",
+ "ossFile": {
+  "ossWordPath": "prod/20200702/a276a14cda4240a8ae09a546a9c2d103.docx",
+  "ossWordOfdPath": "prod/20200702/a276a14cda4240a8ae09a546a9c2d103.ofd",
+  "ossWordOfdSize": 158021,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01744c32d8c408ba",
+   "title": "安徽省节约能源条例",
+   "gbrq": "2020-07-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c82dd0090e",
+   "title": "安徽省节约能源条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bffc8be0774ee",
+   "title": "公告28",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffc8f1ff756c",
+   "title": "关于《安徽省节约能源条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffc8dbd774f2",
+   "title": "关于《安徽省节约能源条例（修订草案）审议结果的报告》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffc90d7f74f8",
+   "title": "（2）关于《安徽省节约能源条例（修订草案）》审查意见的汇报",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffc9229774fd",
+   "title": "（2）关于《安徽省节约能源条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-07-02",
+ "sxrq": "2020-09-01",
+ "title": "安徽省节约能源条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

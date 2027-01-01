@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816f65c379016f835395f22ff7",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/2bc5281d34524aa3a9cd4a1ec8736e1f.doc",
+  "ossWordOfdPath": "prod/20190731/2bc5281d34524aa3a9cd4a1ec8736e1f.ofd",
+  "ossWordOfdSize": 268121,
+  "ossPdfPath": "prod/20190731/8eb708b31e1345929b85eca6735e0a65.pdf",
+  "ossPdfOfdPath": "prod/20190731/8eb708b31e1345929b85eca6735e0a65.ofd",
+  "ossPdfOfdSize": 674241
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c6ec80e4eb1498aa50e4905440155fb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189e35e49018a1b15e5757fde",
+   "title": "辽宁省优化营商环境条例",
+   "gbrq": "2023-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f65c379016f835395f22ff7",
+   "title": "辽宁省优化营商环境条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612825e7226856",
+   "title": "辽宁省优化营商环境条例",
+   "gbrq": "2016-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-10-01",
+ "title": "辽宁省优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

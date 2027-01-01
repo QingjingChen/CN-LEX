@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181842c261c0185767926541cd4",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/0486a428cde848b08845b87c11b76e65.docx",
+  "ossWordOfdPath": "prod/20221201/0486a428cde848b08845b87c11b76e65.ofd",
+  "ossWordOfdSize": 116423,
+  "ossPdfPath": "prod/20221201/b19a66f382154e0c844a8a6eca1cb707.pdf",
+  "ossPdfOfdPath": "prod/20221201/b19a66f382154e0c844a8a6eca1cb707.ofd",
+  "ossPdfOfdSize": 649000
+ },
+ "xgwj": [
+  {
+   "bbbs": "d11301913cf841af9abf8f8b1bc079cb",
+   "title": "普洱市人民代表大会常务委员会关于修改《普洱市古茶树资源保护条例》《普洱市景迈山古茶林文化景观保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a2a1bc9d810af9",
+   "title": "普洱市景迈山古茶林文化景观保护条例",
+   "gbrq": "2026-12-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c0185767926541cd4",
+   "title": "普洱市景迈山古茶林文化景观保护条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185b53a78051e3e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b53a34251e36",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b53a4f521de1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b53a99611ded",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "普洱市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "普洱市景迈山古茶林文化景观保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

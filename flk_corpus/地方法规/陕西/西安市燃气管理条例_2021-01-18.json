@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80808177e75f88017869090ae81cb4",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/d408ca72b60f432a844a4eb3f637be95.docx",
+  "ossWordOfdPath": "prod/20210118/d408ca72b60f432a844a4eb3f637be95.ofd",
+  "ossWordOfdSize": 186956,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601944f24ab182a8c",
+   "title": "西安市燃气管理条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f88017869090ae81cb4",
+   "title": "西安市燃气管理条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd98625017fda7054662327",
+   "title": "西安市燃气管理条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e1710d205b",
+   "title": "西安市燃气管理条例",
+   "gbrq": "2013-05-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201958db7751b7be8",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958db788c85d0c",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958db7b1505d10",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958db7c4375d13",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201958db79cb07bf0",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593ccc834651c",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市燃气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

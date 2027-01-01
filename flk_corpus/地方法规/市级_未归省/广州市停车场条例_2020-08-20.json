@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181927f12760193b979b2dd779f",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/c47eed46e37c47a39924b981a6dc76fa.docx",
+  "ossWordOfdPath": "prod/20200820/c47eed46e37c47a39924b981a6dc76fa.ofd",
+  "ossWordOfdSize": 200329,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ad76ab67a9c48458267a167ff55635c",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bde326b555f68",
+   "title": "广州市停车场条例",
+   "gbrq": "2025-12-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cea66e8017cfee0e6c447a2",
+   "title": "广州市停车场条例",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193b979b2dd779f",
+   "title": "广州市停车场条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0163428574ef42c4",
+   "title": "广州市停车场条例",
+   "gbrq": "2018-04-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e00fbc00dc254408a01df3b0e5e2b375",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "df94f5e05b3141d0b62f2292693d8824",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "04ceb213489d442ea32ce3b2fa29786c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "add6ec9959ac443ca1c8160e2170752f",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2857579a8084d2d8a835e431bb77928",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f52b0e31c9b446118988e504705c2ec8",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市停车场条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081818c3ce31f018cfcee7a1e4c13",
+ "ossFile": {
+  "ossWordPath": "prod/20180412/ab224dd0ce614204a98935a4a0091df4.docx",
+  "ossWordOfdPath": "prod/20180412/ab224dd0ce614204a98935a4a0091df4.ofd",
+  "ossWordOfdSize": 117182,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cfceee4844b19",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfceea6b44c17",
+   "title": "关于批准《邯郸市人民代表大会常务委员会 关于修改〈邯郸市城市绿化条例〉等九件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfceeba8e288c",
+   "title": "关于修改《邯郸市城市绿化条例》等九件地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfceef6114c1d",
+   "title": "关于《邯郸市人民代表大会常务委员会关于修改〈邯郸市城市绿化条例〉等九件地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612868df142786",
+   "title": "邯郸市城市供水用水管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281989fd5a64",
+   "title": "邯郸市城市排水与污水处理条例"
+  },
+  {
+   "bbbs": "ff8081817d283644017d3212658d25e0",
+   "title": "邯郸市居住证条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612816711f572b",
+   "title": "邯郸市城市市容和环境卫生条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281685385737",
+   "title": "邯郸市水网建设与保护条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612812b05b5336",
+   "title": "邯郸市建筑垃圾处置条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286989d52823",
+   "title": "邯郸市客运出租汽车管理条例"
+  },
+  {
+   "bbbs": "ff8081818c24e05b018ccd7abbbc7d56",
+   "title": "邯郸市城市供热条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2018-04-12",
+ "sxrq": "2018-05-01",
+ "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市绿化条例》等九件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

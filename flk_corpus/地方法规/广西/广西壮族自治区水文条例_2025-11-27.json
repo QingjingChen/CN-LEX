@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819aedd494019b074ce81438fd",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/07e7456c94264ec4a0b1def6422ac2f4.docx",
+  "ossWordOfdPath": "prod/20251127/07e7456c94264ec4a0b1def6422ac2f4.ofd",
+  "ossWordOfdSize": 128293,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b074ce81438fd",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef5a243073361",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb156fc05641f",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f2aa103288",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2007-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e241ddb4197b4a11b710df2d8f2baade",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4525061a462c4df5aeadb0439d95bf31",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区水利工程管理条例》等九件地方性法规的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae41e53de05e4d12a7ca7415ef160198",
+   "title": "自治区人大常委会主任会议关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c0df8bd982d4a3aa4ff898172b7caff",
+   "title": "自治区人大法制委员会关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2025-11-27",
+ "title": "广西壮族自治区水文条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

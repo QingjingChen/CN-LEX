@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808177e75f88017862072f670673",
+ "ossFile": {
+  "ossWordPath": "prod/20210225/00798c3c53144a44bda42d43f4f0f4dd.doc",
+  "ossWordOfdPath": "prod/20210225/00798c3c53144a44bda42d43f4f0f4dd.ofd",
+  "ossWordOfdSize": 115586,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0478e0a2479a5",
+   "title": "武汉市城市节约用水条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b262901822369637e232c",
+   "title": "武汉市城市节约用水条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f88017862072f670673",
+   "title": "武汉市城市节约用水条例",
+   "gbrq": "2021-02-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280f28cb4f88",
+   "title": "武汉市城市节约用水条例",
+   "gbrq": "2005-01-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2021-02-25",
+ "sxrq": "2021-02-25",
+ "title": "武汉市城市节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

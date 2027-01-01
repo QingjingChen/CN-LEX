@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e286192173",
+ "ossFile": {
+  "ossWordPath": "prod/20160418/c9e27ad6b1ff4aaea7880ac4a9a19c88.docx",
+  "ossWordOfdPath": "prod/20160418/c9e27ad6b1ff4aaea7880ac4a9a19c88.ofd",
+  "ossWordOfdSize": 137123,
+  "ossPdfPath": "prod/20160418/33c687301a1245fb82379c03d3cead23.pdf",
+  "ossPdfOfdPath": "prod/20160418/33c687301a1245fb82379c03d3cead23.ofd",
+  "ossPdfOfdSize": 498940
+ },
+ "xgwj": [
+  {
+   "bbbs": "a426dc798860413faedd2f76f80899e0",
+   "title": "百色市人民代表大会常务委员会关于修改《百色市立法条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b5e239c019b684d02c22acc",
+   "title": "百色市立法条例",
+   "gbrq": "2025-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e286192173",
+   "title": "百色市立法条例",
+   "gbrq": "2016-04-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "百色市人民代表大会",
+ "gbrq": "2016-04-18",
+ "sxrq": null,
+ "title": "百色市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

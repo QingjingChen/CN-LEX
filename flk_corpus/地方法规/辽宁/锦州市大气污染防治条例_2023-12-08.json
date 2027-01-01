@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff8081818c24df58018cf8474d153935",
+ "ossFile": {
+  "ossWordPath": "prod/20231208/a3837294d789470bbc6eadbb57024e2a.docx",
+  "ossWordOfdPath": "prod/20231208/a3837294d789470bbc6eadbb57024e2a.ofd",
+  "ossWordOfdSize": 115812,
+  "ossPdfPath": "prod/20231208/1fac66df350849bdb73c93d9372a6294.pdf",
+  "ossPdfOfdPath": "prod/20231208/1fac66df350849bdb73c93d9372a6294.ofd",
+  "ossPdfOfdSize": 748034
+ },
+ "xgwj": [
+  {
+   "bbbs": "3c6a0e670d844997bb6f96661fca88ad",
+   "title": "锦州市人民代表大会常务委员会关于修改《锦州市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0bd9e01a779cb",
+   "title": "锦州市大气污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018cf8474d153935",
+   "title": "锦州市大气污染防治条例",
+   "gbrq": "2023-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a016483291986016e",
+   "title": "锦州市大气污染防治条例",
+   "gbrq": "2018-02-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d2afce4fe752d",
+   "title": "《锦州市人民代表大会常务委员会关于修改〈锦州市大气污染防治条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d3402db425ca5",
+   "title": "锦州市人民代表大会常务委员会关于修改《锦州市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2afcca4f76af",
+   "title": "锦州市大气污染防治条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2afcd8a876b7",
+   "title": "《锦州市大气污染防治条例修正案（草案）》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2afcd32f76b5",
+   "title": "《锦州市大气污染防治条例修正案（草案）》修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2afcceba76b3",
+   "title": "《锦州市大气污染防治条例修正案（草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2afcea597530",
+   "title": "锦州市大气污染防治条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "锦州市人民代表大会常务委员会",
+ "gbrq": "2023-12-08",
+ "sxrq": "2024-01-01",
+ "title": "锦州市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

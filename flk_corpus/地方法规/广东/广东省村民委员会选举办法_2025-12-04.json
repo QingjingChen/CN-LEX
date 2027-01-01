@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819b5e1d61019b695b683c3819",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/b63bf555ba2c4b9ab144496c886d7e35.docx",
+  "ossWordOfdPath": "prod/20251204/b63bf555ba2c4b9ab144496c886d7e35.ofd",
+  "ossWordOfdSize": 165422,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b5e1d61019b695b683c3819",
+   "title": "广东省村民委员会选举办法",
+   "gbrq": "2025-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd4017554c378ad2287",
+   "title": "广东省村民委员会选举办法",
+   "gbrq": "2020-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612841f4ea0178",
+   "title": "广东省村民委员会选举办法",
+   "gbrq": "2010-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "edd3b9b956f645e8979f9a29ec811dfc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "849ef9cb78954d16b80eaa4ac95552b2",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9dc8f137affc43bf98e3b1810f27264d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3eb006556f194b0788ce0ebd0d3d1013",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2026-01-01",
+ "title": "广东省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

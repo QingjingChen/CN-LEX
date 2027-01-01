@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818c24df58018c43c1fdb767fa",
+ "ossFile": {
+  "ossWordPath": "prod/20231202/4d7829455a604555b7d59cabd17da31b.docx",
+  "ossWordOfdPath": "prod/20231202/4d7829455a604555b7d59cabd17da31b.ofd",
+  "ossWordOfdSize": 199240,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c43c1fdb767fa",
+   "title": "乐东黎族自治县自治条例",
+   "gbrq": "2023-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286cb7142b1a",
+   "title": "乐东黎族自治县自治条例",
+   "gbrq": "2007-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d0b1052225521",
+   "title": "公告乐东修改自治条例",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d11957d643cea",
+   "title": "乐东黎族自治县人民代表大会关于修改《乐东黎族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0b10356e5686",
+   "title": "修改乐东自治条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0b10461f568f",
+   "title": "关于修改乐东自治条例决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0b10408c3315",
+   "title": "修改乐东自治条例决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0b103d31551c",
+   "title": "修改乐东自治条例决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乐东黎族自治县人民代表大会",
+ "gbrq": "2023-12-02",
+ "sxrq": "2023-12-02",
+ "title": "乐东黎族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

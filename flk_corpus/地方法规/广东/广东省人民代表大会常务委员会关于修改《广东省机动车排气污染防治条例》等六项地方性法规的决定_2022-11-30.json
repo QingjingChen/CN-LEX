@@ -1,0 +1,81 @@
+{
+ "bbbs": "38eb6425f17144568e5d910ab75e71d6",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/981bbcba358a4b87890e564780880b59.docx",
+  "ossWordOfdPath": "prod/20221130/981bbcba358a4b87890e564780880b59.ofd",
+  "ossWordOfdSize": 123450,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc786601854ccec9e921e0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854ccedf0d21dd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854ccf014821e2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854ccf131e21f1",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808175265dd4017563ee38bf2e25",
+   "title": "广东省机动车排气污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167f8d26acf6833",
+   "title": "广东省固体废物污染环境防治条例"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f22456d330367",
+   "title": "广东省散居少数民族权益保障条例"
+  },
+  {
+   "bbbs": "ff808081752b7d430176608b6b357688",
+   "title": "广东省湿地保护条例"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f223d6c9502e6",
+   "title": "广东省环境保护条例"
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ba0cfe11252b",
+   "title": "广东省大气污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省机动车排气污染防治条例》等六项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

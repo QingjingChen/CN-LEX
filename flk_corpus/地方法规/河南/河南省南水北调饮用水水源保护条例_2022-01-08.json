@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e9b2546017ed918bacd267e",
+ "ossFile": {
+  "ossWordPath": "prod/20220108/c12ee9680db74eba909bcee230874271.doc",
+  "ossWordOfdPath": "prod/20220108/c12ee9680db74eba909bcee230874271.ofd",
+  "ossWordOfdSize": 183714,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040e1cbc646d3",
+   "title": "河南省南水北调饮用水水源保护条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b2546017ed918bacd267e",
+   "title": "河南省南水北调饮用水水源保护条例",
+   "gbrq": "2022-01-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017eecd1313d1d98",
+   "title": "河南省人民代表大会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eecd110951d92",
+   "title": "关于《河南省南水北调饮用水水源保护条例（草案）》的说明（常委会）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eecd11ccd1d95",
+   "title": "关于《河南省南水北调饮用水水源保护条例（草案）》的说明(人代会)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eecd10a7020ba",
+   "title": "关于《河南省南水北调饮用水水源保护条例（草案）》审议修改情况的报告 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017eecd0f3b721c6",
+   "title": "关于《河南省南水北调饮用水水源保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会",
+ "gbrq": "2022-01-08",
+ "sxrq": "2022-03-01",
+ "title": "河南省南水北调饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

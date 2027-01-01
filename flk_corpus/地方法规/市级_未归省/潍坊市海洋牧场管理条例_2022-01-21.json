@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817f420ac8017f71cf62e44178",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/87c3a5a5792146349b11b21c206394d5.docx",
+  "ossWordOfdPath": "prod/20220121/87c3a5a5792146349b11b21c206394d5.ofd",
+  "ossWordOfdSize": 142914,
+  "ossPdfPath": "prod/20220121/cb462f475e014839864f08f445039159.pdf",
+  "ossPdfOfdPath": "prod/20220121/cb462f475e014839864f08f445039159.ofd",
+  "ossPdfOfdSize": 2961695
+ },
+ "xgwj": [
+  {
+   "bbbs": "be34b48fff334b47a315fe2c9c084098",
+   "title": "潍坊市人民代表大会常务委员会关于修改《潍坊市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a023dfc8f36839",
+   "title": "潍坊市海洋牧场管理条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f71cf62e44178",
+   "title": "潍坊市海洋牧场管理条例",
+   "gbrq": "2022-01-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017fa62ee4f81ff1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa62f311a2076",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市海洋牧场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa62ef4811ff6",
+   "title": "关于《潍坊市海洋牧场管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8677e46609b24c2eb13073522eda48bb",
+   "title": "关于《潍坊市海洋牧场管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-05-01",
+ "title": "潍坊市海洋牧场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

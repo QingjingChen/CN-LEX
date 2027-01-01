@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817e5817ac017e755e12c12643",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/814e59f562f34ccc9034e00cd90e8c90.docx",
+  "ossWordOfdPath": "prod/20211203/814e59f562f34ccc9034e00cd90e8c90.ofd",
+  "ossWordOfdSize": 176478,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e5817ac017e755e12c12643",
+   "title": "长春市城市供热管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819014e99a019015f9489c0bb7",
+   "title": "长春市城市供热管理条例",
+   "gbrq": "2021-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167bbb2fc64274e",
+   "title": "长春市城市供热管理条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d656f30191dab733490182",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dab7373e0180",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dab722750170",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dab727b60174",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市城市供热管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

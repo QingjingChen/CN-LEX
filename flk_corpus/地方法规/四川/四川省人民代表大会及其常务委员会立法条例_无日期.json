@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612821ba3e6389",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/27c0b2e2828c4f258e423a51d774f0d5.docx",
+  "ossWordOfdPath": "prod/19700101/27c0b2e2828c4f258e423a51d774f0d5.ofd",
+  "ossWordOfdSize": 133340,
+  "ossPdfPath": "prod/19700101/253d0031006a47588085865e1ee98b2d.pdf",
+  "ossPdfOfdPath": "prod/19700101/253d0031006a47588085865e1ee98b2d.ofd",
+  "ossPdfOfdSize": 11536017
+ },
+ "xgwj": [
+  {
+   "bbbs": "b4cd1002d7754ec2a300fc7f6fd0a524",
+   "title": "四川省人民代表大会关于修改《四川省人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018dc028d4f20157",
+   "title": "四川省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2024-01-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612821ba3e6389",
+   "title": "四川省人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

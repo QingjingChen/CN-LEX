@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818191504445019169ae8b61372e",
+ "ossFile": {
+  "ossWordPath": "prod/20240730/00926aa323674331961f28334e294e75.docx",
+  "ossWordOfdPath": "prod/20240730/00926aa323674331961f28334e294e75.ofd",
+  "ossWordOfdSize": 242035,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191504445019169ae8b61372e",
+   "title": "秦皇岛市物业管理条例",
+   "gbrq": "2024-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181842c261c0185763abe181b46",
+   "title": "秦皇岛市物业管理条例",
+   "gbrq": "2022-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601657a60ef360a9c",
+   "title": "秦皇岛市物业管理条例",
+   "gbrq": "2018-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db1044019208e9a32b0c85",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401920d3aa6ab0dfa",
+   "title": "关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191dfd71722022e",
+   "title": "关于批准《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191dfd7420b01fe",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191dfd72bd101fa",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2024-07-30",
+ "sxrq": "2024-07-30",
+ "title": "秦皇岛市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

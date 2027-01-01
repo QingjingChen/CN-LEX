@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54ab801a0853ce9a02d7f",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/7ae5efb3bcaa4a36bfd57509451595f5.docx",
+  "ossWordOfdPath": "prod/20260812/7ae5efb3bcaa4a36bfd57509451595f5.ofd",
+  "ossWordOfdSize": 186377,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0853ce9a02d7f",
+   "title": "蚌埠市城市管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818f19d70e018f51f419631501",
+   "title": "蚌埠市城市管理条例",
+   "gbrq": "2024-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281e21795f6d",
+   "title": "蚌埠市城市管理条例",
+   "gbrq": "2017-08-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8ffb3458979f428689f4cd206ed94815",
+   "title": "蚌埠市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f8786ab9778145fabd6ef9918d23d0b7",
+   "title": "蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8abd7c6ec25485394235dfcd3cb86a3",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7926fb1de6b244f694aa443a12fa0af3",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bb563e1f5d6b4ef68dccd50d68b0d015",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7263c6885ae64b7386f9eb0090532b0f",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "蚌埠市城市管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

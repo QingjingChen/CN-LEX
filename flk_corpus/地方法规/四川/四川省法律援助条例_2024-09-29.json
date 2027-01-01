@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f0e7b0192b32afa95762a",
+ "ossFile": {
+  "ossWordPath": "prod/20240929/e8598c6017c741db9243f51aad84a8bb.docx",
+  "ossWordOfdPath": "prod/20240929/e8598c6017c741db9243f51aad84a8bb.ofd",
+  "ossWordOfdSize": 111707,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192b32afa95762a",
+   "title": "四川省法律援助条例",
+   "gbrq": "2024-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a74c098ae05f3",
+   "title": "四川省法律援助条例",
+   "gbrq": "2021-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128739f743194",
+   "title": "四川省法律援助条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192ff7ee0925cea",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第50号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff7eb8265ce3",
+   "title": "关于《四川省法律援助条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff7ea4855ba1",
+   "title": "关于《四川省法律援助条例（修订草案修改稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff7e90bf5ce0",
+   "title": "关于《四川省法律援助条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2024-09-29",
+ "sxrq": "2025-01-01",
+ "title": "四川省法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

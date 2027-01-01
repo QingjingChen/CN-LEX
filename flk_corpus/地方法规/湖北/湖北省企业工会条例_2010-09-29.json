@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612810f452515d",
+ "ossFile": {
+  "ossWordPath": "prod/20100929/f422f072f8a24abbb7e3ac8354be0766.docx",
+  "ossWordOfdPath": "prod/20100929/f422f072f8a24abbb7e3ac8354be0766.ofd",
+  "ossWordOfdSize": 131307,
+  "ossPdfPath": "prod/20100929/0d90dd7e8fec4d50b0c91497401c7eae.pdf",
+  "ossPdfOfdPath": "prod/20100929/0d90dd7e8fec4d50b0c91497401c7eae.ofd",
+  "ossPdfOfdSize": 190004
+ },
+ "xgwj": [
+  {
+   "bbbs": "1f6ba6febc6a47a3b5eda0a4fd96c9c8",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019614a1b28b54c8",
+   "title": "湖北省企业工会条例",
+   "gbrq": "2025-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612810f452515d",
+   "title": "湖北省企业工会条例",
+   "gbrq": "2010-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2010-09-29",
+ "sxrq": null,
+ "title": "湖北省企业工会条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181d8254f018215c40ace4b81",
+ "ossFile": {
+  "ossWordPath": "prod/20220629/bc9ccbd1c8c74db2afb2fc1cdeb578d4.docx",
+  "ossWordOfdPath": "prod/20220629/bc9ccbd1c8c74db2afb2fc1cdeb578d4.ofd",
+  "ossWordOfdSize": 126921,
+  "ossPdfPath": "prod/20220629/692e29876e0447b0b57bb5bba3e35e71.pdf",
+  "ossPdfOfdPath": "prod/20220629/692e29876e0447b0b57bb5bba3e35e71.ofd",
+  "ossPdfOfdSize": 580278
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181826807490182a07a0e821340",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181829197770182a07963c90221",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182a0799d702b5d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182a079810b2b5b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "怒江傈僳族自治州人民代表大会",
+ "gbrq": "2022-06-29",
+ "sxrq": "2022-10-01",
+ "title": "云南省怒江傈僳族自治州林业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

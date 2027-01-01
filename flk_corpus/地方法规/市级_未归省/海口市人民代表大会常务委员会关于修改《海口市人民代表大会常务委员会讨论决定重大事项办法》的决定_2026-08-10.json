@@ -1,0 +1,69 @@
+{
+ "bbbs": "2e7baf24f7c7416ca35c4c90d963a632",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/b1336167a00b4068a1fd1a5f6e50a5ea.docx",
+  "ossWordOfdPath": "prod/20260810/b1336167a00b4068a1fd1a5f6e50a5ea.ofd",
+  "ossWordOfdSize": 95473,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "52de9b6bbf6e41e68f49c77a5cf4c075",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bcac86501a234c389288066743a4551c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "087282624c0246f58f57e5afeaef5dfb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a47f72461e5e4fae872cb60234c9dae1",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2109bf7400604bf2b1535972e698c3db",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280db8264e28",
+   "title": "海口市人民代表大会常务委员会讨论决定重大事项办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-10",
+ "title": "海口市人民代表大会常务委员会关于修改《海口市人民代表大会常务委员会讨论决定重大事项办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

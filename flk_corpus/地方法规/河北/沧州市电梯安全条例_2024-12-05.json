@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f09310193afcf8c6e2aa1",
+ "ossFile": {
+  "ossWordPath": "prod/20241205/12edb655c4ad452a85a3433eeaeceb7b.docx",
+  "ossWordOfdPath": "prod/20241205/12edb655c4ad452a85a3433eeaeceb7b.ofd",
+  "ossWordOfdSize": 170041,
+  "ossPdfPath": "prod/20241205/208fd95914ec4288b8586f61274b2606.pdf",
+  "ossPdfOfdPath": "prod/20241205/208fd95914ec4288b8586f61274b2606.ofd",
+  "ossPdfOfdSize": 478518
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193dd931c7c6938",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dd92cf436928",
+   "title": "关于批准《沧州市电梯安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dd9309f46935",
+   "title": "关于《沧州市电梯安全条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dd92e45b68e4",
+   "title": "关于《沧州市电梯安全条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dd92f6c36930",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2024-12-05",
+ "sxrq": "2025-01-01",
+ "title": "沧州市电梯安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

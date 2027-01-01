@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cb2db40b7f",
+ "ossFile": {
+  "ossWordPath": "prod/20131008/0d811ce08a8f4c0fb84773153f503f7b.docx",
+  "ossWordOfdPath": "prod/20131008/0d811ce08a8f4c0fb84773153f503f7b.ofd",
+  "ossWordOfdSize": 168857,
+  "ossPdfPath": "prod/20131008/ab9f9ae81bd840458ee7c1db551d8db1.PDF",
+  "ossPdfOfdPath": "prod/20131008/ab9f9ae81bd840458ee7c1db551d8db1.ofd",
+  "ossPdfOfdSize": 2419770
+ },
+ "xgwj": [
+  {
+   "bbbs": "9e2fcc430bee4dfe8f73cd53deacd2c6",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b6b8423018b6ef931600a92",
+   "title": "徐州市城市绿化条例",
+   "gbrq": "2023-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb2db40b7f",
+   "title": "徐州市城市绿化条例",
+   "gbrq": "2013-10-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2013-10-08",
+ "sxrq": null,
+ "title": "徐州市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

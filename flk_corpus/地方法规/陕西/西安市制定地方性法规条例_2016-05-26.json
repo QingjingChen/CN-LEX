@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612849f7e508e4",
+ "ossFile": {
+  "ossWordPath": "prod/20160526/2235f676dd644feb88e76340ea25f1fd.docx",
+  "ossWordOfdPath": "prod/20160526/2235f676dd644feb88e76340ea25f1fd.ofd",
+  "ossWordOfdSize": 125115,
+  "ossPdfPath": "prod/20160526/b47879c018ea4a5c9667b0fbd4a5386f.pdf",
+  "ossPdfOfdPath": "prod/20160526/b47879c018ea4a5c9667b0fbd4a5386f.ofd",
+  "ossPdfOfdSize": 6701467
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f48d8de017fa690ed3d21a2",
+   "title": "西安市人民代表大会关于修改《西安市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7ecd4019913a7eb30025f",
+   "title": "西安市地方立法条例",
+   "gbrq": "2025-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f79d94c52073d",
+   "title": "西安市制定地方性法规条例",
+   "gbrq": "2021-05-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849f7e508e4",
+   "title": "西安市制定地方性法规条例",
+   "gbrq": "2016-05-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会",
+ "gbrq": "2016-05-26",
+ "sxrq": "2016-05-26",
+ "title": "西安市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

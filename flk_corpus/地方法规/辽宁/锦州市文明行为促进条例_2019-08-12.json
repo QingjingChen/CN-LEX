@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101710537fd116df8",
+ "ossFile": {
+  "ossWordPath": "prod/20190812/86f4c25572534c3184c9c052e3ca3f2f.doc",
+  "ossWordOfdPath": "prod/20190812/86f4c25572534c3184c9c052e3ca3f2f.ofd",
+  "ossWordOfdSize": 140152,
+  "ossPdfPath": "prod/20190812/c4959ec6051c43eaa4e3b42b7b49bb24.pdf",
+  "ossPdfOfdPath": "prod/20190812/c4959ec6051c43eaa4e3b42b7b49bb24.ofd",
+  "ossPdfOfdSize": 632480
+ },
+ "xgwj": [
+  {
+   "bbbs": "3c6a0e670d844997bb6f96661fca88ad",
+   "title": "锦州市人民代表大会常务委员会关于修改《锦州市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0bd9eed8779db",
+   "title": "锦州市文明行为促进条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101710537fd116df8",
+   "title": "锦州市文明行为促进条例",
+   "gbrq": "2019-08-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "锦州市人民代表大会常务委员会",
+ "gbrq": "2019-08-12",
+ "sxrq": "2019-09-01",
+ "title": "锦州市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

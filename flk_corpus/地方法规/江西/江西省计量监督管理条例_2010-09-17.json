@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612859d28a1935",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/32542027b722497a9b129a9bd5f18de1.docx",
+  "ossWordOfdPath": "prod/20100917/32542027b722497a9b129a9bd5f18de1.ofd",
+  "ossWordOfdSize": 139778,
+  "ossPdfPath": "prod/20100917/efd44927d4354d51b7ef25daa69b1cbf.pdf",
+  "ossPdfOfdPath": "prod/20100917/efd44927d4354d51b7ef25daa69b1cbf.ofd",
+  "ossPdfOfdSize": 3289862
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d410191d9d3c4a30b0e",
+   "title": "江西省计量监督管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612859d28a1935",
+   "title": "江西省计量监督管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": "2010-09-17",
+ "title": "江西省计量监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

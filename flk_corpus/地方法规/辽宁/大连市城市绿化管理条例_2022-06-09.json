@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff80818181d821ec01821a8c6cea7ecc",
+ "ossFile": {
+  "ossWordPath": "prod/20220609/d335ec0301764ca08a0174a495f4a352.docx",
+  "ossWordOfdPath": "prod/20220609/d335ec0301764ca08a0174a495f4a352.ofd",
+  "ossWordOfdSize": 144001,
+  "ossPdfPath": "prod/20220609/d7ec3f93114d488b97ab9a55c145cb80.pdf",
+  "ossPdfOfdPath": "prod/20220609/d7ec3f93114d488b97ab9a55c145cb80.ofd",
+  "ossPdfOfdSize": 529814
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181d821ec01821a8c6cea7ecc",
+   "title": "大连市城市绿化管理条例",
+   "gbrq": "2022-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e18101727d48cdaf7b16",
+   "title": "大连市城市绿化管理条例",
+   "gbrq": "2020-04-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612869453d27e3",
+   "title": "大连市城市绿化管理条例",
+   "gbrq": "2005-12-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182edee5c0182f3b64eed0293",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fe1b236615d31",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f3b55e37028a",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182f3b5d84a2075",
+   "title": "关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f3b5fdf2028d",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f3b59bfa2075",
+   "title": "关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2022-06-09",
+ "sxrq": "2022-06-09",
+ "title": "大连市城市绿化管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

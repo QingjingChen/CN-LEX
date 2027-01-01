@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081819b697220019b720bac0c52a7",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/4605846245a04befa845ab4e0029ba3a.docx",
+  "ossWordOfdPath": "prod/20251127/4605846245a04befa845ab4e0029ba3a.ofd",
+  "ossWordOfdSize": 158808,
+  "ossPdfPath": "prod/20251127/f17076c23f0d40c181b4f5cfb7801556.PDF",
+  "ossPdfOfdPath": "prod/20251127/f17076c23f0d40c181b4f5cfb7801556.ofd",
+  "ossPdfOfdSize": 5475912
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06bbf264a4832",
+   "title": "江苏省实施《中华人民共和国森林法》办法",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019b720bac0c52a7",
+   "title": "江苏省实施《中华人民共和国森林法》办法",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612892a144493f",
+   "title": "江苏省实施《中华人民共和国森林法》办法",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283e193d7d95",
+   "title": "江苏省实施《中华人民共和国森林法》办法",
+   "gbrq": "2004-06-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0029d2e00e7d407694eeca1d6d0d6c68",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省学生体质健康促进条例》等两件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "991e32b88ec34546b34f9c040f2d30b3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省学生体质健康促进条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b21a7593bf144274852723ab09956020",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省学生体质健康促进条例》等两件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ebc8c82cfda43c2834275e82ea565ca",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省学生体质健康促进条例》等两件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2025-11-27",
+ "title": "江苏省实施《中华人民共和国森林法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

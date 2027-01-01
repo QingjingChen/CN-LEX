@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081818def527b018df8d96d4838be",
+ "ossFile": {
+  "ossWordPath": "prod/20240120/c28e0a64c52f4bf7a14bde466d891f66.docx",
+  "ossWordOfdPath": "prod/20240120/c28e0a64c52f4bf7a14bde466d891f66.ofd",
+  "ossWordOfdSize": 191881,
+  "ossPdfPath": "prod/20240120/07c6e42c8e744713a365273c32ebb3e1.pdf",
+  "ossPdfOfdPath": "prod/20240120/07c6e42c8e744713a365273c32ebb3e1.ofd",
+  "ossPdfOfdSize": 5338339
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a01ed7aa3e410d",
+   "title": "山东省水资源条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818def527b018df8d96d4838be",
+   "title": "山东省水资源条例",
+   "gbrq": "2024-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282d953870da",
+   "title": "山东省水资源条例",
+   "gbrq": "2017-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612839a4de7917",
+   "title": "山东省实施《中华人民共和国水法》办法",
+   "gbrq": "2012-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf001919185d03065f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001919184a15465c8",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901919184a9285cce",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001919185dbc765f5",
+   "title": "关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901919185e3985cf7",
+   "title": "山东省人大法制委员会关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-01-20",
+ "sxrq": "2024-01-20",
+ "title": "山东省水资源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

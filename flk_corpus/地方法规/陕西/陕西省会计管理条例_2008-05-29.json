@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e58f5b249f",
+ "ossFile": {
+  "ossWordPath": "prod/20080529/9405c3cfbe574086af1259c1b3c62045.docx",
+  "ossWordOfdPath": "prod/20080529/9405c3cfbe574086af1259c1b3c62045.ofd",
+  "ossWordOfdSize": 117527,
+  "ossPdfPath": "prod/20080529/430fe77585004a1dbc0ee8c4238cb322.pdf",
+  "ossPdfOfdPath": "prod/20080529/430fe77585004a1dbc0ee8c4238cb322.ofd",
+  "ossPdfOfdSize": 2979396
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9859b017fe9d0a3f371ef",
+   "title": "陕西省会计管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e58f5b249f",
+   "title": "陕西省会计管理条例",
+   "gbrq": "2008-05-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2008-05-29",
+ "sxrq": "2008-09-01",
+ "title": "陕西省会计管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

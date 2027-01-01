@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819f691a91019f6e25b5c21ce3",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/cfe53c2ce5394b9181efbfa611f3a012.docx",
+  "ossWordOfdPath": "prod/20191127/cfe53c2ce5394b9181efbfa611f3a012.ofd",
+  "ossWordOfdSize": 107747,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0570acb60460f",
+   "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819f691a91019f6e25b5c21ce3",
+   "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816e6e4b91016e6e645b8500cd",
+   "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "67174a747c5d4158865de7a93ded534a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3dd4212f14ee470b8bfc5d5fa6230379",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9d890c27cd247deaa5082d022464d44",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cb95b0e4a5ca42fa8615cd2b71f73910",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "北京市实施《中华人民共和国城市居民委员会组织法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f0e7b019429c7bd7c1953",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/fe8ae66234b54e02bfcd7722171bdf3f.docx",
+  "ossWordOfdPath": "prod/20241129/fe8ae66234b54e02bfcd7722171bdf3f.ofd",
+  "ossWordOfdSize": 169070,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194396a92c23797",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194396a247a3789",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194396a65e83791",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194396a4f58378d",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194396a3a313908",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194396aa8993917",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-01-01",
+ "title": "汕尾市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

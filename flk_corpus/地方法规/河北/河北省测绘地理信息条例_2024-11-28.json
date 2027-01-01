@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f12760193b8a6efbe7243",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/6724bdf6ab3b46eba5ae742662bcb02c.docx",
+  "ossWordOfdPath": "prod/20241128/6724bdf6ab3b46eba5ae742662bcb02c.ofd",
+  "ossWordOfdSize": 160130,
+  "ossPdfPath": "prod/20241128/70df979e49ee4048a36b343cd7f103da.pdf",
+  "ossPdfOfdPath": "prod/20241128/70df979e49ee4048a36b343cd7f103da.ofd",
+  "ossPdfOfdSize": 1851406
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "d385cd09400d4488a0ff10ab84a3d1c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "01262a6fbdb5493abbd082c9274036de",
+   "title": "关于《河北省测绘地理信息条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e721212b86df419ea3638a212c402207",
+   "title": "关于《河北省测绘地理信息条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f4ef35a7aea04cdfa6c79ad29dc02a8f",
+   "title": "关于《河北省测绘地理信息条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f05b405040f44edbbafeaae012281806",
+   "title": "关于《河北省测绘地理信息条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-03-01",
+ "title": "河北省测绘地理信息条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

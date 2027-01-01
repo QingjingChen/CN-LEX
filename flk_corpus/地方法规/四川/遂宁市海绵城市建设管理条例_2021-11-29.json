@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e7ac344017e8f234f787ffb",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/5c9757bbf30f41f0aa3b46b5e83b5cf9.docx",
+  "ossWordOfdPath": "prod/20211129/5c9757bbf30f41f0aa3b46b5e83b5cf9.ofd",
+  "ossWordOfdSize": 136533,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1cd3f3c5028247f79cbaa0e9b5b0c4a3",
+   "title": "遂宁市人民代表大会常务委员会关于修改《遂宁市集中式饮用水水源保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0427dad5160f5",
+   "title": "遂宁市海绵城市建设管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e7ac344017e8f234f787ffb",
+   "title": "遂宁市海绵城市建设管理条例",
+   "gbrq": "2021-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee160c8e4063a",
+   "title": "遂宁市海绵城市建设管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee160a103063a",
+   "title": "关于批准《遂宁市海绵城市建设管理条例》决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee160b6eb02e0",
+   "title": "遂宁市海绵城市建设管理条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee160a7a6063d",
+   "title": "《遂宁市海绵城市建设管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遂宁市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2022-01-01",
+ "title": "遂宁市海绵城市建设管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

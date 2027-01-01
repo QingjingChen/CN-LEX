@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54a6401a03d7bf7c47474",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/870c445e0e8a4ae081a5defb57e370ba.docx",
+  "ossWordOfdPath": "prod/20260729/870c445e0e8a4ae081a5defb57e370ba.ofd",
+  "ossWordOfdSize": 108384,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03d7bf7c47474",
+   "title": "四川省野生植物保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281f18ca607d",
+   "title": "四川省野生植物保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7114615f24f542b8a9315e17fa02eb3d",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第114号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c2a8a9d355f74b8492e8e50a98d88893",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f323c1abf5a4e0fbc15d0a290edaef1",
+   "title": "关于修改和废止部分地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9cd898fae1c24b52827f7f530c201cb4",
+   "title": "关于《四川省人民政府关于提请审议修改和废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省野生植物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

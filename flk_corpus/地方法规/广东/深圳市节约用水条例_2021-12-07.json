@@ -1,0 +1,114 @@
+{
+ "bbbs": "ff8081817e8f99c0017e952bb6612f1c",
+ "ossFile": {
+  "ossWordPath": "prod/20211207/5f52639f9bf949da9f5db9a932242613.docx",
+  "ossWordOfdPath": "prod/20211207/5f52639f9bf949da9f5db9a932242613.ofd",
+  "ossWordOfdSize": 145684,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2c85ef9914fc40b6b34ecc3d31ba3834",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市节约用水条例》等三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01905cce5fc526e4",
+   "title": "深圳市节约用水条例",
+   "gbrq": "2024-06-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e8f99c0017e952bb6612f1c",
+   "title": "深圳市节约用水条例",
+   "gbrq": "2021-12-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176e19911300dd3",
+   "title": "深圳市节约用水条例",
+   "gbrq": "2020-12-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019b73b059bf103f",
+   "title": "深圳市节约用水条例",
+   "gbrq": "2019-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288daafb4410",
+   "title": "深圳市节约用水条例",
+   "gbrq": "2017-12-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f1cdd0319a",
+   "title": "深圳市节约用水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5fc0106727494232afbce988fb5d8ae0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec15dde1970947d2899153d88850aae5",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市节约用水条例》的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9ae196e41f64791ab423a81b89513a8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29d81eac7f0340cbbaca1e3036a332c4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c729043e022748adb9baa668452bd292",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "441c8088f4484ccea0e6564ce9851d33",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2021-12-07",
+ "sxrq": "2021-12-07",
+ "title": "深圳市节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

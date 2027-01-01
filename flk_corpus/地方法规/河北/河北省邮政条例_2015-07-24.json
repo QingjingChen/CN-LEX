@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161287539f03320",
+ "ossFile": {
+  "ossWordPath": "prod/20150724/b46e687e8b704c21b32990a8724bef79.docx",
+  "ossWordOfdPath": "prod/20150724/b46e687e8b704c21b32990a8724bef79.ofd",
+  "ossWordOfdSize": 165152,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817bbfc2c9017bc43d711f026d",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省发展循环经济条例》等五部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01902ef2369400f7",
+   "title": "河北省邮政条例",
+   "gbrq": "2024-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b969375017b9f20288a115a",
+   "title": "河北省邮政条例",
+   "gbrq": "2021-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287539f03320",
+   "title": "河北省邮政条例",
+   "gbrq": "2015-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2015-07-24",
+ "sxrq": "2015-07-24",
+ "title": "河北省邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

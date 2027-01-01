@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612843beb4033b",
+ "ossFile": {
+  "ossWordPath": "prod/20100925/d755d788924c40f29e9c0438f651cee1.docx",
+  "ossWordOfdPath": "prod/20100925/d755d788924c40f29e9c0438f651cee1.ofd",
+  "ossWordOfdSize": 146346,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478f141a0780",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b26290182236899aa231f",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612843beb4033b",
+   "title": "武汉市城市公园管理条例",
+   "gbrq": "2010-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2010-09-25",
+ "sxrq": "2010-11-01",
+ "title": "武汉市城市公园管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

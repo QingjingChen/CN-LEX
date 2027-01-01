@@ -1,0 +1,77 @@
+{
+ "bbbs": "1a861356712b4aacb9dd38552e0cdc77",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/a1a5ae49b756495fbccd3d33b325ae40.docx",
+  "ossWordOfdPath": "prod/20180330/a1a5ae49b756495fbccd3d33b325ae40.ofd",
+  "ossWordOfdSize": 213108,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "c5fe377ee6054661986e61c87858b587",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "466a7cb867d94b12978013895385bc4f",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d9f8a4a689084331bdd397824fb8093e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96214c5010164884354a46b8f",
+   "title": "北京市实施《中华人民共和国野生动物保护法》办法"
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0164884b4aea02fd",
+   "title": "北京市实施《中华人民共和国种子法》办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016128086a6f4a63",
+   "title": "北京市水污染防治条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612810b66e511d",
+   "title": "北京市实施《中华人民共和国防洪法》办法"
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eed67af2100f5",
+   "title": "北京市水利工程保护管理条例"
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea3522a0007a",
+   "title": "北京市森林资源保护管理条例"
+  },
+  {
+   "bbbs": "ff808181791b839c01798277f9fe7e71",
+   "title": "北京市大气污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-03-30",
+ "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等七部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

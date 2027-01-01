@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819014e99a0190389da1c64849",
+ "ossFile": {
+  "ossWordPath": "prod/20240531/4c83915487614ba2b0a3e07631dc5b10.docx",
+  "ossWordOfdPath": "prod/20240531/4c83915487614ba2b0a3e07631dc5b10.ofd",
+  "ossWordOfdSize": 172606,
+  "ossPdfPath": "prod/20240531/44a6cd0d7d5b4480a8ae0082205ec159.pdf",
+  "ossPdfOfdPath": "prod/20240531/44a6cd0d7d5b4480a8ae0082205ec159.ofd",
+  "ossPdfOfdSize": 647719
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b01903ec9bd677b75",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01903ec994bf7b71",
+   "title": "关于《云南省警务辅助人员管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901903ec97e717b18",
+   "title": "云南省人民代表大会法制委员会关于《云南省警务辅助人员管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001903ec9d2a903fd",
+   "title": "云南省人民代表大会监察和司法委员会关于《云南省警务辅助人员管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2024-05-31",
+ "sxrq": "2024-07-01",
+ "title": "云南省公安机关警务辅助人员管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

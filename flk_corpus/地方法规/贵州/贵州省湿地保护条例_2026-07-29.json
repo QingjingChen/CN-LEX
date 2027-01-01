@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff541ea01a05adc7d1b5e9c",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/087c6d52919f4de49922a5621d08f3d1.docx",
+  "ossWordOfdPath": "prod/20260729/087c6d52919f4de49922a5621d08f3d1.ofd",
+  "ossWordOfdSize": 149118,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05adc7d1b5e9c",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819aedd63e019b11d52f6b0241",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c93b6018d116c92c41cb2",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3521d042c",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2015-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9d74bc8288ab44ffb9c5946a8e8aea0d",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a89c79072bc3414b8a777d1ed57e9150",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7b8f9e882d8948e68f35207d8c14de48",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e4d91351da945eda97b34f75135a90a",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

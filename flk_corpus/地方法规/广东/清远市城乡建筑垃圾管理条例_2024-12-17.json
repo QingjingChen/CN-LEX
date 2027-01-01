@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f1276019444e259f87668",
+ "ossFile": {
+  "ossWordPath": "prod/20241217/2830e7a744804db3982a9b734f9a86f0.docx",
+  "ossWordOfdPath": "prod/20241217/2830e7a744804db3982a9b734f9a86f0.ofd",
+  "ossWordOfdSize": 120662,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201947dcd87ed3388",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947dcd29817dfd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947dcd62b13383",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947dcd505a337f",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947dcd3d1c7dff",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947dcd9b537e12",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "清远市人民代表大会常务委员会",
+ "gbrq": "2024-12-17",
+ "sxrq": "2025-03-01",
+ "title": "清远市城乡建筑垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

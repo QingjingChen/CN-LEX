@@ -1,0 +1,69 @@
+{
+ "bbbs": "45b06a128d12469c879e3e3434a94198",
+ "ossFile": {
+  "ossWordPath": "prod/20251210/e3c07666cace4663b710ea5b5a22185c.docx",
+  "ossWordOfdPath": "prod/20251210/e3c07666cace4663b710ea5b5a22185c.ofd",
+  "ossWordOfdSize": 30715,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8cf314bb883f4d808c64fe74bf2dcf04",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "128c62ac28a9449d95c3cf25350a0ee5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c3878eb9bc3d4794a86443efae31f030",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aea8fb604e054cceaf1965f39841f491",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "53aff3bdf300423bac78b4a028819391",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284faf620f81",
+   "title": "广州市市政设施管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2025-12-10",
+ "sxrq": "2025-12-10",
+ "title": "广州市人民代表大会常务委员会关于废止《广州市市政设施管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

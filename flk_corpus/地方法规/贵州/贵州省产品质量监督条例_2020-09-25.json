@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f0931019300ecf5ee68d2",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/691b718eecc44ecaa5775cea493d85fd.docx",
+  "ossWordOfdPath": "prod/20200925/691b718eecc44ecaa5775cea493d85fd.ofd",
+  "ossWordOfdSize": 127508,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d116d316f1cce",
+   "title": "贵州省产品质量监督条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0931019300ecf5ee68d2",
+   "title": "贵州省产品质量监督条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb00400b5e",
+   "title": "贵州省产品质量监督条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01931914f3547205",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931914919b71f4",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019319152ef9720f",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019319151c6f720d",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193191507f97209",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省产品质量监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817be7bfc9017c6dd068ba5f8b",
+ "ossFile": {
+  "ossWordPath": "prod/20210402/4a1bb7cd189b4057b5db7d68c82fcba4.doc",
+  "ossWordOfdPath": "prod/20210402/4a1bb7cd189b4057b5db7d68c82fcba4.ofd",
+  "ossWordOfdSize": 44812,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c6dd072ea5f8f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c6dd06f5d6015",
+   "title": "关于修改《湖北省县乡两级人民代表大会代表选举实施细则》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c6dd07c7f5f97",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于修改〈湖北省县乡两级人民代表大会代表选举实施细则〉的决定（草案）》审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c6dd0770b5f92",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省人民代表大会常务委员会关于修改〈湖北省县乡两级人民代表大会代表选举实施细则〉的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285d4cce1c86",
+   "title": "湖北省县乡两级人民代表大会代表选举实施细则"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-04-02",
+ "sxrq": "2021-04-02",
+ "title": "湖北省人民代表大会常务委员会关于修改《湖北省县乡两级人民代表大会代表选举实施细则》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

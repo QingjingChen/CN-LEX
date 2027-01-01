@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282cd0f06ff7",
+ "ossFile": {
+  "ossWordPath": "prod/20170818/a692b5d9a8b5433292c205fff72d5570.docx",
+  "ossWordOfdPath": "prod/20170818/a692b5d9a8b5433292c205fff72d5570.ofd",
+  "ossWordOfdSize": 189002,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "586f937bdc364532b00f9f7984e4fb3e",
+   "title": "荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd2739d018bfebe28452328",
+   "title": "荆门市生态环境保护条例",
+   "gbrq": "2023-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282cd0f06ff7",
+   "title": "荆门市生态环境保护条例",
+   "gbrq": "2017-08-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2017-08-18",
+ "sxrq": "2018-03-01",
+ "title": "荆门市生态环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

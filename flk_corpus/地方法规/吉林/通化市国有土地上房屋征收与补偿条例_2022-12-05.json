@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818185e7f7ab018601569e851649",
+ "ossFile": {
+  "ossWordPath": "prod/20221205/e15ea9a5be3d4a398603bd1d8c68f511.doc",
+  "ossWordOfdPath": "prod/20221205/e15ea9a5be3d4a398603bd1d8c68f511.ofd",
+  "ossWordOfdSize": 274929,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ee2cb99c53144857a9bee793eabc5823",
+   "title": "通化市人民代表大会常务委员会关于修改《通化市地方立法条例》等5部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a0476c31a5e5c",
+   "title": "通化市国有土地上房屋征收与补偿条例",
+   "gbrq": "2025-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185e7f7ab018601569e851649",
+   "title": "通化市国有土地上房屋征收与补偿条例",
+   "gbrq": "2022-12-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f0186203cc2eb0020",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203c4a960008",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203caab4001a",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203c8f720014",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203c703a000e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通化市人民代表大会常务委员会",
+ "gbrq": "2022-12-05",
+ "sxrq": "2023-01-01",
+ "title": "通化市国有土地上房屋征收与补偿条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

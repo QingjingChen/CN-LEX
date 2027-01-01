@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f1276019612f87aa11197",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/5aa9249d3926406aa8209cc86ceb5dfe.docx",
+  "ossWordOfdPath": "prod/20250327/5aa9249d3926406aa8209cc86ceb5dfe.ofd",
+  "ossWordOfdSize": 173332,
+  "ossPdfPath": "prod/20250327/737c66a44fd9496bacabbbb5b72fc774.pdf",
+  "ossPdfOfdPath": "prod/20250327/737c66a44fd9496bacabbbb5b72fc774.ofd",
+  "ossPdfOfdSize": 1581574
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8c08ad8a0f54f11a8ea6110b38dd8b6",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省大气污染防治条例》等十一部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0196f5bb13d84",
+   "title": "河北省南水北调配套工程管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019612f87aa11197",
+   "title": "河北省南水北调配套工程管理条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1101301965936e2362acd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01965936cec72ba8",
+   "title": "关于《河北省南水北调配套工程管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01965936bbdc2ba3",
+   "title": "关于《河北省南水北调配套工程管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301965936f7df2ad1",
+   "title": "关于《河北省南水北调配套工程管理条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301965936a8de2ac8",
+   "title": "关于《河北省南水北调配套工程管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-05-01",
+ "title": "河北省南水北调配套工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

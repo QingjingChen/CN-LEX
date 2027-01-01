@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ccc0a20d0c",
+ "ossFile": {
+  "ossWordPath": "prod/20160330/c57ed65c4f8441038f554fb78216b10f.doc",
+  "ossWordOfdPath": "prod/20160330/c57ed65c4f8441038f554fb78216b10f.ofd",
+  "ossWordOfdSize": 172881,
+  "ossPdfPath": "prod/20160330/5e8a3789542c4699b73eff4071f40baa.PDF",
+  "ossPdfOfdPath": "prod/20160330/5e8a3789542c4699b73eff4071f40baa.ofd",
+  "ossPdfOfdSize": 3471151
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017cc9cd96d94bf9",
+   "title": "江苏省价格条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccc0a20d0c",
+   "title": "江苏省价格条例",
+   "gbrq": "2016-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2016-03-30",
+ "sxrq": "2016-05-01",
+ "title": "江苏省价格条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280977684b54",
+ "ossFile": {
+  "ossWordPath": "prod/20091016/519c09db6f3f4c3da7e0c3e804e0b400.docx",
+  "ossWordOfdPath": "prod/20091016/519c09db6f3f4c3da7e0c3e804e0b400.ofd",
+  "ossWordOfdSize": 94890,
+  "ossPdfPath": "prod/20091016/1624558f07004dd08ca76efd18f1ad3b.pdf",
+  "ossPdfOfdPath": "prod/20091016/1624558f07004dd08ca76efd18f1ad3b.ofd",
+  "ossPdfOfdSize": 328202
+ },
+ "xgwj": [
+  {
+   "bbbs": "59695dbfae4f4d46b2df61db162a8853",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c453880185c8cce00512d2",
+   "title": "鞍山市技术市场促进条例",
+   "gbrq": "2023-01-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280977684b54",
+   "title": "鞍山市技术市场促进条例",
+   "gbrq": "2009-10-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2009-10-16",
+ "sxrq": "2010-01-01",
+ "title": "鞍山市技术市场促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

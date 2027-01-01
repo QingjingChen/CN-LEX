@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808174bf97d20174c383e8e501fa",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/a0363c19793147709dea067652e12b93.docx",
+  "ossWordOfdPath": "prod/20200805/a0363c19793147709dea067652e12b93.ofd",
+  "ossWordOfdSize": 152793,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd0cc89136f74a02a81db5fae9c0b388",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市大气污染防治条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a080ac0446758d",
+   "title": "郑州市建设工程施工安全管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174bf97d20174c383e8e501fa",
+   "title": "郑州市建设工程施工安全管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd6da41c37",
+   "title": "郑州市建设工程施工安全管理条例",
+   "gbrq": "2015-10-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-08-05",
+ "title": "郑州市建设工程施工安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

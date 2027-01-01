@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818199614c1a01997aae628445b5",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/bf281d97d7034f43bc534d94085f5059.docx",
+  "ossWordOfdPath": "prod/20250730/bf281d97d7034f43bc534d94085f5059.ofd",
+  "ossWordOfdSize": 152076,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01997f7cca567368",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301997f7cb7f07329",
+   "title": "关于《山西省粮食安全保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01997f7cb2057359",
+   "title": "山西省人大法制委员会关于《山西省粮食安全保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-10-01",
+ "title": "山西省粮食安全保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

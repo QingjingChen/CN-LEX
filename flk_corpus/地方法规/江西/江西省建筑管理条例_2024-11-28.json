@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f09310194a54e59c54e61",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/522efc5905814a5a8fcdc3219f99caf6.docx",
+  "ossWordOfdPath": "prod/20241128/522efc5905814a5a8fcdc3219f99caf6.ofd",
+  "ossWordOfdSize": 148367,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310194a54e59c54e61",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d442990b13",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128678404263d",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2010-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201956e133ba04da8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e12cc342ddf",
+   "title": "江西省人民代表大会常务委员会关于废止修改部分地方性法规、决议、决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e13319d2e1b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e132bc64da0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2024-12-01",
+ "title": "江西省建筑管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

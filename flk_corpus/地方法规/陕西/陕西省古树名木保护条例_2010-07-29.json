@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127e8dbfb282a",
+ "ossFile": {
+  "ossWordPath": "prod/20100729/98f038901a964186b5eed5c080562aa3.docx",
+  "ossWordOfdPath": "prod/20100729/98f038901a964186b5eed5c080562aa3.ofd",
+  "ossWordOfdSize": 129809,
+  "ossPdfPath": "prod/20100729/d219ca8e37a1463886339be47f7f31e6.pdf",
+  "ossPdfOfdPath": "prod/20100729/d219ca8e37a1463886339be47f7f31e6.ofd",
+  "ossPdfOfdSize": 3786880
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a15d9f929e0cf9",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba742017434ae21587ce4",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8dbfb282a",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2010-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2010-07-29",
+ "sxrq": "2010-10-01",
+ "title": "陕西省古树名木保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

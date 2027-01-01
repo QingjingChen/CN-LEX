@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a13e93f9f743a4",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/d2fb6e9c29044b34bd790ad5fd6d3c99.docx",
+  "ossWordOfdPath": "prod/20260805/d2fb6e9c29044b34bd790ad5fd6d3c99.ofd",
+  "ossWordOfdSize": 204874,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a13e93f9f743a4",
+   "title": "德阳市文明行为促进条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080817486163e01748fd1160c06f2",
+   "title": "德阳市文明行为促进条例",
+   "gbrq": "2020-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1f57718d106f4daf95635fe45db59b86",
+   "title": "德阳市第九届人民代表大会常务委员会公告（第23号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1444ba416d8e441b851c55c820249f1e",
+   "title": "德阳市人民代表大会常务委员会关于修改《德阳市城市管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c5cc3453ae174f7f99b7529067238fb3",
+   "title": "四川省人大常委会关于批准《德阳市人民代表大会常务委员会关于修改〈德阳市城市管理条例〉等四件地方性法规的决定 》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "720f9341092b44448f1aac67b7a40c94",
+   "title": "关于《德阳市人民代表大会常务委员会关于修改德阳市城市管理条例等四件地方性法规的决定》的说明（书面）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "37bfab455cba491283d90a4464eef826",
+   "title": "关于《德阳市人民代表大会常务委员会关于修改〈德阳市城市管理条例〉等四件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "德阳市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

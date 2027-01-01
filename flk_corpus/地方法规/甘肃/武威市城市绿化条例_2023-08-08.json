@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a1cb546018a685096474400",
+ "ossFile": {
+  "ossWordPath": "prod/20230808/e021de677962423282ad666520116db6.docx",
+  "ossWordOfdPath": "prod/20230808/e021de677962423282ad666520116db6.ofd",
+  "ossWordOfdSize": 172411,
+  "ossPdfPath": "prod/20230808/cf538588bc9143d8aa92f1317085c08c.pdf",
+  "ossPdfOfdPath": "prod/20230808/cf538588bc9143d8aa92f1317085c08c.ofd",
+  "ossPdfOfdSize": 617480
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b41aa9ac00782",
+   "title": "武威市城市绿化条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b41aa218e0779",
+   "title": "武威市城市绿化条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b41aa54370694",
+   "title": "武威市城市绿化条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b41aa3d29077b",
+   "title": "武威市城市绿化条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b41aaae8807e6",
+   "title": "武威市城市绿化条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武威市人民代表大会常务委员会",
+ "gbrq": "2023-08-08",
+ "sxrq": "2023-10-01",
+ "title": "武威市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

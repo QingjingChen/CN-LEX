@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081752b7d4301761ce0398f47d6",
+ "ossFile": {
+  "ossWordPath": "prod/20201020/54aacce132754d269c1d89fcc37901b1.docx",
+  "ossWordOfdPath": "prod/20201020/54aacce132754d269c1d89fcc37901b1.ofd",
+  "ossWordOfdSize": 165730,
+  "ossPdfPath": "prod/20201020/552a6b0caea54e1aaad1f2ca63839d56.pdf",
+  "ossPdfOfdPath": "prod/20201020/552a6b0caea54e1aaad1f2ca63839d56.ofd",
+  "ossPdfOfdSize": 244231
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c3cf5d7d5008c",
+   "title": "黄山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3cf609820019",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3cf62102001c",
+   "title": "关于《黄山市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf5f2820022",
+   "title": "关于《黄山市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf58b920019",
+   "title": "关于《黄山市文明行为促进条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2020-10-20",
+ "sxrq": "2020-12-01",
+ "title": "黄山市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

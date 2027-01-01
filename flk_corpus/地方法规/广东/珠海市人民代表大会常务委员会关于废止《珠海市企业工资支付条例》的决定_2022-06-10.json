@@ -1,0 +1,61 @@
+{
+ "bbbs": "e80cd1714dea4391ad9df80d17cd4c26",
+ "ossFile": {
+  "ossWordPath": "prod/20220610/e398a8bfc2c648bca37730fe2b6d8c3d.doc",
+  "ossWordOfdPath": "prod/20220610/e398a8bfc2c648bca37730fe2b6d8c3d.ofd",
+  "ossWordOfdSize": 23341,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ea908eac43e5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea90690643da",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea90767943dd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ea909a6a43e8",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612857000d164f",
+   "title": "珠海市企业工资支付条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2022-06-10",
+ "sxrq": "2022-06-10",
+ "title": "珠海市人民代表大会常务委员会关于废止《珠海市企业工资支付条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

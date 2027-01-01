@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fd3e203e45",
+ "ossFile": {
+  "ossWordPath": "prod/20160106/474830fd676e443d94ac17a0e099458a.docx",
+  "ossWordOfdPath": "prod/20160106/474830fd676e443d94ac17a0e099458a.ofd",
+  "ossWordOfdSize": 164368,
+  "ossPdfPath": "prod/20160106/6721e468c29c4972b56b99ee654eeb85.pdf",
+  "ossPdfOfdPath": "prod/20160106/6721e468c29c4972b56b99ee654eeb85.ofd",
+  "ossPdfOfdSize": 2355482
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a861f5a017a8ff1896c12c5",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a388fca017a5fe61cd32456",
+   "title": "杭州市文明行为促进条例",
+   "gbrq": "2021-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fd3e203e45",
+   "title": "杭州市文明行为促进条例",
+   "gbrq": "2016-01-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2016-01-06",
+ "sxrq": null,
+ "title": "杭州市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

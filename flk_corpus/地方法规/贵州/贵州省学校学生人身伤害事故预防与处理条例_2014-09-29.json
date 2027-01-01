@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c9eaa20aaf",
+ "ossFile": {
+  "ossWordPath": "prod/20140929/c89c804e5b474e348477699d239aa827.docx",
+  "ossWordOfdPath": "prod/20140929/c89c804e5b474e348477699d239aa827.ofd",
+  "ossWordOfdSize": 170276,
+  "ossPdfPath": "prod/20140929/a5c4c1eadbe3454bb5c891276aa58fa1.pdf",
+  "ossPdfOfdPath": "prod/20140929/a5c4c1eadbe3454bb5c891276aa58fa1.ofd",
+  "ossPdfOfdSize": 470589
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019300c8a36846f8",
+   "title": "贵州省学校学生人身伤害事故预防与处理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c9eaa20aaf",
+   "title": "贵州省学校学生人身伤害事故预防与处理条例",
+   "gbrq": "2014-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2014-09-29",
+ "sxrq": "2014-11-01",
+ "title": "贵州省学校学生人身伤害事故预防与处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

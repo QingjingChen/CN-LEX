@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f09310193f7e0e83054ab",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/2cb2673efc024702ac1ebc2e3c27256b.docx",
+  "ossWordOfdPath": "prod/20241129/2cb2673efc024702ac1ebc2e3c27256b.ofd",
+  "ossWordOfdSize": 117888,
+  "ossPdfPath": "prod/20241129/e06deac09aef4cb2b321b6a8152721d8.pdf",
+  "ossPdfOfdPath": "prod/20241129/e06deac09aef4cb2b321b6a8152721d8.ofd",
+  "ossPdfOfdSize": 236697
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193fb97ae987f00",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb97b4b07f05",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市摩崖石刻保护规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb97bb747f08",
+   "title": "关于《福州市摩崖石刻保护规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb97c1b17f0b",
+   "title": "关于《福州市摩崖石刻保护规定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-03-01",
+ "title": "福州市摩崖石刻保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817d7e735a017d940999b043de",
+ "ossFile": {
+  "ossWordPath": "prod/20051125/3086d8ef31f64c3cb084b6ac22458efb.docx",
+  "ossWordOfdPath": "prod/20051125/3086d8ef31f64c3cb084b6ac22458efb.ofd",
+  "ossWordOfdSize": 144578,
+  "ossPdfPath": "prod/20051125/9137947b5eba4c40aa8bae3cbc0e175f.pdf",
+  "ossPdfOfdPath": "prod/20051125/9137947b5eba4c40aa8bae3cbc0e175f.ofd",
+  "ossPdfOfdSize": 354510
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dadbc6aff0b80",
+   "title": "公告51号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dadbc62840b5f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dadbc55700b5d",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dadbc4be00bdc",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2005-11-25",
+ "sxrq": "2006-01-01",
+ "title": "河北省陆生野生动物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

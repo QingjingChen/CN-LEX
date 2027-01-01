@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b0195130c76c01d21",
+ "ossFile": {
+  "ossWordPath": "prod/20250118/0cbd17aa42974c23a363d24655fdac3b.docx",
+  "ossWordOfdPath": "prod/20250118/0cbd17aa42974c23a363d24655fdac3b.ofd",
+  "ossWordOfdSize": 192853,
+  "ossPdfPath": "prod/20250118/d5416b77f21a499c867822cc4ab01430.pdf",
+  "ossPdfOfdPath": "prod/20250118/d5416b77f21a499c867822cc4ab01430.ofd",
+  "ossPdfOfdSize": 5701393
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201951828f0280204",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019518288e005d4e",
+   "title": "关于批准《青岛市城镇排水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951828c9a201ff",
+   "title": "关于《青岛市城市排水条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01951828b6305d53",
+   "title": "关于《青岛市城镇排水条例（修订草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951828a13b01f8",
+   "title": "关于《青岛市城市排水条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2025-01-18",
+ "sxrq": "2025-03-01",
+ "title": "青岛市城镇排水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

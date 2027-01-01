@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818187c29b14018828db47041560",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/1d03103097b04ee09fdf371a9464b4f7.docx",
+  "ossWordOfdPath": "prod/20221212/1d03103097b04ee09fdf371a9464b4f7.ofd",
+  "ossWordOfdSize": 186077,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ef8ab32fff4419ab979ba0fae840ffb",
+   "title": "安康市人民代表大会常务委员会关于修改《安康市烟花爆竹燃放管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019feae63d750041",
+   "title": "安康市汉江水质保护条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b14018828db47041560",
+   "title": "安康市汉江水质保护条例",
+   "gbrq": "2022-12-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6e56fbc0810744729759515686d72cda",
+   "title": "《安康市汉江水质保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0f28c784526d4fcda067de96624e7c72",
+   "title": "《安康市汉江水质保护条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3170e055f1d8436bafb8e285a9e80d77",
+   "title": "《安康市汉江水质保护条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fd04a48c0fb1478c8b73d944515a1acb",
+   "title": "《安康市汉江水质保护条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1546b1b810a41fba0b207a2ba468de0",
+   "title": "《安康市汉江水质保护条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "baa1877882d64572a1a0b4ae4b993814",
+   "title": "《安康市汉江水质保护条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安康市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2023-03-01",
+ "title": "安康市汉江水质保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

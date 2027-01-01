@@ -1,0 +1,73 @@
+{
+ "bbbs": "a8d36bdb11874f119dca270b8ec08d4b",
+ "ossFile": {
+  "ossWordPath": "prod/20221010/2b2704cce1d341b5be98819d5fda398f.docx",
+  "ossWordOfdPath": "prod/20221010/2b2704cce1d341b5be98819d5fda398f.ofd",
+  "ossWordOfdSize": 66569,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018972349afe1682",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018972343f151678",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018972346f49167d",
+   "title": "关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401897234582916dc",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）审议结果的报告》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e75f880177fb2c8fa212b4",
+   "title": "太原市雷电灾害防御条例"
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fb1935dc117e",
+   "title": "太原市城市供水管理办法"
+  },
+  {
+   "bbbs": "ff808081777d0c940177d2e5c5be555f",
+   "title": "太原市城市绿化条例"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f278b1c0e0fd4",
+   "title": "太原市流动人口服务管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2022-10-10",
+ "sxrq": "2022-10-10",
+ "title": "太原市人民代表大会常务委员会关于修改《太原市城市绿化条例》等四件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

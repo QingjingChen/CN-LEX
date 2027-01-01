@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819dba131e019dd81aa4f0678f",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/c4164a3f760243aea4dbb81b0a46ffe2.docx",
+  "ossWordOfdPath": "prod/20260401/c4164a3f760243aea4dbb81b0a46ffe2.ofd",
+  "ossWordOfdSize": 147200,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "601fd5dbff794dd79a980dce6978d88b",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ab01bb86a5774a5087ec0b2de19253c4",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7434cae19a1b4b31accc7e5ecf9df632",
+   "title": "关于《合肥市建筑垃圾管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "76ee7c9199584d329177e09b4017557c",
+   "title": "关于《合肥市建筑垃圾管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b63babf5cb3848708254fcb25003dec2",
+   "title": "关于《合肥市建筑垃圾管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-06-01",
+ "title": "合肥市建筑垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

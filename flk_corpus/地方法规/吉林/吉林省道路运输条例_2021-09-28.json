@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff8081817dc68bb1017dd58ebea013c4",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/fee7f6daa4464f9eaa7376d81986465f.DOCX",
+  "ossWordOfdPath": "prod/20210928/fee7f6daa4464f9eaa7376d81986465f.ofd",
+  "ossWordOfdSize": 151208,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bdf8f31e6a154009b7c306ece9501f2f",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省高速公路路政管理条例》等10部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b6de33b3e1bd1",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2025-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0192adde893e61f6",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2024-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018c8a53a4556d5f",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2023-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186024df301860fdf9beb5a0e",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68bb1017dd58ebea013c4",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2021-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612848266c0738",
+   "title": "吉林省道路运输条例",
+   "gbrq": "2010-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee246d2a01474",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee246e1251477",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee246a4081878",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee246894a146d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee246eddd1478",
+   "title": "审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "吉林省道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

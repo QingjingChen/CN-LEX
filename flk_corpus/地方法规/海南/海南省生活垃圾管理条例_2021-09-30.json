@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081817cbae136017ccc0442855507",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/f0cbfd6ab8f6409599e45e687d440940.doc",
+  "ossWordOfdPath": "prod/20210930/f0cbfd6ab8f6409599e45e687d440940.ofd",
+  "ossWordOfdSize": 255278,
+  "ossPdfPath": "prod/20210930/feed928a226845aa90ca6cf50543257c.pdf",
+  "ossPdfOfdPath": "prod/20210930/feed928a226845aa90ca6cf50543257c.ofd",
+  "ossPdfOfdSize": 899659
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e6214312221459abe83af63b4bb29f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccc0442855507",
+   "title": "海南省生活垃圾管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f21a161016f31bd5954167e",
+   "title": "海南省生活垃圾管理条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d2be9c8a82f21",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2be9d06021e3",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a6e382d105df",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2be9b93b2f1b",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2be9b0c82f18",
+   "title": "生活垃圾审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2be9a31121da",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e99a768ca040c",
+   "title": "生活垃圾审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

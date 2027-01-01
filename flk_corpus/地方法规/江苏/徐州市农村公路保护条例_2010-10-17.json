@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c4448b0528",
+ "ossFile": {
+  "ossWordPath": "prod/20101017/12add7d2076246e2a525a8d187fbf723.docx",
+  "ossWordOfdPath": "prod/20101017/12add7d2076246e2a525a8d187fbf723.ofd",
+  "ossWordOfdSize": 124483,
+  "ossPdfPath": "prod/20101017/796e51be3dc543d1af3cc955060a1b90.PDF",
+  "ossPdfOfdPath": "prod/20101017/796e51be3dc543d1af3cc955060a1b90.ofd",
+  "ossPdfOfdSize": 1800845
+ },
+ "xgwj": [
+  {
+   "bbbs": "dbb2030ef86d46eb828c2bdd651efd1a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181865494e9018657fe68483d72",
+   "title": "徐州市农村公路保护条例",
+   "gbrq": "2023-01-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c4448b0528",
+   "title": "徐州市农村公路保护条例",
+   "gbrq": "2010-10-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2010-10-17",
+ "sxrq": "2011-01-01",
+ "title": "徐州市农村公路保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

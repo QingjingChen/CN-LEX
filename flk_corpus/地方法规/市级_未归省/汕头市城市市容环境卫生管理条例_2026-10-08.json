@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a20b4b4724150e",
+ "ossFile": {
+  "ossWordPath": "prod/20261008/26428fe796d54473a93c2e1334c6e750.docx",
+  "ossWordOfdPath": "prod/20261008/26428fe796d54473a93c2e1334c6e750.ofd",
+  "ossWordOfdSize": 199652,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b4b4724150e",
+   "title": "汕头市城市市容环境卫生管理条例",
+   "gbrq": "2026-10-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e6c2d225e6",
+   "title": "汕头市城市市容环境卫生管理条例",
+   "gbrq": "2005-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "76f6fa5c51c94c9e89e7b871d6d6466f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "26e18b0579c6470cbc841e4958b28d96",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "db7dbf134bed493a8ebd4d1997b8c53d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "637247c9232b4d89ac439abd61d9de55",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8d56c4508deb45a689113d12cefa4198",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2026-10-08",
+ "sxrq": "2026-12-01",
+ "title": "汕头市城市市容环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817c63656c017c73cefa672fc8",
+ "ossFile": {
+  "ossWordPath": "prod/20210530/12f0d80ba4bc4083a340c0f3a1f64d48.docx",
+  "ossWordOfdPath": "prod/20210530/12f0d80ba4bc4083a340c0f3a1f64d48.ofd",
+  "ossWordOfdSize": 105270,
+  "ossPdfPath": "prod/20210530/815024bf2fc649a29511fc28d4487e59.pdf",
+  "ossPdfOfdPath": "prod/20210530/815024bf2fc649a29511fc28d4487e59.ofd",
+  "ossPdfOfdSize": 292937
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c788a68276c68",
+   "title": "公   告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c788a5a7e6c63",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c788a6cd66c6c",
+   "title": "报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-05-30",
+ "sxrq": "2021-07-01",
+ "title": "云南省人民代表大会常务委员会关于加强赤水河流域共同保护的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

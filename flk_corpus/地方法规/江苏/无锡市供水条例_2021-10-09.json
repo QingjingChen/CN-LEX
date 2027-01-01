@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817cbadfae017cc60e47a93b07",
+ "ossFile": {
+  "ossWordPath": "prod/20211009/71247d87b19f4bb99c33fbac8efa08b6.doc",
+  "ossWordOfdPath": "prod/20211009/71247d87b19f4bb99c33fbac8efa08b6.ofd",
+  "ossWordOfdSize": 176033,
+  "ossPdfPath": "prod/20211009/cbc14e7c41534b75ba76cd55bb71e175.PDF",
+  "ossPdfOfdPath": "prod/20211009/cbc14e7c41534b75ba76cd55bb71e175.ofd",
+  "ossPdfOfdSize": 6638938
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017cc60e47a93b07",
+   "title": "无锡市供水条例",
+   "gbrq": "2021-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf41e0854639",
+   "title": "无锡市供水条例",
+   "gbrq": "2018-09-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cf7d210f59",
+   "title": "无锡市供水条例",
+   "gbrq": "2012-05-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd473a017cde3038270231",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市供水条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017cde303a700235",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市供水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017cde3039750233",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市供水条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017cde303bec0255",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市供水条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017cde303cdb0258",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市供水条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2021-10-09",
+ "sxrq": "2022-01-01",
+ "title": "无锡市供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818bd27b26018bdc0cdb373adb",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/834f2074bd464409a52f6d2be10902e7.docx",
+  "ossWordOfdPath": "prod/20230927/834f2074bd464409a52f6d2be10902e7.ofd",
+  "ossWordOfdSize": 167666,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdc0cdb373adb",
+   "title": "江西省公路路政管理条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612889d20240a0",
+   "title": "江西省公路路政管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192b863bbb21a3c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863886e1a15",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省中医药条例》等13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b86391291a1b",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863c10b1a3f",
+   "title": "关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863c5de1a41",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b863cd6f1a13",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-01",
+ "title": "江西省公路路政管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

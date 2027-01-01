@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818364d9f60183c6418c216b6e",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/d54089a24a5e4c6abdc39e18b72143f3.docx",
+  "ossWordOfdPath": "prod/20211126/d54089a24a5e4c6abdc39e18b72143f3.ofd",
+  "ossWordOfdSize": 107839,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b11a90e10005c",
+   "title": "贵州省工会条例",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183c6418c216b6e",
+   "title": "贵州省工会条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0c2ab1073",
+   "title": "贵州省工会条例",
+   "gbrq": "2004-09-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fae550184bcf29e4a0d55",
+   "title": "黔常备〔2021〕41号--《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184bcf269730d89",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会常务委员会关于修改《《贵州省水资源保护条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184bcf323cb0d94",
+   "title": "黔常备〔2021〕41号-- 关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184bcf3330f0d5f",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-12-01",
+ "title": "贵州省工会条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

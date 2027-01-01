@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612880872d3a1d",
+ "ossFile": {
+  "ossWordPath": "prod/20170603/2897400a8fcc442890559baaf4fdbdf2.doc",
+  "ossWordOfdPath": "prod/20170603/2897400a8fcc442890559baaf4fdbdf2.ofd",
+  "ossWordOfdSize": 161940,
+  "ossPdfPath": "prod/20170603/15b47ed5c6c944a2b551fb2a9810a233.PDF",
+  "ossPdfOfdPath": "prod/20170603/15b47ed5c6c944a2b551fb2a9810a233.ofd",
+  "ossPdfOfdSize": 9326977
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017cc9bf5f5740e7",
+   "title": "江苏省气象灾害防御条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612880872d3a1d",
+   "title": "江苏省气象灾害防御条例",
+   "gbrq": "2017-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c5df8a06ad",
+   "title": "江苏省气象灾害防御条例",
+   "gbrq": "2006-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2017-06-03",
+ "sxrq": "2017-07-01",
+ "title": "江苏省气象灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

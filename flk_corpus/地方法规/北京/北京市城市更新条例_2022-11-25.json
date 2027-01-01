@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818186024df3018624c3dad042bf",
+ "ossFile": {
+  "ossWordPath": "prod/20221125/bdfb0bb53b054e588c74d6672ae58899.doc",
+  "ossWordOfdPath": "prod/20221125/bdfb0bb53b054e588c74d6672ae58899.ofd",
+  "ossWordOfdSize": 204594,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6740186341c058f0185",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee0186341be66c0184",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee0186341bd5020183",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6740186341bbeaa017b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6190186341c156b0175",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6740186341c273c018c",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2022-11-25",
+ "sxrq": "2023-03-01",
+ "title": "北京市城市更新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

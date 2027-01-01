@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282c36406f4b",
+ "ossFile": {
+  "ossWordPath": "prod/20170420/598ba15da0094ac4a1ccb6e6bfd19d36.docx",
+  "ossWordOfdPath": "prod/20170420/598ba15da0094ac4a1ccb6e6bfd19d36.ofd",
+  "ossWordOfdSize": 146341,
+  "ossPdfPath": "prod/20170420/b537df0d884a4c10888b3ec73e1477c1.pdf",
+  "ossPdfOfdPath": "prod/20170420/b537df0d884a4c10888b3ec73e1477c1.ofd",
+  "ossPdfOfdSize": 4640680
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8b2bb2cffd9488c980cfe5aab6b3145",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190919604607725",
+   "title": "张掖市立法条例",
+   "gbrq": "2024-06-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c36406f4b",
+   "title": "张掖市立法条例",
+   "gbrq": "2017-04-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张掖市人民代表大会",
+ "gbrq": "2017-04-20",
+ "sxrq": "2017-04-20",
+ "title": "张掖市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

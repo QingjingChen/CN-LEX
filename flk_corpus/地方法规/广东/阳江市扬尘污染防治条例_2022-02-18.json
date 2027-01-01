@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181809e382201809e76c02800f8",
+ "ossFile": {
+  "ossWordPath": "prod/20220218/2fcd6a52980c451788a68928e638af25.doc",
+  "ossWordOfdPath": "prod/20220218/2fcd6a52980c451788a68928e638af25.ofd",
+  "ossWordOfdSize": 196371,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ad8e2b0180b11bc8e40126",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b11b89b10119",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b11bb1f1169c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b11ba7f40120",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b11b99be169a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b11bd3a8012b",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳江市人民代表大会常务委员会",
+ "gbrq": "2022-02-18",
+ "sxrq": "2022-05-01",
+ "title": "阳江市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

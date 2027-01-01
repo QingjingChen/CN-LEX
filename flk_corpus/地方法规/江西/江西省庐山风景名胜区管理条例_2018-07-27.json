@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbb4800b21da",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/a8091160c5c94ed4ad0582cff32da3a3.docx",
+  "ossWordOfdPath": "prod/20180727/a8091160c5c94ed4ad0582cff32da3a3.ofd",
+  "ossWordOfdSize": 137386,
+  "ossPdfPath": "prod/20180727/0b79d45a77214d6a8f94cbef245ff5b1.pdf",
+  "ossPdfOfdPath": "prod/20180727/0b79d45a77214d6a8f94cbef245ff5b1.ofd",
+  "ossPdfOfdSize": 564649
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d2f92e61d60dc",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2023-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191d9d594ed0a6f",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbb4800b21da",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286e21c32c62",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-07-27",
+ "title": "江西省庐山风景名胜区管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612815448f55f9",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/4d30110ff5874644baa7c7d4ff438bac.docx",
+  "ossWordOfdPath": "prod/19700101/4d30110ff5874644baa7c7d4ff438bac.ofd",
+  "ossWordOfdSize": 128220,
+  "ossPdfPath": "prod/19700101/ef39e8e057f8423e803c4d6e81624a20.pdf",
+  "ossPdfOfdPath": "prod/19700101/ef39e8e057f8423e803c4d6e81624a20.ofd",
+  "ossPdfOfdSize": 3380970
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817af258f1017b4dcf28ea2036",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市物业管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b14a0ad017b2e93fe66340d",
+   "title": "大连市消防条例",
+   "gbrq": "2021-06-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612815448f55f9",
+   "title": "大连市消防条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "大连市消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

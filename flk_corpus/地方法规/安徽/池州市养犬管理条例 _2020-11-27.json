@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80808175265dd40176cc5ff0fc451f",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/44f8d91f21b64abc9df33411faa5a45b.docx",
+  "ossWordOfdPath": "prod/20201127/44f8d91f21b64abc9df33411faa5a45b.ofd",
+  "ossWordOfdSize": 154526,
+  "ossPdfPath": "prod/20201127/1b899e9ffea54d1e898ceaeef517c2a9.pdf",
+  "ossPdfOfdPath": "prod/20201127/1b899e9ffea54d1e898ceaeef517c2a9.ofd",
+  "ossPdfOfdSize": 232710
+ },
+ "xgwj": [
+  {
+   "bbbs": "c5d0c8ff3f98425b86e7934f677f93aa",
+   "title": "池州市人民代表大会常务委员会关于修改《池州市养犬管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01844fc3af1f70c1",
+   "title": "池州市养犬管理条例",
+   "gbrq": "2022-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176cc5ff0fc451f",
+   "title": "池州市养犬管理条例 ",
+   "gbrq": "2020-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c3431aa661505",
+   "title": "池州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c343177761529",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3430fd9d1521",
+   "title": "关于《池州市养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c3431569d14fd",
+   "title": "关于《池州市养犬管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c34312a0914fa",
+   "title": "关于《池州市养犬管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "池州市人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-03-01",
+ "title": "池州市养犬管理条例 ",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

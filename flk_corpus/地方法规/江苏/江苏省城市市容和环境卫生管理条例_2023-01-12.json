@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818186549082018657c2cc2412f3",
+ "ossFile": {
+  "ossWordPath": "prod/20230112/213cb6c60e8c4a699ff10bb536f28605.doc",
+  "ossWordOfdPath": "prod/20230112/213cb6c60e8c4a699ff10bb536f28605.ofd",
+  "ossWordOfdSize": 268055,
+  "ossPdfPath": "prod/20230112/98286ce65866405fbadef5267add1d81.PDF",
+  "ossPdfOfdPath": "prod/20230112/98286ce65866405fbadef5267add1d81.ofd",
+  "ossPdfOfdSize": 11576514
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06bb784813906",
+   "title": "江苏省城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186549082018657c2cc2412f3",
+   "title": "江苏省城市市容和环境卫生管理条例",
+   "gbrq": "2023-01-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9692e82530169c34661856cbf",
+   "title": "江苏省城市市容和环境卫生管理条例",
+   "gbrq": "2012-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee33601866d26aa930146",
+   "title": "江苏省城市市容和环境卫生管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01866d26c10c0156",
+   "title": "江苏省城市市容和环境卫生管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01866d26e233015a",
+   "title": "江苏省城市市容和环境卫生管理条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401866d26d00c015a",
+   "title": "江苏省城市市容和环境卫生管理条例审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2023-01-12",
+ "sxrq": "2023-05-01",
+ "title": "江苏省城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

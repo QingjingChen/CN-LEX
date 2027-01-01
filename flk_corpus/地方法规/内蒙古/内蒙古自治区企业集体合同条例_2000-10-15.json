@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cbc17e0c11",
+ "ossFile": {
+  "ossWordPath": "prod/20001015/d73d8f0033ab45b089065880ff45a6da.doc",
+  "ossWordOfdPath": "prod/20001015/d73d8f0033ab45b089065880ff45a6da.ofd",
+  "ossWordOfdSize": 104554,
+  "ossPdfPath": "prod/20001015/21722fbc21b342acbec89c246cee5ce5.pdf",
+  "ossPdfOfdPath": "prod/20001015/21722fbc21b342acbec89c246cee5ce5.ofd",
+  "ossPdfOfdSize": 2610912
+ },
+ "xgwj": [
+  {
+   "bbbs": "6af9a9b3df6e40ea9149cf342d8612cb",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公司职工董事职工监事条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a4c23dfa87e9c",
+   "title": "内蒙古自治区企业集体合同条例",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cbc17e0c11",
+   "title": "内蒙古自治区企业集体合同条例",
+   "gbrq": "2000-10-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2000-10-15",
+ "sxrq": null,
+ "title": "内蒙古自治区企业集体合同条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150415e019169ae26dc405a",
+ "ossFile": {
+  "ossWordPath": "prod/20240730/43c0eecc8ff344a8a5214857af36ff2d.docx",
+  "ossWordOfdPath": "prod/20240730/43c0eecc8ff344a8a5214857af36ff2d.ofd",
+  "ossWordOfdSize": 162824,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e019169ae26dc405a",
+   "title": "秦皇岛市电力设施保护条例",
+   "gbrq": "2024-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbadfae017ccb3b143f53f3",
+   "title": "秦皇岛市电力设施保护条例",
+   "gbrq": "2021-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db5522019207fdfa920b8f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201920e4f3a2e0ef2",
+   "title": "关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e507fbd408fb",
+   "title": "关于批准《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191e50805af066a",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e50800c408ff",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2024-07-30",
+ "sxrq": "2024-07-30",
+ "title": "秦皇岛市电力设施保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

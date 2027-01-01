@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e00906b017e0fc2077d39b2",
+ "ossFile": {
+  "ossWordPath": "prod/20211119/d2be21f7886349488027cbe2a817fd59.docx",
+  "ossWordOfdPath": "prod/20211119/d2be21f7886349488027cbe2a817fd59.ofd",
+  "ossWordOfdSize": 164980,
+  "ossPdfPath": "prod/20211119/89d44f8a180744f8a40345935971cf72.pdf",
+  "ossPdfOfdPath": "prod/20211119/89d44f8a180744f8a40345935971cf72.ofd",
+  "ossPdfOfdSize": 375369
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e6622848b2276",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e662273a05349",
+   "title": "关于《江西省革命文物保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e66226a865518",
+   "title": "江西省人大法制委员会关于《江西省革命文物保护条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e662261435344",
+   "title": "江西省人大法制委员会关于《江西省革命文物保护条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e66228bd6551e",
+   "title": "江西省人大教育科学文化卫生委员会关于《江西省革命文物保护条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-11-19",
+ "sxrq": "2022-01-01",
+ "title": "江西省革命文物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f0931019305a9cde97860",
+ "ossFile": {
+  "ossWordPath": "prod/20241008/99b7f133aadc4e93819d218d9fa8ca30.docx",
+  "ossWordOfdPath": "prod/20241008/99b7f133aadc4e93819d218d9fa8ca30.ofd",
+  "ossWordOfdSize": 128625,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019318bf077b7193",
+   "title": "阳泉市人大常委会公告(22号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019318beed867183",
+   "title": "省人大常委会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019318bef88f701a",
+   "title": "《阳泉市电梯安全管理条例》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019318bef37e7017",
+   "title": "《阳泉市电梯安全管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2024-10-08",
+ "sxrq": "2025-01-01",
+ "title": "阳泉市电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

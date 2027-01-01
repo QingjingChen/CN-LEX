@@ -1,0 +1,77 @@
+{
+ "bbbs": "0b0fca198c6d43f9a9cd2b8acf5f1bdb",
+ "ossFile": {
+  "ossWordPath": "prod/20200730/1b7fc59d67794c1ca7b45655ea6ba924.docx",
+  "ossWordOfdPath": "prod/20200730/1b7fc59d67794c1ca7b45655ea6ba924.ofd",
+  "ossWordOfdSize": 102721,
+  "ossPdfPath": "prod/20200730/711d40512b6443fd9f7e0c3b8f0a1594.pdf",
+  "ossPdfOfdPath": "prod/20200730/711d40512b6443fd9f7e0c3b8f0a1594.ofd",
+  "ossPdfOfdSize": 799820
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "344cf6c6b6884fbf957afcb9ed888c33",
+   "title": "59号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "becc2f355aa34902b9f728e9bd7711d9",
+   "title": "关于废止和修改七部法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dcbe521404c14319b8368fe58f27328d",
+   "title": "关于废止和修改七部法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612817fdf458a2",
+   "title": "河北省环境保护公众参与条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281a6bcd5b66",
+   "title": "河北省辐射污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5bb681ce128016882f1569a18a4",
+   "title": "河北省促进绿色建筑发展条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0bb983080",
+   "title": "河北省实施《中华人民共和国城市居民委员会组织法》办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161281a89605b87",
+   "title": "河北省防震减灾条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612876e59734d3",
+   "title": "河北省村民委员会选举办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161286831f226e3",
+   "title": "河北省海域使用管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2020-07-30",
+ "sxrq": "2020-07-30",
+ "title": "河北省人民代表大会常务委员会关于修改《河北省辐射污染防治条例》等七部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

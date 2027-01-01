@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec08d1d580202",
+ "ossFile": {
+  "ossWordPath": "prod/20180925/b8081c7aacfe4f33bc033c02a073bf2a.docx",
+  "ossWordOfdPath": "prod/20180925/b8081c7aacfe4f33bc033c02a073bf2a.ofd",
+  "ossWordOfdSize": 119540,
+  "ossPdfPath": "prod/20180925/97216ca1f8fc4b169b37afb1e3a75dd6.pdf",
+  "ossPdfOfdPath": "prod/20180925/97216ca1f8fc4b169b37afb1e3a75dd6.ofd",
+  "ossPdfOfdSize": 3180486
+ },
+ "xgwj": [
+  {
+   "bbbs": "d40156524c7e45a6a92d816b2248748b",
+   "title": "淄博市人民代表大会常务委员会关于废止《淄博市统计条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec08d1d580202",
+   "title": "淄博市土地监察条例",
+   "gbrq": "2018-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285223ff11d8",
+   "title": "淄博市土地监察条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2018-09-25",
+ "sxrq": "2018-09-25",
+ "title": "淄博市土地监察条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8080817321d556017330f6deb00ba9",
+ "ossFile": {
+  "ossWordPath": "prod/20200616/5f7f007ece2745b1868f983ff1d10777.doc",
+  "ossWordOfdPath": "prod/20200616/5f7f007ece2745b1868f983ff1d10777.ofd",
+  "ossWordOfdSize": 141579,
+  "ossPdfPath": "prod/20200616/d84e7391f90243649f8604b1650d2031.pdf",
+  "ossPdfOfdPath": "prod/20200616/d84e7391f90243649f8604b1650d2031.ofd",
+  "ossPdfOfdSize": 519877
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180b26c2af11aad",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b26c42ae19f9",
+   "title": "关于《海南省多元化解纠纷条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b26c4f7903e7",
+   "title": "海南省人大法制委员会关于《海南省多元化解纠纷条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b26c5afc03eb",
+   "title": "海南省人大法制委员会关于《海南省多元化解纠纷条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-06-16",
+ "sxrq": "2020-08-01",
+ "title": "海南省多元化解纠纷条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

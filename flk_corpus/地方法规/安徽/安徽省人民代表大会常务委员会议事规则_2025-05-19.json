@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181971b83ab01975214eb6b3a11",
+ "ossFile": {
+  "ossWordPath": "prod/20250519/1b5b5151c4714f0894ea7f5a9332c264.docx",
+  "ossWordOfdPath": "prod/20250519/1b5b5151c4714f0894ea7f5a9332c264.ofd",
+  "ossWordOfdSize": 106738,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01975214eb6b3a11",
+   "title": "安徽省人民代表大会常务委员会议事规则",
+   "gbrq": "2025-05-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0b8e8bf0c1b",
+   "title": "安徽省人民代表大会常务委员会议事规则",
+   "gbrq": "2017-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128372a4f76af",
+   "title": "安徽省人民代表大会常务委员会议事规则",
+   "gbrq": "2008-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019753d639841905",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019753d60f0a1230",
+   "title": "关于《安徽省人民代表大会常务委员会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019753d5fc0618fd",
+   "title": "关于《安徽省人民代表大会常务委员会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-05-19",
+ "sxrq": "2025-07-01",
+ "title": "安徽省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

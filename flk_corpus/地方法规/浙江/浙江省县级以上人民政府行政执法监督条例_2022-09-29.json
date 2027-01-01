@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818364da140183e4c289630eca",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/948db052ca7f47f38b7046827e090f01.doc",
+  "ossWordOfdPath": "prod/20220929/948db052ca7f47f38b7046827e090f01.ofd",
+  "ossWordOfdSize": 94719,
+  "ossPdfPath": "prod/20220929/0a7c6f7802504276bf077ca950a8e5e4.pdf",
+  "ossPdfOfdPath": "prod/20220929/0a7c6f7802504276bf077ca950a8e5e4.ofd",
+  "ossPdfOfdSize": 1191187
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183e4c289630eca",
+   "title": "浙江省县级以上人民政府行政执法监督条例",
+   "gbrq": "2022-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f6adb43714",
+   "title": "浙江省县级以上人民政府行政执法监督条例",
+   "gbrq": "2000-12-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101843c6291831a5e",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省县级以上人民政府行政执法监督条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101843c6200451a47",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省县级以上人民政府行政执法监督条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101843c627d901ac3",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省县级以上人民政府行政执法监督条例》的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101843c62a07b1ac6",
+   "title": "情况说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-10-01",
+ "title": "浙江省县级以上人民政府行政执法监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

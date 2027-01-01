@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817a389105017a501b740812b4",
+ "ossFile": {
+  "ossWordPath": "prod/20210601/497391ca323b4382aa0977273c1d4343.docx",
+  "ossWordOfdPath": "prod/20210601/497391ca323b4382aa0977273c1d4343.ofd",
+  "ossWordOfdSize": 198408,
+  "ossPdfPath": "prod/20210601/2e670aefda14489cb2ae47f75780e4a0.pdf",
+  "ossPdfOfdPath": "prod/20210601/2e670aefda14489cb2ae47f75780e4a0.ofd",
+  "ossPdfOfdSize": 4536608
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a528b7a4a118f",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a528b75ac118a",
+   "title": "关于《海南省电动自行车管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a528b7410112f",
+   "title": "关于《海南省电动自行车管理条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a528b70131188",
+   "title": "关于《海南省电动自行车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a528b7ccd11c0",
+   "title": "关于《海南省电动自行车管理条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-06-01",
+ "sxrq": "2022-01-01",
+ "title": "海南省电动自行车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

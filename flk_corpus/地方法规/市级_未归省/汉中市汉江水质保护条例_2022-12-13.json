@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818187c29b14018828d6d030152e",
+ "ossFile": {
+  "ossWordPath": "prod/20221213/6a96ad89253644b9a8c35a1bc083ab9d.docx",
+  "ossWordOfdPath": "prod/20221213/6a96ad89253644b9a8c35a1bc083ab9d.ofd",
+  "ossWordOfdSize": 185070,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5c2d5cfd39534a2d83d7b796a0d0a69c",
+   "title": "汉中市人民代表大会常务委员会关于修改《汉中市大气污染防治条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a021b8ca656057",
+   "title": "汉中市汉江水质保护条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b14018828d6d030152e",
+   "title": "汉中市汉江水质保护条例",
+   "gbrq": "2022-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d5903955e3be4070b56af3800b686733",
+   "title": "《汉中市汉江水质保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21d564eb01c84326b70d20fefe0ae878",
+   "title": "《汉中市汉江水质保护条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c908200df13846adb919b6790eb539e7",
+   "title": "《汉中市汉江水质保护条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a942d47d3b4748688f62a1e140ed52e2",
+   "title": "《汉中市汉江水质保护条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1bfb0b11855f4c3a8ce2035f1407aa6f",
+   "title": "《汉中市汉江水质保护条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51470661affe4d209bb815aa450f85b5",
+   "title": "《汉中市汉江水质保护条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汉中市人民代表大会常务委员会",
+ "gbrq": "2022-12-13",
+ "sxrq": "2023-03-01",
+ "title": "汉中市汉江水质保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

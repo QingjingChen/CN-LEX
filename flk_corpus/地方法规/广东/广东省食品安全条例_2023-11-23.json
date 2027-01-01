@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818c24df58018c813004ac1df5",
+ "ossFile": {
+  "ossWordPath": "prod/20231123/f2b6ac246f134305934e44acf85acab0.docx",
+  "ossWordOfdPath": "prod/20231123/f2b6ac246f134305934e44acf85acab0.ofd",
+  "ossWordOfdSize": 190943,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c813004ac1df5",
+   "title": "广东省食品安全条例",
+   "gbrq": "2023-11-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec4bac4892417",
+   "title": "广东省食品安全条例",
+   "gbrq": "2019-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128558cb714f2",
+   "title": "广东省食品安全条例",
+   "gbrq": "2016-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ca027b3a803a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cb000f4e52d38",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省河道采砂管理条例》等六项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca027bb0826e2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca027c05726e4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-11-23",
+ "sxrq": "2023-11-23",
+ "title": "广东省食品安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181927f0e7b01944a4e42297790",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/d64fef15a3f64e1cae12b2e4d04effb6.docx",
+  "ossWordOfdPath": "prod/20210118/d64fef15a3f64e1cae12b2e4d04effb6.ofd",
+  "ossWordOfdSize": 146839,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101944f1cf3943a55",
+   "title": "西安市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01944a4e42297790",
+   "title": "西安市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd98625017fda6db8b12308",
+   "title": "西安市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a049408f1",
+   "title": "西安市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2010-11-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201944e2b225b0b8d",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e2aa4605147",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等65部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944e2aeb5e0b84",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e2afd66514f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019594203d7a042c",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e2b0fb35152",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市中小学生人身伤害事故预防与处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

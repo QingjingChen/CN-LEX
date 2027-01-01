@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181857bca5e018585d71e6d1acd",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/f88bbcceaac94a9c87ebfdcf39a95135.docx",
+  "ossWordOfdPath": "prod/20221201/f88bbcceaac94a9c87ebfdcf39a95135.ofd",
+  "ossWordOfdSize": 112764,
+  "ossPdfPath": "prod/20221201/e0b16f7ef3154effb32f0f5cdf279d9c.pdf",
+  "ossPdfOfdPath": "prod/20221201/e0b16f7ef3154effb32f0f5cdf279d9c.ofd",
+  "ossPdfOfdSize": 900571
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bca5e018585d71e6d1acd",
+   "title": "天津市人民代表大会代表建议、批评和意见工作条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec83882c3c",
+   "title": "天津市人民代表大会代表建议、批评和意见工作条例",
+   "gbrq": "2017-01-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862f17aab80dea",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fdcb0c3155c03",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市人民代表大会代表议案条例》《天津市人民代表大会代表建议、批评和意见工作条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018be0ae8f795f7a",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市人民代表大会代表议案条例》《天津市人民代表大会代表建议、批评和意见工作条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f17877a0dde",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市人民代表大会代表议案条例〉〈天津市人民代表大会代表建议、批评和意见工作条例〉的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862f1771950dd8",
+   "title": "天津市人民代表大会常务委员会关于修改〈天津市人民代表大会代表议案条例》_天津市人民代表大会代表建议、批评和意见工作条例〉审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2022-12-01",
+ "title": "天津市人民代表大会代表建议、批评和意见工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

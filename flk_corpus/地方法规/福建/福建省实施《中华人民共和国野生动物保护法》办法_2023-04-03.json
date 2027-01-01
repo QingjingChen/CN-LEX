@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818187aa33300187bc7c3b0855c4",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/418af5f4bf1343249fd11832f1a1f856.docx",
+  "ossWordOfdPath": "prod/20230403/418af5f4bf1343249fd11832f1a1f856.ofd",
+  "ossWordOfdSize": 197045,
+  "ossPdfPath": "prod/20230403/331789109959410dae35b8f3af906318.pdf",
+  "ossPdfOfdPath": "prod/20230403/331789109959410dae35b8f3af906318.ofd",
+  "ossPdfOfdSize": 298245
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187aa33300187bc7c3b0855c4",
+   "title": "福建省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2023-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287cd02f3842",
+   "title": "福建省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187eae26cc40a05",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187eae2ff0944ae",
+   "title": "关于《福建省野生动物保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187eae494d944b4",
+   "title": "关于《福建省野生动物保护条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187eae59f6644b9",
+   "title": "关于《福建省实施〈中华人民共和国野生动物保护法〉办法（修订草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187eae38c4644b1",
+   "title": "关于《福建省野生动物保护条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-05-31",
+ "title": "福建省实施《中华人民共和国野生动物保护法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

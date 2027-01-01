@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736bb19d01740aa2a4595211",
+ "ossFile": {
+  "ossWordPath": "prod/20200706/0fb7403fd88f4272b4789107ef4242f7.docx",
+  "ossWordOfdPath": "prod/20200706/0fb7403fd88f4272b4789107ef4242f7.ofd",
+  "ossWordOfdSize": 181572,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2c85ef9914fc40b6b34ecc3d31ba3834",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市节约用水条例》等三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01905ccecf6726e9",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2024-06-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d01740aa2a4595211",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2020-07-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ef60102f32",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2005-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2020-07-06",
+ "sxrq": "2020-07-06",
+ "title": "深圳市海上交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

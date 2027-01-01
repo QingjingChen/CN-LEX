@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818234ccb5018248e846cc0965",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/e498fce33c914cbd9c060ce2d948e252.doc",
+  "ossWordOfdPath": "prod/20210122/e498fce33c914cbd9c060ce2d948e252.ofd",
+  "ossWordOfdSize": 92852,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818234d9ee018248e8bfac0957",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248e8911c291f",
+   "title": "关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248e87651291c",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248e8d76a095b",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285925b01887",
+   "title": "湖北省人民代表大会常务委员会议事规则"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会常务委员会议事规则》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

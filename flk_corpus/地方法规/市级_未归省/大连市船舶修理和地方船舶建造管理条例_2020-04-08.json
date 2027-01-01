@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808171e9e18101727e4847b77ea2",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/5e2bea06aecc4ac8a3f0e19b593e070c.doc",
+  "ossWordOfdPath": "prod/20200408/5e2bea06aecc4ac8a3f0e19b593e070c.ofd",
+  "ossWordOfdSize": 98167,
+  "ossPdfPath": "prod/20200408/82c7b43b922f4256970493e5b53d8e0b.pdf",
+  "ossPdfOfdPath": "prod/20200408/82c7b43b922f4256970493e5b53d8e0b.ofd",
+  "ossPdfOfdSize": 689015
+ },
+ "xgwj": [
+  {
+   "bbbs": "a714e766a79b47ecb5c31ffe168a198f",
+   "title": "大连市人民代表大会常务委员会关于废止《大连市船舶修理和地方船舶建造管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808171e9e18101727e4847b77ea2",
+   "title": "大连市船舶修理和地方船舶建造管理条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612802fc78449f",
+   "title": "大连市船舶修理和地方船舶建造管理条例",
+   "gbrq": "2005-08-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-04-08",
+ "title": "大连市船舶修理和地方船舶建造管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

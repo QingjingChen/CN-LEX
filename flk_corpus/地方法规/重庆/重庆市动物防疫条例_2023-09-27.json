@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818b2884d0018b4ac2e73e0669",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/d1cacee4f4ef454ca01d57badb274aba.docx",
+  "ossWordOfdPath": "prod/20230927/d1cacee4f4ef454ca01d57badb274aba.ofd",
+  "ossWordOfdSize": 155867,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b2884d0018b4ac2e73e0669",
+   "title": "重庆市动物防疫条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ffab1640e5",
+   "title": "重庆市动物防疫条例",
+   "gbrq": "2013-07-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b5a3c966713db",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5a3c8b261332",
+   "title": "关于《重庆市动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5a3c7f691330",
+   "title": "关于《重庆市动物防疫条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5a3c766613d0",
+   "title": "关于《重庆市动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5a3c9dc3127c",
+   "title": "关于《重庆市动物防疫条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2024-01-01",
+ "title": "重庆市动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

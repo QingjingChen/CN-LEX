@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818e750bc6018ed00698ae5214",
+ "ossFile": {
+  "ossWordPath": "prod/20240401/0164c57f923448c7b99e0b1643ad1b77.docx",
+  "ossWordOfdPath": "prod/20240401/0164c57f923448c7b99e0b1643ad1b77.ofd",
+  "ossWordOfdSize": 129186,
+  "ossPdfPath": "prod/20240401/ed983393bda04da6a8c30f0dd1cf13d3.pdf",
+  "ossPdfOfdPath": "prod/20240401/ed983393bda04da6a8c30f0dd1cf13d3.ofd",
+  "ossPdfOfdSize": 4283288
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f10374fd57023",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f1037154270ab",
+   "title": "关于批准《唐山市节约用水若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f10373bf77021",
+   "title": "关于《唐山市节约用水若干规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f103728e8701f",
+   "title": "关于《唐山市节约用水若干规定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2024-04-01",
+ "sxrq": "2024-05-01",
+ "title": "唐山市节约用水若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

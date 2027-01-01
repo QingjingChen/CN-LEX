@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817c92e0b4017ca1b0a8b303a6",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/fd543125aa4e45fba92fc5fe79987118.docx",
+  "ossWordOfdPath": "prod/20210930/fd543125aa4e45fba92fc5fe79987118.ofd",
+  "ossWordOfdSize": 175723,
+  "ossPdfPath": "prod/20210930/8be89eeb245f4ee39acb420580a2526b.pdf",
+  "ossPdfOfdPath": "prod/20210930/8be89eeb245f4ee39acb420580a2526b.ofd",
+  "ossPdfOfdSize": 1933466
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab1e548cc0384ba88b2cde64ea97a3ed",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a064ef3a70097b",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c92e0b4017ca1b0a8b303a6",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb42d7e10168",
+   "title": "浙江省城市市容和环境卫生管理条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cc75d4a017ccb3344ef04be",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017ccb3343cc04bc",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180df5bb7bb30be",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017ccb3341ee04cd",
+   "title": "关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定(草案)的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "浙江省城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

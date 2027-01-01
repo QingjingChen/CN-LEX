@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081818345d258018353d992b31209",
+ "ossFile": {
+  "ossWordPath": "prod/20220810/fb2d0cff60ad4cef945b719610336de9.doc",
+  "ossWordOfdPath": "prod/20220810/fb2d0cff60ad4cef945b719610336de9.ofd",
+  "ossWordOfdSize": 218010,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181927b083b01940787ef3f103f",
+   "title": "新疆维吾尔自治区人民代表大会常务委员会关于修改《新疆维吾尔自治区农村集体经济组织资产管理条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193f333275341ee",
+   "title": "新疆维吾尔自治区消防条例",
+   "gbrq": "2024-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818345d258018353d992b31209",
+   "title": "新疆维吾尔自治区消防条例",
+   "gbrq": "2022-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818186024df3018611b79809706b",
+   "title": "新疆维吾尔自治区消防条例",
+   "gbrq": "2012-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016d7b49ea492e81",
+   "title": "新疆维吾尔自治区消防条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb114018369b0360419ce",
+   "title": "新疆维吾尔自治区第十三届人民代表大会常务委员会公  告（第71号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018369afdb3f1a30",
+   "title": "关于修改新疆维吾尔自治区消防条例的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018369b0510619d3",
+   "title": "关于《新疆维吾尔自治区消防条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018369b05da11a37",
+   "title": "自治区消防条例（修正草案修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018369b069a619d6",
+   "title": "自治区消防条例（修正草案）审议结果的报告 ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新疆维吾尔自治区人大常务委员会",
+ "gbrq": "2022-08-10",
+ "sxrq": "2022-09-01",
+ "title": "新疆维吾尔自治区消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

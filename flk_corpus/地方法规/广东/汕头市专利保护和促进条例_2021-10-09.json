@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cdd483f017ce5b267042faa",
+ "ossFile": {
+  "ossWordPath": "prod/20211009/bf7465869f1b4114b980445a6b523762.doc",
+  "ossWordOfdPath": "prod/20211009/bf7465869f1b4114b980445a6b523762.ofd",
+  "ossWordOfdSize": 132577,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cdd483f017ce5b267042faa",
+   "title": "汕头市专利保护和促进条例",
+   "gbrq": "2021-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3ad5633ad",
+   "title": "汕头市专利保护和促进条例",
+   "gbrq": "2007-02-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d514af5a91796",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d514ac331178e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d514ade1617e1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d514ad3c8178f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d514b05b417e0",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2021-10-09",
+ "sxrq": "2021-11-01",
+ "title": "汕头市专利保护和促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

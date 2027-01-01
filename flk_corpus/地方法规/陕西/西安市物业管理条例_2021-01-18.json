@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181927f0e7b0193e2412da51ed0",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/6ccacd88afcf47e296929f6656ad63e1.docx",
+  "ossWordOfdPath": "prod/20210118/6ccacd88afcf47e296929f6656ad63e1.ofd",
+  "ossWordOfdSize": 268684,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4174b116795049ad8ae80567427e8209",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市水环境保护条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d019193468ba31c1c",
+   "title": "西安市物业管理条例",
+   "gbrq": "2024-07-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193e2412da51ed0",
+   "title": "西安市物业管理条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284a7caa095e",
+   "title": "西安市物业管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193fb9697407dc1",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb95836f7de2",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等65部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fb967bb97daf",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb968ca07e5d",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb9680dd7e55",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb9686457e59",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

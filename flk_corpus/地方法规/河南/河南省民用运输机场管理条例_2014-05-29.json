@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c682a3074c",
+ "ossFile": {
+  "ossWordPath": "prod/20140529/438bf71ae17e4abf99629f6e0bd64b67.docx",
+  "ossWordOfdPath": "prod/20140529/438bf71ae17e4abf99629f6e0bd64b67.ofd",
+  "ossWordOfdSize": 175493,
+  "ossPdfPath": "prod/20140529/ce1594e57bc54203b9ca1f4f8990e766.PDF",
+  "ossPdfOfdPath": "prod/20140529/ce1594e57bc54203b9ca1f4f8990e766.ofd",
+  "ossPdfOfdSize": 5262507
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040e2d4347f6f",
+   "title": "河南省民用运输机场管理条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c682a3074c",
+   "title": "河南省民用运输机场管理条例",
+   "gbrq": "2014-05-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2014-05-29",
+ "sxrq": "2014-10-01",
+ "title": "河南省民用运输机场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

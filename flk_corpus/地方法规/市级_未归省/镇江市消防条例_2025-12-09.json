@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697249019b739195ff03c3",
+ "ossFile": {
+  "ossWordPath": "prod/20251209/3937a13d3f154c4493c3734ef14630d6.docx",
+  "ossWordOfdPath": "prod/20251209/3937a13d3f154c4493c3734ef14630d6.ofd",
+  "ossWordOfdSize": 180704,
+  "ossPdfPath": "prod/20251209/3c885e40d7244d028e8ac89d770aa252.PDF",
+  "ossPdfOfdPath": "prod/20251209/3c885e40d7244d028e8ac89d770aa252.ofd",
+  "ossPdfOfdSize": 6646122
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b739195ff03c3",
+   "title": "镇江市消防条例",
+   "gbrq": "2025-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0166a3d204c706d9",
+   "title": "镇江市消防条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "19c0bbadd5c44150b5b51a946f7a6187",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市消防条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c782e64a748c4ca58b771a090756c6d5",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市消防条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "054233fbe87849d0903a081281714a89",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市消防条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f259fe6396354ca28afd97fab4d615a6",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市消防条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ae885f6dc8a418b81ecf44e96759579",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市消防条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2025-12-09",
+ "sxrq": "2025-12-09",
+ "title": "镇江市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

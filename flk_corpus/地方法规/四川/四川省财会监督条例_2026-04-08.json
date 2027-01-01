@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819cf9f396019db9243ead6950",
+ "ossFile": {
+  "ossWordPath": "prod/20260408/86dcba40a8604ef491760eb55262a55a.docx",
+  "ossWordOfdPath": "prod/20260408/86dcba40a8604ef491760eb55262a55a.ofd",
+  "ossWordOfdSize": 120237,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f396019db9243ead6950",
+   "title": "四川省财会监督条例",
+   "gbrq": "2026-04-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612821154e62c6",
+   "title": "四川省财政监督条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7aa840360e4a462f965751199c3df80b",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第102号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b6698be1052d4c1b94c3950b26bbd9f1",
+   "title": "关于《四川省财会监督条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "290a4a77df9848ffa9c623e16596bd4e",
+   "title": "关于《四川省财会监督条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "244980b664d546f998923a20f522bce5",
+   "title": "关于《四川省财会监督条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-04-08",
+ "sxrq": "2026-05-01",
+ "title": "四川省财会监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

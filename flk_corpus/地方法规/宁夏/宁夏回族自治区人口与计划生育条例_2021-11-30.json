@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081817dc68c03017dd6e9533c1a24",
+ "ossFile": {
+  "ossWordPath": "prod/20211130/e4cb89f5bc7d4844ac65632ea52e34ad.docx",
+  "ossWordOfdPath": "prod/20211130/e4cb89f5bc7d4844ac65632ea52e34ad.ofd",
+  "ossWordOfdSize": 188461,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017dd6e9533c1a24",
+   "title": "宁夏回族自治区人口与计划生育条例",
+   "gbrq": "2021-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178c558602179a5",
+   "title": "宁夏回族自治区人口与计划生育条例",
+   "gbrq": "2021-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f6e301730d93bd992853",
+   "title": "宁夏回族自治区人口与计划生育条例",
+   "gbrq": "2020-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbddbc2e2c97",
+   "title": "宁夏回族自治区人口与计划生育条例",
+   "gbrq": "2019-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612841e6960169",
+   "title": "宁夏回族自治区人口与计划生育条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017e954454f001b7",
+   "title": "公告（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e9544656501b2",
+   "title": "修改决定（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e9544361501ab",
+   "title": "说明（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e954423bc01f3",
+   "title": "审议结果的报告（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2021-11-30",
+ "sxrq": "2021-11-30",
+ "title": "宁夏回族自治区人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

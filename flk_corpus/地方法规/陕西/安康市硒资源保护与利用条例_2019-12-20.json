@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817f420ac8017f55403a1f0d43",
+ "ossFile": {
+  "ossWordPath": "prod/20191220/438d2d2382bb436695f72b07fbf6505d.doc",
+  "ossWordOfdPath": "prod/20191220/438d2d2382bb436695f72b07fbf6505d.ofd",
+  "ossWordOfdSize": 120081,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ef8ab32fff4419ab979ba0fae840ffb",
+   "title": "安康市人民代表大会常务委员会关于修改《安康市烟花爆竹燃放管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feae5c7101af3",
+   "title": "安康市硒资源保护与利用条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f55403a1f0d43",
+   "title": "安康市硒资源保护与利用条例",
+   "gbrq": "2019-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fb5f8c1180375",
+   "title": "《安康市硒资源保护与利用条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb5f89d7f2724",
+   "title": "《安康市硒资源保护与利用条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb5f8b3fc1313",
+   "title": "《安康市硒资源保护与利用条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb5f8aae80370",
+   "title": "《安康市硒资源保护与利用条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb5f8c7e50377",
+   "title": "《安康市硒资源保护与利用条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb5f8cd32037b",
+   "title": "《安康市硒资源保护与利用条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安康市人民代表大会常务委员会",
+ "gbrq": "2019-12-20",
+ "sxrq": "2020-05-01",
+ "title": "安康市硒资源保护与利用条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

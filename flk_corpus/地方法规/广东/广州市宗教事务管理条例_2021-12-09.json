@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e8f99c0017e907dfbc80e33",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/b61889d406bc42f6a61dc760d43dd7ad.doc",
+  "ossWordOfdPath": "prod/20211209/b61889d406bc42f6a61dc760d43dd7ad.ofd",
+  "ossWordOfdSize": 164864,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f99c0017e907dfbc80e33",
+   "title": "广州市宗教事务管理条例",
+   "gbrq": "2021-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284d1e0a0be0",
+   "title": "广州市宗教事务管理条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ee77299431c84",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee77271cb1960",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee77286421d81",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee77279781c7a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7729ff41967",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2022-02-01",
+ "title": "广州市宗教事务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

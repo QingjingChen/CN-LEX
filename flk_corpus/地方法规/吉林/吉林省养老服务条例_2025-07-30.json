@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818198a7eafa0198f051e9425ed0",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/9bdb1a9b5c4c404cbe5d4912dc023a4e.docx",
+  "ossWordOfdPath": "prod/20250730/9bdb1a9b5c4c404cbe5d4912dc023a4e.ofd",
+  "ossWordOfdSize": 222180,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993bc1d2fd42b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bc1c82442b4",
+   "title": "关于《吉林省养老服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc1c2924199",
+   "title": "吉林省人大法制委员会关于《吉林省养老服务条例（草案三次审议稿）》主要问题修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bc1b52942a9",
+   "title": "吉林省人大法制委员会关于《吉林省养老服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc1bb604197",
+   "title": "吉林省人大法制委员会关于《吉林省养老服务条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-10-01",
+ "title": "吉林省养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

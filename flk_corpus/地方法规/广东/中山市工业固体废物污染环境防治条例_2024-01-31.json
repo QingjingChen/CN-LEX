@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818d736dae018dcadd746975f8",
+ "ossFile": {
+  "ossWordPath": "prod/20240131/d863e8ba13b04a778c775dac1b63e951.docx",
+  "ossWordOfdPath": "prod/20240131/d863e8ba13b04a778c775dac1b63e951.ofd",
+  "ossWordOfdSize": 150935,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d9fd7badf1e74f509228de3119a7155d",
+   "title": "中山市人民代表大会常务委员会关于修改《中山市水环境保护条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b802c406cfa",
+   "title": "中山市工业固体废物污染环境防治条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d736dae018dcadd746975f8",
+   "title": "中山市工业固体废物污染环境防治条例",
+   "gbrq": "2024-01-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e8a962e66334a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8a95d3583377",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8a9608903343",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e8a95f5c23458",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8a95e38b3340",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8a96445e3382",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2024-01-31",
+ "sxrq": "2024-05-01",
+ "title": "中山市工业固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f127601967bd5774f1ca4",
+ "ossFile": {
+  "ossWordPath": "prod/20250409/a5f30f2891f74927a403244c459a12ae.docx",
+  "ossWordOfdPath": "prod/20250409/a5f30f2891f74927a403244c459a12ae.ofd",
+  "ossWordOfdSize": 193008,
+  "ossPdfPath": "prod/20250409/4539c0ec2f63461abd7fbd25a3318b22.PDF",
+  "ossPdfOfdPath": "prod/20250409/4539c0ec2f63461abd7fbd25a3318b22.ofd",
+  "ossPdfOfdSize": 8553952
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967bd5774f1ca4",
+   "title": "苏州市平安建设条例",
+   "gbrq": "2025-04-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181842c261c018432acf819156e",
+   "title": "苏州市平安建设条例",
+   "gbrq": "2022-10-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b4019807010de0793d",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市优化营商环境条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001980700a57b7fc7",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市优化营商环境条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700198070123327fd2",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市优化营商环境条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807014ba47fd8",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市优化营商环境条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40198070137897942",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市优化营商环境条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2025-04-09",
+ "sxrq": "2025-04-09",
+ "title": "苏州市平安建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

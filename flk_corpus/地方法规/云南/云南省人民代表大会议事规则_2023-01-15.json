@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181889571e00188b8ea97290be1",
+ "ossFile": {
+  "ossWordPath": "prod/20230115/72f43349ead446c18aaaf8e2b93b62dd.docx",
+  "ossWordOfdPath": "prod/20230115/72f43349ead446c18aaaf8e2b93b62dd.ofd",
+  "ossWordOfdSize": 160230,
+  "ossPdfPath": "prod/20230115/11fad16154414a158fa781d2302a2c05.pdf",
+  "ossPdfOfdPath": "prod/20230115/11fad16154414a158fa781d2302a2c05.ofd",
+  "ossPdfOfdSize": 828259
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181889571e00188b8ea97290be1",
+   "title": "云南省人民代表大会议事规则",
+   "gbrq": "2023-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612838cf9c784d",
+   "title": "云南省人民代表大会议事规则",
+   "gbrq": "2006-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d2afcad6c52c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2afca4907513",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2afcb7ec52cb",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2afc9cd252c0",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2afcb2ef76a6",
+   "title": "议事规则（修订草案）的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2afcbcdd52ce",
+   "title": "审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会",
+ "gbrq": "2023-01-15",
+ "sxrq": "2023-01-15",
+ "title": "云南省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

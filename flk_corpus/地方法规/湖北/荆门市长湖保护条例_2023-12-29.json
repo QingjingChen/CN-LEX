@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081818c24e05b018cf731e4d7158e",
+ "ossFile": {
+  "ossWordPath": "prod/20231229/ba8fffb656194bf386e66a9678678bf2.docx",
+  "ossWordOfdPath": "prod/20231229/ba8fffb656194bf386e66a9678678bf2.ofd",
+  "ossWordOfdSize": 164108,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b2a34f4821449f090152371f5374010",
+   "title": "荆门市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a047689963045d",
+   "title": "荆门市长湖保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018cf731e4d7158e",
+   "title": "荆门市长湖保护条例",
+   "gbrq": "2023-12-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019565dd550a4620",
+   "title": "荆门市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019565dcc8fd2649",
+   "title": "湖北省人民代表大会常务委员会关于批准《荆门市长湖保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019565dd03b64614",
+   "title": "荆门市人民代表大会常务委员会关于《荆门市长湖保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019565dcdccb460b",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市长湖保护条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019565dcefe04610",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市长湖保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019565dd2d842657",
+   "title": "湖北省人民代表大会常务委员会关于荆门市人民代表大会常务委员会报请批准《荆门市长湖保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019565dd40c3461d",
+   "title": "荆门市人民代表大会常务委员会关于报送《荆门市长湖保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2023-12-29",
+ "sxrq": "2024-03-01",
+ "title": "荆门市长湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

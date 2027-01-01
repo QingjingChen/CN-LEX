@@ -1,0 +1,61 @@
+{
+ "bbbs": "6fa2be633537486795a3ea948382e92d",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/e66914c663624dbca47b335457789652.docx",
+  "ossWordOfdPath": "prod/20250731/e66914c663624dbca47b335457789652.ofd",
+  "ossWordOfdSize": 131032,
+  "ossPdfPath": "prod/20250731/cf90c8c963b54dd1879d5bec0d616c3a.pdf",
+  "ossPdfOfdPath": "prod/20250731/cf90c8c963b54dd1879d5bec0d616c3a.ofd",
+  "ossPdfOfdSize": 2365124
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199937c73d9009f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199937c49220073",
+   "title": "关于《山东省实施〈中华人民共和国道路交通安全法〉办法（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199937c33b80094",
+   "title": "山东省人大法制委员会关于《山东省人民代表大会常务委员会关于修改〈山东省实施《中华人民共和国道路交通安全法》办法〉的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199937c1eaa006a",
+   "title": "山东省人大法制委员会关于《山东省实施〈中华人民共和国道路交通安全法〉办法（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283d3d147cb6",
+   "title": "山东省实施《中华人民共和国道路交通安全法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-07-31",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省实施〈中华人民共和国道路交通安全法〉办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

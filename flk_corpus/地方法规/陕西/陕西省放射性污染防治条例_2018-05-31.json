@@ -1,0 +1,53 @@
+{
+ "bbbs": "2c90e5ba64fa82060165b1abbd0911d7",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/874124a2126d4adc87ce5feee8e1ee7f.docx",
+  "ossWordOfdPath": "prod/20180531/874124a2126d4adc87ce5feee8e1ee7f.ofd",
+  "ossWordOfdSize": 144269,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fc6ef6a79652f",
+   "title": "陕西省放射性污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017434a9a8e67f77",
+   "title": "陕西省放射性污染防治条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba64fa82060165b1abbd0911d7",
+   "title": "陕西省放射性污染防治条例",
+   "gbrq": "2018-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e481cf2388",
+   "title": "陕西省放射性污染防治条例",
+   "gbrq": "2014-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "陕西省放射性污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

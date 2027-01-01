@@ -1,0 +1,61 @@
+{
+ "bbbs": "bf672dd1e6554334b8ab0ab354f3a8c3",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/31ebced4a1fc45df9594a17b648d5762.docx",
+  "ossWordOfdPath": "prod/20260804/31ebced4a1fc45df9594a17b648d5762.ofd",
+  "ossWordOfdSize": 32138,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "b5090117d5e045708a0a5eb64887d806",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec108d0d85da4f5a84b0ae7ea60e4687",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60f45c1dc68e465da1a7ab2367465d14",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2687a91311f0416883b55f03bcd21689",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818198a7ecd40198e420b36237c3",
+   "title": "珠海市环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "珠海市人民代表大会常务委员会关于废止《珠海市环境保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

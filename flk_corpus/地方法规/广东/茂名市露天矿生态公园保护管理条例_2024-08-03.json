@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818191d6169401921c96705d3622",
+ "ossFile": {
+  "ossWordPath": "prod/20240803/661b76a837e04854b75db40ee84d7502.docx",
+  "ossWordOfdPath": "prod/20240803/661b76a837e04854b75db40ee84d7502.ofd",
+  "ossWordOfdSize": 184996,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d12cda171e454eada34121212858e692",
+   "title": "茂名市人民代表大会常务委员会关于修改《茂名市露天矿生态公园保护管理条例》 等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b9f6e766ebb",
+   "title": "茂名市露天矿生态公园保护管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d6169401921c96705d3622",
+   "title": "茂名市露天矿生态公园保护管理条例",
+   "gbrq": "2024-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c50101646887326968b1",
+   "title": "茂名市露天矿生态公园保护管理条例",
+   "gbrq": "2018-06-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923ea33c9d2d0a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192418ef5743691",
+   "title": "茂名市人民代表大会常务委员会关于修改《茂名市露天矿生态公园保护管理条例》《茂名市生活垃圾分类管理条例》两项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923ea2f0463016",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923ea316402d01",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923ea303a32cff",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923ea34ea82d0f",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2024-08-03",
+ "sxrq": "2024-08-03",
+ "title": "茂名市露天矿生态公园保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

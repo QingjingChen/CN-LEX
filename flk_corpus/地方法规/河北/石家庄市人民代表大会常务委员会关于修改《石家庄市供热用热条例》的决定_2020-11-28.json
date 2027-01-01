@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181865eebab0186d883be8021d2",
+ "ossFile": {
+  "ossWordPath": "prod/20201128/f00372b602b447d2ba4dcd68432ace64.docx",
+  "ossWordOfdPath": "prod/20201128/f00372b602b447d2ba4dcd68432ace64.ofd",
+  "ossWordOfdSize": 33125,
+  "ossPdfPath": "prod/20201128/ebff8bbf468e4a1a88e6691ccff0d914.pdf",
+  "ossPdfOfdPath": "prod/20201128/ebff8bbf468e4a1a88e6691ccff0d914.ofd",
+  "ossPdfOfdSize": 401286
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0186d883fa2821d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d88425882360",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d88436fb2410",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d8841371240c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612812caf35352",
+   "title": "石家庄市供热用热条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2020-11-28",
+ "sxrq": "2020-11-28",
+ "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市供热用热条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818d736e08018dc028d4f20157",
+ "ossFile": {
+  "ossWordPath": "prod/20240126/4a01809490b04e53a9c58004b4593f03.docx",
+  "ossWordOfdPath": "prod/20240126/4a01809490b04e53a9c58004b4593f03.ofd",
+  "ossWordOfdSize": 162172,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018dc028d4f20157",
+   "title": "四川省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2024-01-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612821ba3e6389",
+   "title": "四川省人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f4c677d1307f0",
+   "title": "四川省人民代表大会公告（第8号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f5219d5c60c83",
+   "title": "四川省人民代表大会关于修改《四川省人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f4c67713a07e9",
+   "title": "关于《四川省人民代表大会及其常务委员会立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f4c676dbd108f",
+   "title": "关于《四川省人民代表大会关于修改〈四川省人民代表大会及其常务委员会立法条例〉的决定（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f4c6765c507e7",
+   "title": "关于《四川省人民代表大会及其常务委员会立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会",
+ "gbrq": "2024-01-26",
+ "sxrq": "2024-01-27",
+ "title": "四川省人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

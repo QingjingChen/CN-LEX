@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181869cd8610186a1237ff0547a",
+ "ossFile": {
+  "ossWordPath": "prod/20230112/2d60fe98eac34d88b65c7e3e8ff94b70.docx",
+  "ossWordOfdPath": "prod/20230112/2d60fe98eac34d88b65c7e3e8ff94b70.ofd",
+  "ossWordOfdSize": 145472,
+  "ossPdfPath": "prod/20230112/3dc0a8d9c7b44e56913b7d4127d6d78c.pdf",
+  "ossPdfOfdPath": "prod/20230112/3dc0a8d9c7b44e56913b7d4127d6d78c.ofd",
+  "ossPdfOfdSize": 2436045
+ },
+ "xgwj": [
+  {
+   "bbbs": "66ecaa341bf54f5092b7ae0cb8e5aaee",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市城市风貌保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0240529035fa3",
+   "title": "威海市刘公岛保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181869cd8610186a1237ff0547a",
+   "title": "威海市刘公岛保护条例",
+   "gbrq": "2023-01-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0186a71dc68b18e2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a71e17721b0e",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市刘公岛保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186a71de7c718e6",
+   "title": "关于《威海市刘公岛保护和管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a71df5fb1b0b",
+   "title": "关于《威海市刘公岛保护条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186a71e06531a5d",
+   "title": "关于《威海市刘公岛保护和管理条例（草案）》审议结果的报告_",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2023-01-12",
+ "sxrq": "2023-03-01",
+ "title": "威海市刘公岛保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

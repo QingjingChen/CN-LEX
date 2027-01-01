@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818191d62db00191d997995d07d1",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/7e42345cfdd248769c070daa469d9d54.docx",
+  "ossWordOfdPath": "prod/20190928/7e42345cfdd248769c070daa469d9d54.ofd",
+  "ossWordOfdSize": 95414,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc4bbd3573463",
+   "title": "江西省促进散装水泥和预拌混凝土发展条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191d997995d07d1",
+   "title": "江西省促进散装水泥和预拌混凝土发展条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127edb4492d74",
+   "title": "江西省促进散装水泥和预拌混凝土发展条例",
+   "gbrq": "2008-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923d4a488d2b27",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923d4a68bb2b2b",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192383f8f18235a",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220192383f8b992445",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省促进散装水泥和预拌混凝土发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

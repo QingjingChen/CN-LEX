@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819e48b493019ed376773c7323",
+ "ossFile": {
+  "ossWordPath": "prod/20260601/bd181a0a68924f5e9a985622c4e212ad.docx",
+  "ossWordOfdPath": "prod/20260601/bd181a0a68924f5e9a985622c4e212ad.ofd",
+  "ossWordOfdSize": 198866,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ca8e918c2395486baee2768aadac5ecc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "84fdf521a973460791df0fee4c5a9f5d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b02232c152834534aa0219101aef0aa8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c51991669bc4ad5bb6d23787ad86569",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3e802093accd4f06b651605ebb858f0a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4e9a4ce3935c4f3d979e9142ea13de25",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2026-06-01",
+ "sxrq": "2026-08-01",
+ "title": "肇庆市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

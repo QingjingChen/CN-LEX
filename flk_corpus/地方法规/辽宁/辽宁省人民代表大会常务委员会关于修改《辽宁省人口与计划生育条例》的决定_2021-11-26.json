@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818234d9ee01824958cd270b10",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/4fe1255a13234deabd15e1b1fee2f8a4.docx",
+  "ossWordOfdPath": "prod/20211126/4fe1255a13234deabd15e1b1fee2f8a4.ofd",
+  "ossWordOfdSize": 110850,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea0182495922ba2aff",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省人口与计划生育条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018249590c7f0b13",
+   "title": "关于《辽宁省人口与计划生育条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01824958f7ec2af9",
+   "title": "关于《辽宁省人口与计划生育条例（修正草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb681ce128016882ed7732189e",
+   "title": "辽宁省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-11-26",
+ "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

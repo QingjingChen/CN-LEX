@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818199e72c4f0199f0f6a3492078",
+ "ossFile": {
+  "ossWordPath": "prod/20250924/dad27d0202a740f1a2debb1b128914d7.docx",
+  "ossWordOfdPath": "prod/20250924/dad27d0202a740f1a2debb1b128914d7.ofd",
+  "ossWordOfdSize": 127528,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f0199f0f6a3492078",
+   "title": "青海省动物防疫条例",
+   "gbrq": "2025-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f57a4a35b0",
+   "title": "青海省动物防疫条例",
+   "gbrq": "2016-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199f11695c02414",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199f116805e2412",
+   "title": "关于《青海省动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199f1166b8f240e",
+   "title": "青海省人大法制委员会关于《青海省动物防疫条例（修订草案修改稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199f11655da240a",
+   "title": "青海省人大法制委员会关于《青海省动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199f116abc52418",
+   "title": "青海省人大农牧委员会关于《青海省动物防疫条例（修订草案）》的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2025-09-24",
+ "sxrq": "2026-01-01",
+ "title": "青海省动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

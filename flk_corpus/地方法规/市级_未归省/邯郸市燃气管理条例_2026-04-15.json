@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819cf9f6cf019d907fab204bbc",
+ "ossFile": {
+  "ossWordPath": "prod/20260415/65142c8ac576483b832b3d95be4a82a2.docx",
+  "ossWordOfdPath": "prod/20260415/65142c8ac576483b832b3d95be4a82a2.ofd",
+  "ossWordOfdSize": 175719,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f6cf019d907fab204bbc",
+   "title": "邯郸市燃气管理条例",
+   "gbrq": "2026-04-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016bc0fb908d2e37",
+   "title": "邯郸市燃气管理条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "fb19746fad984952be85647a720e49e7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "749d0acddf8d452db97640fa76c622e3",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市燃气管理条例》等四件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d991824c66f4d9ca9eb13b10731d0d4",
+   "title": "关于批准《邯郸市人民代表大会常务委员会关于修改〈邯郸市燃气管理条例〉等四件法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a86f2553956f4876a084004206ef06f6",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市燃气管理条例》等四件法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc113e0b3c4c4730a7d5ece802b1f2fd",
+   "title": "关于《邯郸市人民代表大会常务委员会关于修改〈邯郸市燃气管理条例〉等四件法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b9f4f55dbf144f284cccaf32dd49197",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2026-04-15",
+ "sxrq": "2026-04-15",
+ "title": "邯郸市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

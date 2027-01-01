@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286db47b2bff",
+ "ossFile": {
+  "ossWordPath": "prod/20161125/def5e24275294bda967e94b882e1a6ff.docx",
+  "ossWordOfdPath": "prod/20161125/def5e24275294bda967e94b882e1a6ff.ofd",
+  "ossWordOfdSize": 107584,
+  "ossPdfPath": "prod/20161125/08c4c8aeb9b84786aa9a07682bcce108.pdf",
+  "ossPdfOfdPath": "prod/20161125/08c4c8aeb9b84786aa9a07682bcce108.ofd",
+  "ossPdfOfdSize": 129533
+ },
+ "xgwj": [
+  {
+   "bbbs": "0bb7806a009148479f93e5fbe9945df6",
+   "title": "北京市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c79349c017c830dde53377c",
+   "title": "北京市实施《中华人民共和国矿山安全法》办法",
+   "gbrq": "2021-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286db47b2bff",
+   "title": "北京市实施《中华人民共和国矿山安全法》办法",
+   "gbrq": "2016-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2016-11-25",
+ "sxrq": "2016-11-25",
+ "title": "北京市实施《中华人民共和国矿山安全法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817a6bd5c4017a75b4916009a6",
+ "ossFile": {
+  "ossWordPath": "prod/20210617/d386f0efa74749399034297ff3f27ab7.docx",
+  "ossWordOfdPath": "prod/20210617/d386f0efa74749399034297ff3f27ab7.ofd",
+  "ossWordOfdSize": 124834,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "024b0ecc9db04925b749ee39e424fbd1",
+   "title": "资阳市人民代表大会常务委员会关于修改《资阳市大气污染防治条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478d896e075c",
+   "title": "资阳市中心城区山体保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a75b4916009a6",
+   "title": "资阳市中心城区山体保护条例",
+   "gbrq": "2021-06-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9ef267017aa39d44570401",
+   "title": "《资阳市中心城区山体保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa39d3e5e03fb",
+   "title": "《资阳市中心城区山体保护条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9f23c2017aa39d4119041f",
+   "title": "《资阳市中心城区山体保护条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa39d3fd203fd",
+   "title": "《资阳市中心城区山体保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "资阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-17",
+ "sxrq": "2021-10-01",
+ "title": "资阳市中心城区山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

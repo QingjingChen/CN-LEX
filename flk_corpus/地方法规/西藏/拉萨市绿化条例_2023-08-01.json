@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a1cb546018a203b2a2405e7",
+ "ossFile": {
+  "ossWordPath": "prod/20230801/a80ac363f3dd48ec83296d052898b4e7.docx",
+  "ossWordOfdPath": "prod/20230801/a80ac363f3dd48ec83296d052898b4e7.ofd",
+  "ossWordOfdSize": 160349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b8b4f9e2a2e9a",
+   "title": "拉萨市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8b4f27702ede",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《拉萨市绿化条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8b4f45252e90",
+   "title": "关于《拉萨市绿化条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8b4f74c92ee6",
+   "title": "拉萨市人民代表大会常务委员会关于报请批准《拉萨市绿化条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8b4f88602e97",
+   "title": "西藏自治区人民代表大会法制委员会关于《拉萨市绿化条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "拉萨市人民代表大会常务委员会",
+ "gbrq": "2023-08-01",
+ "sxrq": "2023-08-01",
+ "title": "拉萨市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016c83652a403ea2",
+ "ossFile": {
+  "ossWordPath": "prod/20190729/4a01a95cda8849aeb87b6e1e8780249f.docx",
+  "ossWordOfdPath": "prod/20190729/4a01a95cda8849aeb87b6e1e8780249f.ofd",
+  "ossWordOfdSize": 115683,
+  "ossPdfPath": "prod/20190729/563e002e36604a52b63ec04797093995.pdf",
+  "ossPdfOfdPath": "prod/20190729/563e002e36604a52b63ec04797093995.ofd",
+  "ossPdfOfdSize": 311102
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180a81b16410c39",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a81ae4400d02",
+   "title": "关于《海南省实施〈中华人民共和国测绘法〉办法修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a81b0a8f0d09",
+   "title": "海南省人大法制委员会 关于《海南省测绘地理信息条例（修订草案）》 修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a81ad1aa0d00",
+   "title": "海南省人大法制委员会 关于《海南省实施〈中华人民共和国测绘法〉 办法修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a81af2750c31",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省实施〈中华人民共和国测绘法〉办法修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-07-29",
+ "sxrq": "2019-09-01",
+ "title": "海南省测绘地理信息条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

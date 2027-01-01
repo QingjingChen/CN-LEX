@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181835fda58018363e065b10a0d",
+ "ossFile": {
+  "ossWordPath": "prod/20220826/1a95ac00e3f34617914bfed26b66f54b.doc",
+  "ossWordOfdPath": "prod/20220826/1a95ac00e3f34617914bfed26b66f54b.ofd",
+  "ossWordOfdSize": 155007,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bd5a600b05e94eb49ccd7d80c9321ed0",
+   "title": "黄冈市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a047521eaa3308",
+   "title": "黄冈市畜禽养殖污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181835fda58018363e065b10a0d",
+   "title": "黄冈市畜禽养殖污染防治条例",
+   "gbrq": "2022-08-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d101842b7ace051064",
+   "title": "黄冈市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7a9d311057",
+   "title": "湖北省人民代表大会常务委员会关于批准《黄冈市畜禽养殖污染防治条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7ab085105c",
+   "title": "黄冈市人民代表大会常务委员会关于《黄冈市畜禽养殖污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7adc441068",
+   "title": "湖北省人民代表大会常务委员会关于黄冈市人民代表大会常务委员报请批准《黄冈市畜禽养殖污染防治条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7aeb63106b",
+   "title": "湖北省人民代表大会法制委员会关于《黄冈市畜禽养殖污染防治条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7af8f01070",
+   "title": "湖北省人民代表大会法制委员会关于《黄冈市畜禽养殖污染防治条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b7b072d1073",
+   "title": "黄冈市人民代表大会常务委员会关于报请批准《黄冈市畜禽养殖污染防治条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄冈市人民代表大会常务委员会",
+ "gbrq": "2022-08-26",
+ "sxrq": "2023-01-01",
+ "title": "黄冈市畜禽养殖污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

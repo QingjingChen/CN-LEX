@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54ab801a10f16bb54755f",
+ "ossFile": {
+  "ossWordPath": "prod/20260919/128e57645eaa43d58d13e39df756f72b.docx",
+  "ossWordOfdPath": "prod/20260919/128e57645eaa43d58d13e39df756f72b.ofd",
+  "ossWordOfdSize": 156548,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a10f16bb54755f",
+   "title": "内蒙古自治区公路条例",
+   "gbrq": "2026-09-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181989c86500198a1c8018f2f68",
+   "title": "内蒙古自治区公路条例",
+   "gbrq": "2025-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182d3e4cf0182d7e6bdd908e4",
+   "title": "内蒙古自治区公路条例",
+   "gbrq": "2022-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284c2f000afb",
+   "title": "内蒙古自治区公路条例",
+   "gbrq": "2010-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ce92422a39754ccbad5ff62a7c8fbc4a",
+   "title": "内蒙古自治区人民代表大会常务委员会公告〔十四届〕第一百零六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "81f827ef61ae4c63be20e0d72c4888e2",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区湿地保护条例》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7e96821143cc4dc98e84bea8128873f1",
+   "title": "关于《〈内蒙古自治区湿地保护条例〉等6件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a9d5c56ea8a49f1a862abc1e538dd39",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区湿地保护条例〉等6件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2026-09-19",
+ "sxrq": "2026-10-01",
+ "title": "内蒙古自治区公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

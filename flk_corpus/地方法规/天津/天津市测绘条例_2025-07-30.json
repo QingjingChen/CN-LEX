@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181989c88400198a7ceda650e27",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/d96410b7b8734c4b93d325fc5bfb1ffe.docx",
+  "ossWordOfdPath": "prod/20250730/d96410b7b8734c4b93d325fc5bfb1ffe.ofd",
+  "ossWordOfdSize": 131101,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199d0e841791130",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199d0e85a2c1133",
+   "title": "关于《天津市测绘条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199d0e86f961026",
+   "title": "关于《天津市测绘条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199d0e884d81139",
+   "title": "关于《天津市测绘条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-09-01",
+ "title": "天津市测绘条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

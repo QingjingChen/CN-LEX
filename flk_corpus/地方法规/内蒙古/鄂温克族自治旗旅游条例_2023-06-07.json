@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818189b5c5ae0189dd39591d0a2f",
+ "ossFile": {
+  "ossWordPath": "prod/20230607/0f37d8c8221f46ec889dc0a9be16d0cb.doc",
+  "ossWordOfdPath": "prod/20230607/0f37d8c8221f46ec889dc0a9be16d0cb.ofd",
+  "ossWordOfdSize": 145357,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c5ae0189dd39591d0a2f",
+   "title": "鄂温克族自治旗旅游条例",
+   "gbrq": "2023-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288b20fa41cf",
+   "title": "鄂温克族自治旗旅游条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189f94700782b10",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189f9972ad02b2c",
+   "title": "鄂温克族自治旗人民代表大会关于修改《鄂温克族自治旗湿地保护条例》《鄂温克族自治旗森林草原防火条例》《鄂温克族自治旗河道管理条例》《鄂温克族自治旗旅游条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189f94713f92b13",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189f9473c962b18",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189f94724c02c14",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189f9474ff92b1c",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂温克族自治旗人民代表大会",
+ "gbrq": "2023-06-07",
+ "sxrq": "2023-06-07",
+ "title": "鄂温克族自治旗旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

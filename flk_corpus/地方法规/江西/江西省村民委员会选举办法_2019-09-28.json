@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818191d62db00191d996344f07c4",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/7aaefd4b7ba748c7980b35522c89a535.docx",
+  "ossWordOfdPath": "prod/20190928/7aaefd4b7ba748c7980b35522c89a535.ofd",
+  "ossWordOfdSize": 157037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d996344f07c4",
+   "title": "江西省村民委员会选举办法",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612800feb8426d",
+   "title": "江西省村民委员会选举办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923ccb42212905",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923ccb28f02c6e",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192383fe28a2382",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220192383fdeb22466",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

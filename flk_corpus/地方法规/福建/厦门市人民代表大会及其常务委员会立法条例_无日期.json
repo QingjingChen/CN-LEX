@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612867292f25eb",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/01147fcc50944949a7b61dcee701b49d.docx",
+  "ossWordOfdPath": "prod/19700101/01147fcc50944949a7b61dcee701b49d.ofd",
+  "ossWordOfdSize": 132053,
+  "ossPdfPath": "prod/19700101/8f9bb05fc0ca46ef9e9d2a8eb9465fb3.pdf",
+  "ossPdfOfdPath": "prod/19700101/8f9bb05fc0ca46ef9e9d2a8eb9465fb3.ofd",
+  "ossPdfOfdSize": 347086
+ },
+ "xgwj": [
+  {
+   "bbbs": "2b6f206bce144aa693c51780fccd65de",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197a04614555b40",
+   "title": "厦门市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612867292f25eb",
+   "title": "厦门市人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "厦门市人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

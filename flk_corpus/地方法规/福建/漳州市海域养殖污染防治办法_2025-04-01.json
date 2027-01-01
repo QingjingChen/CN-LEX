@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f0e7b0196670ae248528f",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/825d56b043cc4197a8484bfa617bb8c3.docx",
+  "ossWordOfdPath": "prod/20250401/825d56b043cc4197a8484bfa617bb8c3.ofd",
+  "ossWordOfdSize": 117312,
+  "ossPdfPath": "prod/20250401/fa9faacaf10c4d46a86f7a88517cd289.pdf",
+  "ossPdfOfdPath": "prod/20250401/fa9faacaf10c4d46a86f7a88517cd289.ofd",
+  "ossPdfOfdSize": 234717
+ },
+ "xgwj": [
+  {
+   "bbbs": "c83a15eb046a4b4abfdbe228242f943a",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等十项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a047d6682e40f1",
+   "title": "漳州市海域养殖污染防治办法",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0196670ae248528f",
+   "title": "漳州市海域养殖污染防治办法",
+   "gbrq": "2025-04-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001975e40602d24e9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001975e40760024ec",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市人民代表大会关于修改〈漳州市海域养殖污染防治办法〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001975e4089a324ef",
+   "title": "关于《漳州市海域养殖污染防治办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001975e409dc224f1",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-09-01",
+ "title": "漳州市海域养殖污染防治办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

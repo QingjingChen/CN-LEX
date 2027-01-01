@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818364da140183cb0c674e6ffe",
+ "ossFile": {
+  "ossWordPath": "prod/20220927/8c3fa6d2d3a04fef95bb83978db91726.doc",
+  "ossWordOfdPath": "prod/20220927/8c3fa6d2d3a04fef95bb83978db91726.ofd",
+  "ossWordOfdSize": 199603,
+  "ossPdfPath": "prod/20220927/5ace9965983a49d38579e44912bc0aeb.pdf",
+  "ossPdfOfdPath": "prod/20220927/5ace9965983a49d38579e44912bc0aeb.ofd",
+  "ossPdfOfdSize": 837233
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183cb0c674e6ffe",
+   "title": "中国（天津）自由贸易试验区条例",
+   "gbrq": "2022-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127da96641979",
+   "title": "中国（天津）自由贸易试验区条例",
+   "gbrq": "2015-12-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200184f0afbcdd0706",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f0aed389070f",
+   "title": "天津市人民代表大会常务委员会关于修改《中国（天津）自由贸易试验区条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f0aee3f30712",
+   "title": "天津市人民代表大会常务委员会关于修改《中国（天津）自由贸易试验区条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f0afad380713",
+   "title": "关于《中国（天津）自由贸易试验区条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f0af9d800704",
+   "title": "关于《中国（天津）自由贸易试验区条例（修正草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184f0af8a7e0724",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈中国（天津）自由贸易试验区条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-09-27",
+ "sxrq": "2022-09-27",
+ "title": "中国（天津）自由贸易试验区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

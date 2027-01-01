@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f28c1e3267",
+ "ossFile": {
+  "ossWordPath": "prod/20131204/92372d45ff0948ba9ac47f4fd03d0b59.docx",
+  "ossWordOfdPath": "prod/20131204/92372d45ff0948ba9ac47f4fd03d0b59.ofd",
+  "ossWordOfdSize": 199688,
+  "ossPdfPath": "prod/20131204/95aed1fd8d4f4cafb3cd15a35e2f3b5f.pdf",
+  "ossPdfOfdPath": "prod/20131204/95aed1fd8d4f4cafb3cd15a35e2f3b5f.ofd",
+  "ossPdfOfdSize": 629149
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a813cf6284733b351317a43c55ba3",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省农业机械管理条例》《福建省道路运输条例》两项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019666479cfe74e9",
+   "title": "福建省道路运输条例",
+   "gbrq": "2025-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f28c1e3267",
+   "title": "福建省道路运输条例",
+   "gbrq": "2013-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2013-12-04",
+ "sxrq": null,
+ "title": "福建省道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

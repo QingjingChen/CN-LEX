@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181971b86bf0197ab58905134b2",
+ "ossFile": {
+  "ossWordPath": "prod/20250529/ae61565ab8e44bc7b50c1efbab21f57a.docx",
+  "ossWordOfdPath": "prod/20250529/ae61565ab8e44bc7b50c1efbab21f57a.ofd",
+  "ossWordOfdSize": 183349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "179abeac7a114ac8ab06437928c612b4",
+   "title": "汕头市人民代表大会常务委员会关于修改《汕头市噪声污染防治条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b5459da6441",
+   "title": "汕头市练江流域水污染防治条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b86bf0197ab58905134b2",
+   "title": "汕头市练江流域水污染防治条例",
+   "gbrq": "2025-05-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "dcc8e043aa114b728a952de289dc614c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a764539b1d74453c9fafd1c6baa7c2d7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eb04c2e23547445984ef398f6af084b4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "feaf3e6f46ba4bd2a3950c5b34f1fa80",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "76d766cf3a06409ba836f73218ddec3f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b972debee3a44dabb12b787de8d9da92",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2025-05-29",
+ "sxrq": "2025-06-18",
+ "title": "汕头市练江流域水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

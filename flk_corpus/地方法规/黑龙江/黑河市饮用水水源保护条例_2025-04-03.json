@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760196a3313c9b04af",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/326c53e880e54a2c91a255392705d528.docx",
+  "ossWordOfdPath": "prod/20250403/326c53e880e54a2c91a255392705d528.ofd",
+  "ossWordOfdSize": 140606,
+  "ossPdfPath": "prod/20250403/3e81acb1922b4fe8a5e01ed5560fd7c4.pdf",
+  "ossPdfOfdPath": "prod/20250403/3e81acb1922b4fe8a5e01ed5560fd7c4.ofd",
+  "ossPdfOfdSize": 194620
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196a3313c9b04af",
+   "title": "黑河市饮用水水源保护条例",
+   "gbrq": "2025-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40176187ce3893c83",
+   "title": "黑河市饮用水水源保护条例",
+   "gbrq": "2020-10-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196f70e7e0b6f5e",
+   "title": "《黑河市人民代表大会常务委员会关于修改〈黑河市供热用热办法〉等两部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196f70dc6f26f43",
+   "title": "黑河市人民代表大会常务委员会关于修改《黑河市供热用热办法》等两部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f70e297a6e7b",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《黑河市人民代表大会常务委员会关于修改〈黑河市城市供热用热办法〉等两部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f70e52bd6e83",
+   "title": "关于《黑河市人民代表大会常务委员会关于修改〈黑河市城市供热用热办法〉等两部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f70e3e606e80",
+   "title": "关于《黑河市人民代表大会常务委员会关于修改〈黑河市城市供热用热办法〉等两部地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑河市人民代表大会常务委员会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-04-03",
+ "title": "黑河市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

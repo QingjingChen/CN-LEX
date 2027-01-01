@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80818180e0a5d0018113f6c3b30de1",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/675f7e786f79419493ab41173e95515e.docx",
+  "ossWordOfdPath": "prod/20220421/675f7e786f79419493ab41173e95515e.ofd",
+  "ossWordOfdSize": 202914,
+  "ossPdfPath": "prod/20220421/1205814495494d18837f966aab598b28.pdf",
+  "ossPdfOfdPath": "prod/20220421/1205814495494d18837f966aab598b28.ofd",
+  "ossPdfOfdSize": 650549
+ },
+ "xgwj": [
+  {
+   "bbbs": "cca124c296b94260b3f87a61c8e4cacb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省建设工程质量条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197969709c85938",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a5d0018113f6c3b30de1",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e181017202ee80233359",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016ae96a6c2e138e",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2017-01-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c51301811d5740e10145",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fe1fb31b05d74",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省食品安全条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01811d57237d015e",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501811d5710f90138",
+   "title": "省人大法制委关于修改《辽宁省食品安全条例》等10件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-04-21",
+ "title": "辽宁省安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

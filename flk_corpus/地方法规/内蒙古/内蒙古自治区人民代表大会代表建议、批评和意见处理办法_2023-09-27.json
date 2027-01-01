@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818b287dfc018b50efcfc94b9b",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/8608b96ff03446fb813a7094266c3149.docx",
+  "ossWordOfdPath": "prod/20230927/8608b96ff03446fb813a7094266c3149.ofd",
+  "ossWordOfdSize": 126879,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8be84fc262024be28415add52fadc1ce",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区人民代表大会代表议案处理办法》和《内蒙古自治区人民代表大会代表建议、批评和意见处理办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a10f0fa0bc753f",
+   "title": "内蒙古自治区人民代表大会代表建议、批评和意见处理办法",
+   "gbrq": "2026-09-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b287dfc018b50efcfc94b9b",
+   "title": "内蒙古自治区人民代表大会代表建议、批评和意见处理办法",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0173f08eb5b74042",
+   "title": "内蒙古自治区人民代表大会代表建议、批评和意见办理办法",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e89f0727e3",
+   "title": "内蒙古自治区人民代表大会代表建议、批评和意见办理办法",
+   "gbrq": "2015-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b89c43d562da4",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9962349923d6",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区人民代表大会代表建议、批评和意见办理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b89c449ab2da6",
+   "title": "关于《内蒙古自治区人民代表大会代表建议、批评和意见办理办法（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b89c455eb05be",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区人民代表大会代表建议、批评和意见办理办法（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-09-27",
+ "title": "内蒙古自治区人民代表大会代表建议、批评和意见处理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

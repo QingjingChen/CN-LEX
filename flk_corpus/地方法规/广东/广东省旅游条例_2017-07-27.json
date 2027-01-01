@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc612777930161282a98f06d84",
+ "ossFile": {
+  "ossWordPath": "prod/20170727/a9602e24881a4128bf5cbc0e59c6f3f2.docx",
+  "ossWordOfdPath": "prod/20170727/a9602e24881a4128bf5cbc0e59c6f3f2.ofd",
+  "ossWordOfdSize": 235755,
+  "ossPdfPath": "prod/20170727/9d5022c0e3aa4e0d976559d71b48a291.pdf",
+  "ossPdfOfdPath": "prod/20170727/9d5022c0e3aa4e0d976559d71b48a291.ofd",
+  "ossPdfOfdSize": 699979
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd40175642168d42f92",
+   "title": "广东省旅游条例",
+   "gbrq": "2020-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282a98f06d84",
+   "title": "广东省旅游条例",
+   "gbrq": "2017-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2017-07-27",
+ "sxrq": "2017-11-01",
+ "title": "广东省旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

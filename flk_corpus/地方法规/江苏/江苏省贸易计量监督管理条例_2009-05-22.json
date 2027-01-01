@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283e0a3f7d85",
+ "ossFile": {
+  "ossWordPath": "prod/20090522/0a4e19a1f7ca40378f9b7c1b8204c3d7.docx",
+  "ossWordOfdPath": "prod/20090522/0a4e19a1f7ca40378f9b7c1b8204c3d7.ofd",
+  "ossWordOfdSize": 120965,
+  "ossPdfPath": "prod/20090522/6a4c1daacbfb4d269750f6373e6cf8db.PDF",
+  "ossPdfOfdPath": "prod/20090522/6a4c1daacbfb4d269750f6373e6cf8db.ofd",
+  "ossPdfOfdSize": 1963103
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601953c2469312074",
+   "title": "江苏省贸易计量监督管理条例",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283e0a3f7d85",
+   "title": "江苏省贸易计量监督管理条例",
+   "gbrq": "2009-05-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2009-05-22",
+ "sxrq": null,
+ "title": "江苏省贸易计量监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

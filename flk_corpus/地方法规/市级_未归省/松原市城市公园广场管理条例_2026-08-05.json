@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff54a6401a013adfc95181c",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/84000b08282d41c8a5699aa9968be882.docx",
+  "ossWordOfdPath": "prod/20260805/84000b08282d41c8a5699aa9968be882.ofd",
+  "ossWordOfdSize": 177781,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3cd47dc01170425f9c6558114db436d7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd5a1d8287ad46548f90c40ad8481638",
+   "title": "吉林省人民代表大会常务委员会关于批准《松原市城市公园广场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9646545f116d4076959d000f6566bb2a",
+   "title": "松原市人民政府关于《松原市城市公园广场管理条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "00231beb1f554774aaca60d7717fd365",
+   "title": "松原市人大法制委员会关于《松原市城市公园广场管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "143b70fb04f5483190776006c3b65a9a",
+   "title": "吉林省人大法制委员会关于《松原市城市公园广场管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "松原市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-05",
+ "title": "松原市城市公园广场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

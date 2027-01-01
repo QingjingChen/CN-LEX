@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818191d62db001920ac73a9f2496",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/61fedf25954c4525825166486a0e1edc.docx",
+  "ossWordOfdPath": "prod/20201125/61fedf25954c4525825166486a0e1edc.ofd",
+  "ossWordOfdSize": 132703,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ac73a9f2496",
+   "title": "江西省促进科技成果转化条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01644eee1fe6787f",
+   "title": "江西省促进科技成果转化条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612867e04e2696",
+   "title": "江西省促进科技成果转化条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d6f6b9513deb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d6f61d193dcf",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d6f691a83d3e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d6f67d363de3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d6f668203de2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2020-11-25",
+ "title": "江西省促进科技成果转化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

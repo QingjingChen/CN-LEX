@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a05aeda6ff15b5",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/a3f9ce93495046ce94a6521e1b472940.docx",
+  "ossWordOfdPath": "prod/20260729/a3f9ce93495046ce94a6521e1b472940.ofd",
+  "ossWordOfdSize": 130067,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05aeda6ff15b5",
+   "title": "贵州省夜郎湖水资源环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb7e9a3713de",
+   "title": "贵州省夜郎湖水资源环境保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288ec20e4511",
+   "title": "贵州省夜郎湖水资源环境保护条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2541ae20877b4b5db872063f383986be",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "381e4e9b25a84d6183ce19dfb6e46c35",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7a218766ffc24ade997d4266d98e7ab3",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "baa3bf21963c44acad28da71a364790e",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省夜郎湖水资源环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

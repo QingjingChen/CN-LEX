@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819014efb401904e407fa87667",
+ "ossFile": {
+  "ossWordPath": "prod/20240529/3dfc9b13b8f94bf6bde9e14eaf4d9345.docx",
+  "ossWordOfdPath": "prod/20240529/3dfc9b13b8f94bf6bde9e14eaf4d9345.ofd",
+  "ossWordOfdSize": 116493,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0190516ec90a0660",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190516edcba0ec1",
+   "title": "法规草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390190516f05a1060e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190516ef1440ec4",
+   "title": "审查意见 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190516f1ac30ec9",
+   "title": "修改意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2024-05-29",
+ "sxrq": "2024-07-01",
+ "title": "海南自由贸易港国际商事仲裁发展若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

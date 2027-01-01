@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb64fa831301657a974bf90b94",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/9893e2c962bf4b939dbe5f19d681b227.docx",
+  "ossWordOfdPath": "prod/20180727/9893e2c962bf4b939dbe5f19d681b227.ofd",
+  "ossWordOfdSize": 203913,
+  "ossPdfPath": "prod/20180727/12549856d4b448a1a0e46c6223cd380f.pdf",
+  "ossPdfOfdPath": "prod/20180727/12549856d4b448a1a0e46c6223cd380f.ofd",
+  "ossPdfOfdSize": 390427
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdc0772b63aa0",
+   "title": "江西省电信条例",
+   "gbrq": "2023-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb64fa831301657a974bf90b94",
+   "title": "江西省电信条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867968e264c",
+   "title": "江西省电信条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-10-01",
+ "title": "江西省电信条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

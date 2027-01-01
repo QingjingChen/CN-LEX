@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818d0c93b6018d11636d971c55",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/652b7c328e914be28be331cf515d26db.docx",
+  "ossWordOfdPath": "prod/20231129/652b7c328e914be28be331cf515d26db.ofd",
+  "ossWordOfdSize": 200102,
+  "ossPdfPath": "prod/20231129/eed4136edb194c0ca7792b7da548d7f7.pdf",
+  "ossPdfOfdPath": "prod/20231129/eed4136edb194c0ca7792b7da548d7f7.ofd",
+  "ossPdfOfdSize": 960613
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d11636d971c55",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0931019300c2d1bd67fa",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c4604d053d",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2007-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019497d5aff24810",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497d591ee4801",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497d5a643480d",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497d5b5064814",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省道路交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f653e636a9",
+ "ossFile": {
+  "ossWordPath": "prod/20150527/395cd2e80456460a924ae28138eaf197.docx",
+  "ossWordOfdPath": "prod/20150527/395cd2e80456460a924ae28138eaf197.ofd",
+  "ossWordOfdSize": 157258,
+  "ossPdfPath": "prod/20150527/af0314ab05d540c1af18b75482c9e439.pdf",
+  "ossPdfOfdPath": "prod/20150527/af0314ab05d540c1af18b75482c9e439.ofd",
+  "ossPdfOfdSize": 16837167
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017de53aad553132",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省水上交通安全管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d998531017da3a9016f2b1a",
+   "title": "浙江省水上交通安全管理条例",
+   "gbrq": "2021-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f653e636a9",
+   "title": "浙江省水上交通安全管理条例",
+   "gbrq": "2015-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2015-05-27",
+ "sxrq": null,
+ "title": "浙江省水上交通安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

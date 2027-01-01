@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161280e6d044ed2",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/e91af95ff1cc412785b61d2caca5ed27.docx",
+  "ossWordOfdPath": "prod/19700101/e91af95ff1cc412785b61d2caca5ed27.ofd",
+  "ossWordOfdSize": 125724,
+  "ossPdfPath": "prod/19700101/a429cdc87143434d980d296ac2e1f931.pdf",
+  "ossPdfOfdPath": "prod/19700101/a429cdc87143434d980d296ac2e1f931.ofd",
+  "ossPdfOfdSize": 986324
+ },
+ "xgwj": [
+  {
+   "bbbs": "1fc1dec044e14a1ca95f1976c26516f8",
+   "title": "兰州市人民代表大会常务委员会关于修改《连城国家级自然保护区条例》 等五件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017de4ea110935b0",
+   "title": "兰州市公共场所控制吸烟条例",
+   "gbrq": "2021-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0c1f5df0e76",
+   "title": "兰州市公共场所控制吸烟条例",
+   "gbrq": "2018-05-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280e6d044ed2",
+   "title": "兰州市公共场所控制吸烟条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "兰州市公共场所控制吸烟条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

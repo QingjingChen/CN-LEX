@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181907350630190dd9b6ffe6cff",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/9763931e80b84bfe871dd7c83ee4b53d.docx",
+  "ossWordOfdPath": "prod/20210603/9763931e80b84bfe871dd7c83ee4b53d.ofd",
+  "ossWordOfdSize": 182988,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3a446a0243be4fd49c488b795526c3b8",
+   "title": "长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e5817ac017e756091d82678",
+   "title": "长春市供水条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907350630190dd9b6ffe6cff",
+   "title": "长春市供水条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197ecf8f4377302",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197ecf853341b8a",
+   "title": "长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecf8a33c72f7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197ecf8cbb41ba0",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecf8b63872fb",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "长春市供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

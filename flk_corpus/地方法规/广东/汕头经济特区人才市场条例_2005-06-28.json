@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc6127779301612865e4b824ba",
+ "ossFile": {
+  "ossWordPath": "prod/20050628/32764b8688374708acc3d074703f9fe8.docx",
+  "ossWordOfdPath": "prod/20050628/32764b8688374708acc3d074703f9fe8.ofd",
+  "ossWordOfdSize": 113235,
+  "ossPdfPath": "prod/20050628/19f2287e4ebb408f8d76b84883f9804f.pdf",
+  "ossPdfOfdPath": "prod/20050628/19f2287e4ebb408f8d76b84883f9804f.ofd",
+  "ossPdfOfdSize": 159084
+ },
+ "xgwj": [
+  {
+   "bbbs": "cc3d039c4cd44f8daa3f33876f38169d",
+   "title": "汕头市人民代表大会常务委员会关于废止《汕头经济特区人才市场条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed55018899894de53e4b",
+   "title": "《汕头市人民代表大会常务委员会关于废止〈汕头经济特区人才市场条例〉的决定》",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018899895f593f1e",
+   "title": "《汕头市人民代表大会常务委员会关于废止〈汕头经济特区人才市场条例〉的决定》",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2005-06-28",
+ "sxrq": "2005-07-01",
+ "title": "汕头经济特区人才市场条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

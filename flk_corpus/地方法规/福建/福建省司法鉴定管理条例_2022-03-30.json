@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817fd9859b0180461d1db317ed",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/b7a84630e3a94f569e7f2117010e949f.docx",
+  "ossWordOfdPath": "prod/20220330/b7a84630e3a94f569e7f2117010e949f.ofd",
+  "ossWordOfdSize": 164065,
+  "ossPdfPath": "prod/20220330/830ab99d12484a98b4cf5b1279b717c5.pdf",
+  "ossPdfOfdPath": "prod/20220330/830ab99d12484a98b4cf5b1279b717c5.ofd",
+  "ossPdfOfdSize": 308670
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ad8e2b0180b7041ab706b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b70402ba1cf1",
+   "title": "关于《福建省司法鉴定管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b703f87706ab",
+   "title": "关于《福建省司法鉴定管理条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b703ed681d88",
+   "title": "关于《福建省司法鉴定管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b704274506b3",
+   "title": "关于《福建省司法鉴定管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-07-01",
+ "title": "福建省司法鉴定管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

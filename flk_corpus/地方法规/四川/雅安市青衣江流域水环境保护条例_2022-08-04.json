@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818364da1401837cb7e6a35862",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/4d2abcb6a2774d3e834671176c8e048f.doc",
+  "ossWordOfdPath": "prod/20220804/4d2abcb6a2774d3e834671176c8e048f.ofd",
+  "ossWordOfdSize": 185118,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1bc4dd53e9ac4f46aac0be2599f3ad9b",
+   "title": "雅安市人民代表大会常务委员会关于修改《雅安市青衣江流域水环境保护条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1570325674324",
+   "title": "雅安市青衣江流域水环境保护条例",
+   "gbrq": "2026-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da1401837cb7e6a35862",
+   "title": "雅安市青衣江流域水环境保护条例",
+   "gbrq": "2022-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167ee9b2ec84af8",
+   "title": "雅安市青衣江流域水环境保护条例",
+   "gbrq": "2018-12-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183d065c81437dd",
+   "title": "雅安市第五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d0651b0737ba",
+   "title": "雅安市人民代表大会常务委员会关于修改《雅安市青衣江流域水环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d065818737cf",
+   "title": "批准决定-雅安青衣江",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d065a14437cc",
+   "title": "说明-雅安青衣江",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d065931a37c8",
+   "title": "审查结果报告-雅安青衣江",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "雅安市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-08-04",
+ "title": "雅安市青衣江流域水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

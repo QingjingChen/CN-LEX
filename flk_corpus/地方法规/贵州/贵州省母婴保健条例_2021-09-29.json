@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364da140183c631b9c4648a",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/7311cc75afd8462a8c0ef1d14b83ca37.docx",
+  "ossWordOfdPath": "prod/20210929/7311cc75afd8462a8c0ef1d14b83ca37.ofd",
+  "ossWordOfdSize": 121341,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9ae5a314e653479190ff1923c6c68402",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b3229e75197d",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c631b9c4648a",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287099082eb3",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fb0410184adc66a240ab0",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184adc61de70aaa",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184adc67a6f0b2d",
+   "title": "黔常备〔2021〕28号-- 关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184adc689fa0afb",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省母婴保健条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

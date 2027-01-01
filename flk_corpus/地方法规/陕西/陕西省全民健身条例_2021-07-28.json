@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817f420ac8017f79ef57fb07b7",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/617b843742f2406fb4f352972ddcb5c6.doc",
+  "ossWordOfdPath": "prod/20210728/617b843742f2406fb4f352972ddcb5c6.ofd",
+  "ossWordOfdSize": 185331,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f79ef57fb07b7",
+   "title": "陕西省全民健身条例",
+   "gbrq": "2021-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9e32d294c",
+   "title": "陕西省全民健身条例",
+   "gbrq": "2007-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fa653b6d20ce4",
+   "title": "《陕西省全民健身条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa6537766211b",
+   "title": "《陕西省全民健身条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa6537282209c",
+   "title": "《陕西省全民健身条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fa6536afc0cdc",
+   "title": "《陕西省全民健身条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-09-01",
+ "title": "陕西省全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

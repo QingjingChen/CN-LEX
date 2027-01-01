@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818d0c93b6018d1164fff41c67",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/e9877aff5f754c05948221e77aa070f4.docx",
+  "ossWordOfdPath": "prod/20231129/e9877aff5f754c05948221e77aa070f4.ofd",
+  "ossWordOfdSize": 159267,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d1164fff41c67",
+   "title": "贵州省道路运输条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288cb7bf4323",
+   "title": "贵州省道路运输条例",
+   "gbrq": "2015-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198cfaf1e1b0a0a",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198cfaf021c09d6",
+   "title": "贵州省人民代表大会常务委员会关于修改 《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198cfaf170f09db",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198cfaf2bf909e1",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

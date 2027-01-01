@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817e581772017e756455b87b26",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/6b25d1c837f64c419ab15a2da6e0e59b.docx",
+  "ossWordOfdPath": "prod/20211203/6b25d1c837f64c419ab15a2da6e0e59b.ofd",
+  "ossWordOfdSize": 98349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e581772017e756455b87b26",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167bbc34b8927a1",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2018-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f7497c37c7",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2010-08-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee2f1f0f7170d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2f1f6121712",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2f1d28e1a4c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2f1e0a01b1e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市散装水泥管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

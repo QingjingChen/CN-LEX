@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a143985d3512e6",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/8c3ee67c77424cf184f01acb82e9da13.docx",
+  "ossWordOfdPath": "prod/20260923/8c3ee67c77424cf184f01acb82e9da13.ofd",
+  "ossWordOfdSize": 90407,
+  "ossPdfPath": "prod/20260923/2094438c34ca4bdeac316ecb685b6a4b.pdf",
+  "ossPdfOfdPath": "prod/20260923/2094438c34ca4bdeac316ecb685b6a4b.ofd",
+  "ossPdfOfdSize": 1435778
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a143985d3512e6",
+   "title": "佳木斯市文明祭祀条例",
+   "gbrq": "2026-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd4017618375aa43b4c",
+   "title": "佳木斯市文明祭祀条例",
+   "gbrq": "2020-10-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "55834b86948b4a3f95d5410f5938f2ba",
+   "title": "佳木斯市第十七届人民代表大会常务委员会公告第17号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0b672d3f98b04e3a83d22e185012c742",
+   "title": "佳木斯市人民代表大会常务委员会关于集中修改废止涉及生态环境法典部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "088358a4a08848d3a9b5b9e58e56493c",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《佳木斯市人民代表大会常务委员会关于集中修改废止涉及生态环境法典部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c09c171f2c6b4fdcb52c4211e6e0dd46",
+   "title": "关于《佳木斯市人民代表大会常务委员会关于集中修改废止涉及生态环境法典部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f31f8bccc8148dcb4ab3a317e953fad",
+   "title": "关于《佳木斯市人民代表大会常务委员会关于集中修改废止涉及生态环境法典部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佳木斯市人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2026-09-23",
+ "title": "佳木斯市文明祭祀条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

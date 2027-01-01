@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817b826eb8017b8298c8e3008e",
+ "ossFile": {
+  "ossWordPath": "prod/20210802/0ced97cf90cc4594b098baf33c654a5a.doc",
+  "ossWordOfdPath": "prod/20210802/0ced97cf90cc4594b098baf33c654a5a.ofd",
+  "ossWordOfdSize": 139810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "62c981aa6558422ebcf08acd388f4c2f",
+   "title": "汕尾市人民代表大会常务委员会关于修改《汕尾市水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b30eea565be",
+   "title": "汕尾市城乡生活垃圾分类管理条例",
+   "gbrq": "2026-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b826eb8017b8298c8e3008e",
+   "title": "汕尾市城乡生活垃圾分类管理条例",
+   "gbrq": "2021-08-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b96447d017b9a087a800224",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b9646f4017b9a0871fa01eb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b9642c8017b9a08760401e0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b96447d017b9a08750f021b",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b96447d017b9a08734a0219",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b96447d017b9a087c8a0226",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2021-08-02",
+ "sxrq": "2021-11-01",
+ "title": "汕尾市城乡生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

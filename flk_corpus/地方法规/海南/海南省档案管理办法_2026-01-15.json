@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819c46fdc3019c4f9c086f352b",
+ "ossFile": {
+  "ossWordPath": "prod/20260115/9c4814e064e846ab99c73f2f017218c0.docx",
+  "ossWordOfdPath": "prod/20260115/9c4814e064e846ab99c73f2f017218c0.ofd",
+  "ossWordOfdSize": 97402,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c4f9c086f352b",
+   "title": "海南省档案管理办法",
+   "gbrq": "2026-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286fd87d2df6",
+   "title": "海南省档案管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "45403e243eae451ba621e0dec3a11a93",
+   "title": "公告（海南省人民代表大会常务委员会关于修改〈海南经济特区公共信息标志标准化管理规定〉等七件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bebb8d57fddc430c9bf819a0cfc88ed4",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1646a2e1f01e446aae8416688e56ca32",
+   "title": "关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d2e35d1d8dea4e46a7a03309568f2542",
+   "title": "海南省人大法制委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21feec69ea174e79918491dace1cd352",
+   "title": "海南省人大常委会法制工作委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-01-15",
+ "sxrq": "2026-01-15",
+ "title": "海南省档案管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736ba74201738de1738f1176",
+ "ossFile": {
+  "ossWordPath": "prod/20200701/e0eaef33ae06486789dfc064ea3f21a1.docx",
+  "ossWordOfdPath": "prod/20200701/e0eaef33ae06486789dfc064ea3f21a1.ofd",
+  "ossWordOfdSize": 164975,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c22c7fd8742d489993969fd75e35224e",
+   "title": "舟山市人民代表大会常务委员会关于修改《舟山市制定地方性法规条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb401905e114b985c58",
+   "title": "舟山市养犬管理条例",
+   "gbrq": "2024-06-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201738de1738f1176",
+   "title": "舟山市养犬管理条例",
+   "gbrq": "2020-07-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "舟山市人民代表大会常务委员会",
+ "gbrq": "2020-07-01",
+ "sxrq": "2020-09-01",
+ "title": "舟山市养犬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

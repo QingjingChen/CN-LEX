@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819a7c996b019a961a384a513c",
+ "ossFile": {
+  "ossWordPath": "prod/20251022/de86b8985d084f9c94221717d5834e79.docx",
+  "ossWordOfdPath": "prod/20251022/de86b8985d084f9c94221717d5834e79.ofd",
+  "ossWordOfdSize": 152825,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "180d42c5fd284922aa74185046899694",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市城市公园广场管理条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1ed7e1efc795a",
+   "title": "邵阳市武冈历史文化名城保护条例",
+   "gbrq": "2026-11-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819a7c996b019a961a384a513c",
+   "title": "邵阳市武冈历史文化名城保护条例",
+   "gbrq": "2025-10-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4c6c1b73d3ef4bb699abf0b0cbd67a4d",
+   "title": "邵阳市人民代表大会常务委员会公告（第22号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4fa2aa2450b543458d93cfa5d01fc5b1",
+   "title": "湖南省人民代表大会常务委员会关于批准《邵阳市武冈历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d7a9089924843758d4014db9dc3d593",
+   "title": "关于《邵阳市武冈历史文化名城保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "644172a39a6547e3a4a831290f8520dd",
+   "title": "关于《邵阳市武冈历史文化名城保护条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邵阳市人民代表大会常务委员会",
+ "gbrq": "2025-10-22",
+ "sxrq": "2026-01-01",
+ "title": "邵阳市武冈历史文化名城保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b6b5560018b6f4d66221117",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/4e0dd13305ad41c8bf0b2d5af033b6d8.docx",
+  "ossWordOfdPath": "prod/20230927/4e0dd13305ad41c8bf0b2d5af033b6d8.ofd",
+  "ossWordOfdSize": 155417,
+  "ossPdfPath": "prod/20230927/d2c95e52416f49e7a6106b8a031800fe.pdf",
+  "ossPdfOfdPath": "prod/20230927/d2c95e52416f49e7a6106b8a031800fe.ofd",
+  "ossPdfOfdSize": 2824442
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b79e022cb2205",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b79e099f82210",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市大运河岸线保护管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b79e0527f220b",
+   "title": "关于《济宁市大运河岸线保护管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b79e069bd2330",
+   "title": "关于《济宁市大运河岸线保护管理条例（草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b79e082072333",
+   "title": "关于《济宁市大运河岸线保护管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2024-01-01",
+ "title": "济宁市大运河岸线保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

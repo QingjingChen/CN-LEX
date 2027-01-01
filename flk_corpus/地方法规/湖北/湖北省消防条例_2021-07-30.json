@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817b8269ff017b86e7e6eb0d98",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/1b617f08bb664e05b33287be555ecaf7.docx",
+  "ossWordOfdPath": "prod/20210730/1b617f08bb664e05b33287be555ecaf7.ofd",
+  "ossWordOfdSize": 192329,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b8269ff017b86e7e6eb0d98",
+   "title": "湖北省消防条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280e14db4e7f",
+   "title": "湖北省消防条例",
+   "gbrq": "2011-04-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017bed58a52d04a7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed58b14b04b8",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bed5896d204bb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed5892e504a3",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed588f5704a1",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed58b2af04bb",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "湖北省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

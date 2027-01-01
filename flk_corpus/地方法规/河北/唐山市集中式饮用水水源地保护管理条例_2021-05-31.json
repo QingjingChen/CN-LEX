@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817a389105017a6106e7c82ac9",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/7c6acfc2536b416681bc4e034bf72ef2.docx",
+  "ossWordOfdPath": "prod/20210531/7c6acfc2536b416681bc4e034bf72ef2.ofd",
+  "ossWordOfdSize": 148099,
+  "ossPdfPath": "prod/20210531/1ca96fc07f92473cab3b23a6e32d6387.pdf",
+  "ossPdfOfdPath": "prod/20210531/1ca96fc07f92473cab3b23a6e32d6387.ofd",
+  "ossPdfOfdSize": 7006261
+ },
+ "xgwj": [
+  {
+   "bbbs": "ad4785702f624b1eaa4b8d7cc3605d6b",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27db613d60d6d",
+   "title": "唐山市集中式饮用水水源地保护管理条例",
+   "gbrq": "2026-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab01979abbfde36903",
+   "title": "唐山市集中式饮用水水源地保护管理条例",
+   "gbrq": "2025-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a389105017a6106e7c82ac9",
+   "title": "唐山市集中式饮用水水源地保护管理条例",
+   "gbrq": "2021-05-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a8619ef017a99b483d91423",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a99b47ef413bf",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a99b482211422",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a99b4811013c1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2021-09-01",
+ "title": "唐山市集中式饮用水水源地保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

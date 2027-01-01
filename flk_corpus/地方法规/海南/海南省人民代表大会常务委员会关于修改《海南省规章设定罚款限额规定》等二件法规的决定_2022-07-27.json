@@ -1,0 +1,57 @@
+{
+ "bbbs": "59af68a8bcf0458ab28a2ed93fa3d26e",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/cd878c9b61db481f8c598a6256d88af2.doc",
+  "ossWordOfdPath": "prod/20220727/cd878c9b61db481f8c598a6256d88af2.ofd",
+  "ossWordOfdSize": 81573,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb50182a4755b0b2bdc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181829197770182a474e1ad028c",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181829197770182a474c155028a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127fac3703b9d",
+   "title": "海南省企业和企业经营者权益保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbd7003cc9",
+   "title": "海南省规章设定罚款限额规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-07-27",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省规章设定罚款限额规定》等二件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

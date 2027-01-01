@@ -1,0 +1,61 @@
+{
+ "bbbs": "2b6f206bce144aa693c51780fccd65de",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/33b69eb94f304e6e86078ae4ec78aabb.docx",
+  "ossWordOfdPath": "prod/20250603/33b69eb94f304e6e86078ae4ec78aabb.ofd",
+  "ossWordOfdSize": 111965,
+  "ossPdfPath": "prod/20250603/a98998cd6096401ab7734fc400ccf500.pdf",
+  "ossPdfOfdPath": "prod/20250603/a98998cd6096401ab7734fc400ccf500.ofd",
+  "ossPdfOfdSize": 216847
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019807e1a4480102",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807e1b84e0108",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于修改〈厦门市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807e1ce6b010c",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改〈厦门市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019807e1e3f17a5b",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612867292f25eb",
+   "title": "厦门市人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-03",
+ "title": "厦门市人民代表大会常务委员会关于修改《厦门市人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

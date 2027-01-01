@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818364d9f60183c9d35b3a716f",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/917d94140dfd4a0b908003687cd44c25.docx",
+  "ossWordOfdPath": "prod/20210607/917d94140dfd4a0b908003687cd44c25.ofd",
+  "ossWordOfdSize": 122071,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9f60183c9d35b3a716f",
+   "title": "贵阳市民用建筑节能条例",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822bcd164b7",
+   "title": "贵阳市民用建筑节能条例",
+   "gbrq": "2012-04-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d0184cd08dcbe00e7",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184cd06dcc600c2",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184cd08a7bc00ca",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184cd08b93400e2",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184cd08cd7400ce",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市民用建筑节能条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

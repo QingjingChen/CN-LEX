@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8080817321d556017332d885490f46",
+ "ossFile": {
+  "ossWordPath": "prod/20200610/2b512c1e59a84bc8b732089d952143c8.doc",
+  "ossWordOfdPath": "prod/20200610/2b512c1e59a84bc8b732089d952143c8.ofd",
+  "ossWordOfdSize": 161244,
+  "ossPdfPath": "prod/20200610/111cb2e5f0b64b4f886e2442ed8d02d4.pdf",
+  "ossPdfOfdPath": "prod/20200610/111cb2e5f0b64b4f886e2442ed8d02d4.ofd",
+  "ossPdfOfdSize": 767443
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d3819504f49f0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d38196ec23cec",
+   "title": "关于《青海省促进科技成果转化条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d381965323ce9",
+   "title": "青海省人大法制委员会关于《青海省促进科技成果转化条例（草案三次审议稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d38195bb43ce7",
+   "title": "青海省人大法制委员会关于《青海省促进科技成果转化条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-06-10",
+ "sxrq": "2020-07-01",
+ "title": "青海省促进科技成果转化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

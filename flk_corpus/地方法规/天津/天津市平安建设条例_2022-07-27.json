@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818225750b0182906f25215b15",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/668bbb2ea4d94675b36ab338b5eea0eb.docx",
+  "ossWordOfdPath": "prod/20220727/668bbb2ea4d94675b36ab338b5eea0eb.ofd",
+  "ossWordOfdSize": 194103,
+  "ossPdfPath": "prod/20220727/eb3c427e992e4a4d9d159cbddfb23e6f.pdf",
+  "ossPdfOfdPath": "prod/20220727/eb3c427e992e4a4d9d159cbddfb23e6f.ofd",
+  "ossPdfOfdSize": 840866
+ },
+ "xgwj": [
+  {
+   "bbbs": "ee125a5da9c147b29e55a369000d768f",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市矛盾纠纷多元化解条例》、《天津市平安建设条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019e874243ee4e44",
+   "title": "天津市平安建设条例",
+   "gbrq": "2026-05-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818225750b0182906f25215b15",
+   "title": "天津市平安建设条例",
+   "gbrq": "2022-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "81be397356184b72bea2eabac1a39453",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd111f78edc5408f830597da51cdd236",
+   "title": "《天津市平安建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cae9982e7a5a432d8f18bfc340ff880f",
+   "title": "《天津市平安建设条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c4a785067ef42e992ebab1a3d977769",
+   "title": "《天津市平安建设条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-08-01",
+ "title": "天津市平安建设条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

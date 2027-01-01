@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081819fad31e2019fda1fc1384755",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/1de74dd30a4244a7838580445910f637.docx",
+  "ossWordOfdPath": "prod/20260730/1de74dd30a4244a7838580445910f637.ofd",
+  "ossWordOfdSize": 194079,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fda1fc1384755",
+   "title": "天津市绿化条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd9859b017fe987c7935f32",
+   "title": "天津市绿化条例",
+   "gbrq": "2022-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec00f685769d6",
+   "title": "天津市绿化条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb33c9757df5",
+   "title": "天津市绿化条例",
+   "gbrq": "2017-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cf1e6f0f01",
+   "title": "天津市绿化条例",
+   "gbrq": "2014-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9d2e37af6ccd42fa98c85b7c900c7c28",
+   "title": "天津市人民代表大会常务委员会公告（第六十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dff0cdd5906a4731bf8f506eb16da788",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市生态文明教育促进条例》等八部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d115ec196f564a61918cd3e4adc67bed",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市生态文明教育促进条例〉等八部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8dd8649921a1491c9a4514658382a0a2",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市生态文明教育促进条例〉等八部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "天津市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

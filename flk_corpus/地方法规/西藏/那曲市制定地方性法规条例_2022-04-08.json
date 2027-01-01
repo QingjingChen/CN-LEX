@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817fd9862501804b3ea34576ed",
+ "ossFile": {
+  "ossWordPath": "prod/20220408/bf3d0dba9ee644e0a198fde4a6a123c8.doc",
+  "ossWordOfdPath": "prod/20220408/bf3d0dba9ee644e0a198fde4a6a123c8.ofd",
+  "ossWordOfdSize": 161146,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b3db39ba31e345dbb64bdf9229bceaef",
+   "title": "那曲市人民代表大会常务委员会关于修改《那曲市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f12cba7019f16b5303713d8",
+   "title": "那曲市制定地方性法规条例",
+   "gbrq": "2026-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9862501804b3ea34576ed",
+   "title": "那曲市制定地方性法规条例",
+   "gbrq": "2022-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1f1a01806515ad280a1e",
+   "title": "那曲市第一届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a0180651588190970",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《那曲市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c500180651596750a2b",
+   "title": "关于《那曲市制定地方性法规条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001806515b6c60a31",
+   "title": "关于报请批准《那曲市制定地方性法规条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01806515c1010979",
+   "title": "西藏自治区人民代表大会法制委员会关于对那曲市人民代表大会常务委员会报请自治区_人民代表大会常务委员会批准的《那曲市制定地方",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "那曲市人民代表大会",
+ "gbrq": "2022-04-08",
+ "sxrq": "2022-05-01",
+ "title": "那曲市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

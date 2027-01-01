@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba65c68cf70167f8d26acf6833",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/5ea13e9eba7e41a1964f4e7c239fd5a6.docx",
+  "ossWordOfdPath": "prod/20181129/5ea13e9eba7e41a1964f4e7c239fd5a6.ofd",
+  "ossWordOfdSize": 173918,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "38eb6425f17144568e5d910ab75e71d6",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省机动车排气污染防治条例》等六项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c018533f8502a3c2a",
+   "title": "广东省固体废物污染环境防治条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167f8d26acf6833",
+   "title": "广东省固体废物污染环境防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284fd2320fa0",
+   "title": "广东省固体废物污染环境防治条例",
+   "gbrq": "2012-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2019-03-01",
+ "title": "广东省固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

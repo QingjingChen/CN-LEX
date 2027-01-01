@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808081752b7d4301768819085f1390",
+ "ossFile": {
+  "ossWordPath": "prod/20201202/df017bb054c6456eb60eaa30a7352bf0.doc",
+  "ossWordOfdPath": "prod/20201202/df017bb054c6456eb60eaa30a7352bf0.ofd",
+  "ossWordOfdSize": 124778,
+  "ossPdfPath": "prod/20201202/4e8903851c4c4e4d9c5968066ae7e3bf.pdf",
+  "ossPdfOfdPath": "prod/20201202/4e8903851c4c4e4d9c5968066ae7e3bf.ofd",
+  "ossPdfOfdSize": 610052
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819228951601926f62a5e45c66",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-07-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d4301768819085f1390",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2020-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ce9e01193a67",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2008-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d5c6d04a33219",
+   "title": "青海省人民代表大会常务委员会公告（第三十四号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c6d1393321d",
+   "title": "关于《青海省各级人民代表大会常务委员会规范性文件备案审查条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c6d0c523112",
+   "title": "青海省人大法制委员会关于《青海省各级人民代表大会常务委员会规范性文件备案审查条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c6cf4f2310c",
+   "title": "青海省人大法制委员会关于《青海省各级人民代表大会常务委员会规范性文件备案审查条例（修订草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-12-02",
+ "sxrq": "2021-01-01",
+ "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

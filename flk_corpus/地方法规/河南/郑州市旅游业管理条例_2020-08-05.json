@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808174bf92f10174c3912fbd02ca",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/9170b044cbdc43f69ea9025070303555.docx",
+  "ossWordOfdPath": "prod/20200805/9170b044cbdc43f69ea9025070303555.ofd",
+  "ossWordOfdSize": 132094,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017eed4261f6220b",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017ed8f8725d01ca",
+   "title": "郑州市旅游业管理条例",
+   "gbrq": "2022-01-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174bf92f10174c3912fbd02ca",
+   "title": "郑州市旅游业管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612850fe6710be",
+   "title": "郑州市旅游业管理条例",
+   "gbrq": "2010-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-08-05",
+ "title": "郑州市旅游业管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

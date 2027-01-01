@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808081736bb19d0173ea9aeb5d388d",
+ "ossFile": {
+  "ossWordPath": "prod/20200804/2e48957d991d487d9ef983fbacac0ca2.doc",
+  "ossWordOfdPath": "prod/20200804/2e48957d991d487d9ef983fbacac0ca2.ofd",
+  "ossWordOfdSize": 76267,
+  "ossPdfPath": "prod/20200804/b5c5b303f5b5495d869ddbb184afb3dc.pdf",
+  "ossPdfOfdPath": "prod/20200804/b5c5b303f5b5495d869ddbb184afb3dc.ofd",
+  "ossPdfOfdSize": 689257
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180b26606271a74",
+   "title": "公告（资源税）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b266237119b6",
+   "title": "资源税决定起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b26614ba19b4",
+   "title": "财经工委关于资源税决定（草案）的审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b266311e19b8",
+   "title": "海南省法制委审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-08-04",
+ "sxrq": "2020-09-01",
+ "title": "海南省人民代表大会常务委员会关于海南省资源税具体适用税率等有关事项的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

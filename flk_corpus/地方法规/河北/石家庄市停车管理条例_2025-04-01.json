@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f1276019612fd15b61209",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/1a8833bc7d494ff9a4cab50389f1bb2a.docx",
+  "ossWordOfdPath": "prod/20250401/1a8833bc7d494ff9a4cab50389f1bb2a.ofd",
+  "ossWordOfdSize": 152986,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d019657116dc22a62",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196571145f7297f",
+   "title": "关于批准《石家庄市停车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196571194e0298d",
+   "title": "关于《石家庄市停车管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d019657115a162a5f",
+   "title": "关于《石家庄市停车管理条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d01965711a9362a6b",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-05-01",
+ "title": "石家庄市停车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

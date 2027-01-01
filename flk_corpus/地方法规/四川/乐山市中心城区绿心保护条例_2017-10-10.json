@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282ac4cc6db7",
+ "ossFile": {
+  "ossWordPath": "prod/20171010/bd34b1448eb447d9b4d9b0bfe78f857c.docx",
+  "ossWordOfdPath": "prod/20171010/bd34b1448eb447d9b4d9b0bfe78f857c.ofd",
+  "ossWordOfdSize": 113637,
+  "ossPdfPath": "prod/20171010/87fbbe3a35534f1da2bb6afd81a65358.pdf",
+  "ossPdfOfdPath": "prod/20171010/87fbbe3a35534f1da2bb6afd81a65358.ofd",
+  "ossPdfOfdSize": 2216570
+ },
+ "xgwj": [
+  {
+   "bbbs": "69d2a8ff80184fa4b52a5232424dc6ea",
+   "title": "乐山市人民代表大会常务委员会关于修改《乐山市集中式饮用水水源保护管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a13e9edda26980",
+   "title": "乐山市中心城区绿心保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282ac4cc6db7",
+   "title": "乐山市中心城区绿心保护条例",
+   "gbrq": "2017-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乐山市人民代表大会常务委员会",
+ "gbrq": "2017-10-10",
+ "sxrq": "2017-12-01",
+ "title": "乐山市中心城区绿心保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

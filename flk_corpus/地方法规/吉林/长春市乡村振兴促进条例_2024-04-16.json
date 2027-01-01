@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818e750bc6018ef4698d6728f7",
+ "ossFile": {
+  "ossWordPath": "prod/20240416/244356d1f4b94598ac5d5fe91be75841.docx",
+  "ossWordOfdPath": "prod/20240416/244356d1f4b94598ac5d5fe91be75841.ofd",
+  "ossWordOfdSize": 208537,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f0958ee086983",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0958adbc6978",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0958d960697f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0958c38d68bf",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2024-04-16",
+ "sxrq": "2024-05-01",
+ "title": "长春市乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

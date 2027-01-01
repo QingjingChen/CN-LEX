@@ -1,0 +1,53 @@
+{
+ "bbbs": "7cad0d7caa4a4cdf9c448a375525a406",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/b6554fd9ba87418ead653196fa54c04b.docx",
+  "ossWordOfdPath": "prod/20240530/b6554fd9ba87418ead653196fa54c04b.ofd",
+  "ossWordOfdSize": 109004,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191a26895766d11",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191a268acf174c3",
+   "title": "关于《陕西省水土保持条例（修正草案）》《陕西省河道管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191a268bfdb6d18",
+   "title": "关于《陕西省水土保持条例（修正草案）》《陕西省河道管理条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba64fa82060165b1ef903d12f8",
+   "title": "陕西省水土保持条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "陕西省人民代表大会常务委员会关于修改《陕西省水土保持条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181927f1276019353004f1467f0",
+ "ossFile": {
+  "ossWordPath": "prod/20191223/1ba6e5ffe7e9495c8e61e14d14076ba8.docx",
+  "ossWordOfdPath": "prod/20191223/1ba6e5ffe7e9495c8e61e14d14076ba8.ofd",
+  "ossWordOfdSize": 271073,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d04ced41601a4c2ba399a3fae2b77f8f",
+   "title": "吉安市人民代表大会常务委员会关于修改《吉安市住宅物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d019102e3cb25792c",
+   "title": "吉安市住宅物业管理条例",
+   "gbrq": "2024-06-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019353004f1467f0",
+   "title": "吉安市住宅物业管理条例",
+   "gbrq": "2019-12-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019361ff8503263c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019361ff3035262f",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361ff71ab25e4",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361ff5a3725dd",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019361ff45202631",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019361ff980b2640",
+   "title": "江西省人大法制委员会关于《南昌市居家养老服务条例》等8件地方性法规审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361ffadad25f7",
+   "title": "江西省人大法制委员会关于《南昌市居家养老服务条例》等8件地方性法规审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉安市人民代表大会常务委员会",
+ "gbrq": "2019-12-23",
+ "sxrq": "2020-06-01",
+ "title": "吉安市住宅物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

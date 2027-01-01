@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818180e0a4410180f4a7b1382bf2",
+ "ossFile": {
+  "ossWordPath": "prod/20220517/e917bff2899d49a9b84558122ebafa6d.docx",
+  "ossWordOfdPath": "prod/20220517/e917bff2899d49a9b84558122ebafa6d.ofd",
+  "ossWordOfdSize": 132480,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180e0a4410180f4a7b1382bf2",
+   "title": "齐齐哈尔市水资源管理条例",
+   "gbrq": "2022-05-17",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eca68a08e39fb",
+   "title": "齐齐哈尔市水资源管理条例",
+   "gbrq": "2018-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281c6ca85d95",
+   "title": "齐齐哈尔市水资源管理条例",
+   "gbrq": "2006-04-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c13501813d4215d80935",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501813d4247920939",
+   "title": "修改决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301813d422d180937",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01813d41e02c092f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501813d41c5860923",
+   "title": "齐齐哈尔法规清理审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "齐齐哈尔市人民代表大会常务委员会",
+ "gbrq": "2022-05-17",
+ "sxrq": "2022-05-17",
+ "title": "齐齐哈尔市水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

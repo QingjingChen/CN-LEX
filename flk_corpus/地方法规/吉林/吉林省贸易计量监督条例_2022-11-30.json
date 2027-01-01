@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818185e7f9390186019210313f13",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/12017519c63b4d5e89fbd92c7f5e6e79.doc",
+  "ossWordOfdPath": "prod/20221130/12017519c63b4d5e89fbd92c7f5e6e79.ofd",
+  "ossWordOfdSize": 110508,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185e7f9390186019210313f13",
+   "title": "吉林省贸易计量监督条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283a2fdc7996",
+   "title": "吉林省贸易计量监督条例",
+   "gbrq": "2006-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f018625e1924e0657",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625e133f1063e",
+   "title": "修改和废止决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625e181f30651",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625e17145064b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "吉林省贸易计量监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

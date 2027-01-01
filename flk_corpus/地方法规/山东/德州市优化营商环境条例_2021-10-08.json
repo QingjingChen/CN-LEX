@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817d2837d2017d3670e4f64044",
+ "ossFile": {
+  "ossWordPath": "prod/20211008/6b319cd470e6459089a51a15b5bdcac1.docx",
+  "ossWordOfdPath": "prod/20211008/6b319cd470e6459089a51a15b5bdcac1.ofd",
+  "ossWordOfdSize": 205835,
+  "ossPdfPath": "prod/20211008/ab0c584136954fa091f1cb728532bde2.pdf",
+  "ossPdfOfdPath": "prod/20211008/ab0c584136954fa091f1cb728532bde2.ofd",
+  "ossPdfOfdSize": 4888940
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d46d7cc4f04cb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d46d7a7f504c7",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d46d788ae046c",
+   "title": "关于《德州市优化营商环境条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d46d79f1004c2",
+   "title": "关于《德州市优化营商环境条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2021-10-08",
+ "sxrq": "2022-01-01",
+ "title": "德州市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

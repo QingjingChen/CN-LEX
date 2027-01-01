@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff8081818bd2739d018bfebe28452328",
+ "ossFile": {
+  "ossWordPath": "prod/20231027/a0ebe2a06ae841689ee47e404e19b0bd.docx",
+  "ossWordOfdPath": "prod/20231027/a0ebe2a06ae841689ee47e404e19b0bd.ofd",
+  "ossWordOfdSize": 194565,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b2a34f4821449f090152371f5374010",
+   "title": "荆门市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd2739d018bfebe28452328",
+   "title": "荆门市生态环境保护条例",
+   "gbrq": "2023-10-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282cd0f06ff7",
+   "title": "荆门市生态环境保护条例",
+   "gbrq": "2017-08-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d267141e1716d",
+   "title": "荆门市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2717c5ce729e",
+   "title": "荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2671269b7301",
+   "title": "湖北省人民代表大会常务委员会关于批准《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d267136137309",
+   "title": "荆门市人民代表大会常务委员会关于《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d26712cba7303",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2671312d4f28",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d26714792716f",
+   "title": "荆门市人民代表大会常务委员会关于报请批准《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d267149d37313",
+   "title": "湖北省人民代表大会常务委员会关于荆门市人民代表大会常务委员会报请批准《荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2023-10-27",
+ "sxrq": "2023-10-27",
+ "title": "荆门市生态环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

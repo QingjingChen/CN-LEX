@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180e0a5d00180f3ca6d312754",
+ "ossFile": {
+  "ossWordPath": "prod/20220513/c0b00ff1041342a4b5af107dc6532263.doc",
+  "ossWordOfdPath": "prod/20220513/c0b00ff1041342a4b5af107dc6532263.ofd",
+  "ossWordOfdSize": 220711,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180f51fd3bb3269",
+   "title": "公告第48号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180f51b82883392",
+   "title": "关于《黑龙江省社会信用条例（草案）的说明（提请省人大常委会审议稿）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180f51b71cf338f",
+   "title": "社会信用条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180f51b60e119a3",
+   "title": "社会信用条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2022-05-13",
+ "sxrq": "2022-07-01",
+ "title": "黑龙江省社会信用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

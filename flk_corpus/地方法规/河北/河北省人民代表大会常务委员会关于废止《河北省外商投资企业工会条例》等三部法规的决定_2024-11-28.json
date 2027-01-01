@@ -1,0 +1,61 @@
+{
+ "bbbs": "a83e8f1e8b0f4b12beb01061cc2d9988",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/e0ed51d119b14795a8d687ec63f96c21.docx",
+  "ossWordOfdPath": "prod/20241128/e0ed51d119b14795a8d687ec63f96c21.ofd",
+  "ossWordOfdSize": 46297,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194fd3125f07022",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194fd30fc70476a",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省外商投资企业工会条例〉等三部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194fd30e7844767",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省外商投资企业工会条例〉等三部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb22c4fc5aa3",
+   "title": "河北省外商投资企业工会条例"
+  },
+  {
+   "bbbs": "ff8081818e750883018ebc80771654be",
+   "title": "河北省标准化监督管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f49f6d34bc",
+   "title": "河北省实施《中华人民共和国职业教育法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2024-11-28",
+ "title": "河北省人民代表大会常务委员会关于废止《河北省外商投资企业工会条例》等三部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

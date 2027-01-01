@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818180adcdb90180d118d0cd650b",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/7f2dc21700364a29955f3c9a464d33c7.doc",
+  "ossWordOfdPath": "prod/20220330/7f2dc21700364a29955f3c9a464d33c7.ofd",
+  "ossWordOfdSize": 125849,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018ee5ccf3403752",
+   "title": "重庆市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180adcdb90180d118d0cd650b",
+   "title": "重庆市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2022-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180d542f0202a0b",
+   "title": "重庆市各级人民代表大会常务委员会规范性文件备案审查条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d542d88e2a08",
+   "title": "关于《重庆市各级人民代表大会常务委员会规范性文件备案审查条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d542cc3a2a07",
+   "title": "关于《重庆市各级人民代表大会常务委员会规范性文件备案审查条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-05-01",
+ "title": "重庆市各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

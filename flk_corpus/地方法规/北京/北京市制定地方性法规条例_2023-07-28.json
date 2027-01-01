@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818189b5c330018a15bb71a75ea0",
+ "ossFile": {
+  "ossWordPath": "prod/20230728/a47ea492894a4100a14d25fd3d83c780.docx",
+  "ossWordOfdPath": "prod/20230728/a47ea492894a4100a14d25fd3d83c780.ofd",
+  "ossWordOfdSize": 159131,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c330018a15bb71a75ea0",
+   "title": "北京市制定地方性法规条例",
+   "gbrq": "2023-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612886d3fc3e5a",
+   "title": "北京市制定地方性法规条例",
+   "gbrq": "2017-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286dc4b42c0c",
+   "title": "北京市制定地方性法规条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b836a08fd0387",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cb0e7c8af2d9b",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b852193f92ba1",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b852188a82b9f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8521a1182ba5",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2023-07-28",
+ "sxrq": "2023-07-28",
+ "title": "北京市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

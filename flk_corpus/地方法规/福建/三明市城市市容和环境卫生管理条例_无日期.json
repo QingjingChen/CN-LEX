@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fa9a8f3b6c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/78214ae088c54bb3a32a875a85382684.docx",
+  "ossWordOfdPath": "prod/19700101/78214ae088c54bb3a32a875a85382684.ofd",
+  "ossWordOfdSize": 174596,
+  "ossPdfPath": "prod/19700101/da2620aa3ce74536a0ac94161142c59a.pdf",
+  "ossPdfOfdPath": "prod/19700101/da2620aa3ce74536a0ac94161142c59a.ofd",
+  "ossPdfOfdSize": 379740
+ },
+ "xgwj": [
+  {
+   "bbbs": "01cff2d4c356425d9a638eafb4e095da",
+   "title": "三明市人民代表大会常务委员会关于修改《三明市城市市容和环境卫生管理条例》等六项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a18576fc1732fc",
+   "title": "三明市城市市容和环境卫生管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa9a8f3b6c",
+   "title": "三明市城市市容和环境卫生管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "三明市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80808177e75f880178fcb562b84ae5",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/49a44b0bd73a43a6a1c1cb5960c3c15e.doc",
+  "ossWordOfdPath": "prod/20210331/49a44b0bd73a43a6a1c1cb5960c3c15e.ofd",
+  "ossWordOfdSize": 143056,
+  "ossPdfPath": "prod/20210331/022ea7dcd1564ae5bf040acf68adf47f.pdf",
+  "ossPdfOfdPath": "prod/20210331/022ea7dcd1564ae5bf040acf68adf47f.ofd",
+  "ossPdfOfdSize": 2571218
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178fcb562b84ae5",
+   "title": "海口市燃气管理条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286fa54e2dc6",
+   "title": "海口市燃气管理条例",
+   "gbrq": "2010-08-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af258f1017b381a8bb318e4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b381a881918df",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a76bb92409f9",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市燃气管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b381a859818db",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b381a8aa618f2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b381a83e518a4",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b381a890218ac",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "海口市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

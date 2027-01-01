@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c29b500187f95b17e60695",
+ "ossFile": {
+  "ossWordPath": "prod/20230424/0d300bde045e4be0b28afcfda08e08bc.docx",
+  "ossWordOfdPath": "prod/20230424/0d300bde045e4be0b28afcfda08e08bc.ofd",
+  "ossWordOfdSize": 136969,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d018812ec5489057b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018812ebfd39054c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018812ec2d970575",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018812ec16200572",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018812ec688e0554",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会常务委员会",
+ "gbrq": "2023-04-24",
+ "sxrq": "2023-05-01",
+ "title": "潮州市潮州菜传承与产业促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808174a08f0e0174a0d18ef501ac",
+ "ossFile": {
+  "ossWordPath": "prod/20200810/ec72eb87c3674584904b14f142bc7a89.doc",
+  "ossWordOfdPath": "prod/20200810/ec72eb87c3674584904b14f142bc7a89.ofd",
+  "ossWordOfdSize": 130536,
+  "ossPdfPath": "prod/20200810/afc3a8e40c954fcd94de264bb63acb3e.PDF",
+  "ossPdfOfdPath": "prod/20200810/afc3a8e40c954fcd94de264bb63acb3e.ofd",
+  "ossPdfOfdSize": 4788425
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174a08f0e0174a0d18ef501ac",
+   "title": "苏州市专利促进条例",
+   "gbrq": "2020-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128370822768b",
+   "title": "苏州市专利促进条例",
+   "gbrq": "2010-12-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dc31697262316",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市专利促进条例》《苏州市城乡规划条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc315ff9b225f",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市专利促进条例》《苏州市城乡规划条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc316a1a0231a",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市专利促进条例》《苏州市城乡规划条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc3167ce0221d",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市专利促进条例》《苏州市城乡规划条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc31609932261",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市专利促进条例》《苏州市城乡规划条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2020-08-10",
+ "sxrq": "2020-09-01",
+ "title": "苏州市专利促进条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818d736ac1018dbb76ea347e70",
+ "ossFile": {
+  "ossWordPath": "prod/20240125/fc0426596fb3440696cce1142bf54d0d.docx",
+  "ossWordOfdPath": "prod/20240125/fc0426596fb3440696cce1142bf54d0d.ofd",
+  "ossWordOfdSize": 86167,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e9f0326e83e75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e9f02fe943e72",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e9f02e9ff3d07",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "海南省人民代表大会",
+ "gbrq": "2024-01-25",
+ "sxrq": "2024-01-25",
+ "title": "海南省人民代表大会关于实施民生实事项目人大代表票决制的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

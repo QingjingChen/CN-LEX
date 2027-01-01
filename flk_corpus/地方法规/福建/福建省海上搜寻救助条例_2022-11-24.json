@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181842c261c018529ed3c1b2b55",
+ "ossFile": {
+  "ossWordPath": "prod/20221124/44ea640efd5b48c9a62c74ef3fb82420.docx",
+  "ossWordOfdPath": "prod/20221124/44ea640efd5b48c9a62c74ef3fb82420.ofd",
+  "ossWordOfdSize": 149340,
+  "ossPdfPath": "prod/20221124/0e98e09e0d834967ba19ddf46c23c026.pdf",
+  "ossPdfOfdPath": "prod/20221124/0e98e09e0d834967ba19ddf46c23c026.ofd",
+  "ossPdfOfdSize": 286179
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d0185301013c716ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853010299c16bd",
+   "title": "关于《福建省海上搜寻救助条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853010535616c4",
+   "title": "关于《福建省海上搜寻救助条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660185301067b51693",
+   "title": "关于《福建省海上搜寻救助条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d018530103d7d16c1",
+   "title": "关于《福建省海上搜寻救助条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-11-24",
+ "sxrq": "2023-01-01",
+ "title": "福建省海上搜寻救助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

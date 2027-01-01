@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817cea66e8017d028f97d7543d",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/1938b26070b44eb9b4f52994cb060c8a.doc",
+  "ossWordOfdPath": "prod/20210729/1938b26070b44eb9b4f52994cb060c8a.ofd",
+  "ossWordOfdSize": 160265,
+  "ossPdfPath": "prod/20210729/207fa29c5e82480ea3e987b294cac900.pdf",
+  "ossPdfOfdPath": "prod/20210729/207fa29c5e82480ea3e987b294cac900.ofd",
+  "ossPdfOfdSize": 3489866
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017d028f97d7543d",
+   "title": "山西省实施《中华人民共和国森林法》办法",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612807d87449b7",
+   "title": "山西省实施《中华人民共和国森林法》办法",
+   "gbrq": "2001-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dad2035a508f0",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad203b0f0949",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad20469e08f8",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad204cfd08bd",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad200cb50941",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad2012b00943",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "山西省实施《中华人民共和国森林法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

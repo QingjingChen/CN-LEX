@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816fbc57c10170a4b519193c72",
+ "ossFile": {
+  "ossWordPath": "prod/20191113/4723580030a542ed8c92b388e6ba10fc.doc",
+  "ossWordOfdPath": "prod/20191113/4723580030a542ed8c92b388e6ba10fc.ofd",
+  "ossWordOfdSize": 138218,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e0ba2ea323d1490aa975b0f37715352e",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区计量条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bca5e0185a39c432d0083",
+   "title": "深圳经济特区计量条例",
+   "gbrq": "2023-01-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170a4b519193c72",
+   "title": "深圳经济特区计量条例",
+   "gbrq": "2019-11-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128755519333c",
+   "title": "深圳经济特区计量条例",
+   "gbrq": "2005-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-11-13",
+ "sxrq": "2019-11-13",
+ "title": "深圳经济特区计量条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

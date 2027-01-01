@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181927f093101941f6452a87497",
+ "ossFile": {
+  "ossWordPath": "prod/20241127/bee45083fdd94dfcb8874337972d5da5.docx",
+  "ossWordOfdPath": "prod/20241127/bee45083fdd94dfcb8874337972d5da5.ofd",
+  "ossWordOfdSize": 159471,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3f4f359713f94cf7b703a347346eced6",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省道路运输条例》等部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b6de626061c03",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2025-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101941f6452a87497",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2024-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d43017640e898cd64ba",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201948d1508e54197",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948d1487760fb7",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省无线电管理条例》等9部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948d14e35f0fbf",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948d14d007418a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2024-11-27",
+ "sxrq": "2024-11-27",
+ "title": "吉林省林木种子条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

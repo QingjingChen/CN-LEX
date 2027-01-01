@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc612777930161288c9e6e430e",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/2f8b48956fa04dc19e9767148088cc6f.docx",
+  "ossWordOfdPath": "prod/19700101/2f8b48956fa04dc19e9767148088cc6f.ofd",
+  "ossWordOfdSize": 120714,
+  "ossPdfPath": "prod/19700101/9283dff70c614840a15902465a660eea.pdf",
+  "ossPdfOfdPath": "prod/19700101/9283dff70c614840a15902465a660eea.ofd",
+  "ossPdfOfdSize": 5797901
+ },
+ "xgwj": [
+  {
+   "bbbs": "dd9786a18e764ac7b6f1a1dc4c61bdac",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819841138501984fbf346c0181",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501984fbf47f00185",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "湖南省民兵预备役工作条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

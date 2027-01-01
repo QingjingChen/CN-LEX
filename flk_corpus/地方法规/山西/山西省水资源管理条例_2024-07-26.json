@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181923a4d0c0192754e351244ae",
+ "ossFile": {
+  "ossWordPath": "prod/20240726/a2700eca26b041e1838946cb239f4c6f.docx",
+  "ossWordOfdPath": "prod/20240726/a2700eca26b041e1838946cb239f4c6f.ofd",
+  "ossWordOfdSize": 169103,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181923a4d0c0192754e351244ae",
+   "title": "山西省水资源管理条例",
+   "gbrq": "2024-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364d9030183820816f44f33",
+   "title": "山西省水资源管理条例",
+   "gbrq": "2022-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286befaf2a64",
+   "title": "山西省水资源管理条例",
+   "gbrq": "2007-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0873353340b6496cb79b01ebe9e44837",
+   "title": "《山西省人民代表大会常务委员会关于修改山西省水资源管理条例等四部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "820cd2a32b414b14b370081168752b4a",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省水资源管理条例》等四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b073ec3ca384318a4f2f597ec9b386a",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省水资源管理条例》等四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bfc9d1f1c6d94b22a4bbc008ebc9ef52",
+   "title": "关于《山西省水资源管理条例》等四部地方性法规修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "699c0754c3a845bea63521e9e6e1bcca",
+   "title": "山西省人大法制委员会关于《山西省水资源管理条例》等四部地方性法规修正草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-07-26",
+ "sxrq": "2024-07-26",
+ "title": "山西省水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

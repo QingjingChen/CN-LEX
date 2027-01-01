@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818b288414018b37a7c6db1e3c",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/3523e9e025fc4b86a0571db1f1f54e48.docx",
+  "ossWordOfdPath": "prod/20230927/3523e9e025fc4b86a0571db1f1f54e48.ofd",
+  "ossWordOfdSize": 155982,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018ba7b2363a1a2c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba7b23f924277",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba7b248294279",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-11-01",
+ "title": "广东省深汕特别合作区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

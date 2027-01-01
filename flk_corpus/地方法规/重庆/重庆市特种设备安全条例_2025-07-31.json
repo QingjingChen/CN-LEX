@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80818199e72aa4019a235994f76b52",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/adf5fc6a83fe4f0aa0034b7c97194866.docx",
+  "ossWordOfdPath": "prod/20250731/adf5fc6a83fe4f0aa0034b7c97194866.ofd",
+  "ossWordOfdSize": 178005,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a235994f76b52",
+   "title": "重庆市特种设备安全条例",
+   "gbrq": "2025-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d01744759b3db060b",
+   "title": "重庆市特种设备安全条例",
+   "gbrq": "2020-06-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a475ce5e361d9",
+   "title": "《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a475b1f5e59dc",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-07-31",
+ "title": "重庆市特种设备安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

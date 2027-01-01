@@ -1,0 +1,109 @@
+{
+ "bbbs": "ff808181868d696401869273ef1907f1",
+ "ossFile": {
+  "ossWordPath": "prod/20221028/f073297549bc44ad87931c9a95325077.docx",
+  "ossWordOfdPath": "prod/20221028/f073297549bc44ad87931c9a95325077.ofd",
+  "ossWordOfdSize": 142561,
+  "ossPdfPath": "prod/20221028/01b31ce61cae4ffd874dc94812c1dddd.pdf",
+  "ossPdfOfdPath": "prod/20221028/01b31ce61cae4ffd874dc94812c1dddd.ofd",
+  "ossPdfOfdSize": 781774
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181868d696401869273ef1907f1",
+   "title": "上海市河道管理条例",
+   "gbrq": "2022-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f4f5a3cbb754d",
+   "title": "上海市河道管理条例",
+   "gbrq": "2021-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaed1f4770f2",
+   "title": "上海市河道管理条例",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf3adc3744cd",
+   "title": "上海市河道管理条例",
+   "gbrq": "2018-11-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb7ebb7013ee",
+   "title": "上海市河道管理条例",
+   "gbrq": "2017-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612825bb5f6827",
+   "title": "上海市河道管理条例",
+   "gbrq": "2016-02-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc1401870dcdf51e3321",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一三六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601870dcd79fc341b",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401870dcd91f93318",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401870dce2abb332b",
+   "title": "关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601870dce072a3428",
+   "title": "上海市人民代表大会法制委员会关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01870dce1b1e316e",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《关于修改〈上海市公共场所控制吸烟条例〉等5件地方性法规和废止〈上海市企业名称登记管理规定〉的决定（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-10-28",
+ "sxrq": "2022-10-28",
+ "title": "上海市河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

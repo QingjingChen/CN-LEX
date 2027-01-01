@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819014e99a01904330a1007884",
+ "ossFile": {
+  "ossWordPath": "prod/20240604/7987bfa818eb43edb1773ee9e3af672f.docx",
+  "ossWordOfdPath": "prod/20240604/7987bfa818eb43edb1773ee9e3af672f.ofd",
+  "ossWordOfdSize": 180277,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0019050005f240e93",
+   "title": "成都市第十八届人民代表大会常务委员会公告（第16号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019050000cf1061c",
+   "title": "四川省人民代表大会常务委员会关于批准《成都市数据条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190500038a50e8f",
+   "title": "关于《成都市数据条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01905000215f061d",
+   "title": "关于《成都市数据条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2024-06-04",
+ "sxrq": "2024-09-01",
+ "title": "成都市数据条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

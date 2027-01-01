@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818180a2250181939222d508f9",
+ "ossFile": {
+  "ossWordPath": "prod/20220609/e3fed788d81342e88d9cc35f30732e29.docx",
+  "ossWordOfdPath": "prod/20220609/e3fed788d81342e88d9cc35f30732e29.ofd",
+  "ossWordOfdSize": 112492,
+  "ossPdfPath": "prod/20220609/942dec170f814be5a672dd263d882c1d.pdf",
+  "ossPdfOfdPath": "prod/20220609/942dec170f814be5a672dd263d882c1d.ofd",
+  "ossPdfOfdSize": 3611224
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818180a2250181939222d508f9",
+   "title": "山东省人民代表大会常务委员会人事任免办法",
+   "gbrq": "2022-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283d19c57c92",
+   "title": "山东省人民代表大会常务委员会人事任免办法",
+   "gbrq": "2010-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501823813952500b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182381379b900b3",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会人事任免办法》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501823813fc9d00c7",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会人事任免办法》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501823813d9f000be",
+   "title": "关于《〈山东省人民代表大会常务委员会人事任免办法〉等四件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-06-09",
+ "sxrq": "2022-06-09",
+ "title": "山东省人民代表大会常务委员会人事任免办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

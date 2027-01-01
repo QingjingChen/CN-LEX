@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818181a8104b0181a93d3c1e012e",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/b81e38478a9d45e98ff0475d23ef0255.doc",
+  "ossWordOfdPath": "prod/20220531/b81e38478a9d45e98ff0475d23ef0255.ofd",
+  "ossWordOfdSize": 119156,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181ae64b04e0b9f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181ae6507170b97",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181a93d65ff08dc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181a93d84a508e2",
+   "title": "一审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f40c4d3417",
+   "title": "海南省生态保护红线管理规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省生态保护红线管理规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

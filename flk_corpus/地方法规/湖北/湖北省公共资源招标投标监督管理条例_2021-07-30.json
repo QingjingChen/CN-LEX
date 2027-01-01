@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817b826eb8017b86d649670868",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/8c6a6d9c0b2a46b59bc7979522f26d0b.docx",
+  "ossWordOfdPath": "prod/20210730/8c6a6d9c0b2a46b59bc7979522f26d0b.ofd",
+  "ossWordOfdSize": 134047,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b826eb8017b86d649670868",
+   "title": "湖北省公共资源招标投标监督管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280fac8a501a",
+   "title": "湖北省公共资源招标投标监督管理条例",
+   "gbrq": "2015-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017bed2993a80413",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed29949603f5",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed2990760410",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed298f0d040d",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed298d9e040a",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed2997290415",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "湖北省公共资源招标投标监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

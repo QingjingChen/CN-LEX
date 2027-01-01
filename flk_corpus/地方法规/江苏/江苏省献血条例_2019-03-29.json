@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb3be3207ffe",
+ "ossFile": {
+  "ossWordPath": "prod/20190329/7351c35f78544206a4c09d9f8ee0f511.doc",
+  "ossWordOfdPath": "prod/20190329/7351c35f78544206a4c09d9f8ee0f511.ofd",
+  "ossWordOfdSize": 141729,
+  "ossPdfPath": "prod/20190329/ba54c6495c8241469db27c2b2cbe4a0d.PDF",
+  "ossPdfOfdPath": "prod/20190329/ba54c6495c8241469db27c2b2cbe4a0d.ofd",
+  "ossPdfOfdSize": 5483886
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a9d9fb4017a9e91b558022a",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省老年人权益保障条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a332fe2017a36aa622b02b9",
+   "title": "江苏省献血条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb3be3207ffe",
+   "title": "江苏省献血条例",
+   "gbrq": "2019-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128926cff490a",
+   "title": "江苏省献血条例",
+   "gbrq": "2017-07-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128375c0276db",
+   "title": "江苏省献血条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2019-03-29",
+ "sxrq": "2019-05-01",
+ "title": "江苏省献血条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

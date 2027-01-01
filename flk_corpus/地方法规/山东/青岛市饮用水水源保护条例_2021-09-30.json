@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817cbae136017ccb26472b517a",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/9079ac6bf63740d9841ee9fd490d06c8.docx",
+  "ossWordOfdPath": "prod/20210930/9079ac6bf63740d9841ee9fd490d06c8.ofd",
+  "ossWordOfdSize": 165526,
+  "ossPdfPath": "prod/20210930/96eb30ae7a0a4ddea59f7c5ff3aa6a34.pdf",
+  "ossPdfOfdPath": "prod/20210930/96eb30ae7a0a4ddea59f7c5ff3aa6a34.ofd",
+  "ossPdfOfdSize": 4169281
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d2d1e841a3068",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2d1eb57c2799",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2d1e99cc2793",
+   "title": "关于《青岛市饮用水水源保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2d1ea323306d",
+   "title": "关于《青岛市饮用水水源保护条例（草案修改稿）》修改情况的书面说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2d1eadc92326",
+   "title": "关于《青岛市饮用水水源保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2022-01-01",
+ "title": "青岛市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

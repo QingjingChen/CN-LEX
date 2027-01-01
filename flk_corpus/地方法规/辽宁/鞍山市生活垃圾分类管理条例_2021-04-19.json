@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818179b2b3250179c562939208d1",
+ "ossFile": {
+  "ossWordPath": "prod/20210419/0c5f2c0929df4b798ede0b46189519aa.doc",
+  "ossWordOfdPath": "prod/20210419/0c5f2c0929df4b798ede0b46189519aa.ofd",
+  "ossWordOfdSize": 183032,
+  "ossPdfPath": "prod/20210419/ae84c06e50d4494f9ea6704c17298367.pdf",
+  "ossPdfOfdPath": "prod/20210419/ae84c06e50d4494f9ea6704c17298367.ofd",
+  "ossPdfOfdSize": 664060
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818a21e8b2018c22fc802b0cc0",
+   "title": "鞍山市人民代表大会常务委员会关于修改《鞍山市生活垃圾分类管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0c2bc858f20b1",
+   "title": "鞍山市生活垃圾分类管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a5d001811438489e1380",
+   "title": "鞍山市生活垃圾分类管理条例",
+   "gbrq": "2022-04-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2b3250179c562939208d1",
+   "title": "鞍山市生活垃圾分类管理条例",
+   "gbrq": "2021-04-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179ecfc920179f4f87a212c31",
+   "title": "鞍山市生活垃圾分类管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f4f870542c1f",
+   "title": "鞍山市生活垃圾分类管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f4f8739e2bf3",
+   "title": "关于《鞍山市生活垃圾分类管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f4f875ab2ce1",
+   "title": "鞍山市生活垃圾分类管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f4f871a62bf1",
+   "title": "关于《鞍山市生活垃圾分类管理条例（草案）》的审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f4f87ade2c00",
+   "title": "关于《鞍山市生活垃圾分类管理条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2021-04-19",
+ "sxrq": "2021-10-01",
+ "title": "鞍山市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

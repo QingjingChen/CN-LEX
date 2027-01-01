@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181799def980179a28d8e45069f",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/a3c82dd9e45e4c2489e68abb629aab59.docx",
+  "ossWordOfdPath": "prod/20210331/a3c82dd9e45e4c2489e68abb629aab59.ofd",
+  "ossWordOfdSize": 178806,
+  "ossPdfPath": "prod/20210331/9f70e5702f2e4da4bbb4aacd0bc8f8ca.pdf",
+  "ossPdfOfdPath": "prod/20210331/9f70e5702f2e4da4bbb4aacd0bc8f8ca.ofd",
+  "ossPdfOfdSize": 744315
+ },
+ "xgwj": [
+  {
+   "bbbs": "02a82d07a01548ffbfa9a1ddd9f3c479",
+   "title": "甘肃省人民代表大会常务委员会关于废止《甘肃省环境保护条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8b4320179b26b75300de7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c0a40179b26b6da40d6b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179b26b72a80d7a",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179b26b6b550ddc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-05-01",
+ "title": "甘肃省土壤污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

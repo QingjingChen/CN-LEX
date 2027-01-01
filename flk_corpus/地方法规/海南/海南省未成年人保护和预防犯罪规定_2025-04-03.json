@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181968021090196858e45691e28",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/3ad89caa6fcd48c7a6c878d8e6d0de63.docx",
+  "ossWordOfdPath": "prod/20250403/3ad89caa6fcd48c7a6c878d8e6d0de63.ofd",
+  "ossWordOfdSize": 198795,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181968021090196858e45691e28",
+   "title": "海南省未成年人保护和预防犯罪规定",
+   "gbrq": "2025-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817c63656c017c6935749c480f",
+   "title": "海南省未成年人保护和预防犯罪规定",
+   "gbrq": "2021-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196af0987803dc4",
+   "title": "《海南省人民代表大会常务委员会关于修改〈海南省实施《中华人民共和国工会法》若干规定〉等二件地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196af096acd3d29",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省实施中华人民共和国工会法若干规定》等二件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196af097bfb3d32",
+   "title": "关于《〈海南省实施《中华人民共和国工会法》若干规定〉等二件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196af0976f63db6",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-05-01",
+ "title": "海南省未成年人保护和预防犯罪规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

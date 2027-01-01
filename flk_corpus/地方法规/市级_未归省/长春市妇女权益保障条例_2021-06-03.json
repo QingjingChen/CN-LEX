@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697249019bb11a6deb41ee",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/1a3661b563004bc188cd583c2666ae4f.docx",
+  "ossWordOfdPath": "prod/20210603/1a3661b563004bc188cd583c2666ae4f.ofd",
+  "ossWordOfdSize": 162963,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b6e1133d02137",
+   "title": "长春市妇女权益保障条例",
+   "gbrq": "2025-12-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697249019bb11a6deb41ee",
+   "title": "长春市妇女权益保障条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3b820f1240c34c609da0b59b14cefc17",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c54624fe7324545ac35dd02588e8e95",
+   "title": "长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1704191a80e641a4b96c819b6e447d33",
+   "title": "吉林省人民代表大会常务委员会关于批准《长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51ed323cb0a44b86acc00df206abaea9",
+   "title": "关于《长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6581cbcb065449ae9e27ca7a40ada9ed",
+   "title": "长春市人民代表大会法制委员会关于修改和废止部分地方性法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "长春市妇女权益保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

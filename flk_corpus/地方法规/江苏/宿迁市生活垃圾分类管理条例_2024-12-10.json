@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f093101941ba4113a6df6",
+ "ossFile": {
+  "ossWordPath": "prod/20241210/b5a96c701c9342149636e428e7d676be.docx",
+  "ossWordOfdPath": "prod/20241210/b5a96c701c9342149636e428e7d676be.ofd",
+  "ossWordOfdSize": 173646,
+  "ossPdfPath": "prod/20241210/b3b9d621e45049bfa1cf91b6604350f9.PDF",
+  "ossPdfOfdPath": "prod/20241210/b3b9d621e45049bfa1cf91b6604350f9.ofd",
+  "ossPdfOfdSize": 6219395
+ },
+ "xgwj": [
+  {
+   "bbbs": "5b88e886b4ba4a88a214a2ed06caae5a",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0850aa9302b27",
+   "title": "宿迁市生活垃圾分类管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101941ba4113a6df6",
+   "title": "宿迁市生活垃圾分类管理条例",
+   "gbrq": "2024-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01942b5b742034e1",
+   "title": "宿迁市生活垃圾分类管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b5b795334e3",
+   "title": "宿迁市生活垃圾分类管理条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b5b8508366e",
+   "title": "宿迁市生活垃圾分类管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b5b7e8d34e6",
+   "title": "宿迁市生活垃圾分类管理条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿迁市人民代表大会常务委员会",
+ "gbrq": "2024-12-10",
+ "sxrq": "2025-09-01",
+ "title": "宿迁市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

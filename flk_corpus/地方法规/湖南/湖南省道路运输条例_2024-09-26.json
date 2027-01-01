@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f093101928dea7d131cf1",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/7a3d265888844df7ba48d00ddb59e1a7.docx",
+  "ossWordOfdPath": "prod/20240926/7a3d265888844df7ba48d00ddb59e1a7.ofd",
+  "ossWordOfdSize": 143341,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101928dea7d131cf1",
+   "title": "湖南省道路运输条例",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b17ae3b83dbb",
+   "title": "湖南省道路运输条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287792fc3585",
+   "title": "湖南省道路运输条例",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2f812d2cbc684d3f9e429df4c877e31c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f46c6eaf9bd44686b6c2eb6f141f2a1a",
+   "title": "关于《湖南省道路运输条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a332eac13ea243edb0df2280f77ab9a5",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省道路运输条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e467c5d62834213a26f3757e17c9fda",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省道路运输条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-11-01",
+ "title": "湖南省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

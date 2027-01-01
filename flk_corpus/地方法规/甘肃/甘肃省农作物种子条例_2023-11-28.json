@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818c24df58018ca0155bf32ed9",
+ "ossFile": {
+  "ossWordPath": "prod/20231128/0ec21ae42b69439ca1328d2d95167779.docx",
+  "ossWordOfdPath": "prod/20231128/0ec21ae42b69439ca1328d2d95167779.ofd",
+  "ossWordOfdSize": 127401,
+  "ossPdfPath": "prod/20231128/c3ac13a3bd5d43db8a2e69eb6f9177ed.pdf",
+  "ossPdfOfdPath": "prod/20231128/c3ac13a3bd5d43db8a2e69eb6f9177ed.ofd",
+  "ossPdfOfdSize": 440699
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ca0155bf32ed9",
+   "title": "甘肃省农作物种子条例",
+   "gbrq": "2023-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016a5210642203dd",
+   "title": "甘肃省农作物种子条例",
+   "gbrq": "2019-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286d58522bb8",
+   "title": "甘肃省农作物种子条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018caa8fe1d42ab3",
+   "title": "甘肃省农作物种子条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018caa8fbab12aae",
+   "title": "甘肃省农作物种子条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018caa8fa6260776",
+   "title": "甘肃省农作物种子条例修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018caa8f95172aa0",
+   "title": "甘肃省农作物种子条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2023-11-28",
+ "sxrq": "2024-01-01",
+ "title": "甘肃省农作物种子条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

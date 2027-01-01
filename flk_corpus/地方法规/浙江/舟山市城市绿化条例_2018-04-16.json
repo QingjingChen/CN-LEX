@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb6200722a0163fcf33aa571d0",
+ "ossFile": {
+  "ossWordPath": "prod/20180416/fb705ae0c93a4afda16dcfc340afd691.docx",
+  "ossWordOfdPath": "prod/20180416/fb705ae0c93a4afda16dcfc340afd691.ofd",
+  "ossWordOfdSize": 149855,
+  "ossPdfPath": "prod/20180416/26f2970d41454822bbd05f12716b4d0d.pdf",
+  "ossPdfOfdPath": "prod/20180416/26f2970d41454822bbd05f12716b4d0d.ofd",
+  "ossPdfOfdSize": 216713
+ },
+ "xgwj": [
+  {
+   "bbbs": "375a8bf241814542a3d3b48d93f8b33d",
+   "title": "舟山市人民代表大会常务委员会关于修改《舟山市文明行为促进条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06b751ee2364a",
+   "title": "舟山市城市绿化条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0163fcf33aa571d0",
+   "title": "舟山市城市绿化条例",
+   "gbrq": "2018-04-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "舟山市人民代表大会常务委员会",
+ "gbrq": "2018-04-16",
+ "sxrq": "2018-07-01",
+ "title": "舟山市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

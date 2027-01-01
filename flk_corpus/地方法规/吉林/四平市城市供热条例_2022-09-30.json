@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844230ec0184a387a6f32fdf",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/9325554a2c20496ea92794fc9a6844c5.doc",
+  "ossWordOfdPath": "prod/20220930/9325554a2c20496ea92794fc9a6844c5.ofd",
+  "ossWordOfdSize": 108462,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d0184e6283b660451",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184e627efd7044b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184e6281821044f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184e62806af044c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四平市人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2022-10-01",
+ "title": "四平市城市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

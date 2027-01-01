@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a1edb205a81c97",
+ "ossFile": {
+  "ossWordPath": "prod/20261023/f2dce7af2c7845dfae45ec06bd4b21a8.docx",
+  "ossWordOfdPath": "prod/20261023/f2dce7af2c7845dfae45ec06bd4b21a8.ofd",
+  "ossWordOfdSize": 215835,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a1edb205a81c97",
+   "title": "郴州市文明行为促进条例",
+   "gbrq": "2026-10-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401766a2fe33d71ba",
+   "title": "郴州市文明行为促进条例",
+   "gbrq": "2020-10-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "123cf7e18c734c09a0b0b8b94564e85d",
+   "title": "郴州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c71d8779a201484ea15051534766bd4c",
+   "title": "郴州市人民代表大会常务委员会关于修改《郴州市城市市容环境卫生管理条例》《郴州市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "86bd99535ba44d83be5ef6c2c98d9023",
+   "title": "湖南省人民代表大会常务委员会关于批准《郴州市人民代表大会常务委员会关于修改〈郴州市城市市容环境卫生管理条例〉〈郴州市文明行为促进条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "955c3fe226a5415a9d043da4413559ea",
+   "title": "关于《郴州市人民代表大会常委委员会关于修改〈郴州市城市市容环境卫生管理条例〉〈郴州市文明行为促进条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51ac97ecf9dd4a6b849e1d39c503f0fc",
+   "title": "湖南省人民代表大会法制委员会关于《郴州市人民代表大会常务委员会关于修改〈郴州市城市市容环境卫生管理条例〉〈郴州市文明行为促进条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郴州市人民代表大会常务委员会",
+ "gbrq": "2026-10-23",
+ "sxrq": "2026-10-23",
+ "title": "郴州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

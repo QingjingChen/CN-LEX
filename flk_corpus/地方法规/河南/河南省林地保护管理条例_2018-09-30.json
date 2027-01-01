@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0287e6f6ea6",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/8cb64ae1f2e04f2baa82b3331414e9c9.docx",
+  "ossWordOfdPath": "prod/20180930/8cb64ae1f2e04f2baa82b3331414e9c9.ofd",
+  "ossWordOfdSize": 140796,
+  "ossPdfPath": "prod/20180930/e744aa71b60a40579a4ec93e54755867.PDF",
+  "ossPdfOfdPath": "prod/20180930/e744aa71b60a40579a4ec93e54755867.ofd",
+  "ossPdfOfdSize": 4709073
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040de085b468f",
+   "title": "河南省林地保护管理条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0287e6f6ea6",
+   "title": "河南省林地保护管理条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283b23807a91",
+   "title": "河南省林地保护管理条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "河南省林地保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

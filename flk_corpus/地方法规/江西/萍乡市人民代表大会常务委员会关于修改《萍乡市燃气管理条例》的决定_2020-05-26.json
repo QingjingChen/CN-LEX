@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817af24e60017b4dc492881f89",
+ "ossFile": {
+  "ossWordPath": "prod/20200526/dd12ccdfeb834d21953563b856c5c7c5.docx",
+  "ossWordOfdPath": "prod/20200526/dd12ccdfeb834d21953563b856c5c7c5.ofd",
+  "ossWordOfdSize": 45420,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af243ed017b4dc49c262034",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dc4960d2023",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b4dc499b8201c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dc498f8202a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b4dc497231f8f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b4dc49cd12020",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96214c501016306130fff2754",
+   "title": "萍乡市燃气管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "萍乡市人民代表大会常务委员会",
+ "gbrq": "2020-05-26",
+ "sxrq": "2020-05-26",
+ "title": "萍乡市人民代表大会常务委员会关于修改《萍乡市燃气管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54a6401a0196e30833d7f",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/b0dc67b2b56545f08d5b054549c96102.docx",
+  "ossWordOfdPath": "prod/20260723/b0dc67b2b56545f08d5b054549c96102.ofd",
+  "ossWordOfdSize": 189151,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0196e30833d7f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24da9e018ca4f3af7c694f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4ece97463582",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a72d30956",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2011-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ccb9373bc3e74978a031af73e32ebace",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d29c64b6f62c495d909a807ce2c4b596",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省大气污染防治条例》等十一部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51790c66582e44538c8d8c8120f63c4e",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省大气污染防治条例〉等十一部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0f45adf9a270441b81c46304f003890a",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省大气污染防治条例〉等十一部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "河北省城市市容和环境卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

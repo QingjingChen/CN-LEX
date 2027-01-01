@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818ba41cb4018badae645b3154",
+ "ossFile": {
+  "ossWordPath": "prod/20231016/06aad9b1f59b47c8bce8d647701c9d26.docx",
+  "ossWordOfdPath": "prod/20231016/06aad9b1f59b47c8bce8d647701c9d26.ofd",
+  "ossWordOfdSize": 176574,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c861b8c541736",
+   "title": "安顺市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c861b2ecc172b",
+   "title": "关于批准《安顺市农村公路条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c861b63741713",
+   "title": "关于《安顺市农村公路条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c861b48c71712",
+   "title": "关于《安顺市农村公路条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c861b9dfa1718",
+   "title": "关于《安顺市农村公路条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安顺市人民代表大会常务委员会",
+ "gbrq": "2023-10-16",
+ "sxrq": "2024-01-01",
+ "title": "安顺市农村公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

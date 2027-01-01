@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817bc2fb63017bc2fccf190021",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/338fc75caa8c47a493db763a9c6af613.docx",
+  "ossWordOfdPath": "prod/20210331/338fc75caa8c47a493db763a9c6af613.ofd",
+  "ossWordOfdSize": 181636,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818fe2c50201900b2f6192165d",
+   "title": "湖南省实施《中华人民共和国未成年人保护法》若干规定",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bc2fb63017bc2fccf190021",
+   "title": "湖南省实施《中华人民共和国未成年人保护法》办法",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128717a5f2f8e",
+   "title": "湖南省实施《中华人民共和国未成年人保护法》办法",
+   "gbrq": "2008-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c0cf619e522ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c0cf61cb02327",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c0cf612b422aa",
+   "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c0cf615122320",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省实施《中华人民共和国未成年人保护法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb32a2845c63",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/dfe4f884e6b242e5aad65c5eacbc8eeb.docx",
+  "ossWordOfdPath": "prod/20210929/dfe4f884e6b242e5aad65c5eacbc8eeb.ofd",
+  "ossWordOfdSize": 164033,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d1d9fc8071afd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1d9fba401af9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1d9fb3490dc4",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1d9faadf1af5",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2022-01-01",
+ "title": "河北省公安机关警务辅助人员管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

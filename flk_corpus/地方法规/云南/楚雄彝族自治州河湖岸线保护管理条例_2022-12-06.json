@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844232f701857adae88e672f",
+ "ossFile": {
+  "ossWordPath": "prod/20221206/eca237b2e73e424d91ec140ffe5b1a53.doc",
+  "ossWordOfdPath": "prod/20221206/eca237b2e73e424d91ec140ffe5b1a53.ofd",
+  "ossWordOfdSize": 160580,
+  "ossPdfPath": "prod/20221206/42339c8cbb5042e9aad8b2acd9b63c48.pdf",
+  "ossPdfOfdPath": "prod/20221206/42339c8cbb5042e9aad8b2acd9b63c48.ofd",
+  "ossPdfOfdSize": 671142
+ },
+ "xgwj": [
+  {
+   "bbbs": "b23b9ff7cb3840ee94ef75f669f3fa82",
+   "title": "楚雄彝族自治州人民代表大会常务委员会关于修改《楚雄彝族自治州城乡规划建设管理条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2ba3210cd4d08",
+   "title": "楚雄彝族自治州河湖岸线保护管理条例",
+   "gbrq": "2026-12-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f701857adae88e672f",
+   "title": "楚雄彝族自治州河湖岸线保护管理条例",
+   "gbrq": "2022-12-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818648dfdd01864a0041f3007c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed61901864a000a5308ad",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a0020d30078",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a0053b9009c",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "楚雄彝族自治州人大常务委员会",
+ "gbrq": "2022-12-06",
+ "sxrq": "2023-01-01",
+ "title": "楚雄彝族自治州河湖岸线保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

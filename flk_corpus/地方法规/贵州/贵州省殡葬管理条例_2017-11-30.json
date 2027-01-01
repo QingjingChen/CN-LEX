@@ -1,0 +1,71 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf3db504456a",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/c43881a90bcb4e619da8c76d8c1d7e8a.doc",
+  "ossWordOfdPath": "prod/20171130/c43881a90bcb4e619da8c76d8c1d7e8a.ofd",
+  "ossWordOfdSize": 120862,
+  "ossPdfPath": "prod/20171130/098e9298be0c4527bad972d5794440b2.pdf",
+  "ossPdfOfdPath": "prod/20171130/098e9298be0c4527bad972d5794440b2.ofd",
+  "ossPdfOfdSize": 167220
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a259a769250c8e",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181900f8e940190108d0da606b0",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183c6315f226915",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193b372c433614a",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2021-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0931019300cf26f66846",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf3db504456a",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dae7c919c8",
+   "title": "贵州省殡葬管理条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-01-01",
+ "title": "贵州省殡葬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818a1cb709018a267315332e5d",
+ "ossFile": {
+  "ossWordPath": "prod/20230731/f179eef8f2c54456b14e75750f3f2e71.docx",
+  "ossWordOfdPath": "prod/20230731/f179eef8f2c54456b14e75750f3f2e71.ofd",
+  "ossWordOfdSize": 151551,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ca3f294b50440",
+   "title": "成都市第十八届人民代表大会常务委员会公告（第2号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca3f2800a276d",
+   "title": "四川省人民代表大会常务委员会关于批准《成都市城市照明管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca3f28b832772",
+   "title": "关于《成都市城市照明管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca3f28625276f",
+   "title": "四川省人大法制委员会关于《成都市城市照明管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2023-07-31",
+ "sxrq": "2023-10-01",
+ "title": "成都市城市照明管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

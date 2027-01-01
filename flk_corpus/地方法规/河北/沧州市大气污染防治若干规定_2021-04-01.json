@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80808177e75f8801790768f06c5fc0",
+ "ossFile": {
+  "ossWordPath": "prod/20210401/40b2c1c65a6f4d46ab5e2c4d7113aa45.doc",
+  "ossWordOfdPath": "prod/20210401/40b2c1c65a6f4d46ab5e2c4d7113aa45.ofd",
+  "ossWordOfdSize": 77314,
+  "ossPdfPath": "prod/20210401/c1975ba60f8145a09930274012317423.pdf",
+  "ossPdfOfdPath": "prod/20210401/c1975ba60f8145a09930274012317423.ofd",
+  "ossPdfOfdSize": 163465
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b775eefcc254ff3bab077a41ba291cc",
+   "title": "沧州市人民代表大会常务委员会关于废止《沧州市大气污染防治若干规定》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dade816c90b83",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dade83d8e0b8c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dade84e590bbd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dade82ab30c05",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2021-04-01",
+ "sxrq": "2021-05-01",
+ "title": "沧州市大气污染防治若干规定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

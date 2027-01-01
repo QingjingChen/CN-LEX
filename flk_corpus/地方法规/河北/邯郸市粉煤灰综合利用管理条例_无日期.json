@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161287d023b385f",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/958a4062e70f4782b8de285b8f8c429f.docx",
+  "ossWordOfdPath": "prod/19700101/958a4062e70f4782b8de285b8f8c429f.ofd",
+  "ossWordOfdSize": 90900,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea4040181dc8fb9ce230d",
+   "title": "邯郸市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301769951743d2c25",
+   "title": "邯郸市粉煤灰综合利用管理条例",
+   "gbrq": "2020-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287d023b385f",
+   "title": "邯郸市粉煤灰综合利用管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "邯郸市粉煤灰综合利用管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

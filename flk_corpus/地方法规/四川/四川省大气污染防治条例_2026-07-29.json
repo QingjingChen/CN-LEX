@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a03d7649e44809",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/83ec760c415c4e84bf0179b558bb9e19.docx",
+  "ossWordOfdPath": "prod/20260729/83ec760c415c4e84bf0179b558bb9e19.ofd",
+  "ossWordOfdSize": 222476,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7649e44809",
+   "title": "四川省大气污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167ee7f82994a44",
+   "title": "四川省《中华人民共和国大气污染防治法》实施办法",
+   "gbrq": "2018-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612820e42b628f",
+   "title": "四川省《中华人民共和国大气污染防治法》实施办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e9c49c7405d74daab95e2477a147ef51",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第114号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3dc07368fd14409e8a8b2960e9d4b699",
+   "title": "关于修改和废止部分地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ee7f1e6363d64d9b82850629927ab7c7",
+   "title": "关于《四川省人民政府关于提请审议修改和废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "66707cf3b03644b288e420f2b7e9befb",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

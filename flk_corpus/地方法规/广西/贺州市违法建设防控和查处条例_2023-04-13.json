@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818187c29b140187f09ab1870bc6",
+ "ossFile": {
+  "ossWordPath": "prod/20230413/cb5c37924f17465bb6f22b175e6fc84a.doc",
+  "ossWordOfdPath": "prod/20230413/cb5c37924f17465bb6f22b175e6fc84a.ofd",
+  "ossWordOfdSize": 118827,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01886679310d2e48",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886678a8182e37",
+   "title": "关于批准《贺州市违法建设防控和查处条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886678f6212e3e",
+   "title": "贺州市人大常委会关于《贺州市违法建设防控和查处条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018866790a072e41",
+   "title": "关于提请审议《贺州市违法建设防控和查处条例（草案）》的议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201886678bc6d2d64",
+   "title": "自治区人大法制委员会关于《贺州市违法建设防控和查处条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501886678d1922d5d",
+   "title": "贺州市人大法制监察司法委关于《贺州市违法建设防控和查处条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886678e3202e3d",
+   "title": "关于《贺州市违法建设防控和查处条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201886679450a2d71",
+   "title": "贺州市人大城乡建设环境保护委员会关于《贺州市违法建设防控和查处条例（草案）》审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188667958ec2d74",
+   "title": "自治区人大法制委员会关于《贺州市违法建设防控和查处条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贺州市人民代表大会常务委员会",
+ "gbrq": "2023-04-13",
+ "sxrq": "2023-06-01",
+ "title": "贺州市违法建设防控和查处条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

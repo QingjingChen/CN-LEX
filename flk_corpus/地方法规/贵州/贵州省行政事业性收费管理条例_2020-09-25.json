@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f0e7b019352d104a276b4",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/2c8f4f5f9a7f43f7860e52edd8d4f07f.docx",
+  "ossWordOfdPath": "prod/20200925/2c8f4f5f9a7f43f7860e52edd8d4f07f.ofd",
+  "ossWordOfdSize": 106246,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fe783eb1806e40b29c2d420aea8fc4ed",
+   "title": "贵州省人民代表大会常务委员会关于废止《贵州省人民代表大会常务委员会关于撤销地方国家机关工作人员职务程序的规定》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019352d104a276b4",
+   "title": "贵州省行政事业性收费管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f09310193b3b53316346f",
+   "title": "贵州省行政事业性收费管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193dcb218af674d",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省道路交通安全条例〉等地方性法规个别条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dd68ea656873",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dcb2248f67bb",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省道路交通安全条例〉等地方性法规个别条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dcb22ac567bd",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省道路交通安全条例〉等地方性法规个别条款的决定（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dcb21dd96752",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省道路交通安全条例〉等地方性法规个别条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省行政事业性收费管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

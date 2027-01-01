@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a08534b5fb2d4f",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/adc952ea5be94a37b04633809a9e7edc.docx",
+  "ossWordOfdPath": "prod/20260804/adc952ea5be94a37b04633809a9e7edc.ofd",
+  "ossWordOfdSize": 185094,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08534b5fb2d4f",
+   "title": "宿州市公园条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96e213d25016e24dc956d0053",
+   "title": "宿州市公园条例",
+   "gbrq": "2019-10-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9b97fb35439948938cb9d6d0b6076a3f",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8cb9a94a53f422a9e6804710bd72878",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5c2745afd7d04d6eb24e37f61503a7f4",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f30cccd0a7e4cff92f5f033ed430764",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a0c6ac5caef745a1bc46e16778b1d1d4",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "24f0144cf574459484635690ad1954e6",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "宿州市公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

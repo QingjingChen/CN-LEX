@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818180adc6080180d512faa56fda",
+ "ossFile": {
+  "ossWordPath": "prod/20220429/ab8d0f7df31b44109d0353de897622f8.doc",
+  "ossWordOfdPath": "prod/20220429/ab8d0f7df31b44109d0353de897622f8.ofd",
+  "ossWordOfdSize": 83475,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181b7b904df10a0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b7b94a9c091f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b7b8ed030915",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b7b8da98109a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181b7b91a00108b",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181b7b937dc108d",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2022-04-29",
+ "sxrq": "2022-06-01",
+ "title": "珠海经济特区工业用地控制线管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

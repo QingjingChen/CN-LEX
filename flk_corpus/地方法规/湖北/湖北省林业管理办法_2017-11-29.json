@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816ea719d7016eb13fbaf55f59",
+ "ossFile": {
+  "ossWordPath": "prod/20171129/bbf6e9ee6ddb480685ad76b995e31bca.doc",
+  "ossWordOfdPath": "prod/20171129/bbf6e9ee6ddb480685ad76b995e31bca.ofd",
+  "ossWordOfdSize": 138342,
+  "ossPdfPath": "prod/20171129/9fef54fb2b4a4d879f8fe26a67a5d5eb.pdf",
+  "ossPdfOfdPath": "prod/20171129/9fef54fb2b4a4d879f8fe26a67a5d5eb.ofd",
+  "ossPdfOfdSize": 2784269
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea4040181dc321c48210c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040d37cb345b9",
+   "title": "湖北省林业管理办法",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f01730f2093de2921",
+   "title": "湖北省林业管理办法",
+   "gbrq": "2020-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb13fbaf55f59",
+   "title": "湖北省林业管理办法",
+   "gbrq": "2017-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286543762425",
+   "title": "湖北省林业管理办法",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2017-11-29",
+ "sxrq": "2017-11-29",
+ "title": "湖北省林业管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

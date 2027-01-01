@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a1cf04ce01a21057543005e7",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/8230312509cb40f181525e4e181de1d2.docx",
+  "ossWordOfdPath": "prod/20260812/8230312509cb40f181525e4e181de1d2.ofd",
+  "ossWordOfdSize": 163921,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8f1350c726084ab9abf78bf4af04cbd9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8607a128dcba43dab507aca53a566bb1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "06b04c4267ce4dcea2651b3b6c32a5b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a839e51aef4240bfba0923e10eba21d0",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "feb073c4f95a4e53af32be7519518166",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-09-01",
+ "title": "河源市电网建设和供电服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

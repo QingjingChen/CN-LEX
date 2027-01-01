@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181927f09310192ac9c078b69e5",
+ "ossFile": {
+  "ossWordPath": "prod/20241011/60e7a1b193d24514b41843b0394d0660.docx",
+  "ossWordOfdPath": "prod/20241011/60e7a1b193d24514b41843b0394d0660.ofd",
+  "ossWordOfdSize": 166844,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2bddfcd09f1a4e1786a497c8e2a969dd",
+   "title": "宜昌市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a032c950582a3f",
+   "title": "宜昌市沮漳河流域保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192ac9c078b69e5",
+   "title": "宜昌市沮漳河流域保护条例",
+   "gbrq": "2024-10-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019348637e891b08",
+   "title": "宜昌市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019348632cd81afe",
+   "title": "湖北省人民代表大会常务委员关于批准《宜昌市沮漳河流域保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193486355c11b03",
+   "title": "宜昌市人民代表大会常务委员会关于《宜昌市沮漳河流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193486340e51b43",
+   "title": "湖北省人民代表大会法制委员会关于《宜昌市沮漳河流域保护条例》修改建议的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193486392da1b52",
+   "title": "湖北省人民代表大会法制委员会关于《宜昌市沮漳河流域保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01934863a80e1b0d",
+   "title": "湖北省人民代表大会常务委员关于宜昌市人民代表大会常务委员会报请批准《宜昌市沮漳河流域保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01934863bb7a1b10",
+   "title": "宜昌市人民代表大会常务委员会关于报请批准《宜昌市沮漳河流域保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜昌市人民代表大会常务委员会",
+ "gbrq": "2024-10-11",
+ "sxrq": "2025-01-01",
+ "title": "宜昌市沮漳河流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

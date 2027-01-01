@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181857bbb7601858531f66a1349",
+ "ossFile": {
+  "ossWordPath": "prod/20221208/e4e27e3a500943bd9d36b3c18ed207c7.doc",
+  "ossWordOfdPath": "prod/20221208/e4e27e3a500943bd9d36b3c18ed207c7.ofd",
+  "ossWordOfdSize": 161719,
+  "ossPdfPath": "prod/20221208/8766d8b296bd4dbd8c593a6af73b7476.PDF",
+  "ossPdfOfdPath": "prod/20221208/8766d8b296bd4dbd8c593a6af73b7476.ofd",
+  "ossPdfOfdSize": 4567065
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bbb7601858531f66a1349",
+   "title": "扬州市河道管理条例",
+   "gbrq": "2022-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127db43dd1a26",
+   "title": "扬州市河道管理条例",
+   "gbrq": "2016-12-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181858636c601858fa135bb029c",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市河道管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858fa0829f0283",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市河道管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858fa14ad502bb",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市河道管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858fa1765402a6",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市河道管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858fa1639a02a2",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市河道管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2022-12-08",
+ "sxrq": "2022-12-08",
+ "title": "扬州市河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cd6290186a11789705a6a",
+ "ossFile": {
+  "ossWordPath": "prod/20230111/ef115160a0364ede9dc716599620198e.docx",
+  "ossWordOfdPath": "prod/20230111/ef115160a0364ede9dc716599620198e.ofd",
+  "ossWordOfdSize": 103386,
+  "ossPdfPath": "prod/20230111/6eaae5b1c2074189af89a16c8132f503.pdf",
+  "ossPdfOfdPath": "prod/20230111/6eaae5b1c2074189af89a16c8132f503.ofd",
+  "ossPdfOfdSize": 1461017
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186da37477b256d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186da378a9d261e",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市引黄干渠保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186da376a272571",
+   "title": "关于《德州市引黄干渠保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186da377a0b261c",
+   "title": "关于《德州市引黄干渠保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2023-01-11",
+ "sxrq": "2023-04-01",
+ "title": "德州市引黄干渠保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

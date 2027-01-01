@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817d99a651017de12ba0002ecc",
+ "ossFile": {
+  "ossWordPath": "prod/20211124/251d6d8183a04a06a617ef6a4e675a98.docx",
+  "ossWordOfdPath": "prod/20211124/251d6d8183a04a06a617ef6a4e675a98.ofd",
+  "ossWordOfdSize": 103858,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de12bbf173024",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de12bc7522efc",
+   "title": "关于《青海省人口与计划生育条例修正案(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de12bda192f00",
+   "title": "关于《青海省人口与计划生育条例修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de12be1f42ed8",
+   "title": "青海省人大教科文卫委员会关于《青海省人口与计划生育条例修正案（草案）》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736ba7420174103a4f115aee",
+   "title": "青海省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2021-11-24",
+ "sxrq": "2021-11-24",
+ "title": "青海省人民代表大会常务委员会关于修改《青海省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

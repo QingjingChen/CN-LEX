@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128626606216f",
+ "ossFile": {
+  "ossWordPath": "prod/20070519/a28ac8ff7d514d02bfe8fa02f3579e06.doc",
+  "ossWordOfdPath": "prod/20070519/a28ac8ff7d514d02bfe8fa02f3579e06.ofd",
+  "ossWordOfdSize": 185195,
+  "ossPdfPath": "prod/20070519/ffae370e327b43c9be1c3ff929ec311a.pdf",
+  "ossPdfOfdPath": "prod/20070519/ffae370e327b43c9be1c3ff929ec311a.ofd",
+  "ossPdfOfdSize": 2181476
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017edc90aa770235",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f99c0017e9a5fda465d21",
+   "title": "青海省实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": "2022-01-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128626606216f",
+   "title": "青海省实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": "2007-05-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2007-05-19",
+ "sxrq": "2007-08-01",
+ "title": "青海省实施《中华人民共和国道路交通安全法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

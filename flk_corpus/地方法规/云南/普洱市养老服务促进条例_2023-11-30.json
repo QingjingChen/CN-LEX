@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24df58018c90c8c5f80011",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/b789de0dcd6847f1a0e885c852c5b841.docx",
+  "ossWordOfdPath": "prod/20231130/b789de0dcd6847f1a0e885c852c5b841.ofd",
+  "ossWordOfdSize": 172874,
+  "ossPdfPath": "prod/20231130/a78930388fc545f68c5990248bb62ef6.pdf",
+  "ossPdfOfdPath": "prod/20231130/a78930388fc545f68c5990248bb62ef6.ofd",
+  "ossPdfOfdSize": 693835
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c9abedb9d2518",
+   "title": "普洱市人民代表大会常务委员会公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9abe9f8f2502",
+   "title": "云南省人民代表大会常务委员会关于批准《普洱市养老服务促进条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9abeb6172516",
+   "title": "关于《普洱市养老服务促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9abeee692519",
+   "title": "云南省人民代表大会法制委员会关于《普洱市养老服务促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "普洱市人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "普洱市养老服务促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818186266c7a01862fe456333c79",
+ "ossFile": {
+  "ossWordPath": "prod/20221213/c52d9d4086614510b9b004f0a5dd2e8e.docx",
+  "ossWordOfdPath": "prod/20221213/c52d9d4086614510b9b004f0a5dd2e8e.ofd",
+  "ossWordOfdSize": 143480,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "80c788ca737549fd88a3725a95d78013",
+   "title": "毕节市人民代表大会常务委员会关于修改《毕节市饮用水水源保护条例》等九件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06a009e673751",
+   "title": "毕节市韭菜坪景区保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186266c7a01862fe456333c79",
+   "title": "毕节市韭菜坪景区保护条例",
+   "gbrq": "2022-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab01867bcfa3760641",
+   "title": "关于《毕节市韭菜坪景区保护条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601867bcfe4580680",
+   "title": "贵州省人民代表大会常务委员会关于批准《毕节市韭菜坪景区保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401867bcfc4a10642",
+   "title": "关于《毕节市韭菜坪景区保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01867bcfd5cb0648",
+   "title": "贵州省人民代表大会法制委员会关于《毕节市韭菜坪景区保护条例》《毕节市人大常委会关于加强韭菜坪景区共同保护的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401867bcff42f064c",
+   "title": "关于《毕节市韭菜坪景区保护条例》《毕节市人大常委会关于加强韭菜坪景区共同保护的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "毕节市人民代表大会常务委员会",
+ "gbrq": "2022-12-13",
+ "sxrq": "2023-03-01",
+ "title": "毕节市韭菜坪景区保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

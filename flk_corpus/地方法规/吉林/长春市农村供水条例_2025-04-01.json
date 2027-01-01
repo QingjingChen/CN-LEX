@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f1276019666957c357ace",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/8f1ebc8d34f64780a8d993d3c5b438cc.docx",
+  "ossWordOfdPath": "prod/20250401/8f1ebc8d34f64780a8d993d3c5b438cc.ofd",
+  "ossWordOfdSize": 125172,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197e3d3a5c66fbf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e3d3bb48186e",
+   "title": "吉林省人民代表大会常务委员会 关于批准《长春市农村供水条例》 的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197e3d37c8a6fb8",
+   "title": "关于《长春市农村供水条例（草案）》 的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197e3d36821694c",
+   "title": "长春市人民代表大会法制委员会 关于《长春市农村供水条例（草案）》 《长春市社会急救医疗管理条例（修订草案）》 《长春市历史文化名城保护条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-05-01",
+ "title": "长春市农村供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

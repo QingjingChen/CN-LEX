@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818188d322d5018923b498f4324a",
+ "ossFile": {
+  "ossWordPath": "prod/20230609/2ff0e67ce7c04c9e863616f53dbe64fe.docx",
+  "ossWordOfdPath": "prod/20230609/2ff0e67ce7c04c9e863616f53dbe64fe.ofd",
+  "ossWordOfdSize": 148371,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b85e5a4742bdc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b85e5c01e2be1",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b85e5d7762be4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b842e5a9d03c5",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b85e6072c2be9",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赤峰市人民代表大会常务委员会",
+ "gbrq": "2023-06-09",
+ "sxrq": "2023-08-01",
+ "title": "赤峰市电动车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

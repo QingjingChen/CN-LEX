@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818186024df301860b06674436e1",
+ "ossFile": {
+  "ossWordPath": "prod/20220525/3eb096e923764f64900789b0de0fc033.doc",
+  "ossWordOfdPath": "prod/20220525/3eb096e923764f64900789b0de0fc033.ofd",
+  "ossWordOfdSize": 186021,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024df301860b06674436e1",
+   "title": "陕西省人口与计划生育条例",
+   "gbrq": "2022-05-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612834d90774e3",
+   "title": "陕西省人口与计划生育条例",
+   "gbrq": "2016-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fb0c01860bc0ce3d07f3",
+   "title": "《陕西省人口与计划生育条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff801860bc0b9c4038f",
+   "title": "《陕西省人口与计划生育条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860bc08c6207e8",
+   "title": "《陕西省人口与计划生育条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2022-05-25",
+ "sxrq": "2022-05-25",
+ "title": "陕西省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "8d49381cb1704dc5b874eb5c1217cc76",
+ "ossFile": {
+  "ossWordPath": "prod/20240928/d7254485e3334521bcd7fe173774526c.docx",
+  "ossWordOfdPath": "prod/20240928/d7254485e3334521bcd7fe173774526c.ofd",
+  "ossWordOfdSize": 42036,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193247c617b7f75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193247c29807f6d",
+   "title": "关于《山西省人民代表大会常务委员会关于废止山西省农村集体经济承包合同管理条例等三部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193247c166a7f6a",
+   "title": "山西省人大法制委员会关于《山西省人民代表大会常务委员会关于废止〈山西省农村集体经济承包合同管理条例〉等三部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161287d79963897",
+   "title": "山西省农业投资条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed6cbb2d2d",
+   "title": "山西省农村集体经济审计暂行条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161287a0ab536e5",
+   "title": "山西省农村集体经济承包合同管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-09-28",
+ "sxrq": "2024-09-28",
+ "title": "山西省人民代表大会常务委员会关于废止《山西省农村集体经济承包合同管理条例》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

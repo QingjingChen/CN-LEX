@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808177e75f880178fd00fbf54bfd",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/e78df727c5724f6aa4ce1b17fe66efa4.doc",
+  "ossWordOfdPath": "prod/20210406/e78df727c5724f6aa4ce1b17fe66efa4.ofd",
+  "ossWordOfdSize": 160896,
+  "ossPdfPath": "prod/20210406/b5ab9fc3fcbf42ea9d420467368349de.pdf",
+  "ossPdfOfdPath": "prod/20210406/b5ab9fc3fcbf42ea9d420467368349de.ofd",
+  "ossPdfOfdSize": 303635
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178fd00fbf54bfd",
+   "title": "福建省防震减灾条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4b48234d4",
+   "title": "福建省防震减灾条例",
+   "gbrq": "2013-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8b4320179d5fe4f7f1e3d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d5fe626e1e46",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》等三项涉及“放管服”改革的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d5fe66fb53a5",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d5fe57741e40",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d5fe656c1e4a",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-04-06",
+ "title": "福建省防震减灾条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

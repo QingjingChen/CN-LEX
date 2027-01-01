@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181907350630190b93ef2330237",
+ "ossFile": {
+  "ossWordPath": "prod/20240701/8a3f79e7f1404f72a95b5e7a30043809.docx",
+  "ossWordOfdPath": "prod/20240701/8a3f79e7f1404f72a95b5e7a30043809.ofd",
+  "ossWordOfdSize": 97833,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f0030e02f46c46e7bff132635a09f13b",
+   "title": "佳木斯市人民代表大会常务委员会关于集中修改废止涉及生态环境法典部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190b93ef2330237",
+   "title": "佳木斯市餐饮业油烟污染防治条例",
+   "gbrq": "2024-07-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816e7327db016e7d75caa8121f",
+   "title": "佳木斯市餐饮业油烟污染防治条例",
+   "gbrq": "2019-10-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01937190fb573774",
+   "title": "《佳木斯市人民代表大会常务委员会关于修改佳木斯市物业管理条例等两部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01937190dfab3763",
+   "title": "佳木斯市人民代表大会常务委员会关于修改佳木斯市物业管理条例等两部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01937190eb9a3702",
+   "title": "黑龙江省人大常委会关于批准《佳木斯市人民代表大会常务委员会关于修改〈佳木斯市物业管理条例〉等两部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01937190f64a3770",
+   "title": "佳木斯市人民代表大会常务委员会关于修改《佳木斯市物业管理条例》等两部地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01937190f08e3704",
+   "title": "佳木斯市人民代表大会常务委员会关于修改《佳木斯市物业管理条例》等两部地方性法规的决定审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佳木斯市人民代表大会常务委员会",
+ "gbrq": "2024-07-01",
+ "sxrq": "2024-07-01",
+ "title": "佳木斯市餐饮业油烟污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

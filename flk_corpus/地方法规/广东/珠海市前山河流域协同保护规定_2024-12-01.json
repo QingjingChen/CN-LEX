@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b019429bf869218d7",
+ "ossFile": {
+  "ossWordPath": "prod/20241201/6a5dabafc89641358016d52bc32e422e.docx",
+  "ossWordOfdPath": "prod/20241201/6a5dabafc89641358016d52bc32e422e.ofd",
+  "ossWordOfdSize": 89679,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01942b22c7ea318b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b2273d4317d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b229d733185",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b22889c3180",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b22dbfd3320",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2024-12-01",
+ "sxrq": "2025-01-01",
+ "title": "珠海市前山河流域协同保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

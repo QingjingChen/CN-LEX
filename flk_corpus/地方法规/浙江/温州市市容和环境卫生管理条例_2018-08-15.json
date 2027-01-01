@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb65c68cfd01661dd89f0901ce",
+ "ossFile": {
+  "ossWordPath": "prod/20180815/d72a5c4f0bf84d34be7d328c33009ffa.docx",
+  "ossWordOfdPath": "prod/20180815/d72a5c4f0bf84d34be7d328c33009ffa.ofd",
+  "ossWordOfdSize": 186917,
+  "ossPdfPath": "prod/20180815/8adde8dd478a4065af41cec3d42c0ffd.pdf",
+  "ossPdfOfdPath": "prod/20180815/8adde8dd478a4065af41cec3d42c0ffd.ofd",
+  "ossPdfOfdSize": 4902307
+ },
+ "xgwj": [
+  {
+   "bbbs": "0211d9dbb98e4e9ab6c3e3f8d4994949",
+   "title": "温州市人民代表大会常务委员会关于修改《温州市楠溪江保护管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06a80a33c3da3",
+   "title": "温州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd01661dd89f0901ce",
+   "title": "温州市市容和环境卫生管理条例",
+   "gbrq": "2018-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128108cce50ee",
+   "title": "温州市市容和环境卫生管理条例",
+   "gbrq": "2016-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "温州市人民代表大会常务委员会",
+ "gbrq": "2018-08-15",
+ "sxrq": "2018-09-01",
+ "title": "温州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

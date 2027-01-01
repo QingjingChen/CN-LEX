@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181842c27da018435dd08fd1786",
+ "ossFile": {
+  "ossWordPath": "prod/20221012/3d62c8763e6349af83994e5b03c6acfc.doc",
+  "ossWordOfdPath": "prod/20221012/3d62c8763e6349af83994e5b03c6acfc.ofd",
+  "ossWordOfdSize": 79912,
+  "ossPdfPath": "prod/20221012/46e637a7dd9842e684e7f4b7551d99f3.PDF",
+  "ossPdfOfdPath": "prod/20221012/46e637a7dd9842e684e7f4b7551d99f3.ofd",
+  "ossPdfOfdSize": 1491322
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c27da018435dd08fd1786",
+   "title": "苏州市禁止开山采石条例",
+   "gbrq": "2022-10-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cf58630f3d",
+   "title": "苏州市禁止开山采石条例",
+   "gbrq": "1999-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454cda0018455eee2ba01ed",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018455eb811c020a",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018455ef8a5101d2",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cda0018455ef9c1101f1",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018455efaf5a0215",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市古建筑保护条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2022-10-12",
+ "sxrq": "2023-01-01",
+ "title": "苏州市禁止开山采石条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

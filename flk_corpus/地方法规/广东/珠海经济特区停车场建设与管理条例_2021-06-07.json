@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818179c0e42e0179efc260247618",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/f4d2fdd12b2242cc8600e642c9439a38.doc",
+  "ossWordOfdPath": "prod/20210607/f4d2fdd12b2242cc8600e642c9439a38.ofd",
+  "ossWordOfdSize": 163514,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179f5da5e017a192ef4b535d9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a192ee7c93805",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a192ee1fe2831",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a192ed71937ff",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5da5e017a192ef8b035de",
+   "title": "法规草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a192efd0c2841",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a192f01af380f",
+   "title": "变通说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-09-01",
+ "title": "珠海经济特区停车场建设与管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

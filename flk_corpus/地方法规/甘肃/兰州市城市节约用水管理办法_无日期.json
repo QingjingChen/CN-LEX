@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285d136c1c4e",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/d2ded7c62d79474ab313bf4f06be16c1.docx",
+  "ossWordOfdPath": "prod/19700101/d2ded7c62d79474ab313bf4f06be16c1.ofd",
+  "ossWordOfdSize": 110979,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9b3bc25d66d6495ebca2ecd7776cc470",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d1135451b19a0",
+   "title": "兰州市城市节约用水管理办法",
+   "gbrq": "2023-12-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285d136c1c4e",
+   "title": "兰州市城市节约用水管理办法",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "兰州市城市节约用水管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

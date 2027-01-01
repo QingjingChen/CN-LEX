@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec09e4d440571",
+ "ossFile": {
+  "ossWordPath": "prod/20190108/11fc50267e384111918174f6be120996.docx",
+  "ossWordOfdPath": "prod/20190108/11fc50267e384111918174f6be120996.ofd",
+  "ossWordOfdSize": 211367,
+  "ossPdfPath": "prod/20190108/7d43fd49b33d4e00aec2ee5e569d3ce5.PDF",
+  "ossPdfOfdPath": "prod/20190108/7d43fd49b33d4e00aec2ee5e569d3ce5.ofd",
+  "ossPdfOfdSize": 6098977
+ },
+ "xgwj": [
+  {
+   "bbbs": "d2248ae153ac48ee8582542e3d7fff66",
+   "title": "商丘市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0807e3a611090",
+   "title": "商丘市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb7601858176f1c80b47",
+   "title": "商丘市城市市容和环境卫生管理条例",
+   "gbrq": "2022-11-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec09e4d440571",
+   "title": "商丘市城市市容和环境卫生管理条例",
+   "gbrq": "2019-01-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281e06985f53",
+   "title": "商丘市城市市容和环境卫生管理条例",
+   "gbrq": "2017-11-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "商丘市人民代表大会常务委员会",
+ "gbrq": "2019-01-08",
+ "sxrq": "2019-01-08",
+ "title": "商丘市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

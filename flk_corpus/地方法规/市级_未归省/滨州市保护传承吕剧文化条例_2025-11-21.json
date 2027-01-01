@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd759019b3587d072336e",
+ "ossFile": {
+  "ossWordPath": "prod/20251121/0fd34197b3ed4af7b6dc3bb30239a4b7.docx",
+  "ossWordOfdPath": "prod/20251121/0fd34197b3ed4af7b6dc3bb30239a4b7.ofd",
+  "ossWordOfdSize": 119532,
+  "ossPdfPath": "prod/20251121/972f9d7118b846ef98d07f99bf38840e.pdf",
+  "ossPdfOfdPath": "prod/20251121/972f9d7118b846ef98d07f99bf38840e.ofd",
+  "ossPdfOfdSize": 2028742
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2dcddedcd892408cb36a5eda8e0c69a2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "712bbfd60e844b05b9b9a0066bfb692d",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市保护传承吕剧文化条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05e221b1657a407192ae10113ba5167d",
+   "title": "滨州市人民政府关于《滨州市吕剧文化保护与传承条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d56f491788f1492590ea0826f7d44e1c",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市保护传承吕剧文化条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3053e71c48d41c384f780df97da956d",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市保护传承吕剧文化条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2025-11-21",
+ "sxrq": "2026-01-01",
+ "title": "滨州市保护传承吕剧文化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819150415e01919d8c0b997074",
+ "ossFile": {
+  "ossWordPath": "prod/20240807/abe4f4f348d64f23af0f28c69dd219c1.docx",
+  "ossWordOfdPath": "prod/20240807/abe4f4f348d64f23af0f28c69dd219c1.ofd",
+  "ossWordOfdSize": 121479,
+  "ossPdfPath": "prod/20240807/8774b5481fc44eb0a5bcf743dae418a7.PDF",
+  "ossPdfOfdPath": "prod/20240807/8774b5481fc44eb0a5bcf743dae418a7.ofd",
+  "ossPdfOfdSize": 3908166
+ },
+ "xgwj": [
+  {
+   "bbbs": "2c759db4ed4a4de3a1989d135a830d87",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084f24c26360c",
+   "title": "镇江市河道管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150415e01919d8c0b997074",
+   "title": "镇江市河道管理条例",
+   "gbrq": "2024-08-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191c6567cea7a3a",
+   "title": "镇江市河道管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c65691857a3d",
+   "title": "镇江市河道管理条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c656b9b97a40",
+   "title": "镇江市河道管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c656a6bf01f4",
+   "title": "镇江市河道管理条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2024-08-07",
+ "sxrq": "2024-11-01",
+ "title": "镇江市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

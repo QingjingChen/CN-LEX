@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181a1440cda01a199ac5d7f7701",
+ "ossFile": {
+  "ossWordPath": "prod/20260930/ab370556a9514bd8984cc71091f3b44d.docx",
+  "ossWordOfdPath": "prod/20260930/ab370556a9514bd8984cc71091f3b44d.ofd",
+  "ossWordOfdSize": 152442,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a199ac5d7f7701",
+   "title": "江苏省统计条例",
+   "gbrq": "2026-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccad26f664b52",
+   "title": "江苏省统计条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612892ae8c494b",
+   "title": "江苏省统计条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c846c40929",
+   "title": "江苏省统计条例",
+   "gbrq": "2014-01-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "76d8b61319474f92b4e9ad4fc22a9b61",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省统计条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c2a2a1f55d384a78a0de3681d6f75ed6",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省统计条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "295afa7200b349b2a0248e966d8a47e3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省统计条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e30bf08d954f456d86eb2538d6a4dbb2",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省统计条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-09-30",
+ "sxrq": "2026-11-01",
+ "title": "江苏省统计条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

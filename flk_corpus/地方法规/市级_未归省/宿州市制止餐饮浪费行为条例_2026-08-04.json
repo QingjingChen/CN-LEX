@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a085353ba22d53",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/aaf1513d99364a57834b6f0d21260fbe.docx",
+  "ossWordOfdPath": "prod/20260804/aaf1513d99364a57834b6f0d21260fbe.ofd",
+  "ossWordOfdSize": 122072,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a085353ba22d53",
+   "title": "宿州市制止餐饮浪费行为条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301761ce8496747ff",
+   "title": "宿州市制止餐饮浪费行为条例",
+   "gbrq": "2020-10-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2d36f174e3624b0e99bdd781103d3246",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "caf8da1e90db409594e60175543814d8",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f184f0a6c1854873a8dc07a169cd8cf2",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eb32e63cc83247ce80a489ecf389aa29",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27b3b8f25bc344779209ebc0596fb9d3",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "239e1703c45c4d75b4d9698358c935a3",
+   "title": "关于《宿州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "宿州市制止餐饮浪费行为条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

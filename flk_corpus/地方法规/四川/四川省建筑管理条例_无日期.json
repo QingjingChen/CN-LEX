@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128837d053bf3",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/67904987e1e7410f95a182e4c2d3cba4.docx",
+  "ossWordOfdPath": "prod/19700101/67904987e1e7410f95a182e4c2d3cba4.ofd",
+  "ossWordOfdSize": 157285,
+  "ossPdfPath": "prod/19700101/06e8ac1434da4011a8ac9aab7020b66f.pdf",
+  "ossPdfOfdPath": "prod/19700101/06e8ac1434da4011a8ac9aab7020b66f.ofd",
+  "ossPdfOfdSize": 1770709
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017e38721c7c45d5",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省建筑管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d5567ce017d753bc9071afe",
+   "title": "四川省建筑管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128837d053bf3",
+   "title": "四川省建筑管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省建筑管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

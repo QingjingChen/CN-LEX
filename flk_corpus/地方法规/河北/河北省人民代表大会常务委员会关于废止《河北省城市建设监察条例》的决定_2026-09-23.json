@@ -1,0 +1,53 @@
+{
+ "bbbs": "a347a44b47f54dd6880a91b13f78b4e6",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/da135668ca8846d18b5912583d26bd7e.docx",
+  "ossWordOfdPath": "prod/20260923/da135668ca8846d18b5912583d26bd7e.ofd",
+  "ossWordOfdSize": 32529,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "99c581513db04bda8fb36e6aa73d17be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b5b722fd62849d485e81c9d87f96891",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省城市建设监察条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2f4a908bfe874003bed8e6159fe87c0f",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省城市建设监察条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161286e61ef2ca1",
+   "title": "河北省城市建设监察条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2026-09-23",
+ "title": "河北省人民代表大会常务委员会关于废止《河北省城市建设监察条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

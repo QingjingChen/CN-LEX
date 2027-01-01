@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181842c261c01843cb33da82b84",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/feb5355d6a38422db17be5f71aaf4d04.docx",
+  "ossWordOfdPath": "prod/20220804/feb5355d6a38422db17be5f71aaf4d04.ofd",
+  "ossWordOfdSize": 172085,
+  "ossPdfPath": "prod/20220804/f03cef9094da42418080738caf4c91c9.pdf",
+  "ossPdfOfdPath": "prod/20220804/f03cef9094da42418080738caf4c91c9.ofd",
+  "ossPdfOfdSize": 328908
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "8c83b9c2683c43509e66a4a22013dfad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "379f2d2f94d040c39310f12a7c1faff0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1bc9f6e580fd433d8598b3aa302a888a",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e038105e3342453a8dc5a0425e09998e",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "57c3ca1c99d34d3dbb7ef509a07d6254",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "伊通满族自治县人民代表大会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-09-01",
+ "title": "伊通满族自治县城区供热管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

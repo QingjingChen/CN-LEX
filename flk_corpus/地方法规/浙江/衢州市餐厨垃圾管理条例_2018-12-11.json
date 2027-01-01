@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb681ce12801683bde842f09c5",
+ "ossFile": {
+  "ossWordPath": "prod/20181211/8d20f3030de1413e9434c548968eda16.doc",
+  "ossWordOfdPath": "prod/20181211/8d20f3030de1413e9434c548968eda16.ofd",
+  "ossWordOfdSize": 106193,
+  "ossPdfPath": "prod/20181211/660eca1f45874d2e9e34c709b6b6b0e9.pdf",
+  "ossPdfOfdPath": "prod/20181211/660eca1f45874d2e9e34c709b6b6b0e9.ofd",
+  "ossPdfOfdSize": 4735293
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c4a17c49c2542c98e544d69c1580606",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市工业固体废物管理若干规定》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a215ab447b556f",
+   "title": "衢州市餐厨垃圾管理条例",
+   "gbrq": "2026-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb681ce12801683bde842f09c5",
+   "title": "衢州市餐厨垃圾管理条例",
+   "gbrq": "2018-12-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2018-12-11",
+ "sxrq": "2019-03-01",
+ "title": "衢州市餐厨垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282e00ee7156",
+ "ossFile": {
+  "ossWordPath": "prod/20171120/c82b893883ec44cda71cf1b07ff9cf83.doc",
+  "ossWordOfdPath": "prod/20171120/c82b893883ec44cda71cf1b07ff9cf83.ofd",
+  "ossWordOfdSize": 145291,
+  "ossPdfPath": "prod/20171120/298655c808a4473090d0cdb207142ec5.pdf",
+  "ossPdfOfdPath": "prod/20171120/298655c808a4473090d0cdb207142ec5.ofd",
+  "ossPdfOfdSize": 189462
+ },
+ "xgwj": [
+  {
+   "bbbs": "bc5622d240e74880b36a16327c6af479",
+   "title": "六安市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a1ea4b659b6",
+   "title": "六安市饮用水水源环境保护条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e00ee7156",
+   "title": "六安市饮用水水源环境保护条例",
+   "gbrq": "2017-11-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2017-11-20",
+ "sxrq": "2018-01-01",
+ "title": "六安市饮用水水源环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

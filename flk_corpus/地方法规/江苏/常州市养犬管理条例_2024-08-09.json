@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150415e01919d709a096fb8",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/d1b117575a6e406ba3daa7554a2e9faa.docx",
+  "ossWordOfdPath": "prod/20240809/d1b117575a6e406ba3daa7554a2e9faa.ofd",
+  "ossWordOfdSize": 146441,
+  "ossPdfPath": "prod/20240809/52c0676859194ca2a717e54f68879b57.PDF",
+  "ossPdfOfdPath": "prod/20240809/52c0676859194ca2a717e54f68879b57.ofd",
+  "ossPdfOfdSize": 5272483
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e01919d709a096fb8",
+   "title": "常州市养犬管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b63b935017b7636a9221c40",
+   "title": "常州市养犬管理条例",
+   "gbrq": "2021-08-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401926adcf8193924",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401926adc98f4391e",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01926add0bf83bd9",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01926add1f5b3bdc",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01926add330a3be0",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-09-01",
+ "title": "常州市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

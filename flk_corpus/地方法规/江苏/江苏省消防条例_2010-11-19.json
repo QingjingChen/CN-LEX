@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc6127779301612844a1d0040c",
+ "ossFile": {
+  "ossWordPath": "prod/20101119/b542e2c3ecd54df684a8ad9b933f3f06.docx",
+  "ossWordOfdPath": "prod/20101119/b542e2c3ecd54df684a8ad9b933f3f06.ofd",
+  "ossWordOfdSize": 210895,
+  "ossPdfPath": "prod/20101119/e675cc12133f47b1ab0fb586c010b98a.PDF",
+  "ossPdfOfdPath": "prod/20101119/e675cc12133f47b1ab0fb586c010b98a.ofd",
+  "ossPdfOfdSize": 4449117
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181864a5d91018653f61bbd4f61",
+   "title": "江苏省消防条例",
+   "gbrq": "2023-01-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612844a1d0040c",
+   "title": "江苏省消防条例",
+   "gbrq": "2010-11-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2010-11-19",
+ "sxrq": "2011-05-01",
+ "title": "江苏省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

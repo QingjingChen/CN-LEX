@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286d793d2bd1",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/cce194eece3c4a2dbca25453f61f1095.docx",
+  "ossWordOfdPath": "prod/19700101/cce194eece3c4a2dbca25453f61f1095.ofd",
+  "ossWordOfdSize": 150384,
+  "ossPdfPath": "prod/19700101/f209055f87f34fe0bc19130e54ceffea.pdf",
+  "ossPdfOfdPath": "prod/19700101/f209055f87f34fe0bc19130e54ceffea.ofd",
+  "ossPdfOfdSize": 8054888
+ },
+ "xgwj": [
+  {
+   "bbbs": "d942c2fd35f14076b70c484ffc98b278",
+   "title": "海南省人民代表大会关于修改《海南省制定与批准地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d58101d6259b7",
+   "title": "海南省制定与批准地方性法规条例",
+   "gbrq": "2024-01-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286d793d2bd1",
+   "title": "海南省制定与批准地方性法规条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "海南省制定与批准地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

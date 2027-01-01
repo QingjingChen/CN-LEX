@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a210679fd9369b",
+ "ossFile": {
+  "ossWordPath": "prod/20260813/c381bd18d8d64e04bdaa3d836f17d3e3.docx",
+  "ossWordOfdPath": "prod/20260813/c381bd18d8d64e04bdaa3d836f17d3e3.ofd",
+  "ossWordOfdSize": 166739,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a210679fd9369b",
+   "title": "河源市扬尘污染防治条例",
+   "gbrq": "2026-08-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e8f9846017e9592faa9381e",
+   "title": "河源市扬尘污染防治条例",
+   "gbrq": "2021-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4f561875bfd943a49a1bc23e60889a36",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a308f70452b4bf880631278898b5fba",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3a7360c989fb4533bc2d1d9ba22bd029",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bc1e35fe752b4ad2be9fae5aa066dd8f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "81d5056c2c7a4b85986934b9d6076a89",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2026-08-13",
+ "sxrq": "2026-08-15",
+ "title": "河源市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

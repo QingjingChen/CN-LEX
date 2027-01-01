@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161282d953870da",
+ "ossFile": {
+  "ossWordPath": "prod/20170930/e0128cd313e946a8ae19b051b770045f.docx",
+  "ossWordOfdPath": "prod/20170930/e0128cd313e946a8ae19b051b770045f.ofd",
+  "ossWordOfdSize": 195734,
+  "ossPdfPath": "prod/20170930/c505c81fecaf48fda1eb891fcd93cd9e.pdf",
+  "ossPdfOfdPath": "prod/20170930/c505c81fecaf48fda1eb891fcd93cd9e.ofd",
+  "ossPdfOfdSize": 815442
+ },
+ "xgwj": [
+  {
+   "bbbs": "f8368158b63a4e269bf2440f47763c30",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a01ed7aa3e410d",
+   "title": "山东省水资源条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818def527b018df8d96d4838be",
+   "title": "山东省水资源条例",
+   "gbrq": "2024-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282d953870da",
+   "title": "山东省水资源条例",
+   "gbrq": "2017-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612839a4de7917",
+   "title": "山东省实施《中华人民共和国水法》办法",
+   "gbrq": "2012-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2017-09-30",
+ "sxrq": "2018-01-01",
+ "title": "山东省水资源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

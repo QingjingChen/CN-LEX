@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817ddb1774017de01b462d0684",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/93859afb104c469aa642962d36a9a672.docx",
+  "ossWordOfdPath": "prod/20211126/93859afb104c469aa642962d36a9a672.ofd",
+  "ossWordOfdSize": 162185,
+  "ossPdfPath": "prod/20211126/fdd8e5b5e3fb4c0ba77c5d2f9f36cf47.pdf",
+  "ossPdfOfdPath": "prod/20211126/fdd8e5b5e3fb4c0ba77c5d2f9f36cf47.ofd",
+  "ossPdfOfdSize": 765585
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8ba40f017e95b2f7810318",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e95b2ce9502b9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e95b2c03602ce",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e95b2b62a0310",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "甘肃省禁毒条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612862bced21c8",
+ "ossFile": {
+  "ossWordPath": "prod/20160223/98f6ae9258fa49e3b95571437bbb5072.docx",
+  "ossWordOfdPath": "prod/20160223/98f6ae9258fa49e3b95571437bbb5072.ofd",
+  "ossWordOfdSize": 78850,
+  "ossPdfPath": "prod/20160223/73784d5cabf44c20bafcbdf8deac4803.pdf",
+  "ossPdfOfdPath": "prod/20160223/73784d5cabf44c20bafcbdf8deac4803.ofd",
+  "ossPdfOfdSize": 124112
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818459fb0c018464b2c5780c0e",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d786d36d81ab1",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4f67a4f90295",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2021-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612862bced21c8",
+   "title": "上海市新建住宅交付使用许可规定",
+   "gbrq": "2016-02-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2016-02-23",
+ "sxrq": "2016-03-01",
+ "title": "上海市新建住宅交付使用许可规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

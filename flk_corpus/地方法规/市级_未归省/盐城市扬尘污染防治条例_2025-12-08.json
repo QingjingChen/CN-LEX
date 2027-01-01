@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819b697220019b737b85270d54",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/9931b2f6d87f414f96a0984351936e64.docx",
+  "ossWordOfdPath": "prod/20251208/9931b2f6d87f414f96a0984351936e64.ofd",
+  "ossWordOfdSize": 153669,
+  "ossPdfPath": "prod/20251208/960e8c188cef49808ed3b97a92439616.PDF",
+  "ossPdfOfdPath": "prod/20251208/960e8c188cef49808ed3b97a92439616.ofd",
+  "ossPdfOfdSize": 5164016
+ },
+ "xgwj": [
+  {
+   "bbbs": "d3da61f828374a048afe8c56e7c7047a",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084d8bb260cf4",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019b737b85270d54",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2025-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d57cd4147b",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2016-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "537348c120b147f9be6dd14f46c75ae7",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd46463560434f729898e0a4ec2bd423",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9c102826772b48ffb9e3b3eb9448c78f",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d89aa8939784ef5845b7b5905188e96",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fc89bec2a35e462784fab33e82e6f590",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2025-12-08",
+ "title": "盐城市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

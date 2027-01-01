@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736ba7420173d6014be82e0d",
+ "ossFile": {
+  "ossWordPath": "prod/20200729/3817a586b624414d947dd62fea500014.doc",
+  "ossWordOfdPath": "prod/20200729/3817a586b624414d947dd62fea500014.ofd",
+  "ossWordOfdSize": 184232,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6ffd22e51a91468aabf315ffeaf5deee",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市生态文明教育促进条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019fda22702c5cee",
+   "title": "天津市生活垃圾管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420173d6014be82e0d",
+   "title": "天津市生活垃圾管理条例",
+   "gbrq": "2020-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2020-07-29",
+ "sxrq": "2020-12-01",
+ "title": "天津市生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

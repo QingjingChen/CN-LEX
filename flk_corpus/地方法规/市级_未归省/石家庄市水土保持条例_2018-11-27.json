@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808172b5fee80172caaf16740a48",
+ "ossFile": {
+  "ossWordPath": "prod/20181127/1aedb9b820a14afc84c265de0398dcba.docx",
+  "ossWordOfdPath": "prod/20181127/1aedb9b820a14afc84c265de0398dcba.ofd",
+  "ossWordOfdSize": 106902,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7fc9cec2d1a442b282587cf67bdc235c",
+   "title": "石家庄市人民代表大会常务委员会关于废止《石家庄市农村集体经济组织财务审计条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5fee80172caaf16740a48",
+   "title": "石家庄市水土保持条例",
+   "gbrq": "2018-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281d23ae5e5c",
+   "title": "石家庄市水土保持条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a5a9e092c1348",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a5a9e0e76134e",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市水土保持条例》和《石家庄市河道管理条例》部分行政处罚条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a5a9e113513d3",
+   "title": "河北省人民代表大会常务委员会关于批准《石家庄市人民代表大会常务委员会关于修改石家庄市水土保持条例和石家庄市河道管理条例部分行政处罚条款的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a5a9e06c41345",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市水土保持条例》和《石家庄市河道管理条例》部分行政处罚条款的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2018-11-27",
+ "sxrq": "2018-11-27",
+ "title": "石家庄市水土保持条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

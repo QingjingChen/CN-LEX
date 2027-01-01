@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fd04f1308247f",
+ "ossFile": {
+  "ossWordPath": "prod/20191220/e99a4dd185f042d1978d0a1391377963.docx",
+  "ossWordOfdPath": "prod/20191220/e99a4dd185f042d1978d0a1391377963.ofd",
+  "ossWordOfdSize": 77098,
+  "ossPdfPath": "prod/20191220/be78ea28b5bb4284b761345af9fb73d8.pdf",
+  "ossPdfOfdPath": "prod/20191220/be78ea28b5bb4284b761345af9fb73d8.ofd",
+  "ossPdfOfdSize": 239063
+ },
+ "xgwj": [
+  {
+   "bbbs": "79362f6238974265b3c2a06b9c4dff6c",
+   "title": "漯河市人民代表大会常务委员会关于修改《漯河市扬尘污染防治条例》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e23fe8b6f66",
+   "title": "漯河市散煤污染防治条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fd04f1308247f",
+   "title": "漯河市散煤污染防治条例",
+   "gbrq": "2019-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漯河市人民代表大会常务委员会",
+ "gbrq": "2019-12-20",
+ "sxrq": "2020-01-01",
+ "title": "漯河市散煤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

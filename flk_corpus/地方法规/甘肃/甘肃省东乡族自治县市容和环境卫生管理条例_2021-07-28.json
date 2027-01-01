@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817bcf37c0017bdcea75be7fa5",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/efefd71b2ad14f25a72c9b3a192d367f.docx",
+  "ossWordOfdPath": "prod/20210728/efefd71b2ad14f25a72c9b3a192d367f.ofd",
+  "ossWordOfdSize": 161787,
+  "ossPdfPath": "prod/20210728/20ce236018ec416db0002fd5d3edcd2a.pdf",
+  "ossPdfOfdPath": "prod/20210728/20ce236018ec416db0002fd5d3edcd2a.ofd",
+  "ossPdfOfdSize": 3822878
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017bf3364d390b3a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf336428c0b46",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf33645090b48",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf33640620b6a",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf336552e0b4f",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东乡族自治县人民代表大会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-07-28",
+ "title": "甘肃省东乡族自治县市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

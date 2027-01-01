@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817ddb1774017dea2a41241fc9",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/8c8f667927654f9c85fc1b72ccf84061.docx",
+  "ossWordOfdPath": "prod/20211203/8c8f667927654f9c85fc1b72ccf84061.ofd",
+  "ossWordOfdSize": 163093,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e6afec93d24be",
+   "title": "湖南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e6afeb245557e",
+   "title": "关于《湖南省网络安全和信息化条例 (草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e6afea07924b7",
+   "title": "湖南省人民代表大会法制委员会关于 《湖南省网络安全和信息化条例（草案）》 修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e6afe9a765764",
+   "title": "湖南省人民代表大会法制委员会关于 《湖南省网络安全和信息化条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e6afecec224c0",
+   "title": "湖南省人民代表大会法制委员会关于 《湖南省网络安全和信息化条例（草案）》修改情况的再说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-01-01",
+ "title": "湖南省网络安全和信息化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

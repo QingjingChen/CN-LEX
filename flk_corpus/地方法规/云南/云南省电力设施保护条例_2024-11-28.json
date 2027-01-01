@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f12760193b886e9e87044",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/a7644bb36294483fa6d2ea7f91447683.docx",
+  "ossWordOfdPath": "prod/20241128/a7644bb36294483fa6d2ea7f91447683.ofd",
+  "ossWordOfdSize": 198189,
+  "ossPdfPath": "prod/20241128/24e18883ba4f40059bf3fbcc9b7405bc.pdf",
+  "ossPdfOfdPath": "prod/20241128/24e18883ba4f40059bf3fbcc9b7405bc.ofd",
+  "ossPdfOfdSize": 376994
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193b886e9e87044",
+   "title": "云南省电力设施保护条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612840e9b6006f",
+   "title": "云南省电力设施保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193b9cfbaad5975",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193b9cf2f515966",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f782581d7108",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193b9cf9473596f",
+   "title": "对《关于废止和修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193b9cf7ea5596b",
+   "title": "云南省人民代表大会法制委员会关于《废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193b9cfce04597a",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《废止和修改部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2024-11-28",
+ "title": "云南省电力设施保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

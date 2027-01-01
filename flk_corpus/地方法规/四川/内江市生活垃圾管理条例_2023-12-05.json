@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818c24df58018ca54b3b1354cf",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/6e459023b3a14aacb34bfbe6c5a6536d.docx",
+  "ossWordOfdPath": "prod/20231205/6e459023b3a14aacb34bfbe6c5a6536d.ofd",
+  "ossWordOfdSize": 153523,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "69c11f6b29c44dd78f24f021ea1d0d88",
+   "title": "内江市人民代表大会常务委员会关于修改《内江市生活垃圾管理条例》、《内江市甜城湖保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0429757370f67",
+   "title": "内江市生活垃圾管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018ca54b3b1354cf",
+   "title": "内江市生活垃圾管理条例",
+   "gbrq": "2023-12-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cf783296e24f2",
+   "title": "内江市人民代表大会常务委员会公告（第4号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf782ddc04775",
+   "title": "四川省人民代表大会常务委员会关于批准《内江市生活垃圾管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7830545477a",
+   "title": "关于《内江市生活垃圾管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cf782ef7b24e8",
+   "title": "关于《内江市生活垃圾管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内江市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-04-01",
+ "title": "内江市生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

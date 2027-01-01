@@ -1,0 +1,125 @@
+{
+ "bbbs": "09be498335304fc8b5f3af13f9408230",
+ "ossFile": {
+  "ossWordPath": "prod/20250623/0bd39067ef8f43ec91384e667f4cb165.docx",
+  "ossWordOfdPath": "prod/20250623/0bd39067ef8f43ec91384e667f4cb165.ofd",
+  "ossWordOfdSize": 182887,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401983131e87814b8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700198313194df1c02",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001983131be261c09",
+   "title": "武汉市人民代表大会常务委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401983131a98514aa",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001983131fc8c1c13",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700198313211021c16",
+   "title": "武汉市人民代表大会常务委员会关于报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700198313226731c1e",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e75f880178620bf17d06be",
+   "title": "武汉市森林资源管理办法"
+  },
+  {
+   "bbbs": "ff80808174a08a160174afbbecd8059b",
+   "title": "武汉市轨道交通管理条例"
+  },
+  {
+   "bbbs": "ff80808177e75f88017861e2e1c604e3",
+   "title": "武汉市客运出租汽车管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286d91e42be5",
+   "title": "武汉市实施《中华人民共和国残疾人保障法》办法"
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164b08464d30409",
+   "title": "武汉市气象灾害防御条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282c841c6fa0",
+   "title": "武汉市城市桥梁隧道安全管理条例"
+  },
+  {
+   "bbbs": "ff808181821b1afc0182236f20982377",
+   "title": "武汉市人民防空条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd5b72b29b2",
+   "title": "武汉市见义勇为人员奖励和保护条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016cbe1e67304547",
+   "title": "武汉市多元化解纠纷促进条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128090ea84af7",
+   "title": "武汉市全民健身条例"
+  },
+  {
+   "bbbs": "ff8081818ba420dc018bb2b9c37c5345",
+   "title": "武汉市企业和企业经营者权益保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2025-06-23",
+ "sxrq": "2025-06-23",
+ "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

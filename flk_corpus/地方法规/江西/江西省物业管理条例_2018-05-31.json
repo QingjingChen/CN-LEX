@@ -1,0 +1,59 @@
+{
+ "bbbs": "2c90e5bb6200722a01644f368e59792f",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/4a1dcc36df404a37b173d6e184f5a128.docx",
+  "ossWordOfdPath": "prod/20180531/4a1dcc36df404a37b173d6e184f5a128.ofd",
+  "ossWordOfdSize": 245448,
+  "ossPdfPath": "prod/20180531/76bfe1cbbc8a41e2b441c92bd1bba2bb.pdf",
+  "ossPdfOfdPath": "prod/20180531/76bfe1cbbc8a41e2b441c92bd1bba2bb.ofd",
+  "ossPdfOfdSize": 701585
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4daf9611464",
+   "title": "江西省物业管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907351a501913523e9a672f9",
+   "title": "江西省物业管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9d83b380b3f",
+   "title": "江西省物业管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01644f368e59792f",
+   "title": "江西省物业管理条例",
+   "gbrq": "2018-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612801c8f1434e",
+   "title": "江西省物业管理条例",
+   "gbrq": "2012-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "江西省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

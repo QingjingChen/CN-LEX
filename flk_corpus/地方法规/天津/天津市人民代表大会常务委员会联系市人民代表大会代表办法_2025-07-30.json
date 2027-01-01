@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181989c88400198a7d936420fbd",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/83e10c6a09f74c7bb05281070c4e36d7.docx",
+  "ossWordOfdPath": "prod/20250730/83e10c6a09f74c7bb05281070c4e36d7.ofd",
+  "ossWordOfdSize": 74542,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c88400198a7d936420fbd",
+   "title": "天津市人民代表大会常务委员会联系市人民代表大会代表办法",
+   "gbrq": "2025-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc32760c83",
+   "title": "天津市人民代表大会常务委员会联系市人民代表大会代表办法",
+   "gbrq": "1991-10-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198e42aae161309",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e42ada7b130c",
+   "title": "关于《天津市人民代表大会常务委员会联系市人民代表大会代表办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e42af0d2130f",
+   "title": "关于《天津市人民代表大会常务委员会联系市人民代表大会代表办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "天津市人民代表大会常务委员会联系市人民代表大会代表办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

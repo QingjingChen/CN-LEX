@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817e008c43017e0fcf48f73afa",
+ "ossFile": {
+  "ossWordPath": "prod/20200526/40e06b3758c14ad2a8f0f850483bb195.docx",
+  "ossWordOfdPath": "prod/20200526/40e06b3758c14ad2a8f0f850483bb195.ofd",
+  "ossWordOfdSize": 144849,
+  "ossPdfPath": "prod/20200526/9832cba9f9c3440db8e68caac31ed648.pdf",
+  "ossPdfOfdPath": "prod/20200526/9832cba9f9c3440db8e68caac31ed648.ofd",
+  "ossPdfOfdSize": 405151
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197bfafd8ef56e7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bfb017b10669",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197bfafaf1956e2",
+   "title": "关于《赣州市水土保持条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bfaf9c46065f",
+   "title": "赣州市人大法制委员会关于《赣州市水土保持条例（草案二次审议稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197bfaf86bc56de",
+   "title": "赣州市人大法制委员会关于《赣州市水土保持条例（草案三次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bfafee970663",
+   "title": "关于《赣州市水土保持条例（草案）》的初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bfb002ef0666",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2020-05-26",
+ "sxrq": "2020-08-01",
+ "title": "赣州市水土保持条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,73 @@
+{
+ "bbbs": "dc9de077ef6c4f02a7a7feb6fba79dcb",
+ "ossFile": {
+  "ossWordPath": "prod/20260813/a16aeeca10a04c18a8d984b77da60405.docx",
+  "ossWordOfdPath": "prod/20260813/a16aeeca10a04c18a8d984b77da60405.ofd",
+  "ossWordOfdSize": 112485,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "474c90a5865e45b0bb442965a245babc",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f6d94f0a63284383a7cf91b2e271180b",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改〈郑州市轨道交通条例〉、〈郑州市住房租赁管理条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9aa39e656d324a44a7183dd6cf41453b",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改〈郑州市轨道交通条例〉、〈郑州市住房租赁管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "540547e41a9e46259266656ca6db8bfe",
+   "title": "关于郑州、濮阳、许昌、三门峡、南阳、商丘六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6df254b811e4dd4bf6dead6cb5c56e3",
+   "title": "关于郑州、濮阳、许昌、三门峡、南阳、商丘六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181857bc62f01858153a7320a4a",
+   "title": "郑州市轨道交通条例"
+  },
+  {
+   "bbbs": "ff808181927f1276019309393c765ec0",
+   "title": "郑州市住房租赁管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2026-08-13",
+ "sxrq": "2026-08-13",
+ "title": "郑州市人民代表大会常务委员会关于修改《郑州市轨道交通条例》、《郑州市住房租赁管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

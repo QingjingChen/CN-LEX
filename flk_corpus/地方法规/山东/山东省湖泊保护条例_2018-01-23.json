@@ -1,0 +1,42 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0211a1e6d40",
+ "ossFile": {
+  "ossWordPath": "prod/20180123/91b37fe05b5a47bea0f0c9b49ee2a7ec.docx",
+  "ossWordOfdPath": "prod/20180123/91b37fe05b5a47bea0f0c9b49ee2a7ec.ofd",
+  "ossWordOfdSize": 143752,
+  "ossPdfPath": "prod/20180123/5ac9a891637c4bec8708f444759fa8d5.pdf",
+  "ossPdfOfdPath": "prod/20180123/5ac9a891637c4bec8708f444759fa8d5.ofd",
+  "ossPdfOfdSize": 3996133
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a01ebc87b257b5",
+   "title": "山东省湖泊保护条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0211a1e6d40",
+   "title": "山东省湖泊保护条例",
+   "gbrq": "2018-01-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7e5dd08c2",
+   "title": "山东省湖泊保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-01-23",
+ "sxrq": "2018-01-23",
+ "title": "山东省湖泊保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819dba1254019dbd7ab7f70a86",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/552b96bdc87c421b94e023696d65347e.docx",
+  "ossWordOfdPath": "prod/20260402/552b96bdc87c421b94e023696d65347e.ofd",
+  "ossWordOfdSize": 114280,
+  "ossPdfPath": "prod/20260402/4b7b6737f0d54b5d9e430e961cc16994.pdf",
+  "ossPdfOfdPath": "prod/20260402/4b7b6737f0d54b5d9e430e961cc16994.ofd",
+  "ossPdfOfdSize": 230135
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9bd9b864eee24cb0954cb592e11e8d68",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "57308f06ad134354949a4ba59f04db8b",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市农村消防安全管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ba7cef1ac3d48f1b55cab5df6f2fbb6",
+   "title": "关于《三明市农村消防安全管理规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "135cca3dc7024ed5a0e972aa6c788985",
+   "title": "关于《福州市老年教育促进规定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-07-01",
+ "title": "三明市农村消防安全管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

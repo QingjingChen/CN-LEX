@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181668bed01817097ca8c45a4",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/9a119b3d30384afd972204b8b9535b7d.docx",
+  "ossWordOfdPath": "prod/20220601/9a119b3d30384afd972204b8b9535b7d.ofd",
+  "ossWordOfdSize": 219926,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501828a5f638c24c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901828a5f82d40c8c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901828a5fb1220c8f",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828a5fcf6c24c6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-09-01",
+ "title": "广东省乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

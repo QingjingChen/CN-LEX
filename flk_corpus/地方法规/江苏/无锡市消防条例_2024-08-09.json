@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819150415e01919d62bae86f53",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/4fd0a4973c964986ab401c468dacdf67.docx",
+  "ossWordOfdPath": "prod/20240809/4fd0a4973c964986ab401c468dacdf67.ofd",
+  "ossWordOfdSize": 196571,
+  "ossPdfPath": "prod/20240809/93b93e2b6fb247ef84a8dc3281b21a86.PDF",
+  "ossPdfOfdPath": "prod/20240809/93b93e2b6fb247ef84a8dc3281b21a86.ofd",
+  "ossPdfOfdSize": 9027249
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e01919d62bae86f53",
+   "title": "无锡市消防条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cdc3480dc7",
+   "title": "无锡市消防条例",
+   "gbrq": "2012-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191c63f78f17846",
+   "title": "无锡市消防条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c63f8f9401c1",
+   "title": "无锡市消防条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c63fb82b784c",
+   "title": "无锡市消防条例修订说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c63fa59601c4",
+   "title": "无锡市消防条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-09-01",
+ "title": "无锡市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

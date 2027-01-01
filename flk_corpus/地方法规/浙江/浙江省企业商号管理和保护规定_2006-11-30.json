@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fdf6683f0d",
+ "ossFile": {
+  "ossWordPath": "prod/20061130/8944fb17af6b4a3d87d5908dd18af27a.docx",
+  "ossWordOfdPath": "prod/20061130/8944fb17af6b4a3d87d5908dd18af27a.ofd",
+  "ossWordOfdSize": 85355,
+  "ossPdfPath": "prod/20061130/e789d5dd67c74f7db5f7fc1ddf92b9ea.pdf",
+  "ossPdfOfdPath": "prod/20061130/e789d5dd67c74f7db5f7fc1ddf92b9ea.ofd",
+  "ossPdfOfdSize": 1290802
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817b9646f4017b9b2597310346",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省计量监督管理条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b39cfd9017b3e8d4f5206d7",
+   "title": "浙江省企业商号管理和保护规定",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fdf6683f0d",
+   "title": "浙江省企业商号管理和保护规定",
+   "gbrq": "2006-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2006-11-30",
+ "sxrq": null,
+ "title": "浙江省企业商号管理和保护规定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

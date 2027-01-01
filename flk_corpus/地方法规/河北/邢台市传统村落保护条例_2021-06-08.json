@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817a389105017a61162c782b73",
+ "ossFile": {
+  "ossWordPath": "prod/20210608/220a2d9d679a4d6699b798c7d79354a9.docx",
+  "ossWordOfdPath": "prod/20210608/220a2d9d679a4d6699b798c7d79354a9.ofd",
+  "ossWordOfdSize": 126836,
+  "ossPdfPath": "prod/20210608/4a63ae9706f749afbef0ebf5bdc333bb.pdf",
+  "ossPdfOfdPath": "prod/20210608/4a63ae9706f749afbef0ebf5bdc333bb.ofd",
+  "ossPdfOfdSize": 3141090
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a862291017a9a01dd8d1470",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a9a01da1714b4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a9a01dc56146e",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a9a01db05146c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2021-06-08",
+ "sxrq": "2021-07-01",
+ "title": "邢台市传统村落保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

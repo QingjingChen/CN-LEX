@@ -1,0 +1,69 @@
+{
+ "bbbs": "f2a8631d5a1242729fbfb0f92f43b487",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/97d91a70f99048559307abaa95fabac3.docx",
+  "ossWordOfdPath": "prod/20251204/97d91a70f99048559307abaa95fabac3.ofd",
+  "ossWordOfdSize": 88706,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f2fd09c5da6741f7a53bcb92785600dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fa1b763a4e87430cae4c6acff08a4ebd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "94dead1ebd5c446997307866d4bbe92a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "330459dc574b49b3a4c88cb9c7a0d6b6",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127cecafd0eb7",
+   "title": "广东省建设工程勘察设计管理条例"
+  },
+  {
+   "bbbs": "ff808081720827070172178b664306f6",
+   "title": "广东省宗教事务条例"
+  },
+  {
+   "bbbs": "ff80808172082b320172178460ea0a57",
+   "title": "广东省促进民族地区发展条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2025-12-04",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省建设工程勘察设计管理条例》等三项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

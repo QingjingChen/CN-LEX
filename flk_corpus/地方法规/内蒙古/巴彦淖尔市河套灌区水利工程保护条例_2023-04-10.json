@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818793dad60187c05ff71c1ed9",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/4035d52aa3ed4218867b796b023e184d.doc",
+  "ossWordOfdPath": "prod/20230410/4035d52aa3ed4218867b796b023e184d.ofd",
+  "ossWordOfdSize": 121214,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187c05ff71c1ed9",
+   "title": "巴彦淖尔市河套灌区水利工程保护条例",
+   "gbrq": "2023-04-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282c46c26f60",
+   "title": "巴彦淖尔市河套灌区水利工程保护条例",
+   "gbrq": "2017-07-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb220188935a33953972",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018893592ac33a4b",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201889359e6c43966",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889359fa013a5e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188935a0cae3a61",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188935a215e399d",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "巴彦淖尔市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-04-10",
+ "title": "巴彦淖尔市河套灌区水利工程保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

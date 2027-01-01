@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819014e99a01902f5ab01e0781",
+ "ossFile": {
+  "ossWordPath": "prod/20240607/64f6c257b83f432888c74dcddd5c31eb.docx",
+  "ossWordOfdPath": "prod/20240607/64f6c257b83f432888c74dcddd5c31eb.ofd",
+  "ossWordOfdSize": 195219,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01902f5ab01e0781",
+   "title": "银川市燃气管理条例",
+   "gbrq": "2024-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288197523acc",
+   "title": "银川市燃气管理条例",
+   "gbrq": "2012-10-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b019030d8af567842",
+   "title": "公告（银川市燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019030d8414577f5",
+   "title": "批准决定（银川市燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019030d88399783a",
+   "title": "说明（银川市燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019030d8590a7833",
+   "title": "审查情况的报告（银川市燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019030d86dc177fb",
+   "title": "审查意见的报告（银川市燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "银川市人民代表大会常务委员会",
+ "gbrq": "2024-06-07",
+ "sxrq": "2024-07-01",
+ "title": "银川市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

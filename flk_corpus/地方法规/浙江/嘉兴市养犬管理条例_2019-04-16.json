@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016a6d272db807ba",
+ "ossFile": {
+  "ossWordPath": "prod/20190416/6d70b0f0edec4639b93901b6ac6dfd08.docx",
+  "ossWordOfdPath": "prod/20190416/6d70b0f0edec4639b93901b6ac6dfd08.ofd",
+  "ossWordOfdSize": 113745,
+  "ossPdfPath": "prod/20190416/91955d2b4ea4400fb04e9d9e56e8885a.pdf",
+  "ossPdfOfdPath": "prod/20190416/91955d2b4ea4400fb04e9d9e56e8885a.ofd",
+  "ossPdfOfdSize": 5404584
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d5f7fbc017d754de4ce0e63",
+   "title": "嘉兴市人民代表大会常务委员会关于修改《嘉兴市大运河世界文化遗产保护条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d096e43017d0ccf16be04fc",
+   "title": "嘉兴市养犬管理条例",
+   "gbrq": "2021-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016a6d272db807ba",
+   "title": "嘉兴市养犬管理条例",
+   "gbrq": "2019-04-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "嘉兴市人民代表大会常务委员会",
+ "gbrq": "2019-04-16",
+ "sxrq": "2019-07-01",
+ "title": "嘉兴市养犬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

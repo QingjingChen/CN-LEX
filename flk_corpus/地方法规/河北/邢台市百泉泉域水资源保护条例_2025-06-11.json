@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181971b83ab019781f1bfad0f96",
+ "ossFile": {
+  "ossWordPath": "prod/20250611/dcedc6606eca432790a482263e6ddd72.docx",
+  "ossWordOfdPath": "prod/20250611/dcedc6606eca432790a482263e6ddd72.ofd",
+  "ossWordOfdSize": 169935,
+  "ossPdfPath": "prod/20250611/1c799ded30384763912c30c312379f4c.pdf",
+  "ossPdfOfdPath": "prod/20250611/1c799ded30384763912c30c312379f4c.ofd",
+  "ossPdfOfdSize": 430920
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf43815305464504a7fd9d5be253d5e8",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市河道采砂管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a27e0ff02b12c5",
+   "title": "邢台市百泉泉域水资源保护条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab019781f1bfad0f96",
+   "title": "邢台市百泉泉域水资源保护条例",
+   "gbrq": "2025-06-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197a646712e44c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197a64600c14bb2",
+   "title": "关于批准《邢台市百泉泉域水资源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197a646469f4bbb",
+   "title": "关于《邢台市百泉泉域水资源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197a646192f4bb5",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197a6462fc144b4",
+   "title": "关于《邢台市百泉泉域水资源保护条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2025-06-11",
+ "sxrq": "2025-07-01",
+ "title": "邢台市百泉泉域水资源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

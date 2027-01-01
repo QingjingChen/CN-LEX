@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817bca29b1017bca8275050044",
+ "ossFile": {
+  "ossWordPath": "prod/20210816/179d6571598b4626a58a0a1db6c026cd.doc",
+  "ossWordOfdPath": "prod/20210816/179d6571598b4626a58a0a1db6c026cd.ofd",
+  "ossWordOfdSize": 133200,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b11a8885ee5",
+   "title": "惠州市市容和环境卫生管理条例",
+   "gbrq": "2026-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bca29b1017bca8275050044",
+   "title": "惠州市市容和环境卫生管理条例",
+   "gbrq": "2021-08-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017bf32282f30b0c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf32277630ad8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf3227dcc0b09",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf3227c8d0aea",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf3227a900aff",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf32284070add",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "惠州市人民代表大会常务委员会",
+ "gbrq": "2021-08-16",
+ "sxrq": "2021-10-01",
+ "title": "惠州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

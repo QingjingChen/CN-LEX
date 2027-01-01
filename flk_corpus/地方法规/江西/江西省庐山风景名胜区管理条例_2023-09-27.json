@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818d1708e0018d2f92e61d60dc",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/e0bfddb9854c4c529cbb2cb00d7f42e2.docx",
+  "ossWordOfdPath": "prod/20230927/e0bfddb9854c4c529cbb2cb00d7f42e2.ofd",
+  "ossWordOfdSize": 154987,
+  "ossPdfPath": "prod/20230927/c77a304a642a45e988d2b623363a8164.pdf",
+  "ossPdfOfdPath": "prod/20230927/c77a304a642a45e988d2b623363a8164.ofd",
+  "ossPdfOfdSize": 814395
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d2f92e61d60dc",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d62db00191d9d594ed0a6f",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbb4800b21da",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286e21c32c62",
+   "title": "江西省庐山风景名胜区管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019401f175d20784",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019401f169f4077c",
+   "title": "关于《江西省庐山风景名胜区管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019401f164160779",
+   "title": "江西省人大法制委员会关于《江西省庐山风景名胜区管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019401f15e6b07e8",
+   "title": "江西省人大法制委员会关于《江西省庐山风景名胜区管理条例（修订草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "江西省庐山风景名胜区管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

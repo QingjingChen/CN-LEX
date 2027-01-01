@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080817703add20177051ebf280694",
+ "ossFile": {
+  "ossWordPath": "prod/20201203/d7001754fe5b468391002b6eb5fd1bfa.docx",
+  "ossWordOfdPath": "prod/20201203/d7001754fe5b468391002b6eb5fd1bfa.ofd",
+  "ossWordOfdSize": 106894,
+  "ossPdfPath": "prod/20201203/3917c24781034019a6f7f9e97a9f685e.pdf",
+  "ossPdfOfdPath": "prod/20201203/3917c24781034019a6f7f9e97a9f685e.ofd",
+  "ossPdfOfdSize": 2587730
+ },
+ "xgwj": [
+  {
+   "bbbs": "7b6489bde4fc492ea92262fe4dde6a91",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a041fd03f74f1d",
+   "title": "甘肃省辐射污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080817703add20177051ebf280694",
+   "title": "甘肃省辐射污染防治条例",
+   "gbrq": "2020-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127feff554037",
+   "title": "甘肃省辐射污染防治条例",
+   "gbrq": "2014-11-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2020-12-03",
+ "sxrq": "2021-01-01",
+ "title": "甘肃省辐射污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

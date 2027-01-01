@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364da140183ea2a2ad416dd",
+ "ossFile": {
+  "ossWordPath": "prod/20220926/b76e2b86dd2c4167b9f55c684ca5bfda.docx",
+  "ossWordOfdPath": "prod/20220926/b76e2b86dd2c4167b9f55c684ca5bfda.ofd",
+  "ossWordOfdSize": 170725,
+  "ossPdfPath": "prod/20220926/51c1547a0a26428faaabd128ef4ae2d8.pdf",
+  "ossPdfOfdPath": "prod/20220926/51c1547a0a26428faaabd128ef4ae2d8.ofd",
+  "ossPdfOfdSize": 4409740
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ee5f02084529",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ee5f2da9452c",
+   "title": "山东省人民代表大会常务委员会关于批准《日照市机动车停车条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ee5f12064524",
+   "title": "关于《日照市停车管理条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee5f1f5d452d",
+   "title": "关于《日照市机动车停车条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "日照市人民代表大会常务委员会",
+ "gbrq": "2022-09-26",
+ "sxrq": "2023-01-01",
+ "title": "日照市机动车停车条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

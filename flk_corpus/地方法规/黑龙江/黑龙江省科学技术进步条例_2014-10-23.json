@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e1cac220ba",
+ "ossFile": {
+  "ossWordPath": "prod/20141023/56145a12bf6d4da592436ac431b902b8.docx",
+  "ossWordOfdPath": "prod/20141023/56145a12bf6d4da592436ac431b902b8.ofd",
+  "ossWordOfdSize": 174260,
+  "ossPdfPath": "prod/20141023/567a59028d79419cb329c00edc5c108e.pdf",
+  "ossPdfOfdPath": "prod/20141023/567a59028d79419cb329c00edc5c108e.ofd",
+  "ossPdfOfdSize": 590006
+ },
+ "xgwj": [
+  {
+   "bbbs": "1e7333b20e664d7ba90ccb1c56397646",
+   "title": "黑龙江省人民代表大会常务委员会关于废止和修改《黑龙江省统计监督处罚条例》等72部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ecb2302016ed02de42d2ef2",
+   "title": "黑龙江省科学技术进步条例",
+   "gbrq": "2018-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e1cac220ba",
+   "title": "黑龙江省科学技术进步条例",
+   "gbrq": "2014-10-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2014-10-23",
+ "sxrq": "2015-01-01",
+ "title": "黑龙江省科学技术进步条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

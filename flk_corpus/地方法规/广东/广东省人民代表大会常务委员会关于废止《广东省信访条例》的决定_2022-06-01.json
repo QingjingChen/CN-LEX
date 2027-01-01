@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff808181814c94c201817fb0b57915d2",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/45c07f914336423d9b2b78d34f0d8806.docx",
+  "ossWordOfdPath": "prod/20220601/45c07f914336423d9b2b78d34f0d8806.ofd",
+  "ossWordOfdSize": 20107,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c86b01817fb71d7b23bc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01817fb730a523bf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301817fb7453823ae",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127ebc5db2b73",
+   "title": "广东省信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-06-01",
+ "title": "广东省人民代表大会常务委员会关于废止《广东省信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

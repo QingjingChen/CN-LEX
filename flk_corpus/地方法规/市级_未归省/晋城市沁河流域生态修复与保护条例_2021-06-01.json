@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817a9a3557017a9ec790a91810",
+ "ossFile": {
+  "ossWordPath": "prod/20210601/57987ef2e73b47fc859c53b302c65ece.docx",
+  "ossWordOfdPath": "prod/20210601/57987ef2e73b47fc859c53b302c65ece.ofd",
+  "ossWordOfdSize": 170384,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7e370e50166b462e937885762cd82c93",
+   "title": "晋城市人民代表大会常务委员会关于修改《晋城市沁河流域生态修复与保护条例》决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019305955d3c7780",
+   "title": "晋城市沁河流域生态保护与修复条例",
+   "gbrq": "2024-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a9a3557017a9ec790a91810",
+   "title": "晋城市沁河流域生态修复与保护条例",
+   "gbrq": "2021-06-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "dc02230721ec4b9b915961ef2217716f",
+   "title": "沁河条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bfabf3dcedd84b488934f60b55aa27d6",
+   "title": "沁河条例省里批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "11459889f8544f76a01b62157ff2dd02",
+   "title": "关于《晋城市沁河流域生态修复与保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4cf82f390cef47c9bd848aff53e428c7",
+   "title": "关于《 晋城市沁河流域生态修复与保护条例（草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "晋城市人民代表大会常务委员会",
+ "gbrq": "2021-06-01",
+ "sxrq": "2021-10-01",
+ "title": "晋城市沁河流域生态修复与保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

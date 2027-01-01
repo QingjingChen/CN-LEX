@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817a763e08017a79568c2d0132",
+ "ossFile": {
+  "ossWordPath": "prod/20180622/831e21060cc841f3a9e99f1beb2ff949.doc",
+  "ossWordOfdPath": "prod/20180622/831e21060cc841f3a9e99f1beb2ff949.ofd",
+  "ossWordOfdSize": 123408,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a66b816017a80248ffc168e",
+   "title": "西宁市人民代表大会常务委员会关于废止和修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190e99f2e861f60",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2024-06-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2ae250179f403410179ca",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2021-05-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a763e08017a79568c2d0132",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2018-06-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286277922183",
+   "title": "西宁市水资源管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a66b20f017a80489ee417c7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a8048a0691650",
+   "title": "西宁市人民代表大会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a80489609163f",
+   "title": "青海省人民代表大会常务委员会关于批准《西宁市人民代表大会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a80489a011644",
+   "title": "关于《西宁市人民代表大会关于修改、废止〈西宁市大气污染防治条例〉等十一部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a804897f91641",
+   "title": "青海省人大法制委员会关于对《西宁市人民代表大会修改和废止部分地方性法规的决定》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b20f017a8048a29917ce",
+   "title": "青海省人大农牧委员会关于《西宁市人民代表大会关于修改、废止西宁市大气污染防治条例等十一部地方性法规的决定》中农牧方面法规的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": "2018-06-22",
+ "sxrq": "2018-06-22",
+ "title": "西宁市水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

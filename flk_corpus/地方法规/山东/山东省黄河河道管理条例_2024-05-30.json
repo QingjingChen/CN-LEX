@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181907350630190c3defd9a321b",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/327d37412cb046918a42477b5edd5667.docx",
+  "ossWordOfdPath": "prod/20240530/327d37412cb046918a42477b5edd5667.ofd",
+  "ossWordOfdSize": 159393,
+  "ossPdfPath": "prod/20240530/87a3c966407f4727ba3e9d314221efbe.pdf",
+  "ossPdfOfdPath": "prod/20240530/87a3c966407f4727ba3e9d314221efbe.ofd",
+  "ossPdfOfdSize": 3751442
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190c3defd9a321b",
+   "title": "山东省黄河河道管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0313ecc7123",
+   "title": "山东省黄河河道管理条例",
+   "gbrq": "2018-01-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612844369103a9",
+   "title": "山东省黄河河道管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191c4e51811768e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c4e4679274cc",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c4e47d0a7e28",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省黄河河道管理条例》《山东省黄河防汛条例》《山东省电力设施和电能保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c4e4ece374d4",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c4e4d92f74d2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省黄河河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

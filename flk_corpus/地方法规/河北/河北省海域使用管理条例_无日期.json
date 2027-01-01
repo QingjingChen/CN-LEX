@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161286831f226e3",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/b9fed2e8487a4402902b4d21e72361ad.docx",
+  "ossWordOfdPath": "prod/19700101/b9fed2e8487a4402902b4d21e72361ad.ofd",
+  "ossWordOfdSize": 136571,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0b0fca198c6d43f9a9cd2b8acf5f1bdb",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省辐射污染防治条例》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a278a76b0272ea",
+   "title": "河北省海域使用管理条例",
+   "gbrq": "2026-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174681d4a01746c5cf4530c54",
+   "title": "河北省海域使用管理条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286831f226e3",
+   "title": "河北省海域使用管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "河北省海域使用管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

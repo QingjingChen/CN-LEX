@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181842c261c01842c5a17050065",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/dc22207c1e7e42edad9f6ef7a7a40893.docx",
+  "ossWordOfdPath": "prod/20220728/dc22207c1e7e42edad9f6ef7a7a40893.ofd",
+  "ossWordOfdSize": 182925,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d101844f9876db1e23",
+   "title": "公    告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f984c751dc0",
+   "title": "自治区人大法制委员会关于《广西壮族自治区高速公路条例（草案二次审议稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f985a351dc3",
+   "title": "自治区人民政府关于《广西壮族自治区高速公路条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844f983a021dbc",
+   "title": "自治区人大法制委员会关于《广西壮族自治区高速公路条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101844f98858c1e29",
+   "title": "自治区人大财政经济委员会关于《广西壮族自治区高速公路条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "广西壮族自治区高速公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

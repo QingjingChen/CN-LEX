@@ -1,0 +1,81 @@
+{
+ "bbbs": "bbe8e5f6f93b4a7da29ecfbfc26739e3",
+ "ossFile": {
+  "ossWordPath": "prod/20240607/2e2a76a550ed42cda33a05da47f35fef.docx",
+  "ossWordOfdPath": "prod/20240607/2e2a76a550ed42cda33a05da47f35fef.ofd",
+  "ossWordOfdSize": 82048,
+  "ossPdfPath": "prod/20240607/4a7a1925d7e94af6ac888fa58dfd32f3.pdf",
+  "ossPdfOfdPath": "prod/20240607/4a7a1925d7e94af6ac888fa58dfd32f3.ofd",
+  "ossPdfOfdSize": 723523
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db10440191e5040516054b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e503e7de07b3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e503f6a407b5",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e503f25e0507",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e5040e6e07bc",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612817e2d85881",
+   "title": "南昌市物业管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128799d7136c7",
+   "title": "南昌市蔬菜质量安全管理办法"
+  },
+  {
+   "bbbs": "4028abcc6127779301612876c2b134af",
+   "title": "南昌市城市房屋租赁管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612819faf35aee",
+   "title": "南昌市市级预算审查监督条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2024-06-07",
+ "sxrq": "2024-06-07",
+ "title": "南昌市人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

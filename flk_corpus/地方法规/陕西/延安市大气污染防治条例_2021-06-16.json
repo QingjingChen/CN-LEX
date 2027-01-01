@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817fa7f28a017faa1e4f090738",
+ "ossFile": {
+  "ossWordPath": "prod/20210616/d6cce9d4ac3944f4bc30c953f9bc7871.doc",
+  "ossWordOfdPath": "prod/20210616/d6cce9d4ac3944f4bc30c953f9bc7871.ofd",
+  "ossWordOfdSize": 223228,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c178a7bc8ee54215a12fa16f624e8f8b",
+   "title": "延安市人民代表大会常务委员会关于修改《延安市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fd670eb9138db",
+   "title": "延安市大气污染防治条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fa7f28a017faa1e4f090738",
+   "title": "延安市大气污染防治条例",
+   "gbrq": "2021-06-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fb9a46d141399",
+   "title": "《延安市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb9a4737a27c3",
+   "title": "《延安市大气污染防治条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb9a45bc427be",
+   "title": "《延安市大气污染防治条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb9a451a403fa",
+   "title": "《延安市大气污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb9a478840403",
+   "title": "《延安市大气污染防治条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb9a47d9f27c6",
+   "title": "《延安市大气污染防治条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "延安市人民代表大会常务委员会",
+ "gbrq": "2021-06-16",
+ "sxrq": "2021-08-01",
+ "title": "延安市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

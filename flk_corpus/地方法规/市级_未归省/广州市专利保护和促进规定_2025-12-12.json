@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819b697249019bde2e7c170964",
+ "ossFile": {
+  "ossWordPath": "prod/20251212/d97c014d81804419bb7c522be3dc6acd.docx",
+  "ossWordOfdPath": "prod/20251212/d97c014d81804419bb7c522be3dc6acd.ofd",
+  "ossWordOfdSize": 112032,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "c0afba5f369f4a748687593151986acc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f1feab2de3a45a8908881bf96c65807",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e241f9e5ebe743828f2afeee6d9dbfcd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cd4906739e04f37b8ba3efd2d1b8fa9",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d86900295b9f43699d322b9cbcd6e366",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2025-12-12",
+ "sxrq": "2026-02-01",
+ "title": "广州市专利保护和促进规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

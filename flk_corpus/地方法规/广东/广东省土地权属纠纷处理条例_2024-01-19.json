@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818d6d9042018d73279469140e",
+ "ossFile": {
+  "ossWordPath": "prod/20240119/afbb84e5f5254c079d32fb664bda00da.docx",
+  "ossWordOfdPath": "prod/20240119/afbb84e5f5254c079d32fb664bda00da.ofd",
+  "ossWordOfdSize": 108561,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d6d9042018d73279469140e",
+   "title": "广东省土地权属纠纷处理条例",
+   "gbrq": "2024-01-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181668bed018170afab314d92",
+   "title": "广东省土地权属纠纷处理条例",
+   "gbrq": "2022-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285059fe101e",
+   "title": "广东省土地权属纠纷处理条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e83b405c72ecd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ee4c7441655cf",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省道路运输条例》等四项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e83b40a302fdc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e83b40ea52ebc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e83b415e52ed5",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2024-01-19",
+ "sxrq": "2024-01-19",
+ "title": "广东省土地权属纠纷处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

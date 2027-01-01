@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181869cd8610186a08bd5452877",
+ "ossFile": {
+  "ossWordPath": "prod/20230210/51dcf602904844d69b4bb7cc9ca3fd0f.docx",
+  "ossWordOfdPath": "prod/20230210/51dcf602904844d69b4bb7cc9ca3fd0f.ofd",
+  "ossWordOfdSize": 144158,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181869cd8610186a08bd5452877",
+   "title": "珠海市人民代表大会议事规则",
+   "gbrq": "2023-02-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612881300c3a82",
+   "title": "珠海市人民代表大会议事规则",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d560189910a46bb0a43",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189910ac2781dc3",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189910a73bb1db9",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189910a5dfc0a46",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189910a874e0a4a",
+   "title": "珠海市人民代表大会常务委员会关于提请审议《珠海市人民代表大会议事规则（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189910a9acc0a4c",
+   "title": "修订草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189910aafda1d34",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会",
+ "gbrq": "2023-02-10",
+ "sxrq": "2023-02-10",
+ "title": "珠海市人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

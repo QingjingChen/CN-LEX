@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a1cf000801a20b69e3e61752",
+ "ossFile": {
+  "ossWordPath": "prod/20261014/c6cd0e4c6c404ae088f93b8ab1720109.docx",
+  "ossWordOfdPath": "prod/20261014/c6cd0e4c6c404ae088f93b8ab1720109.ofd",
+  "ossWordOfdSize": 125978,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "70d3c2bb9f0f4008975e034e5538c7d5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c019b93b4c424c62806a313b0ffd54ed",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0045e7624ca14b369ad1dd80f0bfebfe",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b94f05f1c09148dd88d3c8986d341a43",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2af24562b2484676bac70534aad5639e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2026-10-14",
+ "sxrq": "2026-11-01",
+ "title": "广州市南沙人才发展促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

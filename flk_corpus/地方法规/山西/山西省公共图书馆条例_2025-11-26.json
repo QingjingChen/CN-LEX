@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819c46fcc5019c8edcfdfb4f9a",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/42fdcb5340764147ab3eb7197a35869b.docx",
+  "ossWordOfdPath": "prod/20251126/42fdcb5340764147ab3eb7197a35869b.ofd",
+  "ossWordOfdSize": 148071,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f12a868d4847442882d07726f1c5a9c0",
+   "title": "山西省人民代表大会常务委员会公告（第六十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0191803c6d7049118d65ce0422ec40a0",
+   "title": "关于《山西省公共图书馆条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "da4465057b344afb91192dc03f3611a3",
+   "title": "关于《山西省公共图书馆条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-01-01",
+ "title": "山西省公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

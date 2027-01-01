@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818b288414018b59fe12d62134",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/b2fb1e8392f44a4fad82c81db2ef30b0.docx",
+  "ossWordOfdPath": "prod/20230927/b2fb1e8392f44a4fad82c81db2ef30b0.ofd",
+  "ossWordOfdSize": 165345,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bc7fdba9951a2",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bc7fd980328ef",
+   "title": "关于《湖北省实施〈中华人民共和国红十字会法〉办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc7fd762c513e",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省红十字会条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc7fd450a513d",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省实施〈中华人民共和国红十字会法〉办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc7fdc8bb51a5",
+   "title": "省政府议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc7fdd52551a7",
+   "title": "湖北省人民代表大会教育科学文化卫生委员会关于《湖北省实施〈中华人民共和国红十字会法〉办法（修订草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "湖北省红十字会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

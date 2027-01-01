@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f12760193c8c5b2c31ddb",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/43452cd6bec943f68ebe89fa9801b5fd.docx",
+  "ossWordOfdPath": "prod/20241129/43452cd6bec943f68ebe89fa9801b5fd.ofd",
+  "ossWordOfdSize": 106790,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "36dc6d8ec7834d228d576e44cfe3d3e7",
+   "title": "山南市人民代表大会常务委员会关于修改《山南市羊卓雍错保护条例》等4件地方性法规和废止《山南市实施河长制湖长制条例》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a297c0d2545ead",
+   "title": "山南市饮用水水源地保护条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193c8c5b2c31ddb",
+   "title": "山南市饮用水水源地保护条例",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193dcb296d1676a",
+   "title": "山南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dcb2836767c1",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《山南市饮用水水源地保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dcb289276765",
+   "title": "关于《山南市饮用水水源地保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193dcb29d36676f",
+   "title": "山南市人大常委会关于报请批准《山南市饮用水水源地保护条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193dcb2a41b67cf",
+   "title": "西藏自治区人民代表大会法制委员会关于《山南市饮用水水源地保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山南市人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-01-01",
+ "title": "山南市饮用水水源地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819223a8f50192274039730f01",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/ff6916340a6946469b18bd8f6be5d860.docx",
+  "ossWordOfdPath": "prod/20240809/ff6916340a6946469b18bd8f6be5d860.ofd",
+  "ossWordOfdSize": 206433,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5223f2f48c3147ebbc451af1c20f4e5d",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城乡建设档案管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a56bc5b092f57",
+   "title": "太原市物业管理条例",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819223a8f50192274039730f01",
+   "title": "太原市物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7b19df0051",
+   "title": "太原市物业管理条例",
+   "gbrq": "2017-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192ace05b2c0f9e",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ace02c600feb",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市立法条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ace03d7e0f90",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于修改〈太原市立法条例〉等四件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ace04bd90f99",
+   "title": "关于《太原市人民代表大会常务委员会关于修改_太原市立法条例_等四件地方性法规的决定（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ace0425c0f95",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于修改_太原市立法条例_等四件地方性法规的决定（草案）》的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-08-09",
+ "title": "太原市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

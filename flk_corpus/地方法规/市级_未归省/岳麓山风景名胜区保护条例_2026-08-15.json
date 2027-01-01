@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a06017026a37e5",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/ceb3c25671bb4fbe97310dd65e510b27.docx",
+  "ossWordOfdPath": "prod/20260815/ceb3c25671bb4fbe97310dd65e510b27.ofd",
+  "ossWordOfdSize": 151962,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06017026a37e5",
+   "title": "岳麓山风景名胜区保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287e0c5f38ce",
+   "title": "岳麓山风景名胜区保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8cd3935c2a2741b8bb8b06f21a9b5c43",
+   "title": "长沙市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f3ae72caf104219a4fffc42b893081f",
+   "title": "长沙市人民代表大会常务委员会关于修改《岳麓山风景名胜区保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e79eba53a9243a5910a4ac5c8f26b64",
+   "title": "湖南省人民代表大会常务委员会关于批准《长沙市人民代表大会常务委员会关于修改〈岳麓山风景名胜区保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cf7eab09814e41a78d10c8f4905e8537",
+   "title": "关于《长沙市人民代表大会关于修改〈岳麓山风景名胜区保护条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65e8e250386a44b9b7f7b603b8e0779b",
+   "title": "湖南省人民代表大会法制委员会关于《长沙市人民代表大会常务委员会关于修改〈岳麓山风景名胜区保护条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长沙市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "岳麓山风景名胜区保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

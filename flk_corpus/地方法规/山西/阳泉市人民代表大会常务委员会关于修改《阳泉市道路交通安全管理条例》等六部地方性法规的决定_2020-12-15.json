@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081818d6a424b01900b6e30a4674a",
+ "ossFile": {
+  "ossWordPath": "prod/20201215/cd715c9662c34e4d8b27dfccb07180a4.docx",
+  "ossWordOfdPath": "prod/20201215/cd715c9662c34e4d8b27dfccb07180a4.ofd",
+  "ossWordOfdSize": 132919,
+  "ossPdfPath": "prod/20201215/d72f3f50deb9410ea6f6853258c9d350.pdf",
+  "ossPdfOfdPath": "prod/20201215/d72f3f50deb9410ea6f6853258c9d350.ofd",
+  "ossPdfOfdSize": 810408
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901900b6eca236712",
+   "title": "阳泉市人大常委会公告（10号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01900b6ea0026755",
+   "title": "山西省人民代表大会常务委员会批准决定（修改决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901900b6e8abf6708",
+   "title": "阳泉市六部法规打包修改请审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161282d185e704a",
+   "title": "阳泉市地方立法条例"
+  },
+  {
+   "bbbs": "ff808081736bb19d017451a86dc00f2c",
+   "title": "阳泉市爱国卫生条例"
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163ece2a66e6dbd",
+   "title": "阳泉市城市绿化条例"
+  },
+  {
+   "bbbs": "2c90e5ba692e7f8201699dd298ad68d1",
+   "title": "阳泉市大气污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163eda6dafb6dd5",
+   "title": "阳泉市道路交通安全管理条例"
+  },
+  {
+   "bbbs": "ff808081736bb19d017451b014ee0f4f",
+   "title": "阳泉市市容和环境卫生管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2020-12-15",
+ "sxrq": "2020-12-15",
+ "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市道路交通安全管理条例》等六部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

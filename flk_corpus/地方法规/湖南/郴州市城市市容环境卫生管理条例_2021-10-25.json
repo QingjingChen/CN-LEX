@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817d2837d2017d312dde76191a",
+ "ossFile": {
+  "ossWordPath": "prod/20211025/e64dcf2fc61c46aa8c6bc608721eb0e7.docx",
+  "ossWordOfdPath": "prod/20211025/e64dcf2fc61c46aa8c6bc608721eb0e7.ofd",
+  "ossWordOfdSize": 176258,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2e73503ab06249668e43946c3645ee02",
+   "title": "郴州市人民代表大会常务委员会关于修改《郴州市城市市容环境卫生管理条例》《郴州市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1edb0efae7c23",
+   "title": "郴州市城市市容环境卫生管理条例",
+   "gbrq": "2026-10-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d312dde76191a",
+   "title": "郴州市城市市容环境卫生管理条例",
+   "gbrq": "2021-10-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176f4de080176f96d2dba0416",
+   "title": "郴州市城市市容环境卫生管理条例",
+   "gbrq": "2020-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e47df11804bd6",
+   "title": "郴州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e47df3bae4bdb",
+   "title": "郴州市人民代表大会常务委员会关于修改《郴州市城市市容环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e47df2dea1956",
+   "title": "湖南省人民代表大会常务委员会关于批准《郴州市人民代表大会常务委员会关于修改〈郴州市城市市容环境卫生管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e47df232b4bd8",
+   "title": "关于《郴州市人民代表大会常务委员会关于修改〈郴州市城市市容环境卫生管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e47def25a4bd3",
+   "title": "湖南省人民代表大会法制委员会关于《郴州市人民代表大会常务委员会关于修改〈郴州市城市市容环境卫生管理条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郴州市人民代表大会常务委员会",
+ "gbrq": "2021-10-25",
+ "sxrq": "2021-10-25",
+ "title": "郴州市城市市容环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

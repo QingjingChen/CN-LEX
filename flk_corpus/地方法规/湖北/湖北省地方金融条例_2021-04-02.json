@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181791b807701795f72f2a52050",
+ "ossFile": {
+  "ossWordPath": "prod/20210402/04a5fcfaddd04dd9beb6d07c4219c286.doc",
+  "ossWordOfdPath": "prod/20210402/04a5fcfaddd04dd9beb6d07c4219c286.ofd",
+  "ossWordOfdSize": 173910,
+  "ossPdfPath": "prod/20210402/03929698817d4bec9096bc6fa678bc72.pdf",
+  "ossPdfOfdPath": "prod/20210402/03929698817d4bec9096bc6fa678bc72.ofd",
+  "ossPdfOfdSize": 754418
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a66b20f017a7a8904050dfb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a7a8907830cb8",
+   "title": "关于《湖北省地方金融监督管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a7a8909c00cbc",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省地方金融条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a653e3e017a7a890d3c0cc0",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省地方金融监督管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b20f017a7a89134e0e0d",
+   "title": "湖北省人民政府关于提请审议《湖北省地方金融监督管理条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a66b816017a7a8916180dcc",
+   "title": "湖北省人民代表大会财政经济委员会关于《湖北省地方金融监督管理条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-04-02",
+ "sxrq": "2021-07-01",
+ "title": "湖北省地方金融条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817d556746017d7538e75d1833",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/9029f99514d54fc693f3b37995151f3b.docx",
+  "ossWordOfdPath": "prod/20210929/9029f99514d54fc693f3b37995151f3b.ofd",
+  "ossWordOfdSize": 122668,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d556746017d7538e75d1833",
+   "title": "四川省公共消防设施条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612823ad3c65cf",
+   "title": "四川省公共消防设施条例",
+   "gbrq": "2004-04-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f49a1c504006c",
+   "title": "第十三届第95号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f49a1b4950073",
+   "title": "关于《四川省公共消防设施条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f49a1a303006f",
+   "title": "关于《四川省公共消防设施条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-09",
+ "title": "四川省公共消防设施条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

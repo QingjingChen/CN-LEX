@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819dba0be4019dd217590b65d4",
+ "ossFile": {
+  "ossWordPath": "prod/20260326/3b14621f4a5a420ab0615ba7f9184507.docx",
+  "ossWordOfdPath": "prod/20260326/3b14621f4a5a420ab0615ba7f9184507.ofd",
+  "ossWordOfdSize": 181477,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "dec497cbfa30446aaa8174d050123fb6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8316b38d029140acb4a3a5cd7d1ff513",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bbceaa7b210c4e9d911ac4f58cf78bfd",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e24fa9e255f8438a8f955e89c2903d98",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2026-03-26",
+ "sxrq": "2026-07-01",
+ "title": "广东省快递条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

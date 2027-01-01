@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817d2837d2017d30c6a432164b",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/7aa11c3524e3472488e34cfe8c052066.docx",
+  "ossWordOfdPath": "prod/20211020/7aa11c3524e3472488e34cfe8c052066.ofd",
+  "ossWordOfdSize": 118009,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0a447ec2b5f5c",
+   "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d30c6a432164b",
+   "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2021-10-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e4789e2c018bd",
+   "title": "长沙市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e4789ee5a49b7",
+   "title": "湖南省人民代表大会常务委员会关于批准《长沙市机动车和非道路移动机械排放污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e4789caea49b2",
+   "title": "关于《长沙市机动车和非道路移动机械排放污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e4789b6fd18b4",
+   "title": "湖南省人民代表大会法制委员会关于《长沙市机动车和非道路移动机械排放污染防治条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长沙市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2022-01-01",
+ "title": "长沙市机动车和非道路移动机械排放污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

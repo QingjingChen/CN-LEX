@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612827f6fc6ac5",
+ "ossFile": {
+  "ossWordPath": "prod/20160415/b509692cd6c24f90a4d82a82b996ba0a.docx",
+  "ossWordOfdPath": "prod/20160415/b509692cd6c24f90a4d82a82b996ba0a.ofd",
+  "ossWordOfdSize": 120209,
+  "ossPdfPath": "prod/20160415/b679be5610a34575b23ada63d5b7218d.pdf",
+  "ossPdfOfdPath": "prod/20160415/b679be5610a34575b23ada63d5b7218d.ofd",
+  "ossPdfOfdSize": 6508520
+ },
+ "xgwj": [
+  {
+   "bbbs": "de3b7015d4c546d68bd9a94fad08c465",
+   "title": "铜仁市人民代表大会关于修改《铜仁市地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967a7d8a6909fa",
+   "title": "铜仁市地方立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612827f6fc6ac5",
+   "title": "铜仁市地方立法条例",
+   "gbrq": "2016-04-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜仁市人民代表大会",
+ "gbrq": "2016-04-15",
+ "sxrq": null,
+ "title": "铜仁市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

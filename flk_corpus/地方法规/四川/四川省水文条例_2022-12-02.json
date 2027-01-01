@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181857bbb7601859b21d4453ed0",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/4080ab3ac31f4bf698043c9305fa7715.docx",
+  "ossWordOfdPath": "prod/20221202/4080ab3ac31f4bf698043c9305fa7715.ofd",
+  "ossWordOfdSize": 135912,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185a103c2d10440",
+   "title": "第十三届第132号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a1039d8303f8",
+   "title": "关于《四川省水文条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a103867a03f5",
+   "title": "四川省水文条例（草案修改稿）的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a1036a8203f2",
+   "title": "四川省人大法制委员会关于《四川省水文条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-01-01",
+ "title": "四川省水文条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

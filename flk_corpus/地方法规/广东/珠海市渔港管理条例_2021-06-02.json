@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80818179c0e42e0179efc4aae67667",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/a41a39be840641f89f21c6a4b95f5f0a.doc",
+  "ossWordOfdPath": "prod/20210602/a41a39be840641f89f21c6a4b95f5f0a.ofd",
+  "ossWordOfdSize": 140444,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179c0e42e0179efc4aae67667",
+   "title": "珠海市渔港管理条例",
+   "gbrq": "2021-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612829bd226c9d",
+   "title": "珠海市渔港管理条例",
+   "gbrq": "1999-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179f5dd9f017a198067883a88",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a19806b673a8a",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a19805dc52ad8",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a19805a0c3a82",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5da5e017a19806e033866",
+   "title": "决定草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a198071713a91",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a198075092ae5",
+   "title": "变通说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-06-02",
+ "title": "珠海市渔港管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

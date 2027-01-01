@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818c24da9e018ce6f6877e3978",
+ "ossFile": {
+  "ossWordPath": "prod/20231204/1968df97f51e4026a49c6c3c60456501.docx",
+  "ossWordOfdPath": "prod/20231204/1968df97f51e4026a49c6c3c60456501.ofd",
+  "ossWordOfdSize": 150466,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d4b6bbcd11858",
+   "title": "公告1",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d4b6b6033397f",
+   "title": "批准决定1",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4b6b96651853",
+   "title": "说明1",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4b6b84b83bae",
+   "title": "修改情况报告1",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4b6b72353bab",
+   "title": "审议结果报告1",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4b6bcfe5185b",
+   "title": "审查报告1",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2023-12-04",
+ "sxrq": "2024-01-01",
+ "title": "江门市华侨华人文化交流合作促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

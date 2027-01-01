@@ -1,0 +1,92 @@
+{
+ "bbbs": "4028abcc6127779301612865a9b72484",
+ "ossFile": {
+  "ossWordPath": "prod/20150724/eeafb91ac6f24de6b590a7aa3ac71e8c.docx",
+  "ossWordOfdPath": "prod/20150724/eeafb91ac6f24de6b590a7aa3ac71e8c.ofd",
+  "ossWordOfdSize": 93354,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce0ed018cce0179ae3426",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193d24ec9de1da7",
+   "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f4ee0be8c5a1a",
+   "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612865a9b72484",
+   "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+   "gbrq": "2015-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f26b5ba017f2adfc3b14618",
+   "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+   "gbrq": "2002-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283474017d456bdb20637b",
+   "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+   "gbrq": "1996-12-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181b7b80dc6107e",
+   "title": "公告第61号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b7b81f31090c",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省食盐加碘消除碘缺乏危害监督管理条例》等8部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b7b7ea540902",
+   "title": "决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b7b7d7f8108e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2015-07-24",
+ "sxrq": "2015-07-24",
+ "title": "河北省食盐加碘消除碘缺乏危害监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

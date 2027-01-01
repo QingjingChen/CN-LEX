@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181907350630190a667d4dd58a3",
+ "ossFile": {
+  "ossWordPath": "prod/20240611/b90602faf3c74ad19d586c2cfe2d0875.docx",
+  "ossWordOfdPath": "prod/20240611/b90602faf3c74ad19d586c2cfe2d0875.ofd",
+  "ossWordOfdSize": 159858,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190a667d4dd58a3",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2024-06-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fc4d2dde15b3",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2020-12-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282d185e704a",
+   "title": "阳泉市地方立法条例",
+   "gbrq": "2017-06-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193d3e5491a62e4",
+   "title": "阳泉市人大常委会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193d3e516e062ce",
+   "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193d3e5284d62d4",
+   "title": "省人大常委会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193d3e5360762db",
+   "title": "关于《阳泉市人民代表大会常务委员会关于修改阳泉市地方立法条例的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193d3e52f99636f",
+   "title": "阳泉市地方立法条例修改决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会",
+ "gbrq": "2024-06-11",
+ "sxrq": "2024-06-11",
+ "title": "阳泉市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

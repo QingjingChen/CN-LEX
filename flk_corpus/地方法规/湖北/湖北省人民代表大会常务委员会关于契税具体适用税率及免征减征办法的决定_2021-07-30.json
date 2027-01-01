@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817b826c87017b86b42a26074c",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/2be2ec53feb946c1a5bf57210934e7b3.doc",
+  "ossWordOfdPath": "prod/20210730/2be2ec53feb946c1a5bf57210934e7b3.ofd",
+  "ossWordOfdSize": 35652,
+  "ossPdfPath": "prod/20210730/d052dc8436ae4f469914d0fd154b6070.pdf",
+  "ossPdfOfdPath": "prod/20210730/d052dc8436ae4f469914d0fd154b6070.ofd",
+  "ossPdfOfdSize": 608067
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017ce4e3a8820502",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017ce4e3aac50522",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce4e3ad7804f3",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017ce4e3abd40525",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce4e3ae56050f",
+   "title": "审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-09-01",
+ "title": "湖北省人民代表大会常务委员会关于契税具体适用税率及免征减征办法的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

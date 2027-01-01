@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818199e72d6e019a24dd7a345a9f",
+ "ossFile": {
+  "ossWordPath": "prod/20250930/8c8281d9a07b4020806e2b24656d492e.docx",
+  "ossWordOfdPath": "prod/20250930/8c8281d9a07b4020806e2b24656d492e.ofd",
+  "ossWordOfdSize": 129301,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a2dc7469c4d23",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第80号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a2dc71bc84c14",
+   "title": "关于《四川省林木种子条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a2dc7057b4c12",
+   "title": "关于《四川省林木种子条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2025-09-30",
+ "sxrq": "2026-01-01",
+ "title": "四川省林木种子条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

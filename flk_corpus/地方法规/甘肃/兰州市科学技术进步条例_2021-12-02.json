@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817ddb1774017de4ee7702145e",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/17d4c138e6984d79af3d846f3c5a9499.docx",
+  "ossWordOfdPath": "prod/20211202/17d4c138e6984d79af3d846f3c5a9499.ofd",
+  "ossWordOfdSize": 135322,
+  "ossPdfPath": "prod/20211202/a2c360379077466f9f2e82cb5fadf16b.pdf",
+  "ossPdfOfdPath": "prod/20211202/a2c360379077466f9f2e82cb5fadf16b.ofd",
+  "ossPdfOfdSize": 3597768
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ddb1774017de4ee7702145e",
+   "title": "兰州市科学技术进步条例",
+   "gbrq": "2021-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612812529052e4",
+   "title": "兰州市科学技术进步条例",
+   "gbrq": "2015-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017edd4fc4900e96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edd4fd1050391",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edd3b37860352",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edd48ca75034c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017edd3b5ace0e5f",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017edd54f3be0e9a",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2021-12-02",
+ "title": "兰州市科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

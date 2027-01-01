@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819e48b493019ed9d137ae2a0e",
+ "ossFile": {
+  "ossWordPath": "prod/20260601/16b24dcd20474c4fa92cf2331d20af5f.docx",
+  "ossWordOfdPath": "prod/20260601/16b24dcd20474c4fa92cf2331d20af5f.ofd",
+  "ossWordOfdSize": 158152,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "155cb94534d745a6a9340949efc26fa7",
+   "title": "成都市第十八届人民代表大会常务委员会公告（第38号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "003da2fd147a4d869715a24fb2c15077",
+   "title": "四川省人民代表大会常务委员会关于批准《成都市住房租赁条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a703856f8b0489e89031a1b6d5fb8fc",
+   "title": "《成都市住房租赁条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5ab81b0e13d44f1b814f0d287f93294e",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-06-01",
+ "sxrq": "2026-08-01",
+ "title": "成都市住房租赁条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

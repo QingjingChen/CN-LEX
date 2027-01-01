@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816fbc57c10170a89af71743b8",
+ "ossFile": {
+  "ossWordPath": "prod/20191113/545b223f005542bead9f6abe66665f33.docx",
+  "ossWordOfdPath": "prod/20191113/545b223f005542bead9f6abe66665f33.ofd",
+  "ossWordOfdSize": 151939,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d5f7f94017d7f16e99b1767",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区房地产登记条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d30f4497216d6",
+   "title": "深圳经济特区房地产登记条例",
+   "gbrq": "2021-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170a89af71743b8",
+   "title": "深圳经济特区房地产登记条例",
+   "gbrq": "2019-11-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612874e42032cc",
+   "title": "深圳经济特区房地产登记条例",
+   "gbrq": "2013-02-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-11-13",
+ "sxrq": "2019-11-13",
+ "title": "深圳经济特区房地产登记条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

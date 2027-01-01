@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819b5e239c019b696903bf3a22",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/e56b76904abc4961aa42aa5fdd39fb77.docx",
+  "ossWordOfdPath": "prod/20251204/e56b76904abc4961aa42aa5fdd39fb77.ofd",
+  "ossWordOfdSize": 171732,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b5e239c019b696903bf3a22",
+   "title": "广东省宗教事务条例",
+   "gbrq": "2025-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081720827070172178b664306f6",
+   "title": "广东省宗教事务条例",
+   "gbrq": "2020-04-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612855889214ed",
+   "title": "广东省宗教事务条例",
+   "gbrq": "2012-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f1aed0ac7b7b4a4792886285b6ae681c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec0c07d9ce1d4ffda72e156bb5db64b7",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a943f7628fd4316a66d56fc8a1c1b0d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2fced71e4541476284c5df85f387f369",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fd14937957dd42488b8ab80595ff7c80",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2025-12-04",
+ "title": "广东省宗教事务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

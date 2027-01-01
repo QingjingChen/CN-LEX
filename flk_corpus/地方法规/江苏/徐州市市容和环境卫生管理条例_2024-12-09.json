@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181927f0e7b01941a8a0454622f",
+ "ossFile": {
+  "ossWordPath": "prod/20241209/a9e3fc39cca44526b4c48f4a9e991094.docx",
+  "ossWordOfdPath": "prod/20241209/a9e3fc39cca44526b4c48f4a9e991094.ofd",
+  "ossWordOfdSize": 193673,
+  "ossPdfPath": "prod/20241209/af440f02fd76466f87d26154af89a6fb.PDF",
+  "ossPdfOfdPath": "prod/20241209/af440f02fd76466f87d26154af89a6fb.ofd",
+  "ossPdfOfdSize": 7187741
+ },
+ "xgwj": [
+  {
+   "bbbs": "35deeadeb365422cb7edeb208062d006",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0806fc2210f59",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01941a8a0454622f",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2024-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf1bda5f3e10",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2018-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128173cd457d3",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2017-01-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01942b4fb4ed343a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b4f499e35a9",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b4fc91435b9",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b4fdefd343f",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b4ff4c63443",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2024-12-09",
+ "sxrq": "2025-02-01",
+ "title": "徐州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

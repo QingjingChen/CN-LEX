@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818191d616940191d999beed0875",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/dca129590094465394ec19c1e6bf682a.docx",
+  "ossWordOfdPath": "prod/20190928/dca129590094465394ec19c1e6bf682a.ofd",
+  "ossWordOfdSize": 115801,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d616940191d999beed0875",
+   "title": "江西省古树名木保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb64f7d00b1a",
+   "title": "江西省古树名木保护条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fc2bd73d26",
+   "title": "江西省古树名木保护条例",
+   "gbrq": "2004-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db1044019240cc721a3051",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019240ccaa443057",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923840a31223d8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019238409b0323d2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省古树名木保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

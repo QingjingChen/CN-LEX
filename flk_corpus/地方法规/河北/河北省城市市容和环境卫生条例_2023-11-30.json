@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818c24da9e018ca4f3af7c694f",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/f08711a9d93a4a1b92a858f132635e00.docx",
+  "ossWordOfdPath": "prod/20231130/f08711a9d93a4a1b92a858f132635e00.ofd",
+  "ossWordOfdSize": 199774,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8c08ad8a0f54f11a8ea6110b38dd8b6",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省大气污染防治条例》等十一部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0196e30833d7f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018ca4f3af7c694f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4ece97463582",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a72d30956",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2011-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d1192e5223c95",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d12eb2c4c5f5c",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省体育设施管理条例》等九部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d1192bef4601d",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈落实纾困惠企政策、保护和激发市场主体活力的决定〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省体育设施管理条例〉等九部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d1192ad765e28",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈落实纾困惠企政策、保护和激发市场主体活力的决定〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省体育设施管理条例〉等九部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2023-11-30",
+ "title": "河北省城市市容和环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

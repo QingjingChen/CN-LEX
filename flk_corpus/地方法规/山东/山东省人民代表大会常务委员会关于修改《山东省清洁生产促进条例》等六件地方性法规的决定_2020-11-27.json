@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff808181865edc140186d8920a3423b2",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/eaafb420f6304260a74c651a249a63b5.docx",
+  "ossWordOfdPath": "prod/20201127/eaafb420f6304260a74c651a249a63b5.ofd",
+  "ossWordOfdSize": 141221,
+  "ossPdfPath": "prod/20201127/435eb58a15584c969e64b163f3915225.pdf",
+  "ossPdfOfdPath": "prod/20201127/435eb58a15584c969e64b163f3915225.ofd",
+  "ossPdfOfdSize": 396214
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0186d89253142232",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d89263a823be",
+   "title": "关于《〈山东省清洁生产促进条例〉等六件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d892861c2478",
+   "title": "关于《〈山东省清洁生产促进条例〉等六件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebbcce73e2706",
+   "title": "泰山风景名胜区保护管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128885a9d3f96",
+   "title": "山东省劳动和社会保障监察条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbdc74ae2c3e",
+   "title": "山东省道路运输条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7a2a1087c",
+   "title": "山东省农业机械化促进条例"
+  },
+  {
+   "bbbs": "2c90e5b965c6ae130166d21c3db81028",
+   "title": "山东省水污染防治条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d9e4ea18cc",
+   "title": "山东省清洁生产促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2020-11-27",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省清洁生产促进条例》等六件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

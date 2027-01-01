@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181a9352f0181c839c6e84541",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/3b40083c157346e2a74c91e8f6bf44d0.docx",
+  "ossWordOfdPath": "prod/20220331/3b40083c157346e2a74c91e8f6bf44d0.ofd",
+  "ossWordOfdSize": 151903,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183647f6fbf03f0",
+   "title": "109号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183647f4a9c03e8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183647f59ce03eb",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183647f3d0c041c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-05-08",
+ "title": "四川省红十字会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,65 @@
+{
+ "bbbs": "e9b04749a08d4b1dbcdb7ecea19932ce",
+ "ossFile": {
+  "ossWordPath": "prod/20260611/6cd56c1b21da453a9e693a525f65a076.docx",
+  "ossWordOfdPath": "prod/20260611/6cd56c1b21da453a9e693a525f65a076.ofd",
+  "ossWordOfdSize": 113923,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "76e0203024034cb6a9ea6d80de8264ef",
+   "title": "长沙市人民代表大会常务委员会公告第5号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1657165089ae47b3a3451af876e8568a",
+   "title": "湖南省人民代表大会常务委员会关于批准《长沙市人民代表大会常务委员会关于修改〈长沙市城市管理条例〉〈长沙市轨道交通条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c103611556514dfb9f9f9bb28ebf5c43",
+   "title": "关于《长沙市人民代表大会常务委员会关于修改〈长沙市城市管理条例〉〈长沙市轨道交通条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae66a9878b384ddba329de84ed55fa73",
+   "title": "湖南省人民代表大会法制委员会关于《长沙市人民代表大会常务委员会关于修改〈长沙市城市管理条例〉〈长沙市轨道交通条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817d283474017d30aedba51528",
+   "title": "长沙市城市管理条例"
+  },
+  {
+   "bbbs": "ff808181842c261c018460a909ba0fca",
+   "title": "长沙市轨道交通条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "长沙市人民代表大会常务委员会",
+ "gbrq": "2026-06-11",
+ "sxrq": "2026-06-11",
+ "title": "长沙市人民代表大会常务委员会关于修改《长沙市城市管理条例》《长沙市轨道交通条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

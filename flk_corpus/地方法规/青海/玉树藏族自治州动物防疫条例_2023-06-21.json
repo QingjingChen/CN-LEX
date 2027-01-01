@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818188c8adb8018942f52ac72c8b",
+ "ossFile": {
+  "ossWordPath": "prod/20230621/20a15c2709594cd883a1ef51720bd411.docx",
+  "ossWordOfdPath": "prod/20230621/20a15c2709594cd883a1ef51720bd411.ofd",
+  "ossWordOfdSize": 123278,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b8a4f9034065c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8a4f773f2e77",
+   "title": "青海省人民代表大会常务委员会关于批准《玉树藏族自治州动物防疫条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b8a4f7fa30657",
+   "title": "关于《玉树藏族自治州动物防疫条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8a4f8a7c2e45",
+   "title": "青海省人大农牧委员会关于《玉树藏族自治州动物防疫条例》审议情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8a4f878b2e7a",
+   "title": "省人大农牧委员会关于《玉树藏族自治州动物防疫条例》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "玉树藏族自治州人民代表大会",
+ "gbrq": "2023-06-21",
+ "sxrq": "2023-07-01",
+ "title": "玉树藏族自治州动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818793dad60187976d360f1b78",
+ "ossFile": {
+  "ossWordPath": "prod/20230330/faeb480a66d541c1822223be34e0ac70.docx",
+  "ossWordOfdPath": "prod/20230330/faeb480a66d541c1822223be34e0ac70.ofd",
+  "ossWordOfdSize": 169983,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187976d360f1b78",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2023-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb44b7d401a5",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612867a4c32659",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2015-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187aa51ec3f002f",
+   "title": "修改决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187ac091e7f7114",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187ac09b4807124",
+   "title": "关于修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa51b54c0029",
+   "title": "关于修正草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2023-03-30",
+ "sxrq": "2023-03-30",
+ "title": "重庆市水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

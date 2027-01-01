@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081817c7932cd017c831dc37e381a",
+ "ossFile": {
+  "ossWordPath": "prod/20210817/ec84b5ca952f4b29b28d458ea1932c92.doc",
+  "ossWordOfdPath": "prod/20210817/ec84b5ca952f4b29b28d458ea1932c92.ofd",
+  "ossWordOfdSize": 167917,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d8b830d2896d45ccae22b1d176c296e3",
+   "title": "鄂州市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08df582a45fed",
+   "title": "鄂州市长港河保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c7932cd017c831dc37e381a",
+   "title": "鄂州市长港河保护条例",
+   "gbrq": "2021-08-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c9c88aa0e0df4",
+   "title": "鄂州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c8883040ee1",
+   "title": "湖北省人民代表大会常务委员会关于批准《鄂州市长港河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c88a6570dee",
+   "title": "鄂州市人民代表大会常务委员会关于《鄂州市长港河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9c8895ca0d82",
+   "title": "湖北省人民代表大会法制委员会关于《鄂州市长港河保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c88a4510dea",
+   "title": "湖北省人民代表大会法制委员会关于《鄂州市长港河保护条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c88916e0eec",
+   "title": "湖北省人民代表大会常务委员会关于鄂州市人民代表大会常务委员会报请批准《鄂州市长港河保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c8893c30ef2",
+   "title": "鄂州市人民代表大会常务委员会关于报请批准《鄂州市长港河保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂州市人民代表大会常务委员会",
+ "gbrq": "2021-08-17",
+ "sxrq": "2021-10-01",
+ "title": "鄂州市长港河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

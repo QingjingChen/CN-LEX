@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cdf7ad0dfa",
+ "ossFile": {
+  "ossWordPath": "prod/20130531/035133ff39cd44fd81be4c14757e93f6.docx",
+  "ossWordOfdPath": "prod/20130531/035133ff39cd44fd81be4c14757e93f6.ofd",
+  "ossWordOfdSize": 89903,
+  "ossPdfPath": "prod/20130531/fab16177f64c40d18a2904af635e656a.pdf",
+  "ossPdfOfdPath": "prod/20130531/fab16177f64c40d18a2904af635e656a.ofd",
+  "ossPdfOfdSize": 254140
+ },
+ "xgwj": [
+  {
+   "bbbs": "fcf222642af941128521d37a0cf907f7",
+   "title": "贵州省人民代表大会常务委员会议事规则修正案"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901958ecc16107124",
+   "title": "贵州省人民代表大会常务委员会议事规则",
+   "gbrq": "2022-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cdf7ad0dfa",
+   "title": "贵州省人民代表大会常务委员会议事规则",
+   "gbrq": "2013-05-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2013-05-31",
+ "sxrq": null,
+ "title": "贵州省人民代表大会常务委员会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

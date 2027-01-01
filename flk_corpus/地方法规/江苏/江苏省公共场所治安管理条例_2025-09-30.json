@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818199e72aa4019a520ccf131ff8",
+ "ossFile": {
+  "ossWordPath": "prod/20250930/735d5f1baeca40c1ad8611bfdb7aa405.docx",
+  "ossWordOfdPath": "prod/20250930/735d5f1baeca40c1ad8611bfdb7aa405.ofd",
+  "ossWordOfdSize": 131272,
+  "ossPdfPath": "prod/20250930/9d592b9f72fc4c92aadd6454255b8cfb.PDF",
+  "ossPdfOfdPath": "prod/20250930/9d592b9f72fc4c92aadd6454255b8cfb.ofd",
+  "ossPdfOfdSize": 3597455
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a520ccf131ff8",
+   "title": "江苏省公共场所治安管理条例",
+   "gbrq": "2025-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb2ccc247c26",
+   "title": "江苏省公共场所治安管理条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283658687633",
+   "title": "江苏省公共场所治安管理条例",
+   "gbrq": "2009-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a8134c04b13df",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a813482d813ae",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a8134cccc13ec",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a8134c73713e6",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-09-30",
+ "sxrq": "2025-09-30",
+ "title": "江苏省公共场所治安管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f40c4d3417",
+ "ossFile": {
+  "ossWordPath": "prod/20160729/08fa42563a1940b9828532b7bfccf34f.docx",
+  "ossWordOfdPath": "prod/20160729/08fa42563a1940b9828532b7bfccf34f.ofd",
+  "ossWordOfdSize": 130132,
+  "ossPdfPath": "prod/20160729/df9afad5c2624972a879f9ecd12f35e7.pdf",
+  "ossPdfOfdPath": "prod/20160729/df9afad5c2624972a879f9ecd12f35e7.ofd",
+  "ossPdfOfdSize": 4053286
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181a8104b0181a93d3c1e012e",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生态保护红线管理规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181951d9b0181a8bc79664369",
+   "title": "海南省生态保护红线管理规定",
+   "gbrq": "2022-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f40c4d3417",
+   "title": "海南省生态保护红线管理规定",
+   "gbrq": "2016-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2016-07-29",
+ "sxrq": "2016-09-01",
+ "title": "海南省生态保护红线管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

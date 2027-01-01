@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161288e6e9844c3",
+ "ossFile": {
+  "ossWordPath": "prod/20170519/f86dc92a4cf349d5a8876c4d7d6320b4.docx",
+  "ossWordOfdPath": "prod/20170519/f86dc92a4cf349d5a8876c4d7d6320b4.ofd",
+  "ossWordOfdSize": 126164,
+  "ossPdfPath": "prod/20170519/cc03bcf542034ad3956ce91b4b797177.pdf",
+  "ossPdfOfdPath": "prod/20170519/cc03bcf542034ad3956ce91b4b797177.ofd",
+  "ossPdfOfdSize": 335891
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818234ccb5018238192b850117",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会人事任免办法》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818180a2250181939b63a90a19",
+   "title": "山东省人民代表大会代表建议、批评和意见办理工作条例",
+   "gbrq": "2022-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288e6e9844c3",
+   "title": "山东省人民代表大会代表建议、批评和意见办理工作条例",
+   "gbrq": "2017-05-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288854653f92",
+   "title": "山东省人民代表大会代表建议、批评和意见办理工作条例",
+   "gbrq": "2005-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2017-05-19",
+ "sxrq": "2017-05-19",
+ "title": "山东省人民代表大会代表建议、批评和意见办理工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

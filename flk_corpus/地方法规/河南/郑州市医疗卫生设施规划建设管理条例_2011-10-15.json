@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c8e74f09be",
+ "ossFile": {
+  "ossWordPath": "prod/20111015/1fac15fe5fb947eb8da3e83fc991fa5f.docx",
+  "ossWordOfdPath": "prod/20111015/1fac15fe5fb947eb8da3e83fc991fa5f.ofd",
+  "ossWordOfdSize": 94192,
+  "ossPdfPath": "prod/20111015/e553531809554c5dbe1d80793bef50a9.pdf",
+  "ossPdfOfdPath": "prod/20111015/e553531809554c5dbe1d80793bef50a9.ofd",
+  "ossPdfOfdSize": 255422
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd357022f0c94ef2910e8401655e8c7b",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市城市公有房屋管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019a81affd6116a5",
+   "title": "郑州市医疗卫生设施规划建设管理条例",
+   "gbrq": "2025-11-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c8e74f09be",
+   "title": "郑州市医疗卫生设施规划建设管理条例",
+   "gbrq": "2011-10-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2011-10-15",
+ "sxrq": null,
+ "title": "郑州市医疗卫生设施规划建设管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

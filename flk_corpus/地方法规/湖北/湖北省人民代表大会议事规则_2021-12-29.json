@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817e581772017e66cbf0376660",
+ "ossFile": {
+  "ossWordPath": "prod/20211229/73d1087db4f54793aa9f83e2077567df.doc",
+  "ossWordOfdPath": "prod/20211229/73d1087db4f54793aa9f83e2077567df.ofd",
+  "ossWordOfdSize": 149649,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e581772017e66cbf0376660",
+   "title": "湖北省人民代表大会议事规则",
+   "gbrq": "2021-12-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285b032b1a5f",
+   "title": "湖北省人民代表大会议事规则",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee79299e91ded",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee792a8111cf5",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee792c29919db",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee792d2d71dfb",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee792ae371cf7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee792bb1d1df5",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会",
+ "gbrq": "2021-12-29",
+ "sxrq": "2021-12-29",
+ "title": "湖北省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

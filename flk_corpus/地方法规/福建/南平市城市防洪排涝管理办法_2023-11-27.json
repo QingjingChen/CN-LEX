@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24df58018c67ded1146b69",
+ "ossFile": {
+  "ossWordPath": "prod/20231127/95c3680a30034d96adb52d47cd8ba8d0.docx",
+  "ossWordOfdPath": "prod/20231127/95c3680a30034d96adb52d47cd8ba8d0.ofd",
+  "ossWordOfdSize": 165825,
+  "ossPdfPath": "prod/20231127/ec101e6d87544b20b23ba23430996613.pdf",
+  "ossPdfOfdPath": "prod/20231127/ec101e6d87544b20b23ba23430996613.ofd",
+  "ossPdfOfdSize": 296765
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c8f72139a2167",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8f72282e216b",
+   "title": "福建省人民代表大会常务委员会关于批准《南平市城市防洪排涝管理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8f723c20216c",
+   "title": "关于《南平市城市防洪排涝管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8f725542216e",
+   "title": "关于《福州市古树名木保护管理办法》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南平市人民代表大会常务委员会",
+ "gbrq": "2023-11-27",
+ "sxrq": "2024-03-01",
+ "title": "南平市城市防洪排涝管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

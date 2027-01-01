@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b97f40487c20",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/624c0e51755942eb846ec6f0c29e3645.docx",
+  "ossWordOfdPath": "prod/20200820/624c0e51755942eb846ec6f0c29e3645.ofd",
+  "ossWordOfdSize": 129166,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b97f40487c20",
+   "title": "广州市邮政管理条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285276e4122a",
+   "title": "广州市邮政管理条例",
+   "gbrq": "2016-08-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6e5670d96d2940bbbe3e91a66b720f60",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7a3deb0185db488e838b8ef527e00069",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "37258295eb504cbdae9b56d506ec1b47",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9aa9e008e335420ba9e1e1292ae746bd",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b49139b78b04409d95c47fb2d7ddefcf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1d48fc339a24b568a1562f6a44deab8",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市邮政管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

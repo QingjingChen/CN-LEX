@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f12760193f799ac115fe3",
+ "ossFile": {
+  "ossWordPath": "prod/20241125/8b816992fd8549108e2387170af81fe8.docx",
+  "ossWordOfdPath": "prod/20241125/8b816992fd8549108e2387170af81fe8.ofd",
+  "ossWordOfdSize": 130659,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194451174d2039b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944511c3e403a6",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市古树名木保护条例》的决定 ",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019445119be203a1",
+   "title": "关于《聊城市古树名木保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944511b06647f1",
+   "title": "关于《聊城市古树名木保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2024-11-25",
+ "sxrq": "2025-01-01",
+ "title": "聊城市古树名木保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

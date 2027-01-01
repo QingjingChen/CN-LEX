@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364d9f601837cce2ec333d9",
+ "ossFile": {
+  "ossWordPath": "prod/20220805/1c7fb04b47044837a4ae64b042503276.docx",
+  "ossWordOfdPath": "prod/20220805/1c7fb04b47044837a4ae64b042503276.ofd",
+  "ossWordOfdSize": 116033,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "69c11f6b29c44dd78f24f021ea1d0d88",
+   "title": "内江市人民代表大会常务委员会关于修改《内江市生活垃圾管理条例》、《内江市甜城湖保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0429757a4551d",
+   "title": "内江市甜城湖保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f601837cce2ec333d9",
+   "title": "内江市甜城湖保护条例",
+   "gbrq": "2022-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282fb8be7337",
+   "title": "内江市甜城湖保护条例",
+   "gbrq": "2017-12-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183d08e9d513903",
+   "title": "市州公告-内江市甜城湖保护条例",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d08e681138f7",
+   "title": "批准决定-内江市甜城湖保护条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d08e83d938fc",
+   "title": "条例说明-内江市甜城湖保护条例",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d08e768438ce",
+   "title": "审议报告-内江市甜城湖保护条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内江市人民代表大会常务委员会",
+ "gbrq": "2022-08-05",
+ "sxrq": "2022-09-01",
+ "title": "内江市甜城湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

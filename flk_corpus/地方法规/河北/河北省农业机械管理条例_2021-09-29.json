@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cbadfae017ccb152a794ff4",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/3458c143fad241a49b337015eac0c3e0.docx",
+  "ossWordOfdPath": "prod/20210929/3458c143fad241a49b337015eac0c3e0.ofd",
+  "ossWordOfdSize": 142068,
+  "ossPdfPath": "prod/20210929/e9f85a22065943e7ac0b79519a76469e.pdf",
+  "ossPdfOfdPath": "prod/20210929/e9f85a22065943e7ac0b79519a76469e.ofd",
+  "ossPdfOfdSize": 1580260
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017ccb152a794ff4",
+   "title": "河北省农业机械管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128607d7d1f9a",
+   "title": "河北省农业机械管理条例",
+   "gbrq": "2016-09-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d13bd23d817fa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bd29e317fc",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff57951d54a0",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13bd146c0f1b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13bd08e00f1a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

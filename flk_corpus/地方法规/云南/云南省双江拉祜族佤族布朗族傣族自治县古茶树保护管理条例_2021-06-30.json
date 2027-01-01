@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817a8ab2c4017a98dc79cc13b9",
+ "ossFile": {
+  "ossWordPath": "prod/20210630/b3f6e82ede614292a7101aa2ce03c8d4.docx",
+  "ossWordOfdPath": "prod/20210630/b3f6e82ede614292a7101aa2ce03c8d4.ofd",
+  "ossWordOfdSize": 83847,
+  "ossPdfPath": "prod/20210630/9565c631b1744205aa148032509a82f2.pdf",
+  "ossPdfOfdPath": "prod/20210630/9565c631b1744205aa148032509a82f2.ofd",
+  "ossPdfOfdSize": 242230
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ac24bda017ac8701fad2ada",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac25198017ac87018c12981",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac24e08017ac8701b832a3f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ac24bda017ac87017912ad2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "双江拉祜族佤族布朗族傣族常委会",
+ "gbrq": "2021-06-30",
+ "sxrq": "2021-07-01",
+ "title": "云南省双江拉祜族佤族布朗族傣族自治县古茶树保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

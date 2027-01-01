@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760192b322b6bf1984",
+ "ossFile": {
+  "ossWordPath": "prod/20241001/c452e85f88fc4e7484037639dd8a75c2.docx",
+  "ossWordOfdPath": "prod/20241001/c452e85f88fc4e7484037639dd8a75c2.ofd",
+  "ossWordOfdSize": 151617,
+  "ossPdfPath": "prod/20241001/933d2e7af3944ea28657bdb99fb2732c.PDF",
+  "ossPdfOfdPath": "prod/20241001/933d2e7af3944ea28657bdb99fb2732c.ofd",
+  "ossPdfOfdSize": 6011258
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b322b6bf1984",
+   "title": "淮安市人民代表大会常务委员会关于加强安全生产管理的决定",
+   "gbrq": "2024-10-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5d4d80176d696cdb8030d",
+   "title": "淮安市人民代表大会常务委员会关于加强安全生产管理的决定",
+   "gbrq": "2020-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192daf9171f410b",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市人民代表大会常务委员会关于加强安全生产管理的决定》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192daf902b241f6",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市人民代表大会常务委员会关于加强安全生产管理的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192daf91d7c4204",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市人民代表大会常务委员会关于加强安全生产管理的决定》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192daf923bf4112",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市人民代表大会常务委员会关于加强安全生产管理的决定》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192daf928a04116",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市人民代表大会常务委员会关于加强安全生产管理的决定》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2024-10-01",
+ "sxrq": "2024-10-01",
+ "title": "淮安市人民代表大会常务委员会关于加强安全生产管理的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

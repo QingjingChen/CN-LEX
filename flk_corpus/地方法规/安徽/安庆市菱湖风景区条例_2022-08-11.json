@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818182fddabe01831c0ab43c6150",
+ "ossFile": {
+  "ossWordPath": "prod/20220811/e78699f74b8e4333b8c38d4d16ac0db5.doc",
+  "ossWordOfdPath": "prod/20220811/e78699f74b8e4333b8c38d4d16ac0db5.ofd",
+  "ossWordOfdSize": 131878,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "440ecf99853b461da435c82a069a5499",
+   "title": "安庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a56da7a5c95",
+   "title": "安庆市菱湖风景区条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182fddabe01831c0ab43c6150",
+   "title": "安庆市菱湖风景区条例",
+   "gbrq": "2022-08-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183bb9818662b5b",
+   "title": "安庆市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183bb97e66e2c80",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183bb98006d2b57",
+   "title": "关于《安庆市菱湖风景区条例》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183bb97f4192b52",
+   "title": "审查结果的报告-安庆市菱湖风景区条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183bb98237a2be1",
+   "title": "关于《安庆市菱湖风景区条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安庆市人民代表大会常务委员会",
+ "gbrq": "2022-08-11",
+ "sxrq": "2022-10-01",
+ "title": "安庆市菱湖风景区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

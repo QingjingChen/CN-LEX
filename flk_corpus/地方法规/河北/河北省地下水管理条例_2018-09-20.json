@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb688822730168a71023330861",
+ "ossFile": {
+  "ossWordPath": "prod/20180920/e7ebb44affca484299db32fafdc13c5e.docx",
+  "ossWordOfdPath": "prod/20180920/e7ebb44affca484299db32fafdc13c5e.ofd",
+  "ossWordOfdSize": 166505,
+  "ossPdfPath": "prod/20180920/d773ebcd803c4e5aaea15c0bec33e754.pdf",
+  "ossPdfOfdPath": "prod/20180920/d773ebcd803c4e5aaea15c0bec33e754.ofd",
+  "ossPdfOfdSize": 723204
+ },
+ "xgwj": [
+  {
+   "bbbs": "96a5550d2cc5403d8c78662cd4fcfef3",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省水污染防治条例》等九部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15360dec634b6",
+   "title": "河北省地下水管理条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb688822730168a71023330861",
+   "title": "河北省地下水管理条例",
+   "gbrq": "2018-09-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281346de53d2",
+   "title": "河北省地下水管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2018-09-20",
+ "sxrq": "2018-11-01",
+ "title": "河北省地下水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

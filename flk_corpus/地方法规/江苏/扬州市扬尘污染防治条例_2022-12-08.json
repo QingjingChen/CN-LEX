@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181857bbb760185852718e612d6",
+ "ossFile": {
+  "ossWordPath": "prod/20221208/e07766d21f9c4597aa34e35c6113b5a4.doc",
+  "ossWordOfdPath": "prod/20221208/e07766d21f9c4597aa34e35c6113b5a4.ofd",
+  "ossWordOfdSize": 162133,
+  "ossPdfPath": "prod/20221208/10b17ece98284534af534a9d2268bcee.PDF",
+  "ossPdfOfdPath": "prod/20221208/10b17ece98284534af534a9d2268bcee.ofd",
+  "ossPdfOfdSize": 5304025
+ },
+ "xgwj": [
+  {
+   "bbbs": "d81936928ff04dc5ac56e108aa5ce1bf",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084e4bf9e2852",
+   "title": "扬州市扬尘污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb760185852718e612d6",
+   "title": "扬州市扬尘污染防治条例",
+   "gbrq": "2022-12-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181858634d901858f966153024d",
+   "title": "扬州市扬尘污染防治条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858f967476024f",
+   "title": "扬州市扬尘污染防治条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858f969b810234",
+   "title": "扬州市扬尘污染防治条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858f9686820231",
+   "title": "扬州市扬尘污染防治条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2022-12-08",
+ "sxrq": "2023-02-01",
+ "title": "扬州市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

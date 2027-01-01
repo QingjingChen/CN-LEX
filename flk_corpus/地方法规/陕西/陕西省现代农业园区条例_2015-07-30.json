@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e48fe12396",
+ "ossFile": {
+  "ossWordPath": "prod/20150730/c937fb8f6eb64595adefab4515c4a56c.docx",
+  "ossWordOfdPath": "prod/20150730/c937fb8f6eb64595adefab4515c4a56c.ofd",
+  "ossWordOfdSize": 157559,
+  "ossPdfPath": "prod/20150730/44462f127f08410588be69dd50c0338e.pdf",
+  "ossPdfOfdPath": "prod/20150730/44462f127f08410588be69dd50c0338e.ofd",
+  "ossPdfOfdSize": 6561314
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017434cbf2d7008a",
+   "title": "陕西省现代农业园区条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e48fe12396",
+   "title": "陕西省现代农业园区条例",
+   "gbrq": "2015-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2015-07-30",
+ "sxrq": "2016-01-01",
+ "title": "陕西省现代农业园区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

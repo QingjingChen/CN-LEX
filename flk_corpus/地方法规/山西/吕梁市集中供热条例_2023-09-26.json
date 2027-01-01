@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818bd27b26018bea74b0df5dbb",
+ "ossFile": {
+  "ossWordPath": "prod/20230926/d15e1d55e8744c2f817caaf42f1f0f0b.docx",
+  "ossWordOfdPath": "prod/20230926/d15e1d55e8744c2f817caaf42f1f0f0b.ofd",
+  "ossWordOfdSize": 170970,
+  "ossPdfPath": "prod/20230926/8c160a702906428a8af16f49dd65ce12.pdf",
+  "ossPdfOfdPath": "prod/20230926/8c160a702906428a8af16f49dd65ce12.ofd",
+  "ossPdfOfdSize": 656091
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bf10623fa6a4b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bf1062d306a4e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bf105d9b16a31",
+   "title": "关于批准《吕梁市集中供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bf105e3a06a36",
+   "title": "关于批准《吕梁市集中供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bf10603a26998",
+   "title": "关于《吕梁市集中供热条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bf1060ae7699c",
+   "title": "关于《吕梁市集中供热条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bf105ef406994",
+   "title": "吕梁市人大法制委员会关于《吕梁市集中供热条例（草案）》修改情况及审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bf105f5ac6a3e",
+   "title": "吕梁市人大法制委员会关于《吕梁市集中供热条例（草案）》修改情况及审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吕梁市人民代表大会常务委员会",
+ "gbrq": "2023-09-26",
+ "sxrq": "2023-11-01",
+ "title": "吕梁市集中供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

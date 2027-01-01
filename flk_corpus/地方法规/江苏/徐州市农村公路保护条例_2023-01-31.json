@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181865494e9018657fe68483d72",
+ "ossFile": {
+  "ossWordPath": "prod/20230131/66b0407cf71e4a1fabd7c097e5edef48.doc",
+  "ossWordOfdPath": "prod/20230131/66b0407cf71e4a1fabd7c097e5edef48.ofd",
+  "ossWordOfdSize": 141179,
+  "ossPdfPath": "prod/20230131/de7c944fc46247d5aa9e55585648da00.PDF",
+  "ossPdfOfdPath": "prod/20230131/de7c944fc46247d5aa9e55585648da00.ofd",
+  "ossPdfOfdSize": 3715377
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181865494e9018657fe68483d72",
+   "title": "徐州市农村公路保护条例",
+   "gbrq": "2023-01-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c4448b0528",
+   "title": "徐州市农村公路保护条例",
+   "gbrq": "2010-10-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab01866d829e2001fb",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401866d824d8f01f3",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601866d82ab380200",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601866d82ba360205",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601866d82c90a0208",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2023-01-31",
+ "sxrq": "2023-03-01",
+ "title": "徐州市农村公路保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

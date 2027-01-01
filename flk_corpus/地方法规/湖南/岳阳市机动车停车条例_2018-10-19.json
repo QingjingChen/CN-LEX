@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb681ce128016859a7b1530ee0",
+ "ossFile": {
+  "ossWordPath": "prod/20181019/f6a9e402a3794f0f83b56667932934c0.docx",
+  "ossWordOfdPath": "prod/20181019/f6a9e402a3794f0f83b56667932934c0.ofd",
+  "ossWordOfdSize": 137866,
+  "ossPdfPath": "prod/20181019/ddb7b39c63284fb0a193debbd945a69d.pdf",
+  "ossPdfOfdPath": "prod/20181019/ddb7b39c63284fb0a193debbd945a69d.ofd",
+  "ossPdfOfdSize": 184804
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017e47b94a344b82",
+   "title": "岳阳市人民代表大会常务委员会关于修改《岳阳市机动车停车条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d31014da21790",
+   "title": "岳阳市机动车停车条例",
+   "gbrq": "2021-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb681ce128016859a7b1530ee0",
+   "title": "岳阳市机动车停车条例",
+   "gbrq": "2018-10-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "岳阳市人民代表大会常务委员会",
+ "gbrq": "2018-10-19",
+ "sxrq": "2019-05-01",
+ "title": "岳阳市机动车停车条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

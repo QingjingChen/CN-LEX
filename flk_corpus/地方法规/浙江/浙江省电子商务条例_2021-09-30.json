@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817c92e0b4017ca1e037b705bd",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/0273cdf7235744e7bc0129c76672104e.docx",
+  "ossWordOfdPath": "prod/20210930/0273cdf7235744e7bc0129c76672104e.ofd",
+  "ossWordOfdSize": 129505,
+  "ossPdfPath": "prod/20210930/4a2250d8e8df4d01885df8582af56e9e.pdf",
+  "ossPdfOfdPath": "prod/20210930/4a2250d8e8df4d01885df8582af56e9e.ofd",
+  "ossPdfOfdSize": 1938512
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017ce9089e7009b5",
+   "title": "浙江省电子商务条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce9089c10098b",
+   "title": "关于《浙江省电子商务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce9089b130989",
+   "title": "关于《浙江省电子商务条例（草案二次审议稿）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2022-03-01",
+ "title": "浙江省电子商务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

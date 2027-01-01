@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808172b5f6e30172bb06c448034a",
+ "ossFile": {
+  "ossWordPath": "prod/20200424/5f55d17d0f8a4d57b85e55859dde3404.doc",
+  "ossWordOfdPath": "prod/20200424/5f55d17d0f8a4d57b85e55859dde3404.ofd",
+  "ossWordOfdSize": 158534,
+  "ossPdfPath": "prod/20200424/0395d15d8a4c4565aafbb598bf7ed9c4.pdf",
+  "ossPdfOfdPath": "prod/20200424/0395d15d8a4c4565aafbb598bf7ed9c4.ofd",
+  "ossPdfOfdSize": 295101
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c71687894d44d9eb3843a43fcb31de4",
+   "title": "呼伦贝尔市人民代表大会常务委员会关于修改《呼伦贝尔市大气污染防治条例》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056f1eaf1370b",
+   "title": "呼伦贝尔市集中式饮用水水源保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f6e30172bb06c448034a",
+   "title": "呼伦贝尔市集中式饮用水水源保护条例",
+   "gbrq": "2020-04-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼伦贝尔市人民代表大会常务委员会",
+ "gbrq": "2020-04-24",
+ "sxrq": "2020-06-01",
+ "title": "呼伦贝尔市集中式饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff808081777d07c50177c9d5bb454fee",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/95e44700cf48454a8390578697f0f1d4.doc",
+  "ossWordOfdPath": "prod/20210122/95e44700cf48454a8390578697f0f1d4.ofd",
+  "ossWordOfdSize": 164846,
+  "ossPdfPath": "prod/20210122/2891ac5b172041c5b9593e2f9211c83f.pdf",
+  "ossPdfOfdPath": "prod/20210122/2891ac5b172041c5b9593e2f9211c83f.ofd",
+  "ossPdfOfdSize": 554071
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040cf87607d84",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081777d07c50177c9d5bb454fee",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2021-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280fa8aa5015",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2015-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181dc5a45702205",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc5a5b6b2158",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc5acfb82215",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc5a839e220b",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc5a9604215e",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc5abbba1aa7",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc5a6feb2208",
+   "title": "湖北省人民政府关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省城镇供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

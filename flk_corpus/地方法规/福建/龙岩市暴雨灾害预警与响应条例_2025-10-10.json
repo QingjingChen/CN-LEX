@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72c4f019a0605cece753e",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/ab30366d2d4f4bfebb11ee15a019c009.docx",
+  "ossWordOfdPath": "prod/20251010/ab30366d2d4f4bfebb11ee15a019c009.ofd",
+  "ossWordOfdSize": 180242,
+  "ossPdfPath": "prod/20251010/3fdb5330782e4789b335f3c25a4f71ae.pdf",
+  "ossPdfOfdPath": "prod/20251010/3fdb5330782e4789b335f3c25a4f71ae.ofd",
+  "ossPdfOfdSize": 327031
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a24c4e0004754",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c4e6794759",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市暴雨灾害预警与响应条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c4ef634681",
+   "title": "关于《龙岩市暴雨灾害预警与响应条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c4f6cb475d",
+   "title": "关于《泉州市社会信用条例》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-12-01",
+ "title": "龙岩市暴雨灾害预警与响应条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

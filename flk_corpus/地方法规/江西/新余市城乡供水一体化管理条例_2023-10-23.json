@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818c0fb653018c13b7b85a0b77",
+ "ossFile": {
+  "ossWordPath": "prod/20231023/5b7f2c47980949eda680008ec3e5731b.docx",
+  "ossWordOfdPath": "prod/20231023/5b7f2c47980949eda680008ec3e5731b.ofd",
+  "ossWordOfdSize": 130649,
+  "ossPdfPath": "prod/20231023/903f6820554c442fb1b97dd50fae0f06.pdf",
+  "ossPdfOfdPath": "prod/20231023/903f6820554c442fb1b97dd50fae0f06.ofd",
+  "ossPdfOfdSize": 797067
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c1e2930da085c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1e28e35f0846",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1e2915260880",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1e28fe49087a",
+   "title": "草案二次审议稿修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1e29084d087d",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1e28f0dd084a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1e293c9b085f",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1e29488b0863",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新余市人民代表大会常务委员会",
+ "gbrq": "2023-10-23",
+ "sxrq": "2024-01-01",
+ "title": "新余市城乡供水一体化管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

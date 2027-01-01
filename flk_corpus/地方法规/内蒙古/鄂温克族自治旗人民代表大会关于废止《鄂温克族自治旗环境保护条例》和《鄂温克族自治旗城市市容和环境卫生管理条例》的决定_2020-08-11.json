@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817bbfcb02017bbfd6374f0000",
+ "ossFile": {
+  "ossWordPath": "prod/20200811/7003e58a45aa46c1ad389147893bd86e.doc",
+  "ossWordOfdPath": "prod/20200811/7003e58a45aa46c1ad389147893bd86e.ofd",
+  "ossWordOfdSize": 28423,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817bbfc60a017bbfd643ad0006",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9bbb3f080dea",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bbfd646930006",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bbfd649010009",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bbfd64b88000b",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bbfd64e80000a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128262005689e",
+   "title": "鄂温克族自治旗环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128146a025502",
+   "title": "鄂温克族自治旗城市市容和环境卫生管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "鄂温克族自治旗人民代表大会",
+ "gbrq": "2020-08-11",
+ "sxrq": "2020-08-11",
+ "title": "鄂温克族自治旗人民代表大会关于废止《鄂温克族自治旗环境保护条例》和《鄂温克族自治旗城市市容和环境卫生管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

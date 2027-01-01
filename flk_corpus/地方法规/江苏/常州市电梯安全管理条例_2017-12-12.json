@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282c79596f94",
+ "ossFile": {
+  "ossWordPath": "prod/20171212/93f1152c581641a2ac9ecb56b7d8a35f.doc",
+  "ossWordOfdPath": "prod/20171212/93f1152c581641a2ac9ecb56b7d8a35f.ofd",
+  "ossWordOfdSize": 191623,
+  "ossPdfPath": "prod/20171212/d1fa663cd359461dbe94779b7d6892f0.PDF",
+  "ossPdfOfdPath": "prod/20171212/d1fa663cd359461dbe94779b7d6892f0.ofd",
+  "ossPdfOfdSize": 6901726
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cc75d4a017cde73db1d0dd0",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca25a70017ca6a7f72f0f08",
+   "title": "常州市电梯安全管理条例",
+   "gbrq": "2021-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c79596f94",
+   "title": "常州市电梯安全管理条例",
+   "gbrq": "2017-12-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2017-12-12",
+ "sxrq": "2018-03-01",
+ "title": "常州市电梯安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

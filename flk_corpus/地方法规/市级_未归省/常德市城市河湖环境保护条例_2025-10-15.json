@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819a7c996b019a962b0648520b",
+ "ossFile": {
+  "ossWordPath": "prod/20251015/0c36a53b4c764bd2a9e6d672d36d65ce.docx",
+  "ossWordOfdPath": "prod/20251015/0c36a53b4c764bd2a9e6d672d36d65ce.ofd",
+  "ossWordOfdSize": 150873,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "56b935060988466baea827fb0855a00d",
+   "title": "常德市人民代表大会常务委员会关于修改《常德市城市河湖环境保护条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0610792580516",
+   "title": "常德市城市河湖环境保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819a7c996b019a962b0648520b",
+   "title": "常德市城市河湖环境保护条例",
+   "gbrq": "2025-10-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010162504b23201e53",
+   "title": "常德市城市河湖环境保护条例",
+   "gbrq": "2017-06-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "20c4cf9605834d128cce77db8475b00b",
+   "title": "常德市人民代表大会常务委员会公告（第4号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a3b0053d56748ec8c514fe92f474b2e",
+   "title": "常德市人民代表大会常务委员会关于修改《常德市人民代表大会及其常务委员会制定地方性法规条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a94cf282fb6e4f5a924441419fec52bb",
+   "title": "湖南省人民代表大会常务委员会关于批准《常德市人民代表大会常务委员会关于修改常德市人民代表大会及其常务委员会制定地方性法规条例等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f9c7d8ff672b48379cb240193fbfbc71",
+   "title": "关于《常德市人民代表大会常务委员会关于修改〈常德市人民代表大会及其常务委员会制定地方性法规条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aec13e0d67474e4e8d180778bfa05d8f",
+   "title": "湖南省人民代表大会法制委员会关于《常德市人民代表大会常务委员会关于修改〈常德市人民代表大会及其常务委员会制定地方性法规条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常德市人民代表大会常务委员会",
+ "gbrq": "2025-10-15",
+ "sxrq": "2025-10-15",
+ "title": "常德市城市河湖环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

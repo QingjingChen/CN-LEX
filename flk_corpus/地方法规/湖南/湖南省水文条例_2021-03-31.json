@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817bc30062017bc3094595003f",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/d8f063dfad614316bccf92fff6376c18.docx",
+  "ossWordOfdPath": "prod/20210331/d8f063dfad614316bccf92fff6376c18.ofd",
+  "ossWordOfdSize": 116032,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819878641401987ea93f5938ad",
+   "title": "湖南省水文条例",
+   "gbrq": "2025-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bc30062017bc3094595003f",
+   "title": "湖南省水文条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612812fd785384",
+   "title": "湖南省水文条例",
+   "gbrq": "2006-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c118946a028b3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c1185186c28ee",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c118917b628ab",
+   "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c1188ecff290d",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省水文条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

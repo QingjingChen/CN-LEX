@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a08551f7ab2e65",
+ "ossFile": {
+  "ossWordPath": "prod/20260803/9a258da11a814e0bbb721352bd11e0bc.docx",
+  "ossWordOfdPath": "prod/20260803/9a258da11a814e0bbb721352bd11e0bc.ofd",
+  "ossWordOfdSize": 157282,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08551f7ab2e65",
+   "title": "阜阳市饮用水水源保护条例",
+   "gbrq": "2026-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a9a3557017aa29e586c2835",
+   "title": "阜阳市饮用水水源保护条例",
+   "gbrq": "2021-06-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8961ee7e8291433e82f5356661b2de3c",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "47020adca7994671b9f07821265b31c7",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "76d30163bc33457bb243d603a604ec91",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ce985715a1f54c41906f6316e2fe9092",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a42b5b757ab4276b6e6c6b31e1532a4",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e20a9b6692654b5598ce63223620bde7",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-03",
+ "sxrq": "2026-08-15",
+ "title": "阜阳市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

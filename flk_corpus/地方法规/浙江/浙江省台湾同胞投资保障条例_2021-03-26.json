@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80808177e75f880178d9abfa3a1f7e",
+ "ossFile": {
+  "ossWordPath": "prod/20210326/4e3db838720f4d468ac1478ec200b543.docx",
+  "ossWordOfdPath": "prod/20210326/4e3db838720f4d468ac1478ec200b543.ofd",
+  "ossWordOfdSize": 120014,
+  "ossPdfPath": "prod/20210326/ce17d1f54b4b4ad68bff79020a7ac068.pdf",
+  "ossPdfOfdPath": "prod/20210326/ce17d1f54b4b4ad68bff79020a7ac068.ofd",
+  "ossPdfOfdSize": 3324516
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178d9abfa3a1f7e",
+   "title": "浙江省台湾同胞投资保障条例",
+   "gbrq": "2021-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161289283c84921",
+   "title": "浙江省台湾同胞投资保障条例",
+   "gbrq": "2017-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285c40171b85",
+   "title": "浙江省台湾同胞投资保障条例",
+   "gbrq": "2009-12-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d3844b9dd4e03",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d3844c1604e06",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d3844d3b045b9",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d3844cdac412e",
+   "title": "关于修改《浙江省防震减灾条例》等十件地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-03-26",
+ "sxrq": "2021-03-26",
+ "title": "浙江省台湾同胞投资保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

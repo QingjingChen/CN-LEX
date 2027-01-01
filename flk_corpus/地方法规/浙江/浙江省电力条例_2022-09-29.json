@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818364da140183e4a4dae806b8",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/6701e818f4cf42f983d9a4cba99f6c13.docx",
+  "ossWordOfdPath": "prod/20220929/6701e818f4cf42f983d9a4cba99f6c13.ofd",
+  "ossWordOfdSize": 228775,
+  "ossPdfPath": "prod/20220929/928b5f451d9a494b9a9928d502b194d2.pdf",
+  "ossPdfOfdPath": "prod/20220929/928b5f451d9a494b9a9928d502b194d2.ofd",
+  "ossPdfOfdSize": 3932642
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101842d60be08136b",
+   "title": "浙江省电力条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d60af071369",
+   "title": "浙江省电力条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d609eab1365",
+   "title": "浙江省电力条例（审议结果报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2023-01-01",
+ "title": "浙江省电力条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

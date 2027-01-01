@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc61277793016127d308aa1242",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/ff05a5969d244afb96340dd753a7ad94.docx",
+  "ossWordOfdPath": "prod/19700101/ff05a5969d244afb96340dd753a7ad94.ofd",
+  "ossWordOfdSize": 101298,
+  "ossPdfPath": "prod/19700101/89f6063eb7b247b199362af08b78e3d5.pdf",
+  "ossPdfOfdPath": "prod/19700101/89f6063eb7b247b199362af08b78e3d5.ofd",
+  "ossPdfOfdSize": 1471760
+ },
+ "xgwj": [
+  {
+   "bbbs": "f5fbb1f63d9d441a97468a17351edfee",
+   "title": "云南省大理白族自治州人民代表大会关于废止《云南省大理白族自治州流动人口计划生育管理条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b568aaac3119f",
+   "title": "云南省大理白族自治州人民代表大会关于废止《云南省大理白族自治州流动人口计划生育管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b568ac0fa1123",
+   "title": "云南省大理白族自治州人民代表大会关于废止《云南省大理白族自治州流动人口计划生育管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大理白族自治州人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "云南省大理白族自治州流动人口计划生育管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

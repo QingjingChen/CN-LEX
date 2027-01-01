@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbc1c7c424c3",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/5442d6c7638c4ad489c4643345e1e554.docx",
+  "ossWordOfdPath": "prod/20181129/5442d6c7638c4ad489c4643345e1e554.ofd",
+  "ossWordOfdSize": 153225,
+  "ossPdfPath": "prod/20181129/614ac964981541539bf0dc1c71b0c935.pdf",
+  "ossPdfOfdPath": "prod/20181129/614ac964981541539bf0dc1c71b0c935.ofd",
+  "ossPdfOfdSize": 599817
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019300d636934736",
+   "title": "贵州省森林防火条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbc1c7c424c3",
+   "title": "贵州省森林防火条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c553ba0629",
+   "title": "贵州省森林防火条例",
+   "gbrq": "2013-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省森林防火条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

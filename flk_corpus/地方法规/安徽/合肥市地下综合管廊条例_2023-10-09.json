@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b6b8423018b847d11b2529c",
+ "ossFile": {
+  "ossWordPath": "prod/20231009/bc9b1eea5962402d9125e069e545e4d2.docx",
+  "ossWordOfdPath": "prod/20231009/bc9b1eea5962402d9125e069e545e4d2.ofd",
+  "ossWordOfdSize": 124293,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b9fa3ff293f66",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9fa3aa9a3f59",
+   "title": "关于批准《合肥市地下综合管廊条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9fa3d90d1747",
+   "title": "关于《合肥市地下综合管廊条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9fa3c9e93f2a",
+   "title": "合肥市地下综合管廊条例审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9fa411d13f69",
+   "title": "合肥市地下综合管廊-常委会审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2023-10-09",
+ "sxrq": "2024-01-01",
+ "title": "合肥市地下综合管廊条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

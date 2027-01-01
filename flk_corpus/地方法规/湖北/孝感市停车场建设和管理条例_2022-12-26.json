@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181844230ec01857a715a0527f1",
+ "ossFile": {
+  "ossWordPath": "prod/20221226/c4491b11dcab4a53a71d86817c5dbd23.doc",
+  "ossWordOfdPath": "prod/20221226/c4491b11dcab4a53a71d86817c5dbd23.ofd",
+  "ossWordOfdSize": 150777,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "131cc4db7fc744f695c2e64fc5c7070f",
+   "title": "孝感市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a71e9cbbc04d6",
+   "title": "孝感市停车场建设和管理条例",
+   "gbrq": "2025-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01857a715a0527f1",
+   "title": "孝感市停车场建设和管理条例",
+   "gbrq": "2022-12-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181858634d90185911ca1740358",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d90185911c629b0351",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d90185911c7bcc0353",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c60185911cb3050336",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c60185911cc4de0338",
+   "title": "审议情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d90185911cd7e80362",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c60185911ce9da033c",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "孝感市人民代表大会常务委员会",
+ "gbrq": "2022-12-26",
+ "sxrq": "2023-03-01",
+ "title": "孝感市停车场建设和管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

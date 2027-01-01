@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181971b83ab0197b0e612f90208",
+ "ossFile": {
+  "ossWordPath": "prod/20250610/9f4e3098b38542049b4c179f34012763.docx",
+  "ossWordOfdPath": "prod/20250610/9f4e3098b38542049b4c179f34012763.ofd",
+  "ossWordOfdSize": 157498,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197b0e612f90208",
+   "title": "贵阳市科技创新促进条例",
+   "gbrq": "2025-06-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364da140183c9d2929979c1",
+   "title": "贵阳市科技创新促进条例",
+   "gbrq": "2021-06-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612822d96364d9",
+   "title": "贵阳市科技创新促进条例",
+   "gbrq": "2011-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198a2b3a51003d0",
+   "title": "《贵阳市科技创新促进条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198a2b3bb1003d3",
+   "title": "贵州省人民代表大会常务委员会关于批准《贵阳市科技创新促进条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198a2b3d1d803d6",
+   "title": "关于《贵阳市科技创新促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198a2b3e65f03f1",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市科技创新促进条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198a2b3fc4703dd",
+   "title": "关于《贵阳市科技创新促进条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2025-06-10",
+ "sxrq": "2025-09-01",
+ "title": "贵阳市科技创新促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

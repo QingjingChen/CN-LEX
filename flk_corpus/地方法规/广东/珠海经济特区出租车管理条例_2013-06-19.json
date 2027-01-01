@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283085167410",
+ "ossFile": {
+  "ossWordPath": "prod/20130619/7c18cdb3e85b4612bc27f3352b6a3a8a.docx",
+  "ossWordOfdPath": "prod/20130619/7c18cdb3e85b4612bc27f3352b6a3a8a.ofd",
+  "ossWordOfdSize": 174893,
+  "ossPdfPath": "prod/20130619/63c80096f4d945de87e2eb2ece26e181.pdf",
+  "ossPdfOfdPath": "prod/20130619/63c80096f4d945de87e2eb2ece26e181.ofd",
+  "ossPdfOfdSize": 461649
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cac3b2d017cbb79b0251662",
+   "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区出租车管理条例》等四项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f24f0172d9f04f0910af",
+   "title": "珠海经济特区出租车管理条例",
+   "gbrq": "2020-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283085167410",
+   "title": "珠海经济特区出租车管理条例",
+   "gbrq": "2013-06-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2013-06-19",
+ "sxrq": null,
+ "title": "珠海经济特区出租车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

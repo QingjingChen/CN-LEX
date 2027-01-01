@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a084f8bb591004",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/d6b6952b90324c1aadff19d0e35364da.docx",
+  "ossWordOfdPath": "prod/20260810/d6b6952b90324c1aadff19d0e35364da.ofd",
+  "ossWordOfdSize": 127625,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084f8bb591004",
+   "title": "合肥市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817dc2ae9c017dc61a9bc30783",
+   "title": "合肥市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2021-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c13ce3075ce147a8aafb792144252052",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "752048fd10e74902b8fde22b1d8c3067",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2bafebbccbd14587aeb58eebd659ee67",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "381000cbe84b4d31b51a18ba282b9a1f",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "453b354e775b42fdbddf552f15eda177",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4e77c39c2da4596952ef316631b7a01",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "合肥市机动车和非道路移动机械排放污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

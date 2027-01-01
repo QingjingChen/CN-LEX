@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e671492594",
+ "ossFile": {
+  "ossWordPath": "prod/20160531/4cad1e8612014b40928082d4390592b6.docx",
+  "ossWordOfdPath": "prod/20160531/4cad1e8612014b40928082d4390592b6.ofd",
+  "ossWordOfdSize": 180582,
+  "ossPdfPath": "prod/20160531/da743f9366f04941ae7f029bb6e98327.pdf",
+  "ossPdfOfdPath": "prod/20160531/da743f9366f04941ae7f029bb6e98327.ofd",
+  "ossPdfOfdSize": 5096838
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865edc140186d8aa01f32459",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市田庄水库保护管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179faa403017a18b5d0971730",
+   "title": "淄博市院前医疗急救管理条例",
+   "gbrq": "2021-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e671492594",
+   "title": "淄博市院前医疗急救管理条例",
+   "gbrq": "2016-05-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2016-05-31",
+ "sxrq": null,
+ "title": "淄博市院前医疗急救管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

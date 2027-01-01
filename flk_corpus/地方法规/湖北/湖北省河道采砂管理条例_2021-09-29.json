@@ -1,0 +1,116 @@
+{
+ "bbbs": "ff8081817cbae136017cc5eab87737b8",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/e119378cfe4c4aa5983a31c86142b171.doc",
+  "ossWordOfdPath": "prod/20210929/e119378cfe4c4aa5983a31c86142b171.ofd",
+  "ossWordOfdSize": 155964,
+  "ossPdfPath": "prod/20210929/bbbe498b4b8249c08e20e232e16a85dd.pdf",
+  "ossPdfOfdPath": "prod/20210929/bbbe498b4b8249c08e20e232e16a85dd.ofd",
+  "ossPdfOfdSize": 4467855
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b962dcb8b79402891240a7b6764d264",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040d1d91651bc",
+   "title": "湖北省河道采砂管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c0185528916db6416",
+   "title": "湖北省河道采砂管理条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017cc5eab87737b8",
+   "title": "湖北省河道采砂管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5fee801730f18aa1527f4",
+   "title": "湖北省河道采砂管理条例",
+   "gbrq": "2020-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166b85b6e9d08f5",
+   "title": "湖北省河道采砂管理条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceadf89017cff44cacc16fd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff44c9f116fa",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc41bf4520d0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff44cdcd175b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff44cd731705",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff44cf8d175d",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff44d0d71760",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省河道采砂管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

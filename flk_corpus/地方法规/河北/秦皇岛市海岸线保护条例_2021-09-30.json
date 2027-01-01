@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817cbadfae017ccb36e1f153bc",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/2cc3ece9c4ac48c1b723abecf18d824d.docx",
+  "ossWordOfdPath": "prod/20210930/2cc3ece9c4ac48c1b723abecf18d824d.ofd",
+  "ossWordOfdSize": 134958,
+  "ossPdfPath": "prod/20210930/ac216922db614c53bf3da69a6c8175bf.pdf",
+  "ossPdfOfdPath": "prod/20210930/ac216922db614c53bf3da69a6c8175bf.ofd",
+  "ossPdfOfdSize": 212648
+ },
+ "xgwj": [
+  {
+   "bbbs": "87c292eef329401d8ba216689177c4e4",
+   "title": "秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a27da099d80cf1",
+   "title": "秦皇岛市海岸线保护条例",
+   "gbrq": "2026-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150458d019169ae5ef6390e",
+   "title": "秦皇岛市海岸线保护条例",
+   "gbrq": "2024-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbadfae017ccb36e1f153bc",
+   "title": "秦皇岛市海岸线保护条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d325011853b30",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d324fe4273b26",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d324ffc7243a1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d324ff2ab43a0",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-12-01",
+ "title": "秦皇岛市海岸线保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

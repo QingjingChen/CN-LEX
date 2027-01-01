@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54ab801a05be7d71c5921",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/d8461cf5b5564340ab468032738e2ad7.docx",
+  "ossWordOfdPath": "prod/20260731/d8461cf5b5564340ab468032738e2ad7.ofd",
+  "ossWordOfdSize": 175884,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05be7d71c5921",
+   "title": "湖南省水污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601946d2de7d804e1",
+   "title": "湖南省水污染防治条例",
+   "gbrq": "2024-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8fad8e91994b47d79261869f785af346",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第85号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6970f727565f4a07a04999a27485d04b",
+   "title": "湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "634109b2c5e947498d7c0fed03122c34",
+   "title": "关于《湖南省人民代表大会常务委员会关于修改、废止分地方性规和有关决定的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1e15965f74b494a9b0b6fd3b0786a4d",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "湖南省水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

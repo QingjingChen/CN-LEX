@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817db1b755017db848e45e1685",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/ea626bafabac47ad910e5840a5799c2b.doc",
+  "ossWordOfdPath": "prod/20211126/ea626bafabac47ad910e5840a5799c2b.ofd",
+  "ossWordOfdSize": 131305,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea1a501818fb9e96000f1",
+   "title": "呼和浩特市人民代表大会常务委员会关于废止《呼和浩特市户外广告管理条例》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817db1b755017db848e45e1685",
+   "title": "呼和浩特市户外广告管理条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128932aa449c4",
+   "title": "呼和浩特市户外广告管理条例",
+   "gbrq": "2012-05-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181802d2a8001803b40037e00df",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d285301803b402a8c00f0",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803b40321500ef",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803b40150a00e6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803b401bf400f8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803b40233d00fc",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-11-26",
+ "title": "呼和浩特市户外广告管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817dfa1225017e0019e93f19fa",
+ "ossFile": {
+  "ossWordPath": "prod/20211127/109adbd3fc7944009b1ecba134a843cc.doc",
+  "ossWordOfdPath": "prod/20211127/109adbd3fc7944009b1ecba134a843cc.ofd",
+  "ossWordOfdSize": 133630,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e38f2af8214ff",
+   "title": "河南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38f2a36114f9",
+   "title": "关于《河南省教育督导条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38f29e70460e",
+   "title": "关于《河南省教育督导条例（草案）》审议修改情况的报告 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e38f2980f4761",
+   "title": "关于《河南省教育督导条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38f2b6091503",
+   "title": "关于《河南省教育督导条例（草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2021-11-27",
+ "sxrq": "2022-03-01",
+ "title": "河南省教育督导条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

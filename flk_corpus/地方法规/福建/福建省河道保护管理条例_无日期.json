@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f3826a337d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/c47001a1a3c5407aa0ea0742aab5a8f2.docx",
+  "ossWordOfdPath": "prod/19700101/c47001a1a3c5407aa0ea0742aab5a8f2.ofd",
+  "ossWordOfdSize": 165730,
+  "ossPdfPath": "prod/19700101/e9143490253a4be2b1c1deba613c4a95.pdf",
+  "ossPdfOfdPath": "prod/19700101/e9143490253a4be2b1c1deba613c4a95.ofd",
+  "ossPdfOfdSize": 412168
+ },
+ "xgwj": [
+  {
+   "bbbs": "48283cf32e3449e4a5ec2b91d168e3eb",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省生态环境保护条例》等十五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a046c1d7086af2",
+   "title": "福建省河道保护管理条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3826a337d",
+   "title": "福建省河道保护管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "福建省河道保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817b39cfd9017b4cec109c10b2",
+ "ossFile": {
+  "ossWordPath": "prod/20210226/9e8cd9738b8c4e90bf9e8c380801734e.docx",
+  "ossWordOfdPath": "prod/20210226/9e8cd9738b8c4e90bf9e8c380801734e.ofd",
+  "ossWordOfdSize": 171929,
+  "ossPdfPath": "prod/20210226/67eaa6408cda42ee82e6915ba22b2e45.pdf",
+  "ossPdfOfdPath": "prod/20210226/67eaa6408cda42ee82e6915ba22b2e45.ofd",
+  "ossPdfOfdSize": 579863
+ },
+ "xgwj": [
+  {
+   "bbbs": "0f0b138f1c2e43e1bfe5ab5e96c7873f",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市非机动车安全管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818fe2c823018ff218bdad3dd4",
+   "title": "上海市非机动车安全管理条例",
+   "gbrq": "2024-05-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b39cfd9017b4cec109c10b2",
+   "title": "上海市非机动车安全管理条例",
+   "gbrq": "2021-02-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b4e92cc017b53c9c9600187",
+   "title": "上海市人民代表大会常务委员会公告（第六十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b53c9c6f30185",
+   "title": "关于《上海市非机动车安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e7fa6017b53c9c55d017d",
+   "title": "上海市人民代表大会法制委员会关于《上海市非机动车安全管理条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e7fa6017b53c9c68c0182",
+   "title": "上海市人民代表大会法制委员会关于《上海市非机动车安全管理条例（草案）》（修改二稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e7fa6017b53c9c41d0179",
+   "title": "上海市人民代表大会法制委员会关于《上海市非机动车安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b53c9cb20015a",
+   "title": "上海市人民代表大会监察和司法委员会关于《上海市非机动车安全管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-02-26",
+ "sxrq": "2021-05-01",
+ "title": "上海市非机动车安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182b59eac0182c43b98761450",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/78f31594f1e74690a37a8caabf914dec.docx",
+  "ossWordOfdPath": "prod/20220728/78f31594f1e74690a37a8caabf914dec.ofd",
+  "ossWordOfdSize": 135414,
+  "ossPdfPath": "prod/20220728/d707c6e68f5843ab8e816cc8a65cb955.pdf",
+  "ossPdfOfdPath": "prod/20220728/d707c6e68f5843ab8e816cc8a65cb955.ofd",
+  "ossPdfOfdSize": 2757147
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182d39f527b02ea",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d39f941302d8",
+   "title": "关于《山东省人工影响天气管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d39fd01002de",
+   "title": "关于《山东省人工影响天气管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5cec0182d39fb2750322",
+   "title": "关于《山东省人工影响天气管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "山东省人工影响天气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

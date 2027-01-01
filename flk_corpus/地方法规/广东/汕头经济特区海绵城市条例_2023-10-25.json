@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818ba42296018bb1d17a155631",
+ "ossFile": {
+  "ossWordPath": "prod/20231025/dc3d4b231cf544b7a0799114f9fba429.docx",
+  "ossWordOfdPath": "prod/20231025/dc3d4b231cf544b7a0799114f9fba429.ofd",
+  "ossWordOfdSize": 137683,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c1f985deb0b1c",
+   "title": "汕头市第十五届人民代表大会常务委员会公告（第32号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1f986de70b1f",
+   "title": "汕头市第十五届人民代表大会常务委员会公告（第32号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1f98318f0b13",
+   "title": "关于《汕头经济特区海绵城市规划建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1f9821200af4",
+   "title": "汕头市人民代表大会法制委员会关于《汕头经济特区海绵城市规划建设条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2023-10-25",
+ "sxrq": "2023-12-01",
+ "title": "汕头经济特区海绵城市条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

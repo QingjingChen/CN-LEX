@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817d283474017d35f937e337c0",
+ "ossFile": {
+  "ossWordPath": "prod/20000927/32482338f9c9451f931c7f7e0891abb3.docx",
+  "ossWordOfdPath": "prod/20000927/32482338f9c9451f931c7f7e0891abb3.ofd",
+  "ossWordOfdSize": 128003,
+  "ossPdfPath": "prod/20000927/92797951d364431480dd26242977827f.pdf",
+  "ossPdfOfdPath": "prod/20000927/92797951d364431480dd26242977827f.ofd",
+  "ossPdfOfdSize": 5839673
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb401902ee7f69e1381",
+   "title": "河北省实施《中华人民共和国森林法》办法",
+   "gbrq": "2024-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819014ec3f019052b3363c0dd1",
+   "title": "河北省实施《中华人民共和国森林法》办法",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612878170935f6",
+   "title": "河北省实施《中华人民共和国森林法》办法",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283474017d35f937e337c0",
+   "title": "河北省实施《中华人民共和国森林法》办法",
+   "gbrq": "2000-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a236a01806e97882c0c71",
+   "title": "公告43号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001806e9774ea0cf6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01806e976cae0c69",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01806e9763650c67",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2000-09-27",
+ "sxrq": "2000-09-27",
+ "title": "河北省实施《中华人民共和国森林法》办法",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

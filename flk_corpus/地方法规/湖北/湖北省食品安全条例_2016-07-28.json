@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc61277793016128045f9e45fb",
+ "ossFile": {
+  "ossWordPath": "prod/20160728/a308d002c17e43c795182f15da8bd44b.docx",
+  "ossWordOfdPath": "prod/20160728/a308d002c17e43c795182f15da8bd44b.ofd",
+  "ossWordOfdSize": 217610,
+  "ossPdfPath": "prod/20160728/daa0279e4c014fa0a7a9b1375c5bfae8.pdf",
+  "ossPdfOfdPath": "prod/20160728/daa0279e4c014fa0a7a9b1375c5bfae8.ofd",
+  "ossPdfOfdSize": 455560
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017bed82ef640530",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及优化营商环境省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040daa5e57e73",
+   "title": "湖北省食品安全条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b826c87017b86f63c9a0989",
+   "title": "湖北省食品安全条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f6e301730ec84c202991",
+   "title": "湖北省食品安全条例",
+   "gbrq": "2020-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128045f9e45fb",
+   "title": "湖北省食品安全条例",
+   "gbrq": "2016-07-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2016-07-28",
+ "sxrq": "2016-12-01",
+ "title": "湖北省食品安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

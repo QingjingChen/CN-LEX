@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280d68634ddd",
+ "ossFile": {
+  "ossWordPath": "prod/20090924/fc118a9a3dda4fb38bc197e58bf8536e.docx",
+  "ossWordOfdPath": "prod/20090924/fc118a9a3dda4fb38bc197e58bf8536e.ofd",
+  "ossWordOfdSize": 116341,
+  "ossPdfPath": "prod/20090924/bcdb3afd6ece4b53a4da5a5ae1651ad5.pdf",
+  "ossPdfOfdPath": "prod/20090924/bcdb3afd6ece4b53a4da5a5ae1651ad5.ofd",
+  "ossPdfOfdSize": 160165
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb124ebba5a94",
+   "title": "湖北省涉案财物价格鉴证条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d68634ddd",
+   "title": "湖北省涉案财物价格鉴证条例",
+   "gbrq": "2009-09-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2009-09-24",
+ "sxrq": "2009-12-01",
+ "title": "湖北省涉案财物价格鉴证条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

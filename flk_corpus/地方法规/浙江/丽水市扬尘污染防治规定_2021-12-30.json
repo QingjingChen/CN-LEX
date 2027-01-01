@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e3404aa017e4715d5d51c91",
+ "ossFile": {
+  "ossWordPath": "prod/20211230/3e868ffe20e9436fb9615796c21a453c.docx",
+  "ossWordOfdPath": "prod/20211230/3e868ffe20e9436fb9615796c21a453c.ofd",
+  "ossWordOfdSize": 136762,
+  "ossPdfPath": "prod/20211230/4e7589895f784cb09eb39f45f1f1054f.pdf",
+  "ossPdfOfdPath": "prod/20211230/4e7589895f784cb09eb39f45f1f1054f.ofd",
+  "ossPdfOfdSize": 339334
+ },
+ "xgwj": [
+  {
+   "bbbs": "c67e5a68b10e49469bb91ba2957d43f2",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市城市市容和环境卫生管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a215bc218056a0",
+   "title": "丽水市扬尘污染防治规定",
+   "gbrq": "2026-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e3404aa017e4715d5d51c91",
+   "title": "丽水市扬尘污染防治规定",
+   "gbrq": "2021-12-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e52d692b55038",
+   "title": "丽水市扬尘污染防治规定(公告)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e52d672ed4eb3",
+   "title": "丽水市扬尘污染防治规定(批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e52d6824b4eb7",
+   "title": "丽水市扬尘污染防治规定（草案说明)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e52d67ac71db9",
+   "title": "关于《衢州市工业固体废物管理若干规定》等两件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽水市人民代表大会常务委员会",
+ "gbrq": "2021-12-30",
+ "sxrq": "2022-03-01",
+ "title": "丽水市扬尘污染防治规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

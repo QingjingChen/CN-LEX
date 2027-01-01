@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec069b8947bb3",
+ "ossFile": {
+  "ossWordPath": "prod/20170731/fbe14cf8d7b8418c9b13f2df07f8a5e8.docx",
+  "ossWordOfdPath": "prod/20170731/fbe14cf8d7b8418c9b13f2df07f8a5e8.ofd",
+  "ossWordOfdSize": 136211,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ae5d1e289c614ad5b92cafec08beeaa0",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760194d9fb9234620c",
+   "title": "安徽省气象管理条例",
+   "gbrq": "2024-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec069b8947bb3",
+   "title": "安徽省气象管理条例",
+   "gbrq": "2017-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128442d8303a0",
+   "title": "安徽省气象管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2017-07-31",
+ "sxrq": "2017-07-31",
+ "title": "安徽省气象管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816facb59c016fb2685b4f09fb",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/92d9a1f3f33649acb56b8b2d27fba73b.doc",
+  "ossWordOfdPath": "prod/20191129/92d9a1f3f33649acb56b8b2d27fba73b.ofd",
+  "ossWordOfdSize": 162005,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e5cb0ba69515f",
+   "title": "湖北省人民代表大会常务委员会关于修改《湖北省人口与计划生育条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03292cb22257d",
+   "title": "湖北省村民委员会选举办法 ",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ddb1774017ddc2eabf90322",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2685b4f09fb",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285d26181c62",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2011-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2019-11-29",
+ "title": "湖北省村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

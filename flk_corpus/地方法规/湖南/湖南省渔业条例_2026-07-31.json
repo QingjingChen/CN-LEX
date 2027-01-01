@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a0477feb0b3711",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/7decb276392244c8bd5644137aaefa14.docx",
+  "ossWordOfdPath": "prod/20260731/7decb276392244c8bd5644137aaefa14.ofd",
+  "ossWordOfdSize": 144697,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0477feb0b3711",
+   "title": "湖南省渔业条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f12760193f26410c94c7c",
+   "title": "湖南省渔业条例",
+   "gbrq": "2024-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612888b4063fc9",
+   "title": "湖南省渔业条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4c068a21d29a49b2a27154abdaa757ce",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第85号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "563c639e0fc84d108e5254e175060850",
+   "title": "湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ce4cdeac9e8c48ffa1286e944820a8d8",
+   "title": "关于《湖南省人民代表大会常务委员会关于修改、废止分地方性规和有关决定的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2ecb9a5ff98d4e8f80cbc5fef665b69c",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "湖南省渔业条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,95 @@
+{
+ "bbbs": "ff8081818e750bc6018ef43dd7652672",
+ "ossFile": {
+  "ossWordPath": "prod/20240402/6a8595af2f224f759d9f411ba7248c2b.docx",
+  "ossWordOfdPath": "prod/20240402/6a8595af2f224f759d9f411ba7248c2b.ofd",
+  "ossWordOfdSize": 188894,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019666b2e8d34b72",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2025-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef43dd7652672",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2024-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e5815dc017e7b5390b446e4",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f457fc14f26b6",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2019-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612825a90d6813",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2004-08-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f09646184691b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f56c769c00dd0",
+   "title": "长春市人民代表大会常务委员会关于修改和废止《长春市森林资源管理条例》等8件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f096421fa69c7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f09644e0669cd",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f096438646913",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2024-04-02",
+ "sxrq": "2024-04-02",
+ "title": "长春市森林资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

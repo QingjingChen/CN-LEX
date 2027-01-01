@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181a22bcb4901a282d4c5094e4e",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/cbb408af7a9f449891b4facc6b4042e8.docx",
+  "ossWordOfdPath": "prod/20261127/cbb408af7a9f449891b4facc6b4042e8.ofd",
+  "ossWordOfdSize": 198404,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a282d4c5094e4e",
+   "title": "北京市公园条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eee51e95a06ef",
+   "title": "北京市公园条例",
+   "gbrq": "2019-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "44441440ab504947b707582f707a2439",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9fbc18742f6141579b736aabc9aa7bb1",
+   "title": "修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5fc451684e554a309cd7f7cc65c7d8dd",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf0a855177ad4fcc96acc9e2f5fecd3b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ab2d79f1e0d94804b87ca383fd6c20df",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ddde8b30d3f24083a7e1d2fdc8151c68",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2027-04-01",
+ "title": "北京市公园条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

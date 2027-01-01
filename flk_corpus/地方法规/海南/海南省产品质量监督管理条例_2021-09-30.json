@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff8081817cbae136017ccc1c75f655c7",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/765a1680720d49d49faa7cc29a80dd3e.docx",
+  "ossWordOfdPath": "prod/20210930/765a1680720d49d49faa7cc29a80dd3e.ofd",
+  "ossWordOfdSize": 126004,
+  "ossPdfPath": "prod/20210930/75e32935ebaf44eaadd3b67e8b947f24.pdf",
+  "ossPdfOfdPath": "prod/20210930/75e32935ebaf44eaadd3b67e8b947f24.ofd",
+  "ossPdfOfdSize": 746709
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccc1c75f655c7",
+   "title": "海南省产品质量监督管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612870549f2e6d",
+   "title": "海南省产品质量监督管理条例",
+   "gbrq": "2012-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d2c0932b526bb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2c093c95227c",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a6dc9afa04ef",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2c0926312fb5",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2c09202d2275",
+   "title": "产品质量监管条例（修正）初审意见（常委会）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2c0918a82271",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e99a6201403c5",
+   "title": "产品质量监管条例（修正）初审意见（常委会）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省产品质量监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

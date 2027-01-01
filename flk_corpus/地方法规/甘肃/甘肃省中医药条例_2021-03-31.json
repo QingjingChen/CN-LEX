@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181799df6140179a289579a0951",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/1ab1a646ccb54c6bb99e71b019e6209c.docx",
+  "ossWordOfdPath": "prod/20210331/1ab1a646ccb54c6bb99e71b019e6209c.ofd",
+  "ossWordOfdSize": 152054,
+  "ossPdfPath": "prod/20210331/ae67f01888a7432a907ae7510426db8a.pdf",
+  "ossPdfOfdPath": "prod/20210331/ae67f01888a7432a907ae7510426db8a.ofd",
+  "ossPdfOfdSize": 502233
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179da134a72560e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179da1346eb20cb",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179da134d1b20d2",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da13435c5606",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-07-01",
+ "title": "甘肃省中医药条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

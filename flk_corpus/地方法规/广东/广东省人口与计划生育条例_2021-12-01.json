@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081817fb1209d017fb5c92e623844",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/f8485451b32c467392ab4beb7ac4ae4a.docx",
+  "ossWordOfdPath": "prod/20211201/f8485451b32c467392ab4beb7ac4ae4a.ofd",
+  "ossWordOfdSize": 161427,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fb1209d017fb5c92e623844",
+   "title": "广东省人口与计划生育条例",
+   "gbrq": "2021-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301766ab7b06f7eca",
+   "title": "广东省人口与计划生育条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f21a161016f2242b270033d",
+   "title": "广东省人口与计划生育条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a01643ed34083777e",
+   "title": "广东省人口与计划生育条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf2e4eb54170",
+   "title": "广东省人口与计划生育条例",
+   "gbrq": "2016-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fc00b061f1696",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fc00b0e192ad3",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fc00b1f3d2ad5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fc00b16cc1698",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2021-12-01",
+ "title": "广东省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181a22bc20001a27db507f00d60",
+ "ossFile": {
+  "ossWordPath": "prod/20261201/0b5c3aec378242d3a45beaf6d000d925.docx",
+  "ossWordOfdPath": "prod/20261201/0b5c3aec378242d3a45beaf6d000d925.ofd",
+  "ossWordOfdSize": 220656,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27db507f00d60",
+   "title": "唐山市生态环境保护条例",
+   "gbrq": "2026-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844232f70185763f26d15d3d",
+   "title": "唐山市生态环境保护条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d760bb7c14b84c03ab6d32fe715a5c7c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac69dd5590c34da4b7e27a38b75c8d8f",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市生态环境保护条例》等四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a70288f579d84ebf8ffbc367b7b7026a",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "488f9539bac0479db9f03c9022bdca02",
+   "title": "关于修改《唐山市生态环境保护条例》等四部法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0db9164d16834a85b90ffb313fe8174b",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f838cb2b3f304416935ea8fc956b9cd4",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2026-12-01",
+ "sxrq": "2026-12-01",
+ "title": "唐山市生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

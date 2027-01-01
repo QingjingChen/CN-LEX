@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818179b2b3250179f42ff0387776",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/daa05cecd73f4cd2abd36585ced2bbd7.doc",
+  "ossWordOfdPath": "prod/20210602/daa05cecd73f4cd2abd36585ced2bbd7.ofd",
+  "ossWordOfdSize": 116885,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8c8f8856f9a14fe09858c09110cebe46",
+   "title": "乌鲁木齐市人民代表大会常务委员会关于修改《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907351a501914b8328b621fd",
+   "title": "乌鲁木齐市人民代表大会代表建议、批评、意见办理规则",
+   "gbrq": "2024-06-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2b3250179f42ff0387776",
+   "title": "乌鲁木齐市人民代表大会代表建议、批评、意见办理规则",
+   "gbrq": "2021-06-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a1eabec017a2d906f9604ea",
+   "title": "乌鲁木齐市第十六届人民代表大会常务委员会公告（第10号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1eac6c017a2d9071f80563",
+   "title": "新疆维吾尔自治区人民代表大会常务委员会关于批准《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1eac6c017a2d9077060571",
+   "title": "关于《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1ead3b017a2d9075a90527",
+   "title": "关于代表审议《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则（草案修改稿）》情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1ead3b017a2d9074020525",
+   "title": "关于《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a1ead3b017a2d9070cd0521",
+   "title": "关于《乌鲁木齐市人民代表大会代表建议、批评、意见办理规则》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乌鲁木齐市人民代表大会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-06-10",
+ "title": "乌鲁木齐市人民代表大会代表建议、批评、意见办理规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

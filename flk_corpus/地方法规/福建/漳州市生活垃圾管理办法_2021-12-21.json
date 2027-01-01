@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817e008c43017e08d4c1421cfd",
+ "ossFile": {
+  "ossWordPath": "prod/20211221/b91ad16abdbf41fea524debb9e53b394.docx",
+  "ossWordOfdPath": "prod/20211221/b91ad16abdbf41fea524debb9e53b394.ofd",
+  "ossWordOfdSize": 169689,
+  "ossPdfPath": "prod/20211221/cc03818c48eb47d5896f435753cc3314.pdf",
+  "ossPdfOfdPath": "prod/20211221/cc03818c48eb47d5896f435753cc3314.ofd",
+  "ossPdfOfdSize": 317193
+ },
+ "xgwj": [
+  {
+   "bbbs": "c83a15eb046a4b4abfdbe228242f943a",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等十项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a047cfe8730f2b",
+   "title": "漳州市生活垃圾管理办法",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e08d4c1421cfd",
+   "title": "漳州市生活垃圾管理办法",
+   "gbrq": "2021-12-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eea6bee016f0e65e46766b2",
+   "title": "漳州市生活垃圾管理办法",
+   "gbrq": "2019-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e5c6c0898526d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c6c179e1ff0",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c6bddb35267",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等四部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c6bed7a5269",
+   "title": "关于《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等四部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c6c25271ff2",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2021-12-21",
+ "sxrq": "2021-12-21",
+ "title": "漳州市生活垃圾管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

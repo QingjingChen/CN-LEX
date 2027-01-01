@@ -1,0 +1,85 @@
+{
+ "bbbs": "e4ba8245e529484b90e71cd13b4f3de0",
+ "ossFile": {
+  "ossWordPath": "prod/20250120/eb2d57d1beae43f3b132df3a39044b42.docx",
+  "ossWordOfdPath": "prod/20250120/eb2d57d1beae43f3b132df3a39044b42.ofd",
+  "ossWordOfdSize": 106680,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197b0a5bc435a71",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197b0a592985a6a",
+   "title": "关于《江西省立法条例（修正草案）》的说明(代表大会)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197b0a57bf35392",
+   "title": "江西省第十四届人民代表大会法制委员会关于《江西省人民代表大会关于修改〈江西省立法条例〉的决定(草案)》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197b0a567735391",
+   "title": "江西省第十四届人民代表大会法制委员会关于《江西省立法条例(修正草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b0a5d1e4036a",
+   "title": "关于《江西省立法条例（修正草案）》的说明(常委会)",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197b0a5e6205a73",
+   "title": "江西省人大法制委员会关于《江西省立法条例（修正草案二次审议稿）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197b0a5f9ba539e",
+   "title": "江西省人大法制委员会关于《江西省立法条例（修正草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818191d60d4101920aa58da83b6e",
+   "title": "江西省立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "江西省人民代表大会",
+ "gbrq": "2025-01-20",
+ "sxrq": "2025-01-20",
+ "title": "江西省人民代表大会关于修改《江西省立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

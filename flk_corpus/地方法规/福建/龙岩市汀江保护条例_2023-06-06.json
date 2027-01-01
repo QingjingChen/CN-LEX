@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818188c8b06b0188dd9d993e4e70",
+ "ossFile": {
+  "ossWordPath": "prod/20230606/e870467e93194dcb89a6e6a0046d74e4.docx",
+  "ossWordOfdPath": "prod/20230606/e870467e93194dcb89a6e6a0046d74e4.ofd",
+  "ossWordOfdSize": 194978,
+  "ossPdfPath": "prod/20230606/b3f8c85341224c1db615ff1e962218ae.pdf",
+  "ossPdfOfdPath": "prod/20230606/b3f8c85341224c1db615ff1e962218ae.ofd",
+  "ossPdfOfdSize": 346637
+ },
+ "xgwj": [
+  {
+   "bbbs": "2080d2c8ddf54a94a9ea86e5fc44aa68",
+   "title": "龙岩市人民代表大会常务委员会关于修改《龙岩市文明行为促进条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a19b7e91850b06",
+   "title": "龙岩市汀江保护条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b0188dd9d993e4e70",
+   "title": "龙岩市汀江保护条例",
+   "gbrq": "2023-06-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a160637e4325d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a16064e87314c",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市汀江保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1606621d314e",
+   "title": "关于《龙岩市汀江保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1606763c3151",
+   "title": "关于《福州市大气污染防治办法》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2023-06-06",
+ "sxrq": "2023-09-01",
+ "title": "龙岩市汀江保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

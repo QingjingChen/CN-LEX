@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808081752b7d430176ac66657437c2",
+ "ossFile": {
+  "ossWordPath": "prod/20201204/bf56ee305f0742918accc90e15e202dc.docx",
+  "ossWordOfdPath": "prod/20201204/bf56ee305f0742918accc90e15e202dc.ofd",
+  "ossWordOfdSize": 207990,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d33e53067f0d4df3ab375c765429a708",
+   "title": "九江市人民代表大会常务委员会关于修改《九江市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a903d265f94",
+   "title": "九江市物业管理条例",
+   "gbrq": "2026-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818190734f1d019101a9262371ad",
+   "title": "九江市物业管理条例",
+   "gbrq": "2024-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176ac66657437c2",
+   "title": "九江市物业管理条例",
+   "gbrq": "2020-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d32c4ccb391e",
+   "title": "九江市物业管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c2a9fbd12b91",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c2aa02632b5c",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c2aa0bff2b66",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "九江市人民代表大会常务委员会",
+ "gbrq": "2020-12-04",
+ "sxrq": "2021-05-01",
+ "title": "九江市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

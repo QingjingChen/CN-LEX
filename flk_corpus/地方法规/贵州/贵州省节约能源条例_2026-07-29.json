@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a05adf4c915ed5",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/1c8d2114434742b7985fa5074c7ff586.docx",
+  "ossWordOfdPath": "prod/20260729/1c8d2114434742b7985fa5074c7ff586.ofd",
+  "ossWordOfdSize": 169780,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05adf4c915ed5",
+   "title": "贵州省节约能源条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf2f752d41c4",
+   "title": "贵州省节约能源条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c336250410",
+   "title": "贵州省节约能源条例",
+   "gbrq": "2013-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1d8c11009a0e4dee82aae3237cecbd09",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5592d4bcbbec470083bd03aad751afaf",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28637b4a60cf44dd8811e63f0a181c32",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ce500cc330e494a8b33992474be3293",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省节约能源条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

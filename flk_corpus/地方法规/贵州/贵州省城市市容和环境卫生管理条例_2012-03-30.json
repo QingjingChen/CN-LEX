@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161288ea21544f4",
+ "ossFile": {
+  "ossWordPath": "prod/20120330/c407c30ccea44087906eb8e1c1a372e9.docx",
+  "ossWordOfdPath": "prod/20120330/c407c30ccea44087906eb8e1c1a372e9.ofd",
+  "ossWordOfdSize": 153276,
+  "ossPdfPath": "prod/20120330/04ab37650b53441096f023d449627948.pdf",
+  "ossPdfOfdPath": "prod/20120330/04ab37650b53441096f023d449627948.ofd",
+  "ossPdfOfdSize": 336420
+ },
+ "xgwj": [
+  {
+   "bbbs": "ad546b0831844681a470cb195f171ba1",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省水资源保护条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ade24615ebd",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c641af7e6732",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288ea21544f4",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2012-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2012-03-30",
+ "sxrq": "2012-03-30",
+ "title": "贵州省城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

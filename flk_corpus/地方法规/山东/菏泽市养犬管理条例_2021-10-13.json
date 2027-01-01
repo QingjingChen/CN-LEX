@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817cbae136017ccb1816904fa3",
+ "ossFile": {
+  "ossWordPath": "prod/20211013/2b07cb011c2341a1a11a4cbdd9ebb22b.docx",
+  "ossWordOfdPath": "prod/20211013/2b07cb011c2341a1a11a4cbdd9ebb22b.ofd",
+  "ossWordOfdSize": 126261,
+  "ossPdfPath": "prod/20211013/54bae0478a3f4f7c9273a93200c2a4c2.pdf",
+  "ossPdfOfdPath": "prod/20211013/54bae0478a3f4f7c9273a93200c2a4c2.ofd",
+  "ossPdfOfdSize": 2070054
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d2830881c2ee5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2830694a2ee0",
+   "title": "山东省人民代表大会常务委员会关于批准《菏泽市养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d28307ade21b2",
+   "title": "关于《菏泽市养犬管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d283072e625fd",
+   "title": "关于《菏泽市养犬管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2021-10-13",
+ "sxrq": "2022-03-01",
+ "title": "菏泽市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

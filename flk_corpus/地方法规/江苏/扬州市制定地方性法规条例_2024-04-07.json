@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818f19d70e018f61e87fd65a9a",
+ "ossFile": {
+  "ossWordPath": "prod/20240407/aaf6d6fed8564e5a8a71c7e3da98e4f6.docx",
+  "ossWordOfdPath": "prod/20240407/aaf6d6fed8564e5a8a71c7e3da98e4f6.ofd",
+  "ossWordOfdSize": 170909,
+  "ossPdfPath": "prod/20240407/ae8ddeaccbb14df2ba1203b112897bde.PDF",
+  "ossPdfOfdPath": "prod/20240407/ae8ddeaccbb14df2ba1203b112897bde.ofd",
+  "ossPdfOfdSize": 9538648
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d70e018f61e87fd65a9a",
+   "title": "扬州市制定地方性法规条例",
+   "gbrq": "2024-04-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c62fe806ff",
+   "title": "扬州市制定地方性法规条例",
+   "gbrq": "2016-04-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018f6fc6b4bd220c",
+   "title": "扬州市人民代表大会关于修改《扬州市制定地方性法规条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f768054cd1dfe",
+   "title": "扬州市人民代表大会关于修改《扬州市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6fc6bac8220d",
+   "title": "扬州市人民代表大会关于修改《扬州市制定地方性法规条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f6fc6c48f19a6",
+   "title": "扬州市人民代表大会关于修改《扬州市制定地方性法规条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f6fc6be6c19a2",
+   "title": "扬州市人民代表大会关于修改《扬州市制定地方性法规条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会",
+ "gbrq": "2024-04-07",
+ "sxrq": "2024-04-15",
+ "title": "扬州市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

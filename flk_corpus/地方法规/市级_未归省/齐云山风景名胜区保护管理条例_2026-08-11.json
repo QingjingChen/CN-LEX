@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a08a6cc4bf3a59",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/d5039f13b472425bb2c0030c69352d23.docx",
+  "ossWordOfdPath": "prod/20260811/d5039f13b472425bb2c0030c69352d23.ofd",
+  "ossWordOfdSize": 134966,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08a6cc4bf3a59",
+   "title": "齐云山风景名胜区保护管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281fe7e8616d",
+   "title": "齐云山风景名胜区保护管理条例",
+   "gbrq": "2017-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "fc86049a4a8d4cfda4e0aea797717c6e",
+   "title": "黄山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a1f6e5bb5c447eebe43dbd1c1a18f22",
+   "title": "黄山市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a424448aee6141dbad78f7c81777367a",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "19f47969aa204d5ea7b4a017579d06f6",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eb5668f3c8ef4e88a64f4cf590bf850a",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "500da8bed07f496880d978dafd39edf2",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "齐云山风景名胜区保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

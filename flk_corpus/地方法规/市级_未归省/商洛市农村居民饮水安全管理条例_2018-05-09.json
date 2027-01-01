@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819ff541ea019ffa651b441b0f",
+ "ossFile": {
+  "ossWordPath": "prod/20180509/2179d03160fc4d91b99123c309d530a1.docx",
+  "ossWordOfdPath": "prod/20180509/2179d03160fc4d91b99123c309d530a1.ofd",
+  "ossWordOfdSize": 176343,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2fb6b249f9804762b6666b495fa59eea",
+   "title": "商洛市人民代表大会常务委员会关于修改《商洛市农村居民饮水安全管理条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feada332b1a8b",
+   "title": "商洛市农村居民饮水安全管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff541ea019ffa651b441b0f",
+   "title": "商洛市农村居民饮水安全管理条例",
+   "gbrq": "2018-05-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "12e0fe665cd442fb844dcc4c28ba62b7",
+   "title": "《商洛市农村居民饮水安全管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a96e524ad3b4ef098c92a7a08d0b154",
+   "title": "《商洛市农村居民饮水安全管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05204b2c0f9644e5b72b979c3a811c05",
+   "title": "《商洛市农村居民饮水安全管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31fa0db8cbf14f19b62f0941ed14fa69",
+   "title": "《商洛市农村居民饮水安全管理条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "商洛市人民代表大会常务委员会",
+ "gbrq": "2018-05-09",
+ "sxrq": "2018-10-01",
+ "title": "商洛市农村居民饮水安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

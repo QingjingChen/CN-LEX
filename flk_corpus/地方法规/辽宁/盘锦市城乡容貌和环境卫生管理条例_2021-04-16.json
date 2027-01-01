@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818179b2b3250179c64e97140a3b",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/d2f98850eaad49e6a5a45bf2a946191d.doc",
+  "ossWordOfdPath": "prod/20210416/d2f98850eaad49e6a5a45bf2a946191d.ofd",
+  "ossWordOfdSize": 213111,
+  "ossPdfPath": "prod/20210416/a55737255e1c45feb8d088fc9eb1d52b.pdf",
+  "ossPdfOfdPath": "prod/20210416/a55737255e1c45feb8d088fc9eb1d52b.ofd",
+  "ossPdfOfdSize": 691929
+ },
+ "xgwj": [
+  {
+   "bbbs": "eb3c618c3c36413ab818435ad2ff3a13",
+   "title": "盘锦市人民代表大会常务委员会关于修改《盘锦市大气污染防治条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a25eb677f64316",
+   "title": "盘锦市城乡容貌和环境卫生管理条例",
+   "gbrq": "2026-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2b3250179c64e97140a3b",
+   "title": "盘锦市城乡容貌和环境卫生管理条例",
+   "gbrq": "2021-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a016487e031db022f",
+   "title": "盘锦市城乡容貌和环境卫生管理条例",
+   "gbrq": "2018-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179ecfc920179f59f12263875",
+   "title": "盘锦市城乡容貌和环境卫生管理条例（修改）公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f59f128638a1",
+   "title": "盘锦市城乡容貌和环境卫生管理条例修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f59f0a883864",
+   "title": "盘锦市城乡容貌和环境卫生管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f59f0d263944",
+   "title": "盘锦市城乡容貌和环境卫生管理条例（修改）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f59f0ec43871",
+   "title": "盘锦市城乡容貌和环境卫生管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f59f0bd83867",
+   "title": "盘锦市城乡容貌和环境卫生管理条例（修改）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盘锦市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-05-01",
+ "title": "盘锦市城乡容貌和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

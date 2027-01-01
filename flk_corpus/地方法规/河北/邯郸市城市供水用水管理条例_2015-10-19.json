@@ -1,0 +1,92 @@
+{
+ "bbbs": "4028abcc6127779301612868df142786",
+ "ossFile": {
+  "ossWordPath": "prod/20151019/b4b38d9cf2ff45d1abb101b5667a2919.docx",
+  "ossWordOfdPath": "prod/20151019/b4b38d9cf2ff45d1abb101b5667a2919.ofd",
+  "ossWordOfdSize": 140785,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce31f018cfcee7a1e4c13",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市绿化条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f498d56872c86",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612868df142786",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2015-10-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f44c261c0636e",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2011-06-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f44bc9b5b61ff",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2004-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283644017d459874fd6054",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2000-04-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181f6aedc0182106172a40798",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6b50301821060bb3f07bb",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6ab0f01821061a6a60793",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6b50301821061577007c7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2015-10-19",
+ "sxrq": "2015-10-19",
+ "title": "邯郸市城市供水用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

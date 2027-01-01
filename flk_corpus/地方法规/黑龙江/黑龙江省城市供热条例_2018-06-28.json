@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ecb2302016ed523966152e0",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/c6c89639e7aa4eaf9b12e02e70adca3d.doc",
+  "ossWordOfdPath": "prod/20180628/c6c89639e7aa4eaf9b12e02e70adca3d.ofd",
+  "ossWordOfdSize": 200885,
+  "ossPdfPath": "prod/20180628/a491993cc01b47a5bdbdf4b045e53117.pdf",
+  "ossPdfOfdPath": "prod/20180628/a491993cc01b47a5bdbdf4b045e53117.ofd",
+  "ossPdfOfdSize": 5796465
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d3c0e94017d5656eec422c7",
+   "title": "黑龙江省人民代表大会常务委员会关于修改《黑龙江省城市供热条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d0ea7a5017d11b2048103e7",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2021-11-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed523966152e0",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612851de311196",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2016-12-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "黑龙江省城市供热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818364da140183c9d40e7279f2",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/c6cad0519cb24e998d860369a7558f3c.docx",
+  "ossWordOfdPath": "prod/20210607/c6cad0519cb24e998d860369a7558f3c.ofd",
+  "ossWordOfdSize": 119931,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183c9d40e7279f2",
+   "title": "贵阳市政府数据共享开放条例",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128300e877398",
+   "title": "贵阳市政府数据共享开放条例",
+   "gbrq": "2017-04-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188b346a23f456b",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b34605f24437",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b3466b77446f",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b3467bf24566",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b3468fc84446",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市政府数据共享开放条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818a1cb709018a45a367955318",
+ "ossFile": {
+  "ossWordPath": "prod/20230731/a08afa88ae834b5fb2068900e55aba62.docx",
+  "ossWordOfdPath": "prod/20230731/a08afa88ae834b5fb2068900e55aba62.ofd",
+  "ossWordOfdSize": 107803,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8be84fc262024be28415add52fadc1ce",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区人民代表大会代表议案处理办法》和《内蒙古自治区人民代表大会代表建议、批评和意见处理办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a10f0f209a70ef",
+   "title": "内蒙古自治区人民代表大会代表议案处理办法",
+   "gbrq": "2026-09-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a1cb709018a45a367955318",
+   "title": "内蒙古自治区人民代表大会代表议案处理办法",
+   "gbrq": "2023-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c41d528a5044c",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d1b089e0566a0",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区人民代表大会常务委员会议事规则》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c41d4fd1a0411",
+   "title": "关于《〈内蒙古自治区人民代表大会常务委员会议事规则〉等4件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c41d4dec6040f",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区人民代表大会常务委员会议事规则〉等4件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2023-07-31",
+ "sxrq": "2023-07-31",
+ "title": "内蒙古自治区人民代表大会代表议案处理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

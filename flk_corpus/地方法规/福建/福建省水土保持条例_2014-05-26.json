@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612811eae85270",
+ "ossFile": {
+  "ossWordPath": "prod/20140526/0009ad627e2a442087924bcc3e9a59ed.docx",
+  "ossWordOfdPath": "prod/20140526/0009ad627e2a442087924bcc3e9a59ed.ofd",
+  "ossWordOfdSize": 148604,
+  "ossPdfPath": "prod/20140526/cf2bd3282cc64488b57d2d30f6835f02.pdf",
+  "ossPdfOfdPath": "prod/20140526/cf2bd3282cc64488b57d2d30f6835f02.ofd",
+  "ossPdfOfdSize": 394430
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181814c94c2018170794d8710dd",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省气象条例》等三项涉及“放管服”改革的地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c35a0181616140090a6c",
+   "title": "福建省水土保持条例",
+   "gbrq": "2022-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612811eae85270",
+   "title": "福建省水土保持条例",
+   "gbrq": "2014-05-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2014-05-26",
+ "sxrq": "2014-07-01",
+ "title": "福建省水土保持条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

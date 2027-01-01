@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a08a3bda035ae6",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/b3fed9921ea4480c9edbd01fd985202f.docx",
+  "ossWordOfdPath": "prod/20260812/b3fed9921ea4480c9edbd01fd985202f.ofd",
+  "ossWordOfdSize": 217674,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a3bda035ae6",
+   "title": "宣城市城市管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e58b74249a",
+   "title": "宣城市城市管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "cd65af6072fb40e1968789270737ee91",
+   "title": "宣城市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be17057fd9db48b7915b3bc84a5cb2b9",
+   "title": "宣城市人民代表大会常务委员会关于修改《宣城市城市管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d999de0e81164b90aeee028cae1a52fe",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2cbc7b894955491fb4f6965e9c655ff1",
+   "title": "关于《宣城市人民代表大会常务委员会关于修改〈宣城市城市管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3ca8df95272f4a5ab05d01a1fbfc9446",
+   "title": "关于《宣城市人民代表大会常务委员会关于修改〈宣城市城市管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "df66399f777746bead81212a44f2cfd2",
+   "title": "关于《宣城市人民代表大会常务委员会关于修改〈宣城市城市管理条例〉的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宣城市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "宣城市城市管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

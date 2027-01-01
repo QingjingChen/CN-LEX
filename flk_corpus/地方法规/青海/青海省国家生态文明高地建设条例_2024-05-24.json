@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181905e6a0c019071327f8d2570",
+ "ossFile": {
+  "ossWordPath": "prod/20240524/4e8102e5c6db400bbd7cd62a0eb9bc34.docx",
+  "ossWordOfdPath": "prod/20240524/4e8102e5c6db400bbd7cd62a0eb9bc34.ofd",
+  "ossWordOfdSize": 203505,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f1707ba245134557bb7537db8bd8576a",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省国家生态文明高地建设条例》和废止《青海省人民代表大会常务委员会关于禁止非法猎捕、交易和食用野生动物的决定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a2790c848e797a",
+   "title": "青海省国家生态文明高地建设条例",
+   "gbrq": "2026-11-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181905e6a0c019071327f8d2570",
+   "title": "青海省国家生态文明高地建设条例",
+   "gbrq": "2024-05-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01927ffc5cb002af",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01927ffc70400274",
+   "title": "关于《青海省建设国家生态文明高地条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01927ffc84c702b5",
+   "title": "青海省人大法制委员会关于《青海省建设国家生态文明高地条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01927ffc985802ba",
+   "title": "青海省人大法制委员会关于《青海省国家生态文明高地建设条例（草案三次审议稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01927ffcaca802be",
+   "title": "青海省人大法制委员会关于《青海省建设国家生态文明高地条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2024-05-24",
+ "sxrq": "2024-08-01",
+ "title": "青海省国家生态文明高地建设条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

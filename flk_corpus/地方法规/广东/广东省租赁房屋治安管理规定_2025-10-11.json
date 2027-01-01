@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff80818199e72c4f019a48e080a071ec",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/97134be3a61740939b7162f229becf52.docx",
+  "ossWordOfdPath": "prod/20251011/97134be3a61740939b7162f229becf52.ofd",
+  "ossWordOfdSize": 109589,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a48e080a071ec",
+   "title": "广东省租赁房屋治安管理规定",
+   "gbrq": "2025-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f21a161016f225cfcc8050b",
+   "title": "广东省租赁房屋治安管理规定",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e537b3243f",
+   "title": "广东省租赁房屋治安管理规定",
+   "gbrq": "2012-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b1085dc5b1c9a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b1085ef761ca0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b108603191ca6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2026-01-01",
+ "title": "广东省租赁房屋治安管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff80818198a7eafa0198e061ed040ed3",
+ "ossFile": {
+  "ossWordPath": "prod/20250804/6f872791510743b5ac71b59e0bcbe768.docx",
+  "ossWordOfdPath": "prod/20250804/6f872791510743b5ac71b59e0bcbe768.ofd",
+  "ossWordOfdSize": 160328,
+  "ossPdfPath": "prod/20250804/96294a046a784aebbe064faa493ef6a3.pdf",
+  "ossPdfOfdPath": "prod/20250804/96294a046a784aebbe064faa493ef6a3.ofd",
+  "ossPdfOfdSize": 290316
+ },
+ "xgwj": [
+  {
+   "bbbs": "06b26cc4d2034012818bcef4b19acab4",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a19baa3cce0cbf",
+   "title": "宁德市三都澳海域环境保护条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818198a7eafa0198e061ed040ed3",
+   "title": "宁德市三都澳海域环境保护条例",
+   "gbrq": "2025-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081713927d1017187465d2f6568",
+   "title": "宁德市三都澳海域环境保护条例",
+   "gbrq": "2020-03-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198efdc55791e28",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efdc36ed1e1b",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efdc370a1e1c",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efdc37671e1d",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198efdc5aed1dac",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市人民代表大会关于修改〈宁德市霍童溪流域保护条例〉等三部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efdc60361e30",
+   "title": "关于《宁德市人民代表大会常务委员会关于修改〈宁德市霍童溪流域保护条例〉等三部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198efdc65be1db0",
+   "title": "关于《福州市住宅专项维修资金管理办法》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会常务委员会",
+ "gbrq": "2025-08-04",
+ "sxrq": "2025-08-04",
+ "title": "宁德市三都澳海域环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

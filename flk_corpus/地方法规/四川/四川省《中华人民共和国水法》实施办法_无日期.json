@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161288666d43e01",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/dab06e026e724794aa5eda33373f0e14.docx",
+  "ossWordOfdPath": "prod/19700101/dab06e026e724794aa5eda33373f0e14.ofd",
+  "ossWordOfdSize": 143036,
+  "ossPdfPath": "prod/19700101/d57dc3d0c5774666bdd2b139b4460abd.pdf",
+  "ossPdfOfdPath": "prod/19700101/d57dc3d0c5774666bdd2b139b4460abd.ofd",
+  "ossPdfOfdSize": 314899
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7a3689484f",
+   "title": "四川省《中华人民共和国水法》实施办法",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288666d43e01",
+   "title": "四川省《中华人民共和国水法》实施办法",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省《中华人民共和国水法》实施办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

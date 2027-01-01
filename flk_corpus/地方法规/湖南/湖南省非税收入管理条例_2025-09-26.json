@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819cf9f588019d74cc483f3b45",
+ "ossFile": {
+  "ossWordPath": "prod/20250926/a0d7cc0db434487f878e5f5ed67b29ec.docx",
+  "ossWordOfdPath": "prod/20250926/a0d7cc0db434487f878e5f5ed67b29ec.ofd",
+  "ossWordOfdSize": 126175,
+  "ossPdfPath": "prod/20250926/1a710efbd15c4fcebbc9d2214fbff952.pdf",
+  "ossPdfOfdPath": "prod/20250926/1a710efbd15c4fcebbc9d2214fbff952.ofd",
+  "ossPdfOfdSize": 513868
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019d74cc483f3b45",
+   "title": "湖南省非税收入管理条例",
+   "gbrq": "2025-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281c393f5d5b",
+   "title": "湖南省非税收入管理条例",
+   "gbrq": "2004-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3757986719ce46edb78902d06aafde35",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5e4ae2ad1aba432e88122dff8a1962eb",
+   "title": "关于《湖南省非税收入管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8f22e30d55014603bfc0055334babe83",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省非税收入管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fbde2c1062e14bd5bae03944aa7cbfcc",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省非税收入管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2025-09-26",
+ "sxrq": "2025-11-01",
+ "title": "湖南省非税收入管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

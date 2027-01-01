@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf065401a20b6daa6966a2",
+ "ossFile": {
+  "ossWordPath": "prod/20261023/73cccf0df853425dbd6833ba8c13a6fc.docx",
+  "ossWordOfdPath": "prod/20261023/73cccf0df853425dbd6833ba8c13a6fc.ofd",
+  "ossWordOfdSize": 181161,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b6daa6966a2",
+   "title": "广州市非机动车和摩托车管理规定",
+   "gbrq": "2026-10-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f12760193b9649a7676b1",
+   "title": "广州市非机动车和摩托车管理规定",
+   "gbrq": "2020-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282d4fbf708b",
+   "title": "广州市非机动车和摩托车管理规定",
+   "gbrq": "2017-06-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5b1f557733794362a1f379edfc2ea98c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0515429dcfa64adc8003781a6e5a64da",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9af495bd86834a6284056d80ebe3c0ec",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "13a94ffbcd564394b27dbbb8c13bc48a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d35c92c0707344ecad862ab54873033f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2026-10-23",
+ "sxrq": "2026-10-23",
+ "title": "广州市非机动车和摩托车管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

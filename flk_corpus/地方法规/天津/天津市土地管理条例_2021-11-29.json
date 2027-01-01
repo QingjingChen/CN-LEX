@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d7e735a017d8e9144b21d00",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/3e99ccc25f884254912f3d2a70eeed1b.doc",
+  "ossWordOfdPath": "prod/20211129/3e99ccc25f884254912f3d2a70eeed1b.ofd",
+  "ossWordOfdSize": 213642,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e735a017d8e9144b21d00",
+   "title": "天津市土地管理条例",
+   "gbrq": "2021-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebffdd55266c4",
+   "title": "天津市土地管理条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef93b3e29379c",
+   "title": "天津市土地管理条例",
+   "gbrq": "2012-05-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dd68e21b429a1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd68e27cd29a3",
+   "title": "关于《天津市土地管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd68e32c92ad5",
+   "title": "关于《天津市土地管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dd68e393a29d2",
+   "title": "关于《天津市土地管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2022-01-01",
+ "title": "天津市土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

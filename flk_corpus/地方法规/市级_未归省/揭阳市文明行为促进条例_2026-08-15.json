@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181a1cf04ce01a2108b91ae0a07",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/e49df6c81f7d49b49b17db8d031001a9.docx",
+  "ossWordOfdPath": "prod/20260815/e49df6c81f7d49b49b17db8d031001a9.ofd",
+  "ossWordOfdSize": 165784,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e0162f98f2f34fe989f00391d205e27c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d7967be1f39a462ea0054ebed4ea8e7e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "50884658334b4ee99c01beb6c3cc708d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d98ae0d73134a82ac68be286f08a739",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-10-01",
+ "title": "揭阳市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

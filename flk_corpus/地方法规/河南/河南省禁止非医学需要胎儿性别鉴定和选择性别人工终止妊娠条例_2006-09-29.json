@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d238ff11a3",
+ "ossFile": {
+  "ossWordPath": "prod/20060929/d7a998ce56524ac5bd81442fbd480ac7.docx",
+  "ossWordOfdPath": "prod/20060929/d7a998ce56524ac5bd81442fbd480ac7.ofd",
+  "ossWordOfdSize": 94935,
+  "ossPdfPath": "prod/20060929/a4c053503f3b4c06ac339d8354b642bb.PDF",
+  "ossPdfOfdPath": "prod/20060929/a4c053503f3b4c06ac339d8354b642bb.ofd",
+  "ossPdfOfdSize": 2694317
+ },
+ "xgwj": [
+  {
+   "bbbs": "dd068d2f2ca64a66b294d8ade78a88fe",
+   "title": "河南省人民代表大会常务委员会关于修改《郑州航空港经济综合实验区条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bbb76018594c95f892c35",
+   "title": "河南省禁止非医学需要胎儿性别鉴定和选择性别人工终止妊娠条例",
+   "gbrq": "2022-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d238ff11a3",
+   "title": "河南省禁止非医学需要胎儿性别鉴定和选择性别人工终止妊娠条例",
+   "gbrq": "2006-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2006-09-29",
+ "sxrq": "2007-01-01",
+ "title": "河南省禁止非医学需要胎儿性别鉴定和选择性别人工终止妊娠条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

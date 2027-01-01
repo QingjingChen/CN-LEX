@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a20b83bbe26d4f",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/351b74aaf02e4c5a836c2e0dbef31261.docx",
+  "ossWordOfdPath": "prod/20260805/351b74aaf02e4c5a836c2e0dbef31261.ofd",
+  "ossWordOfdSize": 161934,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b83bbe26d4f",
+   "title": "中山市排水管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601967fe838613d09",
+   "title": "中山市排水管理条例",
+   "gbrq": "2025-04-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "838c32a6399a4631a4375ee3743f2117",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "334d59333fcc4f23a83f7868a9338cb1",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8352425c41d4fd3af2fb1363ea606b3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "064ff517d1dd4e309fc74b16e58dbbc1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "978927103eff473482a1b0725be99658",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "中山市排水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

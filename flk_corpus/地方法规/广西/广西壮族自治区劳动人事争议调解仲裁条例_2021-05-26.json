@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818179faa812017a175ed6c710fd",
+ "ossFile": {
+  "ossWordPath": "prod/20210526/ac2c6b8d4b1843adbbeb69c933f05df8.doc",
+  "ossWordOfdPath": "prod/20210526/ac2c6b8d4b1843adbbeb69c933f05df8.ofd",
+  "ossWordOfdSize": 184714,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c8cce3cbcae40fbb55baab362b1fea2",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区物业管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018c803caafa4829",
+   "title": "广西壮族自治区劳动人事争议调解仲裁条例 ",
+   "gbrq": "2023-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179faa812017a175ed6c710fd",
+   "title": "广西壮族自治区劳动人事争议调解仲裁条例",
+   "gbrq": "2021-05-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a38a2b7e1057b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38a2bfd00566",
+   "title": "自治区人民政府关于《广西壮族自治区劳动人事争议调解仲裁条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38a2bc400560",
+   "title": "自治区人大法制委员会关于《广西壮族自治区劳动人事争议调解仲裁条例（草案二次审议稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38a2be080563",
+   "title": "自治区人大社会建设委员会关于《广西壮族自治区劳动人事争议调解仲裁条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38a2ba40055d",
+   "title": "自治区人大法制委员会关于《广西壮族自治区劳动人事争议调解仲裁条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2021-05-26",
+ "sxrq": "2021-07-01",
+ "title": "广西壮族自治区劳动人事争议调解仲裁条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

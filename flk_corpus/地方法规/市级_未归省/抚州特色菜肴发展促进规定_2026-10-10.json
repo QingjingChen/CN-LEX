@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181a1cf000801a22b747c311bcb",
+ "ossFile": {
+  "ossWordPath": "prod/20261010/1ab19c0e29644af2bcd733d9f68aacc6.docx",
+  "ossWordOfdPath": "prod/20261010/1ab19c0e29644af2bcd733d9f68aacc6.ofd",
+  "ossWordOfdSize": 104081,
+  "ossPdfPath": "prod/20261010/47a5a94d9ba34e1d9e893e7dcefb07a8.pdf",
+  "ossPdfOfdPath": "prod/20261010/47a5a94d9ba34e1d9e893e7dcefb07a8.ofd",
+  "ossPdfOfdSize": 193354
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4c84bbc4c4ab470f967836ca20197fda",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d80a22a4e9f24403a947ae833f6e4e76",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a6a1be7b07845b9a9dd1ff8da1b706f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "22750327d44f42398e0f18c45fc61ecc",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "373537fa0d1f46409d4c36f28000974a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "48a3027ed17d424f922542e2a9974085",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6129f95b03bb4ce48669a50b90f4305a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e767c264e7e84627bb0f21ca3e60e51a",
+   "title": "法规的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚州市人民代表大会常务委员会",
+ "gbrq": "2026-10-10",
+ "sxrq": "2027-01-01",
+ "title": "抚州特色菜肴发展促进规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

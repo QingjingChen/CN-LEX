@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818073c77c01807447e46f0c91",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/37fdd6b713764d8b85bb0f82ca44a796.docx",
+  "ossWordOfdPath": "prod/20220325/37fdd6b713764d8b85bb0f82ca44a796.ofd",
+  "ossWordOfdSize": 179655,
+  "ossPdfPath": "prod/20220325/85d1bb25ba294cf18632cf9f41138053.pdf",
+  "ossPdfOfdPath": "prod/20220325/85d1bb25ba294cf18632cf9f41138053.ofd",
+  "ossPdfOfdSize": 367913
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c77c01807447e46f0c91",
+   "title": "安徽省港口条例",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081713927d1017186e31e5d6118",
+   "title": "安徽省港口条例",
+   "gbrq": "2020-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfb21d0f8a",
+   "title": "安徽省港口条例",
+   "gbrq": "2009-06-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d258207fe7086",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d5d72619a559e",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2581f0614cdb",
+   "title": "省人大常委会关于修改和废止部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2581f4b34cde",
+   "title": "省人民政府关于修改和废止部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2581eb8e4cd8",
+   "title": "《安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2581fb3f6ef1",
+   "title": "关于安徽省人民政府《关于修改和废止部分地方性法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省港口条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

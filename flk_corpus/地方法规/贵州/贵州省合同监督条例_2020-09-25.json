@@ -1,0 +1,100 @@
+{
+ "bbbs": "ff808181927f093101931e27825844bb",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/b498d3cba58d4ec9b830099b47cadb79.docx",
+  "ossWordOfdPath": "prod/20200925/b498d3cba58d4ec9b830099b47cadb79.ofd",
+  "ossWordOfdSize": 117631,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8e6d4e4cddf842e08d55ee50b56a8af0",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c98f0018d116d613e1651",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750883018ebbc2e4e24f57",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101931e27825844bb",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf1f52513e88",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccada00cfc",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2009-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01931f5f36c17ad3",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931f5edb1a7ac8",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f5f6e1c7b91",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01931f5f5b9c7b8e",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01931f5f49577ad6",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省合同监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

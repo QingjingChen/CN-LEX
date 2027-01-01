@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181868d642201869789350503eb",
+ "ossFile": {
+  "ossWordPath": "prod/20221123/17800e334d90411d873375a9d39f86ac.docx",
+  "ossWordOfdPath": "prod/20221123/17800e334d90411d873375a9d39f86ac.ofd",
+  "ossWordOfdSize": 191250,
+  "ossPdfPath": "prod/20221123/a87fe3bb03e6407796fac71bf035a19f.pdf",
+  "ossPdfOfdPath": "prod/20221123/a87fe3bb03e6407796fac71bf035a19f.ofd",
+  "ossPdfOfdSize": 826497
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186d9ba840725a0",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一三八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186d9ba972f236d",
+   "title": "关于《上海市学前教育与托育服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d9baa65324ed",
+   "title": "上海市人民代表大会法制委员会关于《上海市学前教育与托育服务条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d9bab69625a7",
+   "title": "上海市人民代表大会法制委员会关于《上海市学前教育与托育服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d9bac77f24f2",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市学前教育与托育服务条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-11-23",
+ "sxrq": "2023-01-01",
+ "title": "上海市学前教育与托育服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e08b162961bd3",
+ "ossFile": {
+  "ossWordPath": "prod/20211222/d49cd9bb368b4f11adbb1154dd4408dc.docx",
+  "ossWordOfdPath": "prod/20211222/d49cd9bb368b4f11adbb1154dd4408dc.ofd",
+  "ossWordOfdSize": 103703,
+  "ossPdfPath": "prod/20211222/3bdc17986ed14e2ea95b7e74867ee926.pdf",
+  "ossPdfOfdPath": "prod/20211222/3bdc17986ed14e2ea95b7e74867ee926.ofd",
+  "ossPdfOfdSize": 221557
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fb0831f8d1046",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb08306e71043",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市寿山石雕刻技艺保护规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb083318000a5",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb083184a1044",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2021-12-22",
+ "sxrq": "2022-03-01",
+ "title": "福州市寿山石雕刻技艺保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

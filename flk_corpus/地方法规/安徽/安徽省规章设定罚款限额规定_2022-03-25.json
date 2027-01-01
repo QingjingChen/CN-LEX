@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818073c85f018074668dfa10d4",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/0e69737a39df4ec1ac8dafa975c3f643.docx",
+  "ossWordOfdPath": "prod/20220325/0e69737a39df4ec1ac8dafa975c3f643.ofd",
+  "ossWordOfdSize": 51568,
+  "ossPdfPath": "prod/20220325/442835d2fb054cf4b2d14de779a95e2d.pdf",
+  "ossPdfOfdPath": "prod/20220325/442835d2fb054cf4b2d14de779a95e2d.ofd",
+  "ossPdfOfdSize": 215352
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c85f018074668dfa10d4",
+   "title": "安徽省规章设定罚款限额规定",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c9a5350a82",
+   "title": "安徽省规章设定罚款限额规定",
+   "gbrq": "1996-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d265c65984e6f",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d5d7c566e55cd",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省规章设定罚款限额规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

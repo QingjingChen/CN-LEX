@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819e48b3aa019ed36e7e612304",
+ "ossFile": {
+  "ossWordPath": "prod/20260605/def507bf6b5044c3b1bdad55ea3d67ef.docx",
+  "ossWordOfdPath": "prod/20260605/def507bf6b5044c3b1bdad55ea3d67ef.ofd",
+  "ossWordOfdSize": 158633,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a8179a70bfa34b6b8c019ed99e81317f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "730a2bc9bb2a4200a03c90cc03121922",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "977bbf5bb5404cb5b2da612b5bf27deb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "81e34b150d134d01940f523bd90a27d1",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b3bb4bdc395848d8814d7ce112969579",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e637962e8bed40fa886ff05b4e115b1d",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "清远市人民代表大会常务委员会",
+ "gbrq": "2026-06-05",
+ "sxrq": "2026-07-01",
+ "title": "清远市暴雨灾害预警与响应条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

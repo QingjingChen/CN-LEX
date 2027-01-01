@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180e0a44101812380c6742232",
+ "ossFile": {
+  "ossWordPath": "prod/20220118/efd9c76aa7394cb6a86ff73958e8d9d7.docx",
+  "ossWordOfdPath": "prod/20220118/efd9c76aa7394cb6a86ff73958e8d9d7.ofd",
+  "ossWordOfdSize": 199427,
+  "ossPdfPath": "prod/20220118/3474caba41004378b39a10e15e11ea9b.pdf",
+  "ossPdfOfdPath": "prod/20220118/3474caba41004378b39a10e15e11ea9b.ofd",
+  "ossPdfOfdSize": 6594632
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c513018136a8b57b07be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c135018136a8754a0799",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018136a8955f07d9",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c513018136a885e507b8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2022-01-18",
+ "sxrq": "2022-02-01",
+ "title": "长春市科技创新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817d99a651017dad41a9ca0999",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/06ba76d2b2ae49d9922833af64faf7d2.doc",
+  "ossWordOfdPath": "prod/20210930/06ba76d2b2ae49d9922833af64faf7d2.ofd",
+  "ossWordOfdSize": 31765,
+  "ossPdfPath": "prod/20210930/576e5f54c04143cb98744a90233ed3fb.pdf",
+  "ossPdfOfdPath": "prod/20210930/576e5f54c04143cb98744a90233ed3fb.ofd",
+  "ossPdfOfdSize": 652884
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dad41fc020982",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad4202ba09a5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad41cdf30a15",
+   "title": "山西省人民代表大会常务委员会关于批准《吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例 》的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad41d533097b",
+   "title": "山西省人民代表大会常务委员会关于批准《吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例 》的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad41e4bb0a1a",
+   "title": "关于《吕梁市人民代表大会常务委员会关于修改〈吕梁市大气污染防治条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad41ebf0097e",
+   "title": "关于《吕梁市人民代表大会常务委员会关于修改〈吕梁市大气污染防治条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808172b5fee80172e007c2bd1541",
+   "title": "吕梁市大气污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吕梁市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

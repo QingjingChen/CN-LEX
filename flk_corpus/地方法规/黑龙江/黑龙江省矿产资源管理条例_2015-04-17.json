@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161284104380089",
+ "ossFile": {
+  "ossWordPath": "prod/20150417/5b7730982ea143558511e05d18aee811.docx",
+  "ossWordOfdPath": "prod/20150417/5b7730982ea143558511e05d18aee811.ofd",
+  "ossWordOfdSize": 157780,
+  "ossPdfPath": "prod/20150417/9fa6f0c6bdbd48dcba54020032df6ef5.pdf",
+  "ossPdfOfdPath": "prod/20150417/9fa6f0c6bdbd48dcba54020032df6ef5.ofd",
+  "ossPdfOfdSize": 522600
+ },
+ "xgwj": [
+  {
+   "bbbs": "1e7333b20e664d7ba90ccb1c56397646",
+   "title": "黑龙江省人民代表大会常务委员会关于废止和修改《黑龙江省统计监督处罚条例》等72部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec0540767780a",
+   "title": "黑龙江省矿产资源管理条例",
+   "gbrq": "2018-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284104380089",
+   "title": "黑龙江省矿产资源管理条例",
+   "gbrq": "2015-04-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2015-04-17",
+ "sxrq": "2015-04-17",
+ "title": "黑龙江省矿产资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

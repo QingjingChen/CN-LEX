@@ -1,0 +1,118 @@
+{
+ "bbbs": "ff80818180641e14018064905e4702e5",
+ "ossFile": {
+  "ossWordPath": "prod/20220413/a089f4a2261e4fb385d08be9d1980852.doc",
+  "ossWordOfdPath": "prod/20220413/a089f4a2261e4fb385d08be9d1980852.ofd",
+  "ossWordOfdSize": 152536,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "62da783669fe489fb724d4d050a31255",
+   "title": "黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a04751cb3e32fb",
+   "title": "黄冈市白莲河库区水环境保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab0197c8f6e0185233",
+   "title": "黄冈市白莲河库区水环境保护条例",
+   "gbrq": "2025-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180641e14018064905e4702e5",
+   "title": "黄冈市白莲河库区水环境保护条例",
+   "gbrq": "2022-04-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016d3e37f7f326e4",
+   "title": "黄冈市白莲河库区水环境保护条例",
+   "gbrq": "2019-08-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1c5001806f129e580d74",
+   "title": "黄冈市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01806f12a6d70cf9",
+   "title": "黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806f127ee70d8d",
+   "title": "湖北省人民代表大会常务委员会关于批准《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806f128d7a0d90",
+   "title": "黄冈市人民代表大会常务委员会关于《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806f12af160d95",
+   "title": "湖北省人民代表大会常务委员会关于黄冈市人民代表大会常务委员会关于报请批准《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001806f12b6230d77",
+   "title": "湖北省人民代表大会法制委员会关于《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806f12bfa10d99",
+   "title": "湖北省人民代表大会法制委员会《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806f12c98c0d9b",
+   "title": "黄冈市人民代表大会常务委员会关于报请批准《黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄冈市人民代表大会常务委员会",
+ "gbrq": "2022-04-13",
+ "sxrq": "2022-04-13",
+ "title": "黄冈市白莲河库区水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

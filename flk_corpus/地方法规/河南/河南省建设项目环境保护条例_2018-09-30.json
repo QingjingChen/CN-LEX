@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebff99eeb6603",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/6064999e6caa4f0186c06ebb2e63bc28.docx",
+  "ossWordOfdPath": "prod/20180930/6064999e6caa4f0186c06ebb2e63bc28.ofd",
+  "ossWordOfdSize": 115757,
+  "ossPdfPath": "prod/20180930/5fcb3f0c3c754574b38d4f1b70e571ec.PDF",
+  "ossPdfOfdPath": "prod/20180930/5fcb3f0c3c754574b38d4f1b70e571ec.ofd",
+  "ossPdfOfdSize": 3414506
+ },
+ "xgwj": [
+  {
+   "bbbs": "2159bdad240943e485d35681320a395a",
+   "title": "河南省人民代表大会常务委员会关于废止《河南省辐射污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebff99eeb6603",
+   "title": "河南省建设项目环境保护条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128381e2e7796",
+   "title": "河南省建设项目环境保护条例",
+   "gbrq": "2016-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "河南省建设项目环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

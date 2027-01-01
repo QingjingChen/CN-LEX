@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818194a5cf290194de2b73c660ef",
+ "ossFile": {
+  "ossWordPath": "prod/20250121/1bbec3f0823b45e687a86d34995937ee.docx",
+  "ossWordOfdPath": "prod/20250121/1bbec3f0823b45e687a86d34995937ee.ofd",
+  "ossWordOfdSize": 161410,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194e4d9ed745e33",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194e4d99e715e29",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194e4d9c73f5e2f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4d9b35d3197",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194e4da025b31a4",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2025-01-21",
+ "sxrq": "2025-02-28",
+ "title": "广州市低空经济发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

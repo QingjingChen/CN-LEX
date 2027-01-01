@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199614e1101997a87f64e48ca",
+ "ossFile": {
+  "ossWordPath": "prod/20250528/ddf9a24285184762883ca0974e2558a1.docx",
+  "ossWordOfdPath": "prod/20250528/ddf9a24285184762883ca0974e2558a1.ofd",
+  "ossWordOfdSize": 128076,
+  "ossPdfPath": "prod/20250528/bb5d211012aa43a9a9950bd635cf2c77.pdf",
+  "ossPdfOfdPath": "prod/20250528/bb5d211012aa43a9a9950bd635cf2c77.ofd",
+  "ossPdfOfdSize": 344438
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01997f7c3fc7731c",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01997f7c4d547325",
+   "title": "关于《上海市发展规划条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301997f7c535872f9",
+   "title": "上海市人民代表大会法制委员会关于《上海市发展规划条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301997f7c58eb72fd",
+   "title": "上海市人民代表大会法制委员会关于《上海市发展规划条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301997f7c5e6072fe",
+   "title": "上海市人民代表大会财政经济委员会关于《上海市发展规划条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-05-28",
+ "sxrq": "2025-07-01",
+ "title": "上海市发展规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

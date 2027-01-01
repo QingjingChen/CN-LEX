@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818a1cb3c3018a21b8bebf1229",
+ "ossFile": {
+  "ossWordPath": "prod/20230727/fa7d58bb34c144beb512fffecc44e890.docx",
+  "ossWordOfdPath": "prod/20230727/fa7d58bb34c144beb512fffecc44e890.ofd",
+  "ossWordOfdSize": 172442,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb3c3018a21b8bebf1229",
+   "title": "湖北省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2023-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285cfb801c36",
+   "title": "湖北省人民代表大会及其常务委员会立法条例",
+   "gbrq": "2015-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b226c96ff775d",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b381d2a667dea",
+   "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b226c815e7712",
+   "title": "关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会及其常务委员会立法条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b226ca57d771d",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于修改湖北省人民代表大会及其常务委员会立法条例的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b226c9d8777fa",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省人民代表大会常务委员会关于修改湖北省人民代表大会及其常务委员会立法条例的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2023-07-27",
+ "sxrq": "2023-07-27",
+ "title": "湖北省人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

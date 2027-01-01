@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817f420ac8017f79affda20685",
+ "ossFile": {
+  "ossWordPath": "prod/20170509/cdaf4ea81e494ce0b42b47798103aca8.docx",
+  "ossWordOfdPath": "prod/20170509/cdaf4ea81e494ce0b42b47798103aca8.ofd",
+  "ossWordOfdSize": 116313,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f79affda20685",
+   "title": "西安市统计管理条例",
+   "gbrq": "2017-05-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612849ee4208da",
+   "title": "西安市统计管理条例",
+   "gbrq": "2004-09-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fd371b9eb0bca",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fd371bfb81b1c",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fd371a3822fb3",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd371adf50bc3",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd371c5cc0bce",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd371cb8a0bd0",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2017-05-09",
+ "sxrq": "2017-05-09",
+ "title": "西安市统计管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

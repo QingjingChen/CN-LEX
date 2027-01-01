@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081818d170a71018d1b6242e70fb5",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/a2f2bd33ce384e8b91625ca2f4cf76bc.docx",
+  "ossWordOfdPath": "prod/20231130/a2f2bd33ce384e8b91625ca2f4cf76bc.ofd",
+  "ossWordOfdSize": 190797,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1b6242e70fb5",
+   "title": "陕西省科学技术进步条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288b7e774222",
+   "title": "陕西省科学技术进步条例",
+   "gbrq": "2017-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d7c28016ba",
+   "title": "陕西省科学技术进步条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d2f27bc31789d",
+   "title": "《陕西省科学技术进步条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2f27b1a47a49",
+   "title": "《陕西省科学技术进步条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2f27ad1a7a47",
+   "title": "《陕西省科学技术进步条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-02-01",
+ "title": "陕西省科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

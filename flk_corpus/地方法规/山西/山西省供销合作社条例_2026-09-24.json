@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181a1440bbc01a1c3378c333c02",
+ "ossFile": {
+  "ossWordPath": "prod/20260924/ef7ba04d89f34a31ae50e8cd103fd29e.docx",
+  "ossWordOfdPath": "prod/20260924/ef7ba04d89f34a31ae50e8cd103fd29e.ofd",
+  "ossWordOfdSize": 114201,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "6139297b9dc1485591c58bb53fe41c55",
+   "title": "山西省人民代表大会常务委员会公告（第八十号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "75738d7a38f040d085a350a3df0f51a3",
+   "title": "关于《山西省供销合作社条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b347971729a426ebb1ca46c54fcc1b4",
+   "title": "关于《山西省供销合作社条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2026-09-24",
+ "sxrq": "2027-01-01",
+ "title": "山西省供销合作社条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

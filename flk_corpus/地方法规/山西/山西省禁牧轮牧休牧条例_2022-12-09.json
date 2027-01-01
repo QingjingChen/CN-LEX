@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818186024df301860fca3f835863",
+ "ossFile": {
+  "ossWordPath": "prod/20221209/00379967d8b2439fbc8f5de441a15e4f.doc",
+  "ossWordOfdPath": "prod/20221209/00379967d8b2439fbc8f5de441a15e4f.ofd",
+  "ossWordOfdSize": 99928,
+  "ossPdfPath": "prod/20221209/88d4471d29124eb1811257a1e2c4da97.pdf",
+  "ossPdfOfdPath": "prod/20221209/88d4471d29124eb1811257a1e2c4da97.ofd",
+  "ossPdfOfdSize": 1480948
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862b10c95b0956",
+   "title": "山西省人民代表大会常务委员会公告（第128号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b108a9b0944",
+   "title": "关于《山西省禁牧轮牧休牧条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b10718d093e",
+   "title": "关于《山西省禁牧轮牧休牧条例（草案)》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2022-12-09",
+ "sxrq": "2023-01-01",
+ "title": "山西省禁牧轮牧休牧条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

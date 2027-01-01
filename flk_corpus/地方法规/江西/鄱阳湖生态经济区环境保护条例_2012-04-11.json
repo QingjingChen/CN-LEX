@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ffee27412e",
+ "ossFile": {
+  "ossWordPath": "prod/20120411/e63ee36a711344e48ff36fe87c6613eb.docx",
+  "ossWordOfdPath": "prod/20120411/e63ee36a711344e48ff36fe87c6613eb.ofd",
+  "ossWordOfdSize": 228033,
+  "ossPdfPath": "prod/20120411/f72d42dc1cd54f4cae8f4d9269dd27ba.pdf",
+  "ossPdfOfdPath": "prod/20120411/f72d42dc1cd54f4cae8f4d9269dd27ba.ofd",
+  "ossPdfOfdSize": 5385319
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d9d9ba080aa8",
+   "title": "鄱阳湖生态经济区环境保护条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ffee27412e",
+   "title": "鄱阳湖生态经济区环境保护条例",
+   "gbrq": "2012-04-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2012-04-11",
+ "sxrq": "2012-05-01",
+ "title": "鄱阳湖生态经济区环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "db6a25f6cdeb41a5b95b87e2788d97cb",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/3ef30453cd9144eab2962d2758797b9b.docx",
+  "ossWordOfdPath": "prod/20250402/3ef30453cd9144eab2962d2758797b9b.ofd",
+  "ossWordOfdSize": 121417,
+  "ossPdfPath": "prod/20250402/f2fba1fc050a4ea792fc19028066b5e7.pdf",
+  "ossPdfOfdPath": "prod/20250402/f2fba1fc050a4ea792fc19028066b5e7.ofd",
+  "ossPdfOfdSize": 228082
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196704b588407e8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196704b6acb07eb",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196704b7f5007af",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196704b919307f5",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612861d33d20e6",
+   "title": "福州市人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福州市人民代表大会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-04-02",
+ "title": "福州市人民代表大会关于修改《福州市人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

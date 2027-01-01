@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817fd9862501800329c5e07dac",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/5050385a3872444e9f8aa09cd5aefafe.doc",
+  "ossWordOfdPath": "prod/20220325/5050385a3872444e9f8aa09cd5aefafe.ofd",
+  "ossWordOfdSize": 123072,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a088ff14022423c80d2a42764017c2c",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省城镇从业人员生育保险条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fdb23c0334d03",
+   "title": "海南省城镇从业人员生育保险条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9862501800329c5e07dac",
+   "title": "海南省城镇从业人员生育保险条例",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286a08b5289a",
+   "title": "海南省城镇从业人员生育保险条例",
+   "gbrq": "2011-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe93264018026982678108a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018026983a06106a",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018026982d481064",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df950180269834a016e8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93264018026983fec108f",
+   "title": "一审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "海南省城镇从业人员生育保险条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

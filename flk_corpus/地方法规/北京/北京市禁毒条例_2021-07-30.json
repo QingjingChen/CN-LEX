@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817b39d32a017b3ea4191707b6",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/0411915155774b4185f33ac623025139.doc",
+  "ossWordOfdPath": "prod/20210730/0411915155774b4185f33ac623025139.ofd",
+  "ossWordOfdSize": 158718,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817b4e9497017b5229ad1a0115",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b5229aa4f0129",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b5229a970010f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b5229ae2c0116",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-10-01",
+ "title": "北京市禁毒条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

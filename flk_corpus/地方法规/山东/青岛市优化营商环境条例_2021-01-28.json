@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f880177ec92c0780738",
+ "ossFile": {
+  "ossWordPath": "prod/20210128/aac8846eaeb74837857743056d15b161.docx",
+  "ossWordOfdPath": "prod/20210128/aac8846eaeb74837857743056d15b161.ofd",
+  "ossWordOfdSize": 185440,
+  "ossPdfPath": "prod/20210128/8b70e568bb3645e7aeaba5458f1e38c9.pdf",
+  "ossPdfOfdPath": "prod/20210128/8b70e568bb3645e7aeaba5458f1e38c9.ofd",
+  "ossPdfOfdSize": 4626964
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d37bb3d6a472a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37bb24e14723",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37bb58324731",
+   "title": "关于《青岛市优化营商环境条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37bb5504472e",
+   "title": "关于《青岛市优化营商环境条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37bb4ada3a54",
+   "title": "关于《青岛市优化营商环境条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2021-01-28",
+ "sxrq": "2021-03-01",
+ "title": "青岛市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd63e019b210c186f5f69",
+ "ossFile": {
+  "ossWordPath": "prod/20251128/7180f14ece3d41e1a746bc484791b197.docx",
+  "ossWordOfdPath": "prod/20251128/7180f14ece3d41e1a746bc484791b197.ofd",
+  "ossWordOfdSize": 197207,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "53530db3084743c7ae32f0ffeac16dfb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d21bb1fc68e473380c2b8edb186f6a0",
+   "title": "重庆市人民政府关于《重庆市平安建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d6d287241c144169b03cf98a66eb69a",
+   "title": "重庆市人大法制委员会关于《重庆市平安建设条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5e567be2b53f449f8006b6c5fecb0268",
+   "title": "重庆市人大法制委员会关于《重庆市平安建设条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "507f9d18b4a9423cac1ce6a63fecac03",
+   "title": "重庆市人大监察和司法委员会关于《重庆市平安建设条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2025-11-28",
+ "sxrq": "2026-01-01",
+ "title": "重庆市平安建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

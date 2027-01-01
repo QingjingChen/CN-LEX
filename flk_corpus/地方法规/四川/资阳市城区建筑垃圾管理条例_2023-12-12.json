@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818c24da9e018ca570e2696f85",
+ "ossFile": {
+  "ossWordPath": "prod/20231212/7167c895fb674418892b41f325ec95cb.docx",
+  "ossWordOfdPath": "prod/20231212/7167c895fb674418892b41f325ec95cb.ofd",
+  "ossWordOfdSize": 148103,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "024b0ecc9db04925b749ee39e424fbd1",
+   "title": "资阳市人民代表大会常务委员会关于修改《资阳市大气污染防治条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0478d269c7958",
+   "title": "资阳市城区建筑垃圾管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018ca570e2696f85",
+   "title": "资阳市城区建筑垃圾管理条例",
+   "gbrq": "2023-12-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cf7ceeb8e47f7",
+   "title": "资阳市第五届人民代表大会常务委员会公告（第10号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cf7ce99bb48c8",
+   "title": "关于《资阳市城区建筑垃圾管理条例》的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cf7cec51c48d0",
+   "title": "关于《资阳市城区建筑垃圾管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7ceb3c047ef",
+   "title": "关于《资阳市城区建筑垃圾管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "资阳市人民代表大会常务委员会",
+ "gbrq": "2023-12-12",
+ "sxrq": "2024-05-01",
+ "title": "资阳市城区建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

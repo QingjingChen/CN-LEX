@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f1276019660c7d45e3c44",
+ "ossFile": {
+  "ossWordPath": "prod/20250325/f118c8c3dd1348efbee8119ab79e9ead.docx",
+  "ossWordOfdPath": "prod/20250325/f118c8c3dd1348efbee8119ab79e9ead.ofd",
+  "ossWordOfdSize": 184618,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "07ee8aa7efc1454cab755817c6f0c5d0",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区湿地保护条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a10f148d217110",
+   "title": "内蒙古自治区湿地保护条例",
+   "gbrq": "2026-09-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019660c7d45e3c44",
+   "title": "内蒙古自治区湿地保护条例",
+   "gbrq": "2025-03-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001966756a0720029",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第五十二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019667567b4c0031",
+   "title": "关于《内蒙古自治区湿地保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966756662b0022",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区湿地保护条例（修订草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019667565185002c",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区湿地保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2025-03-25",
+ "sxrq": "2025-06-01",
+ "title": "内蒙古自治区湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

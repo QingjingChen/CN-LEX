@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819db9d932019db9ded7400047",
+ "ossFile": {
+  "ossWordPath": "prod/20260327/df8b7c869a174710b39781abad24ce20.docx",
+  "ossWordOfdPath": "prod/20260327/df8b7c869a174710b39781abad24ce20.ofd",
+  "ossWordOfdSize": 138894,
+  "ossPdfPath": "prod/20260327/a006022318cf4f9c8b457ffeac9c9067.pdf",
+  "ossPdfOfdPath": "prod/20260327/a006022318cf4f9c8b457ffeac9c9067.ofd",
+  "ossPdfOfdSize": 269886
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819db9d932019db9ded7400047",
+   "title": "福建省村民委员会选举办法",
+   "gbrq": "2026-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401768ed2d45a11a1",
+   "title": "福建省村民委员会选举办法",
+   "gbrq": "2020-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128035948450a",
+   "title": "福建省村民委员会选举办法",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e76eaa1350fa465bbd0f807bd2351049",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f616e65fccb8436e9099ad50d461ddc9",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村民委员会选举办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a91e6b89d1aa44f380dae0f52f3f9a61",
+   "title": "关于《福建省村民委员会选举办法（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "26dcc12908dc474da711b01b4904f160",
+   "title": "关于《福建省村民委员会选举办法（修正草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6275c1bf0cc54ef7a91ae02d119933f9",
+   "title": "关于《福建省村民委员会选举办法（修正草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-03-27",
+ "sxrq": "2026-03-27",
+ "title": "福建省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

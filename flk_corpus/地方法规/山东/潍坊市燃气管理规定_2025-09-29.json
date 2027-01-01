@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72c4f019a103c6894272a",
+ "ossFile": {
+  "ossWordPath": "prod/20250929/d74d303c056444938c3d968c70a917c8.docx",
+  "ossWordOfdPath": "prod/20250929/d74d303c056444938c3d968c70a917c8.ofd",
+  "ossWordOfdSize": 97901,
+  "ossPdfPath": "prod/20250929/3cc76ffde28740d69fda5b7f8591aa1f.pdf",
+  "ossPdfOfdPath": "prod/20250929/3cc76ffde28740d69fda5b7f8591aa1f.ofd",
+  "ossPdfOfdSize": 1419533
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a57f93cac0c41",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57f922ac0c29",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市燃气管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57f92ebe0c35",
+   "title": "关于《潍坊市燃气管理规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57f928b60c2f",
+   "title": "关于《潍坊市燃气管理规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2025-09-29",
+ "sxrq": "2025-12-01",
+ "title": "潍坊市燃气管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

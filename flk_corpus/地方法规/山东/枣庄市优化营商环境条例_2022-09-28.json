@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364d9f60183ea3999537d15",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/8f265a04e3204e39ad39e99ef9286543.docx",
+  "ossWordOfdPath": "prod/20220928/8f265a04e3204e39ad39e99ef9286543.ofd",
+  "ossWordOfdSize": 182613,
+  "ossPdfPath": "prod/20220928/ca17b128d8bf47db87738fe76f81deef.pdf",
+  "ossPdfOfdPath": "prod/20220928/ca17b128d8bf47db87738fe76f81deef.ofd",
+  "ossPdfOfdSize": 4141535
+ },
+ "xgwj": [
+  {
+   "bbbs": "8d515fcd22e64aed9b622e059185c6c3",
+   "title": "枣庄市人民代表大会常务委员会关于修改《枣庄市优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0196482258451906",
+   "title": "枣庄市优化营商环境条例",
+   "gbrq": "2025-03-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183ea3999537d15",
+   "title": "枣庄市优化营商环境条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ee5690b24500",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee56c2c6450a",
+   "title": "山东省人民代表大会常务委员会关于批准《枣庄市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee56a9f94503",
+   "title": "关于《枣庄市优化营商环境条例__（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ee56b64244f9",
+   "title": "关于《枣庄市优化营商环境条例（草案）》__审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "枣庄市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-11-01",
+ "title": "枣庄市优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

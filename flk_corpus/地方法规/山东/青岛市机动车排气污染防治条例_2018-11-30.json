@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb2d16867c3f",
+ "ossFile": {
+  "ossWordPath": "prod/20181130/c96e8d1c087b498fb202a4e67227b8da.docx",
+  "ossWordOfdPath": "prod/20181130/c96e8d1c087b498fb202a4e67227b8da.ofd",
+  "ossWordOfdSize": 88825,
+  "ossPdfPath": "prod/20181130/bc1ad730a55b44e8a53315960213a5b0.pdf",
+  "ossPdfOfdPath": "prod/20181130/bc1ad730a55b44e8a53315960213a5b0.ofd",
+  "ossPdfOfdSize": 2006816
+ },
+ "xgwj": [
+  {
+   "bbbs": "c3de678fbf9b40e083d1ad1f172832dc",
+   "title": "青岛市人民代表大会常务委员会关于废止《青岛市环境噪声管理规定》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebb2d16867c3f",
+   "title": "青岛市机动车排气污染防治条例",
+   "gbrq": "2018-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e2620f214f",
+   "title": "青岛市机动车排气污染防治条例",
+   "gbrq": "2007-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2018-11-30",
+ "sxrq": "2018-11-30",
+ "title": "青岛市机动车排气污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

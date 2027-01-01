@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80808175265dd40175fd532908265a",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/4438dfd9691e48369754a0ac0e89169e.docx",
+  "ossWordOfdPath": "prod/20200820/4438dfd9691e48369754a0ac0e89169e.ofd",
+  "ossWordOfdSize": 126137,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ad76ab67a9c48458267a167ff55635c",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193046351d30e94",
+   "title": "广州经济技术开发区条例",
+   "gbrq": "2024-10-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cea66e8017cfeac43354386",
+   "title": "广州经济技术开发区条例",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40175fd532908265a",
+   "title": "广州经济技术开发区条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163ac65ed8a6407",
+   "title": "广州经济技术开发区条例",
+   "gbrq": "2003-05-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4d6ed2dc7f9e4b40a2873b90d167d8b7",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ef83566c6e5744bfabee2d4169f1907f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "612a8f30687c4356a4d33a3a7977402d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd4b42b4ff744a8e89338b16fa27b770",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c77f67bed1ed465facd6bcfd3f551901",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a4b8707f42b42fe81f278d06edaf318",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州经济技术开发区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

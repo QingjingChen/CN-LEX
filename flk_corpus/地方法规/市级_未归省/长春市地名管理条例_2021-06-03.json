@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819b697220019bba35c22e1f9d",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/a6bf95bc3eec4d65bb132d12f5352ed4.docx",
+  "ossWordOfdPath": "prod/20210603/a6bf95bc3eec4d65bb132d12f5352ed4.ofd",
+  "ossWordOfdSize": 124317,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bba35c22e1f9d",
+   "title": "长春市地名管理条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128825d223b62",
+   "title": "长春市地名管理条例",
+   "gbrq": "2014-04-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b5151323fb5641438facb8b41cff17fc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b22b553e90e9414fb171c06cec55142a",
+   "title": "长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b891a06c6fa042768a85aba81f2f3bc8",
+   "title": "吉林省人民代表大会常务委员会关于批准《长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4075c09a3dd54a4d9b37f9b935621e73",
+   "title": "关于《长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "10e30e307ea7482bb51d34b3a4e8988e",
+   "title": "长春市人民代表大会法制委员会关于修改和废止部分地方性法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "长春市地名管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

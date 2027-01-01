@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818a1cb546018a2bc8b7623ae9",
+ "ossFile": {
+  "ossWordPath": "prod/20230804/d80ba444c30746b1aa7e818b7d257750.docx",
+  "ossWordOfdPath": "prod/20230804/d80ba444c30746b1aa7e818b7d257750.ofd",
+  "ossWordOfdSize": 164733,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bb88eb18e4b59",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb88e447a22b1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb88e82c84af6",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bb88e62514b4d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "松原市人民代表大会常务委员会",
+ "gbrq": "2023-08-04",
+ "sxrq": "2024-01-01",
+ "title": "松原市城区养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b287dfc018b45bb7ae80965",
+ "ossFile": {
+  "ossWordPath": "prod/20230925/7a025d71ceb04fea80b824327c6a6d23.docx",
+  "ossWordOfdPath": "prod/20230925/7a025d71ceb04fea80b824327c6a6d23.ofd",
+  "ossWordOfdSize": 198001,
+  "ossPdfPath": "prod/20230925/d17b77738ac54519be189125452704ec.pdf",
+  "ossPdfOfdPath": "prod/20230925/d17b77738ac54519be189125452704ec.ofd",
+  "ossPdfOfdSize": 11161117
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bae1faafb4537",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bae1f4f5c1cdb",
+   "title": "关于批准《保定市历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bae1f7dcc455e",
+   "title": "关于《保定市历史文化名城保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bae1f67091cdd",
+   "title": "关于《保定市历史文化名城保护条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保定市人民代表大会常务委员会",
+ "gbrq": "2023-09-25",
+ "sxrq": "2023-12-08",
+ "title": "保定市历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

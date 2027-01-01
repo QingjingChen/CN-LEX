@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283b171d7a85",
+ "ossFile": {
+  "ossWordPath": "prod/20140328/0ed486617f6a403cac891fd3d883cb61.docx",
+  "ossWordOfdPath": "prod/20140328/0ed486617f6a403cac891fd3d883cb61.ofd",
+  "ossWordOfdSize": 197777,
+  "ossPdfPath": "prod/20140328/58d3097ceaf74c90ad56a82fe1d87966.PDF",
+  "ossPdfOfdPath": "prod/20140328/58d3097ceaf74c90ad56a82fe1d87966.ofd",
+  "ossPdfOfdSize": 4050195
+ },
+ "xgwj": [
+  {
+   "bbbs": "e47a76ecd3f94d88ac0127958d8007e5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a520a40511bf3",
+   "title": "江苏省高速公路条例",
+   "gbrq": "2025-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283b171d7a85",
+   "title": "江苏省高速公路条例",
+   "gbrq": "2014-03-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2014-03-28",
+ "sxrq": null,
+ "title": "江苏省高速公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

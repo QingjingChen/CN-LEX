@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808081736ba742017424c09baf70f2",
+ "ossFile": {
+  "ossWordPath": "prod/20200724/473cfe2f117d4a578b76a1b605e77d64.docx",
+  "ossWordOfdPath": "prod/20200724/473cfe2f117d4a578b76a1b605e77d64.ofd",
+  "ossWordOfdSize": 148157,
+  "ossPdfPath": "prod/20200724/74e3e44ed1b742c48bc272dfb8256708.pdf",
+  "ossPdfOfdPath": "prod/20200724/74e3e44ed1b742c48bc272dfb8256708.ofd",
+  "ossPdfOfdSize": 327548
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c220182f85595f82234",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f85635050473",
+   "title": "关于《福建省人民代表大会常务委员会关于加强公共卫生工作、确保人民生命健康安全的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f85567932233",
+   "title": "关于《福建省人民代表大会常务委员会关于加强公共卫生工作、确保人民生命健康安全的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2020-07-24",
+ "sxrq": "2020-07-24",
+ "title": "福建省人民代表大会常务委员会关于加强公共卫生工作、确保人民生命健康安全的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

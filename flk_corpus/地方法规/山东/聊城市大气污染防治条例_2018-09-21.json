@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba65c68cf70166c7d928960be7",
+ "ossFile": {
+  "ossWordPath": "prod/20180921/5bf20fae00674ccebc666be338241e81.docx",
+  "ossWordOfdPath": "prod/20180921/5bf20fae00674ccebc666be338241e81.ofd",
+  "ossWordOfdSize": 281599,
+  "ossPdfPath": "prod/20180921/51b527933fdf4da7ab3162e8c44048b4.pdf",
+  "ossPdfOfdPath": "prod/20180921/51b527933fdf4da7ab3162e8c44048b4.ofd",
+  "ossPdfOfdSize": 13848162
+ },
+ "xgwj": [
+  {
+   "bbbs": "5fb1e008b247408ca33cb78955c8051e",
+   "title": "聊城市人民代表大会常务委员会关于修改《聊城市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0242d901c6ace",
+   "title": "聊城市大气污染防治条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166c7d928960be7",
+   "title": "聊城市大气污染防治条例",
+   "gbrq": "2018-09-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2018-09-21",
+ "sxrq": "2018-12-01",
+ "title": "聊城市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

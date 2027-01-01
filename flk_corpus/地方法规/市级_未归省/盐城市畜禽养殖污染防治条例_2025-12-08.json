@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819b697249019b737ba745025c",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/6b2fececefed418cb979c4e431205c34.docx",
+  "ossWordOfdPath": "prod/20251208/6b2fececefed418cb979c4e431205c34.ofd",
+  "ossWordOfdSize": 133691,
+  "ossPdfPath": "prod/20251208/e01e861155164e5d9b7657c75e41a402.PDF",
+  "ossPdfOfdPath": "prod/20251208/e01e861155164e5d9b7657c75e41a402.ofd",
+  "ossPdfOfdSize": 4120353
+ },
+ "xgwj": [
+  {
+   "bbbs": "d3da61f828374a048afe8c56e7c7047a",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084d934f50cf5",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697249019b737ba745025c",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2025-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba617a3f5b0161c66d69980621",
+   "title": "盐城市畜禽养殖污染防治条例",
+   "gbrq": "2018-01-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3b2b74b5072b4770a0b4539ea0ab537d",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "285c00520113483ab64ea9e190ffad1a",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5fb961cd88440c0a495ef2abd5202f3",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fb6418f27eb144a88397ad8d4ba74637",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "abb5335db2ca4382bb8fab98777ff36f",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市农作物秸秆综合利用条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2025-12-08",
+ "title": "盐城市畜禽养殖污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

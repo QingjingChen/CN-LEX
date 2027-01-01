@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff541ea01a036de4f85256b",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/f626f55778dc43baa90b66dad1d453eb.docx",
+  "ossWordOfdPath": "prod/20260804/f626f55778dc43baa90b66dad1d453eb.ofd",
+  "ossWordOfdSize": 86449,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "c6f03fbc44814e8ab158436e8a7b9888",
+   "title": "公告（石嘴山市文明祭祀条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "501e3038e24d466591a98e2e7b0331a2",
+   "title": "批准决定（石嘴山市文明祭祀条例）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "54ffe08ce244452789d2dfd1338c5fe7",
+   "title": "说明（石嘴山市文明祭祀条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d3e8fc657a3a4e918e3f9beec8239833",
+   "title": "审查意见的报告（石嘴山市文明祭祀条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "478740673d104e0a8ed6b83c72b37f27",
+   "title": "审查情况的报告（石嘴山市文明祭祀条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石嘴山市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-11-01",
+ "title": "石嘴山市文明祭祀条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

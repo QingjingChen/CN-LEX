@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818e750bc6018e88ed5ab86455",
+ "ossFile": {
+  "ossWordPath": "prod/20190822/7b9c0af3b70b43289d35d43202ad9184.docx",
+  "ossWordOfdPath": "prod/20190822/7b9c0af3b70b43289d35d43202ad9184.ofd",
+  "ossWordOfdSize": 159274,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018e88ed5ab86455",
+   "title": "深圳市停车场规划建设和机动车停放管理条例",
+   "gbrq": "2019-08-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612857e0f21734",
+   "title": "深圳市停车场规划建设和机动车停放管理条例",
+   "gbrq": "2004-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2291dcf4d2dd4270a276e2648cdf84ce",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "80373e24cc9c41248c284e549dc0c301",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "92bba95aad6d4a55ae51b9652168f019",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "12783cbf2616473ba0d2c31a849d4633",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d47a3153d6244db996285704b32c36a9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60a0b491fb634547a132eea6be6f3735",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-08-22",
+ "sxrq": "2019-08-22",
+ "title": "深圳市停车场规划建设和机动车停放管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

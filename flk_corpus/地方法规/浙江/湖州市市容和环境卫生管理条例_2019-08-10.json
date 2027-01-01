@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5b96c128b4c016cd0f1f20c13ed",
+ "ossFile": {
+  "ossWordPath": "prod/20190810/7548f599123e4db8a34d91e6f849e0ca.docx",
+  "ossWordOfdPath": "prod/20190810/7548f599123e4db8a34d91e6f849e0ca.ofd",
+  "ossWordOfdSize": 168519,
+  "ossPdfPath": "prod/20190810/e7ea8bb984bb49cdb72f5ed46c882d60.pdf",
+  "ossPdfOfdPath": "prod/20190810/e7ea8bb984bb49cdb72f5ed46c882d60.ofd",
+  "ossPdfOfdSize": 1734440
+ },
+ "xgwj": [
+  {
+   "bbbs": "d2031ef23f1a423ca5e91eaf0dd7d62a",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市美丽乡村建设条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06b2975734178",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cd0f1f20c13ed",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2019-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281099c850fa",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2016-10-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖州市人民代表大会常务委员会",
+ "gbrq": "2019-08-10",
+ "sxrq": "2019-08-10",
+ "title": "湖州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

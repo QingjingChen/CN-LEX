@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282b1e936e16",
+ "ossFile": {
+  "ossWordPath": "prod/20170808/5ce93d4b91a7430095f84a38b5d4fb5d.docx",
+  "ossWordOfdPath": "prod/20170808/5ce93d4b91a7430095f84a38b5d4fb5d.ofd",
+  "ossWordOfdSize": 153710,
+  "ossPdfPath": "prod/20170808/5fa292b42b6c46cba2c616b33cb5a345.pdf",
+  "ossPdfOfdPath": "prod/20170808/5fa292b42b6c46cba2c616b33cb5a345.ofd",
+  "ossPdfOfdSize": 4853105
+ },
+ "xgwj": [
+  {
+   "bbbs": "2d1bca75c1e54236884af7c6a3516d1a",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市城市商业网点规划建设管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181d8254f01821a90fae40a98",
+   "title": "大连市旅游条例",
+   "gbrq": "2022-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b1e936e16",
+   "title": "大连市旅游条例",
+   "gbrq": "2017-08-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2017-08-08",
+ "sxrq": "2017-10-01",
+ "title": "大连市旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

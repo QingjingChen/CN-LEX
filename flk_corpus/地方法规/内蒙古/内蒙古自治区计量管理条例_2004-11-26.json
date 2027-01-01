@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161284d504b0c15",
+ "ossFile": {
+  "ossWordPath": "prod/20041126/7b5dfcf836c34e758308fbb01d57fcee.doc",
+  "ossWordOfdPath": "prod/20041126/7b5dfcf836c34e758308fbb01d57fcee.ofd",
+  "ossWordOfdSize": 119946,
+  "ossPdfPath": "prod/20041126/806bfea88f004cd0835a316c702917e1.pdf",
+  "ossPdfOfdPath": "prod/20041126/806bfea88f004cd0835a316c702917e1.ofd",
+  "ossPdfOfdSize": 3022770
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a43a017ddc48f4512e1f",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区计量管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e735a017d94439bb4454a",
+   "title": "内蒙古自治区计量管理条例",
+   "gbrq": "2021-11-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284d504b0c15",
+   "title": "内蒙古自治区计量管理条例",
+   "gbrq": "2004-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2004-11-26",
+ "sxrq": null,
+ "title": "内蒙古自治区计量管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f245c9f017f24d725a00a6b",
+ "ossFile": {
+  "ossWordPath": "prod/20220122/9755f2644fa447e49f0e2305f02b0071.docx",
+  "ossWordOfdPath": "prod/20220122/9755f2644fa447e49f0e2305f02b0071.ofd",
+  "ossWordOfdSize": 142241,
+  "ossPdfPath": "prod/20220122/069d692fe47b4d68a502cecd0e0013cb.pdf",
+  "ossPdfOfdPath": "prod/20220122/069d692fe47b4d68a502cecd0e0013cb.ofd",
+  "ossPdfOfdSize": 2312019
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f2fb9a7782180",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fb9fcd12192",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市海洋牧场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fb9c3352189",
+   "title": "关于《威海市海洋牧场管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fb9d051218c",
+   "title": "关于《威海市海洋牧场管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fb9eeb02190",
+   "title": "关于《威海市海洋牧场管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2022-01-22",
+ "sxrq": "2022-05-01",
+ "title": "威海市海洋牧场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

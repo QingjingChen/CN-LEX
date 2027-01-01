@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081819228951601926f62a5e45c66",
+ "ossFile": {
+  "ossWordPath": "prod/20240725/60be29d1d73a43059ba47a505ba4afe4.docx",
+  "ossWordOfdPath": "prod/20240725/60be29d1d73a43059ba47a505ba4afe4.ofd",
+  "ossWordOfdSize": 149808,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819228951601926f62a5e45c66",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-07-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301768819085f1390",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2020-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ce9e01193a67",
+   "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2008-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01927f685efb010b",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01927f6872160110",
+   "title": "关于《青海省各级人民代表大会常务委员会规范性文件备案审查条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01927f6884170113",
+   "title": "青海省人大法制委员会关于《青海省各级人民代表大会常务委员会规范性文件备案审查条例（修订草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2024-07-25",
+ "sxrq": "2024-10-01",
+ "title": "青海省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

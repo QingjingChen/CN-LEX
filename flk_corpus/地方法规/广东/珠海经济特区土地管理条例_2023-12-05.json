@@ -1,0 +1,97 @@
+{
+ "bbbs": "ff8081818c24e05b018c62e8b0643209",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/75387beb577943858c6410ab2484e233.docx",
+  "ossWordOfdPath": "prod/20231205/75387beb577943858c6410ab2484e233.ofd",
+  "ossWordOfdSize": 210230,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019ba1320d385aa3",
+   "title": "珠海经济特区土地管理条例",
+   "gbrq": "2025-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018c62e8b0643209",
+   "title": "珠海经济特区土地管理条例",
+   "gbrq": "2023-12-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176f4df370176f97265a70435",
+   "title": "珠海经济特区土地管理条例",
+   "gbrq": "2020-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612830ae18743b",
+   "title": "珠海经济特区土地管理条例",
+   "gbrq": "2016-01-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018eb732af554114",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ee46594d854bc",
+   "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区土地管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018eb732a4c24243",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018eb732a099410e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018eb732b23740b2",
+   "title": "草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018eb732b6df424c",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-01-01",
+ "title": "珠海经济特区土地管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

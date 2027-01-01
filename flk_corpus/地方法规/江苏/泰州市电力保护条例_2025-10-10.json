@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818199e72d6e019a5708594131b0",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/79fb9ed0763b478ca0bd9f989222289a.docx",
+  "ossWordOfdPath": "prod/20251010/79fb9ed0763b478ca0bd9f989222289a.ofd",
+  "ossWordOfdSize": 181652,
+  "ossPdfPath": "prod/20251010/fd62012ac3fb463da5e83be40b31920d.PDF",
+  "ossPdfOfdPath": "prod/20251010/fd62012ac3fb463da5e83be40b31920d.ofd",
+  "ossPdfOfdSize": 6142593
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a5708594131b0",
+   "title": "泰州市电力保护条例",
+   "gbrq": "2025-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0166a3db336906e7",
+   "title": "泰州市电力保护条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ab4d2afa244ff",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市电力保护条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab4d29d2644ec",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市电力保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab4d2b48e4505",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市电力保护条例》的决定批准通告",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab4d2bf754511",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市电力保护条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab4d2ba73450b",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市电力保护条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泰州市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-10-10",
+ "title": "泰州市电力保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

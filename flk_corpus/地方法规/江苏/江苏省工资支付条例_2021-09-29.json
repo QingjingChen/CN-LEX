@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817cbae136017ccb205d9250bf",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/7183ac3535ea4f4eb78b17fcde1490f4.doc",
+  "ossWordOfdPath": "prod/20210929/7183ac3535ea4f4eb78b17fcde1490f4.ofd",
+  "ossWordOfdSize": 175269,
+  "ossPdfPath": "prod/20210929/180da42d9f6e4a1192436f222ce01a95.PDF",
+  "ossPdfOfdPath": "prod/20210929/180da42d9f6e4a1192436f222ce01a95.ofd",
+  "ossPdfOfdSize": 7636390
+ },
+ "xgwj": [
+  {
+   "bbbs": "50deeaf47b6c4f4685b00e52700a2d75",
+   "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019eee46da3b019a",
+   "title": "江苏省工资支付条例",
+   "gbrq": "2026-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb205d9250bf",
+   "title": "江苏省工资支付条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283df7897d75",
+   "title": "江苏省工资支付条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d1c9c4fca0d31",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c9c67de0d39",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d1c9c5663115a",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d1c9c5e67115d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省工资支付条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

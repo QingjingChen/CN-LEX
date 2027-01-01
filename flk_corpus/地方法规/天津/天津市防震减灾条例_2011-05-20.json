@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cf5fb70f41",
+ "ossFile": {
+  "ossWordPath": "prod/20110520/11676ad691d5447f9b1543fd6ff35f5c.doc",
+  "ossWordOfdPath": "prod/20110520/11676ad691d5447f9b1543fd6ff35f5c.ofd",
+  "ossWordOfdSize": 142231,
+  "ossPdfPath": "prod/20110520/d4158601b6b24a0da856c14a2aafecd9.pdf",
+  "ossPdfOfdPath": "prod/20110520/d4158601b6b24a0da856c14a2aafecd9.ofd",
+  "ossPdfOfdSize": 469046
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e0e26fe003a00",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市供电用电条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd4017530a559fc08f6",
+   "title": "天津市防震减灾条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cf5fb70f41",
+   "title": "天津市防震减灾条例",
+   "gbrq": "2011-05-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2011-05-20",
+ "sxrq": "2011-08-01",
+ "title": "天津市防震减灾条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

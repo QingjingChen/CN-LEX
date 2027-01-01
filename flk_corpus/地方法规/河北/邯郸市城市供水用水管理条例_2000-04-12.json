@@ -1,0 +1,84 @@
+{
+ "bbbs": "ff8081817d283644017d459874fd6054",
+ "ossFile": {
+  "ossWordPath": "prod/20000412/35ca3d47f39449ef8a61c587bb1f3717.docx",
+  "ossWordOfdPath": "prod/20000412/35ca3d47f39449ef8a61c587bb1f3717.ofd",
+  "ossWordOfdSize": 137785,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f48d6f4017f63746ac90ce4",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市供水用水管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f498d56872c86",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612868df142786",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2015-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f44c261c0636e",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2011-06-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f44bc9b5b61ff",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2004-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283644017d459874fd6054",
+   "title": "邯郸市城市供水用水管理条例",
+   "gbrq": "2000-04-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d75a1e0017d7a72be8c0213",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7a72a6b2130a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7a72ab87135b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2000-04-12",
+ "sxrq": "2000-04-12",
+ "title": "邯郸市城市供水用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

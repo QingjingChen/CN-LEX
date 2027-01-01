@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817f26b5ba017f2fac43746b66",
+ "ossFile": {
+  "ossWordPath": "prod/20140609/07424d6d1f1549e9b359861da1c9a237.doc",
+  "ossWordOfdPath": "prod/20140609/07424d6d1f1549e9b359861da1c9a237.ofd",
+  "ossWordOfdSize": 131812,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "00950bf216724159bbb2357489f1d56f",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市减少污染物排放条例》和《邯郸市城市绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5fee80172c65a1d04085a",
+   "title": "邯郸市减少污染物排放条例",
+   "gbrq": "2018-12-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f26b5ba017f2fac43746b66",
+   "title": "邯郸市减少污染物排放条例",
+   "gbrq": "2014-06-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f25e032017f2fd0603905b2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fd027e605a8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fd040c405ad",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fd032cc21cd",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2014-06-09",
+ "sxrq": "2014-07-01",
+ "title": "邯郸市减少污染物排放条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008eb5017e0fab42343bea",
+ "ossFile": {
+  "ossWordPath": "prod/20211216/8d2cabcfe1ad422ea07c07b761ae5676.docx",
+  "ossWordOfdPath": "prod/20211216/8d2cabcfe1ad422ea07c07b761ae5676.ofd",
+  "ossWordOfdSize": 109507,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e6b5bd4072527",
+   "title": "郴州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e6b5ba52c57cc",
+   "title": "湖南省人民代表大会常务委员会关于批准《郴州市城区养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e6b5bbaae57d0",
+   "title": "关于《郴州市城区养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e6b5bafe055e8",
+   "title": "湖南省人民代表大会法制委员会关于《郴州市城区养犬管理条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郴州市人民代表大会常务委员会",
+ "gbrq": "2021-12-16",
+ "sxrq": "2022-03-01",
+ "title": "郴州市城区养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

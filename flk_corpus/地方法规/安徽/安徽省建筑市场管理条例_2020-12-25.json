@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808176f4df3701773c6faf555caf",
+ "ossFile": {
+  "ossWordPath": "prod/20201225/f10635d13d6c40518ca2629e42ae81cc.docx",
+  "ossWordOfdPath": "prod/20201225/f10635d13d6c40518ca2629e42ae81cc.ofd",
+  "ossWordOfdSize": 163629,
+  "ossPdfPath": "prod/20201225/99821f63bf1f4c4cb1b7eabc7c54b28a.pdf",
+  "ossPdfOfdPath": "prod/20201225/99821f63bf1f4c4cb1b7eabc7c54b28a.ofd",
+  "ossPdfOfdSize": 240031
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808176f4df3701773c6faf555caf",
+   "title": "安徽省建筑市场管理条例",
+   "gbrq": "2020-12-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612847ae3606c2",
+   "title": "安徽省建筑市场管理条例",
+   "gbrq": "2010-08-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c33f87a8c1486",
+   "title": "公告38",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33f82fbf14c4",
+   "title": "关于《安徽省建筑市场管理条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33f80e5e14c0",
+   "title": "关于《安徽省建筑市场管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33f7ca04147a",
+   "title": "四、（2）关于《安徽省建筑市场管理条例（修订草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33f7e27f14bd",
+   "title": "四、（3）关于《安徽省建筑市场管理条例（修订草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-12-25",
+ "sxrq": "2021-03-01",
+ "title": "安徽省建筑市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101702d5a4e4b4802",
+ "ossFile": {
+  "ossWordPath": "prod/20191205/3fe6c8d9ad354fcaa21ee99f28e9adff.docx",
+  "ossWordOfdPath": "prod/20191205/3fe6c8d9ad354fcaa21ee99f28e9adff.ofd",
+  "ossWordOfdSize": 124541,
+  "ossPdfPath": "prod/20191205/1841f0c20f5a449dbffa6a8def72dc43.pdf",
+  "ossPdfOfdPath": "prod/20191205/1841f0c20f5a449dbffa6a8def72dc43.ofd",
+  "ossPdfOfdSize": 407495
+ },
+ "xgwj": [
+  {
+   "bbbs": "a0fe9966ace7497fbd19ef3d6ffab8a4",
+   "title": "滨州市人民代表大会常务委员会关于修改《滨州市城镇容貌和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0245e85586b3c",
+   "title": "滨州市扬尘污染防治条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101702d5a4e4b4802",
+   "title": "滨州市扬尘污染防治条例",
+   "gbrq": "2019-12-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2019-12-05",
+ "sxrq": "2020-01-01",
+ "title": "滨州市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

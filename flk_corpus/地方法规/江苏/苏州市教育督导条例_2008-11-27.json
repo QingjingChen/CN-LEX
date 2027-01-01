@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d09690104f",
+ "ossFile": {
+  "ossWordPath": "prod/20081127/83c2029123dd49f796cc9c3097752e61.docx",
+  "ossWordOfdPath": "prod/20081127/83c2029123dd49f796cc9c3097752e61.ofd",
+  "ossWordOfdSize": 110675,
+  "ossPdfPath": "prod/20081127/c1c08844a47246dd8d7f10cbb5dc78d7.PDF",
+  "ossPdfOfdPath": "prod/20081127/c1c08844a47246dd8d7f10cbb5dc78d7.ofd",
+  "ossPdfOfdSize": 1717220
+ },
+ "xgwj": [
+  {
+   "bbbs": "250d1acdd036464a95bb7e4aa1343674",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市教育督导条例》《苏州市长江防洪工程管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb709018a251b1fac225b",
+   "title": "苏州市教育督导条例",
+   "gbrq": "2023-08-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d09690104f",
+   "title": "苏州市教育督导条例",
+   "gbrq": "2008-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2008-11-27",
+ "sxrq": null,
+ "title": "苏州市教育督导条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818181a9352f0181b26a21e07dde",
+ "ossFile": {
+  "ossWordPath": "prod/20220624/d739f1fb1ea54e39b5d53e524f3be58b.docx",
+  "ossWordOfdPath": "prod/20220624/d739f1fb1ea54e39b5d53e524f3be58b.ofd",
+  "ossWordOfdSize": 94805,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181a9352f0181b26a21e07dde",
+   "title": "黑龙江省人民代表大会常务委员会人事任免条例",
+   "gbrq": "2022-06-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080817703add201770504facf04d0",
+   "title": "黑龙江省人民代表大会常务委员会人事任免条例",
+   "gbrq": "2020-12-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283aa60c7a1c",
+   "title": "黑龙江省人民代表大会常务委员会人事任免条例",
+   "gbrq": "2016-04-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459fb0c01846faf49970fc4",
+   "title": "公告第53号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401846fade1db1446",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401846faf67921455",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d01846faf58520fad",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2022-06-24",
+ "sxrq": "2022-06-24",
+ "title": "黑龙江省人民代表大会常务委员会人事任免条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

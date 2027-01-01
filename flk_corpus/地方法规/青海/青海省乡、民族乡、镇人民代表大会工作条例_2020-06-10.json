@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8080817321d556017332e1f24a0f63",
+ "ossFile": {
+  "ossWordPath": "prod/20200610/34b2bf0ee7234d6da56d635abd52de8e.docx",
+  "ossWordOfdPath": "prod/20200610/34b2bf0ee7234d6da56d635abd52de8e.ofd",
+  "ossWordOfdSize": 134645,
+  "ossPdfPath": "prod/20200610/e7f1c6ca9ca6408ab88d00c0e1e20af2.pdf",
+  "ossPdfOfdPath": "prod/20200610/e7f1c6ca9ca6408ab88d00c0e1e20af2.ofd",
+  "ossPdfOfdSize": 763760
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080817321d556017332e1f24a0f63",
+   "title": "青海省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": "2020-06-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288aa47a415f",
+   "title": "青海省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": "2017-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285a4cdc19ae",
+   "title": "青海省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d5c73445b31fe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c73224331f9",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省乡、民族乡、镇人民代表大会工作条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c734fb23247",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省乡、民族乡、镇人民代表大会工作条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c7338d83143",
+   "title": "关于《青海省人民代表大会常务委员会关于修改〈青海省乡、民族乡、镇人民代表大会工作条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c732c6d3241",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会常务委员会关于修改〈青海省乡、民族乡、镇人民代表大会工作条例〉的决定（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-06-10",
+ "sxrq": "2020-06-10",
+ "title": "青海省乡、民族乡、镇人民代表大会工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

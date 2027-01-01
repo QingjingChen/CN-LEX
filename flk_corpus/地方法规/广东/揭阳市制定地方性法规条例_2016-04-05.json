@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ef8af72f5c",
+ "ossFile": {
+  "ossWordPath": "prod/20160405/0e15cd798f854ea29a3211e53a8e3d7e.docx",
+  "ossWordOfdPath": "prod/20160405/0e15cd798f854ea29a3211e53a8e3d7e.ofd",
+  "ossWordOfdSize": 133254,
+  "ossPdfPath": "prod/20160405/fc52095130f74e21bee8b927fa968bfc.pdf",
+  "ossPdfOfdPath": "prod/20160405/fc52095130f74e21bee8b927fa968bfc.ofd",
+  "ossPdfOfdSize": 252988
+ },
+ "xgwj": [
+  {
+   "bbbs": "ca2eacb35d154cc583374c9bb4ae133a",
+   "title": "揭阳市人民代表大会常务委员会关于修改《揭阳市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dd74d31bd404d",
+   "title": "揭阳市制定地方性法规条例",
+   "gbrq": "2026-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ef8af72f5c",
+   "title": "揭阳市制定地方性法规条例",
+   "gbrq": "2016-04-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "揭阳市人民代表大会",
+ "gbrq": "2016-04-05",
+ "sxrq": null,
+ "title": "揭阳市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

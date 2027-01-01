@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819ff541ea019ffa79ecfc1b7e",
+ "ossFile": {
+  "ossWordPath": "prod/20171221/6ec9e32e303a49c6b0a4b1375cffca2f.docx",
+  "ossWordOfdPath": "prod/20171221/6ec9e32e303a49c6b0a4b1375cffca2f.ofd",
+  "ossWordOfdSize": 163721,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eac1a24610444fcab3f221abd148c3e5",
+   "title": "渭南市人民代表大会常务委员会关于修改《渭南市湿地保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fd66b8cd43559",
+   "title": "渭南市城市市容和环境卫生条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff541ea019ffa79ecfc1b7e",
+   "title": "渭南市城市市容和环境卫生条例",
+   "gbrq": "2017-12-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ec615b3d9fa24d1390de6b706f1b6305",
+   "title": "《渭南市城市市容和环境卫生条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c95c11dc52444a30b1fa0f2ccc4b2549",
+   "title": "《渭南市城市市容和环境卫生条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e045ccafd3ce468a90dcf17724f1efd7",
+   "title": "《渭南市城市市容和环境卫生条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44377dfcc7f04306acef535ff67143f0",
+   "title": "《渭南市城市市容和环境卫生条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "渭南市人民代表大会常务委员会",
+ "gbrq": "2017-12-21",
+ "sxrq": "2018-01-01",
+ "title": "渭南市城市市容和环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

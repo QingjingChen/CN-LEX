@@ -1,0 +1,53 @@
+{
+ "bbbs": "ac25553936d54318923211b43c6e5b42",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/cd3c63434a9646aaa49b5786a0ce2bd9.docx",
+  "ossWordOfdPath": "prod/20240530/cd3c63434a9646aaa49b5786a0ce2bd9.ofd",
+  "ossWordOfdSize": 89606,
+  "ossPdfPath": "prod/20240530/46c30b1d1ce4490dac1f77279779fd76.pdf",
+  "ossPdfOfdPath": "prod/20240530/46c30b1d1ce4490dac1f77279779fd76.ofd",
+  "ossPdfOfdSize": 1749002
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a738da7c545143c797c3d769b5794c19",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c33c8fd9947d4867b33a525c9bede77d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44cf8402802d4875bd037bd755277130",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161288638163ddc",
+   "title": "山东省涉案物品价格鉴证条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省涉案物品价格鉴证条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

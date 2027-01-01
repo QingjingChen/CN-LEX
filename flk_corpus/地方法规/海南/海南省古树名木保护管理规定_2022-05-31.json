@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818181951ad50181a4000dd2289e",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/d98390e0e1d64d42bfd6ab0ca26719de.doc",
+  "ossWordOfdPath": "prod/20220531/d98390e0e1d64d42bfd6ab0ca26719de.ofd",
+  "ossWordOfdSize": 134838,
+  "ossPdfPath": "prod/20220531/621e5a1e4a544dbeb4b0e82612b7d889.pdf",
+  "ossPdfOfdPath": "prod/20220531/621e5a1e4a544dbeb4b0e82612b7d889.ofd",
+  "ossPdfOfdSize": 848020
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181951ad50181a4000dd2289e",
+   "title": "海南省古树名木保护管理规定",
+   "gbrq": "2022-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8abbf394c",
+   "title": "海南省古树名木保护管理规定",
+   "gbrq": "2013-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181dced7e1d24bb",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dced91632540",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018682a74aa70abd",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省自然保护区条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dcedddc51df5",
+   "title": "海南省司法厅关于《〈海南省自然保护区条例〉等八件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dceda57524bf",
+   "title": "海南省人大法制委员会关于《海南省自然保护区条例等八件法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dcedc9501df3",
+   "title": "海南省人大常委会法制工作委员会关于《海南省自然保护区条例等八件法规修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "海南省古树名木保护管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

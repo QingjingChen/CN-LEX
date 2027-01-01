@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736bb19d0173f09e30b24084",
+ "ossFile": {
+  "ossWordPath": "prod/20171016/c187a92fe44e47df873249217c2bcdb2.docx",
+  "ossWordOfdPath": "prod/20171016/c187a92fe44e47df873249217c2bcdb2.ofd",
+  "ossWordOfdSize": 125224,
+  "ossPdfPath": "prod/20171016/63fff8f6faf246a6a340681d6664776f.pdf",
+  "ossPdfOfdPath": "prod/20171016/63fff8f6faf246a6a340681d6664776f.ofd",
+  "ossPdfOfdSize": 2665550
+ },
+ "xgwj": [
+  {
+   "bbbs": "fd08d62a52184709812e9e26bbba423b",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市生活垃圾分类管理条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2539282d706a3",
+   "title": "大连市水资源管理条例",
+   "gbrq": "2026-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d0173f09e30b24084",
+   "title": "大连市水资源管理条例",
+   "gbrq": "2017-10-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2017-10-16",
+ "sxrq": "2018-01-01",
+ "title": "大连市水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

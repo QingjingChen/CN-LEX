@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181802d1fd601803ac543110064",
+ "ossFile": {
+  "ossWordPath": "prod/20210824/80778c5c1df44ea08ef3208e1d66f5c4.doc",
+  "ossWordOfdPath": "prod/20210824/80778c5c1df44ea08ef3208e1d66f5c4.ofd",
+  "ossWordOfdSize": 35037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181802d1fd601803ac56649006a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803ac5c3ea0072",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803ac570d1006d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803ac5b6230070",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d285301803ac5cd930086",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161288d2e594392",
+   "title": "呼和浩特市土地管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161288a48a14107",
+   "title": "呼和浩特市国家建设项目审计办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161288d25034389",
+   "title": "呼和浩特市邮政通信管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2021-08-24",
+ "sxrq": "2021-08-24",
+ "title": "呼和浩特市人民代表大会常务委员会关于废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

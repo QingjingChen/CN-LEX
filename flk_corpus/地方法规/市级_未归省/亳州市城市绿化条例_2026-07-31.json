@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a08507babc10ec",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/af728f60007c414c89f1ddaa97b86474.docx",
+  "ossWordOfdPath": "prod/20260731/af728f60007c414c89f1ddaa97b86474.ofd",
+  "ossWordOfdSize": 162894,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08507babc10ec",
+   "title": "亳州市城市绿化条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b965c6ae130166f5d9e04d132e",
+   "title": "亳州市城市绿化条例",
+   "gbrq": "2018-10-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f7b165511bdd4932a050ce0e64e917ce",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0cfed5e7facb47a9888f0dffc8bcdfa4",
+   "title": "亳州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6cbcee35270b4fbf94bfaaf8815aeb25",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a35e433aa934c2f87188b2863b42b2b",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ab8a7032aaf140fc8a696bf22f3ea32a",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "08999fda00f0462db5f195389d24752a",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "亳州市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

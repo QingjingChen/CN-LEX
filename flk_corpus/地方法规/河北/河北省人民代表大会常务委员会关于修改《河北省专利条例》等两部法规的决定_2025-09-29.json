@@ -1,0 +1,57 @@
+{
+ "bbbs": "57744ae6f9e7464f835d8a64b12edfa4",
+ "ossFile": {
+  "ossWordPath": "prod/20250929/c6452c83679c4f6c97aa46b1280624cc.docx",
+  "ossWordOfdPath": "prod/20250929/c6452c83679c4f6c97aa46b1280624cc.ofd",
+  "ossWordOfdSize": 109555,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a0aac041a30b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a0aac19b230b9",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省专利条例〉等两部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a0aabda0e2f85",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省专利条例〉等两部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181927f12760193d250787d3bc2",
+   "title": "河北省专利条例"
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc23d87b90b1b",
+   "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2025-09-29",
+ "sxrq": "2025-09-29",
+ "title": "河北省人民代表大会常务委员会关于修改《河北省专利条例》等两部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

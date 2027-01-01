@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081818345fb92018359fee54f40f6",
+ "ossFile": {
+  "ossWordPath": "prod/20220211/087bda3b75554af98d5d2752ff224ad3.doc",
+  "ossWordOfdPath": "prod/20220211/087bda3b75554af98d5d2752ff224ad3.ofd",
+  "ossWordOfdSize": 127702,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c945bf161f3445ee87e0b406fea1ff09",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feecd836136b7",
+   "title": "西安市工业节能条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818345fb92018359fee54f40f6",
+   "title": "西安市工业节能条例",
+   "gbrq": "2022-02-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f01836eb97ce41ba1",
+   "title": "《西安市工业节能条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa42001836eb92fad1b8c",
+   "title": "《西安市工业节能条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb11401836eb965e31b0f",
+   "title": "《西安市工业节能条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01836eb957ac1b9b",
+   "title": "《西安市工业节能条例》修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01836eb946ff1b97",
+   "title": "《西安市工业节能条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01836eb98a4a1ba4",
+   "title": "《西安市工业节能条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01836eb995da1ba7",
+   "title": "《西安市工业节能条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2022-02-11",
+ "sxrq": "2022-03-01",
+ "title": "西安市工业节能条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181842c261c01842d5686b40630",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/25bb8cb0304a4d318a8bfc8662375652.doc",
+  "ossWordOfdPath": "prod/20220928/25bb8cb0304a4d318a8bfc8662375652.ofd",
+  "ossWordOfdSize": 215759,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01842d5686b40630",
+   "title": "重庆市水利工程管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dcecb6de67c4b",
+   "title": "重庆市水利工程管理条例",
+   "gbrq": "2019-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612877e1ec35d6",
+   "title": "重庆市水利工程管理条例",
+   "gbrq": "2011-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459f94d0184755818db1310",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018475579ef61306",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401847557ee7117c4",
+   "title": "重庆市人民政府关于提请审议《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d01847557dc89130b",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等二十三件地方性法规审议结果的报告（表决稿）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d401847557fc2f17c8",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-11-01",
+ "title": "重庆市水利工程管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

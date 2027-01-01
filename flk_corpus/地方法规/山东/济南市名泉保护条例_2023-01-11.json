@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff808181869cd6290186a11ad1525c13",
+ "ossFile": {
+  "ossWordPath": "prod/20230111/2359e48a42b64d49a66295814ddf1c8b.docx",
+  "ossWordOfdPath": "prod/20230111/2359e48a42b64d49a66295814ddf1c8b.ofd",
+  "ossWordOfdSize": 173613,
+  "ossPdfPath": "prod/20230111/3e6717590add467b9a3dcf17eb2f5b61.pdf",
+  "ossPdfOfdPath": "prod/20230111/3e6717590add467b9a3dcf17eb2f5b61.ofd",
+  "ossPdfOfdSize": 4382218
+ },
+ "xgwj": [
+  {
+   "bbbs": "97de27f4195549f99b18231d90668d43",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a022a917c26c20",
+   "title": "济南市名泉保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181869cd6290186a11ad1525c13",
+   "title": "济南市名泉保护条例",
+   "gbrq": "2023-01-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822a02f6495",
+   "title": "济南市名泉保护条例",
+   "gbrq": "2017-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f141493108",
+   "title": "济南市名泉保护条例",
+   "gbrq": "2005-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186fe09c8282f6a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186fe0a0fdf2da1",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市名泉保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186fe09eb012f6e",
+   "title": "关于《济南市名泉保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fe09fc18303b",
+   "title": "济南市人民代表大会法制委员会关于《济南市名泉保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2023-01-11",
+ "sxrq": "2023-03-01",
+ "title": "济南市名泉保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

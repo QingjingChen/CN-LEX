@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818bd2739d018bdc1136eb3402",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/299edfe241df44739b7d131c324b99ec.docx",
+  "ossWordOfdPath": "prod/20230927/299edfe241df44739b7d131c324b99ec.ofd",
+  "ossWordOfdSize": 184909,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd2739d018bdc1136eb3402",
+   "title": "江西省水资源条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867b40d266a",
+   "title": "江西省水资源条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192bc25154f1f60",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc24717c1f08",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省中医药条例》等13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc247b9c1f0f",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc251a361f64",
+   "title": "关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bc251f781f6c",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc2524f41f68",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-01",
+ "title": "江西省水资源条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

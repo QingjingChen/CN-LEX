@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a041023f5c5714",
+ "ossFile": {
+  "ossWordPath": "prod/20260806/a7f12a44e766496b91be9e7d5c643827.docx",
+  "ossWordOfdPath": "prod/20260806/a7f12a44e766496b91be9e7d5c643827.ofd",
+  "ossWordOfdSize": 120797,
+  "ossPdfPath": "prod/20260806/07fb8ea9927a462cbff2b3a918cb3dc9.pdf",
+  "ossPdfOfdPath": "prod/20260806/07fb8ea9927a462cbff2b3a918cb3dc9.ofd",
+  "ossPdfOfdSize": 321323
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a041023f5c5714",
+   "title": "张掖七彩丹霞保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182ee3a4d0182fbe09aca288a",
+   "title": "张掖七彩丹霞保护条例",
+   "gbrq": "2022-08-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3a581e6ab9f2413ab2e5fea83ff77bc2",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a85315d495f841958106721eb7b2f18e",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc5940302d934543be6ba8e3b8a00bfe",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "52e6cd7ebe1b41c0929df933cb61b384",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "054bc77d27714da0baab9e3887e76dd5",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e4eda713cd6a45bdbc6bd81ee39283eb",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张掖市人民代表大会常务委员会",
+ "gbrq": "2026-08-06",
+ "sxrq": "2026-08-15",
+ "title": "张掖七彩丹霞保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

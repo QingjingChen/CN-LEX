@@ -1,0 +1,53 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016e00a2ac9605ca",
+ "ossFile": {
+  "ossWordPath": "prod/20190926/89a3519a8ad54cc2ad47257e9b513aef.doc",
+  "ossWordOfdPath": "prod/20190926/89a3519a8ad54cc2ad47257e9b513aef.ofd",
+  "ossWordOfdSize": 189563,
+  "ossPdfPath": "prod/20190926/05003837139a43bd8c51a60db3c8e0ab.pdf",
+  "ossPdfOfdPath": "prod/20190926/05003837139a43bd8c51a60db3c8e0ab.ofd",
+  "ossPdfOfdSize": 5325210
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181a8104b0181dc45cafb1a14",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d4fe157e04",
+   "title": "湖北省清江流域水生态环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f70185528a9c5f265c",
+   "title": "湖北省清江流域水生态环境保护条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc5e603ec3cfe",
+   "title": "湖北省清江流域水生态环境保护条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016e00a2ac9605ca",
+   "title": "湖北省清江流域水生态环境保护条例",
+   "gbrq": "2019-09-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2019-09-26",
+ "sxrq": "2020-01-01",
+ "title": "湖北省清江流域水生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

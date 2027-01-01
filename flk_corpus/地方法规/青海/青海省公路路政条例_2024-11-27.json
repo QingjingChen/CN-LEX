@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f093101943ae5084b4dfc",
+ "ossFile": {
+  "ossWordPath": "prod/20241127/2b0c9ce203bb4064874d9c4c69b712ba.docx",
+  "ossWordOfdPath": "prod/20241127/2b0c9ce203bb4064874d9c4c69b712ba.ofd",
+  "ossWordOfdSize": 170137,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101943ae5084b4dfc",
+   "title": "青海省公路路政条例",
+   "gbrq": "2024-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282e7eb771e1",
+   "title": "青海省公路路政条例",
+   "gbrq": "2017-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019559fe15151e94",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019559fdc4b21e67",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019559fe1b0f3e86",
+   "title": "关于修改和废止部分省级地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019559fe27711e9e",
+   "title": "青海省人大法制委员会关于《青海省实施〈中华人民共和国归侨侨眷权益保护法〉办法》等五部地方性法规（修正草案）和废止《青海省实施〈中华人民共和国档案法〉办法》的建议（草案）审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019559fe21331e9a",
+   "title": "青海省人大财政经济委员会关于《青海省实施〈中华人民共和国归侨侨眷权益保护法〉办法》等五部地方性法规（修正草案）中涉及财经方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2024-11-27",
+ "sxrq": "2024-11-27",
+ "title": "青海省公路路政条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

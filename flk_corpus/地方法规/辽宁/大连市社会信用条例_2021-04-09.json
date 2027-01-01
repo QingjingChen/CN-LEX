@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff80818179b2b3250179c50689a50797",
+ "ossFile": {
+  "ossWordPath": "prod/20210409/10fd5d82d3a148ea8a94ef6627b0a936.doc",
+  "ossWordOfdPath": "prod/20210409/10fd5d82d3a148ea8a94ef6627b0a936.ofd",
+  "ossWordOfdSize": 179957,
+  "ossPdfPath": "prod/20210409/7339c0b552f446c887f82cb1928bcff0.pdf",
+  "ossPdfOfdPath": "prod/20210409/7339c0b552f446c887f82cb1928bcff0.ofd",
+  "ossPdfOfdSize": 687102
+ },
+ "xgwj": [
+  {
+   "bbbs": "61303fc76e674076a01be48cd08d5ba5",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932ad40ab30bf8",
+   "title": "大连市社会信用条例",
+   "gbrq": "2024-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2b3250179c50689a50797",
+   "title": "大连市社会信用条例",
+   "gbrq": "2021-04-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8c7550179da46538320e1",
+   "title": "大连市社会信用条例条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da465510567b",
+   "title": "关于《大连市社会信用条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da46484e20d5",
+   "title": "关于《大连市社会信用条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da464ba920d9",
+   "title": "关于《大连市社会信用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da464ee520dc",
+   "title": "关于《大连市社会信用条例》审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179da4645632146",
+   "title": "关于《大连市社会信用条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da463f3120cd",
+   "title": "大连市社会信用条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da46427920cf",
+   "title": "大连市社会信用条例审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会",
+ "gbrq": "2021-04-09",
+ "sxrq": "2021-07-01",
+ "title": "大连市社会信用条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

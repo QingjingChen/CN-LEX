@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8081818d170a71018d1bd6384312c5",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/5dfc9ef6be5749c09067f3612c2cf187.docx",
+  "ossWordOfdPath": "prod/19700101/5dfc9ef6be5749c09067f3612c2cf187.ofd",
+  "ossWordOfdSize": 162467,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c56f007958147c3bbb8881e45b274b6",
+   "title": "江苏省人民代表大会关于修改《江苏省制定和批准地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018dc59da2e2017e",
+   "title": "江苏省制定和批准地方性法规条例",
+   "gbrq": "2024-01-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d170a71018d1bd6384312c5",
+   "title": "江苏省制定和批准地方性法规条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会",
+ "gbrq": null,
+ "sxrq": "2016-03-01",
+ "title": "江苏省制定和批准地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

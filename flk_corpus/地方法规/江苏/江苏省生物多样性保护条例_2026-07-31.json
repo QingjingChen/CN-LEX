@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a06baf2d1815a3",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/2e36cf111cc54221af7e84266d47aa21.docx",
+  "ossWordOfdPath": "prod/20260731/2e36cf111cc54221af7e84266d47aa21.ofd",
+  "ossWordOfdSize": 187301,
+  "ossPdfPath": "prod/20260731/186fc332e017416baabdcd279063bb2f.PDF",
+  "ossPdfOfdPath": "prod/20260731/186fc332e017416baabdcd279063bb2f.ofd",
+  "ossPdfOfdSize": 7115349
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06baf2d1815a3",
+   "title": "江苏省生物多样性保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601967b5ad73e16de",
+   "title": "江苏省生物多样性保护条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c37c69a5bc8249888c2efd18a2bd88c2",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "86eaf894ff754e0c9f14cf2841cf71a5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ce7d427e0fe54203a9464318dc4a40bd",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "68cf77a8549e45fb99f409437a628d49",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31724abc70f34fbcb4910545e54fb5c1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省生物多样性保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

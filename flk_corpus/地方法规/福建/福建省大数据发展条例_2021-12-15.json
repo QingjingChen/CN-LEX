@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817e00906b017e08aaeda51afc",
+ "ossFile": {
+  "ossWordPath": "prod/20211215/10c943a55192430fa7a25f1c212fa472.docx",
+  "ossWordOfdPath": "prod/20211215/10c943a55192430fa7a25f1c212fa472.ofd",
+  "ossWordOfdSize": 163617,
+  "ossPdfPath": "prod/20211215/c1cd17e2314f43ca9844555869670ff8.pdf",
+  "ossPdfOfdPath": "prod/20211215/c1cd17e2314f43ca9844555869670ff8.ofd",
+  "ossPdfOfdSize": 300898
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e587394cb51db",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5873884a5049",
+   "title": "关于《福建省大数据发展促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e58737a045046",
+   "title": "关于《福建省大数据发展促进条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5873800851d1",
+   "title": "关于《福建省大数据发展条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5873713b51ce",
+   "title": "关于《福建省大数据发展条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e58739b4951dd",
+   "title": "关于《福建省大数据发展促进条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-12-15",
+ "sxrq": "2022-02-01",
+ "title": "福建省大数据发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

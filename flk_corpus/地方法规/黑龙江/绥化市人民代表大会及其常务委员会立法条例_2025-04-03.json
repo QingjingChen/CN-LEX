@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b0196a36d45192a79",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/9ab1329f16e0444b834f75186cfd7733.docx",
+  "ossWordOfdPath": "prod/20250403/9ab1329f16e0444b834f75186cfd7733.ofd",
+  "ossWordOfdSize": 176712,
+  "ossPdfPath": "prod/20250403/ee6b9891af6d48f5b625a276f68a42a3.pdf",
+  "ossPdfOfdPath": "prod/20250403/ee6b9891af6d48f5b625a276f68a42a3.ofd",
+  "ossPdfOfdSize": 491308
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0196a36d45192a79",
+   "title": "绥化市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282e444771a4",
+   "title": "绥化市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2017-04-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196fbe62d637614",
+   "title": "《绥化市人民代表大会关于修改〈绥化市人民代表大会及其常务委员会制定地方性法规条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196fbe5df757561",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《绥化市人民代表大会关于修改〈绥化市人民代表大会及其常务委员会制定地方性法规条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196fbe60572760d",
+   "title": "关于《绥化市人民代表大会关于修改〈绥化市人民代表大会及其常务委员会制定地方性法规条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196fbe5f25b7564",
+   "title": "关于哈尔滨等十个设区的市关于修改立法条例的决定综合审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196fbe641287616",
+   "title": "绥化市人民代表大会关于修改《绥化市人民代表大会及其常务委员会制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绥化市人民代表大会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-04-03",
+ "title": "绥化市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

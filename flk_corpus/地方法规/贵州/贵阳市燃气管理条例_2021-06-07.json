@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818364da140183c9d2b63a79c2",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/d2d909b0f2ef4d7a91788483778d832b.docx",
+  "ossWordOfdPath": "prod/20210607/d2d909b0f2ef4d7a91788483778d832b.ofd",
+  "ossWordOfdSize": 145717,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183c9d2b63a79c2",
+   "title": "贵阳市燃气管理条例",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822d1a764cf",
+   "title": "贵阳市燃气管理条例",
+   "gbrq": "2010-08-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200184d365627c02ce",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184d3612ec502c5",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184d3652c0102de",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184d3653fae02d4",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184d365509002d6",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e008c43017e08c59c561c61",
+ "ossFile": {
+  "ossWordPath": "prod/20211220/483b118a2170467e9ac8f7d7d5fa05e3.docx",
+  "ossWordOfdPath": "prod/20211220/483b118a2170467e9ac8f7d7d5fa05e3.ofd",
+  "ossWordOfdSize": 147339,
+  "ossPdfPath": "prod/20211220/6509b9cdaf764b4a9e7cf8e5b2ea2473.pdf",
+  "ossPdfOfdPath": "prod/20211220/6509b9cdaf764b4a9e7cf8e5b2ea2473.ofd",
+  "ossPdfOfdSize": 275542
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e08c59c561c61",
+   "title": "厦门市物业管理若干规定",
+   "gbrq": "2021-12-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280969934b4b",
+   "title": "厦门市物业管理若干规定",
+   "gbrq": "2011-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e588a885e1f96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e588a8e341f9a",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市物业管理若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e588a4c495214",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于修改〈厦门市物业管理若干规定〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e588a7c885218",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改〈厦门市物业管理若干规定〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e588a959d1f9e",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2021-12-20",
+ "sxrq": "2021-12-20",
+ "title": "厦门市物业管理若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

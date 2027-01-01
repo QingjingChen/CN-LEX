@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc612777930161284158aa00d9",
+ "ossFile": {
+  "ossWordPath": "prod/20151223/df40cbe95bc444a3bb771342b9092ad0.docx",
+  "ossWordOfdPath": "prod/20151223/df40cbe95bc444a3bb771342b9092ad0.ofd",
+  "ossWordOfdSize": 182991,
+  "ossPdfPath": "prod/20151223/8e9fc9ad0e774acdba19415321dd1281.pdf",
+  "ossPdfOfdPath": "prod/20151223/8e9fc9ad0e774acdba19415321dd1281.ofd",
+  "ossPdfOfdSize": 895210
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193b95831094d96",
+   "title": "广州市安全生产条例",
+   "gbrq": "2020-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284158aa00d9",
+   "title": "广州市安全生产条例",
+   "gbrq": "2015-12-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2015-12-23",
+ "sxrq": null,
+ "title": "广州市安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

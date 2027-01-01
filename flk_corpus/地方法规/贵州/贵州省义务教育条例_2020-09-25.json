@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f1276019300ca198d4700",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/15e80b64cb47468daf2e5e8db6b47345.docx",
+  "ossWordOfdPath": "prod/20200925/15e80b64cb47468daf2e5e8db6b47345.ofd",
+  "ossWordOfdSize": 202921,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019300ca198d4700",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb35eecd7ec6",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0cb05107b",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2012-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01932a0bf4560470",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01932a0bc9e50457",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0c03ff04cb",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0bfeab04c9",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0bf90f04c4",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省义务教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

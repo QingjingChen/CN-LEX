@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817d283474017d46a2164c6df7",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/ef1601c5bfef4c738986219200e452c5.docx",
+  "ossWordOfdPath": "prod/20210929/ef1601c5bfef4c738986219200e452c5.ofd",
+  "ossWordOfdSize": 197766,
+  "ossPdfPath": "prod/20210929/389b78a791d54c7a94dfc349f9162b12.pdf",
+  "ossPdfOfdPath": "prod/20210929/389b78a791d54c7a94dfc349f9162b12.ofd",
+  "ossPdfOfdSize": 251690
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d46a2164c6df7",
+   "title": "云南省道路运输条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e9b236f017ea4eeecd97eb7",
+   "title": "云南省道路运输条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612844673203d2",
+   "title": "云南省道路运输条例",
+   "gbrq": "2014-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b4ac506590bbc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b73fdf5041ece",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b4ac4f9ea0b8a",
+   "title": "决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b4ac4f11c0a52",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b4ac516310b93",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "云南省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817e008c43017e2edbd84978ae",
+ "ossFile": {
+  "ossWordPath": "prod/20211206/8a80eb8d9b254f4db14583638ede6d6a.doc",
+  "ossWordOfdPath": "prod/20211206/8a80eb8d9b254f4db14583638ede6d6a.ofd",
+  "ossWordOfdSize": 150235,
+  "ossPdfPath": "prod/20211206/5f1d39074de04fdb8cd97e0e8d372de4.pdf",
+  "ossPdfOfdPath": "prod/20211206/5f1d39074de04fdb8cd97e0e8d372de4.ofd",
+  "ossPdfOfdSize": 702052
+ },
+ "xgwj": [
+  {
+   "bbbs": "8fc74ab125004418bc751c610cc8e9ec",
+   "title": "辽阳市人民代表大会常务委员会关于修改《辽阳市汤河水库饮用水水源保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818ba42296018ba84de4a71056",
+   "title": "辽阳市汤河水库饮用水水源保护条例",
+   "gbrq": "2023-10-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e2edbd84978ae",
+   "title": "辽阳市汤河水库饮用水水源保护条例",
+   "gbrq": "2021-12-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c101710f80eb2611d9",
+   "title": "辽阳市汤河水库饮用水水源保护条例",
+   "gbrq": "2019-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017edd6f87f30073",
+   "title": "辽阳市汤河水库饮用水水源保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edd6f97e903d1",
+   "title": "关于修改《辽阳市汤河水库饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edd6f540f0067",
+   "title": "辽阳市汤河水库饮用水水源保护条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edd6f5b4b03c6",
+   "title": "辽阳市汤河水库饮用水水源保护条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edd6f813e0070",
+   "title": "关于修改《辽阳市汤河水库饮用水水源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edd6f716603f4",
+   "title": "关于修改《辽阳市汤河水库饮用水水源保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽阳市人民代表大会常务委员会",
+ "gbrq": "2021-12-06",
+ "sxrq": "2021-12-06",
+ "title": "辽阳市汤河水库饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819bdff392019be9a592ec4d23",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/6cb1cb89eb1b4a6c96d149011bb03f0a.docx",
+  "ossWordOfdPath": "prod/20251127/6cb1cb89eb1b4a6c96d149011bb03f0a.ofd",
+  "ossWordOfdSize": 207407,
+  "ossPdfPath": "prod/20251127/8a6fe464b7a24d2e88723091d2880e73.pdf",
+  "ossPdfOfdPath": "prod/20251127/8a6fe464b7a24d2e88723091d2880e73.ofd",
+  "ossPdfOfdSize": 413474
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff392019be9a592ec4d23",
+   "title": "黑龙江省促进中小企业发展条例",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818180e0a6130180f3ce82dd272b",
+   "title": "黑龙江省促进中小企业发展条例",
+   "gbrq": "2022-05-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "27f5fbcc37bf4adca58bef1c1589ed5f",
+   "title": "《黑龙江省人民代表大会常务委员会关于修改、废止部分地方性法规的决定》公告59号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f4aafcfcb0e4e6eb578c8f0f6c9826c",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90762fdecdbe4af6bb509741f5b6cb09",
+   "title": "关于提请审议修改、废止部分地方性法规的议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3705b99a86954cca9b8c7d8eabaa61f5",
+   "title": "关于《黑龙江省人民代表大会监察和司法委员会关于提请审议修改、废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2025-11-27",
+ "title": "黑龙江省促进中小企业发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

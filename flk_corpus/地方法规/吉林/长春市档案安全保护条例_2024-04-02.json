@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818e750aac018ef43eed1b2c32",
+ "ossFile": {
+  "ossWordPath": "prod/20240402/f16b43d8e46547adad2f5341e53e9f77.docx",
+  "ossWordOfdPath": "prod/20240402/f16b43d8e46547adad2f5341e53e9f77.ofd",
+  "ossWordOfdSize": 153087,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750aac018ef43eed1b2c32",
+   "title": "长春市档案安全保护条例",
+   "gbrq": "2024-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612871d5ab2fe3",
+   "title": "长春市档案安全保护条例",
+   "gbrq": "2015-08-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f0a71edba6c72",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f51fe0fb6144f",
+   "title": "长春市人民代表大会常务委员会关于修改和废止《长春市森林资源管理条例》等8件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0a71aee46c6a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0a71d8f66bd3",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0a71c3fa6bd0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2024-04-02",
+ "sxrq": "2024-04-02",
+ "title": "长春市档案安全保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

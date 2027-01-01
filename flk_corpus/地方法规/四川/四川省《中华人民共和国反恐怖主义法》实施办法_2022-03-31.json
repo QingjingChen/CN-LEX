@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181951ad50181c848b64d3bdb",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/b727f485ac3c464c855314ace51b7592.docx",
+  "ossWordOfdPath": "prod/20220331/b727f485ac3c464c855314ace51b7592.ofd",
+  "ossWordOfdSize": 150274,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181d23ed53519cf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181d23eb04a127f",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181d23e9dc5127c",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181d23e85bc19c9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-05-01",
+ "title": "四川省《中华人民共和国反恐怖主义法》实施办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

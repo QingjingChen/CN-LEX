@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612810c1cd5129",
+ "ossFile": {
+  "ossWordPath": "prod/20160922/93a063c0587f43d5a20e65391403c5e0.docx",
+  "ossWordOfdPath": "prod/20160922/93a063c0587f43d5a20e65391403c5e0.ofd",
+  "ossWordOfdSize": 173943,
+  "ossPdfPath": "prod/20160922/6aa3dede36ed4027ac07e7afcd9f6e61.pdf",
+  "ossPdfOfdPath": "prod/20160922/6aa3dede36ed4027ac07e7afcd9f6e61.ofd",
+  "ossPdfOfdSize": 3154900
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d616940191d9d2a0330b09",
+   "title": "江西省传统村落保护条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612810c1cd5129",
+   "title": "江西省传统村落保护条例",
+   "gbrq": "2016-09-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2016-09-22",
+ "sxrq": "2016-12-01",
+ "title": "江西省传统村落保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736bb19d0174208e8d367182",
+ "ossFile": {
+  "ossWordPath": "prod/20190822/9b89cd002eb946eeaf25f7de595f9874.docx",
+  "ossWordOfdPath": "prod/20190822/9b89cd002eb946eeaf25f7de595f9874.ofd",
+  "ossWordOfdSize": 147184,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "89aabcc4faee40f0b071981e8f57d38c",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市制定法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d5e754e337a8e",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2024-01-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d0174208e8d367182",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2019-08-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612851149710d6",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2016-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-08-22",
+ "sxrq": "2019-08-22",
+ "title": "深圳市制定法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

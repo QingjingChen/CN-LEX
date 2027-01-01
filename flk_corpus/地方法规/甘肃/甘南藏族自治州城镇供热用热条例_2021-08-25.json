@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817bdd7f8c017bde2a5212297f",
+ "ossFile": {
+  "ossWordPath": "prod/20210825/80270ee4af314a37a0925fee40c6311e.docx",
+  "ossWordOfdPath": "prod/20210825/80270ee4af314a37a0925fee40c6311e.ofd",
+  "ossWordOfdSize": 147019,
+  "ossPdfPath": "prod/20210825/befa99b908484671acfdb07374706326.pdf",
+  "ossPdfOfdPath": "prod/20210825/befa99b908484671acfdb07374706326.ofd",
+  "ossPdfOfdSize": 5616255
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017bf3484ef70bcc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf34846160ba2",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf3484b5e0b91",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf348486d0ba6",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bf348506f0bcf",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘南藏族自治州人大常务委员会",
+ "gbrq": "2021-08-25",
+ "sxrq": "2021-09-01",
+ "title": "甘南藏族自治州城镇供热用热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

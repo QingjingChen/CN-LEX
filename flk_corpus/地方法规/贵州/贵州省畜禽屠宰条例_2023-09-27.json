@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818b2884d0018b5b3d699b39d0",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/ba098fd002f84adbad324511cdc8ae08.docx",
+  "ossWordOfdPath": "prod/20230927/ba098fd002f84adbad324511cdc8ae08.ofd",
+  "ossWordOfdSize": 174791,
+  "ossPdfPath": "prod/20230927/dd9d4c1813284b3b84d027a8dba0633d.pdf",
+  "ossPdfOfdPath": "prod/20230927/dd9d4c1813284b3b84d027a8dba0633d.ofd",
+  "ossPdfOfdSize": 768859
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05aefd19a516f",
+   "title": "贵州省畜禽屠宰条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b2884d0018b5b3d699b39d0",
+   "title": "贵州省畜禽屠宰条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b645cacc017f0",
+   "title": "《贵州省畜禽屠宰条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b645ca33a17ef",
+   "title": "«贵州省畜禽屠宰条例(修订草案)»的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b645cb91918d8",
+   "title": "《贵州省畜禽屠宰条例（草案三次审议修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b645c998617ec",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省畜禽屠宰条例（草案二次审议修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-31",
+ "title": "贵州省畜禽屠宰条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

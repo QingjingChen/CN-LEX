@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817d9e2664017dbd2893df5396",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/6be544ea30f14c7599f51276d543d8b8.docx",
+  "ossWordOfdPath": "prod/20211201/6be544ea30f14c7599f51276d543d8b8.ofd",
+  "ossWordOfdSize": 80750,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d9e2664017dbd2893df5396",
+   "title": "广东省人民代表大会常务委员会关于落实电信用户真实身份信息登记制度的决定",
+   "gbrq": "2021-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3ff8a3409",
+   "title": "关于落实电信用户真实身份信息登记制度的决定",
+   "gbrq": "2015-12-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de5ec5cb3328c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de5ec6514319f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de5ec7469328f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de5ecb1b53290",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2021-12-01",
+ "title": "广东省人民代表大会常务委员会关于落实电信用户真实身份信息登记制度的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

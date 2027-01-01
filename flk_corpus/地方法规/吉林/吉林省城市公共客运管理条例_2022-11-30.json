@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff80818185e7f7ab0186019068271b17",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/0e1cf2b5cf1049dc93d4e1adf8d9a97d.doc",
+  "ossWordOfdPath": "prod/20221130/0e1cf2b5cf1049dc93d4e1adf8d9a97d.ofd",
+  "ossWordOfdSize": 208203,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d5bfc9afe02d4fbe9a733b6e9a45d74b",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省建设工程勘察设计管理条例》等7部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601941f606ac60317",
+   "title": "吉林省城市公共客运管理条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018c8a567be85735",
+   "title": "吉林省城市公共客运管理条例",
+   "gbrq": "2023-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185e7f7ab0186019068271b17",
+   "title": "吉林省城市公共客运管理条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612892d6a94977",
+   "title": "吉林省城市公共客运管理条例",
+   "gbrq": "2017-03-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c971a20a51",
+   "title": "吉林省城市公共客运管理条例",
+   "gbrq": "2009-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f018625b4db280577",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625b462fe055e",
+   "title": "修改和废止决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625b4c65b0571",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018625b4aef5056b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "吉林省城市公共客运管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

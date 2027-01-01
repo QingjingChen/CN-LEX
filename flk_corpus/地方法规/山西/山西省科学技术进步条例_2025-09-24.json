@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818199e72d6e019a0f26e352468c",
+ "ossFile": {
+  "ossWordPath": "prod/20250924/0fd6c7cacc6641068729c160dde6e2e8.docx",
+  "ossWordOfdPath": "prod/20250924/0fd6c7cacc6641068729c160dde6e2e8.ofd",
+  "ossWordOfdSize": 147069,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a0f26e352468c",
+   "title": "山西省科学技术进步条例",
+   "gbrq": "2025-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ee5ca62e23",
+   "title": "山西省科学技术进步条例",
+   "gbrq": "1995-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a0fd03d4233ef",
+   "title": "山西省人民代表大会常务委员会公告（第五十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a0fd0144d34c2",
+   "title": "关于《山西省科学技术进步条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a0fd0000634c0",
+   "title": "山西省人大法制委员会关于《山西省科学技术进步条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-09-24",
+ "sxrq": "2026-01-01",
+ "title": "山西省科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,98 @@
+{
+ "bbbs": "2c90e5ba6200715a0164eac870bc09b0",
+ "ossFile": {
+  "ossWordPath": "prod/20180702/04dcd39aa8d34a76abc1ac217684185a.docx",
+  "ossWordOfdPath": "prod/20180702/04dcd39aa8d34a76abc1ac217684185a.ofd",
+  "ossWordOfdSize": 200012,
+  "ossPdfPath": "prod/20180702/2ba0ee7440d1459194fe00f28b16df03.pdf",
+  "ossPdfOfdPath": "prod/20180702/2ba0ee7440d1459194fe00f28b16df03.ofd",
+  "ossPdfOfdSize": 726404
+ },
+ "xgwj": [
+  {
+   "bbbs": "6bd2924a810d460ca16cd66d156c57a0",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门经济特区园林绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018c6767c2680a11",
+   "title": "厦门经济特区园林绿化条例",
+   "gbrq": "2023-10-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164eac870bc09b0",
+   "title": "厦门经济特区园林绿化条例",
+   "gbrq": "2018-07-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c247fdefa0f23",
+   "title": "厦常备〔2018〕1号附件1厦门市第十五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c247fd1e30f4b",
+   "title": "厦常备〔2018〕1号附件3厦门市人民政府关于提请审议《厦门经济特区园林绿化条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247fc1820f1a",
+   "title": "厦常备〔2018〕1号附件5厦门市人民代表大会法制委员会关于《厦门经济特区园林绿化条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c247fb8a80f44",
+   "title": "厦常备〔2018〕1号附件8厦门市人民代表大会法制委员会关于《厦门经济特区园林绿化条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c247fea460f54",
+   "title": "厦常备〔2018〕1号附件4厦门市人民代表大会城市建设环境资源委员会关于《厦门经济特区园林绿化条例（草案）》的初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247ff0ca0f2c",
+   "title": "厦常备〔2018〕1号附件9厦门市人民代表大会法制委员会关于《厦门经济特区园林绿化条例（草案表决稿）》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247ff8bf0f31",
+   "title": "厦常备〔2018〕1号附件10关于《厦门经济特区园林绿化条例》中变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2018-07-02",
+ "sxrq": "2018-08-01",
+ "title": "厦门经济特区园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

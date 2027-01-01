@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818181a938250181c86978ba5ce4",
+ "ossFile": {
+  "ossWordPath": "prod/20220411/06e68e3b0b4e49759dde7bf00a9cd04a.docx",
+  "ossWordOfdPath": "prod/20220411/06e68e3b0b4e49759dde7bf00a9cd04a.ofd",
+  "ossWordOfdSize": 167777,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181a938250181c86978ba5ce4",
+   "title": "阿坝藏族羌族自治州宗教事务条例",
+   "gbrq": "2022-04-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f0173504ad8374cff",
+   "title": "阿坝藏族羌族自治州宗教事务条例",
+   "gbrq": "2020-06-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612826a2596933",
+   "title": "阿坝藏族羌族自治州宗教事务条例",
+   "gbrq": "2010-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183649d7c1b12a6",
+   "title": "宗教事务条例修改决定实施公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183649cf7081252",
+   "title": "阿坝藏族羌族自治州人民代表大会关于修改《阿坝藏族羌族自治州宗教事务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa4200183649d50ba12b4",
+   "title": "阿坝宗教省人大批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183649d68301266",
+   "title": "宗教事务条例修改决定说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183649d5c92129c",
+   "title": "阿坝宗教审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阿坝藏族羌族自治州人民代表大会",
+ "gbrq": "2022-04-11",
+ "sxrq": "2022-04-11",
+ "title": "阿坝藏族羌族自治州宗教事务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

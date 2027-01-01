@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819e48b44c019f03550d967930",
+ "ossFile": {
+  "ossWordPath": "prod/20260529/52fca4efcc164e12a5c6dc9efea1a135.docx",
+  "ossWordOfdPath": "prod/20260529/52fca4efcc164e12a5c6dc9efea1a135.ofd",
+  "ossWordOfdSize": 212445,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019f03550d967930",
+   "title": "湖南省高速公路条例",
+   "gbrq": "2026-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b19026563e17",
+   "title": "湖南省高速公路条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281c61c15d88",
+   "title": "湖南省高速公路条例",
+   "gbrq": "2011-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f98260d8734c4c2187bd1c87614fa5c0",
+   "title": "公告79号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63db3b4a50d84ef599ba0c299d84360b",
+   "title": "关于提请审议《湖南省高速公路条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "962595b8df6d407e8e8814095559060f",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省高速公路条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cc96cef2f4f4301bc29c6c51720ca58",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省高速公路条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "154d142d300c4961868eb9f96a38297a",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省高速公路条例（修订草案）》修改情况的再说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2026-05-29",
+ "sxrq": "2026-09-01",
+ "title": "湖南省高速公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

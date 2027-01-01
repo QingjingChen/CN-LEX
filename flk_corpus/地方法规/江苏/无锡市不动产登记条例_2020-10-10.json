@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808175265dd40175881c53af5134",
+ "ossFile": {
+  "ossWordPath": "prod/20201010/9e527929560142b2857cb6dbf54d8bd9.doc",
+  "ossWordOfdPath": "prod/20201010/9e527929560142b2857cb6dbf54d8bd9.ofd",
+  "ossWordOfdSize": 162950,
+  "ossPdfPath": "prod/20201010/a477363db9b7468793abf67f63302ead.PDF",
+  "ossPdfOfdPath": "prod/20201010/a477363db9b7468793abf67f63302ead.ofd",
+  "ossPdfOfdSize": 6742645
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd40175881c53af5134",
+   "title": "无锡市不动产登记条例",
+   "gbrq": "2020-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a016469a080e07fc9",
+   "title": "无锡市不动产登记条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dc2fc5c1b20c1",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市不动产登记条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2fc566d20bc",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市不动产登记条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2fc737b21be",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市不动产登记条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2fc7e8820c9",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市不动产登记条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2fc842321c3",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市不动产登记条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2020-10-10",
+ "sxrq": "2021-01-01",
+ "title": "无锡市不动产登记条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

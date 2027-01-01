@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80808177e75f88017863fbb5241267",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/e5e54d1a9e3b441d8f8409b43424c668.docx",
+  "ossWordOfdPath": "prod/20210118/e5e54d1a9e3b441d8f8409b43424c668.ofd",
+  "ossWordOfdSize": 202392,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0195601158c91b05",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f88017863fbb5241267",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f127601956057b3d676b7",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2018-10-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d0195db8df7d50ca9",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195db8e0c510be0",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195db8e32cc0be5",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195db8de36e0ca7",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195db8e1f130be3",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市公共汽车客运条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

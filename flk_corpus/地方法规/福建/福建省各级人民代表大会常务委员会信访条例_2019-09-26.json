@@ -1,0 +1,61 @@
+{
+ "bbbs": "2c90e5b96c128b4c016df7db9c474f3b",
+ "ossFile": {
+  "ossWordPath": "prod/20190926/81a6a9b4ba1a46f8a2faea6643609b3c.docx",
+  "ossWordOfdPath": "prod/20190926/81a6a9b4ba1a46f8a2faea6643609b3c.ofd",
+  "ossWordOfdSize": 104842,
+  "ossPdfPath": "prod/20190926/8935629fccc64ac7842a920f8b0b3e1c.pdf",
+  "ossPdfOfdPath": "prod/20190926/8935629fccc64ac7842a920f8b0b3e1c.ofd",
+  "ossPdfOfdSize": 218652
+ },
+ "xgwj": [
+  {
+   "bbbs": "ce0f183054214fbf84515e48fdf14644",
+   "title": "福建省人民代表大会常务委员会关于废止《福建省沿海滩涂围垦办法》等六项地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183ff426b8853b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ff425f0853e3",
+   "title": "关于《福建省各级人民代表大会常务委员会信访条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ff4236ae53da",
+   "title": "关于《福建省各级人民代表大会常务委员会信访条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff4245d353a9",
+   "title": "关于《福建省各级人民代表大会常务委员会信访条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2019-09-26",
+ "sxrq": "2019-09-26",
+ "title": "福建省各级人民代表大会常务委员会信访条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816facb59c016fb246165c08a6",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/d59cc05845ae4f30afca82a42eca4d9f.doc",
+  "ossWordOfdPath": "prod/20191129/d59cc05845ae4f30afca82a42eca4d9f.ofd",
+  "ossWordOfdSize": 187978,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040dc70db52a1",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb246165c08a6",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282f534e72cc",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2019-11-29",
+ "title": "神农架国家公园保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

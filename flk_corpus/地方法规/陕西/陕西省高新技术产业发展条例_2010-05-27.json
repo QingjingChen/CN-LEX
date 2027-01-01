@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cbaa380bfb",
+ "ossFile": {
+  "ossWordPath": "prod/20100527/48f5b1019446405983498de0b267c437.docx",
+  "ossWordOfdPath": "prod/20100527/48f5b1019446405983498de0b267c437.ofd",
+  "ossWordOfdSize": 130613,
+  "ossPdfPath": "prod/20100527/fc36965df51e40d681f68a98d958d435.pdf",
+  "ossPdfOfdPath": "prod/20100527/fc36965df51e40d681f68a98d958d435.ofd",
+  "ossPdfOfdSize": 3785444
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fbb5c82017fd50637634907",
+   "title": "陕西省高新技术产业发展条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cbaa380bfb",
+   "title": "陕西省高新技术产业发展条例",
+   "gbrq": "2010-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2010-05-27",
+ "sxrq": "2010-08-01",
+ "title": "陕西省高新技术产业发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e2b66c21ab",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/e735accd6dc649ef82b5ea62058f3107.docx",
+  "ossWordOfdPath": "prod/19700101/e735accd6dc649ef82b5ea62058f3107.ofd",
+  "ossWordOfdSize": 117592,
+  "ossPdfPath": "prod/19700101/b1e0839fb1db4739b5912e1c4bca9ec6.pdf",
+  "ossPdfOfdPath": "prod/19700101/b1e0839fb1db4739b5912e1c4bca9ec6.ofd",
+  "ossPdfOfdSize": 319526
+ },
+ "xgwj": [
+  {
+   "bbbs": "36bba864117e40b4bf7931cc52ae3242",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0855a77542eb8",
+   "title": "淮南市城市供水用水管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e2b66c21ab",
+   "title": "淮南市城市供水用水管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2008-02-01",
+ "title": "淮南市城市供水用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

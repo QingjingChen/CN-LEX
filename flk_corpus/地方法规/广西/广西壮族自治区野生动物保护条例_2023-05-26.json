@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a22132f018a8db40b612154",
+ "ossFile": {
+  "ossWordPath": "prod/20230526/db1c609214c7459397692e8b7c172248.docx",
+  "ossWordOfdPath": "prod/20230526/db1c609214c7459397692e8b7c172248.ofd",
+  "ossWordOfdSize": 150145,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018bcd71f2b32c2e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bcd71dd4c549a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bcd71ce3f2c27",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bcd71c04854e3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bcd71fe402c30",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2023-05-26",
+ "sxrq": "2023-07-01",
+ "title": "广西壮族自治区野生动物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

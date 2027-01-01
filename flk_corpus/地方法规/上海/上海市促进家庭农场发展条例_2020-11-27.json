@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d736e08018d789697a71835",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/ea69d0d3feed4affa306c7bce7bce321.docx",
+  "ossWordOfdPath": "prod/20201127/ea69d0d3feed4affa306c7bce7bce321.ofd",
+  "ossWordOfdSize": 124678,
+  "ossPdfPath": "prod/20201127/7e7e0650fa16437daf701d29c59125fb.pdf",
+  "ossPdfOfdPath": "prod/20201127/7e7e0650fa16437daf701d29c59125fb.ofd",
+  "ossPdfOfdSize": 342546
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d78670c271a17",
+   "title": "上海市促进家庭农场发展条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d736e08018d789697a71835",
+   "title": "上海市促进家庭农场发展条例",
+   "gbrq": "2020-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018dbfc977e206b8",
+   "title": "上海市人民代表大会常务委员会公告（第五十五号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc981e106bb",
+   "title": "关于《上海市促进家庭农场发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc988890733",
+   "title": "上海市人民代表大会法制委员会关于《上海市促进家庭农场发展条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018dbfc98c1b06a1",
+   "title": "上海市人民代表大会法制委员会关于《上海市促进家庭农场发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc9907a06be",
+   "title": "上海市人民代表大会农业与农村委员会关于《上海市促进家庭农场发展条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-01-01",
+ "title": "上海市促进家庭农场发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819c46fcc5019cb18ff32b6bb1",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/fe6685f401a94192a1ad7830a01351e6.docx",
+  "ossWordOfdPath": "prod/20251126/fe6685f401a94192a1ad7830a01351e6.ofd",
+  "ossWordOfdSize": 190508,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "47208f9ca97d4e14a2f8943bdff61950",
+   "title": "山西省人民代表大会常务委员会公告（第六十五号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3237cf2c7a2f4712a99260bfd528accc",
+   "title": "关于《山西省环境保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "efe79404d517462e92c48acf05e451f5",
+   "title": "山西省人大法制委员会关于《山西省生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-01-01",
+ "title": "山西省生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

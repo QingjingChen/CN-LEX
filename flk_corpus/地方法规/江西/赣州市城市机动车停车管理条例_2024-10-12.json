@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181927f12760192e16bd4024271",
+ "ossFile": {
+  "ossWordPath": "prod/20241012/67ef10e8d036494e93578fdd1c805aef.docx",
+  "ossWordOfdPath": "prod/20241012/67ef10e8d036494e93578fdd1c805aef.ofd",
+  "ossWordOfdSize": 120894,
+  "ossPdfPath": "prod/20241012/2821a49d02b642b39be26ecf77b0a891.pdf",
+  "ossPdfOfdPath": "prod/20241012/2821a49d02b642b39be26ecf77b0a891.ofd",
+  "ossPdfOfdSize": 406721
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192ff56a4d1597c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff5689d7596c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff569a1a5975",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff569072596e",
+   "title": "修改情况的汇报（草案）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff5695065971",
+   "title": "修改情况的汇报 (草案二次审议稿)",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff56a9795ab4",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff56ae375ab7",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff56b2e85985",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2024-10-12",
+ "sxrq": "2025-01-01",
+ "title": "赣州市城市机动车停车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

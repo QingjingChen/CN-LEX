@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818182ee3a4d0182fbe09aca288a",
+ "ossFile": {
+  "ossWordPath": "prod/20220819/2b4d93ee0f264b8db921fcf2fdf008f6.docx",
+  "ossWordOfdPath": "prod/20220819/2b4d93ee0f264b8db921fcf2fdf008f6.ofd",
+  "ossWordOfdSize": 106570,
+  "ossPdfPath": "prod/20220819/bd1443fdc31347bca27af9ea0682036e.pdf",
+  "ossPdfOfdPath": "prod/20220819/bd1443fdc31347bca27af9ea0682036e.ofd",
+  "ossPdfOfdSize": 248336
+ },
+ "xgwj": [
+  {
+   "bbbs": "c3006bcd53304677ac0eb0afcfe1bdc2",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a041023f5c5714",
+   "title": "张掖七彩丹霞保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee3a4d0182fbe09aca288a",
+   "title": "张掖七彩丹霞保护条例",
+   "gbrq": "2022-08-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181834414b3018344d4c43a0086",
+   "title": "张掖七彩丹霞保护条例的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181834414b3018344d3ceb7007e",
+   "title": "张掖七彩丹霞保护条例的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b47018344d4477801d1",
+   "title": "张掖七彩丹霞保护条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b47018344d400ec01cf",
+   "title": "张掖七彩丹霞保护条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181834411c6018344d4f3ac006a",
+   "title": "张掖七彩丹霞保护条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张掖市人民代表大会常务委员会",
+ "gbrq": "2022-08-19",
+ "sxrq": "2022-09-25",
+ "title": "张掖七彩丹霞保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

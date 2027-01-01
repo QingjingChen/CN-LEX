@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819b697220019b733fa6a40814",
+ "ossFile": {
+  "ossWordPath": "prod/20251210/0d71b996e1454d1c8a962dee0bf4453b.docx",
+  "ossWordOfdPath": "prod/20251210/0d71b996e1454d1c8a962dee0bf4453b.ofd",
+  "ossWordOfdSize": 169655,
+  "ossPdfPath": "prod/20251210/5f9f19e880254f13b326360e582cbd50.PDF",
+  "ossPdfOfdPath": "prod/20251210/5f9f19e880254f13b326360e582cbd50.ofd",
+  "ossPdfOfdSize": 5876671
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b733fa6a40814",
+   "title": "苏州市湿地保护条例",
+   "gbrq": "2025-12-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfcf8fb75c0a",
+   "title": "苏州市湿地保护条例",
+   "gbrq": "2018-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb617a3f0f0161c5c95d6a05bf",
+   "title": "苏州市湿地保护条例",
+   "gbrq": "2018-02-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c8b81e0990",
+   "title": "苏州市湿地保护条例",
+   "gbrq": "2011-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "500477ef469a4a8796a1915f312c0028",
+   "title": "苏州市湿地保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "257d3162d4b149febff0602ca236a96c",
+   "title": "苏州市湿地保护条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a647f7423a5340dd92e1c06652d6777b",
+   "title": "苏州市湿地保护条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9336a34aaf7244a3b5231f9ab079c444",
+   "title": "苏州市湿地保护条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2025-12-10",
+ "sxrq": "2026-02-02",
+ "title": "苏州市湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

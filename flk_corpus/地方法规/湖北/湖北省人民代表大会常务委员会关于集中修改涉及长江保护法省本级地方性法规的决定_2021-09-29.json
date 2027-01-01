@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80818181a8104b0181dc45cafb1a14",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/cbc95b599af64aad9cee1580d076cb70.doc",
+  "ossWordOfdPath": "prod/20210929/cbc95b599af64aad9cee1580d076cb70.ofd",
+  "ossWordOfdSize": 121498,
+  "ossPdfPath": "prod/20210929/252f421971e340a08cf89980b68d6ca8.pdf",
+  "ossPdfOfdPath": "prod/20210929/252f421971e340a08cf89980b68d6ca8.ofd",
+  "ossPdfOfdSize": 5888491
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dc48873c1a20",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc48ae932190",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc48c18d2192",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc48d4ec20fa",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc48e6c01a2c",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736bb19d017400855d754beb",
+   "title": "湖北省汉江流域水环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286f4cf22d73",
+   "title": "湖北省水路交通条例"
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2ad8f380e42",
+   "title": "湖北省实施《中华人民共和国水法》办法"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016e00a2ac9605ca",
+   "title": "湖北省清江流域水生态环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282c4f176f68",
+   "title": "湖北省湖泊保护条例"
+  },
+  {
+   "bbbs": "ff80808172b5fee801730f18aa1527f4",
+   "title": "湖北省河道采砂管理条例"
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2c270ee0f50",
+   "title": "湖北省抗旱条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

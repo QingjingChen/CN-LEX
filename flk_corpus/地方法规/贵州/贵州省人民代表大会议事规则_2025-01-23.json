@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b0195037644ec60c0",
+ "ossFile": {
+  "ossWordPath": "prod/20250123/50353e95f6ba4216a650f6d93e9fef56.docx",
+  "ossWordOfdPath": "prod/20250123/50353e95f6ba4216a650f6d93e9fef56.ofd",
+  "ossWordOfdSize": 163476,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0195037644ec60c0",
+   "title": "贵州省人民代表大会议事规则",
+   "gbrq": "2025-01-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfd73f0fab",
+   "title": "贵州省人民代表大会议事规则",
+   "gbrq": "2014-01-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01951c2941205ef4",
+   "title": "贵州省人民代表大会议事规则公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951c292f030322",
+   "title": "贵州省人民代表大会关于修改《贵州省人民代表大会议事规则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951c2945b8032f",
+   "title": "关于《贵州省人民代表大会议事规则（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01951c2951cd5efd",
+   "title": "贵州省第十四届人民代表大会法制委员会关于《贵州省人民代表大会关于修改〈贵州省人民代表大会议事规则〉的决定（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01951c294d4a5ef9",
+   "title": "贵州省第十四届人民代表大会法制委员会关于《贵州省人民代表大会议事规则（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会",
+ "gbrq": "2025-01-23",
+ "sxrq": "2025-01-24",
+ "title": "贵州省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

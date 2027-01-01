@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff8081819a7c98d2019ac9b311581750",
+ "ossFile": {
+  "ossWordPath": "prod/20250925/66fc4913f459406a8e7d46256c29d9c5.docx",
+  "ossWordOfdPath": "prod/20250925/66fc4913f459406a8e7d46256c29d9c5.ofd",
+  "ossWordOfdSize": 200925,
+  "ossPdfPath": "prod/20250925/dbbd1c257dac472a9cc7656ba7bf3694.pdf",
+  "ossPdfOfdPath": "prod/20250925/dbbd1c257dac472a9cc7656ba7bf3694.ofd",
+  "ossPdfOfdSize": 641974
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c98d2019ac9b311581750",
+   "title": "上海市老年人权益保障条例",
+   "gbrq": "2025-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fdea133f00",
+   "title": "上海市老年人权益保障条例",
+   "gbrq": "2016-01-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ae8263da1015d",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第六十四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae825fe7b0115",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市老年人权益保障条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82608290120",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市老年人权益保障条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae826436f0163",
+   "title": "关于《上海市老年人权益保障条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82648400169",
+   "title": "关于修改〈上海市老年人权益保障条例〉的决定（草案）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae8264d84016f",
+   "title": "上海市人民代表大会法制委员会关于《上海市老年人权益保障条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82653000175",
+   "title": "上海市人民代表大会社会建设委员会关于《上海市老年人权益保障条例修正案（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会",
+ "gbrq": "2025-09-25",
+ "sxrq": "2025-11-01",
+ "title": "上海市老年人权益保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

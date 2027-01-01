@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818a1cb546018a21a21b1d0e81",
+ "ossFile": {
+  "ossWordPath": "prod/20230726/f7f72b242e97409395cd6429c1c435ae.docx",
+  "ossWordOfdPath": "prod/20230726/f7f72b242e97409395cd6429c1c435ae.ofd",
+  "ossWordOfdSize": 80163,
+  "ossPdfPath": "prod/20230726/a8aaf0b87e1f474880a205d5781c3393.pdf",
+  "ossPdfOfdPath": "prod/20230726/a8aaf0b87e1f474880a205d5781c3393.ofd",
+  "ossPdfOfdSize": 189040
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018a251e685e00be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a251e7eba00d0",
+   "title": "关于《福建省发挥村规民约基层治理作用若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a251e926100c0",
+   "title": "关于《福建省发挥村规民约基层治理作用若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-07-26",
+ "sxrq": "2023-09-01",
+ "title": "福建省发挥村规民约基层治理作用若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

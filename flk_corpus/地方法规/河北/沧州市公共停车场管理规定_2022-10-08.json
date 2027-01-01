@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d903018407e7517874c5",
+ "ossFile": {
+  "ossWordPath": "prod/20221008/73c8de23fddd4246b4a65951713262b2.docx",
+  "ossWordOfdPath": "prod/20221008/73c8de23fddd4246b4a65951713262b2.ofd",
+  "ossWordOfdSize": 127313,
+  "ossPdfPath": "prod/20221008/73b4ef6acaee49c4ad214fce54ab4209.pdf",
+  "ossPdfOfdPath": "prod/20221008/73b4ef6acaee49c4ad214fce54ab4209.ofd",
+  "ossPdfOfdSize": 254464
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d1018413d71f1d019d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018413d6e5760154",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018413d700f60157",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018413d6f3a80190",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2022-10-08",
+ "sxrq": "2022-10-15",
+ "title": "沧州市公共停车场管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

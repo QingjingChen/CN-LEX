@@ -1,0 +1,61 @@
+{
+ "bbbs": "64d787a656b54d36b1b8e61550a9c8b6",
+ "ossFile": {
+  "ossWordPath": "prod/20250729/c85270f0eaca4fe79dc950db10bb3fc8.docx",
+  "ossWordOfdPath": "prod/20250729/c85270f0eaca4fe79dc950db10bb3fc8.ofd",
+  "ossWordOfdSize": 102620,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993171d32a384c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993171a712373b",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省统计条例〉等三部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199317192683739",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省统计条例〉等三部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818189b5c330018a02c229a33949",
+   "title": "河北省献血条例"
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cd0f6e78013fb",
+   "title": "河北省统计条例"
+  },
+  {
+   "bbbs": "ff8081818e750aac018ebb5ab5305d50",
+   "title": "河北省电力条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2025-07-29",
+ "sxrq": "2025-07-29",
+ "title": "河北省人民代表大会常务委员会关于修改《河北省统计条例》等三部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

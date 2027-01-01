@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817cdd483f017ce5b8b08f2faf",
+ "ossFile": {
+  "ossWordPath": "prod/20211015/729c849f98d949a189cc7fa25766b947.doc",
+  "ossWordOfdPath": "prod/20211015/729c849f98d949a189cc7fa25766b947.ofd",
+  "ossWordOfdSize": 230318,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b587fd37e5724535a82a998df14bb64b",
+   "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市农村人居环境治理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a7604ab9f1027",
+   "title": "肇庆市农村人居环境治理条例",
+   "gbrq": "2025-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cdd483f017ce5b8b08f2faf",
+   "title": "肇庆市农村人居环境治理条例",
+   "gbrq": "2021-10-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d515c7af717f6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d515c48cc17a4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d515c656617aa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d515c59ed17f8",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d515c52d817ee",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d515c87851801",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2021-10-15",
+ "sxrq": "2022-01-01",
+ "title": "肇庆市农村人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

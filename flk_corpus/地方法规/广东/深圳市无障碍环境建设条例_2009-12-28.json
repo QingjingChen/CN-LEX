@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e27cec216a",
+ "ossFile": {
+  "ossWordPath": "prod/20091228/9459471194544099be63654951c585b9.docx",
+  "ossWordOfdPath": "prod/20091228/9459471194544099be63654951c585b9.ofd",
+  "ossWordOfdSize": 146952,
+  "ossPdfPath": "prod/20091228/a644d3945b5d4d13b62adfce21fb2a1a.pdf",
+  "ossPdfOfdPath": "prod/20091228/a644d3945b5d4d13b62adfce21fb2a1a.ofd",
+  "ossPdfOfdSize": 191004
+ },
+ "xgwj": [
+  {
+   "bbbs": "668fa4aafcf942f6b6639b7af0c25b7b",
+   "title": "深圳市人民代表大会常务委员会关于修改 《深圳市制定法规条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b7390e490039b",
+   "title": "深圳市无障碍环境建设条例",
+   "gbrq": "2019-08-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e27cec216a",
+   "title": "深圳市无障碍环境建设条例",
+   "gbrq": "2009-12-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2009-12-28",
+ "sxrq": null,
+ "title": "深圳市无障碍环境建设条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

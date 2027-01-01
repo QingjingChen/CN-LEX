@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818f19d612018f51ee27de705e",
+ "ossFile": {
+  "ossWordPath": "prod/20240329/83cf87914a3f41a887d0ab0098623765.docx",
+  "ossWordOfdPath": "prod/20240329/83cf87914a3f41a887d0ab0098623765.ofd",
+  "ossWordOfdSize": 151762,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018ff2de28766385",
+   "title": "公告23",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018ff2ddea726c7f",
+   "title": "关于《安徽省测绘地理信息条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff2de3d1363a6",
+   "title": "安徽省测绘地理信息条例修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff2ddd0b8639b",
+   "title": "关于《安徽省测绘地理信息条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ff2ddfc066380",
+   "title": "关于《安徽省测绘地理信息条例（草案）》审查意见的报告（常委会）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2024-03-29",
+ "sxrq": "2024-07-01",
+ "title": "安徽省测绘地理信息条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

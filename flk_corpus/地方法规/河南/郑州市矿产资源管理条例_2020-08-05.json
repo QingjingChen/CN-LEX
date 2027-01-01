@@ -1,0 +1,45 @@
+{
+ "bbbs": "ff80808174bf92f10174c38ea10702a9",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/4b57ffbc307c49f8ab3abba59838421e.docx",
+  "ossWordOfdPath": "prod/20200805/4b57ffbc307c49f8ab3abba59838421e.ofd",
+  "ossWordOfdSize": 113380,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174bf92f10174c38ea10702a9",
+   "title": "郑州市矿产资源管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283461d27473",
+   "title": "郑州市矿产资源管理条例",
+   "gbrq": "2005-10-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019afcb3d6b60843",
+   "title": "郑州市人民代表大会常务委员会关于废止《郑州市矿产资源管理条例》等八部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-08-05",
+ "title": "郑州市矿产资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

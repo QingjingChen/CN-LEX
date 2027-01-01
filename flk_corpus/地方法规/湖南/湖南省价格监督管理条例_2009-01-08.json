@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281aea7e5bfb",
+ "ossFile": {
+  "ossWordPath": "prod/20090108/40b5afa94ec44540b021382bf41a056a.docx",
+  "ossWordOfdPath": "prod/20090108/40b5afa94ec44540b021382bf41a056a.ofd",
+  "ossWordOfdSize": 146588,
+  "ossPdfPath": "prod/20090108/fc275fb862444acf868af7c9d7e39a83.pdf",
+  "ossPdfOfdPath": "prod/20090108/fc275fb862444acf868af7c9d7e39a83.ofd",
+  "ossPdfOfdSize": 9639975
+ },
+ "xgwj": [
+  {
+   "bbbs": "c081739151af4d678e7eafc45529ec6a",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省环境保护条例》等地方性法规、废止《湖南省技术市场条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198cbe3797c45c8",
+   "title": "湖南省价格监督管理条例",
+   "gbrq": "2025-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281aea7e5bfb",
+   "title": "湖南省价格监督管理条例",
+   "gbrq": "2009-01-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2009-01-08",
+ "sxrq": null,
+ "title": "湖南省价格监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

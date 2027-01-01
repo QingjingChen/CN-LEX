@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819c46f9bb019c5183a2a94f3b",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/e933f1351ec348edb4917c4961b7c0b4.docx",
+  "ossWordOfdPath": "prod/20251126/e933f1351ec348edb4917c4961b7c0b4.ofd",
+  "ossWordOfdSize": 127300,
+  "ossPdfPath": "prod/20251126/08ee8a57e96b4d378644ecc1070f45b7.pdf",
+  "ossPdfOfdPath": "prod/20251126/08ee8a57e96b4d378644ecc1070f45b7.ofd",
+  "ossPdfOfdSize": 783467
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46f9bb019c5183a2a94f3b",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d46381963722b",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": "2021-08-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612859674118c9",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0ed2313e0d554831befb72bf2f1aaa75",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2583639798c2473b8cde1e472f07f991",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aa98ae983c5346ec941d05e6b0f21311",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "70652c749a2c42deafec5c449ae7fc4b",
+   "title": "4件地方性法规和废止的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "39e61484ed4f4f80b27e07fb12c2b554",
+   "title": "4件地方性法规和废止审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9f1e5db658254e8092aff359a12818a0",
+   "title": "4件地方性法规和废止的决定（草案）研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-11-27",
+ "title": "上海市出版物发行管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

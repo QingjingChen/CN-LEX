@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818191d62db001920ac984aa24a4",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/489b75c15c204425bfef7c62958d41d7.docx",
+  "ossWordOfdPath": "prod/20201125/489b75c15c204425bfef7c62958d41d7.ofd",
+  "ossWordOfdSize": 143287,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4de32681496",
+   "title": "江西省专利促进条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db001920ac984aa24a4",
+   "title": "江西省专利促进条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280ccd544d4a",
+   "title": "江西省专利促进条例",
+   "gbrq": "2009-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192dc428e3d4357",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省各级人民代表大会代表选举实施细则》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192dc42c107442e",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192dc2644c343d0",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192dc26308143cb",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192dc261cfb42e5",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2020-11-25",
+ "title": "江西省专利促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

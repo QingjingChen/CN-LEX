@@ -1,0 +1,77 @@
+{
+ "bbbs": "e52ec94e789f43c88c4171b233ebccad",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/11ba2f7ca2b44d9790e3e2b0f26f2871.docx",
+  "ossWordOfdPath": "prod/20251011/11ba2f7ca2b44d9790e3e2b0f26f2871.ofd",
+  "ossWordOfdSize": 101090,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e367aa6fef424793885dc2d8ef430783",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3a16ea142aae4cba9943bc162d37b209",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f105a5fdcbbb498d8378ab407099ee68",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "45031e3e81984b1b9c6ce1e0225f2d05",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808175265dd401756434fcba2ffe",
+   "title": "广东省商品交易市场管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612839ce78793c",
+   "title": "广东省农业机械管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612850b6a71076",
+   "title": "广东省实施《中华人民共和国价格法》办法"
+  },
+  {
+   "bbbs": "ff8081818d6d9042018d7323cd4f13bc",
+   "title": "广东省道路运输条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127dfa3121e82",
+   "title": "广东省专利条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2025-10-11",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省实施〈中华人民共和国价格法〉办法》等五项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

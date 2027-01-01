@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818bd27b26018bdc0dcfef3ae2",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/1010a7c71666427088145acc800a4826.docx",
+  "ossWordOfdPath": "prod/20230927/1010a7c71666427088145acc800a4826.ofd",
+  "ossWordOfdSize": 165940,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdc0dcfef3ae2",
+   "title": "江西省林木种子条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d62db00191d9d536e80a6e",
+   "title": "江西省林木种子条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f4feb72c8",
+   "title": "江西省林木种子条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192b863e1591a1f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863aa331a2b",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省中医药条例》等13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863b32d1a33",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863e7a21a4c",
+   "title": "关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863ecee1a4e",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b863f1c51a4f",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-01",
+ "title": "江西省林木种子条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff80818198a7eafa0198e068757e0f4a",
+ "ossFile": {
+  "ossWordPath": "prod/20190425/082272ab7b0a4cd5919ef36a0a1df9be.docx",
+  "ossWordOfdPath": "prod/20190425/082272ab7b0a4cd5919ef36a0a1df9be.ofd",
+  "ossWordOfdSize": 159222,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "64a1218afd4c41a68a32275e3646756f",
+   "title": "汕头市人民代表大会常务委员会关于修改《汕头市立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019429dc2a8e2d13",
+   "title": "汕头市立法条例",
+   "gbrq": "2024-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818198a7eafa0198e068757e0f4a",
+   "title": "汕头市立法条例",
+   "gbrq": "2019-04-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e3ee3622f3",
+   "title": "汕头市立法条例",
+   "gbrq": "2001-04-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019960da3ebd647c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019960d9dd676381",
+   "title": "汕头市人民代表大会关于修改《汕头市立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da1fc5646a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da324f6475",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019960da2b2263a5",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da2565646e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019960da446b6480",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会",
+ "gbrq": "2019-04-25",
+ "sxrq": "2019-04-25",
+ "title": "汕头市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

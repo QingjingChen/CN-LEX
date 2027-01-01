@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817a33336d017a36ee7e8803fd",
+ "ossFile": {
+  "ossWordPath": "prod/20210604/94c27bf23a554a74bc64c60b3b38454f.doc",
+  "ossWordOfdPath": "prod/20210604/94c27bf23a554a74bc64c60b3b38454f.ofd",
+  "ossWordOfdSize": 244424,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a42afca860d11",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42afc2310d08",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a42afc77d0c93",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a42afc5610c91",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42afcc620d15",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-06-04",
+ "sxrq": "2021-10-01",
+ "title": "广州市养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

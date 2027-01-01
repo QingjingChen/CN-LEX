@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff80818188c8adb80189069d2ca34541",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/27e31c9f724d4118a966dce6f654e59a.docx",
+  "ossWordOfdPath": "prod/20230531/27e31c9f724d4118a966dce6f654e59a.ofd",
+  "ossWordOfdSize": 144462,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193f2640fa73acf",
+   "title": "湖南省募捐条例",
+   "gbrq": "2024-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8adb80189069d2ca34541",
+   "title": "湖南省募捐条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b9fa3e0017bbdb683e05564",
+   "title": "湖南省募捐条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281882225939",
+   "title": "湖南省募捐条例",
+   "gbrq": "2010-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a1beaa85734a9",
+   "title": "公告（第2号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018aeb2c867f2b84",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1bea8bb93384",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a1bea6a9d34a5",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案））》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "湖南省募捐条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

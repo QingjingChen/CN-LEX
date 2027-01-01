@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec97fc6eb3168",
+ "ossFile": {
+  "ossWordPath": "prod/20190108/0fc2b8eeb39448e4bdcdf390890d15e2.docx",
+  "ossWordOfdPath": "prod/20190108/0fc2b8eeb39448e4bdcdf390890d15e2.ofd",
+  "ossWordOfdSize": 181103,
+  "ossPdfPath": "prod/20190108/f2da65dd18e34219a054a05006bad4c7.PDF",
+  "ossPdfOfdPath": "prod/20190108/f2da65dd18e34219a054a05006bad4c7.ofd",
+  "ossPdfOfdSize": 5415566
+ },
+ "xgwj": [
+  {
+   "bbbs": "79362f6238974265b3c2a06b9c4dff6c",
+   "title": "漯河市人民代表大会常务委员会关于修改《漯河市扬尘污染防治条例》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e288fd063ee",
+   "title": "漯河市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec97fc6eb3168",
+   "title": "漯河市城市市容和环境卫生管理条例",
+   "gbrq": "2019-01-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281e02bd5f4e",
+   "title": "漯河市城市市容和环境卫生管理条例",
+   "gbrq": "2017-10-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漯河市人民代表大会常务委员会",
+ "gbrq": "2019-01-08",
+ "sxrq": "2019-01-08",
+ "title": "漯河市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

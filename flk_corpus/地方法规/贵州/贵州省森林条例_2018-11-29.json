@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb75a62f1027",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/067d58c834ab4fad94427b2908ac84f5.docx",
+  "ossWordOfdPath": "prod/20181129/067d58c834ab4fad94427b2908ac84f5.ofd",
+  "ossWordOfdSize": 140801,
+  "ossPdfPath": "prod/20181129/f3bc4812e34a4bb089d4a53311cb26a2.pdf",
+  "ossPdfOfdPath": "prod/20181129/f3bc4812e34a4bb089d4a53311cb26a2.ofd",
+  "ossPdfOfdSize": 589698
+ },
+ "xgwj": [
+  {
+   "bbbs": "bd1f31d915ba41d0b2102e986e10ef50",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf547f774ae8",
+   "title": "贵州省森林条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc84b50cd7",
+   "title": "贵州省森林条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省森林条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

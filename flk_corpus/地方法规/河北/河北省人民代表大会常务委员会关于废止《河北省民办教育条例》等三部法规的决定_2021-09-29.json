@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817d124368017d27c24a7c1928",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/5389a022717b4febad7cccb3c93daa9a.docx",
+  "ossWordOfdPath": "prod/20210929/5389a022717b4febad7cccb3c93daa9a.ofd",
+  "ossWordOfdSize": 37551,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d27c26bdf1d9d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d27c25ecd192d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d27c255f726a7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612800640941b5",
+   "title": "河北省人民代表大会常务委员会关于地方性法规设定行政处罚的若干规定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f1186b30de",
+   "title": "河北省人民代表大会常务委员会关于《清东陵保护管理办法》适用于清西陵保护管理的决定"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f268e6a1f0ae8",
+   "title": "河北省民办教育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省人民代表大会常务委员会关于废止《河北省民办教育条例》等三部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b965c6ae1301665367268f036b",
+ "ossFile": {
+  "ossWordPath": "prod/20180411/11b4ed22aee44fadaf95ad87d762119f.doc",
+  "ossWordOfdPath": "prod/20180411/11b4ed22aee44fadaf95ad87d762119f.ofd",
+  "ossWordOfdSize": 182280,
+  "ossPdfPath": "prod/20180411/b9dadfcf42da451890a6b4f2baa499af.pdf",
+  "ossPdfOfdPath": "prod/20180411/b9dadfcf42da451890a6b4f2baa499af.ofd",
+  "ossPdfOfdSize": 517508
+ },
+ "xgwj": [
+  {
+   "bbbs": "0be41963446e4208b57e5d68019d516c",
+   "title": "南宁市人民代表大会常务委员会关于修改《南宁市道路交通安全条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019f0318f1c37752",
+   "title": "南宁市道路交通安全条例",
+   "gbrq": "2026-06-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b965c6ae1301665367268f036b",
+   "title": "南宁市道路交通安全条例",
+   "gbrq": "2018-04-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南宁市人民代表大会常务委员会",
+ "gbrq": "2018-04-11",
+ "sxrq": "2018-08-01",
+ "title": "南宁市道路交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

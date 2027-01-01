@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081817fd9862501803a72892b591a",
+ "ossFile": {
+  "ossWordPath": "prod/20220401/2dee906e21c14d6182f2ba7dfa0bad65.doc",
+  "ossWordOfdPath": "prod/20220401/2dee906e21c14d6182f2ba7dfa0bad65.ofd",
+  "ossWordOfdSize": 193222,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e20aae5019e2a2e07ff1bbe",
+   "title": "保亭黎族苗族自治县自治条例",
+   "gbrq": "2026-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9862501803a72892b591a",
+   "title": "保亭黎族苗族自治县自治条例",
+   "gbrq": "2022-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285f203c1e53",
+   "title": "保亭黎族苗族自治县自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818044fa230180499e73310337",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fd760180499e78200334",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fd760180499df70e0327",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fa230180499e65a40333",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fd760180499e063a032b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818044fa230180499e59ce032f",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保亭黎族苗族自治县人民代表大会",
+ "gbrq": "2022-04-01",
+ "sxrq": "2022-04-01",
+ "title": "保亭黎族苗族自治县自治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

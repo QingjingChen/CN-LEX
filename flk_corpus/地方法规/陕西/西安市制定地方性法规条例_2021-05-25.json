@@ -1,0 +1,99 @@
+{
+ "bbbs": "ff8081817f420ac8017f79d94c52073d",
+ "ossFile": {
+  "ossWordPath": "prod/20210525/8266e4d376b54a578500c559e7b44fce.docx",
+  "ossWordOfdPath": "prod/20210525/8266e4d376b54a578500c559e7b44fce.ofd",
+  "ossWordOfdSize": 148192,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7ecd4019913a7eb30025f",
+   "title": "西安市地方立法条例",
+   "gbrq": "2025-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f79d94c52073d",
+   "title": "西安市制定地方性法规条例",
+   "gbrq": "2021-05-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612849f7e508e4",
+   "title": "西安市制定地方性法规条例",
+   "gbrq": "2016-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017fa6914f192142",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa691590c21c1",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa6912c4221b7",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa69135a7213a",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa6913def21ba",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa69162fc21c3",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fa6916e9a0d6d",
+   "title": "《西安市人民代表大会关于修改〈西安市制定地方性法规条例〉的决定》审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会",
+ "gbrq": "2021-05-25",
+ "sxrq": "2021-05-25",
+ "title": "西安市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

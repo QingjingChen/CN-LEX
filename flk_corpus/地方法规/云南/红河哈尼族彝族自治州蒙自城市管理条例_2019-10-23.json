@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8080816e4e1a67016e5ac62d8735a8",
+ "ossFile": {
+  "ossWordPath": "prod/20191023/8c9bad55c8d3443bafc3a3b90039843b.docx",
+  "ossWordOfdPath": "prod/20191023/8c9bad55c8d3443bafc3a3b90039843b.ofd",
+  "ossWordOfdSize": 214328,
+  "ossPdfPath": "prod/20191023/6546438bbfb645c6bb47169e9086a21f.pdf",
+  "ossPdfOfdPath": "prod/20191023/6546438bbfb645c6bb47169e9086a21f.ofd",
+  "ossPdfOfdSize": 678223
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818214c2ea0182330107601add",
+   "title": "红河哈尼族彝族自治州人民代表大会常务委员会关于修改《红河哈尼族彝族自治州蒙自城市管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019655dfe8a84600",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181951ad50181952544700092",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2022-06-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816e4e1a67016e5ac62d8735a8",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+   "gbrq": "2019-10-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017ea88afb840a0b",
+   "title": "红河哈尼族彝族自治州第十二届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017ea88b22b70a07",
+   "title": "云南省人民代表大会常务委员会关于批准《红河哈尼族彝族自治州蒙自城市管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ea88b32970a14",
+   "title": "关于《红河哈尼族彝族自治州蒙自城市管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017ea88b42570a70",
+   "title": "关于《红河哈尼族彝族自治州蒙自城市管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017ea88b110b0a05",
+   "title": "云南省人民代表大会法制委员会关于《红河哈尼族彝族自治州蒙自城市管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017ea88b42d20a71",
+   "title": "云常备（2019）39号",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "红河哈尼族彝族自治州人大常务委员会",
+ "gbrq": "2019-10-23",
+ "sxrq": "2019-11-01",
+ "title": "红河哈尼族彝族自治州蒙自城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

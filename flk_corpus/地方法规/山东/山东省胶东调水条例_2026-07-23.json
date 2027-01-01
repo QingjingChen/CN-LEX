@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54ab801a01eceb7283c74",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/53c5b9c0534746e4986ddcd668e284c0.docx",
+  "ossWordOfdPath": "prod/20260723/53c5b9c0534746e4986ddcd668e284c0.ofd",
+  "ossWordOfdSize": 156933,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a01eceb7283c74",
+   "title": "山东省胶东调水条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818180adc6080180d1199d4866db",
+   "title": "山东省胶东调水条例",
+   "gbrq": "2022-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d144dc10ed",
+   "title": "山东省胶东调水条例",
+   "gbrq": "2011-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "dca18fe446e540b6a59a505f8ca1911a",
+   "title": "山东省人民代表大会常务委员会公告第150号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "98a6fba5fa9b4d399adac9669b046d1e",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省大气污染防治条例》等十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5394412e76f0454fa7e3130eed477165",
+   "title": "关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "893685904a424d28846066eaaaaf9c86",
+   "title": "山东省人大法制委员会关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "山东省胶东调水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

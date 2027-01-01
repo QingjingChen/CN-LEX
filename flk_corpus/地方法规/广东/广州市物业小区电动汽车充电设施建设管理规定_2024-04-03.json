@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818f19d70e018f4d0971010781",
+ "ossFile": {
+  "ossWordPath": "prod/20240403/48a7d5572605422a8e3673b7fd5574cb.docx",
+  "ossWordOfdPath": "prod/20240403/48a7d5572605422a8e3673b7fd5574cb.ofd",
+  "ossWordOfdSize": 115366,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f7f7e68d8212f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f7f7e17c7295d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f7f7e3f7220fa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f7f7e2ced2961",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f7f7e7d1b2969",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2024-04-03",
+ "sxrq": "2024-05-01",
+ "title": "广州市物业小区电动汽车充电设施建设管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

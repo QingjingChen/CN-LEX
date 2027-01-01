@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817af6e6cd017b04570f4a07f1",
+ "ossFile": {
+  "ossWordPath": "prod/20210709/312c2970c7fa4073b2bfc2bd95bfae4e.doc",
+  "ossWordOfdPath": "prod/20210709/312c2970c7fa4073b2bfc2bd95bfae4e.ofd",
+  "ossWordOfdSize": 136720,
+  "ossPdfPath": "prod/20210709/e80e5b77b0ec4f6bb320e01e3d153269.pdf",
+  "ossPdfOfdPath": "prod/20210709/e80e5b77b0ec4f6bb320e01e3d153269.ofd",
+  "ossPdfOfdSize": 521914
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b04a16c650498",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b04a1677f0473",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b04a169d60478",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b04a168320491",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b04a16dde04cb",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临夏回族自治州人大常务委员会",
+ "gbrq": "2021-07-09",
+ "sxrq": "2021-08-01",
+ "title": "临夏回族自治州古树名木保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

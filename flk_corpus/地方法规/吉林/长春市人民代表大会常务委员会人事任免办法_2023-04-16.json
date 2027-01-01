@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818187c296200188245484285e71",
+ "ossFile": {
+  "ossWordPath": "prod/20230416/330de68428e3456f9d1922fd269af8f3.docx",
+  "ossWordOfdPath": "prod/20230416/330de68428e3456f9d1922fd269af8f3.ofd",
+  "ossWordOfdSize": 106296,
+  "ossPdfPath": "prod/20230416/98f2c2bd467e42ae86dd4fca3c3587e2.pdf",
+  "ossPdfOfdPath": "prod/20230416/98f2c2bd467e42ae86dd4fca3c3587e2.ofd",
+  "ossPdfOfdSize": 2169981
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c296200188245484285e71",
+   "title": "长春市人民代表大会常务委员会人事任免办法",
+   "gbrq": "2023-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612872487d3051",
+   "title": "长春市人民代表大会常务委员会人事任免办法",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0019196cb6c846968",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019196ca83976928",
+   "title": "长春市人民代表大会常务委员会关于修改《长春市人民代表大会常务委员会人事任免办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019196cb58436961",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019196cb6496619f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019196cb5e08619c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2023-04-16",
+ "sxrq": "2023-04-16",
+ "title": "长春市人民代表大会常务委员会人事任免办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

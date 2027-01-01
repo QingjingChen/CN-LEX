@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818186024e960186163f8e3262de",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/88d80183ff824da084620e24f935e51b.doc",
+  "ossWordOfdPath": "prod/20221130/88d80183ff824da084620e24f935e51b.ofd",
+  "ossWordOfdSize": 138808,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024e960186163f8e3262de",
+   "title": "吉林省人民代表大会常务委员会关于加强经济工作监督的决定",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d7d8a016cf",
+   "title": "吉林省人民代表大会常务委员会关于加强经济工作监督的决定",
+   "gbrq": "2001-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f018620566832010a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186205656fd0104",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862056452300fe",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "吉林省人民代表大会常务委员会关于加强经济工作监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

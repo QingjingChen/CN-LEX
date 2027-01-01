@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819b697220019b8becd8620f85",
+ "ossFile": {
+  "ossWordPath": "prod/20251128/9140487280104b8a9caa175e47052211.docx",
+  "ossWordOfdPath": "prod/20251128/9140487280104b8a9caa175e47052211.ofd",
+  "ossWordOfdSize": 120428,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "435ea8dc1cd1412eb8c37b3365e6046d",
+   "title": "公告66",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e00d08a74a1f429ca06d156712d7daf4",
+   "title": "关于《安徽省机关运行保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4e21c18aec824f07b25369169b888424",
+   "title": "关于《安徽省机关运行保障条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ba429cadcef492fa0f530fa319411a6",
+   "title": "关于《安徽省机关运行保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "67c4609d6ac94acabd3d5d5825db18f7",
+   "title": "关于《安徽省机关运行保障条例（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-11-28",
+ "sxrq": "2026-01-01",
+ "title": "安徽省机关运行保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

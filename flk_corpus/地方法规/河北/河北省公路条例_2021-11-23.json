@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e008c43017e054bd16c0d99",
+ "ossFile": {
+  "ossWordPath": "prod/20211123/e7186b9b487943af8b7dea4872494279.docx",
+  "ossWordOfdPath": "prod/20211123/e7186b9b487943af8b7dea4872494279.ofd",
+  "ossWordOfdSize": 190645,
+  "ossPdfPath": "prod/20211123/c37275fbaa2442ecbab06e9e9e6da15f.pdf",
+  "ossPdfOfdPath": "prod/20211123/c37275fbaa2442ecbab06e9e9e6da15f.ofd",
+  "ossPdfOfdSize": 1797399
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e3927487e480e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e39273ad915a0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e392734e64809",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e39272e184806",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e3927507f46b1",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-11-23",
+ "sxrq": "2022-01-01",
+ "title": "河北省公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

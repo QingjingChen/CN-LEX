@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e9d0132938",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/6406e8300a67441189d6e0d707553d4e.docx",
+  "ossWordOfdPath": "prod/20100730/6406e8300a67441189d6e0d707553d4e.ofd",
+  "ossWordOfdSize": 145993,
+  "ossPdfPath": "prod/20100730/8832c32d8a25481c83389c0ed7fc06d8.PDF",
+  "ossPdfOfdPath": "prod/20100730/8832c32d8a25481c83389c0ed7fc06d8.ofd",
+  "ossPdfOfdSize": 4954550
+ },
+ "xgwj": [
+  {
+   "bbbs": "3db97067e3d147998815e84ef873b68e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b4e0e91060eb2",
+   "title": "河南省农村公路条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9d0132938",
+   "title": "河南省农村公路条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": null,
+ "title": "河南省农村公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

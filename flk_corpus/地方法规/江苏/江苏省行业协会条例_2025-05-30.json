@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181971b83ab0197c3c7d36d3b73",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/3447607550ea4841aafa0f3f60306b51.docx",
+  "ossWordOfdPath": "prod/20250530/3447607550ea4841aafa0f3f60306b51.ofd",
+  "ossWordOfdSize": 128126,
+  "ossPdfPath": "prod/20250530/e82b32822cae4336a4f0d99672a307f2.PDF",
+  "ossPdfOfdPath": "prod/20250530/e82b32822cae4336a4f0d99672a307f2.ofd",
+  "ossPdfOfdSize": 3687205
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c3c7d36d3b73",
+   "title": "江苏省行业协会条例",
+   "gbrq": "2025-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288c56a342cf",
+   "title": "江苏省行业协会条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c87f4a095e",
+   "title": "江苏省行业协会条例",
+   "gbrq": "2011-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197cf881a0963cf",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197cf87bf176a48",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197cf88330263d1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197cf8848ca12ea",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-05-30",
+ "title": "江苏省行业协会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

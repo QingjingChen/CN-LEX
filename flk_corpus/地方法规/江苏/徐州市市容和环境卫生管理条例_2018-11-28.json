@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf1bda5f3e10",
+ "ossFile": {
+  "ossWordPath": "prod/20181128/805958a939404af8852641b343e638a0.doc",
+  "ossWordOfdPath": "prod/20181128/805958a939404af8852641b343e638a0.ofd",
+  "ossWordOfdSize": 182160,
+  "ossPdfPath": "prod/20181128/71a7e5266222415f844d1284bcff1c8a.PDF",
+  "ossPdfOfdPath": "prod/20181128/71a7e5266222415f844d1284bcff1c8a.ofd",
+  "ossPdfOfdSize": 6824933
+ },
+ "xgwj": [
+  {
+   "bbbs": "f3df11ebebbc4dbe966814cec82996e0",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0806fc2210f59",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01941a8a0454622f",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2024-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf1bda5f3e10",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2018-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128173cd457d3",
+   "title": "徐州市市容和环境卫生管理条例",
+   "gbrq": "2017-01-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2018-11-28",
+ "sxrq": "2019-01-01",
+ "title": "徐州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

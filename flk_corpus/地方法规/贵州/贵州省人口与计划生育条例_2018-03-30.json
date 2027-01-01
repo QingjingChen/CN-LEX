@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebfe101a45fee",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/1efa77ee5eca44249fd77d9c740fce35.docx",
+  "ossWordOfdPath": "prod/20180330/1efa77ee5eca44249fd77d9c740fce35.ofd",
+  "ossWordOfdSize": 192313,
+  "ossPdfPath": "prod/20180330/f4cb6e312d0049eaad961270be668940.pdf",
+  "ossPdfOfdPath": "prod/20180330/f4cb6e312d0049eaad961270be668940.ofd",
+  "ossPdfOfdSize": 485412
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186b4f458fb1e37",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省人口与计划生育条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701848a8e0dac1aa2",
+   "title": "贵州省人口与计划生育条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfe101a45fee",
+   "title": "贵州省人口与计划生育条例",
+   "gbrq": "2018-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd4b551c12",
+   "title": "贵州省人口与计划生育条例",
+   "gbrq": "2016-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-03-30",
+ "title": "贵州省人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

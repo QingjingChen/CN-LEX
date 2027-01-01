@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d0ea7a5017d11b2048103e7",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/d3b8148713f64379b65977850460b9ea.doc",
+  "ossWordOfdPath": "prod/20211101/d3b8148713f64379b65977850460b9ea.ofd",
+  "ossWordOfdSize": 198729,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d0ea7a5017d11b2048103e7",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2021-11-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed523966152e0",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2018-06-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612851de311196",
+   "title": "黑龙江省城市供热条例",
+   "gbrq": "2016-12-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d56575f352347",
+   "title": "公告第39号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d565767a0234a",
+   "title": "供热条例决定（备案）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5657459c22d4",
+   "title": "供热条例修正案草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d565738022343",
+   "title": "供热条例审议结果报告（备案） ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2021-11-01",
+ "title": "黑龙江省城市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

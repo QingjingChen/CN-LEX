@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844230ec01844fa71eac31a2",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/c4541572f67f44a988a45a0ca3976052.docx",
+  "ossWordOfdPath": "prod/20220930/c4541572f67f44a988a45a0ca3976052.ofd",
+  "ossWordOfdSize": 185824,
+  "ossPdfPath": "prod/20220930/546868a7dde6417dae0d09a6636a0a7c.pdf",
+  "ossPdfOfdPath": "prod/20220930/546868a7dde6417dae0d09a6636a0a7c.ofd",
+  "ossPdfOfdSize": 334793
+ },
+ "xgwj": [
+  {
+   "bbbs": "2080d2c8ddf54a94a9ea86e5fc44aa68",
+   "title": "龙岩市人民代表大会常务委员会关于修改《龙岩市文明行为促进条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a19b7cbb410bcc",
+   "title": "龙岩市农村人居环境治理条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01844fa71eac31a2",
+   "title": "龙岩市农村人居环境治理条例",
+   "gbrq": "2022-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d40184657b4cb2113b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d40184657b5ca2113d",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市农村人居环境治理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d0184657b6d160c77",
+   "title": "关于《龙岩市农村人居环境治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c0184657b7ccf0c93",
+   "title": "关于《龙岩市客家文化保护条例》《龙岩市农村人居环境治理条例》审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2022-12-01",
+ "title": "龙岩市农村人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

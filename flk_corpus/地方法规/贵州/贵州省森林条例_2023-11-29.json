@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818d0c98f0018d116bf43d1621",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/576894ad5dcf4c1f97427f87759051d2.docx",
+  "ossWordOfdPath": "prod/20231129/576894ad5dcf4c1f97427f87759051d2.ofd",
+  "ossWordOfdSize": 130059,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4a49af193a45436083ba0e4de6b24acb",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省未成年人保护条例》《贵州省民办教育促进条例》等八件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf547f774ae8",
+   "title": "贵州省森林条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc84b50cd7",
+   "title": "贵州省森林条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d3b2184ab0b24",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3b9ea3c61124",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3b217d040c8a",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3b21881d0c8d",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省森林条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

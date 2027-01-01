@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbab99e41fb5",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/0f812615d3ee4e09bdd7fe388ffabf0a.docx",
+  "ossWordOfdPath": "prod/20181129/0f812615d3ee4e09bdd7fe388ffabf0a.ofd",
+  "ossWordOfdSize": 143374,
+  "ossPdfPath": "prod/20181129/acea0edf266a4931a0850de709e85ded.pdf",
+  "ossPdfOfdPath": "prod/20181129/acea0edf266a4931a0850de709e85ded.ofd",
+  "ossPdfOfdSize": 590909
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05ae26c8414fb",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c64175b7670b",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019300e60a834779",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbab99e41fb5",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfc7100f9f",
+   "title": "贵州省水土保持条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省水土保持条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

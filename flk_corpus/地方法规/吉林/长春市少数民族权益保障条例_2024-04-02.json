@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818e750bc6018ef43e47f62681",
+ "ossFile": {
+  "ossWordPath": "prod/20240402/accd9df4df8f47bfb4edf929defa74c5.docx",
+  "ossWordOfdPath": "prod/20240402/accd9df4df8f47bfb4edf929defa74c5.ofd",
+  "ossWordOfdSize": 171816,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1ffddfa899be4e609265c47c2c405d00",
+   "title": "长春市人民代表大会常务委员会关于修改和废止《长春市森林资源管理条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019666b5abd64bb9",
+   "title": "长春市少数民族权益保障条例",
+   "gbrq": "2025-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef43e47f62681",
+   "title": "长春市少数民族权益保障条例",
+   "gbrq": "2024-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612887a4413efe",
+   "title": "长春市少数民族权益保障条例",
+   "gbrq": "2004-08-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f096ac51d69e6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0994faa16a72",
+   "title": "长春市人民代表大会常务委员会关于修改和废止《长春市森林资源管理条例》等8件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f096a8242692a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f096aafca6932",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f096a9b236930",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2024-04-02",
+ "sxrq": "2024-04-02",
+ "title": "长春市少数民族权益保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0931019304559eba6f6f",
+ "ossFile": {
+  "ossWordPath": "prod/20241011/b9f080a547ed42b7b1d616f623c9d3d6.docx",
+  "ossWordOfdPath": "prod/20241011/b9f080a547ed42b7b1d616f623c9d3d6.ofd",
+  "ossWordOfdSize": 161537,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01930593735b6472",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01930593229d6540",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305934b316545",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193059336246468",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193059389ac654f",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2024-10-11",
+ "sxrq": "2024-11-01",
+ "title": "广州市中小学生心理健康促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

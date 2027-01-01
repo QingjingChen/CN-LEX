@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818364d9030183c637a7976fb6",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/76be630c9e8941be97f1ba7393786f0c.docx",
+  "ossWordOfdPath": "prod/20210929/76be630c9e8941be97f1ba7393786f0c.ofd",
+  "ossWordOfdSize": 126531,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9030183c637a7976fb6",
+   "title": "贵州省食盐管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172082b320172179c99cb0aa6",
+   "title": "贵州省食盐管理条例",
+   "gbrq": "2020-01-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf36967b43c2",
+   "title": "贵州省食盐管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd43ee1c0a",
+   "title": "贵州省食盐管理条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab01867bb4036b0610",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601867bb3a0ab063f",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401867bb413d50611",
+   "title": "黔常备〔2021〕28号-- 关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601867bb4242f064d",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省食盐管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

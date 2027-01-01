@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818185e7f7ab018600ac18400e64",
+ "ossFile": {
+  "ossWordPath": "prod/20230103/f50f35460fab45dc8dddd633fc991a8c.doc",
+  "ossWordOfdPath": "prod/20230103/f50f35460fab45dc8dddd633fc991a8c.ofd",
+  "ossWordOfdSize": 194405,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fe97f6222e774627b37eab7180e5418f",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市未成年人保护条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0190917a9c7f0617",
+   "title": "包头市未成年人保护条例",
+   "gbrq": "2024-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185e7f7ab018600ac18400e64",
+   "title": "包头市未成年人保护条例",
+   "gbrq": "2023-01-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282424496659",
+   "title": "包头市未成年人保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181864a6140018658fa04d2052b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a604c018658f92611054b",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市地名管理条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a6107018658f9c7920560",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a6107018658f9d77e0563",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a6107018658f9e77e0565",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a604c018658f9f58d055f",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2023-01-03",
+ "sxrq": "2023-01-03",
+ "title": "包头市未成年人保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

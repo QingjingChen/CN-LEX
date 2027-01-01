@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081817b8269ff017b86cda3b30bb7",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/66036e1d7b6d470e99c4c0cfb4b34d9e.doc",
+  "ossWordOfdPath": "prod/20210730/66036e1d7b6d470e99c4c0cfb4b34d9e.ofd",
+  "ossWordOfdSize": 137120,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b8269ff017b86cda3b30bb7",
+   "title": "湖北省信息化条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb11a99b35970",
+   "title": "湖北省信息化条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d603e4dd5",
+   "title": "湖北省信息化条例",
+   "gbrq": "2009-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017bed21a5ff03d1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed21a81f03ce",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bed21cb0c03dc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed21c3b203af",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bed21c70303d6",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed21bb5d03d2",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "湖北省信息化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

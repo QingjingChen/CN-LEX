@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff80818187c29b140188293e149e1db4",
+ "ossFile": {
+  "ossWordPath": "prod/20230328/f19d5d1f10094091938900212d66da84.docx",
+  "ossWordOfdPath": "prod/20230328/f19d5d1f10094091938900212d66da84.ofd",
+  "ossWordOfdSize": 141472,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e63f6dcc856a44819d133ee3fa487c90",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196aa3701e32d54",
+   "title": "陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定",
+   "gbrq": "2025-03-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b140188293e149e1db4",
+   "title": "陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定",
+   "gbrq": "2023-03-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196c7cb0cc64584",
+   "title": "《陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c7cb1fe345e4",
+   "title": "《陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196c7cae53b457f",
+   "title": "《陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2023-03-28",
+ "sxrq": "2023-03-28",
+ "title": "陕西省人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

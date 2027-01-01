@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081819b697220019b91f71cdd5139",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/e6ae82e88bd54fdb86bd0cef480f11a1.docx",
+  "ossWordOfdPath": "prod/20251208/e6ae82e88bd54fdb86bd0cef480f11a1.ofd",
+  "ossWordOfdSize": 153322,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9869bbdf4cff4a94a1a6e8ca1745457e",
+   "title": "杭州市人民代表大会常务委员会关于废止《杭州市道路旅客运输管理若干规定》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b91f71cdd5139",
+   "title": "杭州市殡葬管理条例",
+   "gbrq": "2025-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285cafec1bed",
+   "title": "杭州市殡葬管理条例",
+   "gbrq": "2002-01-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2e52c6d4b1c7454184995018732f80e4",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市城市房地产开发经营管理若干规定》《杭州市殡葬管理条例》两件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "96567d346cad4f50a03cd2cef5774437",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市城市房地产开发经营管理若干规定》《杭州市殡葬管理条例》两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d3702975f83e4b699ad26a1d6198eca8",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市城市房地产开发经营管理若干规定》《杭州市殡葬管理条例》两件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "db6bc19b32cc4078a046c5c7f37723a4",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市城市房地产开发经营管理若干规定》《杭州市殡葬管理条例》两件地方性法规的决定（说明 ）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b9db5e3c28749d6ae2bf703af57eb11",
+   "title": "关于《杭州市全民健康促进条例》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2025-12-08",
+ "title": "杭州市殡葬管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818198a7ecd40198e420b36237c3",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/813ede74e091480fa8dd5d9f343155da.docx",
+  "ossWordOfdPath": "prod/20250801/813ede74e091480fa8dd5d9f343155da.ofd",
+  "ossWordOfdSize": 223083,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bf672dd1e6554334b8ab0ab354f3a8c3",
+   "title": "珠海市人民代表大会常务委员会关于废止《珠海市环境保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7ecd40198e420b36237c3",
+   "title": "珠海市环境保护条例",
+   "gbrq": "2025-08-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017409b2f1735064",
+   "title": "珠海市环境保护条例",
+   "gbrq": "2020-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612887792c3edc",
+   "title": "珠海市环境保护条例",
+   "gbrq": "2017-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e064f21f50",
+   "title": "珠海市环境保护条例",
+   "gbrq": "2008-12-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1796285f1b834183bb3f4aaedbc2ddd4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f9a2858056634fde97c8e3079aca788d",
+   "title": "珠海市人民代表大会常务委员会关于修改《珠海市环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d3900c7ac2f04972a7ba4fab7a867ff3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "068bb70a67f9468882d71fb2c494c6c3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "664eebbfcad8482d8e71c1b101ba8ec7",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e29d1eeadb154e58a106967f4a2451b4",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-08-01",
+ "title": "珠海市环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

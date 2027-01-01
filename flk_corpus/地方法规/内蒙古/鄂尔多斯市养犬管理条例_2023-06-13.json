@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818188c8adb8018923c6d9c927df",
+ "ossFile": {
+  "ossWordPath": "prod/20230613/f4e5886c936a41b6802ce4692e86f8b4.doc",
+  "ossWordOfdPath": "prod/20230613/f4e5886c936a41b6802ce4692e86f8b4.ofd",
+  "ossWordOfdSize": 156109,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189debbd5aa28f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189debbebc4166b",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189debc021f29c9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189debc195b1672",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189debc2f5c1674",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2023-06-13",
+ "sxrq": "2023-09-01",
+ "title": "鄂尔多斯市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

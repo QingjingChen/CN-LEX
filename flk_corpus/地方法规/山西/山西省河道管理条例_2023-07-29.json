@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818a1cb709018a630a77e4529e",
+ "ossFile": {
+  "ossWordPath": "prod/20230729/ebb467e372d64a9db4e6270ab310e4ec.docx",
+  "ossWordOfdPath": "prod/20230729/ebb467e372d64a9db4e6270ab310e4ec.ofd",
+  "ossWordOfdSize": 136659,
+  "ossPdfPath": "prod/20230729/f5655263f3e54a1d8e7d1d1c7defe0bd.pdf",
+  "ossPdfOfdPath": "prod/20230729/f5655263f3e54a1d8e7d1d1c7defe0bd.ofd",
+  "ossPdfOfdSize": 2521486
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb709018a630a77e4529e",
+   "title": "山西省河道管理条例",
+   "gbrq": "2023-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4d31634f4",
+   "title": "山西省河道管理条例",
+   "gbrq": "1994-07-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018bd74a75703260",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bd74a279a5b18",
+   "title": "关于《山西省河道管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bd74a08bf5b2e",
+   "title": "山西省人大法制委员会关于《山西省河道管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-07-29",
+ "sxrq": "2023-12-01",
+ "title": "山西省河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

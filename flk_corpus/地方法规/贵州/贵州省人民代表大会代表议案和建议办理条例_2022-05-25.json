@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818364da140183b6b58e3d5b4a",
+ "ossFile": {
+  "ossWordPath": "prod/20220525/65b3d11c33a245178641c904bae2a063.docx",
+  "ossWordOfdPath": "prod/20220525/65b3d11c33a245178641c904bae2a063.ofd",
+  "ossWordOfdSize": 139832,
+  "ossPdfPath": "prod/20220525/902350ec1df94b4886f5329ff3769f62.pdf",
+  "ossPdfOfdPath": "prod/20220525/902350ec1df94b4886f5329ff3769f62.ofd",
+  "ossPdfOfdSize": 866546
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183b6b58e3d5b4a",
+   "title": "贵州省人民代表大会代表议案和建议办理条例",
+   "gbrq": "2022-05-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c34d780428",
+   "title": "贵州省人民代表大会代表议案和建议办理条例",
+   "gbrq": "2015-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fac050184a8a2722d09fc",
+   "title": "黔常备〔2022〕12号--《贵州省人民代表大会代表议案和建议办理条例修正案》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184a8a1974d09a9",
+   "title": "黔常备〔2022〕12号--《贵州省人民代表大会代表议案和建议办理条例修正案》法规文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184a8a280c709a8",
+   "title": "黔常备〔2022〕12--关于《贵州省禁人民代表大会代表议案和建议毒条例修正案(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184a8a290cd09ac",
+   "title": "黔常备〔2022〕12号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会代表议案和条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2022-05-25",
+ "sxrq": "2022-06-01",
+ "title": "贵州省人民代表大会代表议案和建议办理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

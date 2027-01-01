@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb2c80ad5bc9",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/2b2e4776dec34333a2024db25215fd7a.doc",
+  "ossWordOfdPath": "prod/20210929/2b2e4776dec34333a2024db25215fd7a.ofd",
+  "ossWordOfdSize": 159831,
+  "ossPdfPath": "prod/20210929/d0859bd6e60a4541b098e1425f8f2eb7.PDF",
+  "ossPdfOfdPath": "prod/20210929/d0859bd6e60a4541b098e1425f8f2eb7.ofd",
+  "ossPdfOfdSize": 6112913
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06bb8c5393907",
+   "title": "江苏省城乡供水管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017ccb2c80ad5bc9",
+   "title": "江苏省城乡供水管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d085001043",
+   "title": "江苏省城乡供水管理条例",
+   "gbrq": "2010-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d1c9550d30c86",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c9564ba0c8b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1c95565d19ca",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1c955d3c19cc",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省城乡供水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

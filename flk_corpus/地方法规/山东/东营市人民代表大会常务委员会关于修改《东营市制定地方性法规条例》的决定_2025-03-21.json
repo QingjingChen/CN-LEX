@@ -1,0 +1,61 @@
+{
+ "bbbs": "587f9b7cb46446dd8bf993f9388d4040",
+ "ossFile": {
+  "ossWordPath": "prod/20250321/6fd7ea9618564d26bd9ef291dae882eb.docx",
+  "ossWordOfdPath": "prod/20250321/6fd7ea9618564d26bd9ef291dae882eb.ofd",
+  "ossWordOfdSize": 122364,
+  "ossPdfPath": "prod/20250321/86607b28b38d4ea3a81839b4aab9c499.pdf",
+  "ossPdfOfdPath": "prod/20250321/86607b28b38d4ea3a81839b4aab9c499.ofd",
+  "ossPdfOfdSize": 3102463
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01966c39c20d0370",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c397434030f",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市人民代表大会常务委员会关于修改〈东营市制定地方性法规条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c399b3f0316",
+   "title": "东营市人大法制委关于《东营市制定地方性法规条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c3987c40311",
+   "title": "关于《东营市制定地方性法规条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127db0f8f19ef",
+   "title": "东营市制定地方性法规条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2025-03-21",
+ "sxrq": "2025-03-21",
+ "title": "东营市人民代表大会常务委员会关于修改《东营市制定地方性法规条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

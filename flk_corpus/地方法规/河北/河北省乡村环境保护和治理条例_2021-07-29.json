@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817b96962b017b9f1bf9db1096",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/6fe59a578b5149c89b4cb065f05590c1.doc",
+  "ossWordOfdPath": "prod/20210729/6fe59a578b5149c89b4cb065f05590c1.ofd",
+  "ossWordOfdSize": 155077,
+  "ossPdfPath": "prod/20210729/3fb2cb43a13348c2a1f7e42f69731e22.pdf",
+  "ossPdfOfdPath": "prod/20210729/3fb2cb43a13348c2a1f7e42f69731e22.ofd",
+  "ossPdfOfdSize": 1516433
+ },
+ "xgwj": [
+  {
+   "bbbs": "95dd920115634c06975d9ae0b1718038",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省海域使用管理条例》等六部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a278a85eae1ee3",
+   "title": "河北省乡村环境保护和治理条例",
+   "gbrq": "2026-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b96962b017b9f1bf9db1096",
+   "title": "河北省乡村环境保护和治理条例",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281cb1ec5de3",
+   "title": "河北省乡村环境保护和治理条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817bbfc60a017bc43dab280285",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bc43daef90263",
+   "title": "河北省人大常委会关于修改《河北省发展循环经济条例》等五部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018407a056bf5628",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省发展循环经济条例》等五部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc60a017bc43da8b1027f",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bc43da7480296",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "河北省乡村环境保护和治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161287046f42e60",
+ "ossFile": {
+  "ossWordPath": "prod/20160922/20760505e8934a9aba381fd4865fcf8c.docx",
+  "ossWordOfdPath": "prod/20160922/20760505e8934a9aba381fd4865fcf8c.ofd",
+  "ossWordOfdSize": 147409,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818184cc7b200184f15ed6a5080a",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb130e0058c4",
+   "title": "河北省建设工程勘察设计管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287046f42e60",
+   "title": "河北省建设工程勘察设计管理条例",
+   "gbrq": "2016-09-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2016-09-22",
+ "sxrq": "2016-09-22",
+ "title": "河北省建设工程勘察设计管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

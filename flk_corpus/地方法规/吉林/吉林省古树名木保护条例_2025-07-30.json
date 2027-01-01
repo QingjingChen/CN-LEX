@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818198a7eafa0198eab1f4c04078",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/8d1a1518c9894505b9a1af2c6a4bba23.docx",
+  "ossWordOfdPath": "prod/20250730/8d1a1518c9894505b9a1af2c6a4bba23.ofd",
+  "ossWordOfdSize": 162392,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199375977cf3eeb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019937596b7c3de3",
+   "title": "吉林省人大农业与农村委员会关于《吉林省古树名木保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199375965a63ee0",
+   "title": "吉林省人大法制委员会关于《吉林省古树名木保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-09-01",
+ "title": "吉林省古树名木保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

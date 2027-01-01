@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818895672101889896a21504cf",
+ "ossFile": {
+  "ossWordPath": "prod/20230601/10404bddefc8413bba022a92d30f845c.docx",
+  "ossWordOfdPath": "prod/20230601/10404bddefc8413bba022a92d30f845c.ofd",
+  "ossWordOfdSize": 103124,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed550188b7c355157a52",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b7c2eed37b8c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b7c32d5b7a4d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b7c31abe7a4a",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b7c306cb79ba",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b7c3666279c8",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2023-06-01",
+ "sxrq": "2023-06-01",
+ "title": "云浮市革命遗址保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

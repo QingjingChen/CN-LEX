@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817cbae2b2017cc1d1a3d72817",
+ "ossFile": {
+  "ossWordPath": "prod/20211015/8a3f7d9594e8455db5eff70aae709544.doc",
+  "ossWordOfdPath": "prod/20211015/8a3f7d9594e8455db5eff70aae709544.ofd",
+  "ossWordOfdSize": 144464,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceae12f017cff3b5fde16bd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff3b5b4516b6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff3b5df916ba",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff3b5c4b15f9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff3b60e216c0",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-10-15",
+ "sxrq": "2022-01-01",
+ "title": "广州市临空经济区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

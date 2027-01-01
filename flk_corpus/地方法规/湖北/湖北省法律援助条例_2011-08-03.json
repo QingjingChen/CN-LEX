@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280ee06f4f3b",
+ "ossFile": {
+  "ossWordPath": "prod/20110803/aaabafb1a5f34db9affe4dced1f3e6ea.docx",
+  "ossWordOfdPath": "prod/20110803/aaabafb1a5f34db9affe4dced1f3e6ea.ofd",
+  "ossWordOfdSize": 145894,
+  "ossPdfPath": "prod/20110803/6c63c4bb888949758d24cd985e3c08e4.pdf",
+  "ossPdfOfdPath": "prod/20110803/6c63c4bb888949758d24cd985e3c08e4.ofd",
+  "ossPdfOfdSize": 234343
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea4040181dc321c48210c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f6e301730f0b3c742a1e",
+   "title": "湖北省法律援助条例",
+   "gbrq": "2020-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280ee06f4f3b",
+   "title": "湖北省法律援助条例",
+   "gbrq": "2011-08-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2011-08-03",
+ "sxrq": "2011-10-01",
+ "title": "湖北省法律援助条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

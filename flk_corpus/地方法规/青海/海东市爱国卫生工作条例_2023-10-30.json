@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818ba420dc018bae52c9c438ed",
+ "ossFile": {
+  "ossWordPath": "prod/20231030/be87aeac28854dd382fcca1b572ea66f.docx",
+  "ossWordOfdPath": "prod/20231030/be87aeac28854dd382fcca1b572ea66f.ofd",
+  "ossWordOfdSize": 186898,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cfb222d1d4add",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfb2246f94ae7",
+   "title": "青海省人民代表大会常务委员会关于批准《海东市爱国卫生工作条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfb22361d4adf",
+   "title": "关于《海东市爱国卫生工作条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfb223afc4ae1",
+   "title": "青海省人大教科文卫委员会关于《海东市爱国卫生工作条例》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfb2240ea4ae4",
+   "title": "青海省人大教科文卫委员会关于《海东市爱国卫生工作条例》审查情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海东市人民代表大会常务委员会",
+ "gbrq": "2023-10-30",
+ "sxrq": "2024-01-01",
+ "title": "海东市爱国卫生工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

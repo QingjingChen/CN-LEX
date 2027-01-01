@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ecb2302016ed494ac933dca",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/b14e98899aa84982bf83ace3fbc2893c.doc",
+  "ossWordOfdPath": "prod/20180628/b14e98899aa84982bf83ace3fbc2893c.ofd",
+  "ossWordOfdSize": 209395,
+  "ossPdfPath": "prod/20180628/f753e6e981f544a1b44b279ac8b29501.pdf",
+  "ossPdfOfdPath": "prod/20180628/f753e6e981f544a1b44b279ac8b29501.ofd",
+  "ossPdfOfdSize": 4009975
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f072c99017f0b285cf40103",
+   "title": "黑龙江省人民代表大会常务委员会关于修改《黑龙江省人口与计划生育条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d0ea263017d12dc1cdd0962",
+   "title": "黑龙江省人口与计划生育条例",
+   "gbrq": "2021-11-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed494ac933dca",
+   "title": "黑龙江省人口与计划生育条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284bad3d0a7c",
+   "title": "黑龙江省人口与计划生育条例",
+   "gbrq": "2016-04-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "黑龙江省人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

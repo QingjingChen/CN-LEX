@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a08060baba70c8",
+ "ossFile": {
+  "ossWordPath": "prod/20260814/50c3d4317f8447b885372c13c82cdc2a.docx",
+  "ossWordOfdPath": "prod/20260814/50c3d4317f8447b885372c13c82cdc2a.ofd",
+  "ossWordOfdSize": 164254,
+  "ossPdfPath": "prod/20260814/63c508f6ed0d4e1bb5cdf2e26db0e8f0.PDF",
+  "ossPdfOfdPath": "prod/20260814/63c508f6ed0d4e1bb5cdf2e26db0e8f0.ofd",
+  "ossPdfOfdSize": 6420448
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08060baba70c8",
+   "title": "无锡市建筑垃圾管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b01967b9b0f084a26",
+   "title": "无锡市建筑垃圾管理条例",
+   "gbrq": "2025-04-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a5365c3102144e9c966682019ef90b7d",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dbe9b2bc02bf4464944c08bcb6b614c8",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4b61640ac8084f5c9d94af6468292dda",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4d93ad3d9fb49f7ba7c8c03f4375ac9",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e21c81b141094caead24528e9cb2734e",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2026-08-14",
+ "sxrq": "2026-08-15",
+ "title": "无锡市建筑垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

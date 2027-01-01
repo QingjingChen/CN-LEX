@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb284b015b64",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/483386079bcd4df791aff6a4a7db5d6a.docx",
+  "ossWordOfdPath": "prod/20210929/483386079bcd4df791aff6a4a7db5d6a.ofd",
+  "ossWordOfdSize": 141444,
+  "ossPdfPath": "prod/20210929/e3910253c1374eb69fb396975451eeac.pdf",
+  "ossPdfOfdPath": "prod/20210929/e3910253c1374eb69fb396975451eeac.ofd",
+  "ossPdfOfdSize": 1581360
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb284b015b64",
+   "title": "河北省志愿服务条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281b44dc5c62",
+   "title": "河北省志愿服务条例",
+   "gbrq": "2016-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d1d91022b117f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1d910a7b1a89",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ff5edf4c5550",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1d90f12c1a83",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1d90e7780d48",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省志愿服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161284a3d5d0923",
+ "ossFile": {
+  "ossWordPath": "prod/20110713/9df368e6e4044223adb4f7bb3ecaf609.docx",
+  "ossWordOfdPath": "prod/20110713/9df368e6e4044223adb4f7bb3ecaf609.ofd",
+  "ossWordOfdSize": 170040,
+  "ossPdfPath": "prod/20110713/e9ea2fe5404041c7b4547ad3bf92366a.pdf",
+  "ossPdfOfdPath": "prod/20110713/e9ea2fe5404041c7b4547ad3bf92366a.ofd",
+  "ossPdfOfdSize": 228311
+ },
+ "xgwj": [
+  {
+   "bbbs": "542f94be9a09499d8b327fab3798aadd",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市安全管理条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba74201740ac010fb527e",
+   "title": "深圳市保障性住房条例",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a3d5d0923",
+   "title": "深圳市保障性住房条例",
+   "gbrq": "2011-07-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2011-07-13",
+ "sxrq": null,
+ "title": "深圳市保障性住房条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

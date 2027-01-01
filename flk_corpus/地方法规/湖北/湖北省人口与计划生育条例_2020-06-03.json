@@ -1,0 +1,116 @@
+{
+ "bbbs": "ff80808172b5fee801730f1ddc0d2804",
+ "ossFile": {
+  "ossWordPath": "prod/20200603/70ebb0c15d6c48feb08ee0ffa924df11.doc",
+  "ossWordOfdPath": "prod/20200603/70ebb0c15d6c48feb08ee0ffa924df11.ofd",
+  "ossWordOfdSize": 162229,
+  "ossPdfPath": "prod/20200603/629c6ba22c2e4c73980a052b025aa322.pdf",
+  "ossPdfOfdPath": "prod/20200603/629c6ba22c2e4c73980a052b025aa322.ofd",
+  "ossPdfOfdSize": 4697244
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e5cb0ba69515f",
+   "title": "湖北省人民代表大会常务委员会关于修改《湖北省人口与计划生育条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c35a0181611c94f002c9",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68c03017ddc2907cc23b6",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5fee801730f1ddc0d2804",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2020-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2eef5091134",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285ef5751e29",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2016-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee7a492731e38",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7a4c3091d4c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc339194211b",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7a4bd661d4a",
+   "title": "《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7a4cc561a24",
+   "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7a4aecf1a1f",
+   "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7a4a66c1e3a",
+   "title": "湖北省人民政府关于提请审议《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2020-06-03",
+ "sxrq": "2020-06-03",
+ "title": "湖北省人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

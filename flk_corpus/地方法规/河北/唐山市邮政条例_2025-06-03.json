@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181971b86bf01979abcace43d40",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/fc286d12f0df437f9bc785fe9a57595e.docx",
+  "ossWordOfdPath": "prod/20250603/fc286d12f0df437f9bc785fe9a57595e.ofd",
+  "ossWordOfdSize": 154419,
+  "ossPdfPath": "prod/20250603/a6cba74a83c041f98868a5c836ae21ca.pdf",
+  "ossPdfOfdPath": "prod/20250603/a6cba74a83c041f98868a5c836ae21ca.ofd",
+  "ossPdfOfdSize": 4106943
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf01979abcace43d40",
+   "title": "唐山市邮政条例",
+   "gbrq": "2025-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281ae6fa5bf7",
+   "title": "唐山市邮政条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818197af9ccc0197c37e670409ac",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37dfb3e60dd",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37e05b860e2",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37e44c25a16",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c37e58ce09a7",
+   "title": "关于修改、废止部分地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c37e4cc609a2",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37e524c60fc",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改、废止部分地方性法的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-03",
+ "title": "唐山市邮政条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

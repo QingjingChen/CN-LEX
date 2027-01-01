@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817bdd7f8c017be2c7a26c319c",
+ "ossFile": {
+  "ossWordPath": "prod/20210625/fb3b920090b54e868bdfbd20efc7cb74.doc",
+  "ossWordOfdPath": "prod/20210625/fb3b920090b54e868bdfbd20efc7cb74.ofd",
+  "ossWordOfdSize": 99944,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d315b063435a9",
+   "title": "哈尔滨公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d315adf863a24",
+   "title": "哈尔滨市中小学校用地保护条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d315af3183a2a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d315ae9b5429a",
+   "title": "审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "哈尔滨市人民代表大会常务委员会",
+ "gbrq": "2021-06-25",
+ "sxrq": "2021-09-01",
+ "title": "哈尔滨市中小学校用地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

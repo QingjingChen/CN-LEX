@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e00906b017e0a58e85a25cd",
+ "ossFile": {
+  "ossWordPath": "prod/20211206/158c1d96d93b4c11ab804944af5e19d8.docx",
+  "ossWordOfdPath": "prod/20211206/158c1d96d93b4c11ab804944af5e19d8.ofd",
+  "ossWordOfdSize": 158801,
+  "ossPdfPath": "prod/20211206/cb662d2c120e4b72806275be00963b9b.pdf",
+  "ossPdfOfdPath": "prod/20211206/cb662d2c120e4b72806275be00963b9b.ofd",
+  "ossPdfOfdSize": 4069702
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e2f04a6c410c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2f04ea9110d2",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市停车管理和服务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2f04c68b4238",
+   "title": "关于《威海市停车管理条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2f04d2f3423a",
+   "title": "关于《威海市停车管理和服务条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2f04df7710d0",
+   "title": "关于《威海市停车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2021-12-06",
+ "sxrq": "2022-01-01",
+ "title": "威海市停车管理和服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818fe2c6ba018ff21429323081",
+ "ossFile": {
+  "ossWordPath": "prod/20240510/dc47dbcdc93644d4ad84897c7d054353.docx",
+  "ossWordOfdPath": "prod/20240510/dc47dbcdc93644d4ad84897c7d054353.ofd",
+  "ossWordOfdSize": 163266,
+  "ossPdfPath": "prod/20240510/bcec768330b441cabbcaf1c1868c70ef.pdf",
+  "ossPdfOfdPath": "prod/20240510/bcec768330b441cabbcaf1c1868c70ef.ofd",
+  "ossPdfOfdSize": 473507
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818fe2c6ba018ff21429323081",
+   "title": "上海市科学技术进步条例",
+   "gbrq": "2024-05-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285b8ccc1ae0",
+   "title": "上海市科学技术进步条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191c620024c7785",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c62010510109",
+   "title": "关于《上海市科学技术进步条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c61ff5780101",
+   "title": "上海市人民代表大会法制委员会关于《上海市科学技术进步条例（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c61ff998794b",
+   "title": "上海市人民代表大会法制委员会关于《上海市科学技术进步条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c620190e010a",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市科学技术进步条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-05-10",
+ "sxrq": "2024-06-01",
+ "title": "上海市科学技术进步条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

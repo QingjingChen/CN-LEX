@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b01967ba584e74a60",
+ "ossFile": {
+  "ossWordPath": "prod/20250409/2907fe2f12654964be1cee579b5bde71.docx",
+  "ossWordOfdPath": "prod/20250409/2907fe2f12654964be1cee579b5bde71.ofd",
+  "ossWordOfdSize": 227055,
+  "ossPdfPath": "prod/20250409/40eb9c60ff9042db9e4faf74da5d2ee1.PDF",
+  "ossPdfOfdPath": "prod/20250409/40eb9c60ff9042db9e4faf74da5d2ee1.ofd",
+  "ossPdfOfdSize": 12435933
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01967ba584e74a60",
+   "title": "无锡市优化营商环境条例",
+   "gbrq": "2025-04-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818187aa33300187bb20221449fc",
+   "title": "无锡市优化营商环境条例",
+   "gbrq": "2023-04-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019680d21b6721e0",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市优化营商环境条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680d1e34421bb",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d220a22175",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市优化营商环境条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680d22b8f21ed",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市优化营商环境条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680d2264b21e8",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市优化营商环境条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2025-04-09",
+ "sxrq": "2025-04-09",
+ "title": "无锡市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016dddb9d9227f70",
+ "ossFile": {
+  "ossWordPath": "prod/20191009/1a4efb5ed39541b69f5bc61c677d290f.docx",
+  "ossWordOfdPath": "prod/20191009/1a4efb5ed39541b69f5bc61c677d290f.ofd",
+  "ossWordOfdSize": 220064,
+  "ossPdfPath": "prod/20191009/a8f53dea3085436e9639003f961cd2f8.PDF",
+  "ossPdfOfdPath": "prod/20191009/a8f53dea3085436e9639003f961cd2f8.ofd",
+  "ossPdfOfdSize": 3359681
+ },
+ "xgwj": [
+  {
+   "bbbs": "7cff0a671ad748cc9fba500e52b771f6",
+   "title": "银川市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310192d731a668352a",
+   "title": "银川市物业管理条例",
+   "gbrq": "2024-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dddb9d9227f70",
+   "title": "银川市物业管理条例",
+   "gbrq": "2019-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284b064109dc",
+   "title": "银川市物业管理条例",
+   "gbrq": "2008-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "银川市人民代表大会常务委员会",
+ "gbrq": "2019-10-09",
+ "sxrq": "2019-11-01",
+ "title": "银川市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

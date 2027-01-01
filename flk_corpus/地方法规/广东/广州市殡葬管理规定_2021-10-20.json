@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817cea66e8017cfeefa07e4833",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/dceb7fa7ab3243038a4ffd86eb37bc70.docx",
+  "ossWordOfdPath": "prod/20211020/dceb7fa7ab3243038a4ffd86eb37bc70.ofd",
+  "ossWordOfdSize": 129050,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017cfeefa07e4833",
+   "title": "广州市殡葬管理规定",
+   "gbrq": "2021-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284ade7609b7",
+   "title": "广州市殡葬管理规定",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e7954f7742ab1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e84353f332f88",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e79550f202adc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e7954eb892bd7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e7954e5472aab",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e795502d32be0",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2021-10-20",
+ "title": "广州市殡葬管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

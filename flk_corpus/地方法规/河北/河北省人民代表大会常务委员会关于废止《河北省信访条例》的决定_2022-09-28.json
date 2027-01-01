@@ -1,0 +1,53 @@
+{
+ "bbbs": "412446e718c04fd1bedfc6ede4db9f78",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/d188735639c145d6b44b96e173e8d82e.doc",
+  "ossWordOfdPath": "prod/20220928/d188735639c145d6b44b96e173e8d82e.ofd",
+  "ossWordOfdSize": 22201,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184125721018413deae8b01af",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018413dea0f601ab",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018413de847101ed",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612868399626eb",
+   "title": "河北省信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-09-28",
+ "title": "河北省人民代表大会常务委员会关于废止《河北省信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

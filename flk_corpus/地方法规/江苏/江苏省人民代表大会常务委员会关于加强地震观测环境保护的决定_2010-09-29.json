@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612835f26875da",
+ "ossFile": {
+  "ossWordPath": "prod/20100929/597149b70bb04709b7dc7e53d2487f48.docx",
+  "ossWordOfdPath": "prod/20100929/597149b70bb04709b7dc7e53d2487f48.ofd",
+  "ossWordOfdSize": 90871,
+  "ossPdfPath": "prod/20100929/57afeaaa1fa94649b57efd6f12c6f840.PDF",
+  "ossPdfOfdPath": "prod/20100929/57afeaaa1fa94649b57efd6f12c6f840.ofd",
+  "ossPdfOfdSize": 1173736
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017ccb1817145059",
+   "title": "江苏省人民代表大会常务委员会关于加强地震观测环境保护的决定",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612835f26875da",
+   "title": "江苏省人民代表大会常务委员会关于加强地震观测环境保护的决定",
+   "gbrq": "2010-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2010-09-29",
+ "sxrq": null,
+ "title": "江苏省人民代表大会常务委员会关于加强地震观测环境保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

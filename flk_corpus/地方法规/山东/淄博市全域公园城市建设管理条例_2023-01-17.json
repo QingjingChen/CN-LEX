@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cda400186a12587d1750b",
+ "ossFile": {
+  "ossWordPath": "prod/20230117/12f6f20b33c04eb2892781b1c8d1c8fa.docx",
+  "ossWordOfdPath": "prod/20230117/12f6f20b33c04eb2892781b1c8d1c8fa.ofd",
+  "ossWordOfdSize": 191307,
+  "ossPdfPath": "prod/20230117/e5e99eab6991488b93fc37cbeaa2bc40.pdf",
+  "ossPdfOfdPath": "prod/20230117/e5e99eab6991488b93fc37cbeaa2bc40.ofd",
+  "ossPdfOfdSize": 4305403
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186a7144be81a4d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186a714952d18dc",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市全域公园城市建设管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186a714724e1a50",
+   "title": "关于《淄博市全域公园城市建设管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186a714854d18da",
+   "title": "淄博市人大法制委员会关于《淄博市全域公园城市建设管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2023-01-17",
+ "sxrq": "2023-04-01",
+ "title": "淄博市全域公园城市建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

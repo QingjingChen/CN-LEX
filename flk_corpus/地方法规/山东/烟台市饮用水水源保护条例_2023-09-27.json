@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081818b6b8423018b6f7359820e27",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/e2be6c68692940c0b9b233fba6e6c921.docx",
+  "ossWordOfdPath": "prod/20230927/e2be6c68692940c0b9b233fba6e6c921.ofd",
+  "ossWordOfdSize": 127688,
+  "ossPdfPath": "prod/20230927/9eb438e5864245faa9317414d9693f0a.pdf",
+  "ossPdfOfdPath": "prod/20230927/9eb438e5864245faa9317414d9693f0a.ofd",
+  "ossPdfOfdSize": 2174774
+ },
+ "xgwj": [
+  {
+   "bbbs": "c437ce3f4a084f8d8c477edda103a085",
+   "title": "烟台市人民代表大会常务委员会关于修改《烟台市海洋生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023d7058c5ef6",
+   "title": "烟台市饮用水水源保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b6b8423018b6f7359820e27",
+   "title": "烟台市饮用水水源保护条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128158019563d",
+   "title": "烟台市饮用水水源保护条例",
+   "gbrq": "2017-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b6fec6c871d6d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018ff1bcb4c36c34",
+   "title": "烟台市人民代表大会常务委员会关于修改《烟台市饮用水水源保护条例》《烟台市城市供水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fb8940d5e46dc",
+   "title": "烟台市人民代表大会常务委员会关于修改《烟台市饮用水水源保护条例》《烟台市城市供水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b6fed200e1eb9",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市人民代表大会常务委员会关于修改〈烟台市饮用水水源保护条例〉〈烟台市城市供水条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b6fed312b1e6e",
+   "title": "关于《烟台市饮用水水源保护条例（修正草案）》《烟台市城市供水条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b6fed28611d92",
+   "title": "关于《烟台市饮用水水源保护条例（修正草案）》《烟台市城市供水条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-09-27",
+ "title": "烟台市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

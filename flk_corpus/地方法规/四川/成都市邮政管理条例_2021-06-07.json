@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817a6bd661017a758a56b30a31",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/e56a8684c55742b78dd80d880c90bd68.docx",
+  "ossWordOfdPath": "prod/20210607/e56a8684c55742b78dd80d880c90bd68.ofd",
+  "ossWordOfdSize": 129041,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a6bd661017a758a56b30a31",
+   "title": "成都市邮政管理条例",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288617523dc1",
+   "title": "成都市邮政管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9f23c2017aa2e8759a033c",
+   "title": "《成都市邮政管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa2e871ef0337",
+   "title": "《成都市邮政管理条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9f23c2017aa2e8737f0333",
+   "title": "《成都市邮政管理条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa2e872ea033b",
+   "title": "《成都市邮政管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-08-01",
+ "title": "成都市邮政管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

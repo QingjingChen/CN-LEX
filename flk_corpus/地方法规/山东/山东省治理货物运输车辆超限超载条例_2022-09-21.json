@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d9030183ea102ab90f99",
+ "ossFile": {
+  "ossWordPath": "prod/20220921/109585295e1a4979907b801169d31bb1.docx",
+  "ossWordOfdPath": "prod/20220921/109585295e1a4979907b801169d31bb1.ofd",
+  "ossWordOfdSize": 145232,
+  "ossPdfPath": "prod/20220921/f970c856a90a44f59540e36f0e26dabf.pdf",
+  "ossPdfOfdPath": "prod/20220921/f970c856a90a44f59540e36f0e26dabf.ofd",
+  "ossPdfOfdSize": 3696894
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183edf8e7354484",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183edf90730448c",
+   "title": "关于《山东省治理货物运输车辆超限超载条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183edf9134a448f",
+   "title": "山东省人大法制委员会关于《山东省治理货物运输车辆超限超载条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183edf91fb84492",
+   "title": "山东省人大法制委员会关于《山东省治理货物运输车辆超限超载条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-09-21",
+ "sxrq": "2023-01-01",
+ "title": "山东省治理货物运输车辆超限超载条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1440cda01a18576fc1732fc",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/0e0b0912e6c7402dbdaaf71651aebc2e.docx",
+  "ossWordOfdPath": "prod/20260929/0e0b0912e6c7402dbdaaf71651aebc2e.ofd",
+  "ossWordOfdSize": 186929,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a18576fc1732fc",
+   "title": "三明市城市市容和环境卫生管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa9a8f3b6c",
+   "title": "三明市城市市容和环境卫生管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c49c4b5f888c46a2833bde9e3c4c3256",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27a95479a3a8446e818a7b0c27e65203",
+   "title": "三明市人民代表大会常务委员会关于修改《三明市城市市容和环境卫生管理条例》等六项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d84f97c12b24608a49b73926a5c65ef",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市人民代表大会常务委员会关于修改〈三明市城市市容和环境卫生管理条例〉等六项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3b6be41895974d81a50f839691fa038e",
+   "title": "关于《三明市人民代表大会常务委员会关于修改〈三明市城市市容和环境卫生管理条例〉等六项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51e2989fec56469d8c7342d3f71626c9",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "三明市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

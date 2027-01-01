@@ -1,0 +1,69 @@
+{
+ "bbbs": "3f5c56de85de44fabdd9734ed4484008",
+ "ossFile": {
+  "ossWordPath": "prod/20251205/f55745b016b2428b93bf749b90f2f83d.docx",
+  "ossWordOfdPath": "prod/20251205/f55745b016b2428b93bf749b90f2f83d.ofd",
+  "ossWordOfdSize": 30990,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "592ea9c8e3cb4e769c888566469b7ff7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aa4a00e614ee418d8e2d636035df6732",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "49e0da675a434536b2c78444e71ea908",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82ee2c039ae6408ebc774cfe7487933c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "35250286c838493e9a95ba8c6727d65e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127e57eae248c",
+   "title": "深圳市预防职务犯罪条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2025-12-05",
+ "sxrq": "2025-12-05",
+ "title": "深圳市人民代表大会常务委员会关于废止《深圳市预防职务犯罪条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

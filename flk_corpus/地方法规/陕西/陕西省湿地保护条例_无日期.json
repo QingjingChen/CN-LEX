@@ -1,0 +1,42 @@
+{
+ "bbbs": "4028abcc61277793016127dbf7a21ac3",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/037ce33eac604ae49daf6fa24e5ecfb3.docx",
+  "ossWordOfdPath": "prod/19700101/037ce33eac604ae49daf6fa24e5ecfb3.ofd",
+  "ossWordOfdSize": 112340,
+  "ossPdfPath": "prod/19700101/9c50ee3c42b3403aac55e0a71089acb3.pdf",
+  "ossPdfOfdPath": "prod/19700101/9c50ee3c42b3403aac55e0a71089acb3.ofd",
+  "ossPdfOfdSize": 2354927
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fc6f16409654a",
+   "title": "陕西省湿地保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500188293a2b472802",
+   "title": "陕西省湿地保护条例",
+   "gbrq": "2023-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dbf7a21ac3",
+   "title": "陕西省湿地保护条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2004-06-01",
+ "title": "陕西省湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

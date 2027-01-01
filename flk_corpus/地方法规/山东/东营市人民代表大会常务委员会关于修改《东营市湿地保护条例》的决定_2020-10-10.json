@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181865ee3360186d8a2854324de",
+ "ossFile": {
+  "ossWordPath": "prod/20201010/13fc702fe83b4f29a739fddaeb083a58.docx",
+  "ossWordOfdPath": "prod/20201010/13fc702fe83b4f29a739fddaeb083a58.ofd",
+  "ossWordOfdSize": 74069,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186d8a2e1af24e4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d8a2be212423",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市人民代表大会常务委员会关于修改〈东营市湿地保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186d8a2f4d222b9",
+   "title": "关于《东营市湿地保护条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d8a2abb124df",
+   "title": "关于《东营市湿地保护条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba681ce0d401685feaa149129d",
+   "title": "东营市湿地保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2020-10-10",
+ "sxrq": "2020-10-10",
+ "title": "东营市人民代表大会常务委员会关于修改《东营市湿地保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

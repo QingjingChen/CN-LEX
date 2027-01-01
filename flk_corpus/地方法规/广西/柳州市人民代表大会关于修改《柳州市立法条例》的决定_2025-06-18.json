@@ -1,0 +1,77 @@
+{
+ "bbbs": "17cd5bda39264fff86768cf077714d7c",
+ "ossFile": {
+  "ossWordPath": "prod/20250618/21f58baa1ab944d7a4104420405d47f2.docx",
+  "ossWordOfdPath": "prod/20250618/21f58baa1ab944d7a4104420405d47f2.ofd",
+  "ossWordOfdSize": 128657,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199187612242e1c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199187594f32e0d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301991875e9172d6a",
+   "title": "柳州市人大常委会关于《柳州市人民代表大会关于修改〈柳州市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301991875d41d2d68",
+   "title": "柳州市第十五届人民代表大会法制委员会关于《柳州市人民代表大会关于修改〈柳州市立法条例〉的决定（草案）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301991875aa532d60",
+   "title": "柳州市第十五届人民代表大会法制委员会关于《柳州市立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301991875bf3a2d64",
+   "title": "自治区人大法制委员会关于《柳州市人民代表大会关于修改〈柳州市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127c3406a041c",
+   "title": "柳州市立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "柳州市人民代表大会",
+ "gbrq": "2025-06-18",
+ "sxrq": "2025-06-18",
+ "title": "柳州市人民代表大会关于修改《柳州市立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818160c35a0181616140090a6c",
+ "ossFile": {
+  "ossWordPath": "prod/20220527/e03f235f008941b687304479f330e644.docx",
+  "ossWordOfdPath": "prod/20220527/e03f235f008941b687304479f330e644.ofd",
+  "ossWordOfdSize": 160757,
+  "ossPdfPath": "prod/20220527/60333ca039c5444bb79ebec9e41c93b3.pdf",
+  "ossPdfOfdPath": "prod/20220527/60333ca039c5444bb79ebec9e41c93b3.ofd",
+  "ossPdfOfdSize": 302776
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c35a0181616140090a6c",
+   "title": "福建省水土保持条例",
+   "gbrq": "2022-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612811eae85270",
+   "title": "福建省水土保持条例",
+   "gbrq": "2014-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c5130181707e19aa1f1e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c20181707e2c37114e",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省气象条例》等三项涉及“放管服”改革的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182f828764d21d3",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省气象条例》等三项涉及“放管服”改革的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c20181707dee97114a",
+   "title": "关于《＜福建省气象条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181707dd9ba1f1e",
+   "title": "关于《＜福建省气象条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181707e3e4c1f2b",
+   "title": "关于《＜福建省气象条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-05-27",
+ "sxrq": "2022-05-27",
+ "title": "福建省水土保持条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

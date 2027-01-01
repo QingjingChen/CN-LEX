@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b6b80c1018b6f6e0fdd0d81",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/03272d04ff294a7e95e77d5194dc345c.docx",
+  "ossWordOfdPath": "prod/20230927/03272d04ff294a7e95e77d5194dc345c.ofd",
+  "ossWordOfdSize": 125442,
+  "ossPdfPath": "prod/20230927/a56ed6d2816047fc9de759a74aceb9cf.pdf",
+  "ossPdfOfdPath": "prod/20230927/a56ed6d2816047fc9de759a74aceb9cf.ofd",
+  "ossPdfOfdSize": 2157663
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bd623dca759fc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bd62402835a03",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市海绵城市建设管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bd623efa93129",
+   "title": "关于《烟台市海绵城市建设管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bd623fb6659e1",
+   "title": "关于《烟台市海绵城市建设管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "烟台市海绵城市建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

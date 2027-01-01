@@ -1,0 +1,64 @@
+{
+ "bbbs": "2c90e5bb6a291f86016a348950a20120",
+ "ossFile": {
+  "ossWordPath": "prod/20190326/963b82640162415fa18ef478dd84b2b3.docx",
+  "ossWordOfdPath": "prod/20190326/963b82640162415fa18ef478dd84b2b3.ofd",
+  "ossWordOfdSize": 131721,
+  "ossPdfPath": "prod/20190326/99206ae3437b4226be40a60dc0caff1f.pdf",
+  "ossPdfOfdPath": "prod/20190326/99206ae3437b4226be40a60dc0caff1f.ofd",
+  "ossPdfOfdSize": 387722
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180a83f05720e68",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a84031fc0e88",
+   "title": "关于《海南经济特区公民无偿献血条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a840451d0dc5",
+   "title": "海南省人大法制委员会关于《海南经济特区无偿献血条例（修订草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a83f2a600e85",
+   "title": "海南省人大法制委员会关于《海南经济特区公民无偿献血条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a83f1e850e82",
+   "title": "海南省人大常委会教科文卫工作委员会关于《海南经济特区公民无偿献血条例 修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-03-26",
+ "sxrq": "2019-05-01",
+ "title": "海南经济特区无偿献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736bb19d0174488f9173078f",
+ "ossFile": {
+  "ossWordPath": "prod/20200730/029faf2217bd4b64a8d006890e336017.doc",
+  "ossWordOfdPath": "prod/20200730/029faf2217bd4b64a8d006890e336017.ofd",
+  "ossWordOfdSize": 201604,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "56c84e24404b4fd794994be4438d1e9a",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ad4cadc5d4e",
+   "title": "重庆市水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d0174488f9173078f",
+   "title": "重庆市水污染防治条例",
+   "gbrq": "2020-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2020-07-30",
+ "sxrq": "2020-10-01",
+ "title": "重庆市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

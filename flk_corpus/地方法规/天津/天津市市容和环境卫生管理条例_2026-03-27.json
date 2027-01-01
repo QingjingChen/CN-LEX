@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819cf9f396019d763f9dab684e",
+ "ossFile": {
+  "ossWordPath": "prod/20260327/8ab1a1b70d734e7185f49f866db36429.docx",
+  "ossWordOfdPath": "prod/20260327/8ab1a1b70d734e7185f49f866db36429.ofd",
+  "ossWordOfdSize": 237473,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f396019d763f9dab684e",
+   "title": "天津市市容和环境卫生管理条例",
+   "gbrq": "2026-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec01ca8b26caa",
+   "title": "天津市市容和环境卫生管理条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef9385146376a",
+   "title": "天津市市容和环境卫生管理条例",
+   "gbrq": "2012-05-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ab095f1401aa48eb884d2504f43cebcc",
+   "title": "天津市人民代表大会常务委员会公告第55号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21caaf677c1b429abe0010f752a8477a",
+   "title": "关于《天津市市容和环境卫生管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2c6fae4a4974edf89940c53f3882195",
+   "title": "关于《天津市市容和环境卫生管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e3a9cdd8a60149f892a23571990b2232",
+   "title": "关于《天津市市容和环境卫生管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2026-03-27",
+ "sxrq": "2026-03-27",
+ "title": "天津市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127d10ebf10b8",
+ "ossFile": {
+  "ossWordPath": "prod/20160602/a962a49b9fad4f7a89d52f242e9a32f0.docx",
+  "ossWordOfdPath": "prod/20160602/a962a49b9fad4f7a89d52f242e9a32f0.ofd",
+  "ossWordOfdSize": 112883,
+  "ossPdfPath": "prod/20160602/5107f1b3aa9b423eae797ab693b85a5d.PDF",
+  "ossPdfOfdPath": "prod/20160602/5107f1b3aa9b423eae797ab693b85a5d.ofd",
+  "ossPdfOfdSize": 1700173
+ },
+ "xgwj": [
+  {
+   "bbbs": "cfb187c0620749729be201da4c02496f",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084394fc4230d",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee3a4d0182f19913670685",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2022-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d10ebf10b8",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2016-06-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2016-06-02",
+ "sxrq": "2016-07-01",
+ "title": "淮安市永久性绿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

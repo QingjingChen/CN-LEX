@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127deb6371d80",
+ "ossFile": {
+  "ossWordPath": "prod/20160401/ee1caed1e74049e2aff07f24cd29d375.docx",
+  "ossWordOfdPath": "prod/20160401/ee1caed1e74049e2aff07f24cd29d375.ofd",
+  "ossWordOfdSize": 124880,
+  "ossPdfPath": "prod/20160401/e5a02f9c9b3c4644badaa8207ac28aca.pdf",
+  "ossPdfOfdPath": "prod/20160401/e5a02f9c9b3c4644badaa8207ac28aca.ofd",
+  "ossPdfOfdSize": 139025
+ },
+ "xgwj": [
+  {
+   "bbbs": "2ca33b9002854e1692b20122a3a7a344",
+   "title": "韶关市人民代表大会常务委员会关于修改《韶关市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193042791086d37",
+   "title": "韶关市制定地方性法规条例",
+   "gbrq": "2024-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127deb6371d80",
+   "title": "韶关市制定地方性法规条例",
+   "gbrq": "2016-04-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "韶关市人民代表大会",
+ "gbrq": "2016-04-01",
+ "sxrq": "2016-04-01",
+ "title": "韶关市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

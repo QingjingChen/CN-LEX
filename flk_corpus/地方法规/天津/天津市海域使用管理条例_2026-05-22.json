@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819e48b44c019e8798ec6c4bac",
+ "ossFile": {
+  "ossWordPath": "prod/20260522/115ecf15f9b34f7a91b29e224731932e.docx",
+  "ossWordOfdPath": "prod/20260522/115ecf15f9b34f7a91b29e224731932e.ofd",
+  "ossWordOfdSize": 127256,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019e8798ec6c4bac",
+   "title": "天津市海域使用管理条例",
+   "gbrq": "2026-05-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebada49106d77",
+   "title": "天津市海域使用管理条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb8fc641195e",
+   "title": "天津市海域使用管理条例",
+   "gbrq": "2018-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef810df6c2df3",
+   "title": "天津市海域使用管理条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9e64ef88b0b24b48beb7cee9f0f6a7ec",
+   "title": "天津市人民代表大会常务委员会公告（第60号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd178bf561104f969645aca6449e9bde",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市海域使用管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a07999d86f124f7d82fe9adc464351d7",
+   "title": "关于《天津市海域使用管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fee09b09fc5e4b9f9d1dea50e82b2a7b",
+   "title": "关于《天津市海域使用管理条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2026-05-22",
+ "sxrq": "2026-05-22",
+ "title": "天津市海域使用管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

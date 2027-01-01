@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818beaa195018bf0c1d00b1d46",
+ "ossFile": {
+  "ossWordPath": "prod/20231102/b0a0368403434afa8c960142023d1739.docx",
+  "ossWordOfdPath": "prod/20231102/b0a0368403434afa8c960142023d1739.ofd",
+  "ossWordOfdSize": 152967,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818beaa195018bf0c1d00b1d46",
+   "title": "黑龙江省宗教事务条例",
+   "gbrq": "2023-11-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e143ca202b",
+   "title": "黑龙江省宗教事务条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c1532065904ba",
+   "title": "黑龙江省宗教事务条例公告（第15号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1531c359047e",
+   "title": "黑龙江省宗教事务条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1531ad260479",
+   "title": "黑龙江省宗教事务条例修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c153195f60475",
+   "title": "黑龙江省宗教事务条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2023-11-02",
+ "sxrq": "2024-01-01",
+ "title": "黑龙江省宗教事务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

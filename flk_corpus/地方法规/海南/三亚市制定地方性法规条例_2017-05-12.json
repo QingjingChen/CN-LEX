@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282a302f6d14",
+ "ossFile": {
+  "ossWordPath": "prod/20170512/86bb63c254fd44e9807e5faeabdcb5f1.docx",
+  "ossWordOfdPath": "prod/20170512/86bb63c254fd44e9807e5faeabdcb5f1.ofd",
+  "ossWordOfdSize": 136902,
+  "ossPdfPath": "prod/20170512/4a5e99a5a024498693ecf11a592321b0.pdf",
+  "ossPdfOfdPath": "prod/20170512/4a5e99a5a024498693ecf11a592321b0.ofd",
+  "ossPdfOfdSize": 1690243
+ },
+ "xgwj": [
+  {
+   "bbbs": "d553e1a23bb440c7a189605bd438f087",
+   "title": "三亚市人民代表大会关于修改《三亚市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818196802109019685a5177d1f2d",
+   "title": "三亚市制定地方性法规条例",
+   "gbrq": "2025-04-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282a302f6d14",
+   "title": "三亚市制定地方性法规条例",
+   "gbrq": "2017-05-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三亚市人民代表大会",
+ "gbrq": "2017-05-12",
+ "sxrq": "2017-06-01",
+ "title": "三亚市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

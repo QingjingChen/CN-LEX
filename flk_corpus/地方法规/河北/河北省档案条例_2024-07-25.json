@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819150415e019168856d1a304d",
+ "ossFile": {
+  "ossWordPath": "prod/20240725/7b01a4a1316f4cdfa6bddf1fd9f0115a.docx",
+  "ossWordOfdPath": "prod/20240725/7b01a4a1316f4cdfa6bddf1fd9f0115a.ofd",
+  "ossWordOfdSize": 188111,
+  "ossPdfPath": "prod/20240725/b73d64ac743945a1ba205800f68d6706.pdf",
+  "ossPdfOfdPath": "prod/20240725/b73d64ac743945a1ba205800f68d6706.ofd",
+  "ossPdfOfdSize": 1838995
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db55220191dede51250071",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191dede3c95008d",
+   "title": "关于《河北省档案工作条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191dede22e8006c",
+   "title": "关于《河北省档案条例（修订草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dede0cc102d7",
+   "title": "关于《河北省档案工作条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-07-25",
+ "sxrq": "2024-10-01",
+ "title": "河北省档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

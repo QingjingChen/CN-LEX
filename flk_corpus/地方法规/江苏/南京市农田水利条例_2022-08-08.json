@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818182ee363f0182f16c306f04e7",
+ "ossFile": {
+  "ossWordPath": "prod/20220808/14e91f7367b34275878bce136338ed3f.doc",
+  "ossWordOfdPath": "prod/20220808/14e91f7367b34275878bce136338ed3f.ofd",
+  "ossWordOfdSize": 134245,
+  "ossPdfPath": "prod/20220808/b4860ff5ac1c4b64804d5355340f2a0c.PDF",
+  "ossPdfOfdPath": "prod/20220808/b4860ff5ac1c4b64804d5355340f2a0c.ofd",
+  "ossPdfOfdSize": 3551839
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182ee363f0182f16c306f04e7",
+   "title": "南京市农田水利条例",
+   "gbrq": "2022-08-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7ea3708c7",
+   "title": "南京市农田水利条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183c06c2b402d90",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市农田水利条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183c06bf6db2d85",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市农田水利条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183c06c35ca2de8",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市农田水利条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183c06c41582dee",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市农田水利条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183c06c4d902d95",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市农田水利条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南京市人民代表大会常务委员会",
+ "gbrq": "2022-08-08",
+ "sxrq": "2022-08-08",
+ "title": "南京市农田水利条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818187c29b140187cb656c452b49",
+ "ossFile": {
+  "ossWordPath": "prod/20230406/a9388b1c346f403abafef92c7e32a1e3.docx",
+  "ossWordOfdPath": "prod/20230406/a9388b1c346f403abafef92c7e32a1e3.ofd",
+  "ossWordOfdSize": 92567,
+  "ossPdfPath": "prod/20230406/4a96bce676d549c1bd69b628d51a37ac.pdf",
+  "ossPdfOfdPath": "prod/20230406/4a96bce676d549c1bd69b628d51a37ac.ofd",
+  "ossPdfOfdSize": 608719
+ },
+ "xgwj": [
+  {
+   "bbbs": "65e9148d2aa849da9e756090246a866b",
+   "title": "铁岭市人民代表大会常务委员会关于修改《铁岭市城市市容和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0d830fc3510fd",
+   "title": "铁岭市畜禽养殖污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b140187cb656c452b49",
+   "title": "铁岭市畜禽养殖污染防治条例",
+   "gbrq": "2023-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb2201881477c499066c",
+   "title": "《铁岭市畜禽养殖污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188147765e10662",
+   "title": "铁岭市畜禽养殖污染防治条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501881477a190065e",
+   "title": "《铁岭市畜禽养殖污染防治条例》制定情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018814778cd206c3",
+   "title": "《铁岭市畜禽养殖污染防治条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018814777b350666",
+   "title": "《铁岭市畜禽养殖污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501881477d9a80665",
+   "title": "铁岭市畜禽养殖污染防治条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铁岭市人民代表大会常务委员会",
+ "gbrq": "2023-04-06",
+ "sxrq": "2023-05-01",
+ "title": "铁岭市畜禽养殖污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

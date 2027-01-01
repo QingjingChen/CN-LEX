@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808081752b7d4301761cf16e294816",
+ "ossFile": {
+  "ossWordPath": "prod/20201009/cfd5b357b324471bbecac881bb5c3af1.docx",
+  "ossWordOfdPath": "prod/20201009/cfd5b357b324471bbecac881bb5c3af1.ofd",
+  "ossWordOfdSize": 124708,
+  "ossPdfPath": "prod/20201009/48acb732ca9c4872829443cd9585eb6a.pdf",
+  "ossPdfOfdPath": "prod/20201009/48acb732ca9c4872829443cd9585eb6a.ofd",
+  "ossPdfOfdSize": 216077
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301761cf16e294816",
+   "title": "安徽省预防接种管理条例",
+   "gbrq": "2020-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127db29491a0b",
+   "title": "安徽省预防接种管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c3cdf325a0041",
+   "title": "公告35",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019005f19ce765d9",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省预防接种管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3cdf02390035",
+   "title": "《关于修改〈安徽省预防接种管理条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3cdf18e3003b",
+   "title": "关于修改《安徽省预防接种管理条例》的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3cdf6839004d",
+   "title": "关于修改《安徽省预防接种管理条例》的决定（草案）审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-10-09",
+ "sxrq": "2020-11-01",
+ "title": "安徽省预防接种管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

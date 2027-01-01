@@ -1,0 +1,73 @@
+{
+ "bbbs": "ea8ae88c79a04eacbc2a37ee774e44ea",
+ "ossFile": {
+  "ossWordPath": "prod/20260813/42d96e7e8c014330a967245349078dbc.docx",
+  "ossWordOfdPath": "prod/20260813/42d96e7e8c014330a967245349078dbc.ofd",
+  "ossWordOfdSize": 102863,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a85743f9de6248d4b5c8783caa47c908",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "444fdd7a7f1749c99b1cbffe470f3de2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7819d527bf3f4792b49b5319e098162e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f8ee3596517449cbb76e439b4f72fee5",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081819b697220019bde43e2716509",
+   "title": "河源市新丰江水库水质保护条例"
+  },
+  {
+   "bbbs": "ff8081817e8f9846017e9592faa9381e",
+   "title": "河源市扬尘污染防治条例"
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01688317ed6e18a8",
+   "title": "河源市农村生活垃圾治理条例"
+  },
+  {
+   "bbbs": "ff8081818ba41cb4018bb6efc1e57deb",
+   "title": "河源市文明行为促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2026-08-13",
+ "sxrq": "2026-08-15",
+ "title": "河源市人民代表大会常务委员会关于修改《河源市农村生活垃圾治理条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081749157b201749f02c3fd05bb",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/adbcc69e3c884a79be0f5ea11d917cd4.docx",
+  "ossWordOfdPath": "prod/20200731/adbcc69e3c884a79be0f5ea11d917cd4.ofd",
+  "ossWordOfdSize": 194110,
+  "ossPdfPath": "prod/20200731/b748b9ae9b7249e79a2f37ded1cebe8d.pdf",
+  "ossPdfOfdPath": "prod/20200731/b748b9ae9b7249e79a2f37ded1cebe8d.ofd",
+  "ossPdfOfdSize": 270537
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c3db7869100d5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3db734c000d0",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3db7b3ec0153",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3db79e5000d8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3db758a400d2",
+   "title": "云常备（2020）46号普洱市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "普洱市人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-09-01",
+ "title": "普洱市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818c24e05b018c5d27703b1b96",
+ "ossFile": {
+  "ossWordPath": "prod/20231123/41e504eba07e46bb9eaf5f6095bb6e8e.docx",
+  "ossWordOfdPath": "prod/20231123/41e504eba07e46bb9eaf5f6095bb6e8e.ofd",
+  "ossWordOfdSize": 137817,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c870372581a75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c870389ab19a2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c87039ab819bd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-11-23",
+ "sxrq": "2024-01-01",
+ "title": "广东省政务服务数字化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

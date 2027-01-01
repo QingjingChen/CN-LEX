@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff80818191d60d4101920ad70e583bf0",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/e3e629585f8b46abb8a8fd0211e349cf.docx",
+  "ossWordOfdPath": "prod/20210728/e3e629585f8b46abb8a8fd0211e349cf.ofd",
+  "ossWordOfdSize": 200181,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdc0bf1733acd",
+   "title": "江西省防震减灾条例",
+   "gbrq": "2023-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d4101920ad70e583bf0",
+   "title": "江西省防震减灾条例",
+   "gbrq": "2021-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb624d050a64",
+   "title": "江西省防震减灾条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128634ca32255",
+   "title": "江西省防震减灾条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019496136c8d157a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201949612cb5745d9",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省医疗纠纷预防与处理条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201949613422345e2",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019496132d5d45df",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01949613190f156f",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-07-28",
+ "title": "江西省防震减灾条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

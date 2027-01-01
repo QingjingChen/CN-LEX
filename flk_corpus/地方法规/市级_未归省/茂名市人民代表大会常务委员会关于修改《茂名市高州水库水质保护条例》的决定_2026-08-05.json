@@ -1,0 +1,61 @@
+{
+ "bbbs": "f935b213609144949a2603c5a6bd0933",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/c40580d0f8c440aead10c07ef517687e.docx",
+  "ossWordOfdPath": "prod/20260805/c40580d0f8c440aead10c07ef517687e.ofd",
+  "ossWordOfdSize": 120340,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "832e131d834b452da562ab003e637710",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63165d50429d4115a5a4091f377560a6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "777a0424d4ff406089e9ec616c7e81a6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a7d81fe7e4ed415eaf3e021c738f0de0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb6a291f86016bdbfa6a3f3142",
+   "title": "茂名市高州水库水质保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "茂名市人民代表大会常务委员会关于修改《茂名市高州水库水质保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181968021090196c3532eb35370",
+ "ossFile": {
+  "ossWordPath": "prod/20250424/c8dafadb72ba40a6be6fcc63291ca68c.docx",
+  "ossWordOfdPath": "prod/20250424/c8dafadb72ba40a6be6fcc63291ca68c.ofd",
+  "ossWordOfdSize": 121004,
+  "ossPdfPath": "prod/20250424/e5305e4f9c6a409ea9d5ca0ef786e9a3.pdf",
+  "ossPdfOfdPath": "prod/20250424/e5305e4f9c6a409ea9d5ca0ef786e9a3.ofd",
+  "ossPdfOfdSize": 332858
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181968021090196c3532eb35370",
+   "title": "云南省大理白族自治州大理风景名胜区管理条例",
+   "gbrq": "2025-04-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127db8c7c1a64",
+   "title": "云南省大理白族自治州大理风景名胜区管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196c8ab584748fa",
+   "title": "大理白族自治州人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c8aaf57448e9",
+   "title": "云南省人民代表大会常务委员会关于批准《云南省大理白族自治州大理风景名胜区管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c8ab30a748f4",
+   "title": "关于《云南省大理白族自治州大理风景名胜区管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196c8ab09ed4897",
+   "title": "云南省人民代表大会民族委员会关于《云南省大理白族自治州大理风景名胜区管理条例（修订）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c8ab1e0148ef",
+   "title": "大理白族自治州第十五届人民代表大会法制和监察司法委员会关于《云南省大理白族自治州大理风景名胜区管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大理白族自治州人民代表大会",
+ "gbrq": "2025-04-24",
+ "sxrq": "2025-05-01",
+ "title": "云南省大理白族自治州大理风景名胜区管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

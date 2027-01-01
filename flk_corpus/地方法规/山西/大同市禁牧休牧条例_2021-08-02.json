@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8081817c636282017c7752d71143ab",
+ "ossFile": {
+  "ossWordPath": "prod/20210802/478bb6d2c2c64239ab719aafc6ac37a6.doc",
+  "ossWordOfdPath": "prod/20210802/478bb6d2c2c64239ab719aafc6ac37a6.ofd",
+  "ossWordOfdSize": 81200,
+  "ossPdfPath": "prod/20210802/907a1b4664fb45b6b74b46edabb7eae5.pdf",
+  "ossPdfOfdPath": "prod/20210802/907a1b4664fb45b6b74b46edabb7eae5.ofd",
+  "ossPdfOfdSize": 227216
+ },
+ "xgwj": [
+  {
+   "bbbs": "fb43505e6cd64b30aaa5d913b95d345e",
+   "title": "大同市人民代表大会常务委员会关于废止《大同市禁牧休牧条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c81be5bd37522",
+   "title": "大同市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c81be6737753a",
+   "title": "大同市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40198112ee2bc7bdd",
+   "title": "大同市人民代表大会常务委员会关于废止《大同市禁牧休牧条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c81be3bf575c3",
+   "title": "山西省人民代表大会常务委员会关于批准《大同市禁牧休牧条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c81be4bef750c",
+   "title": "山西省人民代表大会常务委员会关于批准《大同市禁牧休牧条例》的决定__",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c81be52ca7516",
+   "title": "《大同市禁牧休牧条例（草案）》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c81be48d675cc",
+   "title": "《大同市禁牧休牧条例（草案）》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c81be58827531",
+   "title": "大同市人民代表大会法制委员会关于《大同市禁牧休牧条条例（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c81be44d375c7",
+   "title": "大同市人民代表大会法制委员会关于《大同市禁牧休牧条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2021-08-02",
+ "sxrq": "2021-10-01",
+ "title": "大同市禁牧休牧条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

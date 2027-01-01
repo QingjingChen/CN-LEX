@@ -1,0 +1,82 @@
+{
+ "bbbs": "2c90e5ba681ce0d401685fee2b4f12b8",
+ "ossFile": {
+  "ossWordPath": "prod/20181203/a3f2ca4bfd754415b829fc87dab242dd.docx",
+  "ossWordOfdPath": "prod/20181203/a3f2ca4bfd754415b829fc87dab242dd.ofd",
+  "ossWordOfdSize": 192958,
+  "ossPdfPath": "prod/20181203/4c0dcca6043a4ef5af782be62a674a7c.pdf",
+  "ossPdfOfdPath": "prod/20181203/4c0dcca6043a4ef5af782be62a674a7c.ofd",
+  "ossPdfOfdSize": 4561015
+ },
+ "xgwj": [
+  {
+   "bbbs": "b61a8757c4784e4f8c529c8abeccfc4f",
+   "title": "东营市人民代表大会常务委员会关于修改《东营市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def527b018df95fa7ad4efe",
+   "title": "东营市文明行为促进条例",
+   "gbrq": "2024-01-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d401685fee2b4f12b8",
+   "title": "东营市文明行为促进条例",
+   "gbrq": "2018-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001976211d2e1263b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019762117c6e1f4f",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197621191e1262c",
+   "title": "关于《东营市文明行为促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401976211be631f59",
+   "title": "关于《东营市文明行为促进条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001976211a85a2633",
+   "title": "关于《东营市文明行为促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2018-12-03",
+ "sxrq": "2019-01-01",
+ "title": "东营市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

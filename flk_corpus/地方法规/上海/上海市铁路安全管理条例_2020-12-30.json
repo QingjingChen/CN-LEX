@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817a333243017a37b34e3f0583",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/a626122792c4457db2b543b2a5c16e6c.docx",
+  "ossWordOfdPath": "prod/20201230/a626122792c4457db2b543b2a5c16e6c.ofd",
+  "ossWordOfdSize": 159698,
+  "ossPdfPath": "prod/20201230/1b327bda3d06430a8499b114bf9f5ef7.pdf",
+  "ossPdfOfdPath": "prod/20201230/1b327bda3d06430a8499b114bf9f5ef7.ofd",
+  "ossPdfOfdSize": 550654
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a42e997e50dd6",
+   "title": "上海市人民代表大会常务委员会公告（第五十九号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42e992fa0e46",
+   "title": "关于《上海市铁路安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a42e9917f0e30",
+   "title": "上海市人民代表大会法制委员会关于《上海市铁路安全管理条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a42e990080dcc",
+   "title": "上海市人民代表大会法制委员会关于《上海市铁路安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42e998dc0e4c",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市铁路安全管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-03-01",
+ "title": "上海市铁路安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

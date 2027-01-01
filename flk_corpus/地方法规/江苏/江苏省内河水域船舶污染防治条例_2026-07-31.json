@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a06bb997a41604",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/4d240b80e5174c7b81c86209727c5d93.docx",
+  "ossWordOfdPath": "prod/20260731/4d240b80e5174c7b81c86209727c5d93.ofd",
+  "ossWordOfdSize": 135916,
+  "ossPdfPath": "prod/20260731/706259cb1a9c42e9a12d0a967648d9db.PDF",
+  "ossPdfOfdPath": "prod/20260731/706259cb1a9c42e9a12d0a967648d9db.ofd",
+  "ossPdfOfdSize": 4348963
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bb997a41604",
+   "title": "江苏省内河水域船舶污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebc106c77343b",
+   "title": "江苏省内河水域船舶污染防治条例",
+   "gbrq": "2018-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "19ed3ef6d6544bf99b4dd013fe8a0a8d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "04c9be3c011a4d0b9f15e3dd98955745",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cc7489c6374d4e4097486a2dc17aa322",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "260daee39a4d4ac597122985c54469e6",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e14c23d8eec74664b45babaa634e1983",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省内河水域船舶污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

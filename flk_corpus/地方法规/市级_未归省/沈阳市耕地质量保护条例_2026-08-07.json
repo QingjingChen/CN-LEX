@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a094e4aed60a17",
+ "ossFile": {
+  "ossWordPath": "prod/20260807/eeb385001ee744aea59b81c969ca3136.docx",
+  "ossWordOfdPath": "prod/20260807/eeb385001ee744aea59b81c969ca3136.ofd",
+  "ossWordOfdSize": 131890,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a094e4aed60a17",
+   "title": "沈阳市耕地质量保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e008eb5017e2ec3ff367bad",
+   "title": "沈阳市耕地质量保护条例",
+   "gbrq": "2021-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "25e3017b1985467393dd41fee3512101",
+   "title": "《沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82545f6a3c5b44d0a9379f6ae97af102",
+   "title": "沈阳市人民代表大会常务委员会关于修改《沈阳市水污染防治条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "723bc73ab1bc4957b8b892982937b72f",
+   "title": "《沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4be58e1593ec4c99bb22bebe1d05a34f",
+   "title": "《沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "897393b8a4334e7996636f297054730b",
+   "title": "市人大法制委员会关于《沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沈阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-07",
+ "sxrq": "2026-08-15",
+ "title": "沈阳市耕地质量保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

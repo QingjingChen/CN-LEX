@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a1380596012698",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/09f7032ea1e440e2854439664382b77d.docx",
+  "ossWordOfdPath": "prod/20260918/09f7032ea1e440e2854439664382b77d.ofd",
+  "ossWordOfdSize": 165844,
+  "ossPdfPath": "prod/20260918/58d6365053694cef8b63cb1c3ea8bd75.pdf",
+  "ossPdfOfdPath": "prod/20260918/58d6365053694cef8b63cb1c3ea8bd75.ofd",
+  "ossPdfOfdSize": 337357
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a1380596012698",
+   "title": "云南省生物多样性保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b965c6ae13016658252758048a",
+   "title": "云南省生物多样性保护条例",
+   "gbrq": "2018-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "456a521721514b6fb03ffb5602ae4392",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b71537f447b43f58a214fce4b73757c",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9c611fec2d8b4f7895b7b6ff66d509a3",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a7f657e18bea4e58971345be3743cb34",
+   "title": "云南省人民代表大会法制委员会关于《修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c987c5f741404bbb8c32eb44b3b1f499",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《修改和废止部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省生物多样性保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

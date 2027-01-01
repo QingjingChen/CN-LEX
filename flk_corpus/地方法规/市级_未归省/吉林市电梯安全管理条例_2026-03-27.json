@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819cf9f396019d89a893ad50f2",
+ "ossFile": {
+  "ossWordPath": "prod/20260327/559c383a3c78441e8cad1365f3ab57ab.docx",
+  "ossWordOfdPath": "prod/20260327/559c383a3c78441e8cad1365f3ab57ab.ofd",
+  "ossWordOfdSize": 158349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fa49b383c6a74630968d95d0cf178737",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f065d2187de744069625ee476afd83a6",
+   "title": "吉林省人民代表大会常务委员会关于批准《林市电梯安全管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "865d93fc503a42d1924b6c9d178f70ca",
+   "title": "关于《吉林市电梯安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "154c50f4ac3a4b38903d5eac4aea965e",
+   "title": "吉林市人大法制委员会关于《吉林市电梯安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7fb48f2b5f6e4160b35c8a034c2e60c2",
+   "title": "吉林省人大法制委员会关于《吉林市电梯安全管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2026-03-27",
+ "sxrq": "2026-04-01",
+ "title": "吉林市电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

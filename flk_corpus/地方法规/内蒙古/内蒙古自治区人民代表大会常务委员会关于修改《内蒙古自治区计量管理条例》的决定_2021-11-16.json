@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817d99a43a017ddc48f4512e1f",
+ "ossFile": {
+  "ossWordPath": "prod/20211116/ce7c54bb0da444489179cb6dee03c8ba.doc",
+  "ossWordOfdPath": "prod/20211116/ce7c54bb0da444489179cb6dee03c8ba.ofd",
+  "ossWordOfdSize": 65034,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017ddc490bd02ccf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddc491e062ccf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddc4924b32cd2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284d504b0c15",
+   "title": "内蒙古自治区计量管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-11-16",
+ "sxrq": "2021-11-16",
+ "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区计量管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

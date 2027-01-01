@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199e72d6e019a765c156f18b0",
+ "ossFile": {
+  "ossWordPath": "prod/20251023/3b8fb437126e465f93319fea7686cdd5.docx",
+  "ossWordOfdPath": "prod/20251023/3b8fb437126e465f93319fea7686cdd5.ofd",
+  "ossWordOfdSize": 103276,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a80df99121083",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a80df4f96106b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a80df743a1077",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a80df623a1071",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a80dfafc81089",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2025-10-23",
+ "sxrq": "2026-01-01",
+ "title": "深圳市茅洲河流域协同保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

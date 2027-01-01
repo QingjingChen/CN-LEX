@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817d556746017d753f0a2818b9",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/cb6d83f4d92543b58355e7e3772f3b7f.doc",
+  "ossWordOfdPath": "prod/20210929/cb6d83f4d92543b58355e7e3772f3b7f.ofd",
+  "ossWordOfdSize": 160649,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7a1407484d",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d556746017d753f0a2818b9",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288bca7e4265",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128234ffb6560",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "1998-08-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e387ce13f4609",
+   "title": "第十三届第98号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e387cec0144e0",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省水利工程管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e387cc72913b7",
+   "title": "关于《四川省水利工程管理条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e387cb5694602",
+   "title": "四川省人大法制委员会关于《四川省水利工程管理条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "四川省水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

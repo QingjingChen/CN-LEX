@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817cbadfae017ccb104cb34f9a",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/ed3c327e2a304f8c84da86e2a2b15648.docx",
+  "ossWordOfdPath": "prod/20210930/ed3c327e2a304f8c84da86e2a2b15648.ofd",
+  "ossWordOfdSize": 131203,
+  "ossPdfPath": "prod/20210930/2e75e29a6e0141dab9764c527f9520eb.pdf",
+  "ossPdfOfdPath": "prod/20210930/2e75e29a6e0141dab9764c527f9520eb.ofd",
+  "ossPdfOfdSize": 2664530
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d281a68b12ed0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d281a57c525e4",
+   "title": "关于《山东省老年教育条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d281a4dc7218d",
+   "title": "关于《山东省老年教育条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2022-01-01",
+ "title": "山东省老年教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

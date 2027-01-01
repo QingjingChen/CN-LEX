@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a1439160416916",
+ "ossFile": {
+  "ossWordPath": "prod/20260928/f4394f7c4b544254a52dcd201a203c67.docx",
+  "ossWordOfdPath": "prod/20260928/f4394f7c4b544254a52dcd201a203c67.ofd",
+  "ossWordOfdSize": 107576,
+  "ossPdfPath": "prod/20260928/b27e397bcac242df82255d73904afc3a.pdf",
+  "ossPdfOfdPath": "prod/20260928/b27e397bcac242df82255d73904afc3a.ofd",
+  "ossPdfOfdSize": 268901
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1439160416916",
+   "title": "镜泊湖水域船舶管理条例",
+   "gbrq": "2026-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818bd27b26018bf0951f427d43",
+   "title": "镜泊湖水域船舶管理条例",
+   "gbrq": "2023-11-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9f2abac6224d42f989502d483fb8bb2b",
+   "title": "牡丹江市第十七届人民代表大会常务委员会公告第16号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f868ed4d14af48dc922eb8ebdfc785d2",
+   "title": "牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "46dc05857f354b609a6e2750bd698199",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a04b561946684b628510eb9ecc14dfcd",
+   "title": "关于《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a2dcdf875bd4cbebff348b6a59ce4a5",
+   "title": "关于《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "牡丹江市人民代表大会常务委员会",
+ "gbrq": "2026-09-28",
+ "sxrq": "2026-09-28",
+ "title": "镜泊湖水域船舶管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

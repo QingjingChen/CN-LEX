@@ -1,0 +1,69 @@
+{
+ "bbbs": "d9fd7badf1e74f509228de3119a7155d",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/ba5eb42b52a04b22981e93d14c6e6f76.docx",
+  "ossWordOfdPath": "prod/20260805/ba5eb42b52a04b22981e93d14c6e6f76.ofd",
+  "ossWordOfdSize": 160766,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "aa77d96d268f45dfb530d547bff01efc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d4362ad9f72d4a3ca633e6896f15892c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c7ca75305bd843d1ada2e58a92725f6e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d0d3a174c2b4a618000156db0807598",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181927f127601967fe838613d09",
+   "title": "中山市排水管理条例"
+  },
+  {
+   "bbbs": "ff8081818d736dae018dcadd746975f8",
+   "title": "中山市工业固体废物污染环境防治条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016bdb76e1e73049",
+   "title": "中山市水环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "中山市人民代表大会常务委员会关于修改《中山市水环境保护条例》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

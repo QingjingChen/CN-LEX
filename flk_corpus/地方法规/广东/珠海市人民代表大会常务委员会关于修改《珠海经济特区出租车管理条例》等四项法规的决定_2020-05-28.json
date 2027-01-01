@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081817cac3b2d017cbb79b0251662",
+ "ossFile": {
+  "ossWordPath": "prod/20200528/cb103ce3cd204054910b9b6ebcfd40da.doc",
+  "ossWordOfdPath": "prod/20200528/cb103ce3cd204054910b9b6ebcfd40da.ofd",
+  "ossWordOfdSize": 139366,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac46cf017cbb79b3321649",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb79b576164d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb79b61e166f",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb79b3d11668",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b9681cdbbd01687ed4f27b16b5",
+   "title": "珠海经济特区无居民海岛开发利用管理规定"
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01687ebe3d2d1693",
+   "title": "珠海经济特区海域海岛保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282a15216cf7",
+   "title": "珠海经济特区户外广告设施和招牌设置管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161283085167410",
+   "title": "珠海经济特区出租车管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2020-05-28",
+ "sxrq": "2020-05-28",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区出租车管理条例》等四项法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

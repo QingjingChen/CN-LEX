@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167c57447ed306b",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/16f4aa6a8ff04a5c9dffc2b34b8df6ef.docx",
+  "ossWordOfdPath": "prod/20181123/16f4aa6a8ff04a5c9dffc2b34b8df6ef.ofd",
+  "ossWordOfdSize": 248320,
+  "ossPdfPath": "prod/20181123/5e2aef33923f464ba3578b4e83d6aa79.pdf",
+  "ossPdfOfdPath": "prod/20181123/5e2aef33923f464ba3578b4e83d6aa79.ofd",
+  "ossPdfOfdSize": 407599
+ },
+ "xgwj": [
+  {
+   "bbbs": "48283cf32e3449e4a5ec2b91d168e3eb",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省生态环境保护条例》等十五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a046b8d00c6ac6",
+   "title": "福建省大气污染防治条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167c57447ed306b",
+   "title": "福建省大气污染防治条例",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2019-01-01",
+ "title": "福建省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

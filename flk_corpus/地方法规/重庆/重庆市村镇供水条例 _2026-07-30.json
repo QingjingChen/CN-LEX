@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff541ea01a05ab9cee55b4e",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/12cb97e0bd844c5996c39c339dbdf9d4.docx",
+  "ossWordOfdPath": "prod/20260730/12cb97e0bd844c5996c39c339dbdf9d4.ofd",
+  "ossWordOfdSize": 160901,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ab9cee55b4e",
+   "title": "重庆市村镇供水条例 ",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f639b5368b",
+   "title": "重庆市村镇供水条例",
+   "gbrq": "2016-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "81f3d76aa76f40bc80386980ae1734fa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d6e1b6bb6b742348577db164cad7137",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dbb75b3831a4427388ed5b2d06f6cfad",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6db63d27687d43c5bf502950481f603a",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市村镇供水条例 ",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

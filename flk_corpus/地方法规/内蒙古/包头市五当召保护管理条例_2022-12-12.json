@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181842c261c018542537f7d4df5",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/5d6571ad1aaa4ccfba6040e9523b8f95.docx",
+  "ossWordOfdPath": "prod/20221212/5d6571ad1aaa4ccfba6040e9523b8f95.ofd",
+  "ossWordOfdSize": 107054,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fe97f6222e774627b37eab7180e5418f",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市未成年人保护条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190917c8696762b",
+   "title": "包头市五当召保护管理条例",
+   "gbrq": "2024-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c018542537f7d4df5",
+   "title": "包头市五当召保护管理条例",
+   "gbrq": "2022-12-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283099507424",
+   "title": "包头市五当召保护管理条例",
+   "gbrq": "2009-05-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181855675b3018557a348f40282",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018557a28fe80262",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018557a35c1c0253",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018557a371ff0256",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018557a384730289",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018557a397b3025f",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2022-12-12",
+ "title": "包头市五当召保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8080816fbc57c101702c68b19146dc",
+ "ossFile": {
+  "ossWordPath": "prod/20200109/a49c3213f88a4a8da7f8f34298fd5852.docx",
+  "ossWordOfdPath": "prod/20200109/a49c3213f88a4a8da7f8f34298fd5852.ofd",
+  "ossWordOfdSize": 125500,
+  "ossPdfPath": "prod/20200109/8170d7ab1394494e96abe795bea1c420.pdf",
+  "ossPdfOfdPath": "prod/20200109/8170d7ab1394494e96abe795bea1c420.ofd",
+  "ossPdfOfdSize": 242764
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816fbc57c101702c68b19146dc",
+   "title": "福建省促进革命老区发展条例",
+   "gbrq": "2020-01-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe9b5a3fc9",
+   "title": "福建省促进革命老区发展条例",
+   "gbrq": "2012-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182fcd4110c22f1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182fcd5263222fc",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省促进革命老区发展条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182fcd4339d22fb",
+   "title": "关于《福建省促进革命老区发展条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182fcd4564d22f5",
+   "title": "关于《福建省促进革命老区发展条例修正案（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182fcd4b5c10535",
+   "title": "关于《福建省促进革命老区发展条例修正案（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182fcd4f88122fb",
+   "title": "关于《福建省促进革命老区发展条例修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2020-01-09",
+ "sxrq": "2020-01-09",
+ "title": "福建省促进革命老区发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

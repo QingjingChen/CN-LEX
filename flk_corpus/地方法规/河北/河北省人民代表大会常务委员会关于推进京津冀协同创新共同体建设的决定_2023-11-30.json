@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818c24e05b018ca43549196e59",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/3b10439304d7426590c135494f314d08.docx",
+  "ossWordOfdPath": "prod/20231130/3b10439304d7426590c135494f314d08.ofd",
+  "ossWordOfdSize": 114358,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018ca8f34c6d2977",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca8f328f72969",
+   "title": "关于《河北省人民代表大会常务委员会关于推进京津冀协同创新共同体建设的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca8f31473296c",
+   "title": "关于《河北省人民代表大会常务委员会关于推进京津冀协同创新共同体建设的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2023-11-30",
+ "title": "河北省人民代表大会常务委员会关于推进京津冀协同创新共同体建设的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

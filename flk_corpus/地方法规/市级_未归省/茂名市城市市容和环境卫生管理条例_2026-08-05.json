@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf065401a20b92f59469cd",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/2d314c2f7b404547b1435a2481fb5572.docx",
+  "ossWordOfdPath": "prod/20260805/2d314c2f7b404547b1435a2481fb5572.ofd",
+  "ossWordOfdSize": 231095,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b92f59469cd",
+   "title": "茂名市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181842c27da0184366a50c41b55",
+   "title": "茂名市城市市容和环境卫生管理条例",
+   "gbrq": "2022-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb681ce1280168506fbe290d3a",
+   "title": "茂名市城市市容和环境卫生管理条例",
+   "gbrq": "2018-12-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "fd1f8d62708e441da56842a4be9ecfb1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "86052a0d447846c89fc4914ea515ab1f",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0ba78213c23d461b9e52f9004987a052",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9969cb7305144be281dacb3110e6c01f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4065a5447beb4e0f8f926af4e5bf4edf",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "茂名市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

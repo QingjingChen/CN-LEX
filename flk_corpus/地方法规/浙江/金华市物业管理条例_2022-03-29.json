@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817fd9834101802732cf5871b2",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/4b711f4365d04aa7b99f8ec15e38cbf3.docx",
+  "ossWordOfdPath": "prod/20220329/4b711f4365d04aa7b99f8ec15e38cbf3.ofd",
+  "ossWordOfdSize": 182061,
+  "ossPdfPath": "prod/20220329/c935365c07bc4f54b4bfa76d1a4ad50b.pdf",
+  "ossPdfOfdPath": "prod/20220329/c935365c07bc4f54b4bfa76d1a4ad50b.ofd",
+  "ossPdfOfdSize": 1194347
+ },
+ "xgwj": [
+  {
+   "bbbs": "fc8d6c5339a4465a959696ce134b9c82",
+   "title": "金华市人民代表大会常务委员会关于修改《金华市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba0be4019dce1ec9e4390f",
+   "title": "金华市物业管理条例",
+   "gbrq": "2026-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907351a501907c94803c6005",
+   "title": "金华市物业管理条例",
+   "gbrq": "2024-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9834101802732cf5871b2",
+   "title": "金华市物业管理条例",
+   "gbrq": "2022-03-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181802d2853018044f537bb0939",
+   "title": "金华市物业管理条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2853018044f52e5a0937",
+   "title": "金华市物业管理条例（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2853018044f5a57a0943",
+   "title": "金华市物业管理条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd6018044f5ac29095c",
+   "title": "关于《杭州西溪国家湿地公园保护管理条例》等九件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "金华市人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-06-01",
+ "title": "金华市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

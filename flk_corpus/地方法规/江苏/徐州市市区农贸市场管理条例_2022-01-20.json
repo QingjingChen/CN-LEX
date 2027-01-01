@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e9b2546017efc61d6d954c9",
+ "ossFile": {
+  "ossWordPath": "prod/20220120/ae2cbb8371be48a899c7fad7a67b2cb2.doc",
+  "ossWordOfdPath": "prod/20220120/ae2cbb8371be48a899c7fad7a67b2cb2.ofd",
+  "ossWordOfdSize": 147460,
+  "ossPdfPath": "prod/20220120/ccb26f8ef96a40f49ee9137c1ef83f09.PDF",
+  "ossPdfOfdPath": "prod/20220120/ccb26f8ef96a40f49ee9137c1ef83f09.ofd",
+  "ossPdfOfdSize": 4689398
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b2546017efc61d6d954c9",
+   "title": "徐州市市区农贸市场管理条例",
+   "gbrq": "2022-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016df6a9b22f4d8c",
+   "title": "徐州市市区农贸市场管理条例",
+   "gbrq": "2019-10-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f6366e91b0cb7",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6366de210cb4",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6366efd20c9c",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6366fae10cc3",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6366f5870cbf",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-01-20",
+ "sxrq": "2022-03-01",
+ "title": "徐州市市区农贸市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

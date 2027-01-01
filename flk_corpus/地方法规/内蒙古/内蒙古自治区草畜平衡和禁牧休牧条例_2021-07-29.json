@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817c92e0b4017c97a93db9665a",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/1a42d694cba44431850291d1d1b5ef28.doc",
+  "ossWordOfdPath": "prod/20210729/1a42d694cba44431850291d1d1b5ef28.ofd",
+  "ossWordOfdSize": 120066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d00c37e9f60945bebd9f2e41da428639",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区农作物种子条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301978cc2bbc63df4",
+   "title": "内蒙古自治区草畜平衡和禁牧休牧条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c92e0b4017c97a93db9665a",
+   "title": "内蒙古自治区草畜平衡和禁牧休牧条例",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c9c421ed70ca1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c4230b10d0e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9c4229d00cac",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c4233840d11",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-10-01",
+ "title": "内蒙古自治区草畜平衡和禁牧休牧条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

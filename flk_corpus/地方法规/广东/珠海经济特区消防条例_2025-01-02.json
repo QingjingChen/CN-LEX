@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f1276019449fc0060096d",
+ "ossFile": {
+  "ossWordPath": "prod/20250102/1afbf868f1904b21860fdd0b5ec0779b.docx",
+  "ossWordOfdPath": "prod/20250102/1afbf868f1904b21860fdd0b5ec0779b.ofd",
+  "ossWordOfdSize": 255416,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "35aab0bc4bdd47c1a11b2fa98c7859c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42d1cdb4e1a84b3f8fb703c2cf312cd7",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d24a80004823456c8cf0eb644a234b15",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "932b99b5dce343bca1bd7be2729159e4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "628f4d37cf544eecbff683f8ab28c20a",
+   "title": "变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-01-02",
+ "sxrq": "2025-03-01",
+ "title": "珠海经济特区消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec02fda3b70bb",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/8b4f85a61f2143839fd4fd8777948e99.docx",
+  "ossWordOfdPath": "prod/20180930/8b4f85a61f2143839fd4fd8777948e99.ofd",
+  "ossWordOfdSize": 134169,
+  "ossPdfPath": "prod/20180930/c32d67abbea043fa88f4b24636643caa.PDF",
+  "ossPdfOfdPath": "prod/20180930/c32d67abbea043fa88f4b24636643caa.ofd",
+  "ossPdfOfdSize": 3915334
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040e2766e531a",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec02fda3b70bb",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ebfc232bae",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2013-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "河南省云台山景区保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

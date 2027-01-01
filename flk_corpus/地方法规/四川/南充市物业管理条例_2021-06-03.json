@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817a6bd5c4017a75a2c4eb08eb",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/0f48b6684af1447cbfed9057420df985.docx",
+  "ossWordOfdPath": "prod/20210603/0f48b6684af1447cbfed9057420df985.ofd",
+  "ossWordOfdSize": 279050,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb40190433c310b3003",
+   "title": "南充市物业管理条例",
+   "gbrq": "2024-06-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a75a2c4eb08eb",
+   "title": "南充市物业管理条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fcc17ee4d1d60",
+   "title": "南充市物业管理条例",
+   "gbrq": "2019-12-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d8a572cad193d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d8a5734fb1940",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》等三部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d8a570bb807b6",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d8a571bac07b9",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d8a57155c1888",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "南充市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

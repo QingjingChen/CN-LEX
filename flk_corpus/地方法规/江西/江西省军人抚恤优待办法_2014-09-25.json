@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161287024942e42",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/2bfa1ce7408d4e4da61a014871e2d632.docx",
+  "ossWordOfdPath": "prod/20140925/2bfa1ce7408d4e4da61a014871e2d632.ofd",
+  "ossWordOfdSize": 156681,
+  "ossPdfPath": "prod/20140925/7be069c6f8f84722a5d8f649e5a2b9e4.pdf",
+  "ossPdfOfdPath": "prod/20140925/7be069c6f8f84722a5d8f649e5a2b9e4.ofd",
+  "ossPdfOfdSize": 2827221
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d410191d9d4cdbe0b1f",
+   "title": "江西省军人抚恤优待办法",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287024942e42",
+   "title": "江西省军人抚恤优待办法",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": "2014-09-25",
+ "title": "江西省军人抚恤优待办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

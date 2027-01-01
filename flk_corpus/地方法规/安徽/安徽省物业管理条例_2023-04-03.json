@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff80818187c29b500187efee804d76f4",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/c46ca94ba47f460c908b7f56be8acf1b.docx",
+  "ossWordOfdPath": "prod/20230403/c46ca94ba47f460c908b7f56be8acf1b.ofd",
+  "ossWordOfdSize": 261773,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b8be286b00da5",
+   "title": "安徽省物业管理条例",
+   "gbrq": "2025-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500187efee804d76f4",
+   "title": "安徽省物业管理条例",
+   "gbrq": "2023-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a389099017a502ba5f1115c",
+   "title": "安徽省物业管理条例",
+   "gbrq": "2021-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612834ba6d74c5",
+   "title": "安徽省物业管理条例",
+   "gbrq": "2016-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188988eebaa3e19",
+   "title": "公告1",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188988e48f73e05",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188988ec8ef3e13",
+   "title": "关于《安徽省人民代表大会常务委员会关于修改安徽省物业管理条例的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188988efd3e3e1d",
+   "title": "关于修改《安徽省物业管理条例》《安徽省价格监督检查条例》《安徽省道路运输管理条例》的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-04-03",
+ "title": "安徽省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

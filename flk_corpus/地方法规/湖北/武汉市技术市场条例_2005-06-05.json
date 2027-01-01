@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612812314c52bd",
+ "ossFile": {
+  "ossWordPath": "prod/20050605/73333127de144120a82e92dc2b6ea9f8.docx",
+  "ossWordOfdPath": "prod/20050605/73333127de144120a82e92dc2b6ea9f8.ofd",
+  "ossWordOfdSize": 113510,
+  "ossPdfPath": "prod/20050605/0b8f15f071954e6ba2d14fc55ed3ee19.pdf",
+  "ossPdfOfdPath": "prod/20050605/0b8f15f071954e6ba2d14fc55ed3ee19.ofd",
+  "ossPdfOfdSize": 6663289
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b2dcc0182236e6f8926a6",
+   "title": "武汉市技术市场条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812314c52bd",
+   "title": "武汉市技术市场条例",
+   "gbrq": "2005-06-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2005-06-05",
+ "sxrq": "2005-07-15",
+ "title": "武汉市技术市场条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

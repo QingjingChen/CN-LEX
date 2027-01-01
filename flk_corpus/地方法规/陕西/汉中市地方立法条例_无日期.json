@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d3955412cb",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/8735533ed74f462f8c2c2ff69eb39fb6.docx",
+  "ossWordOfdPath": "prod/19700101/8735533ed74f462f8c2c2ff69eb39fb6.ofd",
+  "ossWordOfdSize": 151406,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "34ce18122d544490969854ab92093643",
+   "title": "汉中市人民代表大会关于修改《汉中市地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e0191925875743d89",
+   "title": "汉中市地方立法条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d3955412cb",
+   "title": "汉中市地方立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汉中市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "汉中市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

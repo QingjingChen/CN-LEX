@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817fd98341018063b3d96d5fc7",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/dece7b5ec2b44e30891d0972571f6277.doc",
+  "ossWordOfdPath": "prod/20220331/dece7b5ec2b44e30891d0972571f6277.ofd",
+  "ossWordOfdSize": 37610,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd98341018063b3d96d5fc7",
+   "title": "湖北省人大常委会关于政府规章设定行政处罚罚款限额的规定",
+   "gbrq": "2022-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128540477138f",
+   "title": "湖北省人大常委会关于政府规章设定行政处罚罚款限额的规定",
+   "gbrq": "2013-05-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180bb23cb251f83",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb23d79308a8",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及行政处罚内容的省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180bb23e3192028",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb23ee9c08ae",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb23ffe808af",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb240c271f8e",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-03-31",
+ "title": "湖北省人大常委会关于政府规章设定行政处罚罚款限额的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

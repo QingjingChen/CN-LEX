@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cda400186a11d45ad71a1",
+ "ossFile": {
+  "ossWordPath": "prod/20230131/663c78b0ac8445108dffd6af8ae1fbba.docx",
+  "ossWordOfdPath": "prod/20230131/663c78b0ac8445108dffd6af8ae1fbba.ofd",
+  "ossWordOfdSize": 103634,
+  "ossPdfPath": "prod/20230131/f8639575f71448b9b7e7f99cce65af59.pdf",
+  "ossPdfOfdPath": "prod/20230131/f8639575f71448b9b7e7f99cce65af59.ofd",
+  "ossPdfOfdSize": 1715922
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186da6860a42641",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186da68a62e264f",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市黄河水资源节约集约利用办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186da688582264a",
+   "title": "关于《聊城市集约节约利用黄河水资源管理办法（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186da68967325a5",
+   "title": "关于《聊城市黄河水资源节约集约利用办法（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2023-01-31",
+ "sxrq": "2023-04-01",
+ "title": "聊城市黄河水资源节约集约利用办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

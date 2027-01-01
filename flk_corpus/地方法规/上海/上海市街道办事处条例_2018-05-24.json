@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebc023b3e3185",
+ "ossFile": {
+  "ossWordPath": "prod/20180524/b69ee3ba526c49cea73eabf4898c0f52.docx",
+  "ossWordOfdPath": "prod/20180524/b69ee3ba526c49cea73eabf4898c0f52.ofd",
+  "ossWordOfdSize": 97983,
+  "ossPdfPath": "prod/20180524/a36c1707b6944ab4b65095a5a95466f3.pdf",
+  "ossPdfOfdPath": "prod/20180524/a36c1707b6944ab4b65095a5a95466f3.ofd",
+  "ossPdfOfdSize": 325377
+ },
+ "xgwj": [
+  {
+   "bbbs": "9eae82f5cca34d7abf1f4f6c0bb5bff3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市街道办事处条例》等２件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a018432989d0819d8",
+   "title": "上海市街道办事处条例",
+   "gbrq": "2021-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebc023b3e3185",
+   "title": "上海市街道办事处条例",
+   "gbrq": "2018-05-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285c996a1bd9",
+   "title": "上海市街道办事处条例",
+   "gbrq": "2016-09-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2018-05-24",
+ "sxrq": "2018-06-01",
+ "title": "上海市街道办事处条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

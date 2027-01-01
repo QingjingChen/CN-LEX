@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081817db1b755017dbd070e3c1eeb",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/771014771465404bb3eb1cd54949fad1.docx",
+  "ossWordOfdPath": "prod/20211201/771014771465404bb3eb1cd54949fad1.ofd",
+  "ossWordOfdSize": 139441,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817db1b755017dbd070e3c1eeb",
+   "title": "广东省动物防疫条例",
+   "gbrq": "2021-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec49ba4512270",
+   "title": "广东省动物防疫条例",
+   "gbrq": "2019-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284fd6730fa5",
+   "title": "广东省动物防疫条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de54b5ce03245",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de54b6efd315d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de54b76673100",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2022-03-01",
+ "title": "广东省动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

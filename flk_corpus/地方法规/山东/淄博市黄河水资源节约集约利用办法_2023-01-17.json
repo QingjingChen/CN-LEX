@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cda400186a1263921759f",
+ "ossFile": {
+  "ossWordPath": "prod/20230117/3cd86539bd0d4bc587fe3c0d6b9d2d67.docx",
+  "ossWordOfdPath": "prod/20230117/3cd86539bd0d4bc587fe3c0d6b9d2d67.ofd",
+  "ossWordOfdSize": 95212,
+  "ossPdfPath": "prod/20230117/986eb0b2cf6a4c0882d1889d48fb22df.pdf",
+  "ossPdfOfdPath": "prod/20230117/986eb0b2cf6a4c0882d1889d48fb22df.ofd",
+  "ossPdfOfdSize": 1492989
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186a7213dc01b19",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186a7217fb61a6b",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市黄河水资源节约集约利用办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a7215e831b1d",
+   "title": "关于《淄博市黄河水资源集约节约（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a7216ee61b21",
+   "title": "淄博市人大法制委员会关于《淄博市黄河水资源集约节约利用办法（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2023-01-17",
+ "sxrq": "2023-04-01",
+ "title": "淄博市黄河水资源节约集约利用办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,89 @@
+{
+ "bbbs": "301975c989614c29a0b80cb2266baa18",
+ "ossFile": {
+  "ossWordPath": "prod/20181221/a83acabbc26940da8775ae54fd76a210.docx",
+  "ossWordOfdPath": "prod/20181221/a83acabbc26940da8775ae54fd76a210.ofd",
+  "ossWordOfdSize": 198285,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "348cc3fd35a44ac1934c08a25643c5c7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a0a34499b454f9a98557ffc9b3daecc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d585b68b0b4742909a75620b9ea93791",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0412a84750084ef88194cb2e60ec28a4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3305de874be9494c9f1d05ac7cc2f1c3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128413b9d00c0",
+   "title": "广州市社会医疗保险条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612856e0b1162f",
+   "title": "广州市森林公园管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612854a931141e",
+   "title": "广州市绿化条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612855457e14af",
+   "title": "广州市饮用水水源污染防治规定"
+  },
+  {
+   "bbbs": "4028abcc6127779301612854b4a11428",
+   "title": "广州市水务管理条例"
+  },
+  {
+   "bbbs": "ff8081819b697220019bb05353a337da",
+   "title": "广州市白云山风景名胜区保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2018-12-21",
+ "sxrq": "2018-12-21",
+ "title": "广州市人民代表大会常务委员会关于修改《广州市水务管理条例》等六项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

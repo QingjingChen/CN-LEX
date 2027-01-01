@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818189e35e490189f3c2f28a192e",
+ "ossFile": {
+  "ossWordPath": "prod/20230721/2887cd2f8e4c4f3388663de97863cfb5.docx",
+  "ossWordOfdPath": "prod/20230721/2887cd2f8e4c4f3388663de97863cfb5.ofd",
+  "ossWordOfdSize": 142904,
+  "ossPdfPath": "prod/20230721/e23f674794e44addb22f2e280788687e.pdf",
+  "ossPdfOfdPath": "prod/20230721/e23f674794e44addb22f2e280788687e.ofd",
+  "ossPdfOfdSize": 787503
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189e35e490189f3c2f28a192e",
+   "title": "海南省乡镇人民代表大会工作条例",
+   "gbrq": "2023-07-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612866046524d7",
+   "title": "海南省乡镇人民代表大会工作条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d504301ba4027",
+   "title": "《海南省乡镇人民代表大会工作条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d5042d7c44299",
+   "title": "《海南省乡镇人民代表大会工作条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5042c3d41f1a",
+   "title": "《海南省乡镇人民代表大会工作条例》的审议结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2023-07-21",
+ "sxrq": "2023-08-01",
+ "title": "海南省乡镇人民代表大会工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

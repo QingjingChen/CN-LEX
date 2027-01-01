@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e9a537290c",
+ "ossFile": {
+  "ossWordPath": "prod/20000105/e485806650cc42bdac337138ca2547e8.docx",
+  "ossWordOfdPath": "prod/20000105/e485806650cc42bdac337138ca2547e8.ofd",
+  "ossWordOfdSize": 90220,
+  "ossPdfPath": "prod/20000105/018596d5b611465c99d3e92cb6cb2ac4.PDF",
+  "ossPdfOfdPath": "prod/20000105/018596d5b611465c99d3e92cb6cb2ac4.ofd",
+  "ossPdfOfdSize": 1513652
+ },
+ "xgwj": [
+  {
+   "bbbs": "f3df11ebebbc4dbe966814cec82996e0",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ae8b564019aed7e766f3655",
+   "title": "徐州市人大常委会关于办理市人大代表建议、批评和意见的办法",
+   "gbrq": "2024-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9a537290c",
+   "title": "徐州市人大常委会关于办理市人大代表建议、批评和意见的办法",
+   "gbrq": "2000-01-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2000-01-05",
+ "sxrq": null,
+ "title": "徐州市人大常委会关于办理市人大代表建议、批评和意见的办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

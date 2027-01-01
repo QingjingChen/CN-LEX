@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181842c261c01855cda246c78f5",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/9429587dcef348bf8498acc510dc294e.doc",
+  "ossWordOfdPath": "prod/20220930/9429587dcef348bf8498acc510dc294e.ofd",
+  "ossWordOfdSize": 148652,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "69d2a8ff80184fa4b52a5232424dc6ea",
+   "title": "乐山市人民代表大会常务委员会关于修改《乐山市集中式饮用水水源保护管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a13eafcd88458e",
+   "title": "乐山市三江岸线保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01855cda246c78f5",
+   "title": "乐山市三江岸线保护条例",
+   "gbrq": "2022-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f401859ff10fdb0247",
+   "title": "乐山市三江岸线保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f401859ff0b2df023b",
+   "title": "批准决定-乐山市三江岸线保护条例0930",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b201859ff0e35e0268",
+   "title": "乐山市三江岸线保护条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b201859ff0cd5a0267",
+   "title": "审查结果报告-乐山市三江岸线保护条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乐山市人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2022-12-01",
+ "title": "乐山市三江岸线保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

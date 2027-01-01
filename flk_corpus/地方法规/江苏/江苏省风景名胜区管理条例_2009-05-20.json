@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128376bc876ec",
+ "ossFile": {
+  "ossWordPath": "prod/20090520/cd02f0f078d84f32b1595eb0c7a78345.docx",
+  "ossWordOfdPath": "prod/20090520/cd02f0f078d84f32b1595eb0c7a78345.ofd",
+  "ossWordOfdSize": 134795,
+  "ossPdfPath": "prod/20090520/006757aeefbc4ba38435f19f2ec53288.PDF",
+  "ossPdfOfdPath": "prod/20090520/006757aeefbc4ba38435f19f2ec53288.ofd",
+  "ossPdfOfdSize": 2806819
+ },
+ "xgwj": [
+  {
+   "bbbs": "b45e8b866aee4e47b0c14a2043d7d577",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b89730197c3caee6c0aa6",
+   "title": "江苏省风景名胜区管理条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128376bc876ec",
+   "title": "江苏省风景名胜区管理条例",
+   "gbrq": "2009-05-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2009-05-20",
+ "sxrq": null,
+ "title": "江苏省风景名胜区管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

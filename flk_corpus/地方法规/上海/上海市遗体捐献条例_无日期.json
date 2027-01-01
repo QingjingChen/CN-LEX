@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285cd8f31c14",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/bdbe14f4f6be4ecb87ced040025cf86b.docx",
+  "ossWordOfdPath": "prod/19700101/bdbe14f4f6be4ecb87ced040025cf86b.ofd",
+  "ossWordOfdSize": 91003,
+  "ossPdfPath": "prod/19700101/d0ddbe0ded5041f5b2ad15fb07973004.pdf",
+  "ossPdfOfdPath": "prod/19700101/d0ddbe0ded5041f5b2ad15fb07973004.ofd",
+  "ossPdfOfdSize": 518350
+ },
+ "xgwj": [
+  {
+   "bbbs": "ae33f069b3d540fda0035f55cce1e853",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a33336d017a3808c7b707e3",
+   "title": "上海市遗体捐献条例",
+   "gbrq": "2020-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285cd8f31c14",
+   "title": "上海市遗体捐献条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "上海市遗体捐献条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819c46fcc5019cb2c40a22550d",
+ "ossFile": {
+  "ossWordPath": "prod/20260206/68b563e30a1544579bba71f6804013cd.docx",
+  "ossWordOfdPath": "prod/20260206/68b563e30a1544579bba71f6804013cd.ofd",
+  "ossWordOfdSize": 146475,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019cb2c40a22550d",
+   "title": "宁夏回族自治区人民代表大会议事规则",
+   "gbrq": "2026-02-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612888eab03ff3",
+   "title": "宁夏回族自治区人民代表大会议事规则",
+   "gbrq": "2017-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612836ea43766e",
+   "title": "宁夏回族自治区人民代表大会议事规则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "528bc9c2a30b4b92816d8ecd99573ad5",
+   "title": "公告(宁夏回族自治区人民代表大会议事规则)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "07574ada559f42c993146794f0ccb806",
+   "title": "说明(宁夏回族自治区人民代表大会议事规则)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7e6f97cb042d48748aaf8375e5f3f5b4",
+   "title": "修改情况的报告(宁夏回族自治区人民代表大会议事规则)",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "810830afe7ee45f5825ccf3290464bf5",
+   "title": "审议结果的报告(宁夏回族自治区人民代表大会议事规则)",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人民代表大会",
+ "gbrq": "2026-02-06",
+ "sxrq": "2026-02-06",
+ "title": "宁夏回族自治区人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

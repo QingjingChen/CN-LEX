@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fa93123b63",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/7504e92839b44702a90f00b4e7a5fb0f.docx",
+  "ossWordOfdPath": "prod/19700101/7504e92839b44702a90f00b4e7a5fb0f.ofd",
+  "ossWordOfdSize": 125864,
+  "ossPdfPath": "prod/19700101/61c83cf3cee64f1e81c2ef2894fdb6d0.pdf",
+  "ossPdfOfdPath": "prod/19700101/61c83cf3cee64f1e81c2ef2894fdb6d0.ofd",
+  "ossPdfOfdSize": 353271
+ },
+ "xgwj": [
+  {
+   "bbbs": "3c51a2a9936c43e4853a605d4ff7d0d4",
+   "title": "三明市人民代表大会常务委员会关于修改《三明市人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192b833314c1bbd",
+   "title": "三明市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2024-10-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa93123b63",
+   "title": "三明市人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "三明市人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

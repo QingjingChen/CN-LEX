@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128474b990661",
+ "ossFile": {
+  "ossWordPath": "prod/20120712/dfca4cd7243e41608610fc91f7969727.docx",
+  "ossWordOfdPath": "prod/20120712/dfca4cd7243e41608610fc91f7969727.ofd",
+  "ossWordOfdSize": 159748,
+  "ossPdfPath": "prod/20120712/8186b499a7f54806a2213dcae5decb5b.pdf",
+  "ossPdfOfdPath": "prod/20120712/8186b499a7f54806a2213dcae5decb5b.ofd",
+  "ossPdfOfdSize": 4404017
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fc0f0f0017fd50af097164f",
+   "title": "陕西省就业促进条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128474b990661",
+   "title": "陕西省就业促进条例",
+   "gbrq": "2012-07-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2012-07-12",
+ "sxrq": "2012-07-12",
+ "title": "陕西省就业促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

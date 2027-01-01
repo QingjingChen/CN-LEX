@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081817a6bd661017a759b6d470ae1",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/5d10ac18b3914ab0a29ded2082fc8330.docx",
+  "ossWordOfdPath": "prod/20210603/5d10ac18b3914ab0a29ded2082fc8330.ofd",
+  "ossWordOfdSize": 163609,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d11276fb9a5e4449bdd07e96f2e0b239",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》、《南充市城镇环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0473a7d3e7d2b",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191def7eaec1d47",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2024-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd661017a759b6d470ae1",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282cbc816fe4",
+   "title": "南充市城镇环境卫生管理条例",
+   "gbrq": "2017-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017beccb8b420399",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017beccb8d2603a1",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》等三部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017beccb7bf3036c",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017beccb8725039c",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017beccb81d00370",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "南充市城镇环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

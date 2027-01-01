@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818187c29620018831c9c47224d8",
+ "ossFile": {
+  "ossWordPath": "prod/20230401/03bd819d999942648bf97ccb43b623ca.docx",
+  "ossWordOfdPath": "prod/20230401/03bd819d999942648bf97ccb43b623ca.ofd",
+  "ossWordOfdSize": 133320,
+  "ossPdfPath": "prod/20230401/892b5f85174846f3a54a4271851bc1ab.pdf",
+  "ossPdfOfdPath": "prod/20230401/892b5f85174846f3a54a4271851bc1ab.ofd",
+  "ossPdfOfdSize": 2823948
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb22018875d1c4ed35a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018875d18c51368c",
+   "title": "《山西省湿地保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018875d1792d35a1",
+   "title": "山西省人大法制委员会关于《山西省湿地保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-04-01",
+ "sxrq": "2023-06-01",
+ "title": "山西省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

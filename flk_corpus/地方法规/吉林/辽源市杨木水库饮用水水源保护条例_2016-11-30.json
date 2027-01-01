@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f350e43343",
+ "ossFile": {
+  "ossWordPath": "prod/20161130/b77afa2a84ca4f3d9de10180b6d35748.doc",
+  "ossWordOfdPath": "prod/20161130/b77afa2a84ca4f3d9de10180b6d35748.ofd",
+  "ossWordOfdSize": 135312,
+  "ossPdfPath": "prod/20161130/a3d495d6ec4c4dfaa95685d3cf7fe7e7.pdf",
+  "ossPdfOfdPath": "prod/20161130/a3d495d6ec4c4dfaa95685d3cf7fe7e7.ofd",
+  "ossPdfOfdSize": 360176
+ },
+ "xgwj": [
+  {
+   "bbbs": "9596371fe8954e768a58bd08a45153bc",
+   "title": "辽源市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a175fdac5b5518",
+   "title": "辽源市杨木水库饮用水水源保护条例",
+   "gbrq": "2026-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f350e43343",
+   "title": "辽源市杨木水库饮用水水源保护条例",
+   "gbrq": "2016-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2016-11-30",
+ "sxrq": null,
+ "title": "辽源市杨木水库饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

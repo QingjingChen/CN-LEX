@@ -1,0 +1,53 @@
+{
+ "bbbs": "f72949c2a58c47adb9638f88a710cd08",
+ "ossFile": {
+  "ossWordPath": "prod/20240127/8bc3755f34ae44ec9f8ff9d39f5898d0.docx",
+  "ossWordOfdPath": "prod/20240127/8bc3755f34ae44ec9f8ff9d39f5898d0.ofd",
+  "ossWordOfdSize": 114015,
+  "ossPdfPath": "prod/20240127/ef2f4c5903d94219bd8a1719811273d1.pdf",
+  "ossPdfOfdPath": "prod/20240127/ef2f4c5903d94219bd8a1719811273d1.ofd",
+  "ossPdfOfdSize": 213818
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e2cc1c7ae1e06",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e2cc1db221e0a",
+   "title": "关于《福建省人民代表大会及其常务委员会立法条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e2cc1eeba1dbd",
+   "title": "关于《福建省人民代表大会及其常务委员会立法条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285f18041e4a",
+   "title": "福建省人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福建省人民代表大会",
+ "gbrq": "2024-01-27",
+ "sxrq": "2024-01-27",
+ "title": "福建省人民代表大会关于修改《福建省人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

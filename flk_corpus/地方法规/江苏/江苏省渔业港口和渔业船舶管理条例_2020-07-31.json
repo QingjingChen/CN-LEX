@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80808174a08f0e0174bf3ae52210c0",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/f98dae91b51f40d1828eab1c5f3a971e.doc",
+  "ossWordOfdPath": "prod/20200731/f98dae91b51f40d1828eab1c5f3a971e.ofd",
+  "ossWordOfdSize": 159049,
+  "ossPdfPath": "prod/20200731/cc4be3a4586745068ed1d54a34d6708d.PDF",
+  "ossPdfOfdPath": "prod/20200731/cc4be3a4586745068ed1d54a34d6708d.ofd",
+  "ossPdfOfdSize": 7850990
+ },
+ "xgwj": [
+  {
+   "bbbs": "50deeaf47b6c4f4685b00e52700a2d75",
+   "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019eee403f840242",
+   "title": "江苏省渔业港口和渔业船舶管理条例",
+   "gbrq": "2026-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174a08f0e0174bf3ae52210c0",
+   "title": "江苏省渔业港口和渔业船舶管理条例",
+   "gbrq": "2020-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0c5c7e90fcc",
+   "title": "江苏省渔业港口和渔业船舶管理条例",
+   "gbrq": "2018-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0782e103b",
+   "title": "江苏省渔业港口和渔业船舶管理条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dc2f2c2a42049",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2f2cda52072",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2f2de7b2078",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2f2d35b2122",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-07-31",
+ "title": "江苏省渔业港口和渔业船舶管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a083f969171eef",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/a848303e059a41fabe6143637aea3d92.docx",
+  "ossWordOfdPath": "prod/20260811/a848303e059a41fabe6143637aea3d92.ofd",
+  "ossWordOfdSize": 197771,
+  "ossPdfPath": "prod/20260811/3c09dba0b28e4fada592f750307670e8.PDF",
+  "ossPdfOfdPath": "prod/20260811/3c09dba0b28e4fada592f750307670e8.ofd",
+  "ossPdfOfdSize": 9183341
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a083f969171eef",
+   "title": "常州市生活垃圾分类管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d736e08018dc52a13be5ab8",
+   "title": "常州市生活垃圾分类管理条例",
+   "gbrq": "2024-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "adbeffbb02de4eef907ea5f93ffd9205",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d2bda63ac6f94b59bc516ee62f6fec79",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "45c4374504ae40239003b45edee05e15",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99aacbda7a2a43d2a56b1ebbcfabfc2e",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "81f64bd860df4d5dbe6ecd8677866057",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "常州市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

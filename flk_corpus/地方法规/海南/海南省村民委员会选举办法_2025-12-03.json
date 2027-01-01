@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819b697220019b73a9d5560fdb",
+ "ossFile": {
+  "ossWordPath": "prod/20251203/daa6b813b80c43a1a6f2702f686a6911.docx",
+  "ossWordOfdPath": "prod/20251203/daa6b813b80c43a1a6f2702f686a6911.ofd",
+  "ossWordOfdSize": 181953,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b73a9d5560fdb",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2025-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e8f9b80017e965b05647bed",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2021-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174681d4a01746cfefa970d0a",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2020-09-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285aa82d1a05",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2015-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f8d0413304a7403398dbcdd4e44ab698",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bc5d12e8a8b34efba356f5829aff0a52",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省实施〈中华人民共和国村民委员会组织法〉办法》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fc9ab90c17a44b10b3ca9e0479b1576a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d28143aaae4d44aea75a0ea70364bfe5",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2025-12-03",
+ "sxrq": "2026-01-01",
+ "title": "海南省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

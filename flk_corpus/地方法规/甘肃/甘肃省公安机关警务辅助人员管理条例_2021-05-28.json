@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817ac3a53a017acbda65042070",
+ "ossFile": {
+  "ossWordPath": "prod/20210528/372dd39c1d1e483ead318b3c0765fd88.docx",
+  "ossWordOfdPath": "prod/20210528/372dd39c1d1e483ead318b3c0765fd88.ofd",
+  "ossWordOfdSize": 132662,
+  "ossPdfPath": "prod/20210528/59d5f523f3a94505b00c63051d9cf933.pdf",
+  "ossPdfOfdPath": "prod/20210528/59d5f523f3a94505b00c63051d9cf933.ofd",
+  "ossPdfOfdSize": 2399933
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc6618017ae76ccd4116b0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae76ca69a171d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae76ca326171b",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae76c971b1719",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-05-28",
+ "sxrq": "2021-07-01",
+ "title": "甘肃省公安机关警务辅助人员管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

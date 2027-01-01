@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181869cd6290186b59984df336a",
+ "ossFile": {
+  "ossWordPath": "prod/20221221/456b8058ed844b09afa408fd7fe0cf4f.docx",
+  "ossWordOfdPath": "prod/20221221/456b8058ed844b09afa408fd7fe0cf4f.ofd",
+  "ossWordOfdSize": 158527,
+  "ossPdfPath": "prod/20221221/362ba3a1584347f3b02098ef7c8a7569.pdf",
+  "ossPdfOfdPath": "prod/20221221/362ba3a1584347f3b02098ef7c8a7569.ofd",
+  "ossPdfOfdSize": 682402
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186c5768880212d",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一四三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186c5769b691f95",
+   "title": "关于《上海市船舶污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186c576aa6321f2",
+   "title": "上海市人民代表大会法制委员会关于《上海市船舶污染防治条例(草案)》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186c576bb5e2134",
+   "title": "上海市人民代表大会法制委员会关于《上海市船舶污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186c576cdbe1f9d",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市船舶污染防治条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-12-21",
+ "sxrq": "2023-03-01",
+ "title": "上海市船舶污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

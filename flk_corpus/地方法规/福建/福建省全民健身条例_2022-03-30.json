@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817fd9862501804611eced351a",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/9319ed18f073487f82f84b49b39e1133.docx",
+  "ossWordOfdPath": "prod/20220330/9319ed18f073487f82f84b49b39e1133.ofd",
+  "ossWordOfdSize": 167519,
+  "ossPdfPath": "prod/20220330/2c8d6da196894f40b7d5dbd7668fe820.pdf",
+  "ossPdfOfdPath": "prod/20220330/2c8d6da196894f40b7d5dbd7668fe820.ofd",
+  "ossPdfOfdSize": 307474
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181804a236a01804a40baff0062",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01804a40a258005e",
+   "title": "关于《福建省全民健身条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01804a40cc6c00b4",
+   "title": "关于《福建省全民健身条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01804a40d571006a",
+   "title": "关于《福建省全民健身条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01804a40c4000065",
+   "title": "关于《福建省全民健身条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01804a40df40006d",
+   "title": "关于《福建省全民健身条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "福建省全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

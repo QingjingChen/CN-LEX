@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f12760192b3229e75197d",
+ "ossFile": {
+  "ossWordPath": "prod/20240925/e3b96071cca74a749e340a4f9e5972d8.docx",
+  "ossWordOfdPath": "prod/20240925/e3b96071cca74a749e340a4f9e5972d8.ofd",
+  "ossWordOfdSize": 119865,
+  "ossPdfPath": "prod/20240925/e4caf698a9e24272873647ca5421a88e.pdf",
+  "ossPdfOfdPath": "prod/20240925/e4caf698a9e24272873647ca5421a88e.ofd",
+  "ossPdfOfdSize": 298803
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b3229e75197d",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2024-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364da140183c631b9c4648a",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287099082eb3",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192bda3df822549",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192cd20d3263098",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bda3f318254e",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bda406e62551",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-09-25",
+ "sxrq": "2024-10-01",
+ "title": "贵州省母婴保健条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

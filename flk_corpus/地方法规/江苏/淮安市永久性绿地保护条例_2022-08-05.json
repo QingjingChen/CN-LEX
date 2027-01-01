@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818182ee3a4d0182f19913670685",
+ "ossFile": {
+  "ossWordPath": "prod/20220805/cfb10809ba974584b1054cf342ad7c4c.doc",
+  "ossWordOfdPath": "prod/20220805/cfb10809ba974584b1054cf342ad7c4c.ofd",
+  "ossWordOfdSize": 117761,
+  "ossPdfPath": "prod/20220805/745bc105bfc444d0a3c3f757fd795d16.PDF",
+  "ossPdfOfdPath": "prod/20220805/745bc105bfc444d0a3c3f757fd795d16.ofd",
+  "ossPdfOfdSize": 2779302
+ },
+ "xgwj": [
+  {
+   "bbbs": "3becac2c0f804bce8efafa4b5d685188",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市文明行为促进条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084394fc4230d",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee3a4d0182f19913670685",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2022-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d10ebf10b8",
+   "title": "淮安市永久性绿地保护条例",
+   "gbrq": "2016-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f018368829a021974",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018368826526196d",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01836882a9381975",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb11401836882be2318e4",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb11401836882b3f718e2",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2022-08-05",
+ "sxrq": "2022-08-05",
+ "title": "淮安市永久性绿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

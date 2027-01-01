@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e00906b017e055ae8c00e16",
+ "ossFile": {
+  "ossWordPath": "prod/20211123/c20ac732afbe49578420f35a5d9e9b1e.docx",
+  "ossWordOfdPath": "prod/20211123/c20ac732afbe49578420f35a5d9e9b1e.ofd",
+  "ossWordOfdSize": 236187,
+  "ossPdfPath": "prod/20211123/0fc640dad6474fe18ca6b814d8d62d95.pdf",
+  "ossPdfOfdPath": "prod/20211123/0fc640dad6474fe18ca6b814d8d62d95.ofd",
+  "ossPdfOfdSize": 1835731
+ },
+ "xgwj": [
+  {
+   "bbbs": "96a5550d2cc5403d8c78662cd4fcfef3",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省水污染防治条例》等九部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1535f49f2335b",
+   "title": "河北省土壤污染防治条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e055ae8c00e16",
+   "title": "河北省土壤污染防治条例",
+   "gbrq": "2021-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e39373f8215f8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e3937355e46e8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e39372ea24846",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e393728cf46e6",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-11-23",
+ "sxrq": "2022-01-01",
+ "title": "河北省土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

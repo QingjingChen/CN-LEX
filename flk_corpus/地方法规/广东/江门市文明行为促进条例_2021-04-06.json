@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808177e75f880178fdc1b1755392",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/7a8fe6419cce4c66a198f47bbd863f5c.doc",
+  "ossWordOfdPath": "prod/20210406/7a8fe6419cce4c66a198f47bbd863f5c.ofd",
+  "ossWordOfdSize": 213189,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c4fcfb4353ae7",
+   "title": "江门市文明行为促进条例",
+   "gbrq": "2026-01-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fdc1b1755392",
+   "title": "江门市文明行为促进条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6a0501796ac49f7a00f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796ac4a29e00e2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796ac4a63c00f3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796ac4a7df00e9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796ac4aa4f00eb",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-05-01",
+ "title": "江门市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

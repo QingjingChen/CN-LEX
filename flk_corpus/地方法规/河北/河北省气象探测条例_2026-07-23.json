@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff54ab8019ff8c8079a0ced",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/c3ee83f8a3f0469f95f0f5045cb6a831.docx",
+  "ossWordOfdPath": "prod/20260723/c3ee83f8a3f0469f95f0f5045cb6a831.ofd",
+  "ossWordOfdSize": 156267,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4154335ef53b436a873e981854b6c1bc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f393790f888f402a8c27c286afef3642",
+   "title": "关于《河北省气象探测条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4f8f0bfefc5427d8ee3924d69064671",
+   "title": "关于《河北省气象探测条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "39015402c7df49819332aafd6bda4436",
+   "title": "关于《河北省气象探测条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-09-01",
+ "title": "河北省气象探测条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

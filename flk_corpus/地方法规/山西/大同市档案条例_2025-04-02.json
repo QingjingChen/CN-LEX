@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b01965b680a006bf8",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/1c5222fab6d54762a9f5161d9ee47eaa.docx",
+  "ossWordOfdPath": "prod/20250402/1c5222fab6d54762a9f5161d9ee47eaa.ofd",
+  "ossWordOfdSize": 122154,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196ca56150749d1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ca55abbd494e",
+   "title": "关于批准《大同市档案条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ca55e8ea49cb",
+   "title": "关于《大同市档案管理办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ca55bf254950",
+   "title": "山西省人大法制委员会关于《大同市档案条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ca55d2db49c8",
+   "title": "大同市人民代表大会法制委员会关于《大同市档案条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-05-01",
+ "title": "大同市档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

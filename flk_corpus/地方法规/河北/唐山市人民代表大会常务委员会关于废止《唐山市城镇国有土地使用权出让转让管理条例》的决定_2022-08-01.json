@@ -1,0 +1,61 @@
+{
+ "bbbs": "c0e99b7d61644895b9799964de184442",
+ "ossFile": {
+  "ossWordPath": "prod/20220801/bc41a0c436b84f659bf5606f29eebb32.doc",
+  "ossWordOfdPath": "prod/20220801/bc41a0c436b84f659bf5606f29eebb32.ofd",
+  "ossWordOfdSize": 32983,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818183400b47018340c093930062",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340093f018340bfe6700068",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340069e018340c03b470067",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340093f018340c01339006c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612874a178328b",
+   "title": "唐山市城镇国有土地使用权出让转让管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2022-08-01",
+ "sxrq": "2022-08-01",
+ "title": "唐山市人民代表大会常务委员会关于废止《唐山市城镇国有土地使用权出让转让管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

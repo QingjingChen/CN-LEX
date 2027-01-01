@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081817e00906b017e334c83f7058f",
+ "ossFile": {
+  "ossWordPath": "prod/20211224/8194851d09e84af09a900b18ec4aa145.docx",
+  "ossWordOfdPath": "prod/20211224/8194851d09e84af09a900b18ec4aa145.ofd",
+  "ossWordOfdSize": 154084,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e00906b017e334c83f7058f",
+   "title": "黑龙江省畜禽屠宰管理条例",
+   "gbrq": "2021-12-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed52087ae4edf",
+   "title": "黑龙江省畜禽屠宰管理条例",
+   "gbrq": "2018-06-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfe546d66140",
+   "title": "黑龙江省畜禽屠宰管理条例",
+   "gbrq": "2018-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612857b3971707",
+   "title": "黑龙江省畜禽屠宰管理条例",
+   "gbrq": "2015-04-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017ed835d9d00bd1",
+   "title": "公告第45号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017ed835c6170bcc",
+   "title": "畜禽屠宰条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ed835bec50074",
+   "title": "畜禽屠宰管理条例审议结果报告（常委会）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-12-24",
+ "sxrq": "2022-02-01",
+ "title": "黑龙江省畜禽屠宰管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

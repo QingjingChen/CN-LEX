@@ -1,0 +1,77 @@
+{
+ "bbbs": "91c2bb1028894d8190441aad59384e05",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/9573abce20fe4577b1d8d3ebfd292bbb.docx",
+  "ossWordOfdPath": "prod/20250403/9573abce20fe4577b1d8d3ebfd292bbb.ofd",
+  "ossWordOfdSize": 60308,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199ebc5b762206f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ebc562122142",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ebc58d702149",
+   "title": "关于《南昌市人民代表大会常务委员会关于修改〈南昌市爱国卫生工作条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ebc578332146",
+   "title": "关于《南昌市人民代表大会常务委员会关于修改〈南昌市爱国卫生工作条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ebc5ccd32155",
+   "title": "江西省人大法制委员会关于《南昌市电梯安全管理条例》等7件地方性法规审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ebc5e1eb2158",
+   "title": "江西省人大法制委员会关于《南昌市电梯安全管理条例》等7件地方性法规审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181857bca5e01857be5a6200102",
+   "title": "南昌市爱国卫生工作条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-04-03",
+ "title": "南昌市人民代表大会常务委员会关于修改《南昌市爱国卫生工作条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

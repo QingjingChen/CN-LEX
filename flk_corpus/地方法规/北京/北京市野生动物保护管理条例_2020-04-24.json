@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808172082707017225a7a64e0b7e",
+ "ossFile": {
+  "ossWordPath": "prod/20200424/85a81c24c2de46539aa4a2733c606c8d.docx",
+  "ossWordOfdPath": "prod/20200424/85a81c24c2de46539aa4a2733c606c8d.ofd",
+  "ossWordOfdSize": 160325,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5b5ddeecefb04f878ca2e8d4a6c5b807",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市实施〈中华人民共和国水法〉办法》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301978c3f2987380c",
+   "title": "北京市野生动物保护管理条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172082707017225a7a64e0b7e",
+   "title": "北京市野生动物保护管理条例",
+   "gbrq": "2020-04-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2020-04-24",
+ "sxrq": "2020-06-01",
+ "title": "北京市野生动物保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

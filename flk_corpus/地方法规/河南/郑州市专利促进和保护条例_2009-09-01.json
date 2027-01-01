@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d8fefc17e2",
+ "ossFile": {
+  "ossWordPath": "prod/20090901/22b79de84d494e969bf6c9c326c81c2a.docx",
+  "ossWordOfdPath": "prod/20090901/22b79de84d494e969bf6c9c326c81c2a.ofd",
+  "ossWordOfdSize": 88884,
+  "ossPdfPath": "prod/20090901/0634aa82fb064c25adb13143ad3ccf06.pdf",
+  "ossPdfOfdPath": "prod/20090901/0634aa82fb064c25adb13143ad3ccf06.ofd",
+  "ossPdfOfdSize": 267028
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd357022f0c94ef2910e8401655e8c7b",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市城市公有房屋管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019a81b0141c16b0",
+   "title": "郑州市专利促进和保护条例",
+   "gbrq": "2025-11-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d8fefc17e2",
+   "title": "郑州市专利促进和保护条例",
+   "gbrq": "2009-09-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2009-09-01",
+ "sxrq": null,
+ "title": "郑州市专利促进和保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

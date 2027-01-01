@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817cbadfae017ccafe544a4e40",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/89c3c0e4f4ba4aad9e9321a1adb1c1fe.docx",
+  "ossWordOfdPath": "prod/20210929/89c3c0e4f4ba4aad9e9321a1adb1c1fe.ofd",
+  "ossWordOfdSize": 175521,
+  "ossPdfPath": "prod/20210929/065cb36fabe1483b865d838c282e8dff.pdf",
+  "ossPdfOfdPath": "prod/20210929/065cb36fabe1483b865d838c282e8dff.ofd",
+  "ossPdfOfdSize": 1613985
+ },
+ "xgwj": [
+  {
+   "bbbs": "883048fb279c40869e6b9609e98e959f",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省多元化解纠纷条例》等六部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750aac018ebc8ac39f6835",
+   "title": "河北省反不正当竞争条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbadfae017ccafe544a4e40",
+   "title": "河北省反不正当竞争条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287461a6324b",
+   "title": "河北省反不正当竞争条例",
+   "gbrq": "2013-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d13bbf30e0f05",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bc007e17e2",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff55033e547e",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d13bbe7980ada",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d13bbe1fc0ad7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省反不正当竞争条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

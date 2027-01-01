@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc612777930161280d75374de9",
+ "ossFile": {
+  "ossWordPath": "prod/20050201/b9832dd80f034aed91bf8ed83126bd08.docx",
+  "ossWordOfdPath": "prod/20050201/b9832dd80f034aed91bf8ed83126bd08.ofd",
+  "ossWordOfdSize": 107633,
+  "ossPdfPath": "prod/20050201/093b66c11197409abf65a8747b89ce70.pdf",
+  "ossPdfOfdPath": "prod/20050201/093b66c11197409abf65a8747b89ce70.ofd",
+  "ossPdfOfdSize": 3397114
+ },
+ "xgwj": [
+  {
+   "bbbs": "dc050dabfc324beaa7c35b9f48286493",
+   "title": "宁波市人民代表大会常务委员会关于废止《宁波市预防职务犯罪条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a1b33900f32fb",
+   "title": "宁波市人民代表大会常务委员会关于废止《宁波市预防职务犯罪条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191b5d7f5ad7709",
+   "title": "宁波市人民代表大会常务委员会关于废止《宁波市预防职务犯罪条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁波市人民代表大会常务委员会",
+ "gbrq": "2005-02-01",
+ "sxrq": null,
+ "title": "宁波市预防职务犯罪条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

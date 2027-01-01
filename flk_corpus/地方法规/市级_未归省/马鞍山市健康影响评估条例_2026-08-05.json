@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff54a6401a08a272f1635e3",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/2e8fd494fd45479789fccbb1a6827a91.docx",
+  "ossWordOfdPath": "prod/20260805/2e8fd494fd45479789fccbb1a6827a91.ofd",
+  "ossWordOfdSize": 103907,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fa9f6fc4211649989749c7b9640bf4ca",
+   "title": "马鞍山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a514eef2c8940a2a1a6b7d265b21426",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9862954eb794e3694173f7bcbd75105",
+   "title": "关于《马鞍山市健康影响评估条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6706ff9d2a8249868b01e57d7a7e5362",
+   "title": "关于《马鞍山市健康影响评估条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ec3f665f33648a5bf68e2f88b0c6d20",
+   "title": "关于《马鞍山市健康影响评估条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "马鞍山市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-10-01",
+ "title": "马鞍山市健康影响评估条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

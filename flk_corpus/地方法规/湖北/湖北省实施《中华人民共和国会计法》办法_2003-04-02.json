@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612861100c2031",
+ "ossFile": {
+  "ossWordPath": "prod/20030402/95df1c1f7026426694dcf75a2125a22b.docx",
+  "ossWordOfdPath": "prod/20030402/95df1c1f7026426694dcf75a2125a22b.ofd",
+  "ossWordOfdSize": 100846,
+  "ossPdfPath": "prod/20030402/feddb4d200f94affb1c70da70f4fb756.pdf",
+  "ossPdfOfdPath": "prod/20030402/feddb4d200f94affb1c70da70f4fb756.ofd",
+  "ossPdfOfdSize": 111579
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016eb4c9451a18d2",
+   "title": "湖北省实施《中华人民共和国会计法》办法",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612861100c2031",
+   "title": "湖北省实施《中华人民共和国会计法》办法",
+   "gbrq": "2003-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2003-04-02",
+ "sxrq": null,
+ "title": "湖北省实施《中华人民共和国会计法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818191d60d410191d9d60af50b30",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/fd36830ff04d4b5db83ac9c2df87d488.docx",
+  "ossWordOfdPath": "prod/20191127/fd36830ff04d4b5db83ac9c2df87d488.ofd",
+  "ossWordOfdSize": 158488,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9030183776bddf520d2",
+   "title": "江西省农业机械管理条例",
+   "gbrq": "2022-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d60af50b30",
+   "title": "江西省农业机械管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612861c0db20d3",
+   "title": "江西省农业机械管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db10440191e016d675031a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192323b476e1e06",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e016aff202df",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e0169ccd02dc",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191e01689ad02da",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "江西省农业机械管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

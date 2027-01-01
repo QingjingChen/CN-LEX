@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f0e7b0193fd7ef4817c36",
+ "ossFile": {
+  "ossWordPath": "prod/20241205/0c29628bffa1429890dde915d529bde1.docx",
+  "ossWordOfdPath": "prod/20241205/0c29628bffa1429890dde915d529bde1.ofd",
+  "ossWordOfdSize": 152595,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6702e86116b647f3a3d49b416276658c",
+   "title": "通辽市人民代表大会常务委员会关于修改《通辽市大气污染防治条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0570342383830",
+   "title": "通辽市城市排水条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193fd7ef4817c36",
+   "title": "通辽市城市排水条例",
+   "gbrq": "2024-12-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194166240f31973",
+   "title": "通辽市第六届人民代表大会常务委员会公告第二十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194166254191a2e",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《通辽市城市排水条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194166268b71a39",
+   "title": "关于《通辽市城市排水条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019416627dba1a3b",
+   "title": "通辽市人民代表大会法制委员会关于《通辽市城市排水条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01941662923d1a3e",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《通辽市城市排水条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通辽市人民代表大会常务委员会",
+ "gbrq": "2024-12-05",
+ "sxrq": "2025-03-01",
+ "title": "通辽市城市排水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

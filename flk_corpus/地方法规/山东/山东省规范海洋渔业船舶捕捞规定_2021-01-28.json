@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff80808177e75f880177ec7d2d0b0662",
+ "ossFile": {
+  "ossWordPath": "prod/20210128/feda31dc77934c74b2e25878436744c4.docx",
+  "ossWordOfdPath": "prod/20210128/feda31dc77934c74b2e25878436744c4.ofd",
+  "ossWordOfdSize": 86957,
+  "ossPdfPath": "prod/20210128/21926a6670704e0c82381495f93b3e2f.pdf",
+  "ossPdfOfdPath": "prod/20210128/21926a6670704e0c82381495f93b3e2f.ofd",
+  "ossPdfOfdSize": 1491182
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d37b852e5470e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37b2206546ef",
+   "title": "关于《山东省规范海洋渔业船舶捕捞规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-01-28",
+ "sxrq": "2021-01-28",
+ "title": "山东省规范海洋渔业船舶捕捞规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

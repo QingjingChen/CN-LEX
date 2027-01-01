@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181927f12760196adf5aba039f1",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/d73888bb33654f129e0ad042c9020eb9.docx",
+  "ossWordOfdPath": "prod/20250326/d73888bb33654f129e0ad042c9020eb9.ofd",
+  "ossWordOfdSize": 183255,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196adf5aba039f1",
+   "title": "山西省消防条例",
+   "gbrq": "2025-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f0172df35d19c1473",
+   "title": "山西省消防条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f90ce539b7",
+   "title": "山西省消防条例",
+   "gbrq": "2010-07-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196cd94522b4c21",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cd94166e4b99",
+   "title": "关于《山西省消防条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cd9402a04b97",
+   "title": "山西省人大法制委员会关于《山西省消防条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-07-01",
+ "title": "山西省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

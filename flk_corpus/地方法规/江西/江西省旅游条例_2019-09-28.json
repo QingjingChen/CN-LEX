@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818191d616940191d9a1331a08c3",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/6fd4541255ce46458f519eb5f0d943dd.docx",
+  "ossWordOfdPath": "prod/20190928/6fd4541255ce46458f519eb5f0d943dd.ofd",
+  "ossWordOfdSize": 213304,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4d239ac13c5",
+   "title": "江西省旅游条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9a1331a08c3",
+   "title": "江西省旅游条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e28d93217c",
+   "title": "江西省旅游条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db10440192417ae621329c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192417b1a15357f",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220192371cfcf52201",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192371ce808244a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

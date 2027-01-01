@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808172b5f6e30172da1685a21173",
+ "ossFile": {
+  "ossWordPath": "prod/20200528/a5aad2516b1a4a61bb6cf44f6f2c87b0.doc",
+  "ossWordOfdPath": "prod/20200528/a5aad2516b1a4a61bb6cf44f6f2c87b0.ofd",
+  "ossWordOfdSize": 84017,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f6e30172da1685a21173",
+   "title": "珠海经济特区无居民海岛开发利用管理规定",
+   "gbrq": "2020-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01687ed4f27b16b5",
+   "title": "珠海经济特区无居民海岛开发利用管理规定",
+   "gbrq": "2019-01-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac46cf017cbb79ba2b1650",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb79bc1316f7",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb79be041657",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb79bec3167c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb79bd1716fb",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2020-05-28",
+ "sxrq": "2020-05-28",
+ "title": "珠海经济特区无居民海岛开发利用管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

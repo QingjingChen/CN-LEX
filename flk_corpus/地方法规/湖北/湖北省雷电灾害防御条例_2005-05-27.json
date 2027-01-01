@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f399683399",
+ "ossFile": {
+  "ossWordPath": "prod/20050527/5d37f309a1614c4c8f6689b56388e9f8.docx",
+  "ossWordOfdPath": "prod/20050527/5d37f309a1614c4c8f6689b56388e9f8.ofd",
+  "ossWordOfdSize": 94552,
+  "ossPdfPath": "prod/20050527/ebf7e0e320bb4163a552d90e328d8c19.pdf",
+  "ossPdfOfdPath": "prod/20050527/ebf7e0e320bb4163a552d90e328d8c19.ofd",
+  "ossPdfOfdSize": 99874
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb155d8aa63e8",
+   "title": "湖北省雷电灾害防御条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f399683399",
+   "title": "湖北省雷电灾害防御条例",
+   "gbrq": "2005-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2005-05-27",
+ "sxrq": null,
+ "title": "湖北省雷电灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

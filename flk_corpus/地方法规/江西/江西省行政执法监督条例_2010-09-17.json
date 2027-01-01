@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161285f6bf61e9b",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/60c57200d0844a4c82fd2666d16fc2eb.docx",
+  "ossWordOfdPath": "prod/20100917/60c57200d0844a4c82fd2666d16fc2eb.ofd",
+  "ossWordOfdSize": 101057,
+  "ossPdfPath": "prod/20100917/070663cd65fd4f92a56b9fa0a1126ace.pdf",
+  "ossPdfOfdPath": "prod/20100917/070663cd65fd4f92a56b9fa0a1126ace.ofd",
+  "ossPdfOfdSize": 2076960
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a186e86e727b57",
+   "title": "江西省行政执法监督条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d6169401920ad75fac0d07",
+   "title": "江西省行政执法监督条例",
+   "gbrq": "2021-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d99aa27b0881",
+   "title": "江西省行政执法监督条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285f6bf61e9b",
+   "title": "江西省行政执法监督条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": "2010-09-17",
+ "title": "江西省行政执法监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

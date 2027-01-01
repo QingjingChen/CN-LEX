@@ -1,0 +1,42 @@
+{
+ "bbbs": "4028abcc6127779301612812fd785384",
+ "ossFile": {
+  "ossWordPath": "prod/20060930/6dae394aea9f4517b6fc1b4a470425c7.docx",
+  "ossWordOfdPath": "prod/20060930/6dae394aea9f4517b6fc1b4a470425c7.ofd",
+  "ossWordOfdSize": 120158,
+  "ossPdfPath": "prod/20060930/3dcef6c477234e8ebeb4acdbddb297db.pdf",
+  "ossPdfOfdPath": "prod/20060930/3dcef6c477234e8ebeb4acdbddb297db.ofd",
+  "ossPdfOfdSize": 5740801
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819878641401987ea93f5938ad",
+   "title": "湖南省水文条例",
+   "gbrq": "2025-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bc30062017bc3094595003f",
+   "title": "湖南省水文条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812fd785384",
+   "title": "湖南省水文条例",
+   "gbrq": "2006-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2006-09-30",
+ "sxrq": "2006-12-01",
+ "title": "湖南省水文条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

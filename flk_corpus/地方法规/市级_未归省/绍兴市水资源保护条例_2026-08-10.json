@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54a6401a06b3841970f91",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/d565afb21fea438ea2318d6c8b027c18.docx",
+  "ossWordOfdPath": "prod/20260810/d565afb21fea438ea2318d6c8b027c18.ofd",
+  "ossWordOfdSize": 176279,
+  "ossPdfPath": "prod/20260810/93fd6fc044984a8ba2571db69d26eb69.pdf",
+  "ossPdfOfdPath": "prod/20260810/93fd6fc044984a8ba2571db69d26eb69.ofd",
+  "ossPdfOfdSize": 306583
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06b3841970f91",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817ddb1774017de17c77cd0f96",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2021-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612808bd4b4ab9",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2016-10-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8e58625012ab4162926623b5f288dd64",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b08b2256e2d24400a76c279e740d46fd",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d2a9e1f12504776af7f841c38f4d9d9",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42262f89ffaa4152a5a789e0e495ac1b",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae25c1f0071741d7af52efe89e00999c",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市大气污染防治条例》等三件地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d9c08fc31a5f4e0a8ccf29a907f4dd2b",
+   "title": "关于《杭州市机关运行资产管理规定》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绍兴市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "绍兴市水资源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

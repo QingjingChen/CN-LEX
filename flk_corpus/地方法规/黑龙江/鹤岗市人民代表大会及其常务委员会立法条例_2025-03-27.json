@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181968021090196a361a0684b2a",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/b01bfa55786248838343805d09aad47c.docx",
+  "ossWordOfdPath": "prod/20250327/b01bfa55786248838343805d09aad47c.ofd",
+  "ossWordOfdSize": 174656,
+  "ossPdfPath": "prod/20250327/e1824d0005aa49f9a81c7c8727e6fce8.pdf",
+  "ossPdfOfdPath": "prod/20250327/e1824d0005aa49f9a81c7c8727e6fce8.ofd",
+  "ossPdfOfdSize": 394368
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181968021090196a361a0684b2a",
+   "title": "鹤岗市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0163713e2ed545b5",
+   "title": "鹤岗市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2018-04-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196c222b948406b",
+   "title": "《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市人民代表大会及其常务委员会立法条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c2228f284053",
+   "title": "鹤岗市人民代表大会常务委员会关于修改《鹤岗市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c222a48e405c",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c222ae284063",
+   "title": "关于《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c222a9424060",
+   "title": "关于哈尔滨等十个设区的市关于修改立法条例的决定综合审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤岗市人民代表大会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-03-27",
+ "title": "鹤岗市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

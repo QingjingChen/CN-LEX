@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817acc6618017ae70b7483154b",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/01eee66710f4472fba0dce78024fd9e5.doc",
+  "ossWordOfdPath": "prod/20210527/01eee66710f4472fba0dce78024fd9e5.ofd",
+  "ossWordOfdSize": 41119,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc6618017ae70b8cfc1556",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70b7d691589",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70b7ab01587",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba65c68cf70166c3af18dd0b63",
+   "title": "吉林省农作物种子条例"
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c69ddf2f00411",
+   "title": "吉林省农业机械管理条例"
+  },
+  {
+   "bbbs": "2c90e5ba616aac7e01616e9e408d015b",
+   "title": "吉林省畜禽屠宰管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "吉林省人民代表大会常务委员会关于修改《吉林省农作物种子条例》等3部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

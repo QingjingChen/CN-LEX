@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181842c261c0184643b963c13dc",
+ "ossFile": {
+  "ossWordPath": "prod/20220923/1d49ce8a312b4a5295e3c7303a07ec92.docx",
+  "ossWordOfdPath": "prod/20220923/1d49ce8a312b4a5295e3c7303a07ec92.ofd",
+  "ossWordOfdSize": 124637,
+  "ossPdfPath": "prod/20220923/6b2a53c83aac4a60ac62f781785f7dad.pdf",
+  "ossPdfOfdPath": "prod/20220923/6b2a53c83aac4a60ac62f781785f7dad.ofd",
+  "ossPdfOfdSize": 1965148
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c0184643b963c13dc",
+   "title": "甘肃省农业机械管理条例",
+   "gbrq": "2022-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286acca02956",
+   "title": "甘肃省农业机械管理条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d401847078ac851549",
+   "title": "甘肃省农业机械管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018470788d6b10dc",
+   "title": "甘肃省农业机械管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018470787e8b10ac",
+   "title": "甘肃省农业机械管理条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018470786e3d10a9",
+   "title": "甘肃省农业机械管理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2022-09-23",
+ "sxrq": "2022-12-01",
+ "title": "甘肃省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a08a6d07235dbb",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/8ee8e398c8b94400950a65a33c89e7b9.docx",
+  "ossWordOfdPath": "prod/20260811/8ee8e398c8b94400950a65a33c89e7b9.ofd",
+  "ossWordOfdSize": 118696,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a6d07235dbb",
+   "title": "黄山市农药安全管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016a66f82f6806ac",
+   "title": "黄山市农药安全管理条例",
+   "gbrq": "2019-04-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5635ee6a707648cd8b211103b583d38a",
+   "title": "黄山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6538c578d8c84f04b95b7e5763d51e43",
+   "title": "黄山市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a2d088a0a7e24cd8a3163cba259d7d85",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "900f8b5663e04ee3916e4ab211b8bc81",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77d370762a424a859f6728b17eb43615",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c5b5583064f4531829f84553d9bc900",
+   "title": "关于《黄山市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "黄山市农药安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

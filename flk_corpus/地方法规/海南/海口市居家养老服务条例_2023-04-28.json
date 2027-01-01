@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818188321c0a0188528fd9a74a75",
+ "ossFile": {
+  "ossWordPath": "prod/20230428/e35f7ebeb189442583748edfc9a8d005.doc",
+  "ossWordOfdPath": "prod/20230428/e35f7ebeb189442583748edfc9a8d005.ofd",
+  "ossWordOfdSize": 151717,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e877f5c1088d475496b245ed8e0679d6",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市居家养老服务条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907351a50190b99e50ca1319",
+   "title": "海口市居家养老服务条例",
+   "gbrq": "2024-06-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188321c0a0188528fd9a74a75",
+   "title": "海口市居家养老服务条例",
+   "gbrq": "2023-04-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed550188959e94923ce3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188959e31643db2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188959e6de43c90",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188959e476f3db5",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188959e5dc33cda",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2023-04-28",
+ "sxrq": "2023-07-01",
+ "title": "海口市居家养老服务条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

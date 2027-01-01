@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181971b86bf0197a04614555b40",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/b772977cd771417285fe3fd6d6a7abc8.docx",
+  "ossWordOfdPath": "prod/20250603/b772977cd771417285fe3fd6d6a7abc8.ofd",
+  "ossWordOfdSize": 154719,
+  "ossPdfPath": "prod/20250603/d51a3e68e69b4c5294a41c6d52cac7e0.pdf",
+  "ossPdfOfdPath": "prod/20250603/d51a3e68e69b4c5294a41c6d52cac7e0.ofd",
+  "ossPdfOfdSize": 296065
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197a04614555b40",
+   "title": "厦门市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867292f25eb",
+   "title": "厦门市人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019811eec5d9030f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019811eeb0cd0305",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9acb0fae2f52",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019811eecb940310",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于修改〈厦门市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019811eed1237c50",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改〈厦门市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019811eed8e50316",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-03",
+ "title": "厦门市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

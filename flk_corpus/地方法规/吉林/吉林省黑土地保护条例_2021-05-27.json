@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817ac3a53a017ac6aa46af0d7e",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/15948b2faa614ee7971cb065e4bbc64a.doc",
+  "ossWordOfdPath": "prod/20210527/15948b2faa614ee7971cb065e4bbc64a.ofd",
+  "ossWordOfdSize": 162429,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15d7e2994743d",
+   "title": "吉林省黑土地保护条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185e7f9390186009eb2362ee0",
+   "title": "吉林省黑土地保护条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ac3a53a017ac6aa46af0d7e",
+   "title": "吉林省黑土地保护条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01636d0ed56e452c",
+   "title": "吉林省黑土地保护条例",
+   "gbrq": "2018-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817accaf34017ae6fbf0fc1501",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ae6fbe8e414fa",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ae6fbeb8114fc",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ae6fbdb7214f6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "吉林省黑土地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

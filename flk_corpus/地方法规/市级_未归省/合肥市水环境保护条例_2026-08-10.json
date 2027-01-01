@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54a6401a084f8273c0ffa",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/d08b59f11b3e486485edaf6017b560d4.docx",
+  "ossWordOfdPath": "prod/20260810/d08b59f11b3e486485edaf6017b560d4.ofd",
+  "ossWordOfdSize": 170626,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084f8273c0ffa",
+   "title": "合肥市水环境保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ecfe4217213a7",
+   "title": "合肥市水环境保护条例",
+   "gbrq": "2018-06-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dc3d291b0a",
+   "title": "合肥市水环境保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ba59574904c24307b63c87deeeeb9e80",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6774aa7ab0604a9bb82694cb9b55d278",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b5dbce31dcbb4be1924eeeb98f328651",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "50b5eb0c49a8416b91f65a4cb75c86bc",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c0bd0a175c5d45eeb4f8132fecb692a5",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31dec7c233b643a8b41d92eaefc51ddd",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "合肥市水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

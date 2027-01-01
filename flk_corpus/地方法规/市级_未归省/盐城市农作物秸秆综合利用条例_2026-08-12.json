@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a084d84da52721",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/a6cbe0f9787f43bf831220263a261853.docx",
+  "ossWordOfdPath": "prod/20260812/a6cbe0f9787f43bf831220263a261853.ofd",
+  "ossWordOfdSize": 141046,
+  "ossPdfPath": "prod/20260812/becf15cf5e564c64bc7e1d8d4ba8b68e.PDF",
+  "ossPdfOfdPath": "prod/20260812/becf15cf5e564c64bc7e1d8d4ba8b68e.ofd",
+  "ossPdfOfdSize": 3833043
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084d84da52721",
+   "title": "盐城市农作物秸秆综合利用条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019b737a74930d4a",
+   "title": "盐城市农作物秸秆综合利用条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cd1e1a0d55",
+   "title": "盐城市农作物秸秆综合利用条例",
+   "gbrq": "2016-08-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "354e0d7adbf04705b92d0f93c451dbb9",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5d13706775c0472f98abd14633c25611",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "69077b30001a4ed393a67877b593f057",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c1e2b5172aa64c98ab72d0129976b6d6",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65309d85387d4e7094a441009ce7980f",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "盐城市农作物秸秆综合利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

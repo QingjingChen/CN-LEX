@@ -1,0 +1,88 @@
+{
+ "bbbs": "2c90e5bb692e81550169a30750966a9a",
+ "ossFile": {
+  "ossWordPath": "prod/20181210/92752928b815440989ddb8a7faf7b53d.docx",
+  "ossWordOfdPath": "prod/20181210/92752928b815440989ddb8a7faf7b53d.ofd",
+  "ossWordOfdSize": 193745,
+  "ossPdfPath": "prod/20181210/a5d3703dfbbf4a00b8d2172148d7f8f4.pdf",
+  "ossPdfOfdPath": "prod/20181210/a5d3703dfbbf4a00b8d2172148d7f8f4.ofd",
+  "ossPdfOfdSize": 4783101
+ },
+ "xgwj": [
+  {
+   "bbbs": "f1566b9b344e4444a02e88b5c5b72f90",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市违法建设治理条例》等4件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a069e8acb30167",
+   "title": "遵义市湘江保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c93b6018d112d32931941",
+   "title": "遵义市湘江保护条例",
+   "gbrq": "2023-12-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb692e81550169a30750966a9a",
+   "title": "遵义市湘江保护条例",
+   "gbrq": "2018-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d3a1708cd642f",
+   "title": "黔常备〔2018〕26号--《遵义市湘江保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3a170404079e",
+   "title": "黔常备〔2018〕26号--贵州省人民代表大会常务委员会关于批准《遵义市湘江保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3a16fed6079b",
+   "title": "黔常备〔2018〕26号--关于《遵义市湘江保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d3a170db86431",
+   "title": "黔常备〔2018〕26号--贵州省人民代表大会法制委员会关于《遵义市湘江保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d3a1718b007a8",
+   "title": "黔常备〔2018〕26号--关于《遵义市湘江保护条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遵义市人民代表大会常务委员会",
+ "gbrq": "2018-12-10",
+ "sxrq": "2019-03-01",
+ "title": "遵义市湘江保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "2c90e5b96c128b4c016cad18b1380e24",
+ "ossFile": {
+  "ossWordPath": "prod/20190805/66b68cc825a54251a1540047a1211315.doc",
+  "ossWordOfdPath": "prod/20190805/66b68cc825a54251a1540047a1211315.ofd",
+  "ossWordOfdSize": 170983,
+  "ossPdfPath": "prod/20190805/57b3b7eddaed496590bd59981fa05f9a.PDF",
+  "ossPdfOfdPath": "prod/20190805/57b3b7eddaed496590bd59981fa05f9a.ofd",
+  "ossPdfOfdSize": 5565374
+ },
+ "xgwj": [
+  {
+   "bbbs": "cfdb9388cf7c49b190f3db6a338841eb",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市河道管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084004c7f1f7d",
+   "title": "苏州市河道管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee363f0182f185883a05fe",
+   "title": "苏州市河道管理条例",
+   "gbrq": "2022-08-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cad18b1380e24",
+   "title": "苏州市河道管理条例",
+   "gbrq": "2019-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7b76d088d",
+   "title": "苏州市河道管理条例",
+   "gbrq": "2004-10-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2019-08-05",
+ "sxrq": "2019-10-01",
+ "title": "苏州市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

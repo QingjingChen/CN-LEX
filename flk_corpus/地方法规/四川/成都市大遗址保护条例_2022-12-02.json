@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181857bc62f01859b3a4ecc3f3c",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/faf707c123a34d54a6f3a55f9332ff73.doc",
+  "ossWordOfdPath": "prod/20221202/faf707c123a34d54a6f3a55f9332ff73.ofd",
+  "ossWordOfdSize": 137304,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185a0fbeb8d03cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a0fb7f58038e",
+   "title": "关于批准《成都市大遗址保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a0fbbe0103c4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a0fba45e03c1",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-02-01",
+ "title": "成都市大遗址保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

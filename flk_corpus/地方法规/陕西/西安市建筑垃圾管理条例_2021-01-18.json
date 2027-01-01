@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff80808177e75f880178687eb9341a3a",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/0bf5131f206e4ec683d0173ab51e3f27.docx",
+  "ossWordOfdPath": "prod/20210118/0bf5131f206e4ec683d0173ab51e3f27.ofd",
+  "ossWordOfdSize": 179652,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feec84f7b3631",
+   "title": "西安市建筑垃圾管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01944f1f98ab1caa",
+   "title": "西安市建筑垃圾管理条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178687eb9341a3a",
+   "title": "西安市建筑垃圾管理条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f793bcfd273ad",
+   "title": "西安市建筑垃圾管理条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e165e42051",
+   "title": "西安市建筑垃圾管理条例",
+   "gbrq": "2012-07-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201958da99a837b0d",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958da9afbe5c31",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958da986885c29",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01958da9eea55c3b",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201958da9c5017b13",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019593a8abad02ab",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

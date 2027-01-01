@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a08074594d0f96",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/644aa2667a8f4bd799365925e8129e76.docx",
+  "ossWordOfdPath": "prod/20260811/644aa2667a8f4bd799365925e8129e76.ofd",
+  "ossWordOfdSize": 116313,
+  "ossPdfPath": "prod/20260811/2ec56687c0cc46db8cee38703c05e2cd.PDF",
+  "ossPdfOfdPath": "prod/20260811/2ec56687c0cc46db8cee38703c05e2cd.ofd",
+  "ossPdfOfdSize": 2939484
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08074594d0f96",
+   "title": "徐州市地下水资源管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818186549082018657fd282816b0",
+   "title": "徐州市地下水资源管理条例",
+   "gbrq": "2023-01-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287ce7473850",
+   "title": "徐州市地下水资源管理条例",
+   "gbrq": "2012-01-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1eeee58c0eb9439f8d1fed38773a8e7f",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9471b3cf2f2d4564aebb90dffa0bb8b2",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "078d63de977545759eddb9effbf2f4ca",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a8f28b42efb426993cc96169f77fd01",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d46a3cc997c54c7582b5cae764bf3d78",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "徐州市地下水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

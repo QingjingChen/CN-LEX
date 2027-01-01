@@ -1,0 +1,37 @@
+{
+ "bbbs": "4028abcc612777930161284ff1330fbd",
+ "ossFile": {
+  "ossWordPath": "prod/20100723/86023f2ad4d04739b9e161a389ab5ca6.docx",
+  "ossWordOfdPath": "prod/20100723/86023f2ad4d04739b9e161a389ab5ca6.ofd",
+  "ossWordOfdSize": 115312,
+  "ossPdfPath": "prod/20100723/dacd05d82c874f4aae0b7e50d13c8f54.pdf",
+  "ossPdfOfdPath": "prod/20100723/dacd05d82c874f4aae0b7e50d13c8f54.ofd",
+  "ossPdfOfdSize": 233530
+ },
+ "xgwj": [
+  {
+   "bbbs": "a296a13f1cfe4b5d98739af4020bedc8",
+   "title": "广东省人民代表大会常务委员会关于废止《广东省安全技术防范管理条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197f7754b03760c",
+   "title": "废止决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2010-07-23",
+ "sxrq": null,
+ "title": "广东省安全技术防范管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

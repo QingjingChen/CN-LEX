@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec033e70d71c6",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/e21b4de247b64572a958d6f0d7525233.docx",
+  "ossWordOfdPath": "prod/20180930/e21b4de247b64572a958d6f0d7525233.ofd",
+  "ossWordOfdSize": 146028,
+  "ossPdfPath": "prod/20180930/32a9f5b523604af687b920fed7305c68.PDF",
+  "ossPdfOfdPath": "prod/20180930/32a9f5b523604af687b920fed7305c68.ofd",
+  "ossPdfOfdSize": 4008237
+ },
+ "xgwj": [
+  {
+   "bbbs": "3db97067e3d147998815e84ef873b68e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b4e0d29aa0e8d",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec033e70d71c6",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9c26d2928",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2012-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "河南省地质环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

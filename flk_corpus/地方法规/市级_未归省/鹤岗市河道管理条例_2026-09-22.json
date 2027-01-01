@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a143c812de6cd1",
+ "ossFile": {
+  "ossWordPath": "prod/20260922/f4b6c5a9df9a4b2b861df0724a5d088f.docx",
+  "ossWordOfdPath": "prod/20260922/f4b6c5a9df9a4b2b861df0724a5d088f.ofd",
+  "ossWordOfdSize": 145011,
+  "ossPdfPath": "prod/20260922/3fef3c59549140df8e9dade2f6af5e4f.pdf",
+  "ossPdfOfdPath": "prod/20260922/3fef3c59549140df8e9dade2f6af5e4f.ofd",
+  "ossPdfOfdSize": 361593
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a143c812de6cd1",
+   "title": "鹤岗市河道管理条例",
+   "gbrq": "2026-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301761bec0d15468f",
+   "title": "鹤岗市河道管理条例",
+   "gbrq": "2020-10-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0e2aea4571ea447596cdfc7f0c398b5a",
+   "title": "鹤岗市第十七届人民代表大会常务委员会公告第20号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d29214f3a27148a1b5a781427a8aba97",
+   "title": "鹤岗市人民代表大会常务委员会关于修改《鹤岗市饮用水水源保护条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b43fd5b5cbef476d952700a8b2a58c19",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6edf3ba9e1b84bfc98af76b8da4ee17a",
+   "title": "关于《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b711e76dcfe4485a824f668bf04de1ab",
+   "title": "关于《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤岗市人民代表大会常务委员会",
+ "gbrq": "2026-09-22",
+ "sxrq": "2026-09-22",
+ "title": "鹤岗市河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

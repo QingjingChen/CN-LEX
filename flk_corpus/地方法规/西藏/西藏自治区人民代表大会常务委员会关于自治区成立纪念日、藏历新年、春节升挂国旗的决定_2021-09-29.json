@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cdb046b017cded7e0551753",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/a5a17460e8a343cf8e7d5da8edceff4d.docx",
+  "ossWordOfdPath": "prod/20210929/a5a17460e8a343cf8e7d5da8edceff4d.ofd",
+  "ossWordOfdSize": 49203,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cdb046b017cded7e0551753",
+   "title": "西藏自治区人民代表大会常务委员会关于自治区成立纪念日、藏历新年、春节升挂国旗的决定",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612811c989524d",
+   "title": "西藏自治区人民代表大会常务委员会关于自治区成立纪念日、藏历新年、春节升挂国旗的决定",
+   "gbrq": "1990-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dade897c30bd4",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dade875680c14",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区实施〈中华人民共和国母婴保健法〉办法》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dade885cb0c1a",
+   "title": "关于修改〈西藏自治区施行《中华人民共和国婚姻法》的变通条例〉等9件地方性法规和废止〈西藏自治区实施《中华人民共和国收养法》变通规定〉的决定（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dade87b7d0c17",
+   "title": "西藏自治区人民代表大会法制委员会关于对自治区人民政府提请审议的修改9件地方性法规和废止《西藏自治区实施〈中华人民共和国收养法〉的变通规定》的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dade89e420ba1",
+   "title": "西藏自治区人民政府提请审议《关于修改〈西藏自治区施行《中华人民共和国婚姻法》的变通条例〉等9件地方性法规和废止〈西藏自治区实施《中华人民共和国收养法》变通规定〉的决定》（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "西藏自治区人民代表大会常务委员会关于自治区成立纪念日、藏历新年、春节升挂国旗的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

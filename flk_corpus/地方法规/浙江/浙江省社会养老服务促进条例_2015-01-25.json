@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f64992369d",
+ "ossFile": {
+  "ossWordPath": "prod/20150125/941d42e185614bb59a8673d1864e48e4.docx",
+  "ossWordOfdPath": "prod/20150125/941d42e185614bb59a8673d1864e48e4.ofd",
+  "ossWordOfdSize": 153776,
+  "ossPdfPath": "prod/20150125/4c5ba8540f49487ab0f25a4a4c7ea280.pdf",
+  "ossPdfOfdPath": "prod/20150125/4c5ba8540f49487ab0f25a4a4c7ea280.ofd",
+  "ossPdfOfdSize": 14166207
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cc77460017ccb5b718e0589",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c92df1f017ca1c2c5d97b60",
+   "title": "浙江省社会养老服务促进条例",
+   "gbrq": "2021-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f64992369d",
+   "title": "浙江省社会养老服务促进条例",
+   "gbrq": "2015-01-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会",
+ "gbrq": "2015-01-25",
+ "sxrq": "2015-03-01",
+ "title": "浙江省社会养老服务促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

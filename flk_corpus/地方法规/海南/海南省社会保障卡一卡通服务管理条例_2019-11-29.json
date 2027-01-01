@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8080816eea6bee016f12af43ad68a3",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/2ea11f68e39e44bb81510ebcffb5f6ff.doc",
+  "ossWordOfdPath": "prod/20191129/2ea11f68e39e44bb81510ebcffb5f6ff.ofd",
+  "ossWordOfdSize": 80640,
+  "ossPdfPath": "prod/20191129/e367cfdc81df4c3c8b67b117e3b20dcb.pdf",
+  "ossPdfOfdPath": "prod/20191129/e367cfdc81df4c3c8b67b117e3b20dcb.ofd",
+  "ossPdfOfdSize": 358856
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180a7f397790c65",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7f3ab150c69",
+   "title": "关于《海南省社会保障卡一卡通服务管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a7f3d8ce0ba5",
+   "title": "海南省人大法制委员会关于《海南省社会保障卡一卡通服务管理条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7f3bf750c6c",
+   "title": "海南省人大法制委员会关于《海南省社会保障卡一卡通服务管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7f3e7710c70",
+   "title": "海南省人大社会建设委员会关于《海南省社会保障卡一卡通服务管理条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2020-01-01",
+ "title": "海南省社会保障卡一卡通服务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

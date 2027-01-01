@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181a22bcb4901a2832c443d512e",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/ba8a5a3372e94ee4be68b0410c9e3a6a.docx",
+  "ossWordOfdPath": "prod/20261127/ba8a5a3372e94ee4be68b0410c9e3a6a.ofd",
+  "ossWordOfdSize": 222927,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2832c443d512e",
+   "title": "北京市生活垃圾管理条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f88017857d1e40c7657",
+   "title": "北京市生活垃圾管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016f11bc769f67e9",
+   "title": "北京市生活垃圾管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612874c81532b1",
+   "title": "北京市生活垃圾管理条例",
+   "gbrq": "2011-11-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6a3a8028f23f413fb04072c7c07ceccd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d43bf7334f9491fa31113a568327b54",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "83fab43f49514ca581b94f357f7560a7",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "66b33cf084c842f0894e478c3b7ac48c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2026-11-27",
+ "title": "北京市生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

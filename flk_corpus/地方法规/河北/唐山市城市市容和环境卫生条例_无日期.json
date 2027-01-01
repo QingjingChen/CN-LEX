@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161281cece75e23",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a72795e8b4544b9ea71d3450fe70c384.docx",
+  "ossWordOfdPath": "prod/19700101/a72795e8b4544b9ea71d3450fe70c384.ofd",
+  "ossWordOfdSize": 213632,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "96a42d2f390e404ba5af974263bf801b",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市城市市容和环境卫生条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27db6908b0d78",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": "2026-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819aedd759019b024ec4d71788",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": "2025-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281cece75e23",
+   "title": "唐山市城市市容和环境卫生条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2013-11-01",
+ "title": "唐山市城市市容和环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181a9352f0181b359638b11a3",
+ "ossFile": {
+  "ossWordPath": "prod/20220512/1978f9192c4741a99a6062a5514b3840.doc",
+  "ossWordOfdPath": "prod/20220512/1978f9192c4741a99a6062a5514b3840.ofd",
+  "ossWordOfdSize": 189234,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181bdee90bb13ab",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181bdee43c61333",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181bdee6b3b1337",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181bdee57090c10",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "松原市人民代表大会常务委员会",
+ "gbrq": "2022-05-12",
+ "sxrq": "2022-06-01",
+ "title": "松原市爱国卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817cdd4739017cde24d99e0948",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/dbf5123c03224a0cad21cb344c8f9d0d.docx",
+  "ossWordOfdPath": "prod/20210930/dbf5123c03224a0cad21cb344c8f9d0d.ofd",
+  "ossWordOfdSize": 111055,
+  "ossPdfPath": "prod/20210930/a72c943931b04626b9dfb7a43cbfba9c.pdf",
+  "ossPdfOfdPath": "prod/20210930/a72c943931b04626b9dfb7a43cbfba9c.ofd",
+  "ossPdfOfdSize": 1977227
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d5100144d1726",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d50fff98d1777",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d51000c501725",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5100030b1779",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d510025b4172e",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "定西市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-11-01",
+ "title": "定西市元明汪氏家族墓地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

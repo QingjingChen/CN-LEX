@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818198a7eafa0198dfaf4ee1019d",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/ecf0daa34a58440fbba23c7d5d37b9a1.docx",
+  "ossWordOfdPath": "prod/20250730/ecf0daa34a58440fbba23c7d5d37b9a1.ofd",
+  "ossWordOfdSize": 144898,
+  "ossPdfPath": "prod/20250730/866028ba79cb4fd9a2cd6af73120ebbd.pdf",
+  "ossPdfOfdPath": "prod/20250730/866028ba79cb4fd9a2cd6af73120ebbd.ofd",
+  "ossPdfOfdSize": 269448
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198efd47a841d6a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efd485871d6c",
+   "title": "关于《福建省人工影响天气管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efd491531d73",
+   "title": "关于《福建省人工影响天气管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efd4988c1d75",
+   "title": "关于《福建省人工影响天气管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198efd48b731d70",
+   "title": "关于《福建省人工影响天气管理条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-12-01",
+ "title": "福建省人工影响天气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

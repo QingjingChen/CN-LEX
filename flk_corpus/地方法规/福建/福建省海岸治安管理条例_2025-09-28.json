@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199e72c4f019a05a1a30e6df4",
+ "ossFile": {
+  "ossWordPath": "prod/20250928/2237d2df4fe847b692768431a16c8fd8.docx",
+  "ossWordOfdPath": "prod/20250928/2237d2df4fe847b692768431a16c8fd8.ofd",
+  "ossWordOfdSize": 152028,
+  "ossPdfPath": "prod/20250928/fffc948aa0204a90bf26997dc66ce28f.pdf",
+  "ossPdfOfdPath": "prod/20250928/fffc948aa0204a90bf26997dc66ce28f.ofd",
+  "ossPdfOfdSize": 281578
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a0fd89a4234e5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a0fd8a1cd35da",
+   "title": "关于《福建省海岸治安管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a0fd8acad35df",
+   "title": "关于《福建省海岸治安管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a0fd8b39634f1",
+   "title": "关于《福建省海岸治安管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a0fd8a6e834ec",
+   "title": "关于《福建省海岸治安管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-09-28",
+ "sxrq": "2025-12-01",
+ "title": "福建省海岸治安管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

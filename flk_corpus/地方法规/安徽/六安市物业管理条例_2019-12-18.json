@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816f3cbb3c016f40fc676d0fdf",
+ "ossFile": {
+  "ossWordPath": "prod/20191218/903f0b8f2f1d4208a15ca1321ab9b257.doc",
+  "ossWordOfdPath": "prod/20191218/903f0b8f2f1d4208a15ca1321ab9b257.ofd",
+  "ossWordOfdSize": 183635,
+  "ossPdfPath": "prod/20191218/62ed073984324c35acad6d2f115d78cb.pdf",
+  "ossPdfOfdPath": "prod/20191218/62ed073984324c35acad6d2f115d78cb.ofd",
+  "ossPdfOfdSize": 221896
+ },
+ "xgwj": [
+  {
+   "bbbs": "cbbdb134247d4e12b2620ec070cdf1ba",
+   "title": "六安市人民代表大会常务委员会关于修改《六安市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c018560d6fdb37ed8",
+   "title": "六安市物业管理条例",
+   "gbrq": "2022-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f40fc676d0fdf",
+   "title": "六安市物业管理条例",
+   "gbrq": "2019-12-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2019-12-18",
+ "sxrq": "2020-01-01",
+ "title": "六安市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

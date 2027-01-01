@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff8080816ea719d7016eb09d015549cf",
+ "ossFile": {
+  "ossWordPath": "prod/20181119/e8145fbc604c4b53ab57979791236445.doc",
+  "ossWordOfdPath": "prod/20181119/e8145fbc604c4b53ab57979791236445.ofd",
+  "ossWordOfdSize": 201208,
+  "ossPdfPath": "prod/20181119/a6d982f935bd4b5095f51da3bce6a901.pdf",
+  "ossPdfOfdPath": "prod/20181119/a6d982f935bd4b5095f51da3bce6a901.ofd",
+  "ossPdfOfdSize": 6005401
+ },
+ "xgwj": [
+  {
+   "bbbs": "94997d7da98646908bea4d7305feeea5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040db44ea7e7f",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9859b018063bede001ba9",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2022-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2e8de2710df",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb09d015549cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2018-11-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128115bad51cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2014-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会",
+ "gbrq": "2018-11-19",
+ "sxrq": "2018-11-20",
+ "title": "湖北省水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

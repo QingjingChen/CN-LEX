@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127c4604d053d",
+ "ossFile": {
+  "ossWordPath": "prod/20070330/d5551e6b124745a28fb2d2b4bd92b2bb.docx",
+  "ossWordOfdPath": "prod/20070330/d5551e6b124745a28fb2d2b4bd92b2bb.ofd",
+  "ossWordOfdSize": 177830,
+  "ossPdfPath": "prod/20070330/d07c52b22c8740749113981293fb9d88.pdf",
+  "ossPdfOfdPath": "prod/20070330/d07c52b22c8740749113981293fb9d88.ofd",
+  "ossPdfOfdSize": 450333
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d11636d971c55",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0931019300c2d1bd67fa",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c4604d053d",
+   "title": "贵州省道路交通安全条例",
+   "gbrq": "2007-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2007-03-30",
+ "sxrq": "2007-06-01",
+ "title": "贵州省道路交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

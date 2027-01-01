@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285bce5e1b1d",
+ "ossFile": {
+  "ossWordPath": "prod/20111125/c441ba7e3dc1493888d0287168a61ddb.docx",
+  "ossWordOfdPath": "prod/20111125/c441ba7e3dc1493888d0287168a61ddb.ofd",
+  "ossWordOfdSize": 103810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817b9646f4017b9b2597310346",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省计量监督管理条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b39cfd9017b3e95ae250763",
+   "title": "浙江省合同行为管理监督规定",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285bce5e1b1d",
+   "title": "浙江省合同行为管理监督规定",
+   "gbrq": "2011-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2011-11-25",
+ "sxrq": null,
+ "title": "浙江省合同行为管理监督规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

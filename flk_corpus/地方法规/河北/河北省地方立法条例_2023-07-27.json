@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff80818189b5c330018a02bed3e73934",
+ "ossFile": {
+  "ossWordPath": "prod/20230727/de80b1058fc44aacb9157aaa9a084a00.docx",
+  "ossWordOfdPath": "prod/20230727/de80b1058fc44aacb9157aaa9a084a00.ofd",
+  "ossWordOfdSize": 194833,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c330018a02bed3e73934",
+   "title": "河北省地方立法条例",
+   "gbrq": "2023-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd0168835f0df719cf",
+   "title": "河北省地方立法条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4a2e634c0",
+   "title": "河北省地方立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b2ec7b07d7a41",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b2ec78ac37ac2",
+   "title": "关于《河北省地方立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b2ec771a87b50",
+   "title": "关于《河北省地方立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-07-27",
+ "sxrq": "2023-08-01",
+ "title": "河北省地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

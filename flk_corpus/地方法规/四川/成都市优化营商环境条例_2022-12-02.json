@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181857bbb7601859b38c3cc3f88",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/8d46c25751154a0dae605bb5ed74cebc.doc",
+  "ossWordOfdPath": "prod/20221202/8d46c25751154a0dae605bb5ed74cebc.ofd",
+  "ossWordOfdSize": 233922,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "773a9a91733444578c78b891fd1541a2",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197bfe2c2457fdb",
+   "title": "成都市优化营商环境条例",
+   "gbrq": "2025-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb7601859b38c3cc3f88",
+   "title": "成都市优化营商环境条例",
+   "gbrq": "2022-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185a0fedda603eb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a0fe8ae303a4",
+   "title": "关于批准《成都市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a0feb7ef03e4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a0fea54403df",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-01-01",
+ "title": "成都市优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

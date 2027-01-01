@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c230fa1019c46d9a78b6aa6",
+ "ossFile": {
+  "ossWordPath": "prod/20260123/fe5713515fe74867912971a11f6ea318.docx",
+  "ossWordOfdPath": "prod/20260123/fe5713515fe74867912971a11f6ea318.ofd",
+  "ossWordOfdSize": 185275,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "7f3ef7a8c8764f028e6338ffe67169a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "156a4c75245241ffa82a8c2f949c4dc9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "da02c36ee45442698b94064690a0f891",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8f2aaac7895496c9f1d139a05af3d9d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f371982925bf460c8b0c76a1faa5c766",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-01-23",
+ "sxrq": "2026-05-01",
+ "title": "海南热带雨林国家公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

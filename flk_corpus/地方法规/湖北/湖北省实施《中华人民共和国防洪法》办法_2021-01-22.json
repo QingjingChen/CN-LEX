@@ -1,0 +1,105 @@
+{
+ "bbbs": "ff808081777d0c940177c9d00cc34a1b",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/712f594bb5674c08903b98731cd7feb4.doc",
+  "ossWordOfdPath": "prod/20210122/712f594bb5674c08903b98731cd7feb4.ofd",
+  "ossWordOfdSize": 154652,
+  "ossPdfPath": "prod/20210122/160331205f544318ba2e93fb40fd8b6a.pdf",
+  "ossPdfOfdPath": "prod/20210122/160331205f544318ba2e93fb40fd8b6a.ofd",
+  "ossPdfOfdSize": 609008
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d0c940177c9d00cc34a1b",
+   "title": "湖北省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2021-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2b5f1d10ec1",
+   "title": "湖北省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb14faaaa628b",
+   "title": "湖北省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612861dcb220f0",
+   "title": "湖北省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2015-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dc72c8b41b3a",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc729fd31b36",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc732ee31b45",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc72f09922ae",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc7318222204",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc72dc5a21ff",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc72b6b122a9",
+   "title": "湖北省人民政府关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省实施《中华人民共和国防洪法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

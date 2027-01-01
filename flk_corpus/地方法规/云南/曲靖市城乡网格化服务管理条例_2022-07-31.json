@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182a100f90182b57c693c6e1e",
+ "ossFile": {
+  "ossWordPath": "prod/20220731/793ebe4f65124586aa77192b61c7bea8.docx",
+  "ossWordOfdPath": "prod/20220731/793ebe4f65124586aa77192b61c7bea8.ofd",
+  "ossWordOfdSize": 60582,
+  "ossPdfPath": "prod/20220731/9c6b0b07258d49dda5c015eac506e11a.pdf",
+  "ossPdfOfdPath": "prod/20220731/9c6b0b07258d49dda5c015eac506e11a.ofd",
+  "ossPdfOfdSize": 633841
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182c8d4c20182c93153570017",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d0b50182c930e149000a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d0b50182c931101d000d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d4c20182c9316f1f001c",
+   "title": "审查结果",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "曲靖市人民代表大会常务委员会",
+ "gbrq": "2022-07-31",
+ "sxrq": "2022-09-01",
+ "title": "曲靖市城乡网格化服务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

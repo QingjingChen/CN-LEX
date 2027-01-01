@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96c128b4c016e106a88be5572",
+ "ossFile": {
+  "ossWordPath": "prod/20190927/3c490543b2d548f0803a5f7ab9685d44.docx",
+  "ossWordOfdPath": "prod/20190927/3c490543b2d548f0803a5f7ab9685d44.ofd",
+  "ossWordOfdSize": 198377,
+  "ossPdfPath": "prod/20190927/4f58c6cdb8134bbe80d56cb12fbc79e9.pdf",
+  "ossPdfOfdPath": "prod/20190927/4f58c6cdb8134bbe80d56cb12fbc79e9.ofd",
+  "ossPdfOfdSize": 812894
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e24b14de7408a",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e00906b017e0e41086a3056",
+   "title": "山东省学前教育条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016e106a88be5572",
+   "title": "山东省学前教育条例",
+   "gbrq": "2019-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2019-09-27",
+ "sxrq": "2020-01-01",
+ "title": "山东省学前教育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

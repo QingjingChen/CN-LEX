@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff808181842c261c01845a1ddb560488",
+ "ossFile": {
+  "ossWordPath": "prod/20220921/8cb2b56ac41e4682acf8e07882b0a91c.docx",
+  "ossWordOfdPath": "prod/20220921/8cb2b56ac41e4682acf8e07882b0a91c.ofd",
+  "ossWordOfdSize": 189956,
+  "ossPdfPath": "prod/20220921/1cd42c12be67422dba004288ffbf7de1.pdf",
+  "ossPdfOfdPath": "prod/20220921/1cd42c12be67422dba004288ffbf7de1.ofd",
+  "ossPdfOfdSize": 602661
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c6ec80e4eb1498aa50e4905440155fb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c330018a1b16b6fe7375",
+   "title": "辽宁省城市供热条例",
+   "gbrq": "2023-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01845a1ddb560488",
+   "title": "辽宁省城市供热条例",
+   "gbrq": "2022-09-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d65d15480115",
+   "title": "辽宁省城市供热条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e1810171f1ea75b30d2b",
+   "title": "辽宁省城市供热条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612802ebe6448c",
+   "title": "辽宁省城市供热条例",
+   "gbrq": "2014-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459f94d01846fed04da0ffd",
+   "title": "辽宁省城市供热条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01846fdfa8261010",
+   "title": "关于《辽宁省城市供热条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01846fdf997c100e",
+   "title": "关于《辽宁省城市供热条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01846fdf8674100c",
+   "title": "关于《辽宁省城市供热条例（修订草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-09-21",
+ "sxrq": "2022-11-01",
+ "title": "辽宁省城市供热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

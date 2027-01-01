@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc61277793016127c5a1e10675",
+ "ossFile": {
+  "ossWordPath": "prod/20100728/b7cf726801524efe9565856c97218205.docx",
+  "ossWordOfdPath": "prod/20100728/b7cf726801524efe9565856c97218205.ofd",
+  "ossWordOfdSize": 164866,
+  "ossPdfPath": "prod/20100728/9fa1f49a9efd4aca85644837bfff0792.pdf",
+  "ossPdfOfdPath": "prod/20100728/9fa1f49a9efd4aca85644837bfff0792.ofd",
+  "ossPdfOfdSize": 360858
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c88400198a7cb1b200d5c",
+   "title": "贵州省未成年人保护条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183bfa0bae83b9d",
+   "title": "贵州省未成年人保护条例",
+   "gbrq": "2021-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183d5ba9f3f0c4e",
+   "title": "贵州省未成年人保护条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c5a1e10675",
+   "title": "贵州省未成年人保护条例",
+   "gbrq": "2010-07-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-07-28",
+ "sxrq": "2010-09-01",
+ "title": "贵州省未成年人保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

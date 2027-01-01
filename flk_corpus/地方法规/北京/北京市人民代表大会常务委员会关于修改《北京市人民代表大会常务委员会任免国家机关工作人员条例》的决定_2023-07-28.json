@@ -1,0 +1,53 @@
+{
+ "bbbs": "66985dc705804d98ac6857604abd8e1b",
+ "ossFile": {
+  "ossWordPath": "prod/20230728/59177379f1f240129164a105851d83de.docx",
+  "ossWordOfdPath": "prod/20230728/59177379f1f240129164a105851d83de.ofd",
+  "ossWordOfdSize": 93311,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b84a0ffcd29d6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b82e95b10018e",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b84a0d63029cf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161286fc1f32de2",
+   "title": "北京市人民代表大会常务委员会任免国家机关工作人员条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2023-07-28",
+ "sxrq": "2023-07-28",
+ "title": "北京市人民代表大会常务委员会关于修改《北京市人民代表大会常务委员会任免国家机关工作人员条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

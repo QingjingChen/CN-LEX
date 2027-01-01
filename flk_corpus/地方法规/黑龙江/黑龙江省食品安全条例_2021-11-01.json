@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d0ea7a5017d1300ba580aba",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/1af19e22a518489f80f1a82d0b161371.doc",
+  "ossWordOfdPath": "prod/20211101/1af19e22a518489f80f1a82d0b161371.ofd",
+  "ossWordOfdSize": 320354,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019d85adac981ca0",
+   "title": "黑龙江省食品安全条例",
+   "gbrq": "2026-03-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d0ea7a5017d1300ba580aba",
+   "title": "黑龙江省食品安全条例",
+   "gbrq": "2021-11-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96a292396016bdfd7f410306f",
+   "title": "黑龙江省食品安全条例",
+   "gbrq": "2019-06-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d566b9ebe23dd",
+   "title": "公告第38号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d566ba66823df",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d566b8d2623da",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d566b837b23d9",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2021-11-01",
+ "title": "黑龙江省食品安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

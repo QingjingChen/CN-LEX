@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a22bc20001a273a761f5589a",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/eb2414f85ee04227a861ea1d9644efd1.docx",
+  "ossWordOfdPath": "prod/20261127/eb2414f85ee04227a861ea1d9644efd1.ofd",
+  "ossWordOfdSize": 179680,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a273a761f5589a",
+   "title": "天津市畜牧条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebad6673e6cce",
+   "title": "天津市畜牧条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef975a5b839eb",
+   "title": "天津市畜牧条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7951a44c5ffa4f53a2e88a7807f9e0c7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8bcedb4a0b1b451cbf829eab4d91fac7",
+   "title": "修订草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7183876aadcf4165b28e200c34ce3c17",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5c22d2390b72420b9373dd64c7333b0e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2027-01-01",
+ "title": "天津市畜牧条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282b1a386e11",
+ "ossFile": {
+  "ossWordPath": "prod/20170803/65cb65673ff7478bbf5a46f7e2aa7378.docx",
+  "ossWordOfdPath": "prod/20170803/65cb65673ff7478bbf5a46f7e2aa7378.ofd",
+  "ossWordOfdSize": 149396,
+  "ossPdfPath": "prod/20170803/ee0b607ccbbc445ba20ac392ad2e0a5e.pdf",
+  "ossPdfOfdPath": "prod/20170803/ee0b607ccbbc445ba20ac392ad2e0a5e.ofd",
+  "ossPdfOfdSize": 305485
+ },
+ "xgwj": [
+  {
+   "bbbs": "9ae5a314e653479190ff1923c6c68402",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05aef128c5fb6",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760192b3239dea1986",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b1a386e11",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2017-08-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2017-08-03",
+ "sxrq": "2017-10-01",
+ "title": "贵州省传统村落保护和发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

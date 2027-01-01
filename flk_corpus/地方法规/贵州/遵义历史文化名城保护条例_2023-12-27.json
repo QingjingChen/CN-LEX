@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818d0c98f0018d112ee8a711fd",
+ "ossFile": {
+  "ossWordPath": "prod/20231227/2d47bccd7c5147ada2797aaba1005f51.docx",
+  "ossWordOfdPath": "prod/20231227/2d47bccd7c5147ada2797aaba1005f51.ofd",
+  "ossWordOfdSize": 191964,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "79a8619841cf4e799140af3cef89cb10",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市湘江保护条例》等四件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a069eaea620197",
+   "title": "遵义历史文化名城保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c98f0018d112ee8a711fd",
+   "title": "遵义历史文化名城保护条例",
+   "gbrq": "2023-12-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e9b1ec8017eee9f903538b7",
+   "title": "遵义历史文化名城保护条例",
+   "gbrq": "2021-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019314b11de26ed3",
+   "title": "遵义市人民代表大会常务委员会关于批准《遵义市人民代表大会常务委员会关于修改〈遵义市违法建设治理条例〉等4件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019314b07dee6d7d",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市违法建设治理条例》等4件地方性法规部分条款的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019314b0cf7a6ec6",
+   "title": "关于批准《遵义市人民代表大会常务委员会关于修改〈遵义市违法建设治理条例〉等4件地方性法规部分条款的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019314b0f8776d8d",
+   "title": "关于《遵义市人民代表大会常务委员会关于修改〈遵义市违法建设治理条例〉等4件 地方性法规部分条款的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019314b0e2fd6d8b",
+   "title": "贵州省人民代表大会法制委员会关于《遵义市人民代表大会常务委员会关于修改〈遵义市违法建设治理条例〉等4件地方性法规部分条款的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遵义市人民代表大会常务委员会",
+ "gbrq": "2023-12-27",
+ "sxrq": "2024-01-01",
+ "title": "遵义历史文化名城保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

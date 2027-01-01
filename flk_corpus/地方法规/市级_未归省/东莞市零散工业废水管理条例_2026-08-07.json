@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a2106e89543733",
+ "ossFile": {
+  "ossWordPath": "prod/20260807/74e4e80110504f2ca83a42082fc1a97d.docx",
+  "ossWordOfdPath": "prod/20260807/74e4e80110504f2ca83a42082fc1a97d.ofd",
+  "ossWordOfdSize": 143369,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a2106e89543733",
+   "title": "东莞市零散工业废水管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844232f70185565e51862dad",
+   "title": "东莞市零散工业废水管理条例",
+   "gbrq": "2022-12-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2f26d831e0b34274a9880dc5c98ddd18",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e80bb24854424ef68498031368bcf2d9",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d38e1ba871d34d68a3fdafad6391dcbb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "923a7724c10a4fa59363c71287d0cea2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ebd86c9bdfea489cae9ae6bee59c9b2d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2026-08-07",
+ "sxrq": "2026-08-15",
+ "title": "东莞市零散工业废水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

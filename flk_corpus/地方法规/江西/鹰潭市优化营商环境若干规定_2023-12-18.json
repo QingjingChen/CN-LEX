@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818d6d9371018d7310636510b3",
+ "ossFile": {
+  "ossWordPath": "prod/20231218/7fddbdb9091a4c5f934b9fd65508f41e.docx",
+  "ossWordOfdPath": "prod/20231218/7fddbdb9091a4c5f934b9fd65508f41e.ofd",
+  "ossWordOfdSize": 105821,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e7b30e1812bcb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e7b3080712cc5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e7b30b9062b9c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e7b30a67d2ccb",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e7b30945a2cc9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e7b30f2e92ba4",
+   "title": "修改意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e7b3109822bce",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹰潭市人民代表大会常务委员会",
+ "gbrq": "2023-12-18",
+ "sxrq": "2024-01-01",
+ "title": "鹰潭市优化营商环境若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

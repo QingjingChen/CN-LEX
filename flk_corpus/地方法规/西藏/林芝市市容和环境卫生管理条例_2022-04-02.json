@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817fd9859b01804a72a4a52b03",
+ "ossFile": {
+  "ossWordPath": "prod/20220402/752cf6a56e034f8ca9791ea36b404cd4.doc",
+  "ossWordOfdPath": "prod/20220402/752cf6a56e034f8ca9791ea36b404cd4.ofd",
+  "ossWordOfdSize": 206940,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e46e4b14ec24b03a3af749161c3f071",
+   "title": "林芝市人民代表大会常务委员会关于修改《林芝市雅鲁藏布江保护条例》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a29833767460ca",
+   "title": "林芝市市容和环境卫生管理条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9859b01804a72a4a52b03",
+   "title": "林芝市市容和环境卫生管理条例",
+   "gbrq": "2022-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181814c94c20181710d3da0133a",
+   "title": "林芝市第二届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181710d06802140",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《林芝市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c20181710d1a9a1336",
+   "title": "关于《林芝市市容和环境卫生管理条例》修订情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c20181710d4ef1133e",
+   "title": "西藏自治区人民代表大会法制委员会关于对林芝市人民代表大会常务委员会报请自治区人民代表大会常务委员会批准《林芝市市容和环境卫",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c20181710d60701340",
+   "title": "林芝市人大常委会关于报请批准《林芝市市容和环境卫生管理条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "林芝市人民代表大会常务委员会",
+ "gbrq": "2022-04-02",
+ "sxrq": "2022-06-01",
+ "title": "林芝市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

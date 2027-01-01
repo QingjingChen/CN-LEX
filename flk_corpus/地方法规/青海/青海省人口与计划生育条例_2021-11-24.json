@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081817ddb1774017ddc0478ce01f8",
+ "ossFile": {
+  "ossWordPath": "prod/20211124/b4726adfb6c446b79c2f75a721666617.docx",
+  "ossWordOfdPath": "prod/20211124/b4726adfb6c446b79c2f75a721666617.ofd",
+  "ossWordOfdSize": 151798,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ddb1774017ddc0478ce01f8",
+   "title": "青海省人口与计划生育条例",
+   "gbrq": "2021-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba7420174103a4f115aee",
+   "title": "青海省人口与计划生育条例",
+   "gbrq": "2020-07-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebadc073a6df1",
+   "title": "青海省人口与计划生育条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128625346215f",
+   "title": "青海省人口与计划生育条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017de12c0fae2f0e",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de12bff162edd",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省人口与计划生育条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de12c169e2ee2",
+   "title": "关于《青海省人口与计划生育条例修正案(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017de12c21af2ee6",
+   "title": "关于《青海省人口与计划生育条例修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de12c28ea2f13",
+   "title": "青海省人大教科文卫委员会关于《青海省人口与计划生育条例修正案（草案）》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2021-11-24",
+ "sxrq": "2021-11-24",
+ "title": "青海省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817dc68c03017de015906c2756",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/8ca7cbf43808484082690491b951487c.docx",
+  "ossWordOfdPath": "prod/20211126/8ca7cbf43808484082690491b951487c.ofd",
+  "ossWordOfdSize": 151772,
+  "ossPdfPath": "prod/20211126/858847fd9f8d44f989f972cc9c745422.pdf",
+  "ossPdfOfdPath": "prod/20211126/858847fd9f8d44f989f972cc9c745422.ofd",
+  "ossPdfOfdSize": 563594
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017de015906c2756",
+   "title": "甘肃省动物防疫条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fcc0dc3db8",
+   "title": "甘肃省动物防疫条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017e95a7752502c0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e95a7562102bd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e95a7405902f5",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e95a730a102bb",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "甘肃省动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

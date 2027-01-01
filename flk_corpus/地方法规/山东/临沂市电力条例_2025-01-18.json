@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f0e7b019513209e361e31",
+ "ossFile": {
+  "ossWordPath": "prod/20250118/12ce50948c194e8889277ca53308bb5a.docx",
+  "ossWordOfdPath": "prod/20250118/12ce50948c194e8889277ca53308bb5a.ofd",
+  "ossWordOfdSize": 159981,
+  "ossPdfPath": "prod/20250118/4f9d6e61aea349abaff53f51f1aedb62.pdf",
+  "ossPdfOfdPath": "prod/20250118/4f9d6e61aea349abaff53f51f1aedb62.ofd",
+  "ossPdfOfdSize": 3187362
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720195183d556b022f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195183d09e20223",
+   "title": "关于批准《临沂市电力条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195183d2ee05d84",
+   "title": "关于《临沂市电力保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195183d1bdc0225",
+   "title": "关于《临沂市电力保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2025-01-18",
+ "sxrq": "2025-03-01",
+ "title": "临沂市电力条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

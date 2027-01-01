@@ -1,0 +1,82 @@
+{
+ "bbbs": "2c90e5b9681cdbbd01682ce003d40656",
+ "ossFile": {
+  "ossWordPath": "prod/20181226/5053962e583b4da29063f7e994ad63ca.docx",
+  "ossWordOfdPath": "prod/20181226/5053962e583b4da29063f7e994ad63ca.ofd",
+  "ossWordOfdSize": 224782,
+  "ossPdfPath": "prod/20181226/feccca7955594656a39f56de2c5ccdc8.pdf",
+  "ossPdfOfdPath": "prod/20181226/feccca7955594656a39f56de2c5ccdc8.ofd",
+  "ossPdfOfdSize": 494873
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e6214312221459abe83af63b4bb29f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1348f1acd7c96",
+   "title": "海南省大气污染防治条例",
+   "gbrq": "2026-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01682ce003d40656",
+   "title": "海南省大气污染防治条例",
+   "gbrq": "2018-12-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180a83909970e0d",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a838f2050d32",
+   "title": "关于《海南省大气污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a838df290d30",
+   "title": "海南省人大法制委员会关于《海南省大气污染防治条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a83918300df7",
+   "title": "海南省人大法制委员会关于《海南省大气污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a83939930e13",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省大气污染防治条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2018-12-26",
+ "sxrq": "2019-03-01",
+ "title": "海南省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

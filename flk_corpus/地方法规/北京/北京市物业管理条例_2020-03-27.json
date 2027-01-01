@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081713927d101717683ae8d49bd",
+ "ossFile": {
+  "ossWordPath": "prod/20200327/bb1274112a2945059cb5797b6c7a14f3.doc",
+  "ossWordOfdPath": "prod/20200327/bb1274112a2945059cb5797b6c7a14f3.ofd",
+  "ossWordOfdSize": 251013,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9e0c6d876b75437e9839e4ad6328e6c8",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市机动车停车条例》等二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018ef52824412e07",
+   "title": "北京市物业管理条例",
+   "gbrq": "2024-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d101717683ae8d49bd",
+   "title": "北京市物业管理条例",
+   "gbrq": "2020-03-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2020-03-27",
+ "sxrq": "2020-05-01",
+ "title": "北京市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

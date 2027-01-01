@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817a8619ef017a99bdf8f11439",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/b1f74eba06de4928b1b15b8d84b661e0.doc",
+  "ossWordOfdPath": "prod/20210531/b1f74eba06de4928b1b15b8d84b661e0.ofd",
+  "ossWordOfdSize": 44598,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a8619ef017a99be02651446",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a99bdfe1f13db",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a99be00e41442",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a99bdff701396",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128725a97305f",
+   "title": "唐山市农作物种子管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2021-05-31",
+ "title": "唐山市人民代表大会常务委员会关于废止《唐山市农作物种子管理办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

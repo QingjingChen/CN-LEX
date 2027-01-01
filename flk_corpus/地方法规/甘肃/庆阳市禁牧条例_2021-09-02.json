@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817bf35707017c16f5c0453c21",
+ "ossFile": {
+  "ossWordPath": "prod/20210902/27c837685d104d60ad91443dfb199ccd.docx",
+  "ossWordOfdPath": "prod/20210902/27c837685d104d60ad91443dfb199ccd.ofd",
+  "ossWordOfdSize": 79213,
+  "ossPdfPath": "prod/20210902/ad5ba0a225d044799f586cf3cc9656d5.pdf",
+  "ossPdfOfdPath": "prod/20210902/ad5ba0a225d044799f586cf3cc9656d5.ofd",
+  "ossPdfOfdSize": 1356802
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817bf35707017c16f5c0453c21",
+   "title": "庆阳市禁牧条例",
+   "gbrq": "2021-09-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282825cb6af6",
+   "title": "庆阳市禁牧条例",
+   "gbrq": "2017-06-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c30bb24d751d1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c30bb19945208",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c30bb1d88520b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30bb1d505194",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30bb26b0519f",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "庆阳市人民代表大会常务委员会",
+ "gbrq": "2021-09-02",
+ "sxrq": "2021-10-01",
+ "title": "庆阳市禁牧条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

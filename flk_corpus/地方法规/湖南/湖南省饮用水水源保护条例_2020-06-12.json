@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff80808175265dd40176939aa1ae1823",
+ "ossFile": {
+  "ossWordPath": "prod/20200612/4b53b75122054dfaa9811d5e1d4ee7e0.docx",
+  "ossWordOfdPath": "prod/20200612/4b53b75122054dfaa9811d5e1d4ee7e0.ofd",
+  "ossWordOfdSize": 144732,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0025d34b8cc64621aff2e12d3d64f5c2",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省水能资源开发利用管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05732d8527ee9",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b018906a510fa5401",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2023-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181d8254f0181f6c1ec5b5d1e",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176939aa1ae1823",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2020-06-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612828b10e6b7f",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2020-06-12",
+ "sxrq": "2020-06-12",
+ "title": "湖南省饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

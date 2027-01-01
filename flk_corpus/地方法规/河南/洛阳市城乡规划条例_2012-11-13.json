@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d432fa134a",
+ "ossFile": {
+  "ossWordPath": "prod/20121113/d5faab3219c1406a888b1f441276a03f.docx",
+  "ossWordOfdPath": "prod/20121113/d5faab3219c1406a888b1f441276a03f.ofd",
+  "ossWordOfdSize": 166709,
+  "ossPdfPath": "prod/20121113/6913a8b92cbf4adfb1b66da9791efd8b.pdf",
+  "ossPdfOfdPath": "prod/20121113/6913a8b92cbf4adfb1b66da9791efd8b.ofd",
+  "ossPdfOfdSize": 7001913
+ },
+ "xgwj": [
+  {
+   "bbbs": "395df3983c414aa3962308743e9473b7",
+   "title": "洛阳市人民代表大会常务委员会关于修改《洛阳市大气污染防治条例》等十二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e4268f3678b",
+   "title": "洛阳市城乡规划条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d432fa134a",
+   "title": "洛阳市城乡规划条例",
+   "gbrq": "2012-11-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2012-11-13",
+ "sxrq": null,
+ "title": "洛阳市城乡规划条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

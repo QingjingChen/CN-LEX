@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819014ec3f01905cbf99bd4bdb",
+ "ossFile": {
+  "ossWordPath": "prod/20240607/50dc3cd225694f4994d4919acfadb08a.docx",
+  "ossWordOfdPath": "prod/20240607/50dc3cd225694f4994d4919acfadb08a.ofd",
+  "ossWordOfdSize": 155521,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014ec3f01905cbf99bd4bdb",
+   "title": "东莞市制定地方性法规条例",
+   "gbrq": "2024-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0fcf830c2",
+   "title": "东莞市制定地方性法规条例",
+   "gbrq": "2016-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d019240b95725329e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401924197d73233d0",
+   "title": "东莞市人民代表大会常务委员会关于修改《东莞市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019240b940162f9c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019240b94e2f2fa5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d019240b949193297",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d019240b95b7332a3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会",
+ "gbrq": "2024-06-07",
+ "sxrq": "2024-06-07",
+ "title": "东莞市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

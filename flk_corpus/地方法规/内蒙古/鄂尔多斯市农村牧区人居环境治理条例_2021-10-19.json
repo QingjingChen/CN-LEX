@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817cbae2b2017cbbfec64a0b25",
+ "ossFile": {
+  "ossWordPath": "prod/20211019/53739975953746f6938093f8fa9e46b0.doc",
+  "ossWordOfdPath": "prod/20211019/53739975953746f6938093f8fa9e46b0.ofd",
+  "ossWordOfdSize": 167087,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ce262e202d304de683422ba39ece2d49",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市文明行为促进条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05722454f47b3",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150458d019192e5dbe21967",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cbbfec64a0b25",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2021-10-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167e9aa6213478c",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2018-10-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d4a61106c0572",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d4a615639057c",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d4a616aff0547",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d4a6118c105b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d4a61296805ba",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d4a617d1005c0",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2021-10-19",
+ "sxrq": "2021-10-19",
+ "title": "鄂尔多斯市农村牧区人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

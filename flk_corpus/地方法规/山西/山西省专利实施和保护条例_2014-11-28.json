@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281b09735c1c",
+ "ossFile": {
+  "ossWordPath": "prod/20141128/f7801012dd3a4c6e896053a45cc66a4e.doc",
+  "ossWordOfdPath": "prod/20141128/f7801012dd3a4c6e896053a45cc66a4e.ofd",
+  "ossWordOfdSize": 110818,
+  "ossPdfPath": "prod/20141128/f987b104f64f40e29750457b4cafb459.pdf",
+  "ossPdfOfdPath": "prod/20141128/f987b104f64f40e29750457b4cafb459.ofd",
+  "ossPdfOfdSize": 208162
+ },
+ "xgwj": [
+  {
+   "bbbs": "e4bd0fd6dfab41b9a2333714c3202839",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省城市供水和节约用水管理条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192f4f98b3b38e7",
+   "title": "山西省专利实施和保护条例",
+   "gbrq": "2024-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281b09735c1c",
+   "title": "山西省专利实施和保护条例",
+   "gbrq": "2014-11-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2014-11-28",
+ "sxrq": "2015-01-01",
+ "title": "山西省专利实施和保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

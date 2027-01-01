@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181869cd6290186a124e87d5f5d",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/c6255e5844314f09b4b06a9290f72b07.docx",
+  "ossWordOfdPath": "prod/20230110/c6255e5844314f09b4b06a9290f72b07.ofd",
+  "ossWordOfdSize": 192573,
+  "ossPdfPath": "prod/20230110/8ede392461ab495383e1fb74f0de09cd.pdf",
+  "ossPdfOfdPath": "prod/20230110/8ede392461ab495383e1fb74f0de09cd.ofd",
+  "ossPdfOfdSize": 4614710
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181869cd6290186a124e87d5f5d",
+   "title": "潍坊市道路交通安全条例",
+   "gbrq": "2023-01-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b7f869b64b34",
+   "title": "潍坊市道路交通安全条例",
+   "gbrq": "2020-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186fdfcbfaf2f5c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186fdfcf2412f60",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市道路交通安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186fdfd056e2d8e",
+   "title": "关于《潍坊市道路交通安全条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186fdfce33c2d89",
+   "title": "关于《潍坊市道路交通安全条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-03-01",
+ "title": "潍坊市道路交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

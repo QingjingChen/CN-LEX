@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818182d3e4cf0182d81534060b78",
+ "ossFile": {
+  "ossWordPath": "prod/20220803/256788d9d9ef4b99a6c3828969719cb8.doc",
+  "ossWordOfdPath": "prod/20220803/256788d9d9ef4b99a6c3828969719cb8.ofd",
+  "ossWordOfdSize": 186796,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "376d938f1ddc4ea4a0a7e8720223e7ef",
+   "title": "呼伦贝尔市人民代表大会常务委员会关于修改《呼伦贝尔市城市市容和环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a118eac83e0e45",
+   "title": "呼伦贝尔市城市市容和环境卫生管理条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182d3e4cf0182d81534060b78",
+   "title": "呼伦贝尔市城市市容和环境卫生管理条例",
+   "gbrq": "2022-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288ce8e64351",
+   "title": "呼伦贝尔市城市市容和环境卫生管理条例",
+   "gbrq": "2016-12-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183d58f7ae53b33",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d58efd5c3b18",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d58fac7f3adf",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d58f86f53b36",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d58f929b3ad8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d58f9f2c3b3c",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼伦贝尔市人民代表大会常务委员会",
+ "gbrq": "2022-08-03",
+ "sxrq": "2022-08-03",
+ "title": "呼伦贝尔市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

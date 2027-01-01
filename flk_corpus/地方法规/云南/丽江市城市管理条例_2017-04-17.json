@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282e865c71ea",
+ "ossFile": {
+  "ossWordPath": "prod/20170417/05c55e8b41444b95b29772c234412c41.docx",
+  "ossWordOfdPath": "prod/20170417/05c55e8b41444b95b29772c234412c41.ofd",
+  "ossWordOfdSize": 189813,
+  "ossPdfPath": "prod/20170417/2076d89178b74760bb23b7c506b3d487.pdf",
+  "ossPdfOfdPath": "prod/20170417/2076d89178b74760bb23b7c506b3d487.ofd",
+  "ossPdfOfdSize": 3466124
+ },
+ "xgwj": [
+  {
+   "bbbs": "87b1aa0668ff459d8c433fffefbe6b23",
+   "title": "丽江市人民代表大会常务委员会关于修改《丽江市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2a1c38d90428f",
+   "title": "丽江市城市管理条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e865c71ea",
+   "title": "丽江市城市管理条例",
+   "gbrq": "2017-04-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2017-04-17",
+ "sxrq": "2017-05-01",
+ "title": "丽江市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

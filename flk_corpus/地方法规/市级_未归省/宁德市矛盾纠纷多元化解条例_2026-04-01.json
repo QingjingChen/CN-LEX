@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819dba1254019dbd91c5560b47",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/2ff250977e0c410d89a2786435826d8c.docx",
+  "ossWordOfdPath": "prod/20260401/2ff250977e0c410d89a2786435826d8c.ofd",
+  "ossWordOfdSize": 137035,
+  "ossPdfPath": "prod/20260401/d902ec858f5740cabbb9ef5b73c2208c.pdf",
+  "ossPdfOfdPath": "prod/20260401/d902ec858f5740cabbb9ef5b73c2208c.ofd",
+  "ossPdfOfdSize": 258012
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "27c605187de644c9996e5060b9a2b289",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "30abba43413141b6bb044cfc69509e6d",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市矛盾纠纷多元化解条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "50011c878ae74cf3a7b12b889494595c",
+   "title": "关于《宁德市矛盾纠纷多元化解条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "59bd5e5070824affac2ad7fe8e331fd4",
+   "title": "关于《福州市老年教育促进规定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-05-01",
+ "title": "宁德市矛盾纠纷多元化解条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

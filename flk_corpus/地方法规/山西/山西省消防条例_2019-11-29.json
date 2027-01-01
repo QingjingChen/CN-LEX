@@ -1,0 +1,42 @@
+{
+ "bbbs": "ff80808172b5f24f0172df35d19c1473",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/1a25d703fbc14c6e8f2b646054e05e8a.docx",
+  "ossWordOfdPath": "prod/20191129/1a25d703fbc14c6e8f2b646054e05e8a.ofd",
+  "ossWordOfdSize": 137910,
+  "ossPdfPath": "prod/20191129/7a293c9dbf36405c9cd7d0891a0f6635.pdf",
+  "ossPdfOfdPath": "prod/20191129/7a293c9dbf36405c9cd7d0891a0f6635.ofd",
+  "ossPdfOfdSize": 347882
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196adf5aba039f1",
+   "title": "山西省消防条例",
+   "gbrq": "2025-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f0172df35d19c1473",
+   "title": "山西省消防条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f90ce539b7",
+   "title": "山西省消防条例",
+   "gbrq": "2010-07-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2019-11-29",
+ "title": "山西省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

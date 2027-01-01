@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc612777930161287866b03625",
+ "ossFile": {
+  "ossWordPath": "prod/20100527/052ad3cbd3874ebcbd357f7e213da3ce.doc",
+  "ossWordOfdPath": "prod/20100527/052ad3cbd3874ebcbd357f7e213da3ce.ofd",
+  "ossWordOfdSize": 143140,
+  "ossPdfPath": "prod/20100527/e5d2cc3ad5be429babcab519e971267d.pdf",
+  "ossPdfOfdPath": "prod/20100527/e5d2cc3ad5be429babcab519e971267d.ofd",
+  "ossPdfOfdSize": 289182
+ },
+ "xgwj": [
+  {
+   "bbbs": "7e00f65c1eb44659869651a542858b43",
+   "title": "山西省人民代表大会常务委员会关于废止《山西省信访条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862b58dadd0ad0",
+   "title": "山西省人民代表大会常务委员会关于废止《山西省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b58ed720ad6",
+   "title": "山西省人民代表大会常务委员会关于废止《山西省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2010-05-27",
+ "sxrq": "2010-07-01",
+ "title": "山西省信访条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

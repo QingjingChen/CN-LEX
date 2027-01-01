@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280c6a844cea",
+ "ossFile": {
+  "ossWordPath": "prod/20090527/eea97810be9e41da9703b200ea33c6aa.docx",
+  "ossWordOfdPath": "prod/20090527/eea97810be9e41da9703b200ea33c6aa.ofd",
+  "ossWordOfdSize": 130598,
+  "ossPdfPath": "prod/20090527/b71532488a5843b58e6302c124e003d6.pdf",
+  "ossPdfOfdPath": "prod/20090527/b71532488a5843b58e6302c124e003d6.ofd",
+  "ossPdfOfdSize": 176383
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb159b7ef64c8",
+   "title": "湖北省植物保护条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280c6a844cea",
+   "title": "湖北省植物保护条例",
+   "gbrq": "2009-05-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2009-05-27",
+ "sxrq": "2009-08-01",
+ "title": "湖北省植物保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

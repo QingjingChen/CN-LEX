@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808174686e4f01746ca633ca01b2",
+ "ossFile": {
+  "ossWordPath": "prod/20200730/44c084e1e10448b09941ff7439ad181a.docx",
+  "ossWordOfdPath": "prod/20200730/44c084e1e10448b09941ff7439ad181a.ofd",
+  "ossWordOfdSize": 149356,
+  "ossPdfPath": "prod/20200730/e6edc999840e464e8e3ac80163d9224b.pdf",
+  "ossPdfOfdPath": "prod/20200730/e6edc999840e464e8e3ac80163d9224b.ofd",
+  "ossPdfOfdSize": 649982
+ },
+ "xgwj": [
+  {
+   "bbbs": "515d0c3e6ad64ec5a8c0130f769a5599",
+   "title": "河北省人民代表大会常务委员会关于废止《河北省辐射污染防治条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174686e4f01746ca633ca01b2",
+   "title": "河北省环境保护公众参与条例",
+   "gbrq": "2020-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612817fdf458a2",
+   "title": "河北省环境保护公众参与条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2020-07-30",
+ "sxrq": "2020-07-30",
+ "title": "河北省环境保护公众参与条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

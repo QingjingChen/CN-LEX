@@ -1,0 +1,61 @@
+{
+ "bbbs": "d7507eee295e40c182145ebf961eab66",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/7cfabc957df5448e8719e07245770c0b.docx",
+  "ossWordOfdPath": "prod/20260401/7cfabc957df5448e8719e07245770c0b.ofd",
+  "ossWordOfdSize": 31525,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "6205a30a527245d3880e6818fe79218c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ea284eb56d74481fb497037489401119",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于废止〈厦门市会计人员条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e171812162a44ff6ac1b9a211061ff35",
+   "title": "关于《厦门市人民代表大会常务委员会关于废止〈厦门市会计人员条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "34db3c0bb41c4bf5b31ee24e1b7cc124",
+   "title": "关于《福州市老年教育促进规定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f985b73a43",
+   "title": "厦门市会计人员条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-04-01",
+ "title": "厦门市人民代表大会常务委员会关于废止《厦门市会计人员条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

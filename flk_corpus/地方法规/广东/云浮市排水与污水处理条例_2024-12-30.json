@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181927f0e7b01944915e1396f8f",
+ "ossFile": {
+  "ossWordPath": "prod/20241230/75f0cb6374644894aa14f2bc281d0a22.docx",
+  "ossWordOfdPath": "prod/20241230/75f0cb6374644894aa14f2bc281d0a22.ofd",
+  "ossWordOfdSize": 186307,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b02c4ea3a78847289078fab89772d7f6",
+   "title": "云浮市人民代表大会常务委员会关于修改《云浮市畜禽养殖污染防治条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a2107d03c80423",
+   "title": "云浮市排水与污水处理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01944915e1396f8f",
+   "title": "云浮市排水与污水处理条例",
+   "gbrq": "2024-12-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01947a6728347c31",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947a66c54b318f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947a67007b3198",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947a66ec2b7c28",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947a66d8727c26",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947a673c2e31a1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2024-12-30",
+ "sxrq": "2025-03-01",
+ "title": "云浮市排水与污水处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808175265dd40176b132c70c2db8",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/e20b37f7365241b083f11ea7b710e90d.docx",
+  "ossWordOfdPath": "prod/20201125/e20b37f7365241b083f11ea7b710e90d.ofd",
+  "ossWordOfdSize": 203547,
+  "ossPdfPath": "prod/20201125/3b509a1531bc4871bfd5d2146451959b.pdf",
+  "ossPdfOfdPath": "prod/20201125/3b509a1531bc4871bfd5d2146451959b.ofd",
+  "ossPdfOfdSize": 260690
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd40176b132c70c2db8",
+   "title": "云南省消防条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e097d61f7b",
+   "title": "云南省消防条例",
+   "gbrq": "2010-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b01904cb45e41030f",
+   "title": "云常备（2020）75号  总第164号云南省人民代表大会常务委员会关于修改部分地方性法规的决定 -公    告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01904d1d48340385",
+   "title": "云南省人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001904cb44b260ba1",
+   "title": "云常备（2020）75号  总第164号云南省人民代表大会常务委员会关于修改部分地方性法规的决定 -说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01904cb463c80314",
+   "title": "云常备（2020）75号  总第164号云南省人民代表大会常务委员会关于修改部分地方性法规的决定 - 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001904cb459420ba4",
+   "title": "云常备（2020）75号  总第164号云南省人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2020-11-25",
+ "title": "云南省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

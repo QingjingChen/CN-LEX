@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818d6d9371018d72f66b0e0e7d",
+ "ossFile": {
+  "ossWordPath": "prod/20240116/d1d42a7b39304dddadc440bc3fa74f29.docx",
+  "ossWordOfdPath": "prod/20240116/d1d42a7b39304dddadc440bc3fa74f29.ofd",
+  "ossWordOfdSize": 181454,
+  "ossPdfPath": "prod/20240116/42a7647c7d194a1ca4620d63ec70dd18.pdf",
+  "ossPdfOfdPath": "prod/20240116/42a7647c7d194a1ca4620d63ec70dd18.ofd",
+  "ossPdfOfdSize": 990737
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e25c20b6c1c3a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e25c220311c0b",
+   "title": "关于《天津市道路运输条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e25c236fb1c3e",
+   "title": "关于《天津市道路运输条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e25c24bc91c10",
+   "title": "关于《天津市道路运输条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2024-01-16",
+ "sxrq": "2024-03-01",
+ "title": "天津市道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

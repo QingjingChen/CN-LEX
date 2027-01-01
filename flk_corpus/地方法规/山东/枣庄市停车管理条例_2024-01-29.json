@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818def527b018df94d72114d69",
+ "ossFile": {
+  "ossWordPath": "prod/20240129/0377f3f2a2fa44499b9ede6ed3166a5e.docx",
+  "ossWordOfdPath": "prod/20240129/0377f3f2a2fa44499b9ede6ed3166a5e.ofd",
+  "ossWordOfdSize": 160844,
+  "ossPdfPath": "prod/20240129/a8b8d9ea73ab4d25b1753949f7ae6736.pdf",
+  "ossPdfOfdPath": "prod/20240129/a8b8d9ea73ab4d25b1753949f7ae6736.ofd",
+  "ossPdfOfdSize": 3560596
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e760f7f022b69",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e760f31fc2a58",
+   "title": "山东省人民代表大会常务委员会关于批准《枣庄市停车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e760f56a72a4d",
+   "title": "关于《枣庄市停车管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e760f44ce2b62",
+   "title": "关于《枣庄市停车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "枣庄市人民代表大会常务委员会",
+ "gbrq": "2024-01-29",
+ "sxrq": "2024-05-01",
+ "title": "枣庄市停车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

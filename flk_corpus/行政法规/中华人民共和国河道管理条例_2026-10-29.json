@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181a22bc96801a23ad41cc136ab",
+ "ossFile": {
+  "ossWordPath": "prod/20261029/3280e158a3064cc69e8b1179c70ad396.docx",
+  "ossWordOfdPath": "prod/20261029/3280e158a3064cc69e8b1179c70ad396.ofd",
+  "ossWordOfdSize": 151349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a23ad41cc136ab",
+   "title": "中华人民共和国河道管理条例",
+   "gbrq": "2026-10-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819ff54a6401a0ae6e3d322483",
+   "title": "中华人民共和国河道管理条例",
+   "gbrq": "2026-01-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f414ac3bc2078",
+   "title": "中华人民共和国河道管理条例",
+   "gbrq": "2018-03-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "638ee519a7d0416f88fc6ea9a57fccaf",
+   "title": "中华人民共和国国务院令第851号",
+   "titleHighLight": null,
+   "busiType": "国务院令",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "902bd420855d4ad3aa192af885baeb8f",
+   "title": "国务院关于修改和废止部分行政法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5e5495cbad1b4aa78f03621e78f55e4f",
+   "title": "其他",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "行政法规",
+ "zdjgName": "国务院",
+ "gbrq": "2026-10-29",
+ "sxrq": "2026-10-29",
+ "title": "中华人民共和国河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

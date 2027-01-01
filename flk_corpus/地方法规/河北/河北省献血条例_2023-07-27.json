@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818189b5c330018a02c229a33949",
+ "ossFile": {
+  "ossWordPath": "prod/20230727/f95a40071f6e4f629e2f51ec594a246b.docx",
+  "ossWordOfdPath": "prod/20230727/f95a40071f6e4f629e2f51ec594a246b.ofd",
+  "ossWordOfdSize": 163490,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "64d787a656b54d36b1b8e61550a9c8b6",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省统计条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198e93ba7a93127",
+   "title": "河北省献血条例",
+   "gbrq": "2025-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5c330018a02c229a33949",
+   "title": "河北省献血条例",
+   "gbrq": "2023-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230199743615af6927",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01997435e96369a5",
+   "title": "关于《河北省献血条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01997435d36069a2",
+   "title": "关于《河北省献血条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01997435ba51699c",
+   "title": "关于《河北省献血条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-07-27",
+ "sxrq": "2023-10-01",
+ "title": "河北省献血条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

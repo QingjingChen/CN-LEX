@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081817fc0f3b7017fd507622d0936",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/c9443113ba124b1ea92e315e4c8e8c78.docx",
+  "ossWordOfdPath": "prod/20190731/c9443113ba124b1ea92e315e4c8e8c78.ofd",
+  "ossWordOfdSize": 214923,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1b7d90281034",
+   "title": "陕西省防震减灾条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fc0f3b7017fd507622d0936",
+   "title": "陕西省防震减灾条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0174341a2ee27d05",
+   "title": "陕西省防震减灾条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283a29827991",
+   "title": "陕西省防震减灾条例",
+   "gbrq": "2009-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fddac6e017fe4ab0ccf0fcd",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2c259017fe4ab16430532",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fe4ab11dd0fd0",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省防震减灾条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

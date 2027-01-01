@@ -1,0 +1,89 @@
+{
+ "bbbs": "0bb7806a009148479f93e5fbe9945df6",
+ "ossFile": {
+  "ossWordPath": "prod/20210924/1b3d835b659446d3a00e26b0515d5eb2.docx",
+  "ossWordOfdPath": "prod/20210924/1b3d835b659446d3a00e26b0515d5eb2.ofd",
+  "ossWordOfdSize": 108655,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a71f3666f9ac4057a527281642faf310",
+   "title": "修改公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9c97e21d73c44c44a3dbb9e23bac79e6",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "007a426612ee44ccafbb78ee6c06d6b6",
+   "title": "废止和修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d520ea4f52ee4a7a80ecce98fa4495c9",
+   "title": "废止和修改审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb64fa8313016589814cc50d86",
+   "title": "北京市机动车停车条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612875076732ee",
+   "title": "北京市招标投标条例"
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016a9a8ddc1709d9",
+   "title": "北京市城乡规划条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161280690024848",
+   "title": "北京市控制吸烟条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161286db47b2bff",
+   "title": "北京市实施《中华人民共和国矿山安全法》办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161280c9b294d15",
+   "title": "北京市道路运输条例"
+  },
+  {
+   "bbbs": "ff8081819f691a4a019f6e28d3f21876",
+   "title": "北京市水污染防治条例"
+  },
+  {
+   "bbbs": "ff80808171e9e18101722fbafb955290",
+   "title": "北京市市容环境卫生条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-09-24",
+ "sxrq": "2021-09-24",
+ "title": "北京市人民代表大会常务委员会关于修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181a22bc96801a23adac50c36c1",
+ "ossFile": {
+  "ossWordPath": "prod/20261029/09cf30f15e184d99a393e5bcde50979f.docx",
+  "ossWordOfdPath": "prod/20261029/09cf30f15e184d99a393e5bcde50979f.ofd",
+  "ossWordOfdSize": 135721,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a23adac50c36c1",
+   "title": "中华人民共和国计量法实施细则",
+   "gbrq": "2026-10-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818180e0a44101811e45c0ec14ba",
+   "title": "中华人民共和国计量法实施细则",
+   "gbrq": "2022-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f4148191b2005",
+   "title": "中华人民共和国计量法实施细则",
+   "gbrq": "2018-03-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6a0f1a3a38f04771989e0dafc9ee06f1",
+   "title": "中华人民共和国国务院令第851号",
+   "titleHighLight": null,
+   "busiType": "国务院令",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aaf5745a96554f59bd47954a4db400ba",
+   "title": "国务院关于修改和废止部分行政法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8109ad3f22f642f3a0553bcbd1fcabed",
+   "title": "其他",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "行政法规",
+ "zdjgName": "国务院",
+ "gbrq": "2026-10-29",
+ "sxrq": "2026-10-29",
+ "title": "中华人民共和国计量法实施细则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

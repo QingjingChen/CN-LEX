@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1f7ddf9243004",
+ "ossFile": {
+  "ossWordPath": "prod/20261013/9dd7c82e2e29483696732731f343db2c.docx",
+  "ossWordOfdPath": "prod/20261013/9dd7c82e2e29483696732731f343db2c.ofd",
+  "ossWordOfdSize": 113131,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1f7ddf9243004",
+   "title": "杭州市非道路移动机械排气污染防治规定",
+   "gbrq": "2026-10-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364da14018419af241e10d9",
+   "title": "杭州市非道路移动机械排气污染防治规定",
+   "gbrq": "2022-10-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "bf4a8307f676431aadd2167795fad64d",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f616aaa539249139295bbc63dd04c8d",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60f75d68c97c4ca3b183f21af1d6cd7f",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "551005b4c1ed494594db2a86fcd09f63",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d68f11bb4bd3468e89ef5f1a3066c5ef",
+   "title": "关于《杭州市河湖保护治理条例》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2026-10-13",
+ "sxrq": "2026-10-13",
+ "title": "杭州市非道路移动机械排气污染防治规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

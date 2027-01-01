@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba617a3f5b0161db5f1cb30c5f",
+ "ossFile": {
+  "ossWordPath": "prod/20180123/c92448b0ba6b4a16b26fa13e0b4de9aa.docx",
+  "ossWordOfdPath": "prod/20180123/c92448b0ba6b4a16b26fa13e0b4de9aa.ofd",
+  "ossWordOfdSize": 168431,
+  "ossPdfPath": "prod/20180123/f46aa610594343e6aaa638420c047e23.pdf",
+  "ossPdfOfdPath": "prod/20180123/f46aa610594343e6aaa638420c047e23.ofd",
+  "ossPdfOfdSize": 4612868
+ },
+ "xgwj": [
+  {
+   "bbbs": "cec758164c194c8ba66d965f3096878a",
+   "title": "济宁市人民代表大会常务委员会关于修改《济宁市城市绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c3300189fc8cdc17272c",
+   "title": "济宁市城市绿化条例",
+   "gbrq": "2023-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba617a3f5b0161db5f1cb30c5f",
+   "title": "济宁市城市绿化条例",
+   "gbrq": "2018-01-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2018-01-23",
+ "sxrq": "2018-05-01",
+ "title": "济宁市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

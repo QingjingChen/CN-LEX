@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817b63b895017b8072ce226a11",
+ "ossFile": {
+  "ossWordPath": "prod/20210727/935ba28dace848caab2dcdf4593f0087.docx",
+  "ossWordOfdPath": "prod/20210727/935ba28dace848caab2dcdf4593f0087.ofd",
+  "ossWordOfdSize": 41652,
+  "ossPdfPath": "prod/20210727/9dd2721fd14f4ad7b80183b5c7b3dc1c.pdf",
+  "ossPdfOfdPath": "prod/20210727/9dd2721fd14f4ad7b80183b5c7b3dc1c.ofd",
+  "ossPdfOfdSize": 311059
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817bbfc60a017bcdbfd27e09cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bcdbfce850962",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bcdbfcd090960",
+   "title": "初审工委意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bcdbfcad7099d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e9a63121b04bb",
+   "title": "初审工委意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-07-27",
+ "sxrq": "2021-09-01",
+ "title": "海南省人民代表大会常务委员会关于海南省契税具体适用税率和免征减征办法的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818e750bc6018eb6738e0e4e8a",
+ "ossFile": {
+  "ossWordPath": "prod/20240326/bed34380da8642da8d45fc89e823a4b0.docx",
+  "ossWordOfdPath": "prod/20240326/bed34380da8642da8d45fc89e823a4b0.ofd",
+  "ossWordOfdSize": 160521,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018eb6738e0e4e8a",
+   "title": "陕西省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2024-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa83130165b1d39b3412ab",
+   "title": "陕西省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612835ed4e75d6",
+   "title": "陕西省实施《中华人民共和国防洪法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018ebb819f3e4458",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ec56472f8488c",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省实施〈中华人民共和国防洪法〉办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ebb8194324319",
+   "title": "《陕西省地下水条例等三部地方性法规》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ebb818b9b42e3",
+   "title": "《陕西省地下水条例等三部地方性法规》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2024-03-26",
+ "sxrq": "2024-03-26",
+ "title": "陕西省实施《中华人民共和国防洪法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

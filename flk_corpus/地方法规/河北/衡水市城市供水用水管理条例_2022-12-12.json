@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844230ec0185762e6b5114bf",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/770645b2a02a4281a4289f7c5608ce45.doc",
+  "ossWordOfdPath": "prod/20221212/770645b2a02a4281a4289f7c5608ce45.ofd",
+  "ossWordOfdSize": 154363,
+  "ossPdfPath": "prod/20221212/4f1d945108ea4766a3a878a0cc8caff6.pdf",
+  "ossPdfOfdPath": "prod/20221212/4f1d945108ea4766a3a878a0cc8caff6.ofd",
+  "ossPdfOfdSize": 474026
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185b3cc1a301c2e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b3cbdb561bb5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3cbfb381c2a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185b3cbec021c27",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2023-01-01",
+ "title": "衡水市城市供水用水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

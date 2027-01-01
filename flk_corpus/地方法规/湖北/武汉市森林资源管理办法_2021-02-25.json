@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808177e75f880178620bf17d06be",
+ "ossFile": {
+  "ossWordPath": "prod/20210225/cc954489043c47ccbbcd314ca7caf318.doc",
+  "ossWordOfdPath": "prod/20210225/cc954489043c47ccbbcd314ca7caf318.ofd",
+  "ossWordOfdSize": 157238,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981cf0ec019830001feb531c",
+   "title": "武汉市森林资源管理办法",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178620bf17d06be",
+   "title": "武汉市森林资源管理办法",
+   "gbrq": "2021-02-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb8ccbd91887",
+   "title": "武汉市森林资源管理办法",
+   "gbrq": "2018-05-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286b790829f5",
+   "title": "武汉市森林资源管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2021-02-25",
+ "sxrq": "2021-02-25",
+ "title": "武汉市森林资源管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

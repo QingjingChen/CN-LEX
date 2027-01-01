@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181971b83ab019781e9abac0f29",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/b84b8680f6c8485cb11dd636122f3a0e.docx",
+  "ossWordOfdPath": "prod/20250603/b84b8680f6c8485cb11dd636122f3a0e.ofd",
+  "ossWordOfdSize": 118377,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d34116b6e16342819d601943c46fdb8a",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市河道管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a27cceaa7a078c",
+   "title": "石家庄市再生资源回收利用管理条例",
+   "gbrq": "2026-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab019781e9abac0f29",
+   "title": "石家庄市再生资源回收利用管理条例",
+   "gbrq": "2025-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281d341a5e70",
+   "title": "石家庄市再生资源回收利用管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197aa33b9384d8d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197aa3394d6465b",
+   "title": "关于批准《石家庄市再生资源回收利用管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197aa33ac3c4d86",
+   "title": "关于《石家庄市再生资源回收利用管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197aa339c6c4d80",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197aa33a44d4d84",
+   "title": "关于《石家庄市再生资源回收利用管理条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-28",
+ "title": "石家庄市再生资源回收利用管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

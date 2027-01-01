@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818e750bc6018f0a267a966edb",
+ "ossFile": {
+  "ossWordPath": "prod/20240327/f7b50b2cc12642a0b7717ab665d71101.docx",
+  "ossWordOfdPath": "prod/20240327/f7b50b2cc12642a0b7717ab665d71101.ofd",
+  "ossWordOfdSize": 124776,
+  "ossPdfPath": "prod/20240327/d5fa15708d6f43a596940df92981725a.pdf",
+  "ossPdfOfdPath": "prod/20240327/d5fa15708d6f43a596940df92981725a.ofd",
+  "ossPdfOfdSize": 241397
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018f0a267a966edb",
+   "title": "福建省土地监察条例",
+   "gbrq": "2024-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016a9f8417570a94",
+   "title": "福建省土地监察条例",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f13b889a97202",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f4d3a2ce20ac7",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》《福建省土地监察条例》两项涉及行政复议的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fb98f691547b4",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》《福建省土地监察条例》两项涉及行政复议的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f13b891967205",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f13b89c81720b",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f13b896ec7207",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2024-03-27",
+ "sxrq": "2024-03-27",
+ "title": "福建省土地监察条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818bd266a3018bdc0b516f3db3",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/f686372629ff4952a96e93872876ebbc.docx",
+  "ossWordOfdPath": "prod/20230927/f686372629ff4952a96e93872876ebbc.ofd",
+  "ossWordOfdSize": 151421,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd266a3018bdc0b516f3db3",
+   "title": "江西省法律援助条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fdad733eb8",
+   "title": "江西省法律援助条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192b866e8cb1ae5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b8667d4d1a9b",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省中医药条例》等13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b86687821aab",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b866ecda1ada",
+   "title": "关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b866f13b1ade",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b866f7151aeb",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-01",
+ "title": "江西省法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

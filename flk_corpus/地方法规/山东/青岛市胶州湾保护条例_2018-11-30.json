@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb59be8407b9",
+ "ossFile": {
+  "ossWordPath": "prod/20181130/a7a5a793fdb74eb8a106dceb3aec7ef2.docx",
+  "ossWordOfdPath": "prod/20181130/a7a5a793fdb74eb8a106dceb3aec7ef2.ofd",
+  "ossWordOfdSize": 206312,
+  "ossPdfPath": "prod/20181130/ec5d9810839c4dc19abaea02cf4068e5.pdf",
+  "ossPdfOfdPath": "prod/20181130/ec5d9810839c4dc19abaea02cf4068e5.ofd",
+  "ossPdfOfdSize": 7528672
+ },
+ "xgwj": [
+  {
+   "bbbs": "3da83c6483204fbf9b923979b4884224",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市大气污染防治条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a02354862c571c",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb59be8407b9",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2018-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f035ca2ff8",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2014-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2018-11-30",
+ "sxrq": "2018-11-30",
+ "title": "青岛市胶州湾保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

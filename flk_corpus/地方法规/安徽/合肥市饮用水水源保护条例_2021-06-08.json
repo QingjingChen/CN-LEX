@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817a9a330e017aa293e9742bbb",
+ "ossFile": {
+  "ossWordPath": "prod/20210608/0f5b8f1176684f528849b783bae8f78e.docx",
+  "ossWordOfdPath": "prod/20210608/0f5b8f1176684f528849b783bae8f78e.ofd",
+  "ossWordOfdSize": 128563,
+  "ossPdfPath": "prod/20210608/acb8f7fcd24c4f8b8f50ae83fab42b7a.pdf",
+  "ossPdfOfdPath": "prod/20210608/acb8f7fcd24c4f8b8f50ae83fab42b7a.ofd",
+  "ossPdfOfdSize": 198629
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a9a330e017aa293e9742bbb",
+   "title": "合肥市饮用水水源保护条例",
+   "gbrq": "2021-06-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284126af00ad",
+   "title": "合肥市饮用水水源保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817accaf34017ad1f53090037a",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ad1f4ebd7045a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ad1f52a410371",
+   "title": "关于修订《合肥市饮用水水源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ad1f51e5b045c",
+   "title": "关于《合肥市饮用水水源保护条例》的审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ad1f52bf303f0",
+   "title": "关于《合肥市饮用水水源保护条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2021-06-08",
+ "sxrq": "2021-07-01",
+ "title": "合肥市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

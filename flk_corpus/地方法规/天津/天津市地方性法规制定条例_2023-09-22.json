@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818ada9fbf018b1c5c49b37e03",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/8be327c6de2641e6b639b2eebb080c9e.docx",
+  "ossWordOfdPath": "prod/20230922/8be327c6de2641e6b639b2eebb080c9e.ofd",
+  "ossWordOfdSize": 151906,
+  "ossPdfPath": "prod/20230922/286cfe33be284d818468a1bca2de0181.pdf",
+  "ossPdfOfdPath": "prod/20230922/286cfe33be284d818468a1bca2de0181.ofd",
+  "ossPdfOfdSize": 820594
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818ada9fbf018b1c5c49b37e03",
+   "title": "天津市地方性法规制定条例",
+   "gbrq": "2023-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283e208f7d9d",
+   "title": "天津市地方性法规制定条例",
+   "gbrq": "2016-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b8e8de72a2fe2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cbae304602fbd",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市地方性法规制定条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f293e35947e06",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市地方性法规制定条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8e8da4483033",
+   "title": "关于《天津市地方性法规制定条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b8e8d82b12fda",
+   "title": "关于《天津市地方性法规制定条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2023-09-22",
+ "title": "天津市地方性法规制定条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

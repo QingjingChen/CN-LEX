@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff8081817d55643e017d7559209217a0",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/a5580b535d0245ddaf863cc71c67cdd1.docx",
+  "ossWordOfdPath": "prod/20210930/a5580b535d0245ddaf863cc71c67cdd1.ofd",
+  "ossWordOfdSize": 125020,
+  "ossPdfPath": "prod/20210930/4323d37d790244f0914abb463364a5ff.pdf",
+  "ossPdfOfdPath": "prod/20210930/4323d37d790244f0914abb463364a5ff.ofd",
+  "ossPdfOfdSize": 672378
+ },
+ "xgwj": [
+  {
+   "bbbs": "8ea5ee7950674aa7b8da4de05342c87e",
+   "title": "吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d55643e017d7559209217a0",
+   "title": "吕梁市大气污染防治条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5fee80172e007c2bd1541",
+   "title": "吕梁市大气污染防治条例",
+   "gbrq": "2019-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dad425f9009b6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad427b6909b8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad4286460a36",
+   "title": "吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad42957c099f",
+   "title": "吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad42314309ae",
+   "title": "山西省人民代表大会常务委员会关于批准《吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例 》的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad4238370a2e",
+   "title": "山西省人民代表大会常务委员会关于批准《吕梁市人民代表大会常务委员会关于修改《吕梁市大气污染防治条例 》的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad42480c0a2f",
+   "title": "关于《吕梁市人民代表大会常务委员会关于修改〈吕梁市大气污染防治条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad42501009b4",
+   "title": "关于《吕梁市人民代表大会常务委员会关于修改〈吕梁市大气污染防治条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吕梁市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "吕梁市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

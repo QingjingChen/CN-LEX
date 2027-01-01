@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818ba41cb4018ba8483fed1168",
+ "ossFile": {
+  "ossWordPath": "prod/20231009/a41af3175f1247c695faf061e0f37823.docx",
+  "ossWordOfdPath": "prod/20231009/a41af3175f1247c695faf061e0f37823.ofd",
+  "ossWordOfdSize": 180907,
+  "ossPdfPath": "prod/20231009/f8c344e522e2470fadf7a3349bcdc3ee.pdf",
+  "ossPdfOfdPath": "prod/20231009/f8c344e522e2470fadf7a3349bcdc3ee.ofd",
+  "ossPdfOfdSize": 679842
+ },
+ "xgwj": [
+  {
+   "bbbs": "10479b1caebc43f7b7e277a04c349aef",
+   "title": "营口市人民代表大会常务委员会关于修改《营口市促进民营经济发展条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff260019bf83752877ff1",
+   "title": "营口市促进民营经济发展条例",
+   "gbrq": "2025-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba41cb4018ba8483fed1168",
+   "title": "营口市促进民营经济发展条例",
+   "gbrq": "2023-10-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c86215370187e",
+   "title": "营口市促进民营经济发展条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8620fd641796",
+   "title": "营口市促进民营经济发展条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c86212ce617a0",
+   "title": "关于《营口市促进民营经济发展条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c86211619179b",
+   "title": "《营口市促进民营经济发展条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8621668f17db",
+   "title": "营口市促进民营经济发展条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "营口市人民代表大会常务委员会",
+ "gbrq": "2023-10-09",
+ "sxrq": "2023-11-01",
+ "title": "营口市促进民营经济发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

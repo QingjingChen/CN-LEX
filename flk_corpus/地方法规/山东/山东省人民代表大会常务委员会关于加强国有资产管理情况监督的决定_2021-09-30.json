@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb07a0c557ea",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/bec9d42f73d04a6db3d6877958291eac.docx",
+  "ossWordOfdPath": "prod/20210930/bec9d42f73d04a6db3d6877958291eac.ofd",
+  "ossWordOfdSize": 103553,
+  "ossPdfPath": "prod/20210930/ebc4a3ce7c364d688ac0a0a9b1aaf19b.pdf",
+  "ossPdfOfdPath": "prod/20210930/ebc4a3ce7c364d688ac0a0a9b1aaf19b.ofd",
+  "ossPdfOfdSize": 2159670
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d280edf55215f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d280eeaf72eac",
+   "title": "关于《山东省人民代表大会常务委员会关于加强国有资产管理情况监督的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "山东省人民代表大会常务委员会关于加强国有资产管理情况监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

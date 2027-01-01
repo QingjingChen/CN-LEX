@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818198a7eafa0198f53c79ff7d6d",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/0d848681ec3b42c7b0e283b6e03b70b7.docx",
+  "ossWordOfdPath": "prod/20250731/0d848681ec3b42c7b0e283b6e03b70b7.ofd",
+  "ossWordOfdSize": 179170,
+  "ossPdfPath": "prod/20250731/c433238a28fb436aa231656d55805089.pdf",
+  "ossPdfOfdPath": "prod/20250731/c433238a28fb436aa231656d55805089.ofd",
+  "ossPdfOfdSize": 4233846
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198f53c79ff7d6d",
+   "title": "青岛市气象灾害防御条例",
+   "gbrq": "2025-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb5212db0590",
+   "title": "青岛市气象灾害防御条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ebe0f42b91",
+   "title": "青岛市气象灾害防御条例",
+   "gbrq": "2013-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993bf67780440a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bf6238a4400",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市气象灾害防御条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bf64cc44405",
+   "title": "关于《青岛市气象灾害防御条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bf638554403",
+   "title": "关于《青岛市气象灾害防御条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-09-01",
+ "title": "青岛市气象灾害防御条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

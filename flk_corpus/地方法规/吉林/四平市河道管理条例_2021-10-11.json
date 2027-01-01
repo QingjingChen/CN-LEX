@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e008c43017e0523266f0bda",
+ "ossFile": {
+  "ossWordPath": "prod/20211011/0c165178a1104713ab1748b08b46929b.DOC",
+  "ossWordOfdPath": "prod/20211011/0c165178a1104713ab1748b08b46929b.ofd",
+  "ossWordOfdSize": 97539,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f74367f3c94246a5a7f9af927830f1c0",
+   "title": "四平市人民代表大会常务委员会关于修改《四平市河道管理条例》等两部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a175e7d2b25595",
+   "title": "四平市河道管理条例",
+   "gbrq": "2026-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e0523266f0bda",
+   "title": "四平市河道管理条例",
+   "gbrq": "2021-10-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e6c4949017e80570c970712",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4949017e8056c2170707",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4949017e8056decd070a",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e8056d1fe0737",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四平市人民代表大会常务委员会",
+ "gbrq": "2021-10-11",
+ "sxrq": "2021-11-01",
+ "title": "四平市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818186024e960186058093f80739",
+ "ossFile": {
+  "ossWordPath": "prod/20221213/f91c95a8a24a4cd6af8640f33e779c21.docx",
+  "ossWordOfdPath": "prod/20221213/f91c95a8a24a4cd6af8640f33e779c21.ofd",
+  "ossWordOfdSize": 203736,
+  "ossPdfPath": "prod/20221213/e3794485410b4c68a10ecbb1832da088.pdf",
+  "ossPdfOfdPath": "prod/20221213/e3794485410b4c68a10ecbb1832da088.ofd",
+  "ossPdfOfdSize": 477283
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862b08268b08c2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b07c99508a4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b07f1f108b0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b07de6b08aa",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "晋城市人民代表大会常务委员会",
+ "gbrq": "2022-12-13",
+ "sxrq": "2023-05-01",
+ "title": "晋城市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818b287dfc018b511d32204ca2",
+ "ossFile": {
+  "ossWordPath": "prod/20231007/0c94d3be9b1d48dcadf4130f71cb2aa5.docx",
+  "ossWordOfdPath": "prod/20231007/0c94d3be9b1d48dcadf4130f71cb2aa5.ofd",
+  "ossWordOfdSize": 192598,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "195803cbd8634ee1855ed86f6d007720",
+   "title": "巴彦淖尔市人民代表大会常务委员会关于修改《巴彦淖尔市集中式饮用水水源保护条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0572b02523bc1",
+   "title": "巴彦淖尔市乌梁素海流域生态保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b287dfc018b511d32204ca2",
+   "title": "巴彦淖尔市乌梁素海流域生态保护条例",
+   "gbrq": "2023-10-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bc9048ea652b2",
+   "title": "巴彦淖尔市第五届人民代表大会常务委员会公告第三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bc90498302a0a",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《巴彦淖尔市乌梁素海流域生态保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bc904a2762a0d",
+   "title": "关于《巴彦淖尔市乌梁素海流域生态保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc904aea4525a",
+   "title": "巴彦淖尔市人民代表大会法制委员会关于《巴彦淖尔市乌梁素海流域保护条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc904b38852bb",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《巴彦淖尔市乌梁素海流域生态保护条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "巴彦淖尔市人民代表大会常务委员会",
+ "gbrq": "2023-10-07",
+ "sxrq": "2023-11-01",
+ "title": "巴彦淖尔市乌梁素海流域生态保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

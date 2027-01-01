@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f9bd553a7f",
+ "ossFile": {
+  "ossWordPath": "prod/20110923/512ac7ba19a04cbd8a856e4379a280f6.doc",
+  "ossWordOfdPath": "prod/20110923/512ac7ba19a04cbd8a856e4379a280f6.ofd",
+  "ossWordOfdSize": 102701,
+  "ossPdfPath": "prod/20110923/4e2ca0e629c44a5580ddad74bd03884e.pdf",
+  "ossPdfOfdPath": "prod/20110923/4e2ca0e629c44a5580ddad74bd03884e.ofd",
+  "ossPdfOfdSize": 177845
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a8619ef017a8edc436a0e9f",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省公民献血条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081774c7a3d017765d47c2f0fac",
+   "title": "山西省农民专业合作社条例",
+   "gbrq": "2020-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f9bd553a7f",
+   "title": "山西省农民专业合作社条例",
+   "gbrq": "2011-09-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2011-09-23",
+ "sxrq": "2011-12-01",
+ "title": "山西省农民专业合作社条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

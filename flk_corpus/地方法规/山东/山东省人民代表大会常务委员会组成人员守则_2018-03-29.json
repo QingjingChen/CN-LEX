@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba6200715a0162e1caadd53b24",
+ "ossFile": {
+  "ossWordPath": "prod/20180329/b410148d9d1a436394ba3c5a5a79c832.docx",
+  "ossWordOfdPath": "prod/20180329/b410148d9d1a436394ba3c5a5a79c832.ofd",
+  "ossWordOfdSize": 90465,
+  "ossPdfPath": "prod/20180329/772fb41a6e154bf2a972fafe219c7e67.pdf",
+  "ossPdfOfdPath": "prod/20180329/772fb41a6e154bf2a972fafe219c7e67.ofd",
+  "ossPdfOfdSize": 2043426
+ },
+ "xgwj": [
+  {
+   "bbbs": "bf40e7792ba640d7b61d6077019898fe",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会议事规则》《山东省人民代表大会常务委员会组成人员守则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190c3bfc453311f",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0162e1caadd53b24",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2018-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612846b6e605d2",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-03-29",
+ "sxrq": "2018-03-29",
+ "title": "山东省人民代表大会常务委员会组成人员守则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

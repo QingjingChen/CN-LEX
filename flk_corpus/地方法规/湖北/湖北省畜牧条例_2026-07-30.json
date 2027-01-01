@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54ab801a040cfba074587",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/c1d1b8003cd8479e937f2fc6b20ab34e.docx",
+  "ossWordOfdPath": "prod/20260730/c1d1b8003cd8479e937f2fc6b20ab34e.ofd",
+  "ossWordOfdSize": 175094,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040cfba074587",
+   "title": "湖北省畜牧条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818160c35a0181611838e40288",
+   "title": "湖北省畜牧条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280f056d4f64",
+   "title": "湖北省畜牧条例",
+   "gbrq": "2014-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "923150ddaab647f385d88565fb3d33c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "24552cdcc42f47399c9fb6207d34560e",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fd7e8a390a54b24b9d2e172ac920a1d",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6dbd1f8adca5439eb9d8330e9b97ba33",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "91ba1e34ebca41958422211d81565192",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99e4809d222a4817bd77efeace6c2c0a",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省畜牧条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

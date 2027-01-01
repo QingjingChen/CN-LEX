@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8080816fbc57c10170a976ad544a4d",
+ "ossFile": {
+  "ossWordPath": "prod/20191113/d29854a24e3c4976bcbf63dda6a1a4fc.docx",
+  "ossWordOfdPath": "prod/20191113/d29854a24e3c4976bcbf63dda6a1a4fc.ofd",
+  "ossWordOfdSize": 117587,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816fbc57c10170a976ad544a4d",
+   "title": "深圳经济特区信息化建设条例",
+   "gbrq": "2019-11-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287b267b377d",
+   "title": "深圳经济特区信息化建设条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "33852d6307f443bdae3817e60049e215",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a2e5b1cda45242cb8d421b480e0cd502",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "774c605da9e3450bb2a6b4605293e0df",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人体器官捐献移植条例》等四十五项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ad5291fa7e443cb881fb3d530917323",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人体器官捐献移植条例》等四十五项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca7442f0a949480c8a9dc14932c03a0b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5411a837d1fd408cb8172a54cb8c73da",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b2f8128e4cc4ab3b6e3889f5ff75d0b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63d29206208548dba3b461a593e087d8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-11-13",
+ "sxrq": "2019-11-13",
+ "title": "深圳经济特区信息化建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

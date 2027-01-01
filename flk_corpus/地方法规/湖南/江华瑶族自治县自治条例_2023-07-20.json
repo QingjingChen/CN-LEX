@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818996dba401899bd90d0b5964",
+ "ossFile": {
+  "ossWordPath": "prod/20230720/20246fe30329486a9805dfb4518ff8ed.docx",
+  "ossWordOfdPath": "prod/20230720/20246fe30329486a9805dfb4518ff8ed.ofd",
+  "ossWordOfdSize": 190457,
+  "ossPdfPath": "prod/20230720/d4a4304e750e4ae6b1cebba026b4fa64.pdf",
+  "ossPdfOfdPath": "prod/20230720/d4a4304e750e4ae6b1cebba026b4fa64.ofd",
+  "ossPdfOfdSize": 4562927
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818996dba401899bd90d0b5964",
+   "title": "江华瑶族自治县自治条例",
+   "gbrq": "2023-07-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286e92432cc9",
+   "title": "江华瑶族自治县自治条例",
+   "gbrq": "2005-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e64ad4fd327da",
+   "title": "江华瑶族自治县第十八届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ec592ba0c49cc",
+   "title": "江华瑶族自治县人民代表大会关于修改《江华瑶族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e64ad616f27e0",
+   "title": "江华瑶族自治县人民代表大会关于修改《江华瑶族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e64ad3790271e",
+   "title": "湖南省人民代表大会常务委员会关于批准《江华瑶族自治县人民代表大会关于修改〈江华瑶族自治县自治条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e64ad432f2723",
+   "title": "关于《江华瑶族自治县人民代表大会关于修改〈江华瑶族自治县自治条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e64ad3d582720",
+   "title": "湖南省人民代表大会民族华侨外事委员会关于《江华瑶族自治县人民代表大会关于修改〈江华瑶族自治县自治条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江华瑶族自治县人民代表大会",
+ "gbrq": "2023-07-20",
+ "sxrq": "2023-08-01",
+ "title": "江华瑶族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

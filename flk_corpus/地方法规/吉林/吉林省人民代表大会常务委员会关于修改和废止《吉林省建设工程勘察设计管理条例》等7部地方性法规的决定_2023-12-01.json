@@ -1,0 +1,77 @@
+{
+ "bbbs": "d5bfc9afe02d4fbe9a733b6e9a45d74b",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/8bbc9a5089d0476198d07dc94f7bfd5e.docx",
+  "ossWordOfdPath": "prod/20231201/8bbc9a5089d0476198d07dc94f7bfd5e.ofd",
+  "ossWordOfdSize": 213630,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018ca91680ab2a0f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca9166a992a1b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca916551f2a17",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127d448c9135e",
+   "title": "吉林省建设工程勘察设计管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128518e621148",
+   "title": "吉林省实施《中华人民共和国行政处罚法》若干规定"
+  },
+  {
+   "bbbs": "ff80818186024df301860fdf9beb5a0e",
+   "title": "吉林省道路运输条例"
+  },
+  {
+   "bbbs": "ff8081817e5817ac017e753d05922388",
+   "title": "吉林省无规定动物疫病区建设管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e009e11ef5",
+   "title": "吉林省城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "ff8081817dc68a44017dd5b38d0616dc",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例"
+  },
+  {
+   "bbbs": "ff80818185e7f7ab0186019068271b17",
+   "title": "吉林省城市公共客运管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2023-12-01",
+ "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省建设工程勘察设计管理条例》等7部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

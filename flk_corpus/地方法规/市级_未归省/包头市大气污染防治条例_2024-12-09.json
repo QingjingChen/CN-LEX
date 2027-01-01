@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181927f0e7b0193fd6fa3037bd2",
+ "ossFile": {
+  "ossWordPath": "prod/20241209/958e31e2239a43f1a6173c1a043ffb76.docx",
+  "ossWordOfdPath": "prod/20241209/958e31e2239a43f1a6173c1a043ffb76.ofd",
+  "ossWordOfdSize": 162117,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e27bba217c294cf9bfc4194f7a76543a",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市大气污染防治条例》等9件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056d9f6d034df",
+   "title": "包头市大气污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193fd6fa3037bd2",
+   "title": "包头市大气污染防治条例",
+   "gbrq": "2024-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0173f15fdddc4591",
+   "title": "包头市大气污染防治条例",
+   "gbrq": "2018-06-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612871a2f42fb3",
+   "title": "包头市大气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019416c989dd1c9b",
+   "title": "包头市第十六届人民代表大会常务委员会公告第二十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019416c99e831bd5",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《包头市大气污染防治条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019416c9b3fc1ca4",
+   "title": "关于《包头市大气污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019416c9c9c11ca9",
+   "title": "包头市人民代表大会法制委员会关于《包头市大气污染防治条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b17131ab306b4a589ec4036a10d1d10d",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《包头市大气污染防治条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2024-12-09",
+ "sxrq": "2025-01-01",
+ "title": "包头市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818180a12d018194fe4dc1327d",
+ "ossFile": {
+  "ossWordPath": "prod/20220428/400cff514a7c4f2b8b409a3d0ae19f26.docx",
+  "ossWordOfdPath": "prod/20220428/400cff514a7c4f2b8b409a3d0ae19f26.ofd",
+  "ossWordOfdSize": 109497,
+  "ossPdfPath": "prod/20220428/c775d07a28414d1f8ffac5803a02fbe0.pdf",
+  "ossPdfOfdPath": "prod/20220428/c775d07a28414d1f8ffac5803a02fbe0.ofd",
+  "ossPdfOfdSize": 575951
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818180a12d018194fe4dc1327d",
+   "title": "云南省西双版纳傣族自治州自然保护区管理条例",
+   "gbrq": "2022-04-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016b91ade5232786",
+   "title": "云南省西双版纳傣族自治州自然保护区管理条例",
+   "gbrq": "2019-04-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818268074901826c76ac7e00a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c76c56100a8",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c76401d00a2",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c76790e00a4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501826c765dc11901",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西双版纳傣族自治州人民代表大会",
+ "gbrq": "2022-04-28",
+ "sxrq": "2022-05-01",
+ "title": "云南省西双版纳傣族自治州自然保护区管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

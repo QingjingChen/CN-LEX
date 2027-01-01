@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181971b83ab0197521056be39e6",
+ "ossFile": {
+  "ossWordPath": "prod/20250519/a6336514fd2d4d8ea2341ecf52f8b561.docx",
+  "ossWordOfdPath": "prod/20250519/a6336514fd2d4d8ea2341ecf52f8b561.ofd",
+  "ossWordOfdSize": 155719,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197521056be39e6",
+   "title": "安徽省拥军优属条例",
+   "gbrq": "2025-05-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288e576c44ae",
+   "title": "安徽省拥军优属条例",
+   "gbrq": "2017-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612844a5890410",
+   "title": "安徽省拥军优属条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019754011eb21989",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401975401021d12a2",
+   "title": "关于《安徽省拥军优属条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197540108c112a6",
+   "title": "关于《安徽省拥军优属条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001975400f8b6197c",
+   "title": "关于《安徽省拥军优属条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197540113a21981",
+   "title": "关于《安徽省拥军优属条例（修订草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-05-19",
+ "sxrq": "2025-08-01",
+ "title": "安徽省拥军优属条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

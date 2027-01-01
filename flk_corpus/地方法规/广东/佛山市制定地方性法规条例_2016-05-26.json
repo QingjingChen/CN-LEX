@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127eb17ee2aa7",
+ "ossFile": {
+  "ossWordPath": "prod/20160526/5847b2b53b9a471ab39f0448ba9aff94.docx",
+  "ossWordOfdPath": "prod/20160526/5847b2b53b9a471ab39f0448ba9aff94.ofd",
+  "ossWordOfdSize": 133465,
+  "ossPdfPath": "prod/20160526/4356435f73c04f43922bb0eedbd531d4.pdf",
+  "ossPdfOfdPath": "prod/20160526/4356435f73c04f43922bb0eedbd531d4.ofd",
+  "ossPdfOfdSize": 4202005
+ },
+ "xgwj": [
+  {
+   "bbbs": "8abbbf77a3cf43feac750fcf45f70d49",
+   "title": "佛山市人民代表大会常务委员会关于修改《佛山市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101921cfa76ed692f",
+   "title": "佛山市制定地方性法规条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127eb17ee2aa7",
+   "title": "佛山市制定地方性法规条例",
+   "gbrq": "2016-05-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会",
+ "gbrq": "2016-05-26",
+ "sxrq": "2016-05-26",
+ "title": "佛山市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

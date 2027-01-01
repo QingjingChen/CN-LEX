@@ -1,0 +1,42 @@
+{
+ "bbbs": "4028abcc61277793016128359976758d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/7b82bcfb1a004d3bb08e3e2f4f8a317a.docx",
+  "ossWordOfdPath": "prod/19700101/7b82bcfb1a004d3bb08e3e2f4f8a317a.ofd",
+  "ossWordOfdSize": 133742,
+  "ossPdfPath": "prod/19700101/59ff355cb87d4f9ab3388efae7e33f53.pdf",
+  "ossPdfOfdPath": "prod/19700101/59ff355cb87d4f9ab3388efae7e33f53.ofd",
+  "ossPdfOfdSize": 1832331
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a24e3fb1f06789",
+   "title": "陕西省档案条例",
+   "gbrq": "2026-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d01743413e92f7cff",
+   "title": "陕西省档案条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128359976758d",
+   "title": "陕西省档案条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省档案条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

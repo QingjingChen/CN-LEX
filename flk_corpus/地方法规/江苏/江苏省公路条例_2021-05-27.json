@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817a332fe2017a3688323f01df",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/875ed3ab61e74e938f6842fe8c1e7c5b.docx",
+  "ossWordOfdPath": "prod/20210527/875ed3ab61e74e938f6842fe8c1e7c5b.ofd",
+  "ossWordOfdSize": 205876,
+  "ossPdfPath": "prod/20210527/5719895801d14b0c9077eaa701bf83a5.PDF",
+  "ossPdfOfdPath": "prod/20210527/5719895801d14b0c9077eaa701bf83a5.ofd",
+  "ossPdfOfdSize": 9420358
+ },
+ "xgwj": [
+  {
+   "bbbs": "b45e8b866aee4e47b0c14a2043d7d577",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c3c8baca3b7c",
+   "title": "江苏省公路条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a332fe2017a3688323f01df",
+   "title": "江苏省公路条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba692e7f820169c31a2e936be0",
+   "title": "江苏省公路条例",
+   "gbrq": "2012-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a40fd38030b24",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a40fd3a0e0b28",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a40fd3c720b2b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a40fd3ea90b2d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a40fd3fe50b9b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-08-01",
+ "title": "江苏省公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285cffcd1c3a",
+ "ossFile": {
+  "ossWordPath": "prod/20140731/6680df82cc6c489c8a314eee1e7e1363.docx",
+  "ossWordOfdPath": "prod/20140731/6680df82cc6c489c8a314eee1e7e1363.ofd",
+  "ossWordOfdSize": 161053,
+  "ossPdfPath": "prod/20140731/9ffb0cf1defa4a61bffb99ee374048c2.pdf",
+  "ossPdfOfdPath": "prod/20140731/9ffb0cf1defa4a61bffb99ee374048c2.ofd",
+  "ossPdfOfdSize": 286125
+ },
+ "xgwj": [
+  {
+   "bbbs": "94997d7da98646908bea4d7305feeea5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816facb59c016fb271854f0a56",
+   "title": "湖北省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285cffcd1c3a",
+   "title": "湖北省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2014-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2014-07-31",
+ "sxrq": "2014-09-01",
+ "title": "湖北省实施《中华人民共和国村民委员会组织法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

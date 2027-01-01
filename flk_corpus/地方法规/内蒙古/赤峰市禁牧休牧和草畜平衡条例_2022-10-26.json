@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181844230ec01853f3715672ee8",
+ "ossFile": {
+  "ossWordPath": "prod/20221026/28ada2e3d8624be596df46af96de52df.doc",
+  "ossWordOfdPath": "prod/20221026/28ada2e3d8624be596df46af96de52df.ofd",
+  "ossWordOfdSize": 94044,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8c68000f1a40444a858c4f1bf2d5c955",
+   "title": "赤峰市人民代表大会常务委员会关于修改《赤峰市扬尘污染防治条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0570d50147b6e",
+   "title": "赤峰市禁牧休牧和草畜平衡条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01853f3715672ee8",
+   "title": "赤峰市禁牧休牧和草畜平衡条例",
+   "gbrq": "2022-10-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282eb9917223",
+   "title": "赤峰市禁牧休牧和草畜平衡条例",
+   "gbrq": "2017-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181864a604c01865433af2c03fa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a6107018654335a1d03f2",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a610701865433c1e503fc",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a614001865433cf5003dc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a614001865433df9203dd",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a614001865433ef6a03e1",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赤峰市人民代表大会常务委员会",
+ "gbrq": "2022-10-26",
+ "sxrq": "2022-10-26",
+ "title": "赤峰市禁牧休牧和草畜平衡条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e351302252",
+ "ossFile": {
+  "ossWordPath": "prod/19951121/9e08e3fa0fb84600941581762f9ee0f7.docx",
+  "ossWordOfdPath": "prod/19951121/9e08e3fa0fb84600941581762f9ee0f7.ofd",
+  "ossWordOfdSize": 63660,
+  "ossPdfPath": "prod/19951121/074b9822ef094640a9b5f8af5fe075dc.pdf",
+  "ossPdfOfdPath": "prod/19951121/074b9822ef094640a9b5f8af5fe075dc.ofd",
+  "ossPdfOfdSize": 1327881
+ },
+ "xgwj": [
+  {
+   "bbbs": "89152f6df91a4400b1c07e5b507210ce",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101920aa60c153b76",
+   "title": "江西省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e351302252",
+   "title": "江西省人民代表大会常务委员会组成人员守则",
+   "gbrq": "1995-11-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "1995-11-21",
+ "sxrq": null,
+ "title": "江西省人民代表大会常务委员会组成人员守则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c73c3b0815",
+ "ossFile": {
+  "ossWordPath": "prod/19940715/726a17c7bf2240098ea2320e17258d82.docx",
+  "ossWordOfdPath": "prod/19940715/726a17c7bf2240098ea2320e17258d82.ofd",
+  "ossWordOfdSize": 73985,
+  "ossPdfPath": "prod/19940715/0e6f7059c69d49f5b6ec9f71037c0300.pdf",
+  "ossPdfOfdPath": "prod/19940715/0e6f7059c69d49f5b6ec9f71037c0300.ofd",
+  "ossPdfOfdSize": 3169583
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cbc73b2017cc04913cf00bd",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省促进科学技术进步条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301766aaf47e07e87",
+   "title": "广东省房地产评估条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c73c3b0815",
+   "title": "广东省房地产评估条例",
+   "gbrq": "1994-07-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "1994-07-15",
+ "sxrq": null,
+ "title": "广东省房地产评估条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

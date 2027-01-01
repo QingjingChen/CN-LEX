@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818d0c93b6018d116d071a1cbd",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/2415a685e06d4ff1bd7c474386c72542.docx",
+  "ossWordOfdPath": "prod/20231129/2415a685e06d4ff1bd7c474386c72542.ofd",
+  "ossWordOfdSize": 129642,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d116d071a1cbd",
+   "title": "贵州省计量监督管理条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f1276019300ede49747a3",
+   "title": "贵州省计量监督管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d97af21862",
+   "title": "贵州省计量监督管理条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019375fe64583b15",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019375fe08403ba9",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019375fe4fe03bb2",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019375fe78c53bbb",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省计量监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "2f5a5786b5d84bf9b5b6c3e04eff3a80",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/ead44c2b9aea4cb8a54bfed7487c422b.doc",
+  "ossWordOfdPath": "prod/20220330/ead44c2b9aea4cb8a54bfed7487c422b.ofd",
+  "ossWordOfdSize": 89624,
+  "ossPdfPath": "prod/20220330/381817c3f42c47dfab6ea729b0aa422a.pdf",
+  "ossPdfOfdPath": "prod/20220330/381817c3f42c47dfab6ea729b0aa422a.ofd",
+  "ossPdfOfdSize": 736918
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501824339d560067a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501824339ed60067e",
+   "title": "对《关于修改〈天津市绿化条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182433a06760680",
+   "title": "关于《关于修改〈天津市绿化条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec00f685769d6",
+   "title": "天津市绿化条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "天津市人民代表大会常务委员会关于修改《天津市绿化条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

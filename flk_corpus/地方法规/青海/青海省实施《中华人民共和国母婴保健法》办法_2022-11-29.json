@@ -1,0 +1,100 @@
+{
+ "bbbs": "ff80818185c967e20185cd3a645130ff",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/fffda485b9234e1c9c97d45141d82ad7.docx",
+  "ossWordOfdPath": "prod/20221129/fffda485b9234e1c9c97d45141d82ad7.ofd",
+  "ossWordOfdSize": 130271,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60c2845581464d71977fbc7858e52227",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601943af2f509522c",
+   "title": "青海省实施《中华人民共和国母婴保健法》办法",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185c967e20185cd3a645130ff",
+   "title": "青海省实施《中华人民共和国母婴保健法》办法",
+   "gbrq": "2022-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba7420174103d11ce5b14",
+   "title": "青海省实施《中华人民共和国母婴保健法》办法",
+   "gbrq": "2020-07-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaf6d1fb7284",
+   "title": "青海省实施《中华人民共和国母婴保健法》办法",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280fbb9c502c",
+   "title": "青海省实施《中华人民共和国母婴保健法》办法",
+   "gbrq": "2002-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185fce0dbaf4b63",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fcdfc5634af7",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省邮政条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185fce1317f4b6a",
+   "title": "关于《青海省邮政条例》等五部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fce0fa754b12",
+   "title": "青海省人大法制委员会关于《〈青海省邮政条例〉等五部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fce117ed4b15",
+   "title": "青海省人大教科文卫委员会关于《青海省人民政府关于提请审议〈青海省邮政条例〉等五部地方性法规修正案（草案）的议案》中教科文卫方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2022-11-29",
+ "title": "青海省实施《中华人民共和国母婴保健法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817b2f490f017b32e815f90467",
+ "ossFile": {
+  "ossWordPath": "prod/20210610/12eb4212634f4ea79107172d5a0e6be4.doc",
+  "ossWordOfdPath": "prod/20210610/12eb4212634f4ea79107172d5a0e6be4.ofd",
+  "ossWordOfdSize": 157161,
+  "ossPdfPath": "prod/20210610/d6eecce9fce94fc6bdebabd1dfb4d8f5.pdf",
+  "ossPdfOfdPath": "prod/20210610/d6eecce9fce94fc6bdebabd1dfb4d8f5.ofd",
+  "ossPdfOfdSize": 596722
+ },
+ "xgwj": [
+  {
+   "bbbs": "61303fc76e674076a01be48cd08d5ba5",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932ad0c9b00be8",
+   "title": "大连市供热用热条例",
+   "gbrq": "2024-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b2f490f017b32e815f90467",
+   "title": "大连市供热用热条例",
+   "gbrq": "2021-06-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e18101727e4f84247f19",
+   "title": "大连市供热用热条例",
+   "gbrq": "2020-04-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8a7d43947",
+   "title": "大连市供热用热条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af243ed017b4dcf3af1206d",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市物业管理条例》等5件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b4dcf3b401fd0",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市物业管理条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dcf34f62062",
+   "title": "关于修改《大连市物业管理条例》等5件地方性法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dcf37cb2068",
+   "title": "关于《大连市物业管理条例等5件地方性法规修正案（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dcf38b8206a",
+   "title": "关于修改《大连市物业管理条例》等5件地方性法规的决定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b4dcf359a2042",
+   "title": "关于《大连市物业管理条例等5件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2021-06-10",
+ "sxrq": "2021-06-10",
+ "title": "大连市供热用热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

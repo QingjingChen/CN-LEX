@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280edd3a4f37",
+ "ossFile": {
+  "ossWordPath": "prod/20110526/732e1f728b24427399abc9984d0187a1.docx",
+  "ossWordOfdPath": "prod/20110526/732e1f728b24427399abc9984d0187a1.ofd",
+  "ossWordOfdSize": 144653,
+  "ossPdfPath": "prod/20110526/edb08b7b5ff84964bb5c5fb7d4cf48b3.pdf",
+  "ossPdfOfdPath": "prod/20110526/edb08b7b5ff84964bb5c5fb7d4cf48b3.ofd",
+  "ossPdfOfdSize": 261466
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017bed82ef640530",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及优化营商环境省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b826c87017b86f076b6094d",
+   "title": "湖北省企业国有资产监督管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280edd3a4f37",
+   "title": "湖北省企业国有资产监督管理条例",
+   "gbrq": "2011-05-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2011-05-26",
+ "sxrq": null,
+ "title": "湖北省企业国有资产监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

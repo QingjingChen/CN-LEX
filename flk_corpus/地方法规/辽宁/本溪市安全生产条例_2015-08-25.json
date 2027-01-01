@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181927f09310193cecd57071143",
+ "ossFile": {
+  "ossWordPath": "prod/20150825/c82ad3add3c44d19aea48764be10e76a.docx",
+  "ossWordOfdPath": "prod/20150825/c82ad3add3c44d19aea48764be10e76a.ofd",
+  "ossWordOfdSize": 156990,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01933e1a0b8b2b69",
+   "title": "本溪市安全生产条例",
+   "gbrq": "2024-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193cecd57071143",
+   "title": "本溪市安全生产条例",
+   "gbrq": "2015-08-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612803166144bc",
+   "title": "本溪市安全生产条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193de37f27a6ae3",
+   "title": "关于修改《本溪市殡葬管理条例》和《本溪市安全生产条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193de377f506b49",
+   "title": "本溪市人民代表大会常务委员会关于修改《本溪市殡葬管理条例》和《本溪市安全生产条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193de37dddf6adf",
+   "title": "本溪市人民代表大会常务委员会关于修改《本溪市殡葬管理条例》和《本溪市安全生产条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "本溪市人民代表大会常务委员会",
+ "gbrq": "2015-08-25",
+ "sxrq": "2015-08-25",
+ "title": "本溪市安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818187c29b500188099ce3a363d9",
+ "ossFile": {
+  "ossWordPath": "prod/20200110/6c848f85bfb64b9a83dd4053101dbb75.docx",
+  "ossWordOfdPath": "prod/20200110/6c848f85bfb64b9a83dd4053101dbb75.ofd",
+  "ossWordOfdSize": 161316,
+  "ossPdfPath": "prod/20200110/a96b2a9c32544fc5b08175a129017758.pdf",
+  "ossPdfOfdPath": "prod/20200110/a96b2a9c32544fc5b08175a129017758.ofd",
+  "ossPdfOfdSize": 673339
+ },
+ "xgwj": [
+  {
+   "bbbs": "c8cba5447a584441ba41d42be300e674",
+   "title": "黔南布依族苗族自治州人民代表大会常务委员会关于修改《黔南布依族苗族自治州樟江流域保护条例》、《黔南布依族苗族自治州涟江流域保护条例》部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0663a3c3516ac",
+   "title": "黔南布依族苗族自治州涟江流域保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500188099ce3a363d9",
+   "title": "黔南布依族苗族自治州涟江流域保护条例",
+   "gbrq": "2020-01-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018ebdfd0d3e44ff",
+   "title": "《黔南布依族苗族自治州涟江流域保护条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ebdfd5da14505",
+   "title": "贵州省人民代表大会常务委员会关于批准《黔南布依族苗族自治州涟江流域保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ebdfd6e7f464b",
+   "title": "关于《黔南布依族苗族自治州涟江流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ebdfd20304641",
+   "title": "关于《黔南布依族苗族自治州涟江流域保护条例》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ebdfd46e74647",
+   "title": "贵州省人民代表大会民族宗教委员会关于《黔南布依族苗族自治州涟江流域保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ebdfd83e64520",
+   "title": "关于《黔南布依族苗族自治州涟江流域保护条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黔南布依族苗族自治州人民代表大会常务委员会",
+ "gbrq": "2020-01-10",
+ "sxrq": "2020-03-01",
+ "title": "黔南布依族苗族自治州涟江流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

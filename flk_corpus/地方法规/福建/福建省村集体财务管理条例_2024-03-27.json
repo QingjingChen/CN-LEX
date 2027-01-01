@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818e750aac018f0a1f369c6645",
+ "ossFile": {
+  "ossWordPath": "prod/20240327/c2b40030aeb041ab98f1df2191fad4f1.docx",
+  "ossWordOfdPath": "prod/20240327/c2b40030aeb041ab98f1df2191fad4f1.ofd",
+  "ossWordOfdSize": 152304,
+  "ossPdfPath": "prod/20240327/f5fc0dacf366423fb8f297f5f3b03d6f.pdf",
+  "ossPdfOfdPath": "prod/20240327/f5fc0dacf366423fb8f297f5f3b03d6f.ofd",
+  "ossPdfOfdSize": 282932
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750aac018f0a1f369c6645",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": "2024-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178fcf577354b8c",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612805fc4047a9",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f13b8cbb9721d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f18feb74076a9",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》《福建省土地监察条例》两项涉及行政复议的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fb98c3da14fc3",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》《福建省土地监察条例》两项涉及行政复议的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f13b8d24f7192",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f13b8dfcf7197",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f13b8d9d37222",
+   "title": "关于《〈福建省村集体财务管理条例〉〈福建省土地监察条例〉两项涉及行政复议的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2024-03-27",
+ "sxrq": "2024-03-27",
+ "title": "福建省村集体财务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

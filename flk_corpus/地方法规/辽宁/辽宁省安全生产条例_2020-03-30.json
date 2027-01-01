@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808171e9e181017202ee80233359",
+ "ossFile": {
+  "ossWordPath": "prod/20200330/04514f2ee48f49c6a12c9d13fe32d8da.doc",
+  "ossWordOfdPath": "prod/20200330/04514f2ee48f49c6a12c9d13fe32d8da.ofd",
+  "ossWordOfdSize": 204443,
+  "ossPdfPath": "prod/20200330/41d547c8a2cc41a19e4ae9aba9dc032a.pdf",
+  "ossPdfOfdPath": "prod/20200330/41d547c8a2cc41a19e4ae9aba9dc032a.ofd",
+  "ossPdfOfdSize": 742834
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818a21e8b2018c2316c5600ce0",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省食品安全条例》等10件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197969709c85938",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a5d0018113f6c3b30de1",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2022-04-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e181017202ee80233359",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2020-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016ae96a6c2e138e",
+   "title": "辽宁省安全生产条例",
+   "gbrq": "2017-01-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-03-30",
+ "sxrq": "2020-03-30",
+ "title": "辽宁省安全生产条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/516e76cb0e9f489c874a806c8b51cef7.docx",
+  "ossWordOfdPath": "prod/20251126/516e76cb0e9f489c874a806c8b51cef7.ofd",
+  "ossWordOfdSize": 127806,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f146d67ca9d44cad951c983a41bfc185",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0b4610c0cd0d47f486ed9eb3c4f13b51",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1d153758bc24df6bcaffed1728fafe0",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d833e7a6c5f468ab9025a570e7f9efb",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181844232f70185392545ff0461",
+   "title": "江西省未成年人保护条例"
+  },
+  {
+   "bbbs": "ff80818191d62db001920ac984aa24a4",
+   "title": "江西省专利促进条例"
+  },
+  {
+   "bbbs": "ff808181907351a501913523e9a672f9",
+   "title": "江西省物业管理条例"
+  },
+  {
+   "bbbs": "ff80818191d616940191d9a1331a08c3",
+   "title": "江西省旅游条例"
+  },
+  {
+   "bbbs": "ff80818191d60d410191d99af11508ae",
+   "title": "江西省河道采砂管理条例"
+  },
+  {
+   "bbbs": "ff80818191d62db00191d997995d07d1",
+   "title": "江西省促进散装水泥和预拌混凝土发展条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-12-01",
+ "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

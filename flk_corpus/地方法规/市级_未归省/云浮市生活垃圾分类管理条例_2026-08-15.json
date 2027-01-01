@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a2107fb38f0948",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/6279ff9be15d46838d3eabd015940a96.docx",
+  "ossWordOfdPath": "prod/20260815/6279ff9be15d46838d3eabd015940a96.ofd",
+  "ossWordOfdSize": 147771,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a2107fb38f0948",
+   "title": "云浮市生活垃圾分类管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818a22132f018a6eecdb5b2b28",
+   "title": "云浮市生活垃圾分类管理条例",
+   "gbrq": "2023-08-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a61646f75b26432fbe27d36fb1104e6c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b4fd2394df494562a7a84ae2eeb439f5",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7aa83f831586420baefac0aa756555eb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a2a094768d0448fb85689a3409550892",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4fa7466d34a64602961dc998d294268f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "云浮市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808172b5fee80172c65a1d04085a",
+ "ossFile": {
+  "ossWordPath": "prod/20181217/b6a24856f76f4340942bb66dca46e59b.doc",
+  "ossWordOfdPath": "prod/20181217/b6a24856f76f4340942bb66dca46e59b.ofd",
+  "ossWordOfdSize": 138695,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "af4494515ab84b82865af41d156c9b41",
+   "title": "邯郸市人民代表大会常务委员会关于废止《邯郸市减少污染物排放条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5fee80172c65a1d04085a",
+   "title": "邯郸市减少污染物排放条例",
+   "gbrq": "2018-12-17",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f26b5ba017f2fac43746b66",
+   "title": "邯郸市减少污染物排放条例",
+   "gbrq": "2014-06-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fbf1364450664",
+   "title": "公告〔2018〕第5号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fbf13690a2a27",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市减少污染物排放条例》和《邯郸市城市绿化条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fbf1377f42a2c",
+   "title": "河北省人民代表大会常务委员会关于批准《邯郸市人民代表大会常务委员会关于修改〈邯郸市减少污染物排放条例〉和〈邯郸市城市绿化条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fbf1372c52a2a",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市减少污染物排放条例》和《邯郸市城市绿化条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2018-12-17",
+ "sxrq": "2018-12-17",
+ "title": "邯郸市减少污染物排放条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

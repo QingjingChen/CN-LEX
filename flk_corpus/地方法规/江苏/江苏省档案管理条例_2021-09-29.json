@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817cbadfae017cc9ba947f41a5",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/40cc30b1e36e49cd8a26b9e9c8d38b5d.doc",
+  "ossWordOfdPath": "prod/20210929/40cc30b1e36e49cd8a26b9e9c8d38b5d.ofd",
+  "ossWordOfdSize": 136084,
+  "ossPdfPath": "prod/20210929/26b416653de44d0ebecd6f3702d322a6.PDF",
+  "ossPdfOfdPath": "prod/20210929/26b416653de44d0ebecd6f3702d322a6.ofd",
+  "ossPdfOfdSize": 3721310
+ },
+ "xgwj": [
+  {
+   "bbbs": "b45e8b866aee4e47b0c14a2043d7d577",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c3c709b03b6d",
+   "title": "江苏省档案管理条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbadfae017cc9ba947f41a5",
+   "title": "江苏省档案管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161289080fc471f",
+   "title": "江苏省档案管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128390b297883",
+   "title": "江苏省档案管理条例",
+   "gbrq": "2003-04-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d091f2a736771",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d044a18017d091f41bc68e2",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d091f31a96775",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d091f3ab76fef",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省档案管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

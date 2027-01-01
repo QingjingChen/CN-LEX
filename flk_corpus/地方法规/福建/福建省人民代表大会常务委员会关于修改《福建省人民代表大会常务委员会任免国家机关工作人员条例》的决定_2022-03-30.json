@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80818181a8104b0181db60ff331786",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/a0a685111710485c849995bc007df17f.docx",
+  "ossWordOfdPath": "prod/20220330/a0a685111710485c849995bc007df17f.ofd",
+  "ossWordOfdSize": 55770,
+  "ossPdfPath": "prod/20220330/e593f8cbe2664e078e8e74e5ed7c2c40.pdf",
+  "ossPdfOfdPath": "prod/20220330/e593f8cbe2664e078e8e74e5ed7c2c40.ofd",
+  "ossPdfOfdSize": 152029
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181db6187be1f17",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181db615a721f12",
+   "title": "关于《福建省人民代表大会常务委员会任免国家机关工作人员条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181db6146091e9d",
+   "title": "关于《福建省人民代表大会常务委员会任免国家机关工作人员条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081713927d101718726e73d6444",
+   "title": "福建省人民代表大会常务委员会任免国家机关工作人员条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "福建省人民代表大会常务委员会关于修改《福建省人民代表大会常务委员会任免国家机关工作人员条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

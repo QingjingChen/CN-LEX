@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818191d60d410191d9d30c050b0b",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/89734ca8d42140e2b5422fd1d738f4ae.docx",
+  "ossWordOfdPath": "prod/20191127/89734ca8d42140e2b5422fd1d738f4ae.ofd",
+  "ossWordOfdSize": 247490,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "375f793c39a940abbf8b19f624c51c0f",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省大气污染防治条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181905e6917019072bfd0753c9b",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d30c050b0b",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128092c0d4b15",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db55220191e00e4e6e02a2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d019231ec9811207f",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e00e27ec050d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191e00e147b02d3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e00e002a0508",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "江西省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

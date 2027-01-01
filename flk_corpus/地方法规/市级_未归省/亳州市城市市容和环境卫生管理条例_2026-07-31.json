@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a08507619810e4",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/a07a09f1eafc4765ba6981d5ded079cc.docx",
+  "ossWordOfdPath": "prod/20260731/a07a09f1eafc4765ba6981d5ded079cc.ofd",
+  "ossWordOfdSize": 180057,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08507619810e4",
+   "title": "亳州市城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96e213d25016e24d7fe8b0049",
+   "title": "亳州市城市市容和环境卫生管理条例",
+   "gbrq": "2019-10-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "60da318a475e499b8630d4d45f573478",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1dd83cb044204509897992b062c22273",
+   "title": "亳州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3ba035e2d2fe440d87068f29a965eb0a",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3807caf7a2a4473cab8513cbd60ba8eb",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dba75fc76da14dd291a89a83977ed5cb",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "099b675a0aee440d9bffb3821944fb81",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "亳州市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

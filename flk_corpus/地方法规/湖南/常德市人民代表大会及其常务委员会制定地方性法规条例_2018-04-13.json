@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba64fa8206016518ae2dcb0083",
+ "ossFile": {
+  "ossWordPath": "prod/20180413/e75a7f61bfdf483f9e53fb0d9480dfc5.doc",
+  "ossWordOfdPath": "prod/20180413/e75a7f61bfdf483f9e53fb0d9480dfc5.ofd",
+  "ossWordOfdSize": 111849,
+  "ossPdfPath": "prod/20180413/f948251e6c3740cb84d75a7688c35ebc.pdf",
+  "ossPdfOfdPath": "prod/20180413/f948251e6c3740cb84d75a7688c35ebc.ofd",
+  "ossPdfOfdSize": 400490
+ },
+ "xgwj": [
+  {
+   "bbbs": "57d651e7e8014ff1b3cd2beb5c6568fa",
+   "title": "常德市人民代表大会常务委员会关于修改《常德市人民代表大会及其常务委员会制定地方性法规条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c996b019a962b063a5208",
+   "title": "常德市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2025-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba64fa8206016518ae2dcb0083",
+   "title": "常德市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2018-04-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常德市人民代表大会",
+ "gbrq": "2018-04-13",
+ "sxrq": "2018-05-01",
+ "title": "常德市人民代表大会及其常务委员会制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

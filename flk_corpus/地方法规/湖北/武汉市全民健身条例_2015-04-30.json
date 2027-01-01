@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128090ea84af7",
+ "ossFile": {
+  "ossWordPath": "prod/20150430/2f9f6e9c316448cc9846df89574af536.docx",
+  "ossWordOfdPath": "prod/20150430/2f9f6e9c316448cc9846df89574af536.ofd",
+  "ossWordOfdSize": 123972,
+  "ossPdfPath": "prod/20150430/1f87ec59efe641fc866bd8225c776705.pdf",
+  "ossPdfOfdPath": "prod/20150430/1f87ec59efe641fc866bd8225c776705.ofd",
+  "ossPdfOfdSize": 18552945
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981cf0ec01982fffc181531a",
+   "title": "武汉市全民健身条例",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128090ea84af7",
+   "title": "武汉市全民健身条例",
+   "gbrq": "2015-04-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2015-04-30",
+ "sxrq": null,
+ "title": "武汉市全民健身条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

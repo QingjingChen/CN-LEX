@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819e48b493019eca1396963bee",
+ "ossFile": {
+  "ossWordPath": "prod/20260528/f001175644744b4b996845accbe2f483.docx",
+  "ossWordOfdPath": "prod/20260528/f001175644744b4b996845accbe2f483.ofd",
+  "ossWordOfdSize": 218604,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "1892d94be7c64e9483432c489b8cae73",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a065a9be3ca447cf82deaabeee6b455d",
+   "title": "关于《河北省种业条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b1a6a08058794da4935e83f9b479357d",
+   "title": "关于《河北省种业条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "62b9ebd986944675b15c90315909aa03",
+   "title": "关于《河北省种业条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "212f87c3bc6b439586e457471555b7e1",
+   "title": "关于《河北省种业条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-05-28",
+ "sxrq": "2026-09-01",
+ "title": "河北省种业条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

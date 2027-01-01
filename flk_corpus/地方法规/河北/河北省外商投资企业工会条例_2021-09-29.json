@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb22c4fc5aa3",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/93dbcfd785b342488734a4956cbbec77.docx",
+  "ossWordOfdPath": "prod/20210929/93dbcfd785b342488734a4956cbbec77.ofd",
+  "ossWordOfdSize": 105505,
+  "ossPdfPath": "prod/20210929/d59d2418e5f14188b5de8a6692f84e46.pdf",
+  "ossPdfOfdPath": "prod/20210929/d59d2418e5f14188b5de8a6692f84e46.ofd",
+  "ossPdfOfdSize": 1561937
+ },
+ "xgwj": [
+  {
+   "bbbs": "a83e8f1e8b0f4b12beb01061cc2d9988",
+   "title": "河北省人民代表大会常务委员会关于废止《河北省外商投资企业工会条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb22c4fc5aa3",
+   "title": "河北省外商投资企业工会条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612862db3821e6",
+   "title": "河北省外商投资企业工会条例",
+   "gbrq": "1994-06-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d13c0f7ac188c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13c108781891",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ff5d65475536",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13c0e9311884",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13c0e2820fae",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省外商投资企业工会条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

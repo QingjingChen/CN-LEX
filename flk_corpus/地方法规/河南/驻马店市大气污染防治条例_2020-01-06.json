@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fd055309a24e0",
+ "ossFile": {
+  "ossWordPath": "prod/20200106/45f690f2e1dc421c8a246f71cf3d2f55.docx",
+  "ossWordOfdPath": "prod/20200106/45f690f2e1dc421c8a246f71cf3d2f55.ofd",
+  "ossWordOfdSize": 156802,
+  "ossPdfPath": "prod/20200106/d5ea350e0a7b424e92e77086d4fbd0a2.pdf",
+  "ossPdfOfdPath": "prod/20200106/d5ea350e0a7b424e92e77086d4fbd0a2.ofd",
+  "ossPdfOfdSize": 323112
+ },
+ "xgwj": [
+  {
+   "bbbs": "14f2afab38c94ec0941841505c34ee2a",
+   "title": "驻马店市人民代表大会常务委员会关于修改《驻马店市大气污染防治条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a080730f991c40",
+   "title": "驻马店市大气污染防治条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fd055309a24e0",
+   "title": "驻马店市大气污染防治条例",
+   "gbrq": "2020-01-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "驻马店市人民代表大会常务委员会",
+ "gbrq": "2020-01-06",
+ "sxrq": "2020-03-01",
+ "title": "驻马店市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

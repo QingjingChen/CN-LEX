@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80818191d616940191d9a3202a08dc",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/f59ce41a41f843d99823d1369d114c60.docx",
+  "ossWordOfdPath": "prod/20190928/f59ce41a41f843d99823d1369d114c60.ofd",
+  "ossWordOfdSize": 132179,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "16165204196149fc9e322d2ca439e3c1",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省医疗纠纷预防与处理条例》等11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760194a554b9811872",
+   "title": "江西省企业权益保护条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d4101920ad7ee553c14",
+   "title": "江西省企业权益保护条例",
+   "gbrq": "2021-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9a3202a08dc",
+   "title": "江西省企业权益保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128102e7f508b",
+   "title": "江西省企业权益保护条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923d4f62a42b2f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923d4f91652b34",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201923840d5e024d8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923840cd9423e3",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省企业权益保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

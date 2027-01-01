@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819ff54a6401a06b4179a6103a",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/7a257c04a79e48978b1ea253a7eb829c.docx",
+  "ossWordOfdPath": "prod/20260730/7a257c04a79e48978b1ea253a7eb829c.ofd",
+  "ossWordOfdSize": 125127,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "76509ee6b247455fa1b102237a12720a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cb5cb7313db046f0b1b6e4ebf976a454",
+   "title": "关于《安徽省人民代表大会常务委员会关于加快构建现代物流体系的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9994ab088e58453b82a9b4dbd84e15bd",
+   "title": "关于《安徽省人民代表大会常务委员会关于加快构建现代物流体系的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-09-01",
+ "title": "安徽省人民代表大会常务委员会关于加快构建现代物流体系的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

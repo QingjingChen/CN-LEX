@@ -1,0 +1,77 @@
+{
+ "bbbs": "96a42d2f390e404ba5af974263bf801b",
+ "ossFile": {
+  "ossWordPath": "prod/20251201/b789ae52f988494a9973360d44bf3bf8.docx",
+  "ossWordOfdPath": "prod/20251201/b789ae52f988494a9973360d44bf3bf8.ofd",
+  "ossWordOfdSize": 205026,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fc3ff0eaecd24a83bc61ff38a2952767",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "55fc87b0b40d4d50b635dd340e84fc39",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市城市市容和环境卫生条例〉等三部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f159bf9912504fd597563dfde5baacef",
+   "title": "关于修改《唐山市城市市容和环境卫生条例》等三部地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f92e26ac26e24912a1cd12081311096e",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市城市市容和环境卫生条例〉等三部地方性法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de3f5561900a4b989cf1cc32fe99cbb2",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161286033511f52",
+   "title": "唐山市市政工程设施管理条例"
+  },
+  {
+   "bbbs": "ff808181971b897301979aba33ea5b7d",
+   "title": "清东陵保护管理办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161281cece75e23",
+   "title": "唐山市城市市容和环境卫生条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2025-12-01",
+ "sxrq": "2025-12-01",
+ "title": "唐山市人民代表大会常务委员会关于修改《唐山市城市市容和环境卫生条例》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

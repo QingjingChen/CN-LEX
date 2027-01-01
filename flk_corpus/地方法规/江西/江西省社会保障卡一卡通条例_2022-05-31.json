@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181864a5e4501864f28cabe1838",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/39de5c541728463fb90bbe52b8b0e92a.docx",
+  "ossWordOfdPath": "prod/20220531/39de5c541728463fb90bbe52b8b0e92a.ofd",
+  "ossWordOfdSize": 103254,
+  "ossPdfPath": "prod/20220531/e25dc9837b2949ceb4f29b26648d838e.pdf",
+  "ossPdfOfdPath": "prod/20220531/e25dc9837b2949ceb4f29b26648d838e.ofd",
+  "ossPdfOfdSize": 291444
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee33601868df1260b110e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401868df104f3105a",
+   "title": "关于《江西省社会保障卡一卡通条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01868df0f6e91086",
+   "title": "江西省人大法制委员会关于《江西省社会保障卡一卡通条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401868df0e3ef1055",
+   "title": "江西省人大法制委员会关于《江西省社会保障卡一卡通条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401868df13679105f",
+   "title": "江西省人大社会建设委员会关于《江西省社会保障卡一卡通条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-10-01",
+ "title": "江西省社会保障卡一卡通条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

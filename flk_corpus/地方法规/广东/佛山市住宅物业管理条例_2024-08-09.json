@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818191d60d4101921d004a9d6965",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/df450f9bfa5d4deb854ac042b4ca8df2.docx",
+  "ossWordOfdPath": "prod/20240809/df450f9bfa5d4deb854ac042b4ca8df2.ofd",
+  "ossWordOfdSize": 233180,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101921d004a9d6965",
+   "title": "佛山市住宅物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e757ac01780027293c1a01",
+   "title": "佛山市住宅物业管理条例",
+   "gbrq": "2021-02-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d01924182d1ac35e5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d019241d93df63920",
+   "title": "佛山市人民代表大会常务委员会关于修改《佛山市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401924182bd743311",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01924182c69535de",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01924182c23635d8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401924182d63f331e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-08-09",
+ "title": "佛山市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

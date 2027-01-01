@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818225814401825da693da2d73",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/4f70db57eec14ac2ad96a8c9b987993a.docx",
+  "ossWordOfdPath": "prod/20220727/4f70db57eec14ac2ad96a8c9b987993a.ofd",
+  "ossWordOfdSize": 132765,
+  "ossPdfPath": "prod/20220727/0472927ba6b248c692b036777947d330.pdf",
+  "ossPdfOfdPath": "prod/20220727/0472927ba6b248c692b036777947d330.ofd",
+  "ossPdfOfdSize": 616743
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818225814401825da693da2d73",
+   "title": "辽宁省港口管理规定",
+   "gbrq": "2022-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612801a62b4329",
+   "title": "辽宁省港口管理规定",
+   "gbrq": "2004-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181826bc2d001826bdfa9090018",
+   "title": "辽宁省港口管理规定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826bdfc7ff001b",
+   "title": "辽宁省港口管理规定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826bdf6d040042",
+   "title": "辽宁省港口管理规定修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826bdf4c1f0010",
+   "title": "辽宁省港口管理规定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-10-01",
+ "title": "辽宁省港口管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

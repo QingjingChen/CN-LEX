@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816f21a161016f2254f70f0460",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/ed461c6aaa8149f6b487013c6e8b52d5.docx",
+  "ossWordOfdPath": "prod/20191129/ed461c6aaa8149f6b487013c6e8b52d5.ofd",
+  "ossWordOfdSize": 141393,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cbc73b2017cc04913cf00bd",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省促进科学技术进步条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301766aba19407eea",
+   "title": "广东省水利工程管理条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f21a161016f2254f70f0460",
+   "title": "广东省水利工程管理条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128572b2b167c",
+   "title": "广东省水利工程管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2019-11-29",
+ "title": "广东省水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

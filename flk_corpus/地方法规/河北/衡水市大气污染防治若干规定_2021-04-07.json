@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808177e75f88017907774149604c",
+ "ossFile": {
+  "ossWordPath": "prod/20210407/0957a9310db2479498779242b7e28058.docx",
+  "ossWordOfdPath": "prod/20210407/0957a9310db2479498779242b7e28058.ofd",
+  "ossWordOfdSize": 126334,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "590a35d81e0d402181cb0eb13f73cbab",
+   "title": "衡水市人民代表大会常务委员会关于修改《衡水市大气污染防治若干规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a64019ff8ee713a1429",
+   "title": "衡水市大气污染防治若干规定",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f88017907774149604c",
+   "title": "衡水市大气污染防治若干规定",
+   "gbrq": "2021-04-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dae1283980c37",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae12964b0c3c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae129ca30c19",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dae1289eb0c84",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2021-04-07",
+ "sxrq": "2021-05-10",
+ "title": "衡水市大气污染防治若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

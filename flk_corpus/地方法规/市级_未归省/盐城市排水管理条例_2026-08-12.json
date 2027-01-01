@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a084d992a933cc",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/abc88b3c442e48d8a74d401a68ef678e.docx",
+  "ossWordOfdPath": "prod/20260812/abc88b3c442e48d8a74d401a68ef678e.ofd",
+  "ossWordOfdSize": 168964,
+  "ossPdfPath": "prod/20260812/bdece7aa6cb64827a787064131d0f0a3.PDF",
+  "ossPdfOfdPath": "prod/20260812/bdece7aa6cb64827a787064131d0f0a3.ofd",
+  "ossPdfOfdSize": 6643075
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a084d992a933cc",
+   "title": "盐城市排水管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697249019b73752e9a0204",
+   "title": "盐城市排水管理条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "29747261f1584554908256ff15b00ef4",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "91d207fe2244489794fe398b8bda75b4",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d83810a4f40c478b90cc9f3e5509c8ea",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8fba55a2ed2b4f22a9fd93af35c87f6c",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d7aeb08dbc04d94a2c6a114658e2561",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "盐城市排水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

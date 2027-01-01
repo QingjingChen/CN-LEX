@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f12760192b32909a719eb",
+ "ossFile": {
+  "ossWordPath": "prod/20240925/238ac6d4b1f843ecaf5c7664e65dfaf5.docx",
+  "ossWordOfdPath": "prod/20240925/238ac6d4b1f843ecaf5c7664e65dfaf5.ofd",
+  "ossWordOfdSize": 143883,
+  "ossPdfPath": "prod/20240925/0a5a2ca24a41471ca73054c26d16e793.pdf",
+  "ossPdfOfdPath": "prod/20240925/0a5a2ca24a41471ca73054c26d16e793.ofd",
+  "ossPdfOfdSize": 338426
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b32909a719eb",
+   "title": "贵州省节约用水条例",
+   "gbrq": "2024-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080817217c6df017225b88c0f04da",
+   "title": "贵州省节约用水条例",
+   "gbrq": "2020-03-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c7df63632e19",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192cd0bff992fec",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7df68d42e1f",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7df6e572e1b",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-09-25",
+ "sxrq": "2024-10-01",
+ "title": "贵州省节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

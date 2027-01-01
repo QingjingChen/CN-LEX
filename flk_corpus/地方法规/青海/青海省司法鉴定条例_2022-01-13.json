@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817e8f9846017e9a6721d972e2",
+ "ossFile": {
+  "ossWordPath": "prod/20220113/2805b2277c2e4e33817f3c02eb203866.docx",
+  "ossWordOfdPath": "prod/20220113/2805b2277c2e4e33817f3c02eb203866.ofd",
+  "ossWordOfdSize": 155028,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f9846017e9a6721d972e2",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2022-01-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017410cb9bbb64af",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2020-07-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612803c902456f",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2014-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f07445d017f0fb6fddd1723",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072a2e017f0fb5944c1694",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072a2e017f0fb59b4d1696",
+   "title": "关于修改废止部分省级地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f0fb70c4e16a1",
+   "title": "青海省人大法制委员会关于《青海省实施中华人民共和国政府采购法办法》等7部地方性法规修正案（草案）和废止《青海省农村牧区扶贫开发条例》的建议（草案）审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f0fb711d116a3",
+   "title": "青海省人大监察和司法委员会关于《青海省人民政府关于提请审议修改废止部分省级地方性法规的议案》中监察司法方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-01-13",
+ "sxrq": "2022-01-13",
+ "title": "青海省司法鉴定条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

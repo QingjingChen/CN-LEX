@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817fbb5c82017fd8c3049a57b4",
+ "ossFile": {
+  "ossWordPath": "prod/20220208/79a0c3dfb4d14a588be81257b8dbd72b.doc",
+  "ossWordOfdPath": "prod/20220208/79a0c3dfb4d14a588be81257b8dbd72b.ofd",
+  "ossWordOfdSize": 114045,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe2df95017fe474da7e045e",
+   "title": "朔州湿地公园保护条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fe474baac0f31",
+   "title": "朔州湿地公园保护条例（决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2c259017fe474c988047d",
+   "title": "朔州湿地公园保护条例（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fe474c4b90f33",
+   "title": "朔州湿地公园保护条例（报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "朔州市人民代表大会常务委员会",
+ "gbrq": "2022-02-08",
+ "sxrq": "2022-05-01",
+ "title": "朔州市湿地公园保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

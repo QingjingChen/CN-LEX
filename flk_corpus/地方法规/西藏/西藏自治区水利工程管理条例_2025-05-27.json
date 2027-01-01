@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181971b83ab019752f133494531",
+ "ossFile": {
+  "ossWordPath": "prod/20250527/a3ff07587f2143baa12cb9240cf78757.docx",
+  "ossWordOfdPath": "prod/20250527/a3ff07587f2143baa12cb9240cf78757.ofd",
+  "ossWordOfdSize": 157407,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab019752f133494531",
+   "title": "西藏自治区水利工程管理条例",
+   "gbrq": "2025-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818186024faf0186169c042e7505",
+   "title": "西藏自治区水利工程管理条例",
+   "gbrq": "2023-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285412e0139b",
+   "title": "西藏自治区水利工程管理条例",
+   "gbrq": "2011-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a9ae8452330dd",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9ae7b99430be",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区防雷减灾条例》等11件地方性法规和废止《西藏自治区地质环境管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9ae81e7d30d1",
+   "title": "关于《西藏自治区人民代表大会常务委员会关于修改〈西藏自治区防雷减灾条例〉 等11件地方性法规和废止〈西藏自治区地质环境管理条例〉 的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9ae80b9a30cb",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区人民代表大会常务委员会关于修改〈西藏自治区防雷减灾条例〉等11件地方性法规和废止〈西藏自治区地质环境管理条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9ae8573d30e3",
+   "title": "西藏自治区人民代表大会常务委员会主任会议关于提请审议《西藏自治区人民代表大会常务委员会关于修改〈西藏自治区防雷减灾条例〉等11件地方性法规和废止〈西藏自治区地质环境管理条例〉的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2025-05-27",
+ "sxrq": "2025-06-01",
+ "title": "西藏自治区水利工程管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

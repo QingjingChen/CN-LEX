@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181791b839c017964c30df95172",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/9f9c58f8a9f2425da3c8e8d7436688e3.docx",
+  "ossWordOfdPath": "prod/20210416/9f9c58f8a9f2425da3c8e8d7436688e3.ofd",
+  "ossWordOfdSize": 159178,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c97f875c905c2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c97f873b80618",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c97f84c0805ba",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c97f8887a061b",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-10-01",
+ "title": "北京市保守国家秘密条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80808177e75f880178fd8a0faf4f89",
+ "ossFile": {
+  "ossWordPath": "prod/20210323/6d07e5efc6374cd0b765112ec110f597.doc",
+  "ossWordOfdPath": "prod/20210323/6d07e5efc6374cd0b765112ec110f597.ofd",
+  "ossWordOfdSize": 191500,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "41ac20d2f5154d9b8bf47cd95abfa45d",
+   "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市端砚石资源保护条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a2067d7e6e4966",
+   "title": "肇庆市城市生活垃圾分类管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fd8a0faf4f89",
+   "title": "肇庆市城市生活垃圾分类管理条例",
+   "gbrq": "2021-03-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6e2b01796ab4d84a00cd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796ab4e37500e3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796ab4e53e00e6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01796ab4e05a00e0",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01796ab4dd2000d1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501796ab4da4b00e0",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2021-03-23",
+ "sxrq": "2021-05-01",
+ "title": "肇庆市城市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

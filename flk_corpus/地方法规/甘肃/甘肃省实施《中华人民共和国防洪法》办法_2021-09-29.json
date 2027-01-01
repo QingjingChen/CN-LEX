@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817cea66e8017cf94f5d542b05",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/160710c370c24d19961da2c3e0ddc8f8.docx",
+  "ossWordOfdPath": "prod/20210929/160710c370c24d19961da2c3e0ddc8f8.ofd",
+  "ossWordOfdSize": 156287,
+  "ossPdfPath": "prod/20210929/57b176fda84941d0b558588408556b08.pdf",
+  "ossPdfOfdPath": "prod/20210929/57b176fda84941d0b558588408556b08.ofd",
+  "ossPdfOfdSize": 638549
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017cf94f5d542b05",
+   "title": "甘肃省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288d0662436a",
+   "title": "甘肃省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2004-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280aacec4be9",
+   "title": "甘肃省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2002-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d563c88cb2203",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d563c701021ff",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d563c65d021fe",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d563c5a3521fd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-01",
+ "title": "甘肃省实施《中华人民共和国防洪法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

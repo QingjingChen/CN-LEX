@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817cbae2b2017cbb9fbfef07c1",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/5fde340ef3fd4be5bedf0a8283a37613.docx",
+  "ossWordOfdPath": "prod/20210929/5fde340ef3fd4be5bedf0a8283a37613.ofd",
+  "ossWordOfdSize": 177495,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017cbb9fbfef07c1",
+   "title": "青海省消防条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280252f443ef",
+   "title": "青海省消防条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cbc7d51017cc063efb60125",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc5d24017cc063f2920103",
+   "title": "关于《青海省消防条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc5d24017cc063f48b0105",
+   "title": "青海省人大法制委员会关于《青海省消防条例（修订草案修改稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cc063f589012b",
+   "title": "青海省人大法制委员会关于《青海省消防条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-01",
+ "title": "青海省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

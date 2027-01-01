@@ -1,0 +1,61 @@
+{
+ "bbbs": "8c11f38ff7d946b280664e83fa636711",
+ "ossFile": {
+  "ossWordPath": "prod/20240403/0fe13e461b5e42b18e66b108e8bb84fe.docx",
+  "ossWordOfdPath": "prod/20240403/0fe13e461b5e42b18e66b108e8bb84fe.ofd",
+  "ossWordOfdSize": 36520,
+  "ossPdfPath": "prod/20240403/119a6ba68ec547cb97060aa2c62d47c4.pdf",
+  "ossPdfOfdPath": "prod/20240403/119a6ba68ec547cb97060aa2c62d47c4.ofd",
+  "ossPdfOfdSize": 327126
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ed6624868b864c83837aaea5b7903d14",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21a4820bb00344779f8ee92658ac3db9",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于废止〈淄博市市政工程设施管理办法＞的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4bbb94d7797f45ada3e401ad1fc7df4a",
+   "title": "关于《〈淄博市市政工程设施管理办法〉废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2fc42ee24e4f4084b97e257d7df70842",
+   "title": "淄博市人大法制委员会关于《〈淄博市市政工程设施管理办法》废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285823561776",
+   "title": "淄博市市政工程设施管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2024-04-03",
+ "sxrq": "2024-04-03",
+ "title": "淄博市人民代表大会常务委员会关于废止《淄博市市政工程设施管理办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

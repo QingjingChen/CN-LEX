@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818188d322d501890b72eb0d5ddd",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/07cdec29073f4025bc7580dbeb13d30b.docx",
+  "ossWordOfdPath": "prod/20230530/07cdec29073f4025bc7580dbeb13d30b.ofd",
+  "ossWordOfdSize": 169457,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189de2821492931",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189de27e03f2844",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189de27f46b15ba",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189de27c1d12929",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "马边彝族自治县人民代表大会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-07-01",
+ "title": "马边彝族自治县移风易俗条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081752b7d430176886cde5314cb",
+ "ossFile": {
+  "ossWordPath": "prod/20200810/7e801b1236f54688bff53e74204672e7.doc",
+  "ossWordOfdPath": "prod/20200810/7e801b1236f54688bff53e74204672e7.ofd",
+  "ossWordOfdSize": 84445,
+  "ossPdfPath": "prod/20200810/4509f363c56c4fe983419555b87e93af.pdf",
+  "ossPdfOfdPath": "prod/20200810/4509f363c56c4fe983419555b87e93af.ofd",
+  "ossPdfOfdSize": 7973754
+ },
+ "xgwj": [
+  {
+   "bbbs": "9596371fe8954e768a58bd08a45153bc",
+   "title": "辽源市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a175fcd7ca5504",
+   "title": "辽源市河道垃圾治理条例",
+   "gbrq": "2026-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176886cde5314cb",
+   "title": "辽源市河道垃圾治理条例",
+   "gbrq": "2020-08-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2020-08-10",
+ "sxrq": "2020-10-01",
+ "title": "辽源市河道垃圾治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

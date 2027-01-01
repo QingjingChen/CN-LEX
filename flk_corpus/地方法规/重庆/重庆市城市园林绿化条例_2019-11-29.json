@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816f135f46016f137420a0006c",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/4c2412ca84f742649ecab910f2fe2f86.doc",
+  "ossWordOfdPath": "prod/20191129/4c2412ca84f742649ecab910f2fe2f86.ofd",
+  "ossWordOfdSize": 176034,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817b9642c8017b9b7c12e6043e",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市土地房屋权属登记条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179f5d52f0179f9fe5e21051a",
+   "title": "重庆市城市园林绿化条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f135f46016f137420a0006c",
+   "title": "重庆市城市园林绿化条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb1692df787a",
+   "title": "重庆市城市园林绿化条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128606c5f1f8a",
+   "title": "重庆市城市园林绿化条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2020-03-01",
+ "title": "重庆市城市园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

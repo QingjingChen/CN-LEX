@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf065401a1f7e1215c2e5a",
+ "ossFile": {
+  "ossWordPath": "prod/20261013/29efacc9eeb0454ca0c5f31b1ea9b081.docx",
+  "ossWordOfdPath": "prod/20261013/29efacc9eeb0454ca0c5f31b1ea9b081.ofd",
+  "ossWordOfdSize": 178016,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a1f7e1215c2e5a",
+   "title": "杭州市市政设施管理条例",
+   "gbrq": "2026-10-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ecd80c2c95",
+   "title": "杭州市市政设施管理条例",
+   "gbrq": "2005-10-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "445c4f67a9de4ab598bb253cb74d682b",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "465565b9d2df415097096167deb623bb",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "18ef45ce37ff443caa7eebfea3d8738b",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4bb3d6c237b24a46aa748d83b781fe85",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74fd310323f54a18a3b0e6661f88e7b3",
+   "title": "关于《杭州市河湖保护治理条例》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2026-10-13",
+ "sxrq": "2026-11-01",
+ "title": "杭州市市政设施管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817c7932cd017c81e9f8d73352",
+ "ossFile": {
+  "ossWordPath": "prod/20210924/08abf2d6ea2542f4bbc9dd3d1a643615.docx",
+  "ossWordOfdPath": "prod/20210924/08abf2d6ea2542f4bbc9dd3d1a643615.ofd",
+  "ossWordOfdSize": 212991,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "499ad222c87a4b8691a9d2c119fc4a43",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2832e03dc24e8",
+   "title": "北京市市容环境卫生条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c7932cd017c81e9f8d73352",
+   "title": "北京市市容环境卫生条例",
+   "gbrq": "2021-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e18101722fbafb955290",
+   "title": "北京市市容环境卫生条例",
+   "gbrq": "2020-04-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a016488504c130248",
+   "title": "北京市市容环境卫生条例",
+   "gbrq": "2006-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c9b43b8ca089d",
+   "title": "修改公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b43ca590781",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b43c394077b",
+   "title": "废止和修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b43ce4807b8",
+   "title": "废止和修改审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-09-24",
+ "sxrq": "2021-09-24",
+ "title": "北京市市容环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

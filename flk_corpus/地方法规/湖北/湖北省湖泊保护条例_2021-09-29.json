@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff8081817cbae2b2017cc5e236863cd9",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/c9502821779741bebc7ac13598290ebf.docx",
+  "ossWordOfdPath": "prod/20210929/c9502821779741bebc7ac13598290ebf.ofd",
+  "ossWordOfdSize": 177129,
+  "ossPdfPath": "prod/20210929/297d59ca7d0d495c800d610ba212a9c3.pdf",
+  "ossPdfOfdPath": "prod/20210929/297d59ca7d0d495c800d610ba212a9c3.ofd",
+  "ossPdfOfdSize": 6027298
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b962dcb8b79402891240a7b6764d264",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040d218a045a2",
+   "title": "湖北省湖泊保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c018552898c41641a",
+   "title": "湖北省湖泊保护条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc5e236863cd9",
+   "title": "湖北省湖泊保护条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282c4f176f68",
+   "title": "湖北省湖泊保护条例",
+   "gbrq": "2012-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceadf53017cff37a7f515da",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff37a6b5163f",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc44553c217c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff37aa661649",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff37ab3b164b",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff37ad8e1697",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff37ada715e2",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省湖泊保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

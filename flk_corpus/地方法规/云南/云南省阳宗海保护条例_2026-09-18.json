@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a1380c6af42733",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/a39a15b057d942629a29aad9554d0eca.docx",
+  "ossWordOfdPath": "prod/20260918/a39a15b057d942629a29aad9554d0eca.ofd",
+  "ossWordOfdSize": 254716,
+  "ossPdfPath": "prod/20260918/7b91832325114eae819acef2bc73ce39.pdf",
+  "ossPdfOfdPath": "prod/20260918/7b91832325114eae819acef2bc73ce39.ofd",
+  "ossPdfOfdSize": 438007
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a1380c6af42733",
+   "title": "云南省阳宗海保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24df58018c906404997b68",
+   "title": "云南省阳宗海保护条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7d56143ff6da477d87307a045105e875",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2c971e77f7104090bda738c9ba498609",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d902b56551244578eabd69e6342d9bf",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2571896727d944b39b263765371ad9c0",
+   "title": "云南省人民代表大会法制委员会关于《修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f4172bf648148fea05b4ad0b0e66cc1",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《修改和废止部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省阳宗海保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

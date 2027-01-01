@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817d283474017d46aafa036ecb",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/e7bef75d27904518b97ec8faec6831fb.docx",
+  "ossWordOfdPath": "prod/20210929/e7bef75d27904518b97ec8faec6831fb.ofd",
+  "ossWordOfdSize": 101590,
+  "ossPdfPath": "prod/20210929/025e96e6be9f47a8a054999f52939b97.pdf",
+  "ossPdfOfdPath": "prod/20210929/025e96e6be9f47a8a054999f52939b97.ofd",
+  "ossPdfOfdSize": 178011
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d46aafa036ecb",
+   "title": "云南省统计管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285092d21050",
+   "title": "云南省统计管理条例",
+   "gbrq": "2004-06-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b3802d10f7d28",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b742cc2ef1ef4",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b380321687c8d",
+   "title": "决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b380317bc7c8c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b3802df737d30",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "云南省统计管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127dd0b4b1bd3",
+ "ossFile": {
+  "ossWordPath": "prod/20120928/2d4dc4d52e474d51ab0eed3a845a9e05.docx",
+  "ossWordOfdPath": "prod/20120928/2d4dc4d52e474d51ab0eed3a845a9e05.ofd",
+  "ossWordOfdSize": 157152,
+  "ossPdfPath": "prod/20120928/af1c4b6bfddb4fbb8ba611aec3fbb03d.pdf",
+  "ossPdfOfdPath": "prod/20120928/af1c4b6bfddb4fbb8ba611aec3fbb03d.ofd",
+  "ossPdfOfdSize": 15921949
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b3c3a0f6efc422eb80f5cc58c4b6716",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1380236e90e5c",
+   "title": "云南省牛栏江保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd0b4b1bd3",
+   "title": "云南省牛栏江保护条例",
+   "gbrq": "2012-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2012-09-28",
+ "sxrq": null,
+ "title": "云南省牛栏江保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

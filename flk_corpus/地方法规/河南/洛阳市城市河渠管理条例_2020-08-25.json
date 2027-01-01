@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081752b7d430175f97173c12be1",
+ "ossFile": {
+  "ossWordPath": "prod/20200825/d17ef2fcb5c84ebc857a4fe2ec466744.docx",
+  "ossWordOfdPath": "prod/20200825/d17ef2fcb5c84ebc857a4fe2ec466744.ofd",
+  "ossWordOfdSize": 120308,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "252322dc163d4a4d9a10413dadf1bc28",
+   "title": "洛阳市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e4001f1675a",
+   "title": "洛阳市城市河渠管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d70e018f623ba0a35b5f",
+   "title": "洛阳市城市河渠管理条例",
+   "gbrq": "2024-04-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430175f97173c12be1",
+   "title": "洛阳市城市河渠管理条例",
+   "gbrq": "2020-08-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2020-08-25",
+ "sxrq": "2020-10-01",
+ "title": "洛阳市城市河渠管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

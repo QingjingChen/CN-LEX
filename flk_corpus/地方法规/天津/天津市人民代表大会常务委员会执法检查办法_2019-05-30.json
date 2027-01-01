@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebab8548b69ed",
+ "ossFile": {
+  "ossWordPath": "prod/20190530/a62a16d600d747ccb963b3dfc6264389.docx",
+  "ossWordOfdPath": "prod/20190530/a62a16d600d747ccb963b3dfc6264389.ofd",
+  "ossWordOfdSize": 115884,
+  "ossPdfPath": "prod/20190530/59bb7885b17944f9acac408606b112bf.PDF",
+  "ossPdfOfdPath": "prod/20190530/59bb7885b17944f9acac408606b112bf.ofd",
+  "ossPdfOfdSize": 2857632
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ab19dd48f154d3ba9fa94b2798fcf8c",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市实施〈中华人民共和国全国人民代表大会和地方各级人民代表大会代表法〉办法》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198a7ec59300013",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2025-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebab8548b69ed",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2019-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282dbfd3710e",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2017-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b1e2014f3338a",
+   "title": "津常备〔2019〕4号法规公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b23504adb78df",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市实施〈中华人民共和国城市居民委员会组织法〉办法》等十部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b1e1ff28a32c8",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市实施〈中华人民共和国城市居民委员会组织法〉办法》等十部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "PDF",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b1e20026a32cd",
+   "title": "津常备〔2019〕4号草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b1e1ffae932cb",
+   "title": "津常备〔2019〕4号审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2019-05-30",
+ "sxrq": "2019-05-30",
+ "title": "天津市人民代表大会常务委员会执法检查办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

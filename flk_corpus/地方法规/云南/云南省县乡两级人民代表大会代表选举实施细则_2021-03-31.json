@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817a388fca017a66920eec391d",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/4784fde10f164107a6c118365f733aa7.docx",
+  "ossWordOfdPath": "prod/20210331/4784fde10f164107a6c118365f733aa7.ofd",
+  "ossWordOfdSize": 172329,
+  "ossPdfPath": "prod/20210331/923d9e9658ac4cf9a31675357bd97089.pdf",
+  "ossPdfOfdPath": "prod/20210331/923d9e9658ac4cf9a31675357bd97089.ofd",
+  "ossPdfOfdSize": 305810
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a8619ef017a8f377f09101f",
+   "title": "公   告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a8619ef017a8f3781e61028",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a8f3781530fe7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a8f377bb90fb6",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "云南省县乡两级人民代表大会代表选举实施细则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

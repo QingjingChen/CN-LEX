@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081752b7d4301757341419044ab",
+ "ossFile": {
+  "ossWordPath": "prod/20200811/eb2c641fd179472aa845d24e89f190c1.docx",
+  "ossWordOfdPath": "prod/20200811/eb2c641fd179472aa845d24e89f190c1.ofd",
+  "ossWordOfdSize": 132650,
+  "ossPdfPath": "prod/20200811/d8aa5ea909df4ca9ba247ee06bddc376.pdf",
+  "ossPdfOfdPath": "prod/20200811/d8aa5ea909df4ca9ba247ee06bddc376.ofd",
+  "ossPdfOfdSize": 209333
+ },
+ "xgwj": [
+  {
+   "bbbs": "54f043695f4349bcb3513cd3329cec74",
+   "title": "迪庆藏族自治州人民代表大会关于修改《迪庆藏族自治州人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01966165505a18c9",
+   "title": "迪庆藏族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d4301757341419044ab",
+   "title": "迪庆藏族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2020-08-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c0f7828e67f5c",
+   "title": "云常备〔2020〕45号  总第134云南省迪庆藏族自治州第十三届人民代表大会常务委员会公告 - 公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c0f78a4057f16",
+   "title": "云常备〔2020〕45号  总第134云南省迪庆藏族自治州第十三届人民代表大会常务委员会公告 - 决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c0f785a1f7f12",
+   "title": "云常备〔2020〕45号  总第134云南省迪庆藏族自治州第十三届人民代表大会常务委员会公告 - 说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c0f783e8b7f61",
+   "title": "云常备〔2020〕45号  总第134云南省迪庆藏族自治州第十三届人民代表大会常务委员会公告 - 审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c0f786dc37f68",
+   "title": "云常备〔2020〕45号  总第134云南省迪庆藏族自治州第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "迪庆藏族自治州人民代表大会",
+ "gbrq": "2020-08-11",
+ "sxrq": "2020-08-11",
+ "title": "迪庆藏族自治州人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

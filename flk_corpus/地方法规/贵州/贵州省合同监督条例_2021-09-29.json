@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081818e750883018ebbc2e4e24f57",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/b2f11c67a9904264803350530c36ffd0.docx",
+  "ossWordOfdPath": "prod/20210929/b2f11c67a9904264803350530c36ffd0.ofd",
+  "ossWordOfdSize": 118847,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c98f0018d116d613e1651",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750883018ebbc2e4e24f57",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f093101931e27825844bb",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf1f52513e88",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccada00cfc",
+   "title": "贵州省合同监督条例",
+   "gbrq": "2009-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019512b2eee15350",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019512b295b07991",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019512b3014e5354",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019512b314c0799f",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省合同监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

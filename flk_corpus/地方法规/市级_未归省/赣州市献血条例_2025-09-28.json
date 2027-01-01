@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818199e72d6e019a38315d914e2f",
+ "ossFile": {
+  "ossWordPath": "prod/20250928/60155588d7334a66b6f8a2d2d1c7b431.docx",
+  "ossWordOfdPath": "prod/20250928/60155588d7334a66b6f8a2d2d1c7b431.ofd",
+  "ossWordOfdSize": 136914,
+  "ossPdfPath": "prod/20250928/361af830c4044b94b4ffb73baf6c2082.pdf",
+  "ossPdfOfdPath": "prod/20250928/361af830c4044b94b4ffb73baf6c2082.ofd",
+  "ossPdfOfdSize": 392489
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e997add084b64a54b8a9a28e89e022ef",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "30bc63d1b3b840ea8cb5520747a1326c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f794db04bf347f3b8d39096cefe851d",
+   "title": "关于《赣州市献血条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae7e9099dbc345c6963311508e0b6983",
+   "title": "关于《赣州市献血条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d9c802904804eeaa20e49300af0e760",
+   "title": "关于《赣州市献血条例（草案二次审议稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c0279fb525b649bd97a87ac1f71c04c9",
+   "title": "关于《赣州市献血条例（草案三次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "59cfbb25cdd949338057ad59652a53b6",
+   "title": "关于《赣州市献血条例(草案)》的初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fda39c4f7fb4a37866070828fc02b19",
+   "title": "江西省人大法制委员会关于《南昌市人民代表大会常务委员会规范性文件备案审查规定》等6件地方性法规审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2025-09-28",
+ "sxrq": "2026-01-01",
+ "title": "赣州市献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

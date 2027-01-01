@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24da9e018cebce82a75598",
+ "ossFile": {
+  "ossWordPath": "prod/20231122/055e9d243e1c4d2c9eda82f67ac8e57d.docx",
+  "ossWordOfdPath": "prod/20231122/055e9d243e1c4d2c9eda82f67ac8e57d.ofd",
+  "ossWordOfdSize": 148114,
+  "ossPdfPath": "prod/20231122/a03669da73604f54ad3d8ac01f3d7adf.pdf",
+  "ossPdfOfdPath": "prod/20231122/a03669da73604f54ad3d8ac01f3d7adf.ofd",
+  "ossPdfOfdSize": 678404
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d0ac98a735497",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0ac93e7b534b",
+   "title": "关于《上海市推进国际商事仲裁中心建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0ac95249534d",
+   "title": "上海市人民代表大会法制委员会关于《上海市推进国际商事仲裁中心建设条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0ac964125495",
+   "title": "上海市人民代表大会法制委员会关于《上海市推进国际商事仲裁中心建设条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0ac97888534f",
+   "title": "上海市人民代表大会监察和司法委员会关于《上海市推进国际商事仲裁中心建设条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-11-22",
+ "sxrq": "2023-12-01",
+ "title": "上海市推进国际商事仲裁中心建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

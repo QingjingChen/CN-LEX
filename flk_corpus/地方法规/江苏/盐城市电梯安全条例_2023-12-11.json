@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24da9e018ca4c22bc166c4",
+ "ossFile": {
+  "ossWordPath": "prod/20231211/686bfdd8ecd441bba0972260785a0e4a.docx",
+  "ossWordOfdPath": "prod/20231211/686bfdd8ecd441bba0972260785a0e4a.ofd",
+  "ossWordOfdSize": 199525,
+  "ossPdfPath": "prod/20231211/a418c96335d841a99aa76ffdb98243cd.PDF",
+  "ossPdfOfdPath": "prod/20231211/a418c96335d841a99aa76ffdb98243cd.ofd",
+  "ossPdfOfdSize": 8626547
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cfd7b12c34e57",
+   "title": "盐城市电梯安全条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfd7b25ae4e5b",
+   "title": "盐城市电梯安全条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cfd7b4f504d54",
+   "title": "盐城市电梯安全条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfd7b387e2ab2",
+   "title": "盐城市电梯安全条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2023-12-11",
+ "sxrq": "2024-02-01",
+ "title": "盐城市电梯安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

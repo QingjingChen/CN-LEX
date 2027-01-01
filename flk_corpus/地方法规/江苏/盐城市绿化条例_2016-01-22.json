@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cb73010bc9",
+ "ossFile": {
+  "ossWordPath": "prod/20160122/ab52a03ef54e4947a17c06214cbf57fb.docx",
+  "ossWordOfdPath": "prod/20160122/ab52a03ef54e4947a17c06214cbf57fb.ofd",
+  "ossWordOfdSize": 132243,
+  "ossPdfPath": "prod/20160122/e02bedd3519f45548c36cc6b42814332.PDF",
+  "ossPdfOfdPath": "prod/20160122/e02bedd3519f45548c36cc6b42814332.ofd",
+  "ossPdfOfdSize": 1712025
+ },
+ "xgwj": [
+  {
+   "bbbs": "890d18fe0bce4b8da30f2d7e8ac14359",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市绿化条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e01919d78ac4b700a",
+   "title": "盐城市绿化条例",
+   "gbrq": "2024-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb73010bc9",
+   "title": "盐城市绿化条例",
+   "gbrq": "2016-01-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2016-01-22",
+ "sxrq": "2016-03-01",
+ "title": "盐城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

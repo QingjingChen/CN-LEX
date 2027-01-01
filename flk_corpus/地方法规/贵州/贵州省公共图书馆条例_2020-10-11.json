@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f88017842d084025a94",
+ "ossFile": {
+  "ossWordPath": "prod/20201011/e651d832ca6c415c8accf7bff081f5a4.docx",
+  "ossWordOfdPath": "prod/20201011/e651d832ca6c415c8accf7bff081f5a4.ofd",
+  "ossWordOfdSize": 144721,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017efcd8ede12824",
+   "title": "《贵州省公共图书馆条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017efcd88b9a2b5c",
+   "title": "关于《贵州省公共图书馆条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017efcd8b669281f",
+   "title": "关于《贵州省公共图书馆条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017efcd8aad92b5e",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省公共图书馆条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017efcd89d3d2be1",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省公共图书馆条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-10-11",
+ "sxrq": "2021-01-01",
+ "title": "贵州省公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

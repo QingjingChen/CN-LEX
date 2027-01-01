@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283dda1d7d56",
+ "ossFile": {
+  "ossWordPath": "prod/20160129/8ee27625777745629323fe67e952cb33.docx",
+  "ossWordOfdPath": "prod/20160129/8ee27625777745629323fe67e952cb33.ofd",
+  "ossWordOfdSize": 157424,
+  "ossPdfPath": "prod/20160129/ce8ce4f9c54f437a9a75ab295f0a46bb.pdf",
+  "ossPdfOfdPath": "prod/20160129/ce8ce4f9c54f437a9a75ab295f0a46bb.ofd",
+  "ossPdfOfdSize": 12820376
+ },
+ "xgwj": [
+  {
+   "bbbs": "3d1b21105150429db84b65069f0cfae1",
+   "title": " 陕西省人民代表大会关于修改《陕西省地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018e54bafd227c98",
+   "title": "陕西省地方立法条例",
+   "gbrq": "2024-01-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283dda1d7d56",
+   "title": "陕西省地方立法条例",
+   "gbrq": "2016-01-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会",
+ "gbrq": "2016-01-29",
+ "sxrq": null,
+ "title": "陕西省地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

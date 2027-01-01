@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081817cea66e8017cfec1341b44b6",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/8a3cc63d96b549318b8164ae3f3a37f5.docx",
+  "ossWordOfdPath": "prod/20211020/8a3cc63d96b549318b8164ae3f3a37f5.ofd",
+  "ossWordOfdSize": 197431,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017cfec1341b44b6",
+   "title": "广州市旅游条例",
+   "gbrq": "2021-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019b87e355b6736f",
+   "title": "广州市旅游条例",
+   "gbrq": "2020-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285888bf17dc",
+   "title": "广州市旅游条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "26d23d098d924377ad33c928c93ca374",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d2cab947c3ae440fa40b57d983039640",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8878921736444fb18b897888e076b422",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec0fff24e87e46c1b5fa3d9ff90ce50e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a24957a055e941f1975560192a3c7917",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "66386435f5844c72bc31e8b08cf0155f",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2021-10-20",
+ "title": "广州市旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54ab801a08551b85e2e61",
+ "ossFile": {
+  "ossWordPath": "prod/20260803/b5d169964f694aeea3d301b670236748.docx",
+  "ossWordOfdPath": "prod/20260803/b5d169964f694aeea3d301b670236748.ofd",
+  "ossWordOfdSize": 177467,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08551b85e2e61",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a389105017a505abfa214fc",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2021-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f40f684a90e7f",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2019-12-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e06c71d6cbd147fc965a92cbd03bb4c3",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82b93e8d6cc84e86832b4c3ec27befd1",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9be6d6a8c1245e2b92eda01a085451c",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42bf79cbfd204e3d84506bc1a586d0e0",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f09741d9636c4d2d915606691e20713b",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a0781dfba09468bac18ebeed3cf4ce0",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-03",
+ "sxrq": "2026-08-15",
+ "title": "阜阳市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

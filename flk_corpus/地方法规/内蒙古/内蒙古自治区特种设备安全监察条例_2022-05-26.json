@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818181669aeb01816b7e242c1db7",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/fe43199877414dd8afdf8184ead86b5e.docx",
+  "ossWordOfdPath": "prod/20220526/fe43199877414dd8afdf8184ead86b5e.ofd",
+  "ossWordOfdSize": 154453,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181669aeb01816b7e242c1db7",
+   "title": "内蒙古自治区特种设备安全监察条例",
+   "gbrq": "2022-05-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d736e08018dd3a692dc26d9",
+   "title": "内蒙古自治区特种设备安全监察条例",
+   "gbrq": "2011-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f2d7238157f79",
+   "title": "内蒙古自治区第十三届人民代表大会常务委员会公告第八十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f9f8c940938be",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区特种设备安全监察条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f2d723d637fe2",
+   "title": "关于《〈内蒙古自治区特种设备安全监察条例〉等3件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f2d7242977fe4",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区人民政府关于提请审议〈内蒙古自治区特种设备安全监察条例〉等3件地方性法规（修正草案）的议案》审议结果的报",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-07-01",
+ "title": "内蒙古自治区特种设备安全监察条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

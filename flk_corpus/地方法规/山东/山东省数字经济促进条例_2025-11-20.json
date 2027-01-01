@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd759019b348e669b2497",
+ "ossFile": {
+  "ossWordPath": "prod/20251120/236742dbcc4945b29cfb60ef691a7a07.docx",
+  "ossWordOfdPath": "prod/20251120/236742dbcc4945b29cfb60ef691a7a07.ofd",
+  "ossWordOfdSize": 183449,
+  "ossPdfPath": "prod/20251120/bb1f531ecf8e403b8203c6885dc1af67.pdf",
+  "ossPdfOfdPath": "prod/20251120/bb1f531ecf8e403b8203c6885dc1af67.ofd",
+  "ossPdfOfdSize": 5906982
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "354b531c02bd4a9290b41597bffac95f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "53d1b5eb0ed24c009590cc25865a9820",
+   "title": "关于《山东省数字经济促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a6c9958ee6241d7a9f02a033b6953ba",
+   "title": "山东省人大法制委员会关于《山东省数字经济促进条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a06280c8eaf4aecaef3ae04b10b9d11",
+   "title": "山东省人大法制委员会关于《山东省数字经济促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-11-20",
+ "sxrq": "2026-01-01",
+ "title": "山东省数字经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

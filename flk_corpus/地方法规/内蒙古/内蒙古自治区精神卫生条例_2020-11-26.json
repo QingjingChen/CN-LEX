@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817b63b679017b70ef63d1077a",
+ "ossFile": {
+  "ossWordPath": "prod/20201126/e04b689fe71741cf9640da53d4e55498.doc",
+  "ossWordOfdPath": "prod/20201126/e04b689fe71741cf9640da53d4e55498.ofd",
+  "ossWordOfdSize": 149171,
+  "ossPdfPath": "prod/20201126/bbb82a2eb66b4290a0d168b46707b3d5.pdf",
+  "ossPdfOfdPath": "prod/20201126/bbb82a2eb66b4290a0d168b46707b3d5.ofd",
+  "ossPdfOfdSize": 311621
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c26c0ad9d4599",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c26c0a4734594",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c26c0a8284534",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c26c0aa964535",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2020-11-26",
+ "sxrq": "2021-05-01",
+ "title": "内蒙古自治区精神卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

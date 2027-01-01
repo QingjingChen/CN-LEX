@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282e0f017167",
+ "ossFile": {
+  "ossWordPath": "prod/20170120/d7a8eda14c8645628cc2137c19218b82.docx",
+  "ossWordOfdPath": "prod/20170120/d7a8eda14c8645628cc2137c19218b82.ofd",
+  "ossWordOfdSize": 277768,
+  "ossPdfPath": "prod/20170120/a21c2d5cc1c64c669221e03a09ca0b94.pdf",
+  "ossPdfOfdPath": "prod/20170120/a21c2d5cc1c64c669221e03a09ca0b94.ofd",
+  "ossPdfOfdSize": 1658278
+ },
+ "xgwj": [
+  {
+   "bbbs": "f22be8f1c19b4b7a9261d3867ebbaec3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市食品安全条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c516dfe294cb5",
+   "title": "上海市食品安全条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e0f017167",
+   "title": "上海市食品安全条例",
+   "gbrq": "2017-01-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会",
+ "gbrq": "2017-01-20",
+ "sxrq": "2017-03-20",
+ "title": "上海市食品安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

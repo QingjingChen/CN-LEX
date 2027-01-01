@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818187c29620018831cf01dc253c",
+ "ossFile": {
+  "ossWordPath": "prod/20230401/598b393be7d24ebd8eb1a403607325ac.docx",
+  "ossWordOfdPath": "prod/20230401/598b393be7d24ebd8eb1a403607325ac.ofd",
+  "ossWordOfdSize": 130230,
+  "ossPdfPath": "prod/20230401/75705446c0f640db94fe0e8857832101.pdf",
+  "ossPdfOfdPath": "prod/20230401/75705446c0f640db94fe0e8857832101.ofd",
+  "ossPdfOfdSize": 2836530
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c29620018831cf01dc253c",
+   "title": "山西省档案管理条例",
+   "gbrq": "2023-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128743c373228",
+   "title": "山西省档案管理条例",
+   "gbrq": "2007-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018dbfc8e86c06f4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc8f8fa068f",
+   "title": "公告（第二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc8d5da06ec",
+   "title": "关于《山西省档案管理条例（修订草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc8f38206fb",
+   "title": "关于《山西省档案管理条例（修订草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc8cf9a06ea",
+   "title": "关于《山西省档案管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc8eca7068a",
+   "title": "关于《山西省档案管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-04-01",
+ "sxrq": "2023-06-01",
+ "title": "山西省档案管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

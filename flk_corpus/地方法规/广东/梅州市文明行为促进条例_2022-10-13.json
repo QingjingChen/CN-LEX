@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181842c283a01843655b7f92ab3",
+ "ossFile": {
+  "ossWordPath": "prod/20221013/239a4ab64fd04b0ea6ea7613426455d1.doc",
+  "ossWordOfdPath": "prod/20221013/239a4ab64fd04b0ea6ea7613426455d1.ofd",
+  "ossWordOfdSize": 223938,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d10184405124801b97",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101844050e27a1b8c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d10184405108fd1b90",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101844050f6c01b3a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d10184405132b71b9a",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "梅州市人民代表大会常务委员会",
+ "gbrq": "2022-10-13",
+ "sxrq": "2022-11-01",
+ "title": "梅州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

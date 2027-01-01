@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817cdb0404017cde6dd9fb1321",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/13c23d4d95e34c05b0494d59fb368449.docx",
+  "ossWordOfdPath": "prod/20210729/13c23d4d95e34c05b0494d59fb368449.ofd",
+  "ossWordOfdSize": 158050,
+  "ossPdfPath": "prod/20210729/ca2f0e15bc3343dd9bbf953f49ea8146.pdf",
+  "ossPdfOfdPath": "prod/20210729/ca2f0e15bc3343dd9bbf953f49ea8146.ofd",
+  "ossPdfOfdSize": 2868337
+ },
+ "xgwj": [
+  {
+   "bbbs": "5277b44f2c3645c4ad0adf6fe43c52e1",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省动物防疫条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f12c6b4019f49e821b57940",
+   "title": "山西省动物防疫条例",
+   "gbrq": "2026-06-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cdb0404017cde6dd9fb1321",
+   "title": "山西省动物防疫条例",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161289094824730",
+   "title": "山西省动物防疫条例",
+   "gbrq": "2017-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d4b6e3f1a06ad",
+   "title": "山西省人民代表大会常务委员会公告（第八十九号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d4b6e46e9073c",
+   "title": "山西省人民代表大会常务委员会公告（第八十九号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d4b6e1e2406d3",
+   "title": "关于《山西省动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d4b6e261906d4",
+   "title": "关于《山西省动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d4b6e0c5606ce",
+   "title": "山西省人大法制委员会关于《山西省动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d4b6e168c06d0",
+   "title": "山西省人大法制委员会关于《山西省动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-10-01",
+ "title": "山西省动物防疫条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

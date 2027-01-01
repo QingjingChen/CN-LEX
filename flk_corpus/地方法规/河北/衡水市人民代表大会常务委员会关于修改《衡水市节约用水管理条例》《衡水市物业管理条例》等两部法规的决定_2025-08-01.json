@@ -1,0 +1,73 @@
+{
+ "bbbs": "998c976129ba4cfbac5e9a01e8d9badb",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/f31e598e69574b40b8c3ebfa9add95be.docx",
+  "ossWordOfdPath": "prod/20250801/f31e598e69574b40b8c3ebfa9add95be.ofd",
+  "ossWordOfdSize": 81183,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198e5b14e38152e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198e5b0fe01149e",
+   "title": "关于批准《衡水市人民代表大会常务委员会关于修改〈衡水市节约用水管理条例〉〈衡水市物业管理条例〉等两部法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5b13984152b",
+   "title": "关于制定《衡水市人民代表大会常务委员会关于修改〈衡水市节约用水管理条例〉〈衡水市物业管理条例〉等两部法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5b111a11524",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198e5b1254214a4",
+   "title": "关于《衡水市人民代表大会常务委员会关于修改〈衡水市节约用水管理条例〉〈衡水市物业管理条例〉等两部法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817e008eb5017e057288950fcc",
+   "title": "衡水市物业管理条例"
+  },
+  {
+   "bbbs": "ff8081817e00906b017e056956b40e6c",
+   "title": "衡水市节约用水管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-08-01",
+ "title": "衡水市人民代表大会常务委员会关于修改《衡水市节约用水管理条例》《衡水市物业管理条例》等两部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

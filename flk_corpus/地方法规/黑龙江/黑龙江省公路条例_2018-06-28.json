@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ecb2302016ed41a45fb3996",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/2e2ad0441ad14b71bdb42cc8f1597a85.doc",
+  "ossWordOfdPath": "prod/20180628/2e2ad0441ad14b71bdb42cc8f1597a85.ofd",
+  "ossWordOfdSize": 154447,
+  "ossPdfPath": "prod/20180628/3fac1603a4ad418c90be0f30a61d320b.pdf",
+  "ossPdfOfdPath": "prod/20180628/3fac1603a4ad418c90be0f30a61d320b.ofd",
+  "ossPdfOfdSize": 2842589
+ },
+ "xgwj": [
+  {
+   "bbbs": "78c04fc5b1ac406da5b6f44a2333f7a4",
+   "title": "黑龙江省人民代表大会常务委员会关于修改和废止《黑龙江省体育发展条例》等15部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01737a5bed310b65",
+   "title": "黑龙江省公路条例",
+   "gbrq": "2020-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed41a45fb3996",
+   "title": "黑龙江省公路条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284de6190c9b",
+   "title": "黑龙江省公路条例",
+   "gbrq": "2015-04-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "黑龙江省公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

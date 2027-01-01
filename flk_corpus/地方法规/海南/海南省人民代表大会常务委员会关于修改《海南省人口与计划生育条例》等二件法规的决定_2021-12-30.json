@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081817ed76995017ee2bac1251949",
+ "ossFile": {
+  "ossWordPath": "prod/20211230/e3674627e39f492e9496b54a186564bc.doc",
+  "ossWordOfdPath": "prod/20211230/e3674627e39f492e9496b54a186564bc.ofd",
+  "ossWordOfdSize": 125301,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f49fbe1770107",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f49fba2530105",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2baddfd1950",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2bad22a15e0",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f49fc098500f1",
+   "title": "初审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba65c68cf70166aa186cbe0802",
+   "title": "海南省人口与计划生育条例"
+  },
+  {
+   "bbbs": "ff80808174681d4a01746cfefa970d0a",
+   "title": "海南省村民委员会选举办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-12-30",
+ "sxrq": "2021-12-30",
+ "title": "海南省人民代表大会常务委员会关于修改《海南省人口与计划生育条例》等二件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

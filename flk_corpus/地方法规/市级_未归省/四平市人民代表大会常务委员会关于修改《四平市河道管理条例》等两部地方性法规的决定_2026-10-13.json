@@ -1,0 +1,73 @@
+{
+ "bbbs": "f74367f3c94246a5a7f9af927830f1c0",
+ "ossFile": {
+  "ossWordPath": "prod/20261013/0825d97cc5cf41d89084e07a6f3b9d98.docx",
+  "ossWordOfdPath": "prod/20261013/0825d97cc5cf41d89084e07a6f3b9d98.ofd",
+  "ossWordOfdSize": 87469,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9f64ab1a81aa45dfa95aed9d786b556c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ca99011d6a740d88c3a6f03e4f5195e",
+   "title": "吉林省人民代表大会常务委员会关于批准《四平市人民代表大会常务委员会关于修改四平市河道管理条例等两部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bb12cc97818741ea86ecb3ab3f470509",
+   "title": "关于修改《四平市河道管理条例》等九部地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e11493c9639a47f79c2c9e59f6cc691d",
+   "title": "关于《四平市河道管理条例（修正草案）》《四平市市区饮用水水源地保护条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cc1c4b7ba4b49c58ec671ae52f2b63a",
+   "title": "吉林省人大法制委员会关于《四平市人民代表大会常务委员会关于修改四平市河道管理条例等两部地方性法规的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817e008c43017e0523266f0bda",
+   "title": "四平市河道管理条例"
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170853269841095",
+   "title": "四平市市区饮用水水源地保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "四平市人民代表大会常务委员会",
+ "gbrq": "2026-10-13",
+ "sxrq": "2026-10-13",
+ "title": "四平市人民代表大会常务委员会关于修改《四平市河道管理条例》等两部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

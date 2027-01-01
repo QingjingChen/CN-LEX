@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d736ac1018d784f651d1899",
+ "ossFile": {
+  "ossWordPath": "prod/20231228/0eba05b114c1448c9e1cc4e3518a5651.docx",
+  "ossWordOfdPath": "prod/20231228/0eba05b114c1448c9e1cc4e3518a5651.ofd",
+  "ossWordOfdSize": 100027,
+  "ossPdfPath": "prod/20231228/186d3f9fce8a4e39b431fac1067d464b.pdf",
+  "ossPdfOfdPath": "prod/20231228/186d3f9fce8a4e39b431fac1067d464b.ofd",
+  "ossPdfOfdSize": 766476
+ },
+ "xgwj": [
+  {
+   "bbbs": "17c971f6d21c45fca648f84b5bd50169",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市市民体育健身条例》等4件地方性法规和废止《上海市酒类商品产销管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d784f651d1899",
+   "title": "上海市酒类商品产销管理条例",
+   "gbrq": "2023-12-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612852e4fa128d",
+   "title": "上海市酒类商品产销管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e88a93a223129",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6203be601c75",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定》等5件地方性法规和废止《上海市预防职务犯罪工作若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e88a980893249",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定》等5件地方性法规和废止《上海市预防职务犯罪工作若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e88a94e093177",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定〉等5件地方性法规和废止〈上海市预防职务犯罪工作若干规定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e88a944903173",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改〈上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定〉等5件地方性法规和废止〈上海市预防职务犯罪工作若干规定〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-12-28",
+ "sxrq": "2023-12-28",
+ "title": "上海市酒类商品产销管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

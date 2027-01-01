@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818073c85f0180747d968d124d",
+ "ossFile": {
+  "ossWordPath": "prod/20220401/585d5ed9e6924e2ab201bf0ec6c5d7cc.docx",
+  "ossWordOfdPath": "prod/20220401/585d5ed9e6924e2ab201bf0ec6c5d7cc.ofd",
+  "ossWordOfdSize": 171091,
+  "ossPdfPath": "prod/20220401/814d0971c09c4b258c11711899cc5258.pdf",
+  "ossPdfOfdPath": "prod/20220401/814d0971c09c4b258c11711899cc5258.ofd",
+  "ossPdfOfdSize": 350420
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c85f0180747d968d124d",
+   "title": "合肥市燃气管理条例",
+   "gbrq": "2022-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612848b0f007ba",
+   "title": "合肥市燃气管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d5a1b020a4fbf",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5a1b0c2d2ea5",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5a1af3a62e99",
+   "title": "关于《合肥市燃气管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d5a1aed772e97",
+   "title": "关于《合肥市燃气管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d5a1b081b4fc0",
+   "title": "关于《合肥市燃气管理条例》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2022-04-01",
+ "sxrq": "2022-05-01",
+ "title": "合肥市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181857bca5e018594d55c5333b8",
+ "ossFile": {
+  "ossWordPath": "prod/20190118/2f0e34946d904dacbfce943992528ccf.doc",
+  "ossWordOfdPath": "prod/20190118/2f0e34946d904dacbfce943992528ccf.ofd",
+  "ossWordOfdSize": 233686,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff392019be99be9a64c11",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb76018584df0c9c108f",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2022-12-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bca5e018594d55c5333b8",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2019-01-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185c2b7c39f3f31",
+   "title": "黑龙江省人民代表大会公告10号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c2b79d4d3f2d",
+   "title": "黑龙江省优化营商环境条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c2b77fee3f29",
+   "title": "审议结果的报告0018",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会",
+ "gbrq": "2019-01-18",
+ "sxrq": "2019-03-01",
+ "title": "黑龙江省优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

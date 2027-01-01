@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb692e8155016947e0765d1c79",
+ "ossFile": {
+  "ossWordPath": "prod/20181203/c01ac5cbbc1e4bb99acc8faefeac4ad3.docx",
+  "ossWordOfdPath": "prod/20181203/c01ac5cbbc1e4bb99acc8faefeac4ad3.ofd",
+  "ossWordOfdSize": 128738,
+  "ossPdfPath": "prod/20181203/1fddf5f98d704e4a9f063d501bdc9794.pdf",
+  "ossPdfOfdPath": "prod/20181203/1fddf5f98d704e4a9f063d501bdc9794.ofd",
+  "ossPdfOfdSize": 4083145
+ },
+ "xgwj": [
+  {
+   "bbbs": "93c29febd88f4535a9486bb9c6acb41b",
+   "title": "大同市人民代表大会常务委员会关于修改《大同市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a1a9437077281f",
+   "title": "大同市御河流域生态保护条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb692e8155016947e0765d1c79",
+   "title": "大同市御河流域生态保护条例",
+   "gbrq": "2018-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2018-12-03",
+ "sxrq": "2019-03-01",
+ "title": "大同市御河流域生态保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

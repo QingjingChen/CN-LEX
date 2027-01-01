@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba688825240168a82ba88e0977",
+ "ossFile": {
+  "ossWordPath": "prod/20190128/aad8718a6c694b33a9d9ee1ef7af1450.docx",
+  "ossWordOfdPath": "prod/20190128/aad8718a6c694b33a9d9ee1ef7af1450.ofd",
+  "ossWordOfdSize": 143702,
+  "ossPdfPath": "prod/20190128/c4524f6fcc8d4b4b933e5c51504fb2fc.pdf",
+  "ossPdfOfdPath": "prod/20190128/c4524f6fcc8d4b4b933e5c51504fb2fc.ofd",
+  "ossPdfOfdSize": 314457
+ },
+ "xgwj": [
+  {
+   "bbbs": "37a997f865c34ce3a29c8ac9658f83c7",
+   "title": "赣州市人民代表大会常务委员会关于修改《赣州市城市管理条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1ec60db2f6f3c",
+   "title": "赣南客家围屋保护条例",
+   "gbrq": "2020-04-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168a82ba88e0977",
+   "title": "赣南客家围屋保护条例",
+   "gbrq": "2019-01-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2019-01-28",
+ "sxrq": "2019-03-01",
+ "title": "赣南客家围屋保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

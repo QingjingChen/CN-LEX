@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818c24df58018cf73440cf2d51",
+ "ossFile": {
+  "ossWordPath": "prod/20231220/144a71a9ca7c429a8492294b3a2431b7.docx",
+  "ossWordOfdPath": "prod/20231220/144a71a9ca7c429a8492294b3a2431b7.ofd",
+  "ossWordOfdSize": 123478,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cf7f1aa3b25f7",
+   "title": "襄阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7f14df74880",
+   "title": "湖北省人民代表大会常务委员会关于批准《襄阳市古山寨保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7f188b54889",
+   "title": "襄阳市人民代表大会常务委员会关于《襄阳市古山寨保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cf7f15feb497a",
+   "title": "湖北省人民代表大会法制委员会关于《襄阳市古山寨保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7f175cf4886",
+   "title": "湖北省人民代表大会法制委员会关于《襄阳市古山寨保护条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf7f1bec4488d",
+   "title": "湖北省人民代表大会常务委员会关于襄阳市人民代表大会常务委员会报请批准《襄阳市古山寨保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cf7f1cf4625fd",
+   "title": "襄阳市人民代表大会常务委员会关于报请批准《襄阳市古山寨保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "襄阳市人民代表大会常务委员会",
+ "gbrq": "2023-12-20",
+ "sxrq": "2024-03-01",
+ "title": "襄阳市古山寨保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

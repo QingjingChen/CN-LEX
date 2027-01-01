@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818ada9fbf018b1c71a88e7e9d",
+ "ossFile": {
+  "ossWordPath": "prod/20231008/302f548f45d041ebb8424cc865eb9ffb.docx",
+  "ossWordOfdPath": "prod/20231008/302f548f45d041ebb8424cc865eb9ffb.ofd",
+  "ossWordOfdSize": 193037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c6625a9fe0a74",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c662582550ad1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c66256e9b0a6d",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c662555e20acd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c6625bdcc0ad7",
+   "title": "变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c6625d1e30a78",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2023-10-08",
+ "sxrq": "2023-12-01",
+ "title": "珠海经济特区反走私综合治理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

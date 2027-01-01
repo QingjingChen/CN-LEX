@@ -1,0 +1,77 @@
+{
+ "bbbs": "578c4eb7ca564a45ab924b681c103274",
+ "ossFile": {
+  "ossWordPath": "prod/20260616/e4bbfc2e75ca44bcae1c9c9e1e862c5e.docx",
+  "ossWordOfdPath": "prod/20260616/e4bbfc2e75ca44bcae1c9c9e1e862c5e.ofd",
+  "ossWordOfdSize": 43118,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "69519d25ab054c4b867a1703f3aefd35",
+   "title": "太原市第十五届人民代表大会常务委员会公告第7号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "344eb3e0af884bb48d5d63fa065afbe2",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于废止〈太原市档案管理条例〉等三件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90cc6c2d1100468f9dd939a7ef370ad3",
+   "title": "关于《太原市人民代表大会常务委员会关于废止〈太原市档案管理条例〉等三件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac11f811a0fe49fdbefd646132429598",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于废止〈太原市档案管理条例〉等三件的决定（草案）》的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77fe4b6e837645cca063caf590784fec",
+   "title": "山西省人大法制委员会关于《太原市人民代表大会常务委员会关于废止〈太原市档案管理条例〉等三件地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612877cc1935c0",
+   "title": "太原市农业投资条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161287d28fb386d",
+   "title": "太原市档案管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612812dc415364",
+   "title": "太原市统计管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2026-06-16",
+ "sxrq": "2026-06-16",
+ "title": "太原市人民代表大会常务委员会关于废止《太原市档案管理条例》等三件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

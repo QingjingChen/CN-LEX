@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff54a6401a142596dce7e75",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/d4d58d30100c415f8ead0b9c7b61816e.docx",
+  "ossWordOfdPath": "prod/20260923/d4d58d30100c415f8ead0b9c7b61816e.ofd",
+  "ossWordOfdSize": 152951,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2e7ff03404964b52896afd756bb910f9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ebf5191c6194f58bb9e6f060fe41e1f",
+   "title": "重庆市人民政府关于《重庆市城市综合治理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cf55dd21cf9f416a8cebe7bc8c85a5f5",
+   "title": "重庆市人大法制委员会关于《重庆市城市综合治理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eb22e84471094e178226cdc718b1df1d",
+   "title": "重庆市人大法制委员会关于《重庆市城市综合治理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2027-01-01",
+ "title": "重庆市城市综合治理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

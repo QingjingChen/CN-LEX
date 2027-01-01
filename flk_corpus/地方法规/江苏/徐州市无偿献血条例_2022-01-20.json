@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817e9b1ec8017efc5889bd7a60",
+ "ossFile": {
+  "ossWordPath": "prod/20220120/b1812a2b656a402b885db9a4f095f187.doc",
+  "ossWordOfdPath": "prod/20220120/b1812a2b656a402b885db9a4f095f187.ofd",
+  "ossWordOfdSize": 128783,
+  "ossPdfPath": "prod/20220120/493c0a6a38fd4a439454cbed7916152e.PDF",
+  "ossPdfOfdPath": "prod/20220120/493c0a6a38fd4a439454cbed7916152e.ofd",
+  "ossPdfOfdSize": 3282186
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b1ec8017efc5889bd7a60",
+   "title": "徐州市无偿献血条例",
+   "gbrq": "2022-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf2502943f9c",
+   "title": "徐州市无偿献血条例",
+   "gbrq": "2018-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d8db2617c2",
+   "title": "徐州市无偿献血条例",
+   "gbrq": "2015-06-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017f636500fa0c6a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6364eea00c65",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f636516b30c42",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6365225b0c62",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f63651d750c44",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-01-20",
+ "sxrq": "2022-03-01",
+ "title": "徐州市无偿献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a023e44c2c5f36",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/a0addefe85194a28a1e0a8675e4279e4.docx",
+  "ossWordOfdPath": "prod/20260724/a0addefe85194a28a1e0a8675e4279e4.ofd",
+  "ossWordOfdSize": 142863,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023e44c2c5f36",
+   "title": "济宁市大气污染防治条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818179faa403017a13eec5d50b97",
+   "title": "济宁市大气污染防治条例",
+   "gbrq": "2021-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dc9be51b65",
+   "title": "济宁市大气污染防治条例",
+   "gbrq": "2016-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "44d67bfdeaff488dbcaacdabebc4aebe",
+   "title": "济宁市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a509aa511e2477aaac470e5669c0944",
+   "title": "济宁市人民代表大会常务委员会关于修改《济宁市泗河保护管理条例》《济宁市大气污染防治条例》《济宁市水环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7d61cd842c4a418fb32b1697f93a6e69",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市人民代表大会常务委员会关于修改〈济宁市泗河保护管理条例〉〈济宁市大气污染防治条例〉〈济宁市水环境保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2caf4895bdd645deb2a8c9700eb10de1",
+   "title": "关于《〈济宁市泗河保护管理条例〉等三件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7103e33f084c484694e1f103182ee2f8",
+   "title": "关于《〈济宁市泗河保护管理条例〉等三件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "济宁市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

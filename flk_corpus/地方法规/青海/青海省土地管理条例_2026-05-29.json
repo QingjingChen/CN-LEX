@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819e48b44c019f071755b80401",
+ "ossFile": {
+  "ossWordPath": "prod/20260529/c9fc5110c6b142b9aeacaf38ea8d22aa.docx",
+  "ossWordOfdPath": "prod/20260529/c9fc5110c6b142b9aeacaf38ea8d22aa.ofd",
+  "ossWordOfdSize": 180790,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff448faf2fcd4cd4ae27823e7f8b8a72",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fd8751b8f0b42cbb35eb0ef7acbc0d8",
+   "title": "关于《青海省土地管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5dcbd4761fc4af0aff55e6613ddd4d9",
+   "title": "青海省人大法制委员会关于《青海省土地管理条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "657ff18bad934ae5874011d42737fb64",
+   "title": "青海省人大法制委员会关于《青海省土地管理条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cf46ceac36074d7e95debf97374ccf7e",
+   "title": "青海省人大法制委员会关于《青海省土地管理条例（草案三次审议稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fe86ea7d1e97413dbdb0a33a76528f7c",
+   "title": "青海省人大环境资源保护委员会关于《青海省土地管理条例（草案）》的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2026-05-29",
+ "sxrq": "2026-08-01",
+ "title": "青海省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

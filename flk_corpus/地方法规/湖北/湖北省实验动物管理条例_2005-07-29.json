@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127f5daf2361b",
+ "ossFile": {
+  "ossWordPath": "prod/20050729/96f3a7dc3ebd464592dd005af2b185ba.docx",
+  "ossWordOfdPath": "prod/20050729/96f3a7dc3ebd464592dd005af2b185ba.ofd",
+  "ossWordOfdSize": 113812,
+  "ossPdfPath": "prod/20050729/e2803542d5d843d2899070a35a726fa1.pdf",
+  "ossPdfOfdPath": "prod/20050729/e2803542d5d843d2899070a35a726fa1.ofd",
+  "ossPdfOfdSize": 111255
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c15201816122854802d6",
+   "title": "湖北省实验动物管理条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb130d5045c49",
+   "title": "湖北省实验动物管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f5daf2361b",
+   "title": "湖北省实验动物管理条例",
+   "gbrq": "2005-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2005-07-29",
+ "sxrq": "2005-10-01",
+ "title": "湖北省实验动物管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

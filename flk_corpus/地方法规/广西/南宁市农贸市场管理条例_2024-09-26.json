@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f093101929e1b8cba57f6",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/c51cc6324e2742d8b9e945e60a4b150d.docx",
+  "ossWordOfdPath": "prod/20240926/c51cc6324e2742d8b9e945e60a4b150d.ofd",
+  "ossWordOfdSize": 147861,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d0195c62bf896056b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195c62b97f40558",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195c62bd4da0561",
+   "title": "关于《南宁市农贸市场管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195c62bc23d0507",
+   "title": "南宁市人大法制委员会关于《南宁市农贸市场管理条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195c62baff3055c",
+   "title": "自治区人大法制委员会关于《南宁市农贸市场管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南宁市人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-11-01",
+ "title": "南宁市农贸市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181971b83ab0197ce2b34be7059",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/63ed5e84fca447918de263e2ecb7ba45.docx",
+  "ossWordOfdPath": "prod/20250530/63ed5e84fca447918de263e2ecb7ba45.ofd",
+  "ossWordOfdSize": 146429,
+  "ossPdfPath": "prod/20250530/bf06fe9108554de5bdcf3d774967d7ab.pdf",
+  "ossPdfOfdPath": "prod/20250530/bf06fe9108554de5bdcf3d774967d7ab.ofd",
+  "ossPdfOfdSize": 1893512
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197ce2b34be7059",
+   "title": "浙江省农产品质量安全规定",
+   "gbrq": "2025-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401752a23f77002bd",
+   "title": "浙江省农产品质量安全规定",
+   "gbrq": "2020-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f79edf3825",
+   "title": "浙江省农产品质量安全规定",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "174e25d4de054978b5002a7bacf8eb5f",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省农产品质量安全规定》《浙江省农业机械化促进条例》两件地方性法规的决定(公告)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3c7d1e8ac564fc7aa5991f4dc9a75ea",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省农产品质量安全规定》《浙江省农业机械化促进条例》两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ea55266c2a34a2980ec407b68ce20bf",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省农产品质量安全规定》《浙江省农业机械化促进条例》两件地方性法规的决定(草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-05-30",
+ "title": "浙江省农产品质量安全规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

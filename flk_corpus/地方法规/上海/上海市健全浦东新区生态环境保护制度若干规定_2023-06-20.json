@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a22132f018ab595b896563d",
+ "ossFile": {
+  "ossWordPath": "prod/20230620/17f44a3712e04d8ab7f81a96aed6ab24.docx",
+  "ossWordOfdPath": "prod/20230620/17f44a3712e04d8ab7f81a96aed6ab24.ofd",
+  "ossWordOfdSize": 110940,
+  "ossPdfPath": "prod/20230620/1a741145cb1642d09471a3acebacc572.pdf",
+  "ossPdfOfdPath": "prod/20230620/1a741145cb1642d09471a3acebacc572.ofd",
+  "ossPdfOfdSize": 649021
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019537349bc0749a",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01953734ae7e749d",
+   "title": "关于《上海市健全浦东新区生态环境保护制度若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201953734c14215ef",
+   "title": "上海市人民代表大会法制委员会关于《上海市健全浦东新区生态环境保护制度若干规定（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201953734d4c315f2",
+   "title": "上海市人民代表大会法制委员会关于《上海市健全浦东新区生态环境保护制度若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01953734e96e74a7",
+   "title": "关于《上海市健全浦东新区生态环境保护制度若干规定》创新变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-06-20",
+ "sxrq": "2023-08-15",
+ "title": "上海市健全浦东新区生态环境保护制度若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

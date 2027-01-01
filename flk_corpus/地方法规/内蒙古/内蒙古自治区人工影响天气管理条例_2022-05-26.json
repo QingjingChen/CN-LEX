@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181669aeb01816a9bd1a514b0",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/5d311ebd496c4c8bb05110a96db30a31.doc",
+  "ossWordOfdPath": "prod/20220526/5d311ebd496c4c8bb05110a96db30a31.ofd",
+  "ossWordOfdSize": 118626,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c513018183ef19a8242f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c2018183ef2d63165c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c2018183ef56d51660",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c513018183ef41992433",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-07-01",
+ "title": "内蒙古自治区人工影响天气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

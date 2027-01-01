@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808081746803a901746806353f0011",
+ "ossFile": {
+  "ossWordPath": "prod/20200810/00dcb24d1c9a4723b15e33b3a0b27781.docx",
+  "ossWordOfdPath": "prod/20200810/00dcb24d1c9a4723b15e33b3a0b27781.ofd",
+  "ossWordOfdSize": 135300,
+  "ossPdfPath": "prod/20200810/5ce3f30af72d4fa0b4d9f40a24815702.pdf",
+  "ossPdfOfdPath": "prod/20200810/5ce3f30af72d4fa0b4d9f40a24815702.ofd",
+  "ossPdfOfdSize": 201037
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a9570b181f64444bfeb01e92512cf6d",
+   "title": "西双版纳傣族自治州人民代表大会关于修改《西双版纳傣族自治州人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01965c3dc1d37370",
+   "title": "西双版纳傣族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081746803a901746806353f0011",
+   "title": "西双版纳傣族自治州人民代表大会及其常务委员会立法条例",
+   "gbrq": "2020-08-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c13eef0170398",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c13ef5e3403a0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c13ef1dfd039d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13ef05c803d9",
+   "title": "云常备（2020）44号西双版纳傣族自治州人民代表大会及其常务委员会立法条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西双版纳傣族自治州人民代表大会",
+ "gbrq": "2020-08-10",
+ "sxrq": "2020-08-10",
+ "title": "西双版纳傣族自治州人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

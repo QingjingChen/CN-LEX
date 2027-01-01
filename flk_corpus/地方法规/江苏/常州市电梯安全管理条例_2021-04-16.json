@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817ca25a70017ca6a7f72f0f08",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/9147eb6dc2da43afbc121d15a025ea56.doc",
+  "ossWordOfdPath": "prod/20210416/9147eb6dc2da43afbc121d15a025ea56.ofd",
+  "ossWordOfdSize": 192122,
+  "ossPdfPath": "prod/20210416/c6bb70cd8dfb443a8a64b2a49a3d05be.PDF",
+  "ossPdfOfdPath": "prod/20210416/c6bb70cd8dfb443a8a64b2a49a3d05be.ofd",
+  "ossPdfOfdSize": 7888197
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca25a70017ca6a7f72f0f08",
+   "title": "常州市电梯安全管理条例",
+   "gbrq": "2021-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282c79596f94",
+   "title": "常州市电梯安全管理条例",
+   "gbrq": "2017-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cc76d83017cde73a3350e92",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017cde73aaf70e99",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017cde73a60f0e94",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73a7540dc8",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73a9370dcb",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-04-16",
+ "title": "常州市电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818234d9ee0182493e0b1a0acc",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/c2155c1c3b9e44b0b6f0ff81d1fe5cf1.docx",
+  "ossWordOfdPath": "prod/20220121/c2155c1c3b9e44b0b6f0ff81d1fe5cf1.ofd",
+  "ossWordOfdSize": 134879,
+  "ossPdfPath": "prod/20220121/ca1f4360f0324a25a108299723b35979.pdf",
+  "ossPdfOfdPath": "prod/20220121/ca1f4360f0324a25a108299723b35979.ofd",
+  "ossPdfOfdSize": 2875057
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea0182493e81722ab3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee0182493f10780ada",
+   "title": "山东省人民代表大会常务委员会关于批准《菏泽市人民代表大会常务委员会关于修改〈菏泽市物业管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182493ed1340ade",
+   "title": "关于《菏泽市物业管理条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182493ef2c10ae2",
+   "title": "关于《菏泽市物业管理条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96214c5010163a51dd610464c",
+   "title": "菏泽市物业管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-01-21",
+ "title": "菏泽市人民代表大会常务委员会关于修改《菏泽市物业管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

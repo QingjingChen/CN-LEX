@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181806a84f101806fcf56f245fa",
+ "ossFile": {
+  "ossWordPath": "prod/20220406/e5a2cef64df54eccbd1b46c938240d40.doc",
+  "ossWordOfdPath": "prod/20220406/e5a2cef64df54eccbd1b46c938240d40.ofd",
+  "ossWordOfdSize": 134606,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a30da63a9a624aefb70115136b9420ef",
+   "title": "赤峰市人民代表大会常务委员会关于修改《赤峰市城镇供热条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b2884d0018b5105eae01e57",
+   "title": "赤峰市城镇供热条例",
+   "gbrq": "2023-10-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181806a84f101806fcf56f245fa",
+   "title": "赤峰市城镇供热条例",
+   "gbrq": "2022-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c5130181369ff61c0788",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c135018136a013c30770",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c513018136a0050c078a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c135018136a022be0772",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018136a031a107a9",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赤峰市人民代表大会常务委员会",
+ "gbrq": "2022-04-06",
+ "sxrq": "2022-07-01",
+ "title": "赤峰市城镇供热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

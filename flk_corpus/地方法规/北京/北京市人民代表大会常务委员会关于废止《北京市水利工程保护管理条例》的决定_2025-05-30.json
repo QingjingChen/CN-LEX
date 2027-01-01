@@ -1,0 +1,53 @@
+{
+ "bbbs": "fd4288ac6f704ea085f1fc68b7cf12cd",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/cfe95cad6e7049efacfc37bc381745c4.docx",
+  "ossWordOfdPath": "prod/20250530/cfe95cad6e7049efacfc37bc381745c4.ofd",
+  "ossWordOfdSize": 37625,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819841138501985aa7f0580893",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001985aa7cd6e30a1",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501985aa7bb550889",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181971b89730197d4648af85648",
+   "title": "北京市水利工程保护管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-05-30",
+ "title": "北京市人民代表大会常务委员会关于废止《北京市水利工程保护管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

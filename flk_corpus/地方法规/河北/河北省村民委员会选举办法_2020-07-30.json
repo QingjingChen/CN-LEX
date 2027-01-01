@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808174681d4a01746b99e5520bf8",
+ "ossFile": {
+  "ossWordPath": "prod/20200730/bedc0910317648799539b5770ee72235.docx",
+  "ossWordOfdPath": "prod/20200730/bedc0910317648799539b5770ee72235.ofd",
+  "ossWordOfdSize": 147988,
+  "ossPdfPath": "prod/20200730/7869765885274271bef4541af3cdb0e6.pdf",
+  "ossPdfOfdPath": "prod/20200730/7869765885274271bef4541af3cdb0e6.ofd",
+  "ossPdfOfdSize": 811135
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174681d4a01746b99e5520bf8",
+   "title": "河北省村民委员会选举办法",
+   "gbrq": "2020-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612876e59734d3",
+   "title": "河北省村民委员会选举办法",
+   "gbrq": "2011-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1fca98d41eeb4e0d9a00be5287262de3",
+   "title": "59号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c6b7f133ae84ea4832f45d1ae867ecf",
+   "title": "关于修改《河北省辐射污染防治条例》等七部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "92bc667ad22f40bb8f47c8f3c21b7135",
+   "title": "关于修改《河北省辐射污染防治条例》等七部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3ed13ad56ebb482bbf1be7be733d16e6",
+   "title": "关于废止和修改七部法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3211c9b026e848cfad5cca3b4f368862",
+   "title": "关于废止和修改七部法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2020-07-30",
+ "sxrq": "2020-07-30",
+ "title": "河北省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

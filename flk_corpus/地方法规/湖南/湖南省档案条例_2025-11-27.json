@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd494019afbb4b260509e",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/a023183e346b41b2b991926e657c61ab.docx",
+  "ossWordOfdPath": "prod/20251127/a023183e346b41b2b991926e657c61ab.ofd",
+  "ossWordOfdSize": 142250,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b071ef092142d",
+   "title": "省人大常委会公告第70号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b071ecace1421",
+   "title": "关于《湖南省档案管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b071eb752141b",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省档案管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b071ea36a1415",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省档案条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2026-01-01",
+ "title": "湖南省档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

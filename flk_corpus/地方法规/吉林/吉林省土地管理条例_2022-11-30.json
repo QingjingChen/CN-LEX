@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818185e7f7ab018600a3d75e0db5",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/29b1c93b4fa443119592c58f4834faef.doc",
+  "ossWordOfdPath": "prod/20221130/29b1c93b4fa443119592c58f4834faef.ofd",
+  "ossWordOfdSize": 211365,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185e7f7ab018600a3d75e0db5",
+   "title": "吉林省土地管理条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c69d7fe1d03e8",
+   "title": "吉林省土地管理条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283eeea77e68",
+   "title": "吉林省土地管理条例",
+   "gbrq": "2015-11-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f018620585ec90133",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f018620584956012d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186205832d30127",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186205817a90121",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2023-02-01",
+ "title": "吉林省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

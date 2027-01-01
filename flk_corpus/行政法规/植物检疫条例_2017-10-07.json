@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816f3cbb3c016f40e4004b0973",
+ "ossFile": {
+  "ossWordPath": "prod/20171007/31d45523516e470b8a7a6fd2d4a4f1ac.docx",
+  "ossWordOfdPath": "prod/20171007/31d45523516e470b8a7a6fd2d4a4f1ac.ofd",
+  "ossWordOfdSize": 111350,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "225a314ddbda48db8a0b5f7f9cd39bb5",
+   "title": "国务院关于修改和废止部分行政法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0ae6a736b2ae6",
+   "title": "植物检疫条例",
+   "gbrq": "2026-01-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f40e4004b0973",
+   "title": "植物检疫条例",
+   "gbrq": "2017-10-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "行政法规",
+ "zdjgName": "国务院",
+ "gbrq": "2017-10-07",
+ "sxrq": null,
+ "title": "植物检疫条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

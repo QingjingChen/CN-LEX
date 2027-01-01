@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818188c8b06b0188dcd599484874",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/cdf3098ce9734af4b30d35d6cbd4c971.docx",
+  "ossWordOfdPath": "prod/20230531/cdf3098ce9734af4b30d35d6cbd4c971.ofd",
+  "ossWordOfdSize": 184455,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0188dcd599484874",
+   "title": "重庆市邮政条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280773204946",
+   "title": "重庆市邮政条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189b93666d6240e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189cf0c054325ac",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市邮政条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189b9363308240a",
+   "title": "常委会会议说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189b936016b24f2",
+   "title": "环资委审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189b936189c115f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-07-01",
+ "title": "重庆市邮政条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80818180e0a44101811429f90e124f",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/1a699869b3684fa290d0f4a5b5abcdbe.docx",
+  "ossWordOfdPath": "prod/20220421/1a699869b3684fa290d0f4a5b5abcdbe.ofd",
+  "ossWordOfdSize": 169868,
+  "ossPdfPath": "prod/20220421/d3a59ddc3f4c4b63b657a25da348c0b5.pdf",
+  "ossPdfOfdPath": "prod/20220421/d3a59ddc3f4c4b63b657a25da348c0b5.ofd",
+  "ossPdfOfdSize": 622686
+ },
+ "xgwj": [
+  {
+   "bbbs": "137e2786f7104622bad0391f3e945586",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c00e12e018c1ff7fc1c6514",
+   "title": "辽宁省道路运输管理条例",
+   "gbrq": "2023-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a44101811429f90e124f",
+   "title": "辽宁省道路运输管理条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e18101723a5561b958f3",
+   "title": "辽宁省道路运输管理条例",
+   "gbrq": "2017-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286520d22404",
+   "title": "辽宁省道路运输管理条例",
+   "gbrq": "2015-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c51301815c4799190f40",
+   "title": "关于修改《辽宁省道路运输管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fcdceefe25a75",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省道路运输管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301815c4773870f3a",
+   "title": "关于修改《辽宁省道路运输管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01815c475f940f54",
+   "title": "关于修改《辽宁省道路运输管理条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-06-01",
+ "title": "辽宁省道路运输管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

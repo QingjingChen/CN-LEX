@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818198411ad90198551ac81c55be",
+ "ossFile": {
+  "ossWordPath": "prod/20250630/bee6b41951304d5f9e4adda0cd8c0732.docx",
+  "ossWordOfdPath": "prod/20250630/bee6b41951304d5f9e4adda0cd8c0732.ofd",
+  "ossWordOfdSize": 237898,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198411ad90198551ac81c55be",
+   "title": "珠海经济特区物业管理条例",
+   "gbrq": "2025-06-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817ca77b71017cb581c6340ee8",
+   "title": "珠海经济特区物业管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167c5e738c0328b",
+   "title": "珠海经济特区物业管理条例",
+   "gbrq": "2018-01-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198aa8981d00560",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198aa88dda3054f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198aa8957e3055b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198aa8942440570",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198aa892ef50553",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-06-30",
+ "sxrq": "2025-06-30",
+ "title": "珠海经济特区物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

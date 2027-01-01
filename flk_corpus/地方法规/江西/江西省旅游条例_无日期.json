@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127e28d93217c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/2b05f3571a054d2c9f1f446908e453c8.docx",
+  "ossWordOfdPath": "prod/19700101/2b05f3571a054d2c9f1f446908e453c8.ofd",
+  "ossWordOfdSize": 219602,
+  "ossPdfPath": "prod/19700101/80024e469a5a446295699e26cda55088.pdf",
+  "ossPdfOfdPath": "prod/19700101/80024e469a5a446295699e26cda55088.ofd",
+  "ossPdfOfdSize": 4153791
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4d239ac13c5",
+   "title": "江西省旅游条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9a1331a08c3",
+   "title": "江西省旅游条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e28d93217c",
+   "title": "江西省旅游条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2015-10-01",
+ "title": "江西省旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

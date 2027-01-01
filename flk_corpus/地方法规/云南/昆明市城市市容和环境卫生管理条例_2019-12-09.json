@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816fbc57c10170c1f9e0ce7fe9",
+ "ossFile": {
+  "ossWordPath": "prod/20191209/56d49309559a47fbbc1953c4e724ab11.docx",
+  "ossWordOfdPath": "prod/20191209/56d49309559a47fbbc1953c4e724ab11.ofd",
+  "ossWordOfdSize": 162926,
+  "ossPdfPath": "prod/20191209/609c7dcc89a74af192c918d9ce0ec5d9.pdf",
+  "ossPdfOfdPath": "prod/20191209/609c7dcc89a74af192c918d9ce0ec5d9.ofd",
+  "ossPdfOfdSize": 631571
+ },
+ "xgwj": [
+  {
+   "bbbs": "35bce2d1b081442ca8a2cfcf61e28f8e",
+   "title": "昆明市人民代表大会常务委员会关于废止和修改《昆明市九乡风景名胜区保护条例》等13件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13d1faede29f7",
+   "title": "昆明市城市市容和环境卫生管理条例",
+   "gbrq": "2026-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170c1f9e0ce7fe9",
+   "title": "昆明市城市市容和环境卫生管理条例",
+   "gbrq": "2019-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127de0e3d1cd4",
+   "title": "昆明市城市市容和环境卫生管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2019-12-09",
+ "sxrq": "2019-12-09",
+ "title": "昆明市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

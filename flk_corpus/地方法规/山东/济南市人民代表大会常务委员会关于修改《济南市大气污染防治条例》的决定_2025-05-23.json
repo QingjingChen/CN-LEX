@@ -1,0 +1,61 @@
+{
+ "bbbs": "727aa555a4e343c4839c57b0852bdcc4",
+ "ossFile": {
+  "ossWordPath": "prod/20250523/cc7bf2a94b3a42a29944a464c75179b4.docx",
+  "ossWordOfdPath": "prod/20250523/cc7bf2a94b3a42a29944a464c75179b4.ofd",
+  "ossWordOfdSize": 115752,
+  "ossPdfPath": "prod/20250523/936c5f07c87b4aff95ab9320821197fd.pdf",
+  "ossPdfOfdPath": "prod/20250523/936c5f07c87b4aff95ab9320821197fd.ofd",
+  "ossPdfOfdSize": 1969861
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401978c993518399e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401978c98dafd3992",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市人民代表大会常务委员会关于修改〈济南市大气污染防治条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401978c9908fc3996",
+   "title": "关于《济南市大气污染防治条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001978c98f0d8405c",
+   "title": "济南市人大法制委员会关于《济南市大气污染防治条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612868c9362770",
+   "title": "济南市大气污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2025-05-23",
+ "sxrq": "2025-05-23",
+ "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

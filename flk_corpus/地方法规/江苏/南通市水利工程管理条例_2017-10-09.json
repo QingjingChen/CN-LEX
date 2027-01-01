@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282eef2b725b",
+ "ossFile": {
+  "ossWordPath": "prod/20171009/c190fa2422f842718ec1208e09d01e2f.doc",
+  "ossWordOfdPath": "prod/20171009/c190fa2422f842718ec1208e09d01e2f.ofd",
+  "ossWordOfdSize": 143358,
+  "ossPdfPath": "prod/20171009/9647a8b049104224b35d4a2b2ed2696f.PDF",
+  "ossPdfOfdPath": "prod/20171009/9647a8b049104224b35d4a2b2ed2696f.ofd",
+  "ossPdfOfdSize": 3130960
+ },
+ "xgwj": [
+  {
+   "bbbs": "e2c878b53b0b49ee88380ebecb9fef20",
+   "title": "南通市人民代表大会常务委员会关于修改《南通市水利工程管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b734c7d7d0926",
+   "title": "南通市水利工程管理条例",
+   "gbrq": "2025-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282eef2b725b",
+   "title": "南通市水利工程管理条例",
+   "gbrq": "2017-10-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南通市人民代表大会常务委员会",
+ "gbrq": "2017-10-09",
+ "sxrq": "2018-03-01",
+ "title": "南通市水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

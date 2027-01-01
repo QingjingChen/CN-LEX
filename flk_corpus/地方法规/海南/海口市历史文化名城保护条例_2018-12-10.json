@@ -1,0 +1,104 @@
+{
+ "bbbs": "2c90e5ba681ce0d401682d0a1127062e",
+ "ossFile": {
+  "ossWordPath": "prod/20181210/e21624f239f94d8aa5eee3e381a07650.docx",
+  "ossWordOfdPath": "prod/20181210/e21624f239f94d8aa5eee3e381a07650.ofd",
+  "ossWordOfdSize": 194151,
+  "ossPdfPath": "prod/20181210/d5fcb9d2f26b4a50b046662edf54ffe6.pdf",
+  "ossPdfOfdPath": "prod/20181210/d5fcb9d2f26b4a50b046662edf54ffe6.ofd",
+  "ossPdfOfdSize": 641167
+ },
+ "xgwj": [
+  {
+   "bbbs": "568b2a9962f94c60884b0c4e9c07525c",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市历史文化名城保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d0191b300e82363e3",
+   "title": "海口市历史文化名城保护条例",
+   "gbrq": "2024-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d401682d0a1127062e",
+   "title": "海口市历史文化名城保护条例",
+   "gbrq": "2018-12-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280ce64b4d5f",
+   "title": "海口市历史文化名城保护条例",
+   "gbrq": "2010-06-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180a7d685c60b23",
+   "title": "海口市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7d6dcb10bf6",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市城市环境卫生管理办法》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7d6f42b0b34",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市城市环境卫生管理办法》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7d6e8570b30",
+   "title": "海南省人民代表大会常务委员会关于批准《海口市人民代表大会常务委员会关于修改海口市城市环境卫生管理办法等三件法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7d6b1f90b29",
+   "title": "关于《海口市人民代表大会常务委员会关于修改海口市城市环境卫生管理办法等三件法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a7d6c1270b2a",
+   "title": "海南省人大法制委员会关于《海口市人民代表大会常务委员会关于修改海口市城市环境卫生管理办法等三件法规的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a7d699510bea",
+   "title": "海南省人大法制委员会关于《海口市人民代表大会常务委员会关于修改海口市城市环境卫生管理办法等三件法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2018-12-10",
+ "sxrq": "2018-12-10",
+ "title": "海口市历史文化名城保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

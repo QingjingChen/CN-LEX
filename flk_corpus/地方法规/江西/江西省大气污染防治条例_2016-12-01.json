@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016128092c0d4b15",
+ "ossFile": {
+  "ossWordPath": "prod/20161201/77b55ab2c1ac4a68b6105749a76f1823.docx",
+  "ossWordOfdPath": "prod/20161201/77b55ab2c1ac4a68b6105749a76f1823.ofd",
+  "ossWordOfdSize": 256379,
+  "ossPdfPath": "prod/20161201/bffd2352fc4d49d6ab65636dfc866ec7.pdf",
+  "ossPdfOfdPath": "prod/20161201/bffd2352fc4d49d6ab65636dfc866ec7.ofd",
+  "ossPdfOfdSize": 5872901
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181905e6917019072bfd0753c9b",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d30c050b0b",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128092c0d4b15",
+   "title": "江西省大气污染防治条例",
+   "gbrq": "2016-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2016-12-01",
+ "sxrq": "2017-03-01",
+ "title": "江西省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccc19ec31608a",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/d12141ae3e0440298fc5b19676f7bd84.docx",
+  "ossWordOfdPath": "prod/20210930/d12141ae3e0440298fc5b19676f7bd84.ofd",
+  "ossWordOfdSize": 167978,
+  "ossPdfPath": "prod/20210930/91304357776e40dd8e628989cf215470.pdf",
+  "ossPdfOfdPath": "prod/20210930/91304357776e40dd8e628989cf215470.ofd",
+  "ossPdfOfdSize": 866642
+ },
+ "xgwj": [
+  {
+   "bbbs": "97264b251fbb472694a8f0d73ed1ea75",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省无规定动物疫病区管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d01919e0d5fcd3f9b",
+   "title": "海南省无规定动物疫病区管理条例",
+   "gbrq": "2024-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017ccc19ec31608a",
+   "title": "海南省无规定动物疫病区管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba84290e67be",
+   "title": "海南省无规定动物疫病区管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128694ea027ec",
+   "title": "海南省无规定动物疫病区管理条例",
+   "gbrq": "2012-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d2c0844072698",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2c084a05269c",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a6df5a2e04f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2c08368d2692",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d2c0830df2691",
+   "title": "关于修改《海南省无规定动物疫病区管理条例》的决定（草案）的审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2c082a3c2256",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e99a69e8803c6",
+   "title": "关于修改《海南省无规定动物疫病区管理条例》的决定（草案）的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省无规定动物疫病区管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

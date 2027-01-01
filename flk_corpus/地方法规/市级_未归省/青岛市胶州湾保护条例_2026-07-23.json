@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a02354862c571c",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/211b8a186886455c92910095b512605f.docx",
+  "ossWordOfdPath": "prod/20260723/211b8a186886455c92910095b512605f.ofd",
+  "ossWordOfdSize": 202076,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a02354862c571c",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb59be8407b9",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f035ca2ff8",
+   "title": "青岛市胶州湾保护条例",
+   "gbrq": "2014-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "81acf2d54bc94cff914286a793582063",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9efeab861c664d10a4b2f682e65631ba",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市大气污染防治条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fdbbdb3a220b4db79b3f9ede44a9e7a5",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市大气污染防治条例〉等六件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28cbd55c1e094adc9ce81a3f42aa3749",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》和《〈青岛市环境噪声管理规定〉等五件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "23e7d37b67114f9db8b5728f7f9733fe",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "青岛市胶州湾保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbfb8f183121",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/4bd4a734198941c5a0608bd36b03cec8.doc",
+  "ossWordOfdPath": "prod/20181123/4bd4a734198941c5a0608bd36b03cec8.ofd",
+  "ossWordOfdSize": 120448,
+  "ossPdfPath": "prod/20181123/63090eaebc3541f8bf94a577d579024c.PDF",
+  "ossPdfOfdPath": "prod/20181123/63090eaebc3541f8bf94a577d579024c.ofd",
+  "ossPdfOfdSize": 11456920
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017ccaeee90e4d6f",
+   "title": "江苏省发展新型墙体材料条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbfb8f183121",
+   "title": "江苏省发展新型墙体材料条例",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9692e82530169b8cdf0546acb",
+   "title": "江苏省发展新型墙体材料条例",
+   "gbrq": "2014-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2018-11-23",
+ "title": "江苏省发展新型墙体材料条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808171e9e18101722fe57b4652dd",
+ "ossFile": {
+  "ossWordPath": "prod/20200429/6be5170b436b44338c99d0193ce54898.docx",
+  "ossWordOfdPath": "prod/20200429/6be5170b436b44338c99d0193ce54898.ofd",
+  "ossWordOfdSize": 158386,
+  "ossPdfPath": "prod/20200429/5474d5d4211f4fec88b1acdc140080b8.pdf",
+  "ossPdfOfdPath": "prod/20200429/5474d5d4211f4fec88b1acdc140080b8.ofd",
+  "ossPdfOfdSize": 450427
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b2f2beae415eb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2f2bec2e15ef",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b2f2bedf91650",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2f2be96415e8",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2f2bef881641",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2020-04-29",
+ "sxrq": "2020-06-01",
+ "title": "三亚市公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

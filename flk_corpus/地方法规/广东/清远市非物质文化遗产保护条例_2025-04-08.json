@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f127601967fa5ce823a3a",
+ "ossFile": {
+  "ossWordPath": "prod/20250408/95ef2ec333c74238a48fb8cea9648461.docx",
+  "ossWordOfdPath": "prod/20250408/95ef2ec333c74238a48fb8cea9648461.ofd",
+  "ossWordOfdSize": 145596,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196aee5c0b03d03",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196aee56db93c66",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196aee59a1e3c6d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196aee585c43cfa",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196aee5d5073d07",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "清远市人民代表大会常务委员会",
+ "gbrq": "2025-04-08",
+ "sxrq": "2025-05-01",
+ "title": "清远市非物质文化遗产保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

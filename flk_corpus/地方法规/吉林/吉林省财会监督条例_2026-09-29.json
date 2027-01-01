@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181a1440bbc01a175a85bbf4ead",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/638ae8c601f94c6da368775c348de672.docx",
+  "ossWordOfdPath": "prod/20260929/638ae8c601f94c6da368775c348de672.ofd",
+  "ossWordOfdSize": 145282,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "849bcc88735c4a67ad118bc87a573ec7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5233a0a5b1544fa9be579bba385f7915",
+   "title": "关于《吉林省财会监督条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2401b8ea993941899590eafa6456521a",
+   "title": "吉林省人大法制委员会关于《吉林省财会监督条例（草案修改稿）》主要问题修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "da93bbb00bbe4b7aa3a08ee74d730754",
+   "title": "吉林省人大法制委员会关于《吉林省财会监督条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-11-01",
+ "title": "吉林省财会监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

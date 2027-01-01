@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff80808174915f360174a065de1508bd",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/870346c593b7401a80835163e16cee4b.doc",
+  "ossWordOfdPath": "prod/20200731/870346c593b7401a80835163e16cee4b.ofd",
+  "ossWordOfdSize": 176774,
+  "ossPdfPath": "prod/20200731/1ee66ed29d754317beb4a19653096ca6.PDF",
+  "ossPdfOfdPath": "prod/20200731/1ee66ed29d754317beb4a19653096ca6.ofd",
+  "ossPdfOfdSize": 9450918
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bc55f8a164b",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174915f360174a065de1508bd",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2020-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd6cd142a10",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2018-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288e89f844de",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c64bcf071c",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2012-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dc2d5f0831fd5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省野生动物保护条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2d5fbb91f14",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省野生动物保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2d5d7901fd3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省野生动物保护条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2d5ca521f0d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省野生动物保护条例》的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-07-31",
+ "title": "江苏省野生动物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081819b697220019b87e355b6736f",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/4fabbdfbb22c411aade0cb03998953a6.docx",
+  "ossWordOfdPath": "prod/20200820/4fabbdfbb22c411aade0cb03998953a6.ofd",
+  "ossWordOfdSize": 191709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ad76ab67a9c48458267a167ff55635c",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017cfec1341b44b6",
+   "title": "广州市旅游条例",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019b87e355b6736f",
+   "title": "广州市旅游条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285888bf17dc",
+   "title": "广州市旅游条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7059dbf976a546d3ad11bcb4a115e06c",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8c712ead7514465ab0c3e172ccad586",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "897552ba991144418c14f893ccf20424",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0899321947e14638997a6e22beb1e33e",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0512b42cbc8c49c682d2aa541cf85730",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b3104424818c4ab78b622b6e15000cd4",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

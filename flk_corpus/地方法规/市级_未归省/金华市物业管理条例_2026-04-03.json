@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819dba0be4019dce1ec9e4390f",
+ "ossFile": {
+  "ossWordPath": "prod/20260403/b26e92f2851c4b24bba46b93f5d8ce15.docx",
+  "ossWordOfdPath": "prod/20260403/b26e92f2851c4b24bba46b93f5d8ce15.ofd",
+  "ossWordOfdSize": 190183,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba0be4019dce1ec9e4390f",
+   "title": "金华市物业管理条例",
+   "gbrq": "2026-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181907351a501907c94803c6005",
+   "title": "金华市物业管理条例",
+   "gbrq": "2024-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9834101802732cf5871b2",
+   "title": "金华市物业管理条例",
+   "gbrq": "2022-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9d5caabdb03a486fa70fad02aa6ca5b3",
+   "title": "金华市人民代表大会常务委员会关于修改《金华市物业管理条例》的决定(公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9fdbe8daffea4029a8acee8d6a84921e",
+   "title": "金华市人民代表大会常务委员会关于修改《金华市物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05aa6cffad7048be942b2bcc878a5fc8",
+   "title": "金华市人民代表大会常务委员会关于修改《金华市物业管理条例》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1cbdb61440d34bdeb456df244226adb6",
+   "title": "金华市人民代表大会常务委员会关于修改《金华市物业管理条例》的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44496560aee1414cb36679f55e55ad3b",
+   "title": "关于《杭州市促进具身智能机器人产业发展条例》等十五件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "金华市人民代表大会常务委员会",
+ "gbrq": "2026-04-03",
+ "sxrq": "2026-04-03",
+ "title": "金华市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

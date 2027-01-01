@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb34338f7e10",
+ "ossFile": {
+  "ossWordPath": "prod/20180726/94fd0b51a9df4feea683a3e7e16e59ee.docx",
+  "ossWordOfdPath": "prod/20180726/94fd0b51a9df4feea683a3e7e16e59ee.ofd",
+  "ossWordOfdSize": 157627,
+  "ossPdfPath": "prod/20180726/f6e8b4d007354b5ea2ab6081438ef8a6.pdf",
+  "ossPdfOfdPath": "prod/20180726/f6e8b4d007354b5ea2ab6081438ef8a6.ofd",
+  "ossPdfOfdSize": 798147
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01842d635b7c0681",
+   "title": "重庆市河道管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb34338f7e10",
+   "title": "重庆市河道管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867a0c72655",
+   "title": "重庆市河道管理条例",
+   "gbrq": "2015-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2018-07-26",
+ "sxrq": "2018-07-26",
+ "title": "重庆市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

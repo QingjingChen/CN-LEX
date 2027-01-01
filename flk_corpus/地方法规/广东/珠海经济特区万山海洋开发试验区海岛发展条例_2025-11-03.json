@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818199e72c4f019a75b03b39765f",
+ "ossFile": {
+  "ossWordPath": "prod/20251103/ba3e6031262d477fb33cb1e055da9f2f.docx",
+  "ossWordOfdPath": "prod/20251103/ba3e6031262d477fb33cb1e055da9f2f.ofd",
+  "ossWordOfdSize": 174087,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "d41d425a00dc4064b6c1da0ef70c06cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36645e9a4d744625a860de8710e3befe",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9a88e7609a84949979a724269bb9ec6",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c580e31e9d074460ac0089ebe55808ef",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a3ef271ed7de43fe91b24d6c02b6a124",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "074f36a180a84d038bc6f676c36fe1e6",
+   "title": "变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ade442761ee34d29a46d5ff448ad0b34",
+   "title": "政府草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-11-03",
+ "sxrq": "2026-01-01",
+ "title": "珠海经济特区万山海洋开发试验区海岛发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

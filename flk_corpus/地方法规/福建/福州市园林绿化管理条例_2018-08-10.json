@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf863b205481",
+ "ossFile": {
+  "ossWordPath": "prod/20180810/2e5c50c02697476a8b5f818c85d5e5ab.docx",
+  "ossWordOfdPath": "prod/20180810/2e5c50c02697476a8b5f818c85d5e5ab.ofd",
+  "ossWordOfdSize": 167473,
+  "ossPdfPath": "prod/20180810/3643be3db0534a0494ab1af930f8c4b3.pdf",
+  "ossPdfOfdPath": "prod/20180810/3643be3db0534a0494ab1af930f8c4b3.ofd",
+  "ossPdfOfdSize": 222268
+ },
+ "xgwj": [
+  {
+   "bbbs": "211bef16a69a4fc68ae61fb8a3437f06",
+   "title": "福州市人民代表大会常务委员会关于修改《福州市环境噪声污染防治若干规定》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1800519000f95",
+   "title": "福州市园林绿化管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf863b205481",
+   "title": "福州市园林绿化管理条例",
+   "gbrq": "2018-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe44863f66",
+   "title": "福州市园林绿化管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2018-08-10",
+ "sxrq": "2018-08-10",
+ "title": "福州市园林绿化管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

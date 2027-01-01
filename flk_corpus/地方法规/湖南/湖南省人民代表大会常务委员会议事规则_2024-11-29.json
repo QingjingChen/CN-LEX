@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b0193f26410ef4a97",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/a3a35f3d8fe54d73b5d4e1904777c8be.docx",
+  "ossWordOfdPath": "prod/20241129/a3a35f3d8fe54d73b5d4e1904777c8be.ofd",
+  "ossWordOfdSize": 115680,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193f26410ef4a97",
+   "title": "湖南省人民代表大会常务委员会议事规则",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba692e7f820169332bb9a60c03",
+   "title": "湖南省人民代表大会常务委员会议事规则",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5fc0f512bfd34cda80a33748c879c366",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第40号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d466adbd85ac4b73949adea326e364a7",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8d1d0b621563434f87f11cd14690e3ec",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c1e4707c34ff4df1807e43e87218b60f",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9c4022804f248a39e3654bcf536fd87",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2024-11-29",
+ "title": "湖南省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

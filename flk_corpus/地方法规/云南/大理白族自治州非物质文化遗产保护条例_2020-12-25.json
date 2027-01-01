@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808175265dd40176ad8143082bb0",
+ "ossFile": {
+  "ossWordPath": "prod/20201225/8a8b37059794438f984111d551bbe6ee.docx",
+  "ossWordOfdPath": "prod/20201225/8a8b37059794438f984111d551bbe6ee.ofd",
+  "ossWordOfdSize": 176514,
+  "ossPdfPath": "prod/20201225/c5bac2a8a1464c37ae806eed955a5ddd.pdf",
+  "ossPdfOfdPath": "prod/20201225/c5bac2a8a1464c37ae806eed955a5ddd.ofd",
+  "ossPdfOfdSize": 230092
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c3df9a432026e",
+   "title": "公   告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3df977a80246",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3df9e05402e9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3df9ce050276",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3df98e8e024a",
+   "title": "云常备（2020）79号：大理白族自治州非物质文化遗产保护条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大理白族自治州人大常务委员会",
+ "gbrq": "2020-12-25",
+ "sxrq": "2021-01-01",
+ "title": "大理白族自治州非物质文化遗产保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

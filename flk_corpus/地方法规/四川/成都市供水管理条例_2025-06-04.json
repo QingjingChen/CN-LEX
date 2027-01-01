@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b83ab0197bfdbefbb2aa5",
+ "ossFile": {
+  "ossWordPath": "prod/20250604/ef39334bbe5947328f6f51188f6424dd.docx",
+  "ossWordOfdPath": "prod/20250604/ef39334bbe5947328f6f51188f6424dd.ofd",
+  "ossWordOfdSize": 156908,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197e90bc2c16a80",
+   "title": "成都市第十八届人民代表大会常务委员会公告（成人发第14号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e90b676d198f",
+   "title": "批准《成都市供水管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e90b97431993",
+   "title": "关于《成都市供水管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197e90b7bd570c5",
+   "title": "关于《成都市供水管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2025-06-04",
+ "sxrq": "2025-08-01",
+ "title": "成都市供水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

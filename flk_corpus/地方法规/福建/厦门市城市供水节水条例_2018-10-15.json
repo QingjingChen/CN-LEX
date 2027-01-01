@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebff92caf65f8",
+ "ossFile": {
+  "ossWordPath": "prod/20181015/8e6fcf35b4b84d99b3cf26c6f5b89498.doc",
+  "ossWordOfdPath": "prod/20181015/8e6fcf35b4b84d99b3cf26c6f5b89498.ofd",
+  "ossWordOfdSize": 157306,
+  "ossPdfPath": "prod/20181015/f4aad5ac9c7a4806a336f68269aa0e2a.pdf",
+  "ossPdfOfdPath": "prod/20181015/f4aad5ac9c7a4806a336f68269aa0e2a.ofd",
+  "ossPdfOfdSize": 288645
+ },
+ "xgwj": [
+  {
+   "bbbs": "3804c1d7d7294b509f4886cf593d6dd3",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市环境保护条例》等两部法规和废止《厦门市城市供水节水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebff92caf65f8",
+   "title": "厦门市城市供水节水条例",
+   "gbrq": "2018-10-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ee3adf2e09",
+   "title": "厦门市城市供水节水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2018-10-15",
+ "sxrq": "2018-11-01",
+ "title": "厦门市城市供水节水条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

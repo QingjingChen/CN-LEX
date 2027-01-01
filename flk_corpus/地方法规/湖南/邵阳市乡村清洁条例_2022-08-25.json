@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181831d241801833f09cd4f2462",
+ "ossFile": {
+  "ossWordPath": "prod/20220825/8feb944c87cb48bd82a36be60c253f61.docx",
+  "ossWordOfdPath": "prod/20220825/8feb944c87cb48bd82a36be60c253f61.ofd",
+  "ossWordOfdSize": 125348,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "180d42c5fd284922aa74185046899694",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市城市公园广场管理条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a1ed7d29bf7783",
+   "title": "邵阳市乡村清洁条例",
+   "gbrq": "2026-11-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181831d241801833f09cd4f2462",
+   "title": "邵阳市乡村清洁条例",
+   "gbrq": "2022-08-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40176a76dc98625a6",
+   "title": "邵阳市乡村清洁条例",
+   "gbrq": "2020-07-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fa420018364ceccd6187f",
+   "title": "邵阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018364ce587e1897",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市乡村清洁条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018364cea58a18a9",
+   "title": "湖南省人民代表大会常务委员会关于批准《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018364ceba5c17f9",
+   "title": "关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018364ceaf631879",
+   "title": "湖南省人民代表大会法制委员会关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邵阳市人民代表大会常务委员会",
+ "gbrq": "2022-08-25",
+ "sxrq": "2022-08-25",
+ "title": "邵阳市乡村清洁条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

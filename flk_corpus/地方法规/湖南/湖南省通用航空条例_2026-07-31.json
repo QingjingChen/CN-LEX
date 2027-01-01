@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54a6401a04626a66a2102",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/05b943c6a5114512aa61d25e0b26f471.docx",
+  "ossWordOfdPath": "prod/20260731/05b943c6a5114512aa61d25e0b26f471.ofd",
+  "ossWordOfdSize": 156157,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a04626a66a2102",
+   "title": "湖南省通用航空条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182ee363f0182f330f47f138f",
+   "title": "湖南省通用航空条例",
+   "gbrq": "2022-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7e45da6c9f98488e94e1cc037fc55f3a",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第85号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f6ab6eef42c2442fb6de94b4c3825a02",
+   "title": "湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed961d285a8c4018a3d0230fe226d469",
+   "title": "关于《湖南省人民代表大会常务委员会关于修改、废止分地方性规和有关决定的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "37f9e931c2114bfcaa8bc95679ff6f45",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "湖南省通用航空条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

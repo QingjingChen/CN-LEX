@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f127601941a8ab70e7344",
+ "ossFile": {
+  "ossWordPath": "prod/20241209/5b92c78da01b4cdcbeb6dafd8510aa23.docx",
+  "ossWordOfdPath": "prod/20241209/5b92c78da01b4cdcbeb6dafd8510aa23.ofd",
+  "ossWordOfdSize": 100267,
+  "ossPdfPath": "prod/20241209/e663822ca06e4e4aa9efa8bc05a03c23.PDF",
+  "ossPdfOfdPath": "prod/20241209/e663822ca06e4e4aa9efa8bc05a03c23.ofd",
+  "ossPdfOfdSize": 2281755
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601941a8ab70e7344",
+   "title": "徐州市城市建筑外立面管理条例",
+   "gbrq": "2024-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc52da0ca3",
+   "title": "徐州市城市建筑外立面管理条例",
+   "gbrq": "2014-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201944f1f89bc0d85",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f1f72460d7c",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944f1f8ebe538a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f1f94910d8b",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f1f993d0d8f",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2024-12-09",
+ "sxrq": "2025-02-01",
+ "title": "徐州市城市建筑外立面管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

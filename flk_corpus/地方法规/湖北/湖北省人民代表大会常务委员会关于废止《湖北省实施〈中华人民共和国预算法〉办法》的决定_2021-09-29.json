@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817ceadf53017cff16caa8151c",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/fc99a44764d743e88fa256867a61e736.doc",
+  "ossWordOfdPath": "prod/20210929/fc99a44764d743e88fa256867a61e736.ofd",
+  "ossWordOfdSize": 20612,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceadf53017cff16cff71521",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff16d48d15e3",
+   "title": "决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff16d45a1586",
+   "title": "审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff16d74915e5",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128019beb431d",
+   "title": "湖北省实施《中华人民共和国预算法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省人民代表大会常务委员会关于废止《湖北省实施〈中华人民共和国预算法〉办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

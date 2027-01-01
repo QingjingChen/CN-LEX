@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180e0a5d0018104c9a63767de",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/69378c0e38bd40e0a378abfa0d468eac.docx",
+  "ossWordOfdPath": "prod/20220329/69378c0e38bd40e0a378abfa0d468eac.ofd",
+  "ossWordOfdSize": 176165,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ad8e2b0181196e0ead22fe",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0181196e1e662300",
+   "title": "关于《青海省中医药条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0181196e3c1f2306",
+   "title": "青海省人大法制委员会关于《青海省中医药条例（草案修改稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570181196e2cdc3ef5",
+   "title": "青海省人大法制委员会关于《青海省中医药条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-06-01",
+ "title": "青海省中医药条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

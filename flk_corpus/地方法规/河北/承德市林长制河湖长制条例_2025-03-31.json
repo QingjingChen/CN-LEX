@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f1276019631f4b3374641",
+ "ossFile": {
+  "ossWordPath": "prod/20250331/1cfcdb22feda470791d38f8c11cc358a.docx",
+  "ossWordOfdPath": "prod/20250331/1cfcdb22feda470791d38f8c11cc358a.ofd",
+  "ossWordOfdSize": 129519,
+  "ossPdfPath": "prod/20250331/a28c60c748f24cf7a88faab7c7917ca8.pdf",
+  "ossPdfOfdPath": "prod/20250331/a28c60c748f24cf7a88faab7c7917ca8.ofd",
+  "ossPdfOfdSize": 321634
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d019657714b802b12",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0196577110f02b0a",
+   "title": "关于批准《承德市林长制河湖长制条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196577138492a2a",
+   "title": "关于制定《承德市林长制河湖长制条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196577124b12a26",
+   "title": "关于《承德市林长制河湖长制条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2025-03-31",
+ "sxrq": "2025-05-01",
+ "title": "承德市林长制河湖长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

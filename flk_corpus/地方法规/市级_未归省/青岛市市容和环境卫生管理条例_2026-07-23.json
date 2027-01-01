@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54ab801a023556b0d5724",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/a1b5d588907c4051b3cd327fea57c949.docx",
+  "ossWordOfdPath": "prod/20260723/a1b5d588907c4051b3cd327fea57c949.ofd",
+  "ossWordOfdSize": 210880,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023556b0d5724",
+   "title": "青岛市市容和环境卫生管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128271a1a69c8",
+   "title": "青岛市市容和环境卫生管理条例",
+   "gbrq": "2017-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287ff17539de",
+   "title": "青岛市城市市容和环境卫生管理办法",
+   "gbrq": "2002-01-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7174fa662142416a8d048caebdbba554",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "50e7da58cf9846cea6dad9170d7d8a41",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市大气污染防治条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1980e4c1ead424a9af9e08e93d6b3cc",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市大气污染防治条例〉等六件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "404e7254f7944b1b940f7cff81fc66d1",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》和《〈青岛市环境噪声管理规定〉等五件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e59701c828174a088790c4953299d46e",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "青岛市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

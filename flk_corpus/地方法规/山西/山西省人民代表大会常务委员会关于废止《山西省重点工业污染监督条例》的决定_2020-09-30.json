@@ -1,0 +1,61 @@
+{
+ "bbbs": "bccd17fd8bbc41788c022867614a97e7",
+ "ossFile": {
+  "ossWordPath": "prod/20200930/b980dfc795544c0db6d71875ac9af040.docx",
+  "ossWordOfdPath": "prod/20200930/b980dfc795544c0db6d71875ac9af040.ofd",
+  "ossWordOfdSize": 30367,
+  "ossPdfPath": "prod/20200930/829954b346dd4aae8c5814c6f3fd00d8.pdf",
+  "ossPdfOfdPath": "prod/20200930/829954b346dd4aae8c5814c6f3fd00d8.ofd",
+  "ossPdfOfdSize": 276995
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "29907ad045aa4ccb9a7804726bd4fef7",
+   "title": "山西省人民代表大会常务委员会公告（公告59）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fb333ee29c1b47388b6d8ec6c21684de",
+   "title": "山西省人民代表大会常务委员会公告（公告59）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a906d578a55a45f1be08a9649daefe58",
+   "title": "关于《山西省人民代表大会常务委员会关于废止〈山西省重点工业污染监督条例）的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eeeb48fa6b9a493095a2c295cfb152f6",
+   "title": "关于《山西省人民代表大会常务委员会关于废止〈山西省重点工业污染监督条例）的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb01eab9d4137",
+   "title": "山西省重点工业污染监督条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2020-09-30",
+ "sxrq": "2020-10-01",
+ "title": "山西省人民代表大会常务委员会关于废止《山西省重点工业污染监督条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

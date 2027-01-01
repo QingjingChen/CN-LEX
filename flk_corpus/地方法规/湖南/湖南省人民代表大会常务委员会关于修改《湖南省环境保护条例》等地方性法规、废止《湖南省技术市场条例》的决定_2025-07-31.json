@@ -1,0 +1,81 @@
+{
+ "bbbs": "c081739151af4d678e7eafc45529ec6a",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/0cccf0c14a644e469aae0ab2b79f95b2.docx",
+  "ossWordOfdPath": "prod/20250731/0cccf0c14a644e469aae0ab2b79f95b2.ofd",
+  "ossWordOfdSize": 86619,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ef35d39e87c2407bbdf28fd000455598",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a78909af9cc445792d254f69e0b16dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ec1ac498bff4cde902e985a47084cf9",
+   "title": "关于《湖南省人民代表大会常务委员会关于修改〈湖南省环境保护条例〉等地方性法规、废止〈湖南省技术市场条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf034ae1ce6e4fe6b6705052da9ed80f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818fe2c82301900679b9256bc6",
+   "title": "湖南省政府投资建设工程造价管理若干规定"
+  },
+  {
+   "bbbs": "ff80818188c8adb80189069931644524",
+   "title": "湖南省技术市场条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281aea7e5bfb",
+   "title": "湖南省价格监督管理条例"
+  },
+  {
+   "bbbs": "ff808181927f12760193f26412304c90",
+   "title": "湖南省财政监督条例"
+  },
+  {
+   "bbbs": "ff808181981b4d9801982c133e8450ca",
+   "title": "湖南省环境保护条例"
+  },
+  {
+   "bbbs": "ff808181927f09310193f26411983ada",
+   "title": "湖南省林业条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-07-31",
+ "title": "湖南省人民代表大会常务委员会关于修改《湖南省环境保护条例》等地方性法规、废止《湖南省技术市场条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

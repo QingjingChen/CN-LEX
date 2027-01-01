@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff8081817ac3a53a017ac6b218ce0dc5",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/6581195a1b4d40df96403d62d01f0a76.doc",
+  "ossWordOfdPath": "prod/20210527/6581195a1b4d40df96403d62d01f0a76.ofd",
+  "ossWordOfdSize": 158533,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0f86a050569e4ba9b2c4dd091d2713b7",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省道路运输条例》等11部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a007f00c14a3c",
+   "title": "吉林省畜禽屠宰管理条例",
+   "gbrq": "2025-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192ade4864e744c",
+   "title": "吉林省畜禽屠宰管理条例",
+   "gbrq": "2024-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ac3a53a017ac6b218ce0dc5",
+   "title": "吉林省畜禽屠宰管理条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba616aac7e01616e9e408d015b",
+   "title": "吉林省畜禽屠宰管理条例",
+   "gbrq": "2017-06-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283523427529",
+   "title": "吉林省畜禽屠宰管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc5dc5017ae70c8bb015d3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ae70c8d05158e",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70c87bd15cc",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70c85ac15c8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "吉林省畜禽屠宰管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

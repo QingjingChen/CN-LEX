@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817be907d8017bee36c4b2076a",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/9cfd495126b44545bddee7206c7373c2.docx",
+  "ossWordOfdPath": "prod/20200925/9cfd495126b44545bddee7206c7373c2.ofd",
+  "ossWordOfdSize": 118460,
+  "ossPdfPath": "prod/20200925/e11b0e47703e4491a5a875e6be3b17fc.pdf",
+  "ossPdfOfdPath": "prod/20200925/e11b0e47703e4491a5a875e6be3b17fc.ofd",
+  "ossPdfOfdSize": 350880
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817be907d8017bee36c4b2076a",
+   "title": "上海市村民委员会选举办法",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285b98a21aec",
+   "title": "上海市村民委员会选举办法",
+   "gbrq": "2014-06-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c82c3eeff76ba",
+   "title": "上海市人民代表大会常务委员会公告（第四十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c82c3f15c76bd",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市村民委员会选举办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c82c3f22a76b6",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市村民委员会选举办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c82c3ea6876b8",
+   "title": "关于修改《上海市村民委员会选举办法》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca65719017ca673bd35000c",
+   "title": "上海市人民代表大会法制委员会关于《关于修改〈上海市村民委员会选举办法〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-10-01",
+ "title": "上海市村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff80808174a08a160174bf34487e10aa",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/cf413e48a05b44fc90d42e7feaf4b748.doc",
+  "ossWordOfdPath": "prod/20200731/cf413e48a05b44fc90d42e7feaf4b748.ofd",
+  "ossWordOfdSize": 172342,
+  "ossPdfPath": "prod/20200731/c5cc6b9f37da4c2a8119a8002491b215.PDF",
+  "ossPdfOfdPath": "prod/20200731/c5cc6b9f37da4c2a8119a8002491b215.ofd",
+  "ossPdfOfdSize": 8776041
+ },
+ "xgwj": [
+  {
+   "bbbs": "50deeaf47b6c4f4685b00e52700a2d75",
+   "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019eee3fa133023a",
+   "title": "江苏省渔业管理条例",
+   "gbrq": "2026-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174a08a160174bf34487e10aa",
+   "title": "江苏省渔业管理条例",
+   "gbrq": "2020-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb34ce857e48",
+   "title": "江苏省渔业管理条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0bf97760e04",
+   "title": "江苏省渔业管理条例",
+   "gbrq": "2018-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283a6d5d79e8",
+   "title": "江苏省渔业管理条例",
+   "gbrq": "2012-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dc2ec6ed220d4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2ecfc0f201d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2ed0ee52021",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2ec5bab20d1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省矿产资源管理条例》等十一件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-07-31",
+ "title": "江苏省渔业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

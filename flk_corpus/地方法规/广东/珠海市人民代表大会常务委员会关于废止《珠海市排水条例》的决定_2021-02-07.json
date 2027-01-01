@@ -1,0 +1,61 @@
+{
+ "bbbs": "db5c0fe8823d4393ad4ec6794c962d2f",
+ "ossFile": {
+  "ossWordPath": "prod/20210207/e03185a26d4045c585b2c5d3f56a7153.docx",
+  "ossWordOfdPath": "prod/20210207/e03185a26d4045c585b2c5d3f56a7153.ofd",
+  "ossWordOfdSize": 31663,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4ad7bd3778d740718619dca1f99906a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9acb008d84724986b59b11ba352741c4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05b87882db5f46c8972afd4601fb796f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c34380324a4476e8f31623bb298f83d",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebff708e06596",
+   "title": "珠海市排水条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-02-07",
+ "sxrq": "2021-03-01",
+ "title": "珠海市人民代表大会常务委员会关于废止《珠海市排水条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

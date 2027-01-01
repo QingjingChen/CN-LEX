@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f093101944a93d2ab1637",
+ "ossFile": {
+  "ossWordPath": "prod/20241225/2ce8e6eab64444deb1e2d82d1b6b75c6.docx",
+  "ossWordOfdPath": "prod/20241225/2ce8e6eab64444deb1e2d82d1b6b75c6.ofd",
+  "ossWordOfdSize": 146662,
+  "ossPdfPath": "prod/20241225/ada005fb03a64806813306a76b8de4dd.pdf",
+  "ossPdfOfdPath": "prod/20241225/ada005fb03a64806813306a76b8de4dd.ofd",
+  "ossPdfOfdSize": 6907391
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101944a93d2ab1637",
+   "title": "杭州市民用建筑节能条例",
+   "gbrq": "2024-12-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127edc5602d87",
+   "title": "杭州市民用建筑节能条例",
+   "gbrq": "2014-12-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194edc58b8d610e",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市民用建筑节能条例》等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194edc51b1434f9",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市民用建筑节能条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001984a50087a2897",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市民用建筑节能条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194edc5a06e3504",
+   "title": "浙江省人民代表大会常务委员会关于批准《杭州市人民代表大会常务委员会关于修改〈杭州市民用建筑节能条例〉等三件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194edc577346109",
+   "title": "关于制定《杭州市人民代表大会常务委员会关于修改〈杭州市民用建筑节能条例〉等三件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194edc563e46106",
+   "title": "关于《杭州市数据流通交易促进条例》等六件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2024-12-25",
+ "sxrq": "2024-12-25",
+ "title": "杭州市民用建筑节能条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

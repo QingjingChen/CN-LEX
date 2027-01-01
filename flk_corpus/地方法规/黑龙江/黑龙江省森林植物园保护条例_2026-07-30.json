@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a03cac796435ce",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/710af7891eba4b20ab2254fa42e9c895.docx",
+  "ossWordOfdPath": "prod/20260730/710af7891eba4b20ab2254fa42e9c895.ofd",
+  "ossWordOfdSize": 99186,
+  "ossPdfPath": "prod/20260730/f31d1946e1b64f3d9acb5512c5512a94.pdf",
+  "ossPdfOfdPath": "prod/20260730/f31d1946e1b64f3d9acb5512c5512a94.ofd",
+  "ossPdfOfdSize": 221757
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03cac796435ce",
+   "title": "黑龙江省森林植物园保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e77ce526a9",
+   "title": "黑龙江省森林植物园保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ec61e1731cd2497980376ee57bb714c8",
+   "title": "《黑龙江省人民代表大会常务委员会关于修改、废止〈黑龙江省大气污染防治条例〉等二十一部地方性法规和法规性质决定的决定》公告70号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c441012459ad4adc9eaefbcf36916c97",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止《黑龙江省大气污染防治条例》等二十一部地方性法规和法规性质决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f7371289181646fba522fe803e361ee2",
+   "title": "关于《关于修改、废止〈黑龙江省大气污染防治条例〉等十二部省级地方性法规的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "71d0a89b666648d9b6bec3afee5837de",
+   "title": "关于《关于修改、废止〈黑龙江省森林植物园保护条例〉等六部地方性法规和〈黑龙江省人大常委会关于进一步加强“三北”防护林体系工程建设的决定〉等三项法规性质决定的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "55e73e2c745b44c7ace1f585fa73f64e",
+   "title": "关于清理涉及生态环境法典省级地方性法规和法规性质决定相关议案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-07-30",
+ "title": "黑龙江省森林植物园保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,103 @@
+{
+ "bbbs": "ff8081817f420ac8017f7953e02b7a62",
+ "ossFile": {
+  "ossWordPath": "prod/20170509/bcdeb5dd8bc5486d84d68635cc06c09f.docx",
+  "ossWordOfdPath": "prod/20170509/bcdeb5dd8bc5486d84d68635cc06c09f.ofd",
+  "ossWordOfdSize": 199551,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f6cf019d0a66735300db",
+   "title": "西安市城市绿化条例",
+   "gbrq": "2025-12-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101944efeca4e387d",
+   "title": "西安市城市绿化条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101944a50b1fe1518",
+   "title": "西安市城市绿化条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f7953e02b7a62",
+   "title": "西安市城市绿化条例",
+   "gbrq": "2017-05-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e19c9f208a",
+   "title": "西安市城市绿化条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fd43cd4be16c9",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fd43cdbb03ae6",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd43cbc2e16c0",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd43cc53816c4",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fd43ce59f2692",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fd43ceec116cb",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2017-05-09",
+ "sxrq": "2017-05-09",
+ "title": "西安市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

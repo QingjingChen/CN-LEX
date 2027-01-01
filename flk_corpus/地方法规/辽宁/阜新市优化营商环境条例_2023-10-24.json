@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818ba41cb4018bc77b4093238c",
+ "ossFile": {
+  "ossWordPath": "prod/20231024/ae7d4c1778df4c06bc4847ca369afa4d.docx",
+  "ossWordOfdPath": "prod/20231024/ae7d4c1778df4c06bc4847ca369afa4d.ofd",
+  "ossWordOfdSize": 133712,
+  "ossPdfPath": "prod/20231024/f132f95e9bd5426f80238dd9e72ad66f.pdf",
+  "ossPdfOfdPath": "prod/20231024/f132f95e9bd5426f80238dd9e72ad66f.ofd",
+  "ossPdfOfdSize": 658016
+ },
+ "xgwj": [
+  {
+   "bbbs": "5db6a45b0b0241478310827f3ddeb3e4",
+   "title": "阜新市人民代表大会常务委员会关于修改《阜新市优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196b4ab87395ef1",
+   "title": "阜新市优化营商环境条例",
+   "gbrq": "2025-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba41cb4018bc77b4093238c",
+   "title": "阜新市优化营商环境条例",
+   "gbrq": "2023-10-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d401688342bf63190e",
+   "title": "阜新市优化营商环境条例",
+   "gbrq": "2018-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c1f5e4d3b0a1e",
+   "title": "阜新市优化营商环境条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1f5e082e09fa",
+   "title": "阜新市优化营商环境条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1f5e30aa0a06",
+   "title": "阜新市人民政府关于提请审议《阜新市优化营商环境条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1f5e237d0a02",
+   "title": "关于《阜新市优化营商环境条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1f5e5e490a20",
+   "title": "阜新市优化营商环境条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜新市人民代表大会常务委员会",
+ "gbrq": "2023-10-24",
+ "sxrq": "2024-01-01",
+ "title": "阜新市优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

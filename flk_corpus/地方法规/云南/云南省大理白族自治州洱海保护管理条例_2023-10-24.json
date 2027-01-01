@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818ba420dc018ba74ff4fa073c",
+ "ossFile": {
+  "ossWordPath": "prod/20231024/a3a913c4ee9a4171aad3f0b8a60e7fdb.docx",
+  "ossWordOfdPath": "prod/20231024/a3a913c4ee9a4171aad3f0b8a60e7fdb.ofd",
+  "ossWordOfdSize": 234306,
+  "ossPdfPath": "prod/20231024/505ead95f6c344008706c4dff8927f0a.pdf",
+  "ossPdfOfdPath": "prod/20231024/505ead95f6c344008706c4dff8927f0a.ofd",
+  "ossPdfOfdSize": 389937
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818ba420dc018ba74ff4fa073c",
+   "title": "云南省大理白族自治州洱海保护管理条例",
+   "gbrq": "2023-10-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170c23488d800f0",
+   "title": "云南省大理白族自治州洱海保护管理条例",
+   "gbrq": "2019-10-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128429540020f",
+   "title": "云南省大理白族自治州洱海保护管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018ba8ee40b443c7",
+   "title": "大理白族自治州人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba8edf3b643be",
+   "title": "云南省人民代表大会常务委员会关于批准《云南省大理白族自治州洱海保护管理条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba8ee208e4391",
+   "title": "关于《云南省大理白族自治州洱海保护管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba8ee0b9843c2",
+   "title": "云南省人民代表大会民族委员会关于《云南省大理白族自治州洱海保护管理条例（修订）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大理白族自治州人民代表大会",
+ "gbrq": "2023-10-24",
+ "sxrq": "2023-12-01",
+ "title": "云南省大理白族自治州洱海保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612804573c45f2",
+ "ossFile": {
+  "ossWordPath": "prod/20160201/1a34d2c89f0a407ba16c3042f590c892.docx",
+  "ossWordOfdPath": "prod/20160201/1a34d2c89f0a407ba16c3042f590c892.ofd",
+  "ossWordOfdSize": 209062,
+  "ossPdfPath": "prod/20160201/388eb059ef4b4b5b989bad082f08ba7f.pdf",
+  "ossPdfOfdPath": "prod/20160201/388eb059ef4b4b5b989bad082f08ba7f.ofd",
+  "ossPdfOfdSize": 378886
+ },
+ "xgwj": [
+  {
+   "bbbs": "94997d7da98646908bea4d7305feeea5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816facb59c016fb295a9350cc4",
+   "title": "湖北省土壤污染防治条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612804573c45f2",
+   "title": "湖北省土壤污染防治条例",
+   "gbrq": "2016-02-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会",
+ "gbrq": "2016-02-01",
+ "sxrq": "2016-10-01",
+ "title": "湖北省土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

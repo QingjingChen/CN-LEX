@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54a6401a040d117157dad",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/75a04d8d9fb44113ace37f1f27f9d184.docx",
+  "ossWordOfdPath": "prod/20260730/75a04d8d9fb44113ace37f1f27f9d184.ofd",
+  "ossWordOfdSize": 172000,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d117157dad",
+   "title": "湖北省风景名胜区条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9617a3e490161b8a2438d046d",
+   "title": "湖北省风景名胜区条例",
+   "gbrq": "2018-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3973231e51a24538916d07b6c9bca53c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "967128a0420b477fbfb17d5801f6c333",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36d2c6317ae44e7eabc0421d7098aae3",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "611b723e5642414aa3312c297fe37a69",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4f2d2f4817104935bfa599c8c0834336",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd3108f1290b4e2798d8210c29cbe134",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省风景名胜区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

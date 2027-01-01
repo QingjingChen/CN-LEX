@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817c26c71c017c3464fbd4310a",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/a037b1ff44884545b4ef00b6abe3252a.docx",
+  "ossWordOfdPath": "prod/20210728/a037b1ff44884545b4ef00b6abe3252a.ofd",
+  "ossWordOfdSize": 142704,
+  "ossPdfPath": "prod/20210728/b4f34a95fa9341cdabd23f67db724361.pdf",
+  "ossPdfOfdPath": "prod/20210728/b4f34a95fa9341cdabd23f67db724361.ofd",
+  "ossPdfOfdSize": 546578
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c26c71c017c3464fbd4310a",
+   "title": "甘肃省城乡规划条例",
+   "gbrq": "2021-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601657a8eae8f0b61",
+   "title": "甘肃省城乡规划条例",
+   "gbrq": "2018-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d158e4d8c",
+   "title": "甘肃省城乡规划条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c34a2a54353d7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c34a29d5253c7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c34a2915053d1",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c34a28c2053c2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-10-01",
+ "title": "甘肃省城乡规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

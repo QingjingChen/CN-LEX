@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181799df4000179ad2f0f801497",
+ "ossFile": {
+  "ossWordPath": "prod/20210409/f6eff95781364ebfb47ed94c3ed1e27c.docx",
+  "ossWordOfdPath": "prod/20210409/f6eff95781364ebfb47ed94c3ed1e27c.ofd",
+  "ossWordOfdSize": 129317,
+  "ossPdfPath": "prod/20210409/687f32a5801d4807a20f8e84cc13871a.pdf",
+  "ossPdfOfdPath": "prod/20210409/687f32a5801d4807a20f8e84cc13871a.ofd",
+  "ossPdfOfdSize": 263664
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8c0a40179b10d6f400a58",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c0a40179b10d693d0a50",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c0a40179b10d6d0b0a55",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179b10d6b910a4c",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179b10d740f0a54",
+   "title": "云常备（2021）3号：保山市和顺古镇保护条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保山市人民代表大会常务委员会",
+ "gbrq": "2021-04-09",
+ "sxrq": "2021-07-01",
+ "title": "保山市和顺古镇保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

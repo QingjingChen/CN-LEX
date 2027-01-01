@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819b697220019b8d410eff2848",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/cdda0bc97fe84ef28f4cb9ff311b23b3.docx",
+  "ossWordOfdPath": "prod/20251126/cdda0bc97fe84ef28f4cb9ff311b23b3.ofd",
+  "ossWordOfdSize": 159047,
+  "ossPdfPath": "prod/20251126/1bce36a67422449eb7ed52617cd5962e.pdf",
+  "ossPdfOfdPath": "prod/20251126/1bce36a67422449eb7ed52617cd5962e.ofd",
+  "ossPdfOfdSize": 2907352
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "465f1e9dadb44ec097114470a709ef19",
+   "title": "浙江省档案条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8bbc09f2d8064e6482036389a81ac11f",
+   "title": "浙江省档案条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d03ae9ccd1e647b0969e3bb88aee58ab",
+   "title": "浙江省档案条例（审议结果报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-01-01",
+ "title": "浙江省档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

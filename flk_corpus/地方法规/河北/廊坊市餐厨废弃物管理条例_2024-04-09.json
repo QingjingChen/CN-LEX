@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818e750bc6018ee63d81a23c67",
+ "ossFile": {
+  "ossWordPath": "prod/20240409/e0b3e6a165424af3a223f8df7e8c5c44.docx",
+  "ossWordOfdPath": "prod/20240409/e0b3e6a165424af3a223f8df7e8c5c44.ofd",
+  "ossWordOfdSize": 133819,
+  "ossPdfPath": "prod/20240409/430e9c01f8144dc384643b931e22a765.pdf",
+  "ossPdfOfdPath": "prod/20240409/430e9c01f8144dc384643b931e22a765.ofd",
+  "ossPdfOfdSize": 276471
+ },
+ "xgwj": [
+  {
+   "bbbs": "bfacd8dd1e8645a0bb017dcd5ade49b0",
+   "title": "廊坊市人民代表大会常务委员会关于修改《廊坊市加强大气污染防治若干规定》等八部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27dc526ad0ea3",
+   "title": "廊坊市餐厨废弃物管理条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ee63d81a23c67",
+   "title": "廊坊市餐厨废弃物管理条例",
+   "gbrq": "2024-04-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f10534b76713d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f10530ef470ac",
+   "title": "关于批准《廊坊市餐厨废弃物管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f105337ca713a",
+   "title": "关于制定《廊坊市餐厨废弃物管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f105323f47138",
+   "title": "关于《廊坊市餐厨废弃物管理条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "廊坊市人民代表大会常务委员会",
+ "gbrq": "2024-04-09",
+ "sxrq": "2024-05-01",
+ "title": "廊坊市餐厨废弃物管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

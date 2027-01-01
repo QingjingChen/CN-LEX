@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817acc5dc5017aeff5044d1b78",
+ "ossFile": {
+  "ossWordPath": "prod/20210706/4af2ddc1e85641cda5d6584c783c2a6b.docx",
+  "ossWordOfdPath": "prod/20210706/4af2ddc1e85641cda5d6584c783c2a6b.ofd",
+  "ossWordOfdSize": 49373,
+  "ossPdfPath": "prod/20210706/79e588e064274d76aadfe9210e43010f.pdf",
+  "ossPdfOfdPath": "prod/20210706/79e588e064274d76aadfe9210e43010f.ofd",
+  "ossPdfOfdSize": 202189
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc5dc5017aeff529bf1b83",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017aeff52bdc1afd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017aeff511ee1aa0",
+   "title": "关于提请审议《关于修改〈深圳经济特区职业技能鉴定条例〉的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017aeff50bcc1a9c",
+   "title": "关于《深圳经济特区职业技能鉴定条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017aeff50e651b80",
+   "title": "关于《深圳经济特区职业技能鉴定条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017aeff52e6c1b89",
+   "title": "关于《深圳经济特区职业技能鉴定条例修正案(草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017aeff530c91b8b",
+   "title": "关于《深圳经济特区职业技能鉴定条例修正案(草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba6a291d8f016b1b3df2fc1733",
+   "title": "深圳经济特区职业技能鉴定条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2021-07-06",
+ "sxrq": "2021-07-06",
+ "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区职业技能鉴定条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

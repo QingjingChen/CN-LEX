@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760192b3e18d271ebb",
+ "ossFile": {
+  "ossWordPath": "prod/20240930/4237bc2478114c3c81618e27e39638ce.docx",
+  "ossWordOfdPath": "prod/20240930/4237bc2478114c3c81618e27e39638ce.ofd",
+  "ossWordOfdSize": 158374,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b3e18d271ebb",
+   "title": "海口市消防条例",
+   "gbrq": "2024-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286c685c2ad0",
+   "title": "海口市消防条例",
+   "gbrq": "2014-08-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192d227982d345f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d227480e3452",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d22771a43459",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d2275ce33457",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d227ab00350d",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2024-09-30",
+ "sxrq": "2024-11-09",
+ "title": "海口市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

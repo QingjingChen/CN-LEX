@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8080817321d55601733306da270fe0",
+ "ossFile": {
+  "ossWordPath": "prod/20200629/4f43a542e90f44fba98309240f40bc8e.doc",
+  "ossWordOfdPath": "prod/20200629/4f43a542e90f44fba98309240f40bc8e.ofd",
+  "ossWordOfdSize": 179340,
+  "ossPdfPath": "prod/20200629/e0b296ea59f94edbb549b880f2cad28a.pdf",
+  "ossPdfOfdPath": "prod/20200629/e0b296ea59f94edbb549b880f2cad28a.ofd",
+  "ossPdfOfdSize": 767350
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080817321d55601733306da270fe0",
+   "title": "海北藏族自治州自治条例",
+   "gbrq": "2020-06-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285a428019a5",
+   "title": "海北藏族自治州自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d5c7763db3187",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c776a63328e",
+   "title": "青海省人民代表大会常务委员会关于批准《海北藏族自治州自治条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c774fca3289",
+   "title": "关于修订《海北藏族自治州自治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c7758363186",
+   "title": "省人大民族侨务外事委员会关于《海北藏族自治州自治条例（修订）》修改情况的汇报(书面)",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c77491e3183",
+   "title": "青海省人大民族侨务外事委员会关于《海北藏族自治州自治条例（修订）》的审查报告(书面)",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海北藏族自治州人民代表大会",
+ "gbrq": "2020-06-29",
+ "sxrq": "2020-07-01",
+ "title": "海北藏族自治州自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

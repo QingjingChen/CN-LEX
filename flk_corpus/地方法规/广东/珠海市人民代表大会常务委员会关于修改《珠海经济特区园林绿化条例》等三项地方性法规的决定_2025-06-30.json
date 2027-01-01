@@ -1,0 +1,69 @@
+{
+ "bbbs": "91b21a9777ec45c294a142d663bc4db5",
+ "ossFile": {
+  "ossWordPath": "prod/20250630/312bcf4e4246458e85530c1f24d5eff6.docx",
+  "ossWordOfdPath": "prod/20250630/312bcf4e4246458e85530c1f24d5eff6.ofd",
+  "ossWordOfdSize": 106010,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198aa774e1d0524",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198aa772274051b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198aa770c750517",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198aa76f6a50508",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817ca77b71017cb581c6340ee8",
+   "title": "珠海经济特区物业管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161288cb2ea431f",
+   "title": "珠海经济特区道路交通安全管理条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dfccce2d50558",
+   "title": "珠海经济特区园林绿化条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-06-30",
+ "sxrq": "2025-06-30",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区园林绿化条例》等三项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

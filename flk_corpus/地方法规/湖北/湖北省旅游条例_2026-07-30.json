@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54a6401a040d40b077de5",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/2283567355e245d6a7f94fef8beaefa1.docx",
+  "ossWordOfdPath": "prod/20260730/2283567355e245d6a7f94fef8beaefa1.ofd",
+  "ossWordOfdSize": 197712,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d40b077de5",
+   "title": "湖北省旅游条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb138504d5df7",
+   "title": "湖北省旅游条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286b5dce29de",
+   "title": "湖北省旅游条例",
+   "gbrq": "2015-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a2f833b6b75843119dd2928c342eb009",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a88e54d5bec941b7b5a4c96c0e1a28e4",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27e17ef33ecc4e679259cf23de59cb30",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1553d1142d8446d9023ba50fc07ccb9",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4f0beabd4854492e84dbc243b9cb38c9",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aaa60d0891294cae87160898c9fea657",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

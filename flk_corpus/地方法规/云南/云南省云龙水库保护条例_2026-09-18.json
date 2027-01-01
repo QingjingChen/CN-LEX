@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a13804417b2689",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/e82c7379db284d1cac0cb75042f9fb7d.docx",
+  "ossWordOfdPath": "prod/20260918/e82c7379db284d1cac0cb75042f9fb7d.ofd",
+  "ossWordOfdSize": 165338,
+  "ossPdfPath": "prod/20260918/0fd266ff37124830b02449d81e5b7c55.pdf",
+  "ossPdfOfdPath": "prod/20260918/0fd266ff37124830b02449d81e5b7c55.ofd",
+  "ossPdfOfdSize": 341002
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a13804417b2689",
+   "title": "云南省云龙水库保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c8016608e1",
+   "title": "云南省云龙水库保护条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "19a076e7ac354cd4b6d648274ada1f50",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0afd123a47f548ecb9437085fa81ab19",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d636dc6178f40ad813d45b3a0bf8c9d",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "52780663dca341c9921f21ead5592419",
+   "title": "云南省人民代表大会法制委员会关于《修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3255957e59c04ce5856222db68d43f08",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《修改和废止部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省云龙水库保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817fd986250180021d6ce66ef5",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/01b6649cc5b24b24b5c0219498be5081.docx",
+  "ossWordOfdPath": "prod/20210930/01b6649cc5b24b24b5c0219498be5081.ofd",
+  "ossWordOfdSize": 139692,
+  "ossPdfPath": "prod/20210930/7c2af4e25af246f5b6911c3064426a87.pdf",
+  "ossPdfOfdPath": "prod/20210930/7c2af4e25af246f5b6911c3064426a87.ofd",
+  "ossPdfOfdSize": 767680
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1c5001804f5549b80248",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804f555641024b",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804f557cf7024c",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01804f5589d60234",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804f5591170250",
+   "title": "初审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2022-01-01",
+ "title": "海南自由贸易港公平竞争条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

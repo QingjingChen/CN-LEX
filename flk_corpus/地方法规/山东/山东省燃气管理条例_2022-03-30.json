@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818180adcdb90180d10f4e2564c0",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/901d7b53be294a778fdaae10fff5f4a9.docx",
+  "ossWordOfdPath": "prod/20220330/901d7b53be294a778fdaae10fff5f4a9.ofd",
+  "ossWordOfdSize": 168687,
+  "ossPdfPath": "prod/20220330/28d8b8ce76be4855bc8dbb3034d09e30.pdf",
+  "ossPdfOfdPath": "prod/20220330/28d8b8ce76be4855bc8dbb3034d09e30.ofd",
+  "ossPdfOfdSize": 594453
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180adcdb90180d10f4e2564c0",
+   "title": "山东省燃气管理条例",
+   "gbrq": "2022-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287361c83157",
+   "title": "山东省燃气管理条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180db3588102c4d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180db35c3fc2d48",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省燃气管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea0182492267e02a2b",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省燃气管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180db35a82d1403",
+   "title": "关于《山东省燃气管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180db35b58c2d47",
+   "title": "关于《山东省燃气管理条例（修正草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "山东省燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

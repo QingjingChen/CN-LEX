@@ -1,0 +1,65 @@
+{
+ "bbbs": "5f1f814cce25429f83ba3271d1498b93",
+ "ossFile": {
+  "ossWordPath": "prod/20260331/baf442c5a028428f98454582e105bbd5.docx",
+  "ossWordOfdPath": "prod/20260331/baf442c5a028428f98454582e105bbd5.ofd",
+  "ossWordOfdSize": 42442,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fe1dc18e7141466e9e2351b9664decc4",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f6c1dd96a474b42bc0a5b0d217702f9",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于废止〈青岛市企业职工教育条例〉〈青岛市建设工程材料管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28b758fc80404d6f98656143cf493b37",
+   "title": "关于废止《青岛市企业职工教育条例》《青岛市建设工程材料管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "11ee845cfcfb4e069256c096aa9ad2ac",
+   "title": "关于废止《青岛市企业职工教育条例》《青岛市建设工程材料管理条例》的议案的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127e0c8331fa2",
+   "title": "青岛市建设工程材料管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161284b29b70a00",
+   "title": "青岛市企业职工教育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-03-31",
+ "sxrq": "2026-03-31",
+ "title": "青岛市人民代表大会常务委员会关于废止《青岛市企业职工教育条例》《青岛市建设工程材料管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

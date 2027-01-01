@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280291f6442e",
+ "ossFile": {
+  "ossWordPath": "prod/20100929/b68670f5e99c4f4cb82ee9d999627e2d.docx",
+  "ossWordOfdPath": "prod/20100929/b68670f5e99c4f4cb82ee9d999627e2d.ofd",
+  "ossWordOfdSize": 141339,
+  "ossPdfPath": "prod/20100929/7475cdee17e044b1addf09613c3f89b0.pdf",
+  "ossPdfOfdPath": "prod/20100929/7475cdee17e044b1addf09613c3f89b0.ofd",
+  "ossPdfOfdSize": 2513538
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c6ec80e4eb1498aa50e4905440155fb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5beeb018a1b144c0764cb",
+   "title": "辽宁省邮政条例",
+   "gbrq": "2023-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280291f6442e",
+   "title": "辽宁省邮政条例",
+   "gbrq": "2010-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2010-09-29",
+ "sxrq": "2011-11-01",
+ "title": "辽宁省邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

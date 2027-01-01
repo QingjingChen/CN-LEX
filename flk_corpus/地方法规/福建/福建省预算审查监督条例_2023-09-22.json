@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b2884d0018b42299b045e97",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/8dcc99700d904808ba064346086f66f5.docx",
+  "ossWordOfdPath": "prod/20230922/8dcc99700d904808ba064346086f66f5.ofd",
+  "ossWordOfdSize": 147018,
+  "ossPdfPath": "prod/20230922/dff5421ea73b4a37a1fea6391155c031.pdf",
+  "ossPdfOfdPath": "prod/20230922/dff5421ea73b4a37a1fea6391155c031.ofd",
+  "ossPdfOfdSize": 274126
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b5b7d4558135b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b7d5bec135d",
+   "title": "关于《福建省预算审查监督条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5b7d737f140f",
+   "title": "关于《福建省预算审查监督条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b7d879c135f",
+   "title": "关于《福建省预算审查监督条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2023-11-01",
+ "title": "福建省预算审查监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

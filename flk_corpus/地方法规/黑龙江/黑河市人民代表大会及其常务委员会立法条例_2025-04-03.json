@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760196a368e63308b8",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/386ad1cbc8c14ee9bd8d339aa5e3b782.docx",
+  "ossWordOfdPath": "prod/20250403/386ad1cbc8c14ee9bd8d339aa5e3b782.ofd",
+  "ossWordOfdSize": 178570,
+  "ossPdfPath": "prod/20250403/f7998e7206ba4dae8fa8fbf426e51fbf.pdf",
+  "ossPdfOfdPath": "prod/20250403/f7998e7206ba4dae8fa8fbf426e51fbf.ofd",
+  "ossPdfOfdSize": 249337
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196a368e63308b8",
+   "title": "黑河市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282e38357194",
+   "title": "黑河市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2017-04-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196c222e3d04083",
+   "title": "《黑河市人民代表大会常务委员会关于修改〈黑河市人民代表大会及其常务委员会立法条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196c222bee23fe2",
+   "title": "黑河市人民代表大会常务委员会关于修改《黑河市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196c222cf534078",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《黑河市人民代表大会常务委员会关于修改〈黑河市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196c222d91f3ff1",
+   "title": "关于《黑河市人民代表大会常务委员会关于修改〈黑河市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196c222d45a3fee",
+   "title": "关于哈尔滨等十个设区的市关于修改立法条例的决定综合审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑河市人民代表大会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-04-03",
+ "title": "黑河市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

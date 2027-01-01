@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819f12cdb7019f3bb405d84b28",
+ "ossFile": {
+  "ossWordPath": "prod/20260602/9697733ba7c043e3bdafeca682c77d5e.docx",
+  "ossWordOfdPath": "prod/20260602/9697733ba7c043e3bdafeca682c77d5e.ofd",
+  "ossWordOfdSize": 193365,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f12cdb7019f3bb405d84b28",
+   "title": "杭州市生活垃圾管理条例",
+   "gbrq": "2026-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016cd0d7f70d477d",
+   "title": "杭州市生活垃圾管理条例",
+   "gbrq": "2019-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec51fa2c09",
+   "title": "杭州市生活垃圾管理条例",
+   "gbrq": "2015-08-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4f6ddf21e415430ca0e33933bc9cebb3",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市生活垃圾管理条例》《杭州市大气污染防治规定》两件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b5dd7d5fb4d4f049861dd5a5a18a3d7",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市生活垃圾管理条例》《杭州市大气污染防治规定》两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba27c4f1ead24e8095626b1719c0e289",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市生活垃圾管理条例》《杭州市大气污染防治规定》两件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "10abba031afe4245bed52d0fa306c48b",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市生活垃圾管理条例》《杭州市大气污染防治规定》两件地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "553b1a633d824f7b81287517364179f3",
+   "title": "关于《杭州市城市地下管线建设管理条例》等八件报批的地方性法规、单行条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2026-06-02",
+ "sxrq": "2026-08-15",
+ "title": "杭州市生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

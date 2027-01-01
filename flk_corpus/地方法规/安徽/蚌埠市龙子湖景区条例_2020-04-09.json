@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808081713927d1017185f8d7865e6a",
+ "ossFile": {
+  "ossWordPath": "prod/20200409/f0f16007a7da46d6a780f22eaebc4c86.docx",
+  "ossWordOfdPath": "prod/20200409/f0f16007a7da46d6a780f22eaebc4c86.ofd",
+  "ossWordOfdSize": 186016,
+  "ossPdfPath": "prod/20200409/dc745161646f44bf860ee5ffc8e11ee2.pdf",
+  "ossPdfOfdPath": "prod/20200409/dc745161646f44bf860ee5ffc8e11ee2.ofd",
+  "ossPdfOfdSize": 266965
+ },
+ "xgwj": [
+  {
+   "bbbs": "771d4e840117476b9a2868cd32ea8429",
+   "title": "蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0853cafb23a2d",
+   "title": "蚌埠市龙子湖景区条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017185f8d7865e6a",
+   "title": "蚌埠市龙子湖景区条例",
+   "gbrq": "2020-04-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0eeabef1818",
+   "title": "蚌埠市龙子湖景区条例",
+   "gbrq": "2018-07-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e5d6a824f2",
+   "title": "蚌埠市龙子湖景区条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901900f59007c684f",
+   "title": "蚌埠市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901900f5911d26854",
+   "title": "关于《蚌埠市龙子湖景区条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01900f59060e6869",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01900f590cba686c",
+   "title": "关于修订《蚌埠市龙子湖景区条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01900f5917766871",
+   "title": "关于《蚌埠市龙子湖景区条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2020-04-09",
+ "sxrq": "2020-05-01",
+ "title": "蚌埠市龙子湖景区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181842c27da01843b0f7b122359",
+ "ossFile": {
+  "ossWordPath": "prod/20220921/b4d5a41a1c014bfba1f3066d2e21e3f3.docx",
+  "ossWordOfdPath": "prod/20220921/b4d5a41a1c014bfba1f3066d2e21e3f3.ofd",
+  "ossWordOfdSize": 189857,
+  "ossPdfPath": "prod/20220921/15d1fdd19eff4dda806941ff6b102880.pdf",
+  "ossPdfOfdPath": "prod/20220921/15d1fdd19eff4dda806941ff6b102880.ofd",
+  "ossPdfOfdSize": 5491635
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818454cda001845520c135005e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018455212f24005c",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市客运出租汽车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cda001845520fa3e0064",
+   "title": "关于《济南市客运出租汽车管理条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018455210cb00059",
+   "title": "济南市人大法制委员会关于《济南市客运出租汽车管理条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018455211fdb0066",
+   "title": "济南市人大法制委员会关于《济南市客运出租汽车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2022-09-21",
+ "sxrq": "2022-12-01",
+ "title": "济南市客运出租汽车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

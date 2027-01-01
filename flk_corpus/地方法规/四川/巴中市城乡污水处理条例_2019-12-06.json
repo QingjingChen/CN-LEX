@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fd0ce6dc42689",
+ "ossFile": {
+  "ossWordPath": "prod/20191206/2f89d17b668240f4ba8a4f1a5aca78a5.doc",
+  "ossWordOfdPath": "prod/20191206/2f89d17b668240f4ba8a4f1a5aca78a5.ofd",
+  "ossWordOfdSize": 160549,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "97af5c707dc242599b9621c7d744683d",
+   "title": "巴中市人民代表大会常务委员会关于修改《巴中市城市饮用水水源保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0477fdc287797",
+   "title": "巴中市城乡污水处理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fd0ce6dc42689",
+   "title": "巴中市城乡污水处理条例",
+   "gbrq": "2019-12-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "巴中市人民代表大会常务委员会",
+ "gbrq": "2019-12-06",
+ "sxrq": "2020-03-01",
+ "title": "巴中市城乡污水处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

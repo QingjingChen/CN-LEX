@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818bd266a3018bdc0fd4163de9",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/74e06b78f7564e538002401ccbe75e85.docx",
+  "ossWordOfdPath": "prod/20230927/74e06b78f7564e538002401ccbe75e85.ofd",
+  "ossWordOfdSize": 195692,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd266a3018bdc0fd4163de9",
+   "title": "江西省水路交通条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f404a4d3641e8",
+   "title": "江西省水路交通条例",
+   "gbrq": "2021-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192b863907a19f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b86377ae1a0c",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省中医药条例》等13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b8637c5c19e5",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b86399a71a24",
+   "title": "关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b8639e4d19f9",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b863a33c19fd",
+   "title": "江西省人大法制委员会关于《〈江西省中医药条例〉等13件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-10-01",
+ "title": "江西省水路交通条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

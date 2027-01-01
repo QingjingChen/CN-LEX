@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819dba1254019dd22526855b75",
+ "ossFile": {
+  "ossWordPath": "prod/20260327/b88e3e0a035b49099adf9da08dfe5f53.docx",
+  "ossWordOfdPath": "prod/20260327/b88e3e0a035b49099adf9da08dfe5f53.ofd",
+  "ossWordOfdSize": 163223,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "80e9ee651cbb4dcba82c62333d6145fc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ab15790816e944c8bc9a58ed4f79a324",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e09126a7f2b4ccfb2d5c4a63d813e80",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0da583a6a3814db2adc55f0671fbe3de",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "850a1c742442404c8ed7226417b15d85",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b4d07099cb814460b358da003abdd554",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2026-03-27",
+ "sxrq": "2026-05-01",
+ "title": "汕尾市城乡电力线通信线广播电视线管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181844232f701852d65de1f7217",
+ "ossFile": {
+  "ossWordPath": "prod/20221010/2e37fb2dbc4042e79782fcb9862068ad.docx",
+  "ossWordOfdPath": "prod/20221010/2e37fb2dbc4042e79782fcb9862068ad.ofd",
+  "ossWordOfdSize": 183359,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701852d65de1f7217",
+   "title": "太原市城市绿化条例",
+   "gbrq": "2022-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081777d0c940177d2e5c5be555f",
+   "title": "太原市城市绿化条例",
+   "gbrq": "2020-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612871319f2f47",
+   "title": "太原市城市绿化条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d56018a026947921b72",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a17b0463933a8",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城市绿化条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a026904f32edc",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0269302b2ee0",
+   "title": "关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a02691c662de1",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）审议结果的报告》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2022-10-10",
+ "sxrq": "2022-10-10",
+ "title": "太原市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

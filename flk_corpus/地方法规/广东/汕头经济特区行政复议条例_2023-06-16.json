@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff80818188c8b06b0188ff909366327f",
+ "ossFile": {
+  "ossWordPath": "prod/20230616/e10abde1c7ab4bafab00121e765baea8.docx",
+  "ossWordOfdPath": "prod/20230616/e10abde1c7ab4bafab00121e765baea8.ofd",
+  "ossWordOfdSize": 185500,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5f6b82544eef434ab15b75495b0a4f43",
+   "title": "汕头市人民代表大会常务委员会关于修改《汕头经济特区行政复议条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def544c018df435ed6460ee",
+   "title": "汕头经济特区行政复议条例",
+   "gbrq": "2024-02-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b0188ff909366327f",
+   "title": "汕头经济特区行政复议条例",
+   "gbrq": "2023-06-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280fc4ad5035",
+   "title": "汕头经济特区行政复议条例",
+   "gbrq": "2013-04-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bb8651e4349cc",
+   "title": "汕头市第十五届人民代表大会常务委员会公告（第27号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb865255949cd",
+   "title": "汕头市第十五届人民代表大会常务委员会公告（第27号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ce2817a983e5a",
+   "title": "汕头市人民代表大会常务委员会关于修改《汕头经济特区行政复议条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb86505622193",
+   "title": "关于《汕头经济特区行政复议条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb8650c3d2196",
+   "title": "关于《汕头经济特区行政复议条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb864f48849c3",
+   "title": "汕头市人民代表大会法制委员会关于《汕头经济特区行政复议条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb864fef349c6",
+   "title": "汕头市人民代表大会法制委员会关于《汕头经济特区行政复议条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2023-06-16",
+ "sxrq": "2023-06-16",
+ "title": "汕头经济特区行政复议条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

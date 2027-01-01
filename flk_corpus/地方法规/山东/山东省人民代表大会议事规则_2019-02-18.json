@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5b9692e8253016975e006355d14",
+ "ossFile": {
+  "ossWordPath": "prod/20190218/f5aaccc61cc4449daedf5e6bbe1b391e.docx",
+  "ossWordOfdPath": "prod/20190218/f5aaccc61cc4449daedf5e6bbe1b391e.ofd",
+  "ossWordOfdSize": 146151,
+  "ossPdfPath": "prod/20190218/1f68aa0dd38d465f9e91485ecc5faacd.pdf",
+  "ossPdfOfdPath": "prod/20190218/1f68aa0dd38d465f9e91485ecc5faacd.ofd",
+  "ossPdfOfdSize": 6874578
+ },
+ "xgwj": [
+  {
+   "bbbs": "3201251a41c84e8c9bf96325e5c7041b",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会议事规则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a0fede61229e3",
+   "title": "山东省人民代表大会议事规则",
+   "gbrq": "2025-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9692e8253016975e006355d14",
+   "title": "山东省人民代表大会议事规则",
+   "gbrq": "2019-02-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612889f5b040bc",
+   "title": "山东省人民代表大会议事规则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会",
+ "gbrq": "2019-02-18",
+ "sxrq": "2019-02-18",
+ "title": "山东省人民代表大会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

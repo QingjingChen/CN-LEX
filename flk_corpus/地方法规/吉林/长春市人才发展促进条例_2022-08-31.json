@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d9f601841896792b3267",
+ "ossFile": {
+  "ossWordPath": "prod/20220831/a1bddcb379e6467f9fd98d302cb561cc.docx",
+  "ossWordOfdPath": "prod/20220831/a1bddcb379e6467f9fd98d302cb561cc.ofd",
+  "ossWordOfdSize": 187425,
+  "ossPdfPath": "prod/20220831/cb65b7a328004bc6abea6cd24c9f81c8.pdf",
+  "ossPdfOfdPath": "prod/20220831/cb65b7a328004bc6abea6cd24c9f81c8.ofd",
+  "ossPdfOfdSize": 4520302
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181847fb04101849ead21b9061a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb04101849eacec220616",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae5501849ead0d910603",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae5501849eacfe8d0601",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2022-08-31",
+ "sxrq": "2022-09-27",
+ "title": "长春市人才发展促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

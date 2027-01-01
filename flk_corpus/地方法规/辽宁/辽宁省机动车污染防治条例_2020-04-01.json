@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808171e9e1810171ee0acc98082a",
+ "ossFile": {
+  "ossWordPath": "prod/20200401/b1030a44c36544d08f13eb05efbbf62a.doc",
+  "ossWordOfdPath": "prod/20200401/b1030a44c36544d08f13eb05efbbf62a.ofd",
+  "ossWordOfdSize": 170632,
+  "ossPdfPath": "prod/20200401/43920fa76bee478593d1f1369b74848a.pdf",
+  "ossPdfOfdPath": "prod/20200401/43920fa76bee478593d1f1369b74848a.ofd",
+  "ossPdfOfdSize": 694217
+ },
+ "xgwj": [
+  {
+   "bbbs": "b1e8f56663144a9d81ea269cf0623d6e",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省防沙治沙条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a23652bc732919",
+   "title": "辽宁省机动车污染防治条例",
+   "gbrq": "2026-09-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e1810171ee0acc98082a",
+   "title": "辽宁省机动车污染防治条例",
+   "gbrq": "2020-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0a96e7a07c2",
+   "title": "辽宁省机动车污染防治条例",
+   "gbrq": "2018-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612800be7c4225",
+   "title": "辽宁省机动车污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-04-01",
+ "sxrq": "2020-04-01",
+ "title": "辽宁省机动车污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

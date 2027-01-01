@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817cdb0404017cdee973641853",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/6d38474c10e64dd8b550dc51f489e169.docx",
+  "ossWordOfdPath": "prod/20210929/6d38474c10e64dd8b550dc51f489e169.ofd",
+  "ossWordOfdSize": 196618,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101939a7da3697a29",
+   "title": "西藏自治区道路运输条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cdb0404017cdee973641853",
+   "title": "西藏自治区道路运输条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818895615901889e25a0bd1fa3",
+   "title": "西藏自治区道路运输条例",
+   "gbrq": "2011-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019443a77e2645b6",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019443a785c60218",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区实施〈中华人民共和国母婴保健法〉办法》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019443a775260211",
+   "title": "关于修改〈西藏自治区施行《中华人民共和国婚姻法》的变通条例〉等9件地方性法规和废止〈西藏自治区实施《中华人民共和国收养法》变通规定〉的决定（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019443a7701c45b4",
+   "title": "西藏自治区人民代表大会法制委员会关于对自治区人民政府提请审议的修改9件地方性法规和废止《西藏自治区实施〈中华人民共和国收养法〉的变通规定》的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019443a78b1045bb",
+   "title": "西藏自治区人民政府提请审议《关于修改〈西藏自治区施行《中华人民共和国婚姻法》的变通条例〉等9件地方性法规和废止〈西藏自治区实施《中华人民共和国收养法》变通规定〉的决定》（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "西藏自治区道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181862eda2a018634fb58021e67",
+ "ossFile": {
+  "ossWordPath": "prod/20221125/86241ba536544b1dbb6ba903dc24d873.docx",
+  "ossWordOfdPath": "prod/20221125/86241ba536544b1dbb6ba903dc24d873.ofd",
+  "ossWordOfdSize": 186123,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6190186357cb890030b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6740186357c7ee902e3",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6740186357c6cc902df",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee0186357c564902de",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6190186357c9b780306",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6190186357caa400309",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2022-11-25",
+ "sxrq": "2023-01-01",
+ "title": "北京市数字经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

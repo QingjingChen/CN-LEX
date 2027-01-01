@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d283474017d45c38b8d6874",
+ "ossFile": {
+  "ossWordPath": "prod/20210521/4c809d2cc74143e88686860b9ab4334a.docx",
+  "ossWordOfdPath": "prod/20210521/4c809d2cc74143e88686860b9ab4334a.ofd",
+  "ossWordOfdSize": 165618,
+  "ossPdfPath": "prod/20210521/7a7e47bcf7334df481c33a6564651f13.pdf",
+  "ossPdfOfdPath": "prod/20210521/7a7e47bcf7334df481c33a6564651f13.ofd",
+  "ossPdfOfdSize": 647043
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d75a1e0017d7de4b8b3031e",
+   "title": "上海市人民代表大会常务委员会公告（第六十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7de4a3b71463",
+   "title": "关于《上海市红色资源传承弘扬和保护利用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7de497770318",
+   "title": "上海市人民代表大会法制委员会关于《上海市红色资源传承弘扬和保护利用条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7de48e700317",
+   "title": "上海市人民代表大会法制委员会关于《上海市红色资源传承弘扬和保护利用条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7de4e1231421",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市红色资源传承弘扬和保护利用条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-05-21",
+ "sxrq": "2021-07-01",
+ "title": "上海市红色资源传承弘扬和保护利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

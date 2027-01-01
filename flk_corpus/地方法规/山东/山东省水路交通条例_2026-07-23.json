@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54ab801a01ed64f703ca7",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/fa6aeb0859ec4d1ea2e83b5df927916c.docx",
+  "ossWordOfdPath": "prod/20260723/fa6aeb0859ec4d1ea2e83b5df927916c.ofd",
+  "ossWordOfdSize": 175686,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a01ed64f703ca7",
+   "title": "山东省水路交通条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017424878ca1739a",
+   "title": "山东省水路交通条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc3f170c8f",
+   "title": "山东省水路交通条例",
+   "gbrq": "2016-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ea4451e20fdf431abc3acc8e78a23d64",
+   "title": "山东省人民代表大会常务委员会公告第150号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f4c2d951eb245629fdc667afe1d1618",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省大气污染防治条例》等十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7d5ea3f975f5427bbe6b1e1f4cc53b74",
+   "title": "关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "093b86ca2413480185212e269da343d6",
+   "title": "山东省人大法制委员会关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "山东省水路交通条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

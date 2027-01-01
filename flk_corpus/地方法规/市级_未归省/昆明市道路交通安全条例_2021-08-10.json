@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a1394bfb19184c",
+ "ossFile": {
+  "ossWordPath": "prod/20210810/6522e3cca3594343b6605e4a11baab40.docx",
+  "ossWordOfdPath": "prod/20210810/6522e3cca3594343b6605e4a11baab40.ofd",
+  "ossWordOfdSize": 225639,
+  "ossPdfPath": "prod/20210810/3a97d4780786429f823f9e3cec15a777.pdf",
+  "ossPdfOfdPath": "prod/20210810/3a97d4780786429f823f9e3cec15a777.ofd",
+  "ossPdfOfdSize": 367793
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1394bfb19184c",
+   "title": "昆明市道路交通安全条例",
+   "gbrq": "2021-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c50101634e3422c62d5c",
+   "title": "昆明市道路交通安全条例",
+   "gbrq": "2018-05-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8b31dc6192154d1191bf9a6559355ad6",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ec25749d4124ded9bb72d49af3e5908",
+   "title": "昆明市人民代表大会常务委员会关于修改《昆明市轿子山国家级自然保护区条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bfee6b9ca5a94f1cb8b33d64392dbcda",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市人民代表大会常务委员会关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "17aa1873bd21497bae0a82623bb3d02d",
+   "title": "关于对《关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d144498bb1034510ac985556a561fa36",
+   "title": "云南省人民代表大会法制委员会关于《昆明市人民代表大会常务委员会关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2021-08-10",
+ "sxrq": "2021-08-10",
+ "title": "昆明市道路交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

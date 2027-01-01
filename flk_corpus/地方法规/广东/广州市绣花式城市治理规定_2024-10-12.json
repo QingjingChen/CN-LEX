@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f09310193045a87916fa8",
+ "ossFile": {
+  "ossWordPath": "prod/20241012/025468df84574a3eb3928327e5fe0801.docx",
+  "ossWordOfdPath": "prod/20241012/025468df84574a3eb3928327e5fe0801.ofd",
+  "ossWordOfdSize": 99555,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193046cfd7661e2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193046cad8962e3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193046cd5b661d8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193046cc1d762e6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193046d110e61e6",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2024-10-12",
+ "sxrq": "2024-11-01",
+ "title": "广州市绣花式城市治理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808172b5f24f01730d880ba226ad",
+ "ossFile": {
+  "ossWordPath": "prod/20200609/53c554999be341b6bae31d37bbaf9987.docx",
+  "ossWordOfdPath": "prod/20200609/53c554999be341b6bae31d37bbaf9987.ofd",
+  "ossWordOfdSize": 134644,
+  "ossPdfPath": "prod/20200609/b34b2ad9211d4138ae7ae3ede569f6f6.pdf",
+  "ossPdfOfdPath": "prod/20200609/b34b2ad9211d4138ae7ae3ede569f6f6.ofd",
+  "ossPdfOfdSize": 3520656
+ },
+ "xgwj": [
+  {
+   "bbbs": "62b4775164e74e0cb0f8ecfe0bfda1c5",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区道路运输管理条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819073506301914fdeb2ae079e",
+   "title": "宁夏回族自治区建设工程造价管理条例",
+   "gbrq": "2024-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f01730d880ba226ad",
+   "title": "宁夏回族自治区建设工程造价管理条例",
+   "gbrq": "2020-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd2e3b1bf3",
+   "title": "宁夏回族自治区建设工程造价管理条例",
+   "gbrq": "2009-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2020-06-09",
+ "sxrq": "2020-06-09",
+ "title": "宁夏回族自治区建设工程造价管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

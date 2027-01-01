@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181844230ec0185622941f57b24",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/6acd97c8e0e54e9eb927cd46da5ec2df.docx",
+  "ossWordOfdPath": "prod/20221130/6acd97c8e0e54e9eb927cd46da5ec2df.ofd",
+  "ossWordOfdSize": 285929,
+  "ossPdfPath": "prod/20221130/d3a0a445ada440cb975cd8233cf4b84d.pdf",
+  "ossPdfOfdPath": "prod/20221130/d3a0a445ada440cb975cd8233cf4b84d.ofd",
+  "ossPdfOfdSize": 479787
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844230ec0185622941f57b24",
+   "title": "云南省道路交通安全条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128427dc101fa",
+   "title": "云南省道路交通安全条例",
+   "gbrq": "2014-03-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e92465f0e3856",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ebfe8dd2b459d",
+   "title": "云南省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e9245e4e83847",
+   "title": "云南省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e92464be03850",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e924638b8384e",
+   "title": "报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "云南省道路交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

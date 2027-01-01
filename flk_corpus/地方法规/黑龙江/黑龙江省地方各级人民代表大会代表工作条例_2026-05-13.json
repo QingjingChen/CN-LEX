@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819e48b44c019e871e340c4403",
+ "ossFile": {
+  "ossWordPath": "prod/20260513/b16ca5d7230443eb9a63e0a9bdf9746e.docx",
+  "ossWordOfdPath": "prod/20260513/b16ca5d7230443eb9a63e0a9bdf9746e.ofd",
+  "ossWordOfdSize": 162516,
+  "ossPdfPath": "prod/20260513/2a77d01ccce94a3db5a6cd9dccdb9f5f.pdf",
+  "ossPdfOfdPath": "prod/20260513/2a77d01ccce94a3db5a6cd9dccdb9f5f.ofd",
+  "ossPdfOfdSize": 337089
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019e871e340c4403",
+   "title": "黑龙江省地方各级人民代表大会代表工作条例",
+   "gbrq": "2026-05-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283aab7c7a21",
+   "title": "黑龙江省地方各级人民代表大会代表工作条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9afa62c6679a4ff29b8c2aaf7d0502da",
+   "title": "《黑龙江省地方各级人民代表大会代表工作条例》公告69号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a060fc2abf04c468de95edb339b7995",
+   "title": "关于《黑龙江省地方各级人民代表大会代表工作条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d15f9345476e4fd78f7f375880d9bc82",
+   "title": "关于《黑龙江省地方各级人民代表大会代表工作条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2026-05-13",
+ "sxrq": "2026-07-01",
+ "title": "黑龙江省地方各级人民代表大会代表工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

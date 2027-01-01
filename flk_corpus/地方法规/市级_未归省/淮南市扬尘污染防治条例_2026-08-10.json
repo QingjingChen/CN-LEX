@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a0855b8e9e2ecd",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/660b310a46bd4da3a03db3697eff7ec9.docx",
+  "ossWordOfdPath": "prod/20260810/660b310a46bd4da3a03db3697eff7ec9.ofd",
+  "ossWordOfdSize": 147026,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0855b8e9e2ecd",
+   "title": "淮南市扬尘污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818187c29b140187efd88c650515",
+   "title": "淮南市扬尘污染防治条例",
+   "gbrq": "2023-04-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0568ec2982b7434bb3309162180c5e19",
+   "title": "淮南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cbb35d43201643b986ee7bab098c9eff",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "278b1eba4d26472a9c45d0cd2709777d",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "86bf8aa41ca1405aa1d31cc56b45325f",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f73f733c0f846d3bb218901b8d171c7",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "11df9b8bf2bd4f9786c3e58d90854b06",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "淮南市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

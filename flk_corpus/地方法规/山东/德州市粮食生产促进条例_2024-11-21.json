@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f09310193f784258350ba",
+ "ossFile": {
+  "ossWordPath": "prod/20241121/63372d31163c4dad88825ab205fb4a2b.docx",
+  "ossWordOfdPath": "prod/20241121/63372d31163c4dad88825ab205fb4a2b.ofd",
+  "ossWordOfdSize": 179016,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01943ef185353ff3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01943ef1daaa400a",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市粮食生产促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01943ef1af0740c6",
+   "title": "关于《德州市粮食生产促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01943ef1c5014005",
+   "title": "关于《德州市粮食生产促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2024-11-21",
+ "sxrq": "2025-01-01",
+ "title": "德州市粮食生产促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

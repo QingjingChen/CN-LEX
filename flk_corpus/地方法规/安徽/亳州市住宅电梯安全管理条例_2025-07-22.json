@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819878641401987e4a2d452e75",
+ "ossFile": {
+  "ossWordPath": "prod/20250722/5f39cee2ecb74bd0a3978ddacc2e77a1.docx",
+  "ossWordOfdPath": "prod/20250722/5f39cee2ecb74bd0a3978ddacc2e77a1.ofd",
+  "ossWordOfdSize": 129137,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993d6f466646d3",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d6f2cbd45f2",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d6f3aba45f8",
+   "title": "关于《亳州市住宅电梯安全管理条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d6f331645f4",
+   "title": "关于《亳州市住宅电梯安全管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993d6f401846d1",
+   "title": "关于《亳州市住宅电梯安全管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2025-07-22",
+ "sxrq": "2025-10-01",
+ "title": "亳州市住宅电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

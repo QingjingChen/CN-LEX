@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8080816eea6bee016eee6d6e18086d",
+ "ossFile": {
+  "ossWordPath": "prod/20180928/3d405f8e4e284ff386de18fd58682356.docx",
+  "ossWordOfdPath": "prod/20180928/3d405f8e4e284ff386de18fd58682356.ofd",
+  "ossWordOfdSize": 265909,
+  "ossPdfPath": "prod/20180928/b4884aea904047f6950a5f1020175859.pdf",
+  "ossPdfOfdPath": "prod/20180928/b4884aea904047f6950a5f1020175859.ofd",
+  "ossPdfOfdSize": 548745
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eea6bee016eee6d6e18086d",
+   "title": "北京市实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": "2018-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea5a888b0241",
+   "title": "北京市实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0cc7b6e801094ba6a65ea457bd403f25",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "17c1aecb171c48d4bc834985686b2abd",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b9633a9b037b4f4a9a9eb785c7502250",
+   "title": "（草案）说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b644a415ab794cc0a9eed9920033b877",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0325be024f3a488a8361d0a4c908a2bf",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2018-09-28",
+ "sxrq": "2018-09-28",
+ "title": "北京市实施《中华人民共和国道路交通安全法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

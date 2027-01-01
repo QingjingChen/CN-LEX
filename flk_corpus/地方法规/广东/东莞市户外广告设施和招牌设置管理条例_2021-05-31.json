@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817a332fe2017a36c1cc78036e",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/9df273201a8c49cda18ee267fa1be40b.doc",
+  "ossWordOfdPath": "prod/20210531/9df273201a8c49cda18ee267fa1be40b.ofd",
+  "ossWordOfdSize": 178886,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a41f1e00b0bea",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a41f1d49b0bdb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a41f1dbb90be4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a41f1d8ec0c61",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a41f1d6f50c4c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a41f1e12d0c6a",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2022-01-01",
+ "title": "东莞市户外广告设施和招牌设置管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

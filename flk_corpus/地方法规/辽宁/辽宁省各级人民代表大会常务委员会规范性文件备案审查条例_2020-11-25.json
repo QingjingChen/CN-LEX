@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808176d5cbce0176d68b9bb4025a",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/9c73b0396bd44e2b8e03df2882508c33.docx",
+  "ossWordOfdPath": "prod/20201125/9c73b0396bd44e2b8e03df2882508c33.ofd",
+  "ossWordOfdSize": 111675,
+  "ossPdfPath": "prod/20201125/3877894ea9c1484bb9e579b40f39e48b.pdf",
+  "ossPdfOfdPath": "prod/20201125/3877894ea9c1484bb9e579b40f39e48b.ofd",
+  "ossPdfOfdSize": 729408
+ },
+ "xgwj": [
+  {
+   "bbbs": "ebdcbb7c76f04a85912f03773cd99e28",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省各级人民代表大会常务委员会规范性文件备案审查条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193255aafa76d97",
+   "title": "辽宁省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d68b9bb4025a",
+   "title": "辽宁省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818268074901826d50f4bc0139",
+   "title": "辽宁省各级人民代表大会常务委员会规范性文件备案审查条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826d513ef20134",
+   "title": "关于《辽宁省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826d51272e0133",
+   "title": "关于《辽宁省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826d510e4b013a",
+   "title": "关于《辽宁省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2021-02-01",
+ "title": "辽宁省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

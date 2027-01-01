@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817cea645d017cfee56bf64a4e",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/43ce06122be8483b81575543e3fafbf2.doc",
+  "ossWordOfdPath": "prod/20211020/43ce06122be8483b81575543e3fafbf2.ofd",
+  "ossWordOfdSize": 235124,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea645d017cfee56bf64a4e",
+   "title": "广州市巡游出租汽车客运管理条例",
+   "gbrq": "2021-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba7420174205c544d6e0e",
+   "title": "广州市巡游出租汽车客运管理条例",
+   "gbrq": "2019-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d751965f90d14",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d751970670d15",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d751933b70d07",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d75194bc20d11",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7fbc017d75193f640cd5",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d75197aaf0d18",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2021-10-20",
+ "title": "广州市巡游出租汽车客运管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

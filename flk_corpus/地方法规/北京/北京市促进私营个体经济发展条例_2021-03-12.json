@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b86bf0197d4637b795d34",
+ "ossFile": {
+  "ossWordPath": "prod/20210312/068c4353cfb14eccabaf067be8c51b2f.docx",
+  "ossWordOfdPath": "prod/20210312/068c4353cfb14eccabaf067be8c51b2f.ofd",
+  "ossWordOfdSize": 129397,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401982a96163c0e99",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001982a9621bd158e",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001982a961c30158a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001982a962a361592",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-03-12",
+ "sxrq": "2021-03-12",
+ "title": "北京市促进私营个体经济发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

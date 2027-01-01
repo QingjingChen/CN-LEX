@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b964fa7f8c0165561fdb7c04cd",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/d986aad3d64f43f694299673fe5a3e6f.docx",
+  "ossWordOfdPath": "prod/20180727/d986aad3d64f43f694299673fe5a3e6f.ofd",
+  "ossWordOfdSize": 168429,
+  "ossPdfPath": "prod/20180727/5712c04299244dcbab589d0cba19f2df.pdf",
+  "ossPdfOfdPath": "prod/20180727/5712c04299244dcbab589d0cba19f2df.ofd",
+  "ossPdfOfdSize": 4968621
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d0174246910047318",
+   "title": "山东省无线电管理条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b964fa7f8c0165561fdb7c04cd",
+   "title": "山东省无线电管理条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-09-01",
+ "title": "山东省无线电管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282c8b526fa8",
+ "ossFile": {
+  "ossWordPath": "prod/20010329/7bd510e501f34a619a228cafba082ef0.docx",
+  "ossWordOfdPath": "prod/20010329/7bd510e501f34a619a228cafba082ef0.ofd",
+  "ossWordOfdSize": 113822,
+  "ossPdfPath": "prod/20010329/8b17e2eff9f54fdea21fe950f6dbfcf6.pdf",
+  "ossPdfOfdPath": "prod/20010329/8b17e2eff9f54fdea21fe950f6dbfcf6.ofd",
+  "ossPdfOfdSize": 1802865
+ },
+ "xgwj": [
+  {
+   "bbbs": "23d3b01d75c84ef688c827af50f91fb8",
+   "title": "云南省人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d430176b144b3753bf3",
+   "title": "云南省广播电视管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c8b526fa8",
+   "title": "云南省广播电视管理条例",
+   "gbrq": "2001-03-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2001-03-29",
+ "sxrq": null,
+ "title": "云南省广播电视管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819e48b3aa019eca1f57e47481",
+ "ossFile": {
+  "ossWordPath": "prod/20260605/33e0fb45286b457db0a9f1e228e8e9cb.docx",
+  "ossWordOfdPath": "prod/20260605/33e0fb45286b457db0a9f1e228e8e9cb.ofd",
+  "ossWordOfdSize": 145071,
+  "ossPdfPath": "prod/20260605/541efd6b79fe4fa4b2d22c6b3581cf5e.pdf",
+  "ossPdfOfdPath": "prod/20260605/541efd6b79fe4fa4b2d22c6b3581cf5e.ofd",
+  "ossPdfOfdSize": 512450
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "87d1e7ee1552494898b665f98386165c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "818241de0e854a52a1f3955aaa893b8c",
+   "title": "关于批准《承德市土壤污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d2818c5f1b24159bb416b77deec1df8",
+   "title": "关于《承德市土壤污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cdb7ac734dd64b998b19d75f0ae71e49",
+   "title": "关于《承德市土壤污染防治条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "37e30acea08e4f2882afaa0d303b4186",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2026-06-05",
+ "sxrq": "2026-08-15",
+ "title": "承德市土壤污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

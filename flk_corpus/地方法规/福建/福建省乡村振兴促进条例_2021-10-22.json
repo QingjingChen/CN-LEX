@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817d283644017d36fb66643926",
+ "ossFile": {
+  "ossWordPath": "prod/20211022/734c1c801d9c488abfe9d72ce1c86e7d.doc",
+  "ossWordOfdPath": "prod/20211022/734c1c801d9c488abfe9d72ce1c86e7d.ofd",
+  "ossWordOfdSize": 226632,
+  "ossPdfPath": "prod/20211022/744508292c18455cb79920fce14353b8.pdf",
+  "ossPdfOfdPath": "prod/20211022/744508292c18455cb79920fce14353b8.ofd",
+  "ossPdfOfdSize": 379087
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d75a1e0017d7aaaffef0239",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7aab09b51331",
+   "title": "关于《福建省乡村振兴条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7aab1b6a1333",
+   "title": "关于《福建省乡村振兴条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7aab22101389",
+   "title": "关于《福建省乡村振兴条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7aab32a7023f",
+   "title": "关于《福建省乡村振兴条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7aab386a138c",
+   "title": "关于《福建省乡村振兴条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-10-22",
+ "sxrq": "2021-12-01",
+ "title": "福建省乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

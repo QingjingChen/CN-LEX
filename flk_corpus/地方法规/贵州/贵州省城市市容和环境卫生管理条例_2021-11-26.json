@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364da140183c641af7e6732",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/895727171c8f454aa6b122268de37210.docx",
+  "ossWordOfdPath": "prod/20211126/895727171c8f454aa6b122268de37210.ofd",
+  "ossWordOfdSize": 168865,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ade24615ebd",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c641af7e6732",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288ea21544f4",
+   "title": "贵州省城市市容和环境卫生管理条例",
+   "gbrq": "2012-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e7393c99a5c945aeaeef1d63be97ac51",
+   "title": "黔常备〔2021〕41号--《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "104e2db7601f4a0fb897a91790ed2fac",
+   "title": "黔常备〔2021〕41号贵州省人民代表大会常务委员会关于修改《贵州省水资源保护条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5fdf340e3a0a47ee80fbc8a78b9d4ee9",
+   "title": "黔常备〔2021〕41号-- 关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c86a00e709e748c48e22533f8c90897a",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-12-01",
+ "title": "贵州省城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

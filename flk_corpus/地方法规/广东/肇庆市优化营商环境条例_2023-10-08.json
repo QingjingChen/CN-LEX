@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818ba420dc018bb6fed22600b1",
+ "ossFile": {
+  "ossWordPath": "prod/20231008/fdaa8b59c5b846988aa3ac9ed062010e.docx",
+  "ossWordOfdPath": "prod/20231008/fdaa8b59c5b846988aa3ac9ed062010e.ofd",
+  "ossWordOfdSize": 188384,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "265fbec648744df094bd556eb60c7c48",
+   "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市扬尘污染防治条例》、《肇庆市优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01965c91b766785e",
+   "title": "肇庆市优化营商环境条例",
+   "gbrq": "2025-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba420dc018bb6fed22600b1",
+   "title": "肇庆市优化营商环境条例",
+   "gbrq": "2023-10-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c247f519e0f36",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247f26820efd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247f3cb70f08",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c247f35c60f03",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c247f30ff0f29",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c247f59b60f3a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2023-10-08",
+ "sxrq": "2023-11-01",
+ "title": "肇庆市优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

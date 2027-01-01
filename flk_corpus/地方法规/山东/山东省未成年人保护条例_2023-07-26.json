@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818189b5c3300189f7424faa1790",
+ "ossFile": {
+  "ossWordPath": "prod/20230726/d7599766dea94c1f8f02748b85e0f131.docx",
+  "ossWordOfdPath": "prod/20230726/d7599766dea94c1f8f02748b85e0f131.ofd",
+  "ossWordOfdSize": 252859,
+  "ossPdfPath": "prod/20230726/cb1dab3321b143eaa49717d5a03ceaa1.pdf",
+  "ossPdfOfdPath": "prod/20230726/cb1dab3321b143eaa49717d5a03ceaa1.ofd",
+  "ossPdfOfdSize": 8869690
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c3300189f7424faa1790",
+   "title": "山东省未成年人保护条例",
+   "gbrq": "2023-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128529d8f124c",
+   "title": "山东省未成年人保护条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a1bd700723352",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1bd726e33354",
+   "title": "关于《山东省未成年人保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1bd7394f3355",
+   "title": "山东省人大法制委员会关于《山东省未成年人保护条例（修订草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a1bd7122020b4",
+   "title": "山东省人大法制委员会关于《山东省未成年人保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2023-07-26",
+ "sxrq": "2023-10-01",
+ "title": "山东省未成年人保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

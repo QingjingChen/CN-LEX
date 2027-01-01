@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818f19d3bc018f61b6f6435d08",
+ "ossFile": {
+  "ossWordPath": "prod/20240410/7c454e64946a44d69b48e468049883db.docx",
+  "ossWordOfdPath": "prod/20240410/7c454e64946a44d69b48e468049883db.ofd",
+  "ossWordOfdSize": 165738,
+  "ossPdfPath": "prod/20240410/a0b3b5307dba4bf0bbfe3b5736ca6778.PDF",
+  "ossPdfOfdPath": "prod/20240410/a0b3b5307dba4bf0bbfe3b5736ca6778.ofd",
+  "ossPdfOfdSize": 9725133
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d3bc018f61b6f6435d08",
+   "title": "常州市制定地方性法规条例",
+   "gbrq": "2024-04-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016b0d0252761676",
+   "title": "常州市制定地方性法规条例",
+   "gbrq": "2016-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f6fc4299318d7",
+   "title": "常州市人民代表大会关于修改《常州市制定地方性法规条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f718eea9c24ba",
+   "title": "常州市人民代表大会关于修改《常州市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6fc430af214b",
+   "title": "常州市人民代表大会关于修改《常州市制定地方性法规条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6fc436a3214d",
+   "title": "常州市人民代表大会关于修改《常州市制定地方性法规条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f6fc43a8a1910",
+   "title": "常州市人民代表大会关于修改《常州市制定地方性法规条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会",
+ "gbrq": "2024-04-10",
+ "sxrq": "2024-04-15",
+ "title": "常州市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

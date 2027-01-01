@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817e9b236f017ed8f3ec450178",
+ "ossFile": {
+  "ossWordPath": "prod/20220101/ba6440158b9043a2839e1630e1e7a766.docx",
+  "ossWordOfdPath": "prod/20220101/ba6440158b9043a2839e1630e1e7a766.ofd",
+  "ossWordOfdSize": 157259,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "dc68bec0fc5e4d51a6a02f6934168cc4",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193094e14ee1fe7",
+   "title": "郑州市客运出租汽车管理条例",
+   "gbrq": "2024-10-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b236f017ed8f3ec450178",
+   "title": "郑州市客运出租汽车管理条例",
+   "gbrq": "2022-01-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174bf97d20174c38da0810251",
+   "title": "郑州市客运出租汽车管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612838de18785a",
+   "title": "郑州市客运出租汽车管理条例",
+   "gbrq": "2005-10-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017eed43d2ff1f34",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eed43deec2248",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eed43abd92240",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eed43bdb51f30",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eed43b6be1f2f",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eed43e7d0224b",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2022-01-01",
+ "sxrq": "2022-01-01",
+ "title": "郑州市客运出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

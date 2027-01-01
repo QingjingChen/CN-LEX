@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ce10e80e14",
+ "ossFile": {
+  "ossWordPath": "prod/20070125/15c178cf97dd493c9566670d3ec15901.docx",
+  "ossWordOfdPath": "prod/20070125/15c178cf97dd493c9566670d3ec15901.ofd",
+  "ossWordOfdSize": 143591,
+  "ossPdfPath": "prod/20070125/6d6c58b033f04bad89f64dff507638e0.pdf",
+  "ossPdfOfdPath": "prod/20070125/6d6c58b033f04bad89f64dff507638e0.ofd",
+  "ossPdfOfdSize": 6742552
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cac46cf017cbb3628c814c7",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省城镇房屋租赁条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca258e9017ca6fa12540ed1",
+   "title": "广东省海域使用管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ce10e80e14",
+   "title": "广东省海域使用管理条例",
+   "gbrq": "2007-01-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2007-01-25",
+ "sxrq": null,
+ "title": "广东省海域使用管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

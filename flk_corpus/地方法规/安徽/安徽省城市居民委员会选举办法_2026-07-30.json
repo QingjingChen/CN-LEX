@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff54a6401a06b3eafcf1006",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/5ef41ad90472403f986d74d9e78aa80b.docx",
+  "ossWordOfdPath": "prod/20260730/5ef41ad90472403f986d74d9e78aa80b.ofd",
+  "ossWordOfdSize": 139184,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2ffb293fb3054da0b48d4523ad724817",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21940ae5268e442ba29715eac6ddf982",
+   "title": "关于《安徽省城市居民委员会选举办法（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "98346fc93380460b977e63b7def34812",
+   "title": "关于《安徽省城市居民委员会选举办法（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "84211b4415784a7c85f57ee8f3509d70",
+   "title": "关于《安徽省城市居民委员会选举办法（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "安徽省城市居民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

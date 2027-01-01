@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72c4f019a009aea2a4d7d",
+ "ossFile": {
+  "ossWordPath": "prod/20250923/5233882c9bbb42eb9bb92eb8dcb1c6c4.docx",
+  "ossWordOfdPath": "prod/20250923/5233882c9bbb42eb9bb92eb8dcb1c6c4.ofd",
+  "ossWordOfdSize": 150288,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a058194522bfe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a0581889d2bf9",
+   "title": "关于《吉林省建筑市场管理条例（修订草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a058181f42bf4",
+   "title": "吉林省人大法制委员会关于《吉林省建筑市场管理条例（修订草案修改稿）》主要问题修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a05817a8d2bef",
+   "title": "吉林省人大法制委员会 关于《吉林省建筑市场管理条例 （修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-09-23",
+ "sxrq": "2026-01-01",
+ "title": "吉林省建筑市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

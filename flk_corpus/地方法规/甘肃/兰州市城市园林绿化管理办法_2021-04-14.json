@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff80818179c0e42e0179d602722a3176",
+ "ossFile": {
+  "ossWordPath": "prod/20210414/cc46bda21a88468baa967e31e5d08132.doc",
+  "ossWordOfdPath": "prod/20210414/cc46bda21a88468baa967e31e5d08132.ofd",
+  "ossWordOfdSize": 137925,
+  "ossPdfPath": "prod/20210414/1b70764f4fcc483689e6704190c1b845.pdf",
+  "ossPdfOfdPath": "prod/20210414/1b70764f4fcc483689e6704190c1b845.ofd",
+  "ossPdfOfdSize": 458661
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179c0e42e0179d602722a3176",
+   "title": "兰州市城市园林绿化管理办法",
+   "gbrq": "2021-04-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0a9fe5a07e1",
+   "title": "兰州市城市园林绿化管理办法",
+   "gbrq": "2018-05-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ff2572405f",
+   "title": "兰州市城市园林绿化管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179facbcc017a18638279239e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a186386723343",
+   "title": "兰州市决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5da5e017a18636ece3126",
+   "title": "省人大决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a1863795a3338",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179facbcc017a186375242391",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179f5dd9f017a18638a863348",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2021-04-14",
+ "sxrq": "2021-04-14",
+ "title": "兰州市城市园林绿化管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818a1cb709018a2687ea352f7b",
+ "ossFile": {
+  "ossWordPath": "prod/20230802/eabc89cdd88e4fc8bde1c79d1bca166b.docx",
+  "ossWordOfdPath": "prod/20230802/eabc89cdd88e4fc8bde1c79d1bca166b.ofd",
+  "ossWordOfdSize": 202933,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b9480d1a23793",
+   "title": "德阳市第九届人民代表大会常务委员会公告（第10号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9480975e37a5",
+   "title": "四川省人民代表大会常务委员会关于批准《德阳市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9480b2360fbd",
+   "title": "关于《德阳市优化营商环境条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9480a76737a8",
+   "title": "四川省人大法制委员会关于《德阳市优化营商环境条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德阳市人民代表大会常务委员会",
+ "gbrq": "2023-08-02",
+ "sxrq": "2023-09-01",
+ "title": "德阳市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

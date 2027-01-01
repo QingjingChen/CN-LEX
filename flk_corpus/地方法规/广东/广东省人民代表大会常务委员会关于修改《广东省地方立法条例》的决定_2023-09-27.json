@@ -1,0 +1,53 @@
+{
+ "bbbs": "6867ab53f6d1401787d15376ebd98196",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/e2be2f92529e41f095163b64e35b623e.docx",
+  "ossWordOfdPath": "prod/20230927/e2be2f92529e41f095163b64e35b623e.ofd",
+  "ossWordOfdSize": 113825,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018ba4c351d54132",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018ba4c36bdd1953",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018ba4c37f771955",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128573acd168a",
+   "title": "广东省地方立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-09-27",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省地方立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

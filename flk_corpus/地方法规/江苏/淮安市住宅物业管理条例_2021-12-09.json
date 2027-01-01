@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e00906b017e0aa1bc9027df",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/bc7dee9b5318417db16356637d9341d2.doc",
+  "ossWordOfdPath": "prod/20211209/bc7dee9b5318417db16356637d9341d2.ofd",
+  "ossWordOfdSize": 284463,
+  "ossPdfPath": "prod/20211209/983b9d155ccb49b1813439eef106d54e.PDF",
+  "ossPdfOfdPath": "prod/20211209/983b9d155ccb49b1813439eef106d54e.ofd",
+  "ossPdfOfdSize": 17450096
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e00906b017e0aa1bc9027df",
+   "title": "淮安市住宅物业管理条例",
+   "gbrq": "2021-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc0f87938067a",
+   "title": "淮安市住宅物业管理条例",
+   "gbrq": "2019-12-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017efb0aade9269f",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市住宅物业管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017efb0ae2f523a4",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017efb0abbd426a0",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市住宅物业管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017efb0adc6926a5",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市住宅物业管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017efb0ac5c4239f",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市住宅物业管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2021-12-09",
+ "title": "淮安市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

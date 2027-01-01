@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818c24da9e018c8a52442c6d52",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/a1e877b32cf148a099b792606d7de303.docx",
+  "ossWordOfdPath": "prod/20231201/a1e877b32cf148a099b792606d7de303.ofd",
+  "ossWordOfdSize": 140253,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018c8a52442c6d52",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2023-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817dc68a44017dd5b38d0616dc",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2021-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01684b70ae1a0b37",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e011a71efe",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d3e33ba2d127c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d3f5791310f67",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省建设工程勘察设计管理条例》等7部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d3e33b4017093",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3e33b08b127a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2023-12-01",
+ "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

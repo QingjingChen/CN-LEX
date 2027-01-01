@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817bca2118017bca88da370094",
+ "ossFile": {
+  "ossWordPath": "prod/20210826/3467b3c4ac0f4d7ab6b4fd8f1cb03cd3.doc",
+  "ossWordOfdPath": "prod/20210826/3467b3c4ac0f4d7ab6b4fd8f1cb03cd3.ofd",
+  "ossWordOfdSize": 161737,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017bf32aaacc0b24",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf32a92780aff",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf32aa60d0b09",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf32aa1b40b06",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf32a9ccd0b03",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf32aacc40afb",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2021-08-26",
+ "sxrq": "2021-11-01",
+ "title": "云浮市村庄规划建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

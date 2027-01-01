@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f127601941a88c6e9731f",
+ "ossFile": {
+  "ossWordPath": "prod/20241209/6d8d79de84514f80891d154781342fe0.docx",
+  "ossWordOfdPath": "prod/20241209/6d8d79de84514f80891d154781342fe0.ofd",
+  "ossWordOfdSize": 186514,
+  "ossPdfPath": "prod/20241209/b09cdcba19cb43f1b3075f6305b66507.PDF",
+  "ossPdfOfdPath": "prod/20241209/b09cdcba19cb43f1b3075f6305b66507.ofd",
+  "ossPdfOfdSize": 8295634
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601941a88c6e9731f",
+   "title": "徐州市安全生产条例",
+   "gbrq": "2024-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc0d7b92305a6",
+   "title": "徐州市安全生产条例",
+   "gbrq": "2019-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01942b5bfb7236a5",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b5bdf7d3694",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942b5c002f36a9",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b5c0586351e",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942b5c0a943524",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市人大常委会关于办理市人大代表建议、批评和意见的办法》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2024-12-09",
+ "sxrq": "2025-02-01",
+ "title": "徐州市安全生产条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016eba478e396443",
+ "ossFile": {
+  "ossWordPath": "prod/20181130/241c9def1cb94c478adbc5b36ea43253.docx",
+  "ossWordOfdPath": "prod/20181130/241c9def1cb94c478adbc5b36ea43253.ofd",
+  "ossWordOfdSize": 136167,
+  "ossPdfPath": "prod/20181130/8eb5ad4b43364dd6a2974c9ff59d9fad.pdf",
+  "ossPdfOfdPath": "prod/20181130/8eb5ad4b43364dd6a2974c9ff59d9fad.ofd",
+  "ossPdfOfdSize": 563144
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181927f127601928dd3b0f91bac",
+   "title": "浙江省国土空间规划条例"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016eba478e396443",
+   "title": "浙江省土地利用总体规划条例",
+   "gbrq": "2018-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4ff973523",
+   "title": "浙江省土地利用总体规划条例",
+   "gbrq": "2011-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2018-11-30",
+ "sxrq": "2018-11-30",
+ "title": "浙江省土地利用总体规划条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

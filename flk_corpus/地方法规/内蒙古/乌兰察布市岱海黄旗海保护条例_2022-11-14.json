@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181842c261c01853f441fe14a85",
+ "ossFile": {
+  "ossWordPath": "prod/20221114/9862b06644eb43ff80fa3874c35e7c5f.docx",
+  "ossWordOfdPath": "prod/20221114/9862b06644eb43ff80fa3874c35e7c5f.ofd",
+  "ossWordOfdSize": 151613,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "32c8bd06625642cabceb29228ac35c63",
+   "title": "乌兰察布市人民代表大会常务委员会关于修改《乌兰察布市粉尘污染防治条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05715fdea397c",
+   "title": "乌兰察布市岱海黄旗海保护条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01853f441fe14a85",
+   "title": "乌兰察布市岱海黄旗海保护条例",
+   "gbrq": "2022-11-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0164201dc3c27395",
+   "title": "乌兰察布市岱海、黄旗海保护条例",
+   "gbrq": "2018-05-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b89c4729005c3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e26bb16e71cf9",
+   "title": "乌兰察布市人民代表大会常务委员会关于修改《乌兰察布市岱海黄旗海保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b89c47c102de2",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b89c483da05c7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b89c48f6a2db3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b89c4992105cb",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乌兰察布市人民代表大会常务委员会",
+ "gbrq": "2022-11-14",
+ "sxrq": "2022-11-14",
+ "title": "乌兰察布市岱海黄旗海保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

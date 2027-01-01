@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f0e90a30b0",
+ "ossFile": {
+  "ossWordPath": "prod/20040331/f5d6cb63f107422cac66a8728b2dc84f.docx",
+  "ossWordOfdPath": "prod/20040331/f5d6cb63f107422cac66a8728b2dc84f.ofd",
+  "ossWordOfdSize": 109226,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817edd5786017ee22072d50360",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省城市供热条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68bb1017dc725930b01fc",
+   "title": "吉林省城市供热条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0e90a30b0",
+   "title": "吉林省城市供热条例",
+   "gbrq": "2004-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2004-03-31",
+ "sxrq": "2004-06-01",
+ "title": "吉林省城市供热条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280f38004f99",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/7f3c20fa126a4f23af2fe502c3d88d73.docx",
+  "ossWordOfdPath": "prod/19700101/7f3c20fa126a4f23af2fe502c3d88d73.ofd",
+  "ossWordOfdSize": 104569,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081819f691991019f6f0b60af1c97",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市实施〈中华人民共和国节约能源法〉办法》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f691a91019f6e236eb21ccd",
+   "title": "北京市无障碍设施建设和管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280f38004f99",
+   "title": "北京市无障碍设施建设和管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2004-05-16",
+ "title": "北京市无障碍设施建设和管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

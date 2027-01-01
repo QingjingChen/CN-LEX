@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc61277793016127efb0712f7e",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/38b28b7d3a5f43eab1511cd20a34f3d7.docx",
+  "ossWordOfdPath": "prod/19700101/38b28b7d3a5f43eab1511cd20a34f3d7.ofd",
+  "ossWordOfdSize": 67825,
+  "ossPdfPath": "prod/19700101/7c5a701a036b44bc9b6014ae548f1615.pdf",
+  "ossPdfOfdPath": "prod/19700101/7c5a701a036b44bc9b6014ae548f1615.ofd",
+  "ossPdfOfdSize": 9336453
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d1e4f9d4bf24930ab43479c99485719",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186fddbb6e52fd6",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fddbc95b2fd9",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "上海市企业名称登记管理规定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

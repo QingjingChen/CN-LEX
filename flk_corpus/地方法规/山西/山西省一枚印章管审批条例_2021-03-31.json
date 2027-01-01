@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181799def980179ad29b81c14b5",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/8f2721b988474372bb486420f1810d4b.docx",
+  "ossWordOfdPath": "prod/20210331/8f2721b988474372bb486420f1810d4b.ofd",
+  "ossWordOfdSize": 96072,
+  "ossPdfPath": "prod/20210331/14c5619476564272abe829da9c87d82f.pdf",
+  "ossPdfOfdPath": "prod/20210331/14c5619476564272abe829da9c87d82f.ofd",
+  "ossPdfOfdSize": 1780705
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8b4320179b0e307f20a33",
+   "title": "公告74号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179b0e3006b0a09",
+   "title": "关于《山西省一枚印章管审批条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179b0e2fdd50a07",
+   "title": "关于《山西省一枚印章管审批条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179b0e309b90a37",
+   "title": "关于《山西省一枚印章管审批条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-05-01",
+ "title": "山西省一枚印章管审批条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181844230ec01855ce3ec426803",
+ "ossFile": {
+  "ossWordPath": "prod/20221009/6314785fbb4542ca811eb70ed8f0cda3.doc",
+  "ossWordOfdPath": "prod/20221009/6314785fbb4542ca811eb70ed8f0cda3.ofd",
+  "ossWordOfdSize": 167306,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "269142e5461948eca629e67a402656af",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a1570d20134cf1",
+   "title": "成都市饮用水水源保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01855ce3ec426803",
+   "title": "成都市饮用水水源保护条例",
+   "gbrq": "2022-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf16ed573d16",
+   "title": "成都市饮用水水源保护条例",
+   "gbrq": "2018-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288346663bd5",
+   "title": "成都市饮用水水源保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f401859ff37c570279",
+   "title": "《成都市养老服务促进条例》等3件法规修改决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b201859ff295a20276",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市养老服务促进条例》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b201859ff33525028c",
+   "title": "关于批准《关于修改成都市养老服务促进条例等三件法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b201859ff3538e0294",
+   "title": "《成都市养老服务促进条例》等3件法规修改决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f401859ff344b7026f",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市养老服务促进条例〉等三件法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2022-10-09",
+ "sxrq": "2022-10-09",
+ "title": "成都市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

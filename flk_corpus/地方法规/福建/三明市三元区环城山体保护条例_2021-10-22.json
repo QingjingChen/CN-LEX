@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d2837d2017d3709fecf4442",
+ "ossFile": {
+  "ossWordPath": "prod/20211022/da0f99c8b0a54a3e8a843736d0bbe834.doc",
+  "ossWordOfdPath": "prod/20211022/da0f99c8b0a54a3e8a843736d0bbe834.ofd",
+  "ossWordOfdSize": 131483,
+  "ossPdfPath": "prod/20211022/496484ea5b4e4103b918f615bf84b2b5.pdf",
+  "ossPdfOfdPath": "prod/20211022/496484ea5b4e4103b918f615bf84b2b5.ofd",
+  "ossPdfOfdSize": 260356
+ },
+ "xgwj": [
+  {
+   "bbbs": "01cff2d4c356425d9a638eafb4e095da",
+   "title": "三明市人民代表大会常务委员会关于修改《三明市城市市容和环境卫生管理条例》等六项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1857c6f403375",
+   "title": "三明市三元区环城山体保护条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d3709fecf4442",
+   "title": "三明市三元区环城山体保护条例",
+   "gbrq": "2021-10-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d7ac1ff2a13c9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7ac1e15c0283",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市三元区环城山体保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7ac1ed750286",
+   "title": "关于《三明市三元区环城山体保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7ac205e013cd",
+   "title": "关于《福州市脱胎漆技艺保护规定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2021-10-22",
+ "sxrq": "2022-07-01",
+ "title": "三明市三元区环城山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

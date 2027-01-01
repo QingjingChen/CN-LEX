@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818364d90301840e18fcf2044c",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/4c5404f6bf26436a963cf9b770412bc9.doc",
+  "ossWordOfdPath": "prod/20220929/4c5404f6bf26436a963cf9b770412bc9.ofd",
+  "ossWordOfdSize": 140688,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841257210184187acb8805e4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841257210184187adbfb05e8",
+   "title": "法规草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d10184187b06d70678",
+   "title": "修改意见报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841257210184187afa0005ef",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d10184187aead70674",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2023-01-01",
+ "title": "海南省绿色建筑发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

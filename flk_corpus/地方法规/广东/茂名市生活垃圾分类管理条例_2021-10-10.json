@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817cbae2b2017cc1ccc8982800",
+ "ossFile": {
+  "ossWordPath": "prod/20211010/a093be03f6a1470e991b2dcc92070691.doc",
+  "ossWordOfdPath": "prod/20211010/a093be03f6a1470e991b2dcc92070691.ofd",
+  "ossWordOfdSize": 144003,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "92966a59307949798a739a90d5e7aa07",
+   "title": "茂名市人民代表大会常务委员会关于修改《茂名市露天矿生态公园保护管理条例》《茂名市生活垃圾分类管理条例》两项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20ba59f5a6ef3",
+   "title": "茂名市生活垃圾分类管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d6169401921c9bc4073681",
+   "title": "茂名市生活垃圾分类管理条例",
+   "gbrq": "2024-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc1ccc8982800",
+   "title": "茂名市生活垃圾分类管理条例",
+   "gbrq": "2021-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceae12f017cff37fe1216ad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff37f81b15ea",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff37fbbf16a6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff37fac616a3",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff37f88d164f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff37ffe516b1",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2021-10-10",
+ "sxrq": "2022-01-01",
+ "title": "茂名市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

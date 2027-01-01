@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1017075a3d7e47b14",
+ "ossFile": {
+  "ossWordPath": "prod/20200115/a6a8572c1bfc4e97b7b7d25cd2fbb64d.docx",
+  "ossWordOfdPath": "prod/20200115/a6a8572c1bfc4e97b7b7d25cd2fbb64d.ofd",
+  "ossWordOfdSize": 161421,
+  "ossPdfPath": "prod/20200115/a2c3f15bd709401ca7ee004d34f28cf7.pdf",
+  "ossPdfOfdPath": "prod/20200115/a2c3f15bd709401ca7ee004d34f28cf7.ofd",
+  "ossPdfOfdSize": 456977
+ },
+ "xgwj": [
+  {
+   "bbbs": "97de27f4195549f99b18231d90668d43",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a022a69f636c0d",
+   "title": "济南市河道管理保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017075a3d7e47b14",
+   "title": "济南市河道管理保护条例",
+   "gbrq": "2020-01-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2020-01-15",
+ "sxrq": "2020-03-01",
+ "title": "济南市河道管理保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

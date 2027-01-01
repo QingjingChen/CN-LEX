@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818191d60d4101920aa60c153b76",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/fb0627abc0a440aba607e9d68393620c.docx",
+  "ossWordOfdPath": "prod/20190928/fb0627abc0a440aba607e9d68393620c.ofd",
+  "ossWordOfdSize": 87615,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101920aa60c153b76",
+   "title": "江西省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e351302252",
+   "title": "江西省人民代表大会常务委员会组成人员守则",
+   "gbrq": "1995-11-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194d4f8246753e4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194d4f7a7ae245c",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194d4f7fef053e1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194d4f7ec9553dd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省人民代表大会常务委员会组成人员守则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

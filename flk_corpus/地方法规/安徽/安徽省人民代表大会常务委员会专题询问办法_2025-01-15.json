@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818194a5cf290194da35255c4921",
+ "ossFile": {
+  "ossWordPath": "prod/20250115/27c2805dd43d43088949fb922cafeec5.docx",
+  "ossWordOfdPath": "prod/20250115/27c2805dd43d43088949fb922cafeec5.ofd",
+  "ossWordOfdSize": 89078,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf290194da35255c4921",
+   "title": "安徽省人民代表大会常务委员会专题询问办法",
+   "gbrq": "2025-01-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010163ae7454544de5",
+   "title": "安徽省人民代表大会常务委员会专题询问办法",
+   "gbrq": "2013-11-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194de44a48d2afa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194de447d9958d5",
+   "title": "关于《安徽省人民代表大会常务委员会专题询问办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194de446a702af1",
+   "title": "关于《安徽省人民代表大会常务委员会专题询问办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-01-15",
+ "sxrq": "2025-03-01",
+ "title": "安徽省人民代表大会常务委员会专题询问办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

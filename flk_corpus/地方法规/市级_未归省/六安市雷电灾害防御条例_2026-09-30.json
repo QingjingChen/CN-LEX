@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a1cf000801a1e8d4ff75003b",
+ "ossFile": {
+  "ossWordPath": "prod/20260930/f9f4a159cabc47f7aea7ded34f61c14f.docx",
+  "ossWordOfdPath": "prod/20260930/f9f4a159cabc47f7aea7ded34f61c14f.ofd",
+  "ossWordOfdSize": 104900,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "cb975e532eed45d397e40e21fcc09207",
+   "title": "六安市第六届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "561e20204f4d42dc98a51252a97a438a",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4862f973374a48bd8b611e2b4ee9d7b4",
+   "title": "关于《六安市雷电灾害防御条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8fb120315cc04cc79a0c39dcefe6f84b",
+   "title": "关于《六安市雷电灾害防御条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dadb942711e54b33b890ab0c1aa29a48",
+   "title": "关于《六安市雷电灾害防御条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2026-09-30",
+ "sxrq": "2027-01-01",
+ "title": "六安市雷电灾害防御条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

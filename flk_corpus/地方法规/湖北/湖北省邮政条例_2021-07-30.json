@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817b8269ff017b86d8a32b0c42",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/26d787579e9443979e1af0b18720ee63.doc",
+  "ossWordOfdPath": "prod/20210730/26d787579e9443979e1af0b18720ee63.ofd",
+  "ossWordOfdSize": 177415,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181eb5b8f0181f1460cdd02e1",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及公共卫生体系建设省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c152018161265ffb0342",
+   "title": "湖北省邮政条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b8269ff017b86d8a32b0c42",
+   "title": "湖北省邮政条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb12737e95ade",
+   "title": "湖北省邮政条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128115fc551d3",
+   "title": "湖北省邮政条例",
+   "gbrq": "2014-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017bed2d47b70438",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bed2d497b043a",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017bed2d421a042f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed2d3f35040e",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bed2d3cc4040b",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bed2d4bde043c",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "湖北省邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,65 @@
+{
+ "bbbs": "ef864efb62f643e5ae163f34d510c97b",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/8b8b5c0b96114e9cbf1ce8ce3892ee9f.docx",
+  "ossWordOfdPath": "prod/20251204/8b8b5c0b96114e9cbf1ce8ce3892ee9f.ofd",
+  "ossWordOfdSize": 43262,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "139429ef4fab48c091a1c9db2c757a5b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "df0244ef01574859aeccf41cd59bfefa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e46773a309a44f99893a72684cbb288c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e417c01028b4e0f8998b7971d7e278b",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808175265dd4017563fb0d182e61",
+   "title": "广东省技术市场条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128401f097f9e",
+   "title": "广东省酒类专卖管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2025-12-04",
+ "title": "广东省人民代表大会常务委员会关于废止《广东省酒类专卖管理条例》《广东省技术市场条例》两项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

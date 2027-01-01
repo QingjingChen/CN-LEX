@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff808181989c88400198a25e0a6340c7",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/e833caa9e8814989827720d5ed68a6aa.docx",
+  "ossWordOfdPath": "prod/20250730/e833caa9e8814989827720d5ed68a6aa.ofd",
+  "ossWordOfdSize": 129168,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b6f5b919ecf04bd1b734cd51a9c2b00c",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省人民代表大会常务委员会关于加强大熊猫国家公园协同保护管理的决定》《陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fc6e2bb2661c8",
+   "title": "陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181989c88400198a25e0a6340c7",
+   "title": "陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定",
+   "gbrq": "2025-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819879212301992d35d1c233e5",
+   "title": "《陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01992d35bc4434cb",
+   "title": "《陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301992d35a74e33de",
+   "title": "《陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "陕西省人民代表大会常务委员会关于加强野生鸟类保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

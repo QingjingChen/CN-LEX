@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817ac3a228017ac6b02d040d91",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/889e421d248146d2a01ad52acbcaab4d.doc",
+  "ossWordOfdPath": "prod/20210527/889e421d248146d2a01ad52acbcaab4d.ofd",
+  "ossWordOfdSize": 161132,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ac3a228017ac6b02d040d91",
+   "title": "吉林省农业机械管理条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c69ddf2f00411",
+   "title": "吉林省农业机械管理条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288bd226426d",
+   "title": "吉林省农业机械管理条例",
+   "gbrq": "2017-03-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128585e6717b3",
+   "title": "吉林省农业机械管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817accaf34017ae70c1a521533",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70c396f15b6",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ae70c141e1573",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70c126d15a9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "吉林省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128652974240d",
+ "ossFile": {
+  "ossWordPath": "prod/20101213/a04f41e8ff1d475fa40ec21bd642d797.docx",
+  "ossWordOfdPath": "prod/20101213/a04f41e8ff1d475fa40ec21bd642d797.ofd",
+  "ossWordOfdSize": 173454,
+  "ossPdfPath": "prod/20101213/4b59e89628a84318a6ce67e8f63992e1.pdf",
+  "ossPdfOfdPath": "prod/20101213/4b59e89628a84318a6ce67e8f63992e1.ofd",
+  "ossPdfOfdSize": 9500156
+ },
+ "xgwj": [
+  {
+   "bbbs": "4bd52fa91c0e49de9f08c0549565c9fa",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市客运出租汽车管理条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0189445eee6f1247",
+   "title": "大连市客运出租汽车管理条例",
+   "gbrq": "2023-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128652974240d",
+   "title": "大连市客运出租汽车管理条例",
+   "gbrq": "2010-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2010-12-13",
+ "sxrq": "2011-02-01",
+ "title": "大连市客运出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

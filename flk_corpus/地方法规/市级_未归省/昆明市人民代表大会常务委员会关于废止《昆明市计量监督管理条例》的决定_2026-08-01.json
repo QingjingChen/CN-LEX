@@ -1,0 +1,77 @@
+{
+ "bbbs": "89c8c54b5421441e8bad8863aad6c3de",
+ "ossFile": {
+  "ossWordPath": "prod/20260801/7f9e9d788a0f439e944d5a0f28220720.docx",
+  "ossWordOfdPath": "prod/20260801/7f9e9d788a0f439e944d5a0f28220720.ofd",
+  "ossWordOfdSize": 35561,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "d4748c0064234333a77fc65a47f4cc43",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61ece9bbe6b642a2b921f750cdf643fb",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市人民代表大会常务委员会关于废止〈昆明市计量监督管理条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a3a57da53d64692849d6804a6fdf5bd",
+   "title": "关于废止《昆明市计量监督管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dbbd8d7077cc402c82a1205bb31e5283",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市人民政府关于提请审议废止〈昆明市计量监督管理条例〉的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec400442531448f3a6b6f0cd9fbcdca4",
+   "title": "昆明市人民代表大会财政经济委员会关于《昆明市人民政府关于提请审议废止〈昆明市计量监督管理条例〉的议案》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9822cee1b87946d88cddfc6cbb36b164",
+   "title": "云南省人民代表大会法制委员会关于《昆明市人民代表大会常务委员会关于废止〈昆明市计量监督管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127e5f7142512",
+   "title": "昆明市计量监督管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2026-08-01",
+ "sxrq": "2026-08-01",
+ "title": "昆明市人民代表大会常务委员会关于废止《昆明市计量监督管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

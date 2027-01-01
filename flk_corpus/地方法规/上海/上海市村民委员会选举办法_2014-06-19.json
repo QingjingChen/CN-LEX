@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285b98a21aec",
+ "ossFile": {
+  "ossWordPath": "prod/20140619/d7142eb75f384896815478c69f0db824.docx",
+  "ossWordOfdPath": "prod/20140619/d7142eb75f384896815478c69f0db824.ofd",
+  "ossWordOfdSize": 118499,
+  "ossPdfPath": "prod/20140619/daccd3f8a92445d1b2a2eed5a653a743.pdf",
+  "ossPdfOfdPath": "prod/20140619/daccd3f8a92445d1b2a2eed5a653a743.ofd",
+  "ossPdfOfdSize": 240587
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7bfc9017c82c3cb1e76a5",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市村民委员会选举办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817be907d8017bee36c4b2076a",
+   "title": "上海市村民委员会选举办法",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b98a21aec",
+   "title": "上海市村民委员会选举办法",
+   "gbrq": "2014-06-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2014-06-19",
+ "sxrq": null,
+ "title": "上海市村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

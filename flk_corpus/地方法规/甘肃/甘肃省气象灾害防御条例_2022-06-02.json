@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818181a938250181b2330eab5348",
+ "ossFile": {
+  "ossWordPath": "prod/20220602/35f7a4e0b93f4318be6bb85c8fc08346.docx",
+  "ossWordOfdPath": "prod/20220602/35f7a4e0b93f4318be6bb85c8fc08346.ofd",
+  "ossWordOfdSize": 134496,
+  "ossPdfPath": "prod/20220602/f9b43e09ea9d45d4bad738fabcbb0925.pdf",
+  "ossPdfOfdPath": "prod/20220602/f9b43e09ea9d45d4bad738fabcbb0925.ofd",
+  "ossPdfOfdSize": 440621
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181a938250181b2330eab5348",
+   "title": "甘肃省气象灾害防御条例",
+   "gbrq": "2022-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280fe891504e",
+   "title": "甘肃省气象灾害防御条例",
+   "gbrq": "2008-07-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181cce569a41155",
+   "title": "甘肃省气象灾害防御条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181cce5403d114e",
+   "title": "甘肃省气象灾害防御条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181cce362711919",
+   "title": "甘肃省气象灾害防御条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181cce34e7d1916",
+   "title": "甘肃省气象灾害防御条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2022-06-02",
+ "sxrq": "2022-08-01",
+ "title": "甘肃省气象灾害防御条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

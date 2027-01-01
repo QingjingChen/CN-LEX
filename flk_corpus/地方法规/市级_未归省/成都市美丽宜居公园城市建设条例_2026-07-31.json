@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a042142cfc5002",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/d3fb6abe835e4af19311e2e681a59455.docx",
+  "ossWordOfdPath": "prod/20260731/d3fb6abe835e4af19311e2e681a59455.ofd",
+  "ossWordOfdSize": 233294,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a042142cfc5002",
+   "title": "成都市美丽宜居公园城市建设条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817bdd7e17017be8d3d2c745b3",
+   "title": "成都市美丽宜居公园城市建设条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "80d2e0e6e29146788c539fe5f2c192bf",
+   "title": "成都市第十八届人民代表大会常务委员会公告（40号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44969ef0cf0b45e1820ebea1909c6a3d",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3a7bc614fbca4e7dbc0dbf80f940a6d9",
+   "title": "关于批准《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5ccf6ae1ae5d440ca036bb86bda2530c",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f8e83594b05b4e0683e2df17c38ce456",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "成都市美丽宜居公园城市建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

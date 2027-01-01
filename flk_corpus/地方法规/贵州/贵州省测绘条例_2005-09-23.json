@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc61277793016127c7c65e089d",
+ "ossFile": {
+  "ossWordPath": "prod/20050923/60f6294c05dc4428bc29d04d296e4a5c.docx",
+  "ossWordOfdPath": "prod/20050923/60f6294c05dc4428bc29d04d296e4a5c.ofd",
+  "ossWordOfdSize": 103075,
+  "ossPdfPath": "prod/20050923/43d2fab164244a60aab031c106b8b7f2.pdf",
+  "ossPdfOfdPath": "prod/20050923/43d2fab164244a60aab031c106b8b7f2.ofd",
+  "ossPdfOfdSize": 198035
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192b2fa50ff734c",
+   "title": "贵州省测绘条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7c65e089d",
+   "title": "贵州省测绘条例",
+   "gbrq": "2005-09-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2005-09-23",
+ "sxrq": "2005-11-01",
+ "title": "贵州省测绘条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

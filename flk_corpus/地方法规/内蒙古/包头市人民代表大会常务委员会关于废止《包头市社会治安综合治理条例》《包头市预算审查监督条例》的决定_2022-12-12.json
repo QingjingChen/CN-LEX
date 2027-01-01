@@ -1,0 +1,73 @@
+{
+ "bbbs": "7b0ccf984be741a089a1f54442ff1629",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/098dd5e477ce47ee97d061f175024ae6.docx",
+  "ossWordOfdPath": "prod/20221212/098dd5e477ce47ee97d061f175024ae6.ofd",
+  "ossWordOfdSize": 31327,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818576470501857ac6ca8e0275",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576470501857ac6dd790278",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576477801857ac6eeec023b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576470501857ac7028f0279",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576470501857ac713c6027e",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161287ee4ef393f",
+   "title": "包头市社会治安综合治理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281e99655ff1",
+   "title": "包头市预算审查监督条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2022-12-12",
+ "title": "包头市人民代表大会常务委员会关于废止《包头市社会治安综合治理条例》《包头市预算审查监督条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

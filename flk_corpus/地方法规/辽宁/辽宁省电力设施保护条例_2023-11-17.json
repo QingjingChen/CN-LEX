@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818c00e12e018c1ff9a92f651e",
+ "ossFile": {
+  "ossWordPath": "prod/20231117/5c24783fdfe0404da71ec056461382da.docx",
+  "ossWordOfdPath": "prod/20231117/5c24783fdfe0404da71ec056461382da.ofd",
+  "ossWordOfdSize": 206988,
+  "ossPdfPath": "prod/20231117/42a2403396244c39ba2cce87600c1899.pdf",
+  "ossPdfOfdPath": "prod/20231117/42a2403396244c39ba2cce87600c1899.ofd",
+  "ossPdfOfdSize": 785683
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c00e12e018c1ff9a92f651e",
+   "title": "辽宁省电力设施保护条例",
+   "gbrq": "2023-11-17",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612866357b2504",
+   "title": "辽宁省电力设施保护条例",
+   "gbrq": "2016-11-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d1f52cf64670b",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d25853a4e6f00",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d1f52c0444568",
+   "title": "关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d1f52ba046703",
+   "title": "关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d1f52d30a456e",
+   "title": "关于修改《辽宁省实施〈中华人民共和国水法〉办法》等六部地方性法规的决定议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2023-11-17",
+ "sxrq": "2023-11-17",
+ "title": "辽宁省电力设施保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081736ba742017429f752bf7340",
+ "ossFile": {
+  "ossWordPath": "prod/20200731/62df0595cf1f4894bcabc34545840a69.docx",
+  "ossWordOfdPath": "prod/20200731/62df0595cf1f4894bcabc34545840a69.ofd",
+  "ossWordOfdSize": 240748,
+  "ossPdfPath": "prod/20200731/9d6de9187a4740499c43ec8348cc21e1.pdf",
+  "ossPdfOfdPath": "prod/20200731/9d6de9187a4740499c43ec8348cc21e1.ofd",
+  "ossPdfOfdSize": 707951
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "503eb2a2c69049afb951b7e09a9edd6d",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2414d9f13f70",
+   "title": "关于《海南省消防条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e241477553f6c",
+   "title": "海南省人大法制委员会关于《海南自由贸易港消防条例（修订草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e24146fac4050",
+   "title": "海南省人大法制委员会关于《海南省消防条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cb64f8b5211496397d4223b1a8f685b",
+   "title": "海南省人大社会建设委员会关于《海南省消防条例（修订草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-07-31",
+ "sxrq": "2020-11-01",
+ "title": "海南自由贸易港消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

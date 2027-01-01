@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808171e9e18101726dcd1e19709f",
+ "ossFile": {
+  "ossWordPath": "prod/20191211/d0601b6fb1d941579fecdc4d5b4bf5ec.docx",
+  "ossWordOfdPath": "prod/20191211/d0601b6fb1d941579fecdc4d5b4bf5ec.ofd",
+  "ossWordOfdSize": 215502,
+  "ossPdfPath": "prod/20191211/0bb2bb8755d241d5a7fc1bc8ff14cc5d.pdf",
+  "ossPdfOfdPath": "prod/20191211/0bb2bb8755d241d5a7fc1bc8ff14cc5d.ofd",
+  "ossPdfOfdSize": 8982211
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ba20568f29041d0a292b34b89960121",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市城市市容和环境卫生管理办法》《兰州市机动车排气污染防治条例》《兰州市大气污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03dbcef3c49a3",
+   "title": "兰州市大气污染防治条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e18101726dcd1e19709f",
+   "title": "兰州市大气污染防治条例",
+   "gbrq": "2019-12-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2019-12-11",
+ "sxrq": "2020-04-01",
+ "title": "兰州市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

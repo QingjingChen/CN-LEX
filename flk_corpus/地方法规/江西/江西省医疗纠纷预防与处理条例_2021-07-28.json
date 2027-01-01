@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818191d60d4101920ad830a23c1d",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/0cc7eb0bcd0c49448e20893db5d3c09e.docx",
+  "ossWordOfdPath": "prod/20210728/0cc7eb0bcd0c49448e20893db5d3c09e.ofd",
+  "ossWordOfdSize": 188302,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101920ad830a23c1d",
+   "title": "江西省医疗纠纷预防与处理条例",
+   "gbrq": "2021-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa2e793af6",
+   "title": "江西省医疗纠纷预防与处理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720195a4bf6ab5078a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195a4bec7ba6a20",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省医疗纠纷预防与处理条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195a4bf44556a2c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195a4bf2f8c6a29",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195a4bf19f96a27",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-07-28",
+ "title": "江西省医疗纠纷预防与处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

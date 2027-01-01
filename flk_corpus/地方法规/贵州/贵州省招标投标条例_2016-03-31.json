@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c593de0669",
+ "ossFile": {
+  "ossWordPath": "prod/20160331/87e3852c748e4e42be82f60fe2ee9a4b.docx",
+  "ossWordOfdPath": "prod/20160331/87e3852c748e4e42be82f60fe2ee9a4b.ofd",
+  "ossWordOfdSize": 145153,
+  "ossPdfPath": "prod/20160331/6146523d2ef84211b602f4bffcf67fb5.pdf",
+  "ossPdfOfdPath": "prod/20160331/6146523d2ef84211b602f4bffcf67fb5.ofd",
+  "ossPdfOfdSize": 361016
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601931e4f39c116dd",
+   "title": "贵州省招标投标条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c593de0669",
+   "title": "贵州省招标投标条例",
+   "gbrq": "2016-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2016-03-31",
+ "sxrq": "2016-05-01",
+ "title": "贵州省招标投标条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

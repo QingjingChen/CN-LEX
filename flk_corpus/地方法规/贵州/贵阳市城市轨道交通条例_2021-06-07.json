@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818364d9030183c9d484bd76a9",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/698e87064b8c4b97bfb70b0aa85477aa.docx",
+  "ossWordOfdPath": "prod/20210607/698e87064b8c4b97bfb70b0aa85477aa.ofd",
+  "ossWordOfdSize": 197328,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf272f73369543c698321126ca271df6",
+   "title": "贵阳市人民代表大会常务委员会关于修改《贵阳市绿化条例》、《贵阳市城市轨道交通条例》、《贵阳市住房租赁管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a17c294f2d7dba",
+   "title": "贵阳市城市轨道交通条例",
+   "gbrq": "2026-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9030183c9d484bd76a9",
+   "title": "贵阳市城市轨道交通条例",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010163630be8d32e04",
+   "title": "贵阳市城市轨道交通条例",
+   "gbrq": "2018-04-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed550188b3b185cc4d9f",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b3b0e2664aac",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b3b14b494ccf",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b3b15d294ca4",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b3b170454e48",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市城市轨道交通条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fcc5c83cd200e",
+ "ossFile": {
+  "ossWordPath": "prod/20191220/b900fd919bc946639dfe6d820bc5368c.docx",
+  "ossWordOfdPath": "prod/20191220/b900fd919bc946639dfe6d820bc5368c.ofd",
+  "ossWordOfdSize": 163872,
+  "ossPdfPath": "prod/20191220/485404c01fd549fa92c32cde45cb8684.pdf",
+  "ossPdfOfdPath": "prod/20191220/485404c01fd549fa92c32cde45cb8684.ofd",
+  "ossPdfOfdSize": 363466
+ },
+ "xgwj": [
+  {
+   "bbbs": "79362f6238974265b3c2a06b9c4dff6c",
+   "title": "漯河市人民代表大会常务委员会关于修改《漯河市扬尘污染防治条例》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e29346e4cb9",
+   "title": "漯河市文明行为促进条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fcc5c83cd200e",
+   "title": "漯河市文明行为促进条例",
+   "gbrq": "2019-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漯河市人民代表大会常务委员会",
+ "gbrq": "2019-12-20",
+ "sxrq": "2020-03-01",
+ "title": "漯河市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

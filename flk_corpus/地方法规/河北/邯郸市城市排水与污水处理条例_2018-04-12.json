@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817f420ac8017f499360702de3",
+ "ossFile": {
+  "ossWordPath": "prod/20180412/05a91a3a84c54d45bc8bde5df1d116f3.doc",
+  "ossWordOfdPath": "prod/20180412/05a91a3a84c54d45bc8bde5df1d116f3.ofd",
+  "ossWordOfdSize": 165025,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f499360702de3",
+   "title": "邯郸市城市排水与污水处理条例",
+   "gbrq": "2018-04-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281989fd5a64",
+   "title": "邯郸市城市排水与污水处理条例",
+   "gbrq": "2016-09-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f639d86b30e1e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f639d90ea0e15",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f639d6ce70de9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f639d76610dec",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f639d98ae0df1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2018-04-12",
+ "sxrq": "2018-05-01",
+ "title": "邯郸市城市排水与污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

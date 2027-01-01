@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181869cd8610186a11c2a525132",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/cda31b2a7ae24e01be2a813ad615bc11.docx",
+  "ossWordOfdPath": "prod/20230110/cda31b2a7ae24e01be2a813ad615bc11.ofd",
+  "ossWordOfdSize": 165266,
+  "ossPdfPath": "prod/20230110/fe3686bde0dc40688a158c5c1a94ef19.pdf",
+  "ossPdfOfdPath": "prod/20230110/fe3686bde0dc40688a158c5c1a94ef19.ofd",
+  "ossPdfOfdSize": 3868577
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186fdf0b2392f48",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186fdf1068f2f55",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fdf0d4613017",
+   "title": "关于《济宁市优化营商环境条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186fdf0e5e32f4e",
+   "title": "关于《济宁市优化营商环境条例（草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186fdf0f60e2f52",
+   "title": "关于《济宁市优化营商环境条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-04-01",
+ "title": "济宁市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

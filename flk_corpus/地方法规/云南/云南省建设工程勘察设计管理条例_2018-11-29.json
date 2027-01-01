@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081817e9b1ec8017ea5054a0c7be5",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/ff03d49faa2049f3bcd8cd1ee82caefe.docx",
+  "ossWordOfdPath": "prod/20181129/ff03d49faa2049f3bcd8cd1ee82caefe.ofd",
+  "ossWordOfdSize": 168281,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818a21e8b2018ba7b1444f423c",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193b88631f54656",
+   "title": "云南省建设工程勘察设计管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283644017d469b9d8a67ca",
+   "title": "云南省建设工程勘察设计管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b1ec8017ea5054a0c7be5",
+   "title": "云南省建设工程勘察设计管理条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127da6cf51953",
+   "title": "云南省建设工程勘察设计管理条例",
+   "gbrq": "2009-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b7f618f2726b6",
+   "title": "云常备〔2018〕36号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b7f619ca926b9",
+   "title": "云常备〔2018〕36号关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c2d4e993d111a",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b7f617e612580",
+   "title": "云常备〔2018〕36号关于废止和修改部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b7f617867257e",
+   "title": "云常备〔2018〕36号审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "云南省建设工程勘察设计管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

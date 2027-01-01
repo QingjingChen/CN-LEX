@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818c24da9e018ca420dd965682",
+ "ossFile": {
+  "ossWordPath": "prod/20231211/e34f391959e84884b4d18af003a28021.docx",
+  "ossWordOfdPath": "prod/20231211/e34f391959e84884b4d18af003a28021.ofd",
+  "ossWordOfdSize": 192165,
+  "ossPdfPath": "prod/20231211/f1affa84a76b4b3e94cd141a619e2a80.PDF",
+  "ossPdfOfdPath": "prod/20231211/f1affa84a76b4b3e94cd141a619e2a80.ofd",
+  "ossPdfOfdSize": 6167003
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018ca420dd965682",
+   "title": "苏州市城市市容和环境卫生管理条例",
+   "gbrq": "2023-12-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283c2b857b9b",
+   "title": "苏州市城市市容和环境卫生管理条例",
+   "gbrq": "2016-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d221364246ae2",
+   "title": "苏州市城市市容和环境卫生管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2213660148cc",
+   "title": "苏州市城市市容和环境卫生管理条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2213704448ce",
+   "title": "苏州市城市市容和环境卫生管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d22136b376c77",
+   "title": "苏州市城市市容和环境卫生管理条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2023-12-11",
+ "sxrq": "2024-05-01",
+ "title": "苏州市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808175265dd4017699018dad1d9e",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/ce45cbef4d5f4b4a9f762d9e567f4250.doc",
+  "ossWordOfdPath": "prod/20201209/ce45cbef4d5f4b4a9f762d9e567f4250.ofd",
+  "ossWordOfdSize": 143052,
+  "ossPdfPath": "prod/20201209/8a438b29b8a9438c84aa3bac16c3084b.pdf",
+  "ossPdfOfdPath": "prod/20201209/8a438b29b8a9438c84aa3bac16c3084b.ofd",
+  "ossPdfOfdSize": 452784
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd4017699018dad1d9e",
+   "title": "邯郸市水资源管理条例",
+   "gbrq": "2020-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128731b163113",
+   "title": "邯郸市水资源管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181dc83365722fe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc831c8a22fc",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc837dff2244",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc8391c62305",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc83697d2301",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-01-01",
+ "title": "邯郸市水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

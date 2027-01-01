@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161284ca73c0b6c",
+ "ossFile": {
+  "ossWordPath": "prod/20161018/dd99ace1428b4cc8986dfd8922429365.docx",
+  "ossWordOfdPath": "prod/20161018/dd99ace1428b4cc8986dfd8922429365.ofd",
+  "ossWordOfdSize": 140642,
+  "ossPdfPath": "prod/20161018/e81b132de2a3433b8006b5addd59d5f6.pdf",
+  "ossPdfOfdPath": "prod/20161018/e81b132de2a3433b8006b5addd59d5f6.ofd",
+  "ossPdfOfdSize": 323715
+ },
+ "xgwj": [
+  {
+   "bbbs": "650d2e194a0d432b8b1d139acfa00995",
+   "title": "广州市人民代表大会常务委员会关于修改《广州市地方性法规制定办法》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01905cc90a5d2664",
+   "title": "广州市地方性法规制定办法",
+   "gbrq": "2024-06-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284ca73c0b6c",
+   "title": "广州市地方性法规制定办法",
+   "gbrq": "2016-10-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会",
+ "gbrq": "2016-10-18",
+ "sxrq": null,
+ "title": "广州市地方性法规制定办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

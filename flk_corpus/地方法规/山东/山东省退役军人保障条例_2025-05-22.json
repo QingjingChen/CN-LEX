@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b86bf019787176f847d8f",
+ "ossFile": {
+  "ossWordPath": "prod/20250522/7af5342ebc564073bebdf5e72a1fac4e.docx",
+  "ossWordOfdPath": "prod/20250522/7af5342ebc564073bebdf5e72a1fac4e.ofd",
+  "ossWordOfdSize": 184939,
+  "ossPdfPath": "prod/20250522/be2be5530c964717b32309bdf098eaf4.pdf",
+  "ossPdfOfdPath": "prod/20250522/be2be5530c964717b32309bdf098eaf4.ofd",
+  "ossPdfOfdSize": 5409494
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401978c732de83930",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401978c73444c3933",
+   "title": "关于《山东省退役军人保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001978c7359e23ff2",
+   "title": "山东省人大法制委员会关于《山东省退役军人保障条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401978c736fb23937",
+   "title": "山东省人大法制委员会关于《山东省退役军人保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-05-22",
+ "sxrq": "2025-09-01",
+ "title": "山东省退役军人保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

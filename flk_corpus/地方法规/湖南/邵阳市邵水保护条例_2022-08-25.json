@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181831d248b01833f0b785d627e",
+ "ossFile": {
+  "ossWordPath": "prod/20220825/6b3268005d704d4db980df9bb352b17d.docx",
+  "ossWordOfdPath": "prod/20220825/6b3268005d704d4db980df9bb352b17d.ofd",
+  "ossWordOfdSize": 151262,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181831d248b01833f0b785d627e",
+   "title": "邵阳市邵水保护条例",
+   "gbrq": "2022-08-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef7e9352f2d79",
+   "title": "邵阳市邵水保护条例",
+   "gbrq": "2019-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454cda00184565dfe9403db",
+   "title": "邵阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f0184565d7710042c",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市乡村清洁条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f0184565db2760430",
+   "title": "湖南省人民代表大会常务委员会关于批准《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f0184565ddf6f0432",
+   "title": "关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d40184565dc80403b5",
+   "title": "湖南省人民代表大会法制委员会关于《邵阳市人民代表大会常务委员会关于修改〈邵阳市乡村清洁条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邵阳市人民代表大会常务委员会",
+ "gbrq": "2022-08-25",
+ "sxrq": "2022-08-25",
+ "title": "邵阳市邵水保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

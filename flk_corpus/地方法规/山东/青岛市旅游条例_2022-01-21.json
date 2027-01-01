@@ -1,0 +1,107 @@
+{
+ "bbbs": "ff8081817f245c9f017f24bc0e7b080f",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/0074b26c48f845d697b007d55b670423.docx",
+  "ossWordOfdPath": "prod/20220121/0074b26c48f845d697b007d55b670423.ofd",
+  "ossWordOfdSize": 167212,
+  "ossPdfPath": "prod/20220121/39a44f6e4145423499180684cf8f78a8.pdf",
+  "ossPdfOfdPath": "prod/20220121/39a44f6e4145423499180684cf8f78a8.ofd",
+  "ossPdfOfdSize": 3865384
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019db9443b824df0",
+   "title": "青岛市旅游条例",
+   "gbrq": "2026-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f245c9f017f24bc0e7b080f",
+   "title": "青岛市旅游条例",
+   "gbrq": "2022-01-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127df439e1e1e",
+   "title": "青岛市旅游条例",
+   "gbrq": "2010-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1f1a01805f53deda06c9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01805f54112206d7",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01824933bf572a71",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee01824933cd3c0a94",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001805f54078406ce",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01805f53f26606cd",
+   "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》《关于废止〈青岛市住房公积金管理实施办法〉的议案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01805f53f9a706d0",
+   "title": "关于《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001805f53ffeb06cb",
+   "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-01-21",
+ "title": "青岛市旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

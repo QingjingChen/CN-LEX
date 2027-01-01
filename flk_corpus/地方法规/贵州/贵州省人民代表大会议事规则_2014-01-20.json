@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cfd73f0fab",
+ "ossFile": {
+  "ossWordPath": "prod/20140120/bd693d1a41454ae0b555da2af84b0e57.docx",
+  "ossWordOfdPath": "prod/20140120/bd693d1a41454ae0b555da2af84b0e57.ofd",
+  "ossWordOfdSize": 139635,
+  "ossPdfPath": "prod/20140120/2f1f7eca73874e33ba36010d802350a8.pdf",
+  "ossPdfOfdPath": "prod/20140120/2f1f7eca73874e33ba36010d802350a8.ofd",
+  "ossPdfOfdSize": 559735
+ },
+ "xgwj": [
+  {
+   "bbbs": "c33c4aecae3e48db83fbf7051dc8e51e",
+   "title": "贵州省人民代表大会关于修改《贵州省人民代表大会议事规则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0195037644ec60c0",
+   "title": "贵州省人民代表大会议事规则",
+   "gbrq": "2025-01-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfd73f0fab",
+   "title": "贵州省人民代表大会议事规则",
+   "gbrq": "2014-01-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会",
+ "gbrq": "2014-01-20",
+ "sxrq": null,
+ "title": "贵州省人民代表大会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

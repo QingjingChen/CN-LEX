@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181927f0931019300e0ae7f6889",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/12d74070bd80493482ffea548ece3716.docx",
+  "ossWordOfdPath": "prod/20200925/12d74070bd80493482ffea548ece3716.ofd",
+  "ossWordOfdSize": 119417,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "910a8673b110468a8a36fdb4960fd1ed",
+   "title": "贵州省人民代表大会常务委员会关于废止《贵州省政府投资建设项目审计监督条例》《贵州省城市公共交通条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019300e0ae7f6889",
+   "title": "贵州省政府投资建设项目审计监督条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf32ab5842dc",
+   "title": "贵州省政府投资建设项目审计监督条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c5a7e70679",
+   "title": "贵州省政府投资建设项目审计监督条例",
+   "gbrq": "2015-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01932a0b45e00462",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0ae3be0430",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0b56cd046b",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0b51800468",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01932a0b4c2c0419",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省政府投资建设项目审计监督条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

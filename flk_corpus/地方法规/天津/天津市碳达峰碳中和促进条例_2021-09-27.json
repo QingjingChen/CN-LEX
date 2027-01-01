@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817c63656c017c79090ad1052a",
+ "ossFile": {
+  "ossWordPath": "prod/20210927/ee617c2500a843c7b5e304887d04d25e.doc",
+  "ossWordOfdPath": "prod/20210927/ee617c2500a843c7b5e304887d04d25e.ofd",
+  "ossWordOfdSize": 213561,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6ffd22e51a91468aabf315ffeaf5deee",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市生态文明教育促进条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fda23b4a7445c",
+   "title": "天津市碳达峰碳中和促进条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c63656c017c79090ad1052a",
+   "title": "天津市碳达峰碳中和促进条例",
+   "gbrq": "2021-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c8193c1e27406",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c8193c6167409",
+   "title": "关于《天津市碳达峰碳中和促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c8193bbc674a1",
+   "title": "关于《天津市碳达峰碳中和促进条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c8193be2974a3",
+   "title": "关于《天津市碳达峰碳中和促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-09-27",
+ "sxrq": "2021-11-01",
+ "title": "天津市碳达峰碳中和促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

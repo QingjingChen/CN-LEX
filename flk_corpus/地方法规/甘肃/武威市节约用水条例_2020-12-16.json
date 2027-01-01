@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808176d83e4a0176f09a101f114d",
+ "ossFile": {
+  "ossWordPath": "prod/20201216/c042b8984db94e7aa837bb0398aea374.doc",
+  "ossWordOfdPath": "prod/20201216/c042b8984db94e7aa837bb0398aea374.ofd",
+  "ossWordOfdSize": 143076,
+  "ossPdfPath": "prod/20201216/0800e2d0200d4b01b2d52ee20a5e0f52.pdf",
+  "ossPdfOfdPath": "prod/20201216/0800e2d0200d4b01b2d52ee20a5e0f52.ofd",
+  "ossPdfOfdSize": 3347362
+ },
+ "xgwj": [
+  {
+   "bbbs": "72a16f8b4e99444fbcfd0e89759db6cd",
+   "title": "武威市人民代表大会常务委员会关于修改《武威市防沙治沙条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a066984f8119cc",
+   "title": "武威市节约用水条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176f09a101f114d",
+   "title": "武威市节约用水条例",
+   "gbrq": "2020-12-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武威市人民代表大会常务委员会",
+ "gbrq": "2020-12-16",
+ "sxrq": "2021-01-01",
+ "title": "武威市节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

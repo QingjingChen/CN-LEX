@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818188321c0a018875e30bfd65c0",
+ "ossFile": {
+  "ossWordPath": "prod/20230529/df664424ca404bb2845a8f0e2e8e3a0b.docx",
+  "ossWordOfdPath": "prod/20230529/df664424ca404bb2845a8f0e2e8e3a0b.ofd",
+  "ossWordOfdSize": 146509,
+  "ossPdfPath": "prod/20230529/af9e858749b74eef917ff575d26e640a.pdf",
+  "ossPdfOfdPath": "prod/20230529/af9e858749b74eef917ff575d26e640a.ofd",
+  "ossPdfOfdSize": 754549
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb220188b85f8cd77a6e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b85f65d47a6b",
+   "title": "对《关于促进和保障国际消费中心城市建设的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b85f50087a68",
+   "title": "关于《关于促进和保障国际消费中心城市建设的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2023-05-29",
+ "sxrq": "2023-05-29",
+ "title": "天津市人民代表大会常务委员会关于促进和保障国际消费中心城市建设的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

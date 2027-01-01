@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612824200d6654",
+ "ossFile": {
+  "ossWordPath": "prod/20130426/0aeddfe56e4e4a1592d8f61d98d15161.doc",
+  "ossWordOfdPath": "prod/20130426/0aeddfe56e4e4a1592d8f61d98d15161.ofd",
+  "ossWordOfdSize": 172997,
+  "ossPdfPath": "prod/20130426/e5ffdeb164b44944a23aa7b06d4ac825.pdf",
+  "ossPdfOfdPath": "prod/20130426/e5ffdeb164b44944a23aa7b06d4ac825.ofd",
+  "ossPdfOfdSize": 3456714
+ },
+ "xgwj": [
+  {
+   "bbbs": "39efd6ebe0ea40ebbc6499f2cf9b8511",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市地名管理条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185e7f7ab018600ac18210e60",
+   "title": "包头市城市管理行政执法条例",
+   "gbrq": "2023-01-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612824200d6654",
+   "title": "包头市城市管理行政执法条例",
+   "gbrq": "2013-04-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2013-04-26",
+ "sxrq": "2013-07-01",
+ "title": "包头市城市管理行政执法条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

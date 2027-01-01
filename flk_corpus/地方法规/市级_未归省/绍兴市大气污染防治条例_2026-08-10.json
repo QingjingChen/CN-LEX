@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a06b37cbc33373",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/c1767d57b9ad41e8b1e2f278a8a306f2.docx",
+  "ossWordOfdPath": "prod/20260810/c1767d57b9ad41e8b1e2f278a8a306f2.ofd",
+  "ossWordOfdSize": 158713,
+  "ossPdfPath": "prod/20260810/c7888b927da54191aae12d25e4211b11.pdf",
+  "ossPdfOfdPath": "prod/20260810/c7888b927da54191aae12d25e4211b11.ofd",
+  "ossPdfOfdSize": 292905
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06b37cbc33373",
+   "title": "绍兴市大气污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280e0b9c4e77",
+   "title": "绍兴市大气污染防治条例",
+   "gbrq": "2016-10-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "bec5eeef583d4063ad57ac85ed1bde7e",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "91434989303247daadcfe50c8bcc13b1",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d25f3500c8f41ccb43b3ff569d15b3d",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f67733943be8426788a3fbc2eea5ba51",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市大气污染防治条例〉等三件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1fa23179bad24288832de24fbd68ab0a",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市大气污染防治条例》等三件地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1997a293c12a404aa6db8fe41d1526b3",
+   "title": "关于《杭州市机关运行资产管理规定》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绍兴市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "绍兴市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

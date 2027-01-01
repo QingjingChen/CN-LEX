@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818189b5beeb0189fca79ed3435e",
+ "ossFile": {
+  "ossWordPath": "prod/20230728/b6adf642d60344ada4d25152b029c5a9.docx",
+  "ossWordOfdPath": "prod/20230728/b6adf642d60344ada4d25152b029c5a9.ofd",
+  "ossWordOfdSize": 71874,
+  "ossPdfPath": "prod/20230728/ce23e986237544e2b6ca57daaa1ee916.pdf",
+  "ossPdfOfdPath": "prod/20230728/ce23e986237544e2b6ca57daaa1ee916.ofd",
+  "ossPdfOfdSize": 564419
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c3e9c5e8803eb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3e9cab9d03c2",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市客运出租汽车管理若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3e9c864603bc",
+   "title": "关于《威海市客运出租汽车管理若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3e9c995503c0",
+   "title": "关于《威海市客运出租汽车管理若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2023-07-28",
+ "sxrq": "2023-07-28",
+ "title": "威海市客运出租汽车管理若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

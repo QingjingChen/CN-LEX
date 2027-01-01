@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280e14db4e7f",
+ "ossFile": {
+  "ossWordPath": "prod/20110402/2bcd5e00249847919611689805c5d19a.docx",
+  "ossWordOfdPath": "prod/20110402/2bcd5e00249847919611689805c5d19a.ofd",
+  "ossWordOfdSize": 186170,
+  "ossPdfPath": "prod/20110402/02fb2016761b4b86a94aaf30f60f0a14.pdf",
+  "ossPdfOfdPath": "prod/20110402/02fb2016761b4b86a94aaf30f60f0a14.ofd",
+  "ossPdfOfdSize": 393686
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017bed82ef640530",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及优化营商环境省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b8269ff017b86e7e6eb0d98",
+   "title": "湖北省消防条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280e14db4e7f",
+   "title": "湖北省消防条例",
+   "gbrq": "2011-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2011-04-02",
+ "sxrq": null,
+ "title": "湖北省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c80a6108ea",
+ "ossFile": {
+  "ossWordPath": "prod/20070330/d54ee0e6651f46839d895ecffcb6076a.docx",
+  "ossWordOfdPath": "prod/20070330/d54ee0e6651f46839d895ecffcb6076a.ofd",
+  "ossWordOfdSize": 88794,
+  "ossPdfPath": "prod/20070330/18d53923b01645c29274515273388522.PDF",
+  "ossPdfOfdPath": "prod/20070330/18d53923b01645c29274515273388522.ofd",
+  "ossPdfOfdSize": 2532386
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040df17a47f02",
+   "title": "河南省野生植物保护条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c80a6108ea",
+   "title": "河南省野生植物保护条例",
+   "gbrq": "2007-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2007-03-30",
+ "sxrq": null,
+ "title": "河南省野生植物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

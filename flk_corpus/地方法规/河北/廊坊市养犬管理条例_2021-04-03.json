@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f880179076241695f6a",
+ "ossFile": {
+  "ossWordPath": "prod/20210403/c3c62c1c43d141bbb60089c4105088d5.docx",
+  "ossWordOfdPath": "prod/20210403/c3c62c1c43d141bbb60089c4105088d5.ofd",
+  "ossWordOfdSize": 155401,
+  "ossPdfPath": "prod/20210403/57de01da6e1646688e792f73762089f8.pdf",
+  "ossPdfOfdPath": "prod/20210403/57de01da6e1646688e792f73762089f8.ofd",
+  "ossPdfOfdSize": 373422
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dae33b1ee0c70",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae33c3d20ca3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae33ce700ca5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae33bdbf0ca1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "廊坊市人民代表大会常务委员会",
+ "gbrq": "2021-04-03",
+ "sxrq": "2021-08-01",
+ "title": "廊坊市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

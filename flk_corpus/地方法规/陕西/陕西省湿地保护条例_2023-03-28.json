@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818187c29b500188293a2b472802",
+ "ossFile": {
+  "ossWordPath": "prod/20230328/6e0c15faa1d24d7bb7e0960ea92b69f3.doc",
+  "ossWordOfdPath": "prod/20230328/6e0c15faa1d24d7bb7e0960ea92b69f3.ofd",
+  "ossWordOfdSize": 203973,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fc6f16409654a",
+   "title": "陕西省湿地保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500188293a2b472802",
+   "title": "陕西省湿地保护条例",
+   "gbrq": "2023-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dbf7a21ac3",
+   "title": "陕西省湿地保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01889e13e5a941cd",
+   "title": "《陕西省湿地保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201889e13c11f40aa",
+   "title": "《陕西省湿地保护条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889e13ae7141c4",
+   "title": "《陕西省湿地保护条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201889e139a5240a6",
+   "title": "《陕西省湿地保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889e13f7b741d0",
+   "title": "《陕西省湿地保护条例》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2023-03-28",
+ "sxrq": "2023-06-01",
+ "title": "陕西省湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

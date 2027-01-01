@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818cfd7b15018d0bfb1403327f",
+ "ossFile": {
+  "ossWordPath": "prod/20191018/94e72908110140deabeb6181987e3e46.docx",
+  "ossWordOfdPath": "prod/20191018/94e72908110140deabeb6181987e3e46.ofd",
+  "ossWordOfdSize": 175265,
+  "ossPdfPath": "prod/20191018/16b1ecf9a4674cf4a9240081a2b22e0f.pdf",
+  "ossPdfOfdPath": "prod/20191018/16b1ecf9a4674cf4a9240081a2b22e0f.ofd",
+  "ossPdfOfdSize": 320878
+ },
+ "xgwj": [
+  {
+   "bbbs": "3f0095ced8914a0180e69265b41d1fc7",
+   "title": "宜春市人民代表大会常务委员会关于修改《宜春市城市市容和环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24e05b018ced671aa37586",
+   "title": "宜春市城市市容和环境卫生管理条例",
+   "gbrq": "2023-12-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818cfd7b15018d0bfb1403327f",
+   "title": "宜春市城市市容和环境卫生管理条例",
+   "gbrq": "2019-10-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d0d28b8eb59dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0d2851283810",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0d288ea53817",
+   "title": "关于《宜春市城市市容和环境卫生管理条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0d2879e05b82",
+   "title": "关于《宜春市城市市容和环境卫生管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0d28653c3812",
+   "title": "市人大法制委关于《宜春市城市市容和环境卫生管理条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0d28cd0f59df",
+   "title": "江西省人大法制委员会关于《景德镇市烟花爆竹燃放管理条例》等4件地方性法规审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜春市人民代表大会常务委员会",
+ "gbrq": "2019-10-18",
+ "sxrq": "2020-01-01",
+ "title": "宜春市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

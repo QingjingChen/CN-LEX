@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818c24da9e018c90d0b6f81758",
+ "ossFile": {
+  "ossWordPath": "prod/20231124/e0134c28d8ae410bbdc6b24688c641e7.docx",
+  "ossWordOfdPath": "prod/20231124/e0134c28d8ae410bbdc6b24688c641e7.ofd",
+  "ossWordOfdSize": 172243,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "499ad222c87a4b8691a9d2c119fc4a43",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a28334b120517e",
+   "title": "北京市建筑绿色发展条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018c90d0b6f81758",
+   "title": "北京市建筑绿色发展条例",
+   "gbrq": "2023-11-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c9aa7fab0248f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9aa7d1dd2476",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018c9aa7be76016b",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9aa7abca2489",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9aa80e5a247e",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018c9aa820c90176",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2023-11-24",
+ "sxrq": "2024-03-01",
+ "title": "北京市建筑绿色发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

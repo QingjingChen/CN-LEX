@@ -1,0 +1,42 @@
+{
+ "bbbs": "ff8080816ecb2302016eea2d303d005f",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/d1dedade9917454bac3829c29221c162.docx",
+  "ossWordOfdPath": "prod/19700101/d1dedade9917454bac3829c29221c162.ofd",
+  "ossWordOfdSize": 152179,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc6127779301612874fe6632e4",
+   "title": "北京市旅游管理条例",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea29e0cf004d",
+   "title": "北京市旅游管理条例",
+   "gbrq": "2004-09-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea2d303d005f",
+   "title": "北京市旅游管理条例",
+   "gbrq": "1999-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "1999-03-30",
+ "sxrq": "1999-06-01",
+ "title": "北京市旅游管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818182ee3a4d0182f2d95cd60ff4",
+ "ossFile": {
+  "ossWordPath": "prod/20220813/787e9bc2041940b599850c523fe4d31e.docx",
+  "ossWordOfdPath": "prod/20220813/787e9bc2041940b599850c523fe4d31e.ofd",
+  "ossWordOfdSize": 196791,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182ee3a4d0182f2d95cd60ff4",
+   "title": "广州市依法行政条例",
+   "gbrq": "2022-08-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f09310193b97d394f4eb0",
+   "title": "广州市依法行政条例",
+   "gbrq": "2020-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e06b0b1f55",
+   "title": "广州市依法行政条例",
+   "gbrq": "2016-12-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9680458251e04ba1acb14911bd050848",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28cefdf935f54b948c176314116249c9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2656912cf649455c9783e9027b5ff62b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a0b91f4b22a74166b897a730fc4ce4bc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d521e82ad47487fa3b2dda5923d9ecb",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2022-08-13",
+ "sxrq": "2022-10-01",
+ "title": "广州市依法行政条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

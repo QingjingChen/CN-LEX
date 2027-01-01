@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817a33336d017a36bc11b50300",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/474b60b9b68649f4aea7a6300f0a4ec8.doc",
+  "ossWordOfdPath": "prod/20210602/474b60b9b68649f4aea7a6300f0a4ec8.ofd",
+  "ossWordOfdSize": 114045,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a41dab0a50c26",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a41daa52d0c0e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a41daaca00c21",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a41daaa880c15",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a41daa8d90ba6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a41dab2fc0bb2",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-08-01",
+ "title": "佛山市非户籍人口居住登记条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

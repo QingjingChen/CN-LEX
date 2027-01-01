@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a047d15e680226",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/0b262adcd25642868f5b6d83c3bf69b3.docx",
+  "ossWordOfdPath": "prod/20260815/0b262adcd25642868f5b6d83c3bf69b3.ofd",
+  "ossWordOfdSize": 165630,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a047d15e680226",
+   "title": "漳州市大气污染防治条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401757266c4383fdc",
+   "title": "漳州市大气污染防治条例",
+   "gbrq": "2020-10-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2ea8bf880bb140e4be11cd367a8f68e7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "22286d21045b4e2393a64e512006f43e",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等十项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7118308ebaf245f487d5f140b34094c2",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等十项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "491277aa0ee5486bb58ecc7732986fe9",
+   "title": "关于《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等十项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3752e50bebe44dd8a1a3dcbede72a24c",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市城市内河管理办法〉的决定》等三项决定审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "漳州市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a139e755032518",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/a3e676d022c945698552192d33a06092.docx",
+  "ossWordOfdPath": "prod/20260731/a3e676d022c945698552192d33a06092.ofd",
+  "ossWordOfdSize": 166698,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a139e755032518",
+   "title": "成都市环城生态区保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612821d80963ad",
+   "title": "成都市环城生态区保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2bc4383dcaeb4ec4813b8dfecf0f3018",
+   "title": "成都市第十八届人民代表大会常务委员会公告（40号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "22ca6d5171c54f10869760187a43bdef",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7dc6f93e16904ab7a50bb233c4ca05cd",
+   "title": "关于批准《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b7473d56ce6472288d175e5303b1939",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4be8142af2bb40d0af568fd55c3f15b3",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "成都市环城生态区保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

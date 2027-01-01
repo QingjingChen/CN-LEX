@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181791b839c0179890e07d730b6",
+ "ossFile": {
+  "ossWordPath": "prod/20210430/181b152c40ab47d18f2312d307824e4f.doc",
+  "ossWordOfdPath": "prod/20210430/181b152c40ab47d18f2312d307824e4f.ofd",
+  "ossWordOfdSize": 117354,
+  "ossPdfPath": "prod/20210430/fb7e48ce6b97488fb49e79c90bd6c800.pdf",
+  "ossPdfOfdPath": "prod/20210430/fb7e48ce6b97488fb49e79c90bd6c800.ofd",
+  "ossPdfOfdSize": 239933
+ },
+ "xgwj": [
+  {
+   "bbbs": "375a8bf241814542a3d3b48d93f8b33d",
+   "title": "舟山市人民代表大会常务委员会关于修改《舟山市文明行为促进条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06b7d8319369c",
+   "title": "舟山市港口船舶污染物管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181791b839c0179890e07d730b6",
+   "title": "舟山市港口船舶污染物管理条例",
+   "gbrq": "2021-04-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181798e6d8101798e7dd28d0066",
+   "title": "舟山市港口船舶污染物管理条例(公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181798e77f801798e7dc48a0029",
+   "title": "舟山市港口船舶污染物管理条例(批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181798e701c01798e7dcbc1004e",
+   "title": "舟山市港口船舶污染物管理条例(草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181798e701c01798e7dc7f8004a",
+   "title": "关于《宁波市法治乡村建设促进条例》等十三件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "舟山市人民代表大会常务委员会",
+ "gbrq": "2021-04-30",
+ "sxrq": "2021-07-01",
+ "title": "舟山市港口船舶污染物管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

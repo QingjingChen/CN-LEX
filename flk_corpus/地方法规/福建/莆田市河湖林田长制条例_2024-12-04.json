@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f0e7b0193f8134d6261c8",
+ "ossFile": {
+  "ossWordPath": "prod/20241204/135b8ca2b2744d21b61f023411766618.docx",
+  "ossWordOfdPath": "prod/20241204/135b8ca2b2744d21b61f023411766618.ofd",
+  "ossWordOfdSize": 112451,
+  "ossPdfPath": "prod/20241204/c0d9c9f53214453a910939f11d357ab5.pdf",
+  "ossPdfOfdPath": "prod/20241204/c0d9c9f53214453a910939f11d357ab5.ofd",
+  "ossPdfOfdSize": 232035
+ },
+ "xgwj": [
+  {
+   "bbbs": "024629a36583415fb9989e96e7719b83",
+   "title": "莆田市人民代表大会常务委员会关于修改《莆田市东圳库区水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0558a1d112787",
+   "title": "莆田市河湖林田长制条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193f8134d6261c8",
+   "title": "莆田市河湖林田长制条例",
+   "gbrq": "2024-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019416544d0c1918",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01941654540e185c",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市河湖林田长制条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019416545b20191f",
+   "title": "关于《莆田市河湖林田长制条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0194165461851922",
+   "title": "关于《福州市摩崖石刻保护规定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2024-12-04",
+ "sxrq": "2025-01-01",
+ "title": "莆田市河湖林田长制条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

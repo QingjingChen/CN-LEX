@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b9617a3e49016187fc00f60150",
+ "ossFile": {
+  "ossWordPath": "prod/20171201/daef37eca52e43a28614d09950c88730.docx",
+  "ossWordOfdPath": "prod/20171201/daef37eca52e43a28614d09950c88730.ofd",
+  "ossWordOfdSize": 151175,
+  "ossPdfPath": "prod/20171201/b7f058bb28404e39b467e75b4d13286f.pdf",
+  "ossPdfOfdPath": "prod/20171201/b7f058bb28404e39b467e75b4d13286f.ofd",
+  "ossPdfOfdSize": 605124
+ },
+ "xgwj": [
+  {
+   "bbbs": "41057bb61447469486968f3aa4439c8e",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省食盐加碘消除碘缺乏危害监督管理条例》等九部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193d2536f903d06",
+   "title": "河北省中医药条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9617a3e49016187fc00f60150",
+   "title": "河北省中医药条例",
+   "gbrq": "2017-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2017-12-01",
+ "sxrq": "2018-01-01",
+ "title": "河北省中医药条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

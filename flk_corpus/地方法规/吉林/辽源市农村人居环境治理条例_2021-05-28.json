@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818180adc6080180d0b4a3d86356",
+ "ossFile": {
+  "ossWordPath": "prod/20210528/fe6a9e652c834d34aaafc0d685f91217.doc",
+  "ossWordOfdPath": "prod/20210528/fe6a9e652c834d34aaafc0d685f91217.ofd",
+  "ossWordOfdSize": 120200,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7e0d2f7f9d47490bb87a32009340438f",
+   "title": "辽源市人民代表大会常务委员会关于修改《辽源市农村人居环境治理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b6e30fd7a233f",
+   "title": "辽源市农村人居环境治理条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180adc6080180d0b4a3d86356",
+   "title": "辽源市农村人居环境治理条例",
+   "gbrq": "2021-05-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180d4ed71c029a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180d4ed3f6b1193",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d4ed574e299f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d4ed4b4a299c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2021-05-28",
+ "sxrq": "2021-07-01",
+ "title": "辽源市农村人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

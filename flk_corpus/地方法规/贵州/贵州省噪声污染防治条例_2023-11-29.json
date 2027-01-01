@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818d0c98f0018d116b1e9e160c",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/37dacc253f9748498e379ea49eb4fac9.docx",
+  "ossWordOfdPath": "prod/20231129/37dacc253f9748498e379ea49eb4fac9.ofd",
+  "ossWordOfdSize": 162482,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ad5d05b5d61",
+   "title": "贵州省噪声污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c98f0018d116b1e9e160c",
+   "title": "贵州省噪声污染防治条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282a48e26d2f",
+   "title": "贵州省环境噪声污染防治条例",
+   "gbrq": "2017-10-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01932a0bc47e04a3",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0b0b03044a",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01932a0bb876049c",
+   "title": "关于贵州省人民代表大会常务委员会关于废止贵州省土地登记条例等地方性法规的决定草案和贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01932a0bbf9d0455",
+   "title": "贵州省人民代表大会法制委员会关于贵州省人民代表大会常务委员会关于废止贵州省土地登记条例等地方性法规的决定草案和贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省噪声污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

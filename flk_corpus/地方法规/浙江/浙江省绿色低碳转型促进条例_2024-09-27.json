@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff808181927f093101928dcfa0451bd6",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/ccdb24a0c4a140fa84bf03d5aa9d529c.docx",
+  "ossWordOfdPath": "prod/20240927/ccdb24a0c4a140fa84bf03d5aa9d529c.ofd",
+  "ossWordOfdSize": 181911,
+  "ossPdfPath": "prod/20240927/8dcfc5e7e72a49a98877618943f1143e.pdf",
+  "ossPdfOfdPath": "prod/20240927/8dcfc5e7e72a49a98877618943f1143e.ofd",
+  "ossPdfOfdSize": 10940400
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab1e548cc0384ba88b2cde64ea97a3ed",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a064f170ea09b5",
+   "title": "浙江省绿色低碳转型促进条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101928dcfa0451bd6",
+   "title": "浙江省绿色低碳转型促进条例",
+   "gbrq": "2024-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192d2f779333779",
+   "title": "浙江省绿色低碳转型促进条例(公告)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d2f76ee7383c",
+   "title": "浙江省绿色低碳转型促进条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d2f769fe376e",
+   "title": "关于《浙江省绿色低碳转型促进条例(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2025-01-01",
+ "title": "浙江省绿色低碳转型促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

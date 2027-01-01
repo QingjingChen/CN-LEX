@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818187c296200187cb629e0e245e",
+ "ossFile": {
+  "ossWordPath": "prod/20230413/3c8060400590460d930fef70fc4dbf81.docx",
+  "ossWordOfdPath": "prod/20230413/3c8060400590460d930fef70fc4dbf81.ofd",
+  "ossWordOfdSize": 188320,
+  "ossPdfPath": "prod/20230413/1d1e631c6fb04a988a7ebe684958891b.pdf",
+  "ossPdfOfdPath": "prod/20230413/1d1e631c6fb04a988a7ebe684958891b.ofd",
+  "ossPdfOfdSize": 650901
+ },
+ "xgwj": [
+  {
+   "bbbs": "eb3c618c3c36413ab818435ad2ff3a13",
+   "title": "盘锦市人民代表大会常务委员会关于修改《盘锦市大气污染防治条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a25eb678484318",
+   "title": "盘锦市大气污染防治条例",
+   "gbrq": "2026-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c296200187cb629e0e245e",
+   "title": "盘锦市大气污染防治条例",
+   "gbrq": "2023-04-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01881de8c2570951",
+   "title": "盘锦市大气污染防治条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201880a17e97900a2",
+   "title": "盘锦市大气污染防治条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201880a18295300ab",
+   "title": "关于《盘锦市大气污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01880a18147f00ad",
+   "title": "关于《盘锦市大气污染防治条例（草案）》修改情况和主要问题的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501880a1801ea00b6",
+   "title": "关于《盘锦市大气污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201880a18637600af",
+   "title": "盘锦市大气污染防治条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盘锦市人民代表大会常务委员会",
+ "gbrq": "2023-04-13",
+ "sxrq": "2023-05-01",
+ "title": "盘锦市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

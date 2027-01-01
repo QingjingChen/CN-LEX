@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181841cea5701841dea69fa03ed",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/2e2e24fc7f624e5288349e2b8a66c9b0.docx",
+  "ossWordOfdPath": "prod/20220929/2e2e24fc7f624e5288349e2b8a66c9b0.ofd",
+  "ossWordOfdSize": 153060,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "273cae285cda47bb9f296075706b5c46",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省实施〈中华人民共和国村民委员会组织法〉办法》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bdae514d74e52",
+   "title": "海南省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181841cea5701841dea69fa03ed",
+   "title": "海南省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2022-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286ebe942cf1",
+   "title": "海南省实施《中华人民共和国村民委员会组织法》办法",
+   "gbrq": "2012-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101842d46b56e12c7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d46593c12b1",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d46987812be",
+   "title": "关于《〈海南省实施《中华人民共和国母婴保健法》办法〉等三件法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d4688b412b9",
+   "title": "海南省人大法制委员会关于《海南省妇女权益保障若干规定（修正草案）》《〈海南省实施《中华人民共和国母婴保健法》办法〉等三件法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842d46c55a12ca",
+   "title": "海南省人大常委会法制工作委员会关于《〈海南省实施《中华人民共和国母婴保健法》办法〉等三件法规修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-09-29",
+ "title": "海南省实施《中华人民共和国村民委员会组织法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

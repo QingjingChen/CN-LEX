@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181951ad50181951dd0840064",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/5f67292fa406419189bf9a3fbeaba72c.docx",
+  "ossWordOfdPath": "prod/20220601/5f67292fa406419189bf9a3fbeaba72c.ofd",
+  "ossWordOfdSize": 117829,
+  "ossPdfPath": "prod/20220601/27660de0bd5945dc840c704281f7eef5.pdf",
+  "ossPdfOfdPath": "prod/20220601/27660de0bd5945dc840c704281f7eef5.ofd",
+  "ossPdfOfdSize": 575828
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181be5e6eb913e9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181be5e33fd1430",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181be5e475513e4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181be5e82521439",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西双版纳傣族自治州人大常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-07-01",
+ "title": "西双版纳傣族自治州乡村清洁条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

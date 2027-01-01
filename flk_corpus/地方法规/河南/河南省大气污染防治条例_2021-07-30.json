@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817b2f490f017b335155a00606",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/063e7897f25a40f8a7cee041921d291d.doc",
+  "ossWordOfdPath": "prod/20210730/063e7897f25a40f8a7cee041921d291d.ofd",
+  "ossWordOfdSize": 249182,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2de9e364f4e149e7b2e29e1b0d498210",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》《河南省母婴保健条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040cee9ad7d67",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018f03c3eb624ed0",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2024-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b2f490f017b335155a00606",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282fdd8d7360",
+   "title": "河南省大气污染防治条例",
+   "gbrq": "2017-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af258f1017b4dfdeb33209d",
+   "title": "《河南省人民代表大会常务委员会关于修改〈河南省物业管理条例〉〈河南省大气污染防治条例〉的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4dfdec6220cd",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省物业管理条例》《河南省大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b4dfde93b209a",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省物业管理条例〉〈河南省大气污染防治条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af258f1017b4dfde8432099",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省物业管理条例〉〈河南省大气污染防治条例的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "河南省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

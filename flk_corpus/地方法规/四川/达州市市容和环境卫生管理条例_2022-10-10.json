@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181844230ec01855cd209a3673d",
+ "ossFile": {
+  "ossWordPath": "prod/20221010/b4cb0b4b5d7d43ca82acfd0a26402d7a.doc",
+  "ossWordOfdPath": "prod/20221010/b4cb0b4b5d7d43ca82acfd0a26402d7a.ofd",
+  "ossWordOfdSize": 175554,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fd4ee6bef4342b0aba2d99af72c9de7",
+   "title": "达州市人民代表大会常务委员会关于修改《达州市集中式饮用水水源保护管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0477ac4f03681",
+   "title": "达州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01855cd209a3673d",
+   "title": "达州市市容和环境卫生管理条例",
+   "gbrq": "2022-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016d04395dfa54d0",
+   "title": "达州市市容和环境卫生管理条例",
+   "gbrq": "2019-08-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859482c501859ea2761c05b0",
+   "title": "达州公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859ea1a021053f",
+   "title": "达州市人民代表大会常务委员会关于修改《达州市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859ea22d700554",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859ea25640055d",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859ea246460558",
+   "title": "达州审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "达州市人民代表大会常务委员会",
+ "gbrq": "2022-10-10",
+ "sxrq": "2022-10-10",
+ "title": "达州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

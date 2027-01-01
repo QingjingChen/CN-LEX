@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24e05b018c67d89260467e",
+ "ossFile": {
+  "ossWordPath": "prod/20231127/8475fd8867964386a7a4bf1fbe203fed.docx",
+  "ossWordOfdPath": "prod/20231127/8475fd8867964386a7a4bf1fbe203fed.ofd",
+  "ossWordOfdSize": 100804,
+  "ossPdfPath": "prod/20231127/b7ccffdd1b5e48c0b6393da646c49d15.pdf",
+  "ossPdfOfdPath": "prod/20231127/b7ccffdd1b5e48c0b6393da646c49d15.ofd",
+  "ossPdfOfdSize": 209321
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c8f6f01da2157",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8f6f178b215b",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市杂交水稻种子生产管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8f6f2c65215f",
+   "title": "关于《三明市杂交水稻种子生产管理规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8f6f414b2162",
+   "title": "关于《福州市古树名木保护管理办法》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2023-11-27",
+ "sxrq": "2024-01-01",
+ "title": "三明市杂交水稻种子生产管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

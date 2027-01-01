@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128760df733f5",
+ "ossFile": {
+  "ossWordPath": "prod/20120525/4aa5fd0130f348a3a95380ee345fb2c6.docx",
+  "ossWordOfdPath": "prod/20120525/4aa5fd0130f348a3a95380ee345fb2c6.ofd",
+  "ossWordOfdSize": 130416,
+  "ossPdfPath": "prod/20120525/d760c59b268e4117a4b9961992f78761.pdf",
+  "ossPdfOfdPath": "prod/20120525/d760c59b268e4117a4b9961992f78761.ofd",
+  "ossPdfOfdSize": 1536420
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01842d53a870061d",
+   "title": "重庆市烟草专卖管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128760df733f5",
+   "title": "重庆市烟草专卖管理条例",
+   "gbrq": "2012-05-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2012-05-25",
+ "sxrq": "2012-05-25",
+ "title": "重庆市烟草专卖管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

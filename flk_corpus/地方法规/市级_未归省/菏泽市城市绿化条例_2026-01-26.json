@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c46f9bb019c54a5a21c591a",
+ "ossFile": {
+  "ossWordPath": "prod/20260126/c1b6eb909a994486ac3a1a88b059b56e.docx",
+  "ossWordOfdPath": "prod/20260126/c1b6eb909a994486ac3a1a88b059b56e.ofd",
+  "ossWordOfdSize": 157546,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "33583cf2f90b40cab23e2ac919fd2f24",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "19ff0da67f8f485bb47feb1d010685ca",
+   "title": "山东省人民代表大会常务委员会关于批准《菏泽市城市绿化条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "04c4812f8f8f4dc8a024b5ae1e34a4b8",
+   "title": "关于《菏泽市城市绿化条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dfc94854f56149eb84d4aa6fc04367f1",
+   "title": "关于《菏泽市城市绿化条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61973fc7028e4978b666656e565a4cf7",
+   "title": "关于《菏泽市城市绿化条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2026-01-26",
+ "sxrq": "2026-03-01",
+ "title": "菏泽市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

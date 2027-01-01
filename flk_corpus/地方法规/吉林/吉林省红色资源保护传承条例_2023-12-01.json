@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24da9e018c8a2cb10068b8",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/73ffb3cce5f54a9b9d2e8f510f766bcc.docx",
+  "ossWordOfdPath": "prod/20231201/73ffb3cce5f54a9b9d2e8f510f766bcc.ofd",
+  "ossWordOfdSize": 193088,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d07b81bc8517f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d07b8081a5040",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d07b7f423503e",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d07b7dd695177",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-01-01",
+ "title": "吉林省红色资源保护传承条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

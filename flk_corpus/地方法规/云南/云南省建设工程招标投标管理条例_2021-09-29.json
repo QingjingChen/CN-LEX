@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817cea645d017cef77fe421899",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/352615656ae24fb6a09bee016b4e5c5f.docx",
+  "ossWordOfdPath": "prod/20210929/352615656ae24fb6a09bee016b4e5c5f.ofd",
+  "ossWordOfdSize": 120195,
+  "ossPdfPath": "prod/20210929/784b14a7732c40188ab4af3a26d67393.pdf",
+  "ossPdfOfdPath": "prod/20210929/784b14a7732c40188ab4af3a26d67393.ofd",
+  "ossPdfOfdSize": 159940
+ },
+ "xgwj": [
+  {
+   "bbbs": "06ac8b2bb2284ae3be0bb6f2cf6c1bd9",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b884453973bd",
+   "title": "云南省建设工程招标投标管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cea645d017cef77fe421899",
+   "title": "云南省建设工程招标投标管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612843ed590367",
+   "title": "云南省建设工程招标投标管理条例",
+   "gbrq": "2004-06-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b376c20217c22",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b743815be1f03",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b376c126e7d23",
+   "title": "决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b376c0e497cae",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "云南省建设工程招标投标管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

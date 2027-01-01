@@ -1,0 +1,65 @@
+{
+ "bbbs": "d11276fb9a5e4449bdd07e96f2e0b239",
+ "ossFile": {
+  "ossWordPath": "prod/20240801/1b7bf2d340b94fd790f061b22a71d029.docx",
+  "ossWordOfdPath": "prod/20240801/1b7bf2d340b94fd790f061b22a71d029.ofd",
+  "ossWordOfdSize": 111076,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019300b10be55efc",
+   "title": "南充市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019300b0c0c35ef0",
+   "title": "四川省人民代表大会常务委员会关于批准《南充市人民代表大会常务委员会关于修改〈南充市城市园林绿化条例〉、〈南充市城镇环境卫生管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019300b0e5a66013",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019300b0d3036011",
+   "title": "关于《南充市人民代表大会常务委员会关于修改〈南充市城市园林绿化条例〉、〈南充市城镇环境卫生管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817a6bd5c4017a7596076208a4",
+   "title": "南充市城市园林绿化条例"
+  },
+  {
+   "bbbs": "ff8081817a6bd661017a759b6d470ae1",
+   "title": "南充市城镇环境卫生管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2024-08-01",
+ "sxrq": "2024-08-01",
+ "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》、《南充市城镇环境卫生管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

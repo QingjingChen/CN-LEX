@@ -1,0 +1,73 @@
+{
+ "bbbs": "2ad5b1676c504f49a5a5f8d41e59b8df",
+ "ossFile": {
+  "ossWordPath": "prod/20230606/f1ddc2a6c4234003b6778701e912d4ea.docx",
+  "ossWordOfdPath": "prod/20230606/f1ddc2a6c4234003b6778701e912d4ea.ofd",
+  "ossWordOfdSize": 192907,
+  "ossPdfPath": "prod/20230606/33b199c7cc94441a9ef525f9f532ef80.pdf",
+  "ossPdfOfdPath": "prod/20230606/33b199c7cc94441a9ef525f9f532ef80.ofd",
+  "ossPdfOfdSize": 393138
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018980d998c619ec",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018980d6dad41a67",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018980d875561a6d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018980d76ce519e5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128771a6d3508",
+   "title": "丰宁满族自治县水土保持条例"
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7b16b1004d",
+   "title": "丰宁满族自治县草地管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612812b370533a",
+   "title": "丰宁满族自治县土地开发利用保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128199fa05a7f",
+   "title": "丰宁满族自治县矿产资源管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "丰宁满族自治县人民代表大会",
+ "gbrq": "2023-06-06",
+ "sxrq": "2023-06-06",
+ "title": "丰宁满族自治县人民代表大会关于修改《丰宁满族自治县土地开发利用保护条例》等四部单行条例的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128014f8b42c8",
+ "ossFile": {
+  "ossWordPath": "prod/20111130/41a668808f8c4ef6b61d5c4c22e4c863.docx",
+  "ossWordOfdPath": "prod/20111130/41a668808f8c4ef6b61d5c4c22e4c863.ofd",
+  "ossWordOfdSize": 168306,
+  "ossPdfPath": "prod/20111130/b1cdae28d16147aba1cad6adf72c9548.pdf",
+  "ossPdfOfdPath": "prod/20111130/b1cdae28d16147aba1cad6adf72c9548.ofd",
+  "ossPdfOfdSize": 5483814
+ },
+ "xgwj": [
+  {
+   "bbbs": "76760ec3b8b54681b912e83f7c65bb8b",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff3f7019be8b229784c08",
+   "title": "海南经济特区农民专业合作社条例",
+   "gbrq": "2026-01-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128014f8b42c8",
+   "title": "海南经济特区农民专业合作社条例",
+   "gbrq": "2011-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2011-11-30",
+ "sxrq": null,
+ "title": "海南经济特区农民专业合作社条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

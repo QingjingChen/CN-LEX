@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff808181927f0e7b0192ac95d9d35880",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/eded301c33d047e08f6c113877c460c3.docx",
+  "ossWordOfdPath": "prod/20240926/eded301c33d047e08f6c113877c460c3.ofd",
+  "ossWordOfdSize": 164047,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192ac95d9d35880",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb12d1d1f5ba4",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f64362d89",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019361f7d36d24b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361f7cd2a24af",
+   "title": "关于《湖北省档案管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361f7c67a24ab",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省档案管理条例（修订草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019361f7be9c2524",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省档案管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361f7da6824b5",
+   "title": "省人民政府关于提请审议《湖北省档案管理条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019361f7e0db24b7",
+   "title": "湖北省人民代表大会教育科学文化卫生委员会关于《湖北省档案管理条例（修订草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2025-01-01",
+ "title": "湖北省档案管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

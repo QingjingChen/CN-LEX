@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d736ac1018dc9a5ecec47fd",
+ "ossFile": {
+  "ossWordPath": "prod/20240126/7ef202cbb4a7467a9ace875fc596bacb.docx",
+  "ossWordOfdPath": "prod/20240126/7ef202cbb4a7467a9ace875fc596bacb.ofd",
+  "ossWordOfdSize": 118889,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "36dc6d8ec7834d228d576e44cfe3d3e7",
+   "title": "山南市人民代表大会常务委员会关于修改《山南市羊卓雍错保护条例》等4件地方性法规和废止《山南市实施河长制湖长制条例》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a297c06b780ed7",
+   "title": "山南市农牧区人居环境治理条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d736ac1018dc9a5ecec47fd",
+   "title": "山南市农牧区人居环境治理条例",
+   "gbrq": "2024-01-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e97d4d6173933",
+   "title": "山南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e97d4b92e3929",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《山南市农牧区人居环境治理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e97d4c7353a4b",
+   "title": "关于《山南市农牧区人居环境治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e97d4da9b3934",
+   "title": "山南市人大常委会关于报请批准《山南市农牧区人居环境治理条例》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e97d4e53e3937",
+   "title": "关于《山南市农牧区人居环境治理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山南市人民代表大会常务委员会",
+ "gbrq": "2024-01-26",
+ "sxrq": "2024-03-01",
+ "title": "山南市农牧区人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

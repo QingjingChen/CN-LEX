@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff8081817cbae2b2017cc5df8c933ca8",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/215e0f9dda0a442e864ea340f18d2c53.doc",
+  "ossWordOfdPath": "prod/20210929/215e0f9dda0a442e864ea340f18d2c53.ofd",
+  "ossWordOfdSize": 120508,
+  "ossPdfPath": "prod/20210929/60b15c7292a9436e90a56e5deddf7817.pdf",
+  "ossPdfOfdPath": "prod/20210929/60b15c7292a9436e90a56e5deddf7817.ofd",
+  "ossPdfOfdSize": 2516107
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040d340da45b6",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc5df8c933ca8",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2c270ee0f50",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281157ca51cb",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2014-01-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceae12f017cff3211611673",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff320ef215b9",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc491be91a33",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff32128215bf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff32142615c2",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff3214821624",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff3215da15c6",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省抗旱条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

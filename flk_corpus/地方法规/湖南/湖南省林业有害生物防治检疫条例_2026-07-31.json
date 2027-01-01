@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54ab801a05c07de3c5ac8",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/b7ce808a81c5491ba8425dd766ea77e2.docx",
+  "ossWordOfdPath": "prod/20260731/b7ce808a81c5491ba8425dd766ea77e2.ofd",
+  "ossWordOfdSize": 132636,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05c07de3c5ac8",
+   "title": "湖南省林业有害生物防治检疫条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd401769377ac9b1656",
+   "title": "湖南省林业有害生物防治检疫条例",
+   "gbrq": "2020-06-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128182d5d58d5",
+   "title": "湖南省林业有害生物防治检疫条例",
+   "gbrq": "2008-11-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1d57c428697c412fbde83dc5702cbb7e",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第85号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3bca70bcc4014e7f887f31b5c3a7e5fd",
+   "title": "湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "41d18d655e5943da8bb849bd7c90e80e",
+   "title": "关于《湖南省人民代表大会常务委员会关于修改、废止分地方性规和有关决定的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ef8576ec9e10452daf1cd3b3ac6a7e76",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于修改、废止部分地方性法规和有关决定的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "湖南省林业有害生物防治检疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

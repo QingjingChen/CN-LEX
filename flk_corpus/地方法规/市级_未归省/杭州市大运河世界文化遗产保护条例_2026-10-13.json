@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a1f7dc0a9b57ae",
+ "ossFile": {
+  "ossWordPath": "prod/20261013/6cf09fc784964df6a7b6c9f95d36a4f1.docx",
+  "ossWordOfdPath": "prod/20261013/6cf09fc784964df6a7b6c9f95d36a4f1.ofd",
+  "ossWordOfdSize": 153403,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a1f7dc0a9b57ae",
+   "title": "杭州市大运河世界文化遗产保护条例",
+   "gbrq": "2026-10-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281de1975f2c",
+   "title": "杭州市大运河世界文化遗产保护条例",
+   "gbrq": "2017-04-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e671f473251f4e4bb50342b57409606e",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c6169a32f3d54247b342a08002c71da6",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "15f8d9e8c6414f68a31beea98ca6ba2c",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "224edbde2c3b4c19812539498dadbf34",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "472866286c1d4809a52d9bbb516f500c",
+   "title": "关于《杭州市河湖保护治理条例》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2026-10-13",
+ "sxrq": "2026-10-13",
+ "title": "杭州市大运河世界文化遗产保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

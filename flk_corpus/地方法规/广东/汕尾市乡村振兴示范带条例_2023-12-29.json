@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818d1708e0018d5e60b0a00e28",
+ "ossFile": {
+  "ossWordPath": "prod/20231229/8497c85894ab41e3985e6a1e3c0a1770.docx",
+  "ossWordOfdPath": "prod/20231229/8497c85894ab41e3985e6a1e3c0a1770.ofd",
+  "ossWordOfdSize": 159509,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e83000bbc2d89",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e82ffa3672d69",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e82ffe25d2d70",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e82ffceaf2d6e",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e82ffbd172d7f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e83001d652d79",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2023-12-29",
+ "sxrq": "2024-02-01",
+ "title": "汕尾市乡村振兴示范带条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

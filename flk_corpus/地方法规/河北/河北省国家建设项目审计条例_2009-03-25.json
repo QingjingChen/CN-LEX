@@ -1,0 +1,80 @@
+{
+ "bbbs": "4028abcc6127779301612816085956d5",
+ "ossFile": {
+  "ossWordPath": "prod/20090325/343ab8dd2d1f4b68b96f6bdc726dd2bc.docx",
+  "ossWordOfdPath": "prod/20090325/343ab8dd2d1f4b68b96f6bdc726dd2bc.ofd",
+  "ossWordOfdSize": 100716,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce0ed018cce0179ae3426",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccb019c164d87",
+   "title": "河北省国家建设项目审计条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d7e735a017d8ead55042074",
+   "title": "河北省国家建设项目审计条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612816085956d5",
+   "title": "河北省国家建设项目审计条例",
+   "gbrq": "2009-03-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceadf89017cef177b090806",
+   "title": "公告第14号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cef1779f60852",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cef1778bf084f",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cef177788084b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2009-03-25",
+ "sxrq": "2009-05-01",
+ "title": "河北省国家建设项目审计条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

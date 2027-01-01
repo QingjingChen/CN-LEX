@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081817e5815dc017e7b5390b446e4",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/771664df910f417b88721a8dd6cbac78.docx",
+  "ossWordOfdPath": "prod/20211203/771664df910f417b88721a8dd6cbac78.ofd",
+  "ossWordOfdSize": 184830,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019666b2e8d34b72",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2025-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef43dd7652672",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2024-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e5815dc017e7b5390b446e4",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f457fc14f26b6",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2019-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612825a90d6813",
+   "title": "长春市森林资源管理条例",
+   "gbrq": "2004-08-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee2f562a71b68",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2f56fe61a9b",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2f548e61b62",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2f54f4c1757",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市森林资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818d736ac1018de4a922191b72",
+ "ossFile": {
+  "ossWordPath": "prod/20240204/7cccb19293ab48c2ab6c75c2cf3ca338.docx",
+  "ossWordOfdPath": "prod/20240204/7cccb19293ab48c2ab6c75c2cf3ca338.ofd",
+  "ossWordOfdSize": 135572,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e6458d5d92769",
+   "title": "湘潭市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e6458849a26b6",
+   "title": "湖南省人民代表大会常务委员会关于批准《湘潭市电梯安全管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e6458ad2f26bc",
+   "title": "关于《湘潭市电梯安全管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e645898f826ba",
+   "title": "湖南省人民代表大会法制委员会关于《湘潭市电梯安全管理条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湘潭市人民代表大会常务委员会",
+ "gbrq": "2024-02-04",
+ "sxrq": "2024-03-01",
+ "title": "湘潭市电梯安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

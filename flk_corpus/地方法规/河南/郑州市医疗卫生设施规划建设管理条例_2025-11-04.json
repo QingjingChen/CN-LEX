@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819a7c97b2019a81affd6116a5",
+ "ossFile": {
+  "ossWordPath": "prod/20251104/80f7416f6144471f81b7a9dbdff91e9c.docx",
+  "ossWordOfdPath": "prod/20251104/80f7416f6144471f81b7a9dbdff91e9c.ofd",
+  "ossWordOfdSize": 107102,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019a81affd6116a5",
+   "title": "郑州市医疗卫生设施规划建设管理条例",
+   "gbrq": "2025-11-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c8e74f09be",
+   "title": "郑州市医疗卫生设施规划建设管理条例",
+   "gbrq": "2011-10-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ae8262330013f",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae825db3000ea",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市城市公有房屋管理条例》等四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae8260e470127",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改〈郑州市城市公有房屋管理条例〉等四部地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82619870133",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改〈郑州市城市公有房屋管理条例〉等四部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82613b6012d",
+   "title": "关于郑州、平顶山、安阳、新乡、焦作、濮阳、许昌、漯河、三门峡、南阳、商丘、信阳、周口、驻马店十四个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae82628890145",
+   "title": "关于郑州、平顶山、安阳、新乡、焦作、濮阳、许昌、漯河、三门峡、南阳、商丘、信阳、周口、驻马店十四个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2025-11-04",
+ "sxrq": "2025-11-04",
+ "title": "郑州市医疗卫生设施规划建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

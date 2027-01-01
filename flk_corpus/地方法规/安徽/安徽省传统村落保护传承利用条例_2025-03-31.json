@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b01966169c98d1985",
+ "ossFile": {
+  "ossWordPath": "prod/20250331/4d3f654bc4ef4dddb688456575ad7833.docx",
+  "ossWordOfdPath": "prod/20250331/4d3f654bc4ef4dddb688456575ad7833.ofd",
+  "ossWordOfdSize": 164955,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d019666fe010d3437",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b11013019666fdd635332e",
+   "title": "关于《安徽省传统村落保护传承利用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b11013019666fdc2f7332b",
+   "title": "关于《安徽省传统村落保护传承利用条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b11013019666fdaa0b3323",
+   "title": "关于《安徽省传统村落保护传承利用条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d019666fe13c1343a",
+   "title": "关于《安徽省传统村落保护传承利用条例（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-03-31",
+ "sxrq": "2025-07-01",
+ "title": "安徽省传统村落保护传承利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ccfb330d3d",
+ "ossFile": {
+  "ossWordPath": "prod/20160115/dbd4966c796b4829a068581f6e31d650.docx",
+  "ossWordOfdPath": "prod/20160115/dbd4966c796b4829a068581f6e31d650.ofd",
+  "ossWordOfdSize": 148420,
+  "ossPdfPath": "prod/20160115/3fafe24bd8e042c5b34740560c9f0fde.PDF",
+  "ossPdfOfdPath": "prod/20160115/3fafe24bd8e042c5b34740560c9f0fde.ofd",
+  "ossPdfOfdSize": 2931677
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901953c2981ec6299",
+   "title": "江苏省节约用水条例",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccfb330d3d",
+   "title": "江苏省节约用水条例",
+   "gbrq": "2016-01-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2016-01-15",
+ "sxrq": "2016-05-01",
+ "title": "江苏省节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,65 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebaff9138739c",
+ "ossFile": {
+  "ossWordPath": "prod/20180726/4870f40654a24263bc56d45ab3fa1d0c.doc",
+  "ossWordOfdPath": "prod/20180726/4870f40654a24263bc56d45ab3fa1d0c.ofd",
+  "ossWordOfdSize": 300109,
+  "ossPdfPath": "prod/20180726/9a71106c79f1402dbf22536110ad5065.pdf",
+  "ossPdfOfdPath": "prod/20180726/9a71106c79f1402dbf22536110ad5065.ofd",
+  "ossPdfOfdSize": 915702
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05ac7e19e123d",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181999a5e270199cd20c5a94d5b",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2025-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c283a01842d6033f60579",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaff9138739c",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2018-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288fbcfd465f",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2017-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612865f5ad24cb",
+   "title": "重庆市环境保护条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2018-07-26",
+ "sxrq": "2018-07-26",
+ "title": "重庆市环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

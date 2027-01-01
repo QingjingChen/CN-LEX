@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818073c85f0180744e1e8d0d4c",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/2777c27ed6c94b79a3c991f611cd4603.docx",
+  "ossWordOfdPath": "prod/20220325/2777c27ed6c94b79a3c991f611cd4603.ofd",
+  "ossWordOfdSize": 154412,
+  "ossPdfPath": "prod/20220325/5f0c429debae4ea3a31259ffa1357449.pdf",
+  "ossPdfOfdPath": "prod/20220325/5f0c429debae4ea3a31259ffa1357449.ofd",
+  "ossPdfOfdSize": 328992
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c85f0180744e1e8d0d4c",
+   "title": "安徽省实施《中华人民共和国渔业法》办法",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283b555b7ac2",
+   "title": "安徽省实施《中华人民共和国渔业法》办法",
+   "gbrq": "2015-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d25c68924710b",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d5e530e7b5a95",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省实施《中华人民共和国渔业法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016128678404263d",
+ "ossFile": {
+  "ossWordPath": "prod/20101129/f65d18cbbbdd46bea1f8e646f03a6278.docx",
+  "ossWordOfdPath": "prod/20101129/f65d18cbbbdd46bea1f8e646f03a6278.ofd",
+  "ossWordOfdSize": 153958,
+  "ossPdfPath": "prod/20101129/9195df730fdd442c8f5d0dba1fe04902.pdf",
+  "ossPdfOfdPath": "prod/20101129/9195df730fdd442c8f5d0dba1fe04902.ofd",
+  "ossPdfOfdSize": 4019885
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310194a54e59c54e61",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d442990b13",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128678404263d",
+   "title": "江西省建筑管理条例",
+   "gbrq": "2010-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2010-11-29",
+ "sxrq": "2010-11-29",
+ "title": "江西省建筑管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

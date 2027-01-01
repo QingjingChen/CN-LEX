@@ -1,0 +1,64 @@
+{
+ "bbbs": "2c90e5bb6a291f86016a443d692b019c",
+ "ossFile": {
+  "ossWordPath": "prod/20190329/ca3ad2ad8e8b4a9296019a758868bf2a.docx",
+  "ossWordOfdPath": "prod/20190329/ca3ad2ad8e8b4a9296019a758868bf2a.ofd",
+  "ossWordOfdSize": 184659,
+  "ossPdfPath": "prod/20190329/c4a387533fe742fab9c4a52f508dc2ef.pdf",
+  "ossPdfOfdPath": "prod/20190329/c4a387533fe742fab9c4a52f508dc2ef.ofd",
+  "ossPdfOfdSize": 877140
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180dbe4e7f42d0d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180dbe4bfc52d09",
+   "title": "关于《广西壮族自治区电梯安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180dbe4cf1e2df2",
+   "title": "关于《广西壮族自治区电梯安全条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180dbe6f39b14be",
+   "title": "关于《广西壮族自治区电梯安全条例（草案）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180dbe6e65f14bb",
+   "title": "关于《广西壮族自治区电梯安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2019-03-29",
+ "sxrq": "2019-06-01",
+ "title": "广西壮族自治区电梯安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

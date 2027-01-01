@@ -1,0 +1,79 @@
+{
+ "bbbs": "ff808181a1cf065401a210958ccf05c0",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/8a7ec9b3af6c49d99875a683253244df.docx",
+  "ossWordOfdPath": "prod/20260731/8a7ec9b3af6c49d99875a683253244df.ofd",
+  "ossWordOfdSize": 147595,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a210958ccf05c0",
+   "title": "广东省环境保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844230ec018533f593d61d22",
+   "title": "广东省环境保护条例",
+   "gbrq": "2022-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f21a161016f223d6c9502e6",
+   "title": "广东省环境保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf488c8c4767",
+   "title": "广东省环境保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284fe7ba0fb4",
+   "title": "广东省环境保护条例",
+   "gbrq": "2015-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "54f1e5e18e824667a1c5b7236bac2257",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5d34b3a25a204d28a4a40f0619938c99",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "72085d5f96d146df8b49fd810050bab3",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "广东省环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

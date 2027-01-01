@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72d6e019a060e64960ccb",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/bbc8ffefb5924d08a92f8fb393ce2f27.docx",
+  "ossWordOfdPath": "prod/20251010/bbc8ffefb5924d08a92f8fb393ce2f27.ofd",
+  "ossWordOfdSize": 127624,
+  "ossPdfPath": "prod/20251010/fff9bf58eb9840e2a7f5e8b8e96468fd.pdf",
+  "ossPdfOfdPath": "prod/20251010/fff9bf58eb9840e2a7f5e8b8e96468fd.ofd",
+  "ossPdfOfdSize": 249251
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a24c582004794",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c586d046c8",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市实施林长制条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c58bfe46cb",
+   "title": "关于《龙岩市实施林长制条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c59398479d",
+   "title": "关于《泉州市社会信用条例》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-12-01",
+ "title": "龙岩市实施林长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

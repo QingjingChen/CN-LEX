@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161280fa8aa5015",
+ "ossFile": {
+  "ossWordPath": "prod/20150528/23ce885d949d4b04826a49f86fd8ddc6.docx",
+  "ossWordOfdPath": "prod/20150528/23ce885d949d4b04826a49f86fd8ddc6.ofd",
+  "ossWordOfdSize": 158253,
+  "ossPdfPath": "prod/20150528/3b552ee0e3ab44518d7e1c8d0ce30b72.pdf",
+  "ossPdfOfdPath": "prod/20150528/3b552ee0e3ab44518d7e1c8d0ce30b72.ofd",
+  "ossPdfOfdSize": 277762
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181818ea1a50181dbd3ac351f2c",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040cf87607d84",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081777d07c50177c9d5bb454fee",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2021-01-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280fa8aa5015",
+   "title": "湖北省城镇供水条例",
+   "gbrq": "2015-05-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2015-05-28",
+ "sxrq": "2015-08-01",
+ "title": "湖北省城镇供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

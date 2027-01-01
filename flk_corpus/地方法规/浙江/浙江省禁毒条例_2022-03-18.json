@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817fd98625017fd9cd9a920d37",
+ "ossFile": {
+  "ossWordPath": "prod/20220318/3b60c613dd8442a3bf62e35ace412597.docx",
+  "ossWordOfdPath": "prod/20220318/3b60c613dd8442a3bf62e35ace412597.ofd",
+  "ossWordOfdSize": 185900,
+  "ossPdfPath": "prod/20220318/7c6756bd6c8b4296a433ee66a604e5e5.pdf",
+  "ossPdfOfdPath": "prod/20220318/7c6756bd6c8b4296a433ee66a604e5e5.ofd",
+  "ossPdfOfdSize": 2537838
+ },
+ "xgwj": [
+  {
+   "bbbs": "bf1bd0348ba84a8282e1987ee2c0be46",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省禁毒条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b91382e65489b",
+   "title": "浙江省禁毒条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd98625017fd9cd9a920d37",
+   "title": "浙江省禁毒条例",
+   "gbrq": "2022-03-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285a06b71966",
+   "title": "浙江省禁毒条例",
+   "gbrq": "2011-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fddac6e017fe441ea4a0e95",
+   "title": "浙江省禁毒条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe441c29f03b3",
+   "title": "关于《浙江省禁毒条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe441bd1803af",
+   "title": "关于《浙江省禁毒条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2022-03-18",
+ "sxrq": "2022-05-01",
+ "title": "浙江省禁毒条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

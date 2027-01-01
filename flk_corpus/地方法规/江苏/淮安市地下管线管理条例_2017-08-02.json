@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282de2177134",
+ "ossFile": {
+  "ossWordPath": "prod/20170802/877a0548aaf94dbebb913922dd3c65f5.doc",
+  "ossWordOfdPath": "prod/20170802/877a0548aaf94dbebb913922dd3c65f5.ofd",
+  "ossWordOfdSize": 148493,
+  "ossPdfPath": "prod/20170802/053568d43eff43fbb4291687bdc23860.PDF",
+  "ossPdfOfdPath": "prod/20170802/053568d43eff43fbb4291687bdc23860.ofd",
+  "ossPdfOfdSize": 4726115
+ },
+ "xgwj": [
+  {
+   "bbbs": "cfb187c0620749729be201da4c02496f",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市永久性绿地保护条例》《淮安市地下管线管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182ee3a4d0182f19960470687",
+   "title": "淮安市地下管线管理条例",
+   "gbrq": "2022-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282de2177134",
+   "title": "淮安市地下管线管理条例",
+   "gbrq": "2017-08-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2017-08-02",
+ "sxrq": "2017-11-01",
+ "title": "淮安市地下管线管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "cf4375de554345aeb88829f035b5d371",
+ "ossFile": {
+  "ossWordPath": "prod/20230330/e5c11c3c1da64a9f9b2a482ee01a5c8c.docx",
+  "ossWordOfdPath": "prod/20230330/e5c11c3c1da64a9f9b2a482ee01a5c8c.ofd",
+  "ossWordOfdSize": 117338,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d018898c250623e63",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018898c22bd63d83",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省安全生产条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018898c2189a3d82",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省安全生产条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb6a291f86016bbaa3ada12d50",
+   "title": "河南省安全生产条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2023-03-30",
+ "sxrq": "2023-03-30",
+ "title": "河南省人民代表大会常务委员会关于修改《河南省安全生产条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

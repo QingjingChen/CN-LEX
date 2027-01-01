@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818191d62db001920ac8a1eb249c",
+ "ossFile": {
+  "ossWordPath": "prod/20201125/143700990f3a4f73a119783031afd443.docx",
+  "ossWordOfdPath": "prod/20201125/143700990f3a4f73a119783031afd443.ofd",
+  "ossWordOfdSize": 142648,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ac8a1eb249c",
+   "title": "江西省科学技术普及条例",
+   "gbrq": "2020-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612803ad424557",
+   "title": "江西省科学技术普及条例",
+   "gbrq": "2007-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d2e3b02c36ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d2e38bdf35db",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d2e3a3e536a8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d2e39e9336a7",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d2e3992c35e2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2020-11-25",
+ "sxrq": "2020-11-25",
+ "title": "江西省科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f0e7b019407000a7425c6",
+ "ossFile": {
+  "ossWordPath": "prod/20241204/348c8a2fe0354e9f9e15c8bfdf462eec.docx",
+  "ossWordOfdPath": "prod/20241204/348c8a2fe0354e9f9e15c8bfdf462eec.ofd",
+  "ossWordOfdSize": 169392,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019407000a7425c6",
+   "title": "四川省司法鉴定管理条例",
+   "gbrq": "2024-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081749157b2017494977c2d019b",
+   "title": "四川省司法鉴定管理条例",
+   "gbrq": "2020-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282465fa66a2",
+   "title": "四川省司法鉴定管理条例",
+   "gbrq": "2003-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ab8b2c0e84656",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第62号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab8b25908463d",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab8b29b83464a",
+   "title": "关于《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ab8b2d421465c",
+   "title": "四川省人大监察和司法委员会关于《关于修改和废止部分地方性法规的决定（草案）》中有关地方性法规审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2024-12-04",
+ "sxrq": "2024-12-04",
+ "title": "四川省司法鉴定管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54ab801a14364fa7e6627",
+ "ossFile": {
+  "ossWordPath": "prod/20260923/9c21ea000afc42878cd079eccdfc45d6.docx",
+  "ossWordOfdPath": "prod/20260923/9c21ea000afc42878cd079eccdfc45d6.ofd",
+  "ossWordOfdSize": 231138,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a14364fa7e6627",
+   "title": "重庆市突发事件应对条例",
+   "gbrq": "2026-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128032d1344d5",
+   "title": "重庆市突发事件应对条例",
+   "gbrq": "2012-03-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6345752dc6e744ac883e75b2636a6452",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a575b1c2ab44aeb83f0e2928cf699f3",
+   "title": "重庆市人民政府关于《重庆市突发事件应对条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bfb5f624bf734e80877faebefbd5d6ad",
+   "title": "重庆市人大法制委员会关于《重庆市突发事件应对条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e73f85c2e51a4d1e95c17f91ff90d0c2",
+   "title": "重庆市人大法制委员会关于《重庆市突发事件应对条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-09-23",
+ "sxrq": "2026-11-01",
+ "title": "重庆市突发事件应对条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

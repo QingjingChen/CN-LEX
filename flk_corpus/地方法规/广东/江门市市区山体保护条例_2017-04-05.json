@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282bbcef6ec1",
+ "ossFile": {
+  "ossWordPath": "prod/20170405/773c86fc9da54081bc924c390b4aab30.docx",
+  "ossWordOfdPath": "prod/20170405/773c86fc9da54081bc924c390b4aab30.ofd",
+  "ossWordOfdSize": 108034,
+  "ossPdfPath": "prod/20170405/7741b6d986484034b2a0732e9d8f36ec.pdf",
+  "ossPdfOfdPath": "prod/20170405/7741b6d986484034b2a0732e9d8f36ec.ofd",
+  "ossPdfOfdSize": 152025
+ },
+ "xgwj": [
+  {
+   "bbbs": "a8a5b2b0546b4b84b5f11677b0f2e1d8",
+   "title": "江门市人民代表大会常务委员会关于修改《江门市市区山体保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dd2e9129b47e8",
+   "title": "江门市市区山体保护条例",
+   "gbrq": "2026-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282bbcef6ec1",
+   "title": "江门市市区山体保护条例",
+   "gbrq": "2017-04-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2017-04-05",
+ "sxrq": "2017-05-01",
+ "title": "江门市市区山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,93 @@
+{
+ "bbbs": "e67e569ed3434624a432a2806a03db4f",
+ "ossFile": {
+  "ossWordPath": "prod/20230217/81c3dedebb144781815cea67b42c4cb5.docx",
+  "ossWordOfdPath": "prod/20230217/81c3dedebb144781815cea67b42c4cb5.ofd",
+  "ossWordOfdSize": 22460,
+  "ossPdfPath": "prod/20230217/20ca4424af744ee8b7d5e50e26ba9ede.pdf",
+  "ossPdfOfdPath": "prod/20230217/20ca4424af744ee8b7d5e50e26ba9ede.ofd",
+  "ossPdfOfdSize": 70589
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f6e01877f304baa17be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c01877f305bc81792",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601877f30b6f64e54",
+   "title": "深圳市人民代表大会常务委员会关于提请审议废止《深圳经济特区社会建设促进条例》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601877f30c85c4e58",
+   "title": "深圳市人民代表大会常务委员会关于提请审议废止《深圳经济特区社会建设促进条例》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e01877f30704417c2",
+   "title": "关于废止《深圳经济特区社会建设促进条例》的议案审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e01877f3082c917c3",
+   "title": "关于废止《深圳经济特区社会建设促进条例》的议案审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e01877f3095cc17c6",
+   "title": "深圳市人民代表大会关于废止《深圳经济特区社会建设促进条例》的决定（表决稿）（人大会）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e01877f30a7c817c8",
+   "title": "深圳市人民代表大会关于废止《深圳经济特区社会建设促进条例》的决定（表决稿）（人大会）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf01d3003aad",
+   "title": "深圳经济特区社会建设促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会",
+ "gbrq": "2023-02-17",
+ "sxrq": "2023-02-17",
+ "title": "深圳市人民代表大会关于废止《深圳经济特区社会建设促进条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

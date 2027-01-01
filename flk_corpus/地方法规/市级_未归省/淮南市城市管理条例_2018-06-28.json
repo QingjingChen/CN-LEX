@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ecb2302016ed02435812dec",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/ebd0ff360a9440e39160cef12d89c60e.docx",
+  "ossWordOfdPath": "prod/20180628/ebd0ff360a9440e39160cef12d89c60e.ofd",
+  "ossWordOfdSize": 198625,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "36bba864117e40b4bf7931cc52ae3242",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0855bc80c2ed0",
+   "title": "淮南市城市管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed02435812dec",
+   "title": "淮南市城市管理条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d6c0a615b9",
+   "title": "淮南市城市管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "淮南市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

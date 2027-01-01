@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d9f60183ea0b225d797a",
+ "ossFile": {
+  "ossWordPath": "prod/20220921/656173857fd94fbb8141821162a10ef5.docx",
+  "ossWordOfdPath": "prod/20220921/656173857fd94fbb8141821162a10ef5.ofd",
+  "ossWordOfdSize": 186192,
+  "ossPdfPath": "prod/20220921/0152664c38374b3f83aabc5a069e2343.pdf",
+  "ossPdfOfdPath": "prod/20220921/0152664c38374b3f83aabc5a069e2343.ofd",
+  "ossPdfOfdSize": 5535258
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ea994fab441d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea996e97441b",
+   "title": "关于《山东省残疾预防和残疾人康复条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea997c0a4420",
+   "title": "山东省人大法制委员会关于《山东省残疾预防和残疾人康复条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea9989084423",
+   "title": "山东省人大法制委员会关于《山东省残疾预防和残疾人康复条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-09-21",
+ "sxrq": "2023-01-01",
+ "title": "山东省残疾预防和残疾人康复条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

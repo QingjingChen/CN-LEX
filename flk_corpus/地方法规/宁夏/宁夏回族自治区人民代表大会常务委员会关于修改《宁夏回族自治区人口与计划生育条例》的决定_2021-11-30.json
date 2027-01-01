@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817e8ba40f017e9542fe6f01e2",
+ "ossFile": {
+  "ossWordPath": "prod/20211130/eea537c0bbbe4c59b08eba3691705b90.docx",
+  "ossWordOfdPath": "prod/20211130/eea537c0bbbe4c59b08eba3691705b90.ofd",
+  "ossWordOfdSize": 115187,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017e9543439301ab",
+   "title": "公告（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e95432243019d",
+   "title": "说明（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e95430e3f01a8",
+   "title": "审议结果的报告（修改人口与计划生育条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e75f880178c558602179a5",
+   "title": "宁夏回族自治区人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2021-11-30",
+ "sxrq": "2021-11-30",
+ "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

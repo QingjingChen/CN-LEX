@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127d0c2ab1073",
+ "ossFile": {
+  "ossWordPath": "prod/20040924/f083044b3466447b89fe6645e5c67069.docx",
+  "ossWordOfdPath": "prod/20040924/f083044b3466447b89fe6645e5c67069.ofd",
+  "ossWordOfdSize": 102166,
+  "ossPdfPath": "prod/20040924/d1234b50673a4479b454c6d444e6cdf4.pdf",
+  "ossPdfOfdPath": "prod/20040924/d1234b50673a4479b454c6d444e6cdf4.ofd",
+  "ossPdfOfdSize": 180440
+ },
+ "xgwj": [
+  {
+   "bbbs": "ad546b0831844681a470cb195f171ba1",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省水资源保护条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b11a90e10005c",
+   "title": "贵州省工会条例",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183c6418c216b6e",
+   "title": "贵州省工会条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0c2ab1073",
+   "title": "贵州省工会条例",
+   "gbrq": "2004-09-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2004-09-24",
+ "sxrq": "2004-11-01",
+ "title": "贵州省工会条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

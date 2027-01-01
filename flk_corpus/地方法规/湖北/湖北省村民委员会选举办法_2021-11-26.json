@@ -1,0 +1,105 @@
+{
+ "bbbs": "ff8081817ddb1774017ddc2eabf90322",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/590fb447b8824befa897c34b7a426662.doc",
+  "ossWordOfdPath": "prod/20211126/590fb447b8824befa897c34b7a426662.ofd",
+  "ossWordOfdSize": 163751,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03292cb22257d",
+   "title": "湖北省村民委员会选举办法 ",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ddb1774017ddc2eabf90322",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2685b4f09fb",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285d26181c62",
+   "title": "湖北省村民委员会选举办法",
+   "gbrq": "2011-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e5cb22d3d20b8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5cb1fe4b5360",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5cb211355183",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5cb218865185",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5cb21ead20b7",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5cb226b6518a",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e9b074033055e",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-11-26",
+ "title": "湖北省村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

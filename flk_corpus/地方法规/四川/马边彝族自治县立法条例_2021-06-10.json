@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817a6bd661017a75b0687a0b9b",
+ "ossFile": {
+  "ossWordPath": "prod/20210610/7e9781920b6245579330cbcaa5f025af.doc",
+  "ossWordOfdPath": "prod/20210610/7e9781920b6245579330cbcaa5f025af.ofd",
+  "ossWordOfdSize": 96037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9f23c2017aa39513fa0416",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa395107903f0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa39511a10463",
+   "title": "马边立法说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa39508850460",
+   "title": "审查结果的报告(常委会会议)",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "马边彝族自治县人民代表大会",
+ "gbrq": "2021-06-10",
+ "sxrq": "2021-07-01",
+ "title": "马边彝族自治县立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

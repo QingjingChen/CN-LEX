@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818c24e05b018cd8e08235473d",
+ "ossFile": {
+  "ossWordPath": "prod/20231221/688a96d10f38448594680ce4772bef3c.docx",
+  "ossWordOfdPath": "prod/20231221/688a96d10f38448594680ce4772bef3c.ofd",
+  "ossWordOfdSize": 164893,
+  "ossPdfPath": "prod/20231221/ce323b4d14d3418a8738aa749edba2e3.pdf",
+  "ossPdfOfdPath": "prod/20231221/ce323b4d14d3418a8738aa749edba2e3.ofd",
+  "ossPdfOfdSize": 12318009
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cebe6a7d61e35",
+   "title": "浙江省红十字会条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cebe680e61e2e",
+   "title": "浙江省红十字会条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cebe66e7140cd",
+   "title": "浙江省红十字会条例（审议结果报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2023-12-21",
+ "sxrq": "2024-03-01",
+ "title": "浙江省红十字会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

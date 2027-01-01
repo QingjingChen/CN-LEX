@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808081713927d10171ab3ed47a1077",
+ "ossFile": {
+  "ossWordPath": "prod/20200420/b1c9460500764f458167259a19345205.docx",
+  "ossWordOfdPath": "prod/20200420/b1c9460500764f458167259a19345205.ofd",
+  "ossWordOfdSize": 184951,
+  "ossPdfPath": "prod/20200420/eb56faea561a4830991ae0a1e15558ea.pdf",
+  "ossPdfOfdPath": "prod/20200420/eb56faea561a4830991ae0a1e15558ea.ofd",
+  "ossPdfOfdSize": 647808
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081713927d10171ab3ed47a1077",
+   "title": "海南藏族自治州自治条例",
+   "gbrq": "2020-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867c8802680",
+   "title": "海南藏族自治州自治条例",
+   "gbrq": "2005-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d380d364f3c5c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d380d0fc74956",
+   "title": "青海省人民代表大会常务委员会关于批准《海南藏族自治州自治条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d380d19ff495a",
+   "title": "关于修订《海南藏族自治州自治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d380d2a4440e4",
+   "title": "省人大民族侨务外事委员会关于《海南藏族自治州自治条例（修订）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d380d219540e3",
+   "title": "青海省人大民族侨务外事委员会关于《海南藏族自治州自治条例（修订）》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南藏族自治州人民代表大会",
+ "gbrq": "2020-04-20",
+ "sxrq": "2020-05-01",
+ "title": "海南藏族自治州自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

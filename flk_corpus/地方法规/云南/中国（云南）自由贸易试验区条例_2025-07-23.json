@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181987f0dd7019897e238250bc3",
+ "ossFile": {
+  "ossWordPath": "prod/20250723/614e6c764184423c97cb87e6c94539f3.docx",
+  "ossWordOfdPath": "prod/20250723/614e6c764184423c97cb87e6c94539f3.ofd",
+  "ossWordOfdSize": 206003,
+  "ossPdfPath": "prod/20250723/eeb7dc50f9f64ecbaf124195e80568a2.pdf",
+  "ossPdfOfdPath": "prod/20250723/eeb7dc50f9f64ecbaf124195e80568a2.ofd",
+  "ossPdfOfdSize": 646518
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198d0c6d0260c56",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d0c6a6440c51",
+   "title": "关于《中国（云南）自由贸易试验区条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d0c68fc00c4c",
+   "title": "云南省人民代表大会法制委员会关于《中国（云南）自由贸易试验区条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d0c6e4a80c5d",
+   "title": "云南省人民代表大会财政经济委员会关于《中国（云南）自由贸易试验区条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2025-07-23",
+ "sxrq": "2025-09-01",
+ "title": "中国（云南）自由贸易试验区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

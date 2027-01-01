@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818179faa362017a13eb50060bf6",
+ "ossFile": {
+  "ossWordPath": "prod/20210601/535765e4f2c444a7a6f9e8b80ee685f4.docx",
+  "ossWordOfdPath": "prod/20210601/535765e4f2c444a7a6f9e8b80ee685f4.ofd",
+  "ossWordOfdSize": 150123,
+  "ossPdfPath": "prod/20210601/65906f7c477e48498ab5f146e1d3d4a5.pdf",
+  "ossPdfOfdPath": "prod/20210601/65906f7c477e48498ab5f146e1d3d4a5.ofd",
+  "ossPdfOfdSize": 3036585
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a3885af7c0524",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a3885a4a20508",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市红色文化资源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a3885aab4050c",
+   "title": "关于《潍坊市红色文化资源保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a3885a799047d",
+   "title": "关于《潍坊市红色文化资源保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2021-06-01",
+ "sxrq": "2021-07-01",
+ "title": "潍坊市红色文化资源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

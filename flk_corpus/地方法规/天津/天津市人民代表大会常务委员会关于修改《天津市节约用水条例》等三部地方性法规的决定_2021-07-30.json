@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817af243ed017b2e9736b11494",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/79d19e02f6054a848546a59fee65b81e.doc",
+  "ossWordOfdPath": "prod/20210730/79d19e02f6054a848546a59fee65b81e.ofd",
+  "ossWordOfdSize": 139222,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b2e97399e144b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2e973b35149b",
+   "title": "关于《关于修改〈天津市节约用水条例〉等三部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2e973c18149d",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市节约用水条例〉等三部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd5489f297c",
+   "title": "天津市实施《中华人民共和国水法》办法"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016c8a30a3c33fae",
+   "title": "天津市节约用水条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf35bebd436b",
+   "title": "天津市城市供水用水条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "天津市人民代表大会常务委员会关于修改《天津市节约用水条例》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

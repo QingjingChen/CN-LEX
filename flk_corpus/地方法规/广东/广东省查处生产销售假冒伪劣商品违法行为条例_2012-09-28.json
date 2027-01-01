@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612850b25b1071",
+ "ossFile": {
+  "ossWordPath": "prod/20120928/ff072a6a0e4a4d05889d353593cf14e9.docx",
+  "ossWordOfdPath": "prod/20120928/ff072a6a0e4a4d05889d353593cf14e9.ofd",
+  "ossWordOfdSize": 188681,
+  "ossPdfPath": "prod/20120928/a9e61438690a47f0988f1fc9f35926c1.pdf",
+  "ossPdfOfdPath": "prod/20120928/a9e61438690a47f0988f1fc9f35926c1.ofd",
+  "ossPdfOfdSize": 2986515
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cbc73b2017cc04913cf00bd",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省促进科学技术进步条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c5d2c313032d2",
+   "title": "广东省查处生产销售假冒伪劣商品违法行为条例",
+   "gbrq": "2023-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080817703add2017723f4783d371a",
+   "title": "广东省查处生产销售假冒伪劣商品违法行为条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612850b25b1071",
+   "title": "广东省查处生产销售假冒伪劣商品违法行为条例",
+   "gbrq": "2012-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2012-09-28",
+ "sxrq": null,
+ "title": "广东省查处生产销售假冒伪劣商品违法行为条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

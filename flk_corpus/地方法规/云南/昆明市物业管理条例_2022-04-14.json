@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818073c95d0180923ce0875ee0",
+ "ossFile": {
+  "ossWordPath": "prod/20220414/cbd4934c428a4894803775dd308d4597.docx",
+  "ossWordOfdPath": "prod/20220414/cbd4934c428a4894803775dd308d4597.ofd",
+  "ossWordOfdSize": 190523,
+  "ossPdfPath": "prod/20220414/747e840d42dc4431b1619ca832243892.pdf",
+  "ossPdfOfdPath": "prod/20220414/747e840d42dc4431b1619ca832243892.ofd",
+  "ossPdfOfdSize": 624030
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180ad3be7ac13dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180ad3bba3d141e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180ad3bc79c13d5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180ad3c54d313e3",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2022-04-14",
+ "sxrq": "2022-06-01",
+ "title": "昆明市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

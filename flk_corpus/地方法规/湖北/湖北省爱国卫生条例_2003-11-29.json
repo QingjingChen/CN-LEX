@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128095d604b3f",
+ "ossFile": {
+  "ossWordPath": "prod/20031129/1dd8cace5ed045d98077e146ec64eae1.docx",
+  "ossWordOfdPath": "prod/20031129/1dd8cace5ed045d98077e146ec64eae1.ofd",
+  "ossWordOfdSize": 112523,
+  "ossPdfPath": "prod/20031129/17a2178a7528412695d65b99fdcc2571.pdf",
+  "ossPdfOfdPath": "prod/20031129/17a2178a7528412695d65b99fdcc2571.ofd",
+  "ossPdfOfdSize": 119133
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040cee3f04568",
+   "title": "湖北省爱国卫生条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128095d604b3f",
+   "title": "湖北省爱国卫生条例",
+   "gbrq": "2003-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2003-11-29",
+ "sxrq": null,
+ "title": "湖北省爱国卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

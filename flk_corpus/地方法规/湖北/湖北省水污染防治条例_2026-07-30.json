@@ -1,0 +1,103 @@
+{
+ "bbbs": "ff8081819ff54a6401a040db44ea7e7f",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/7241dc6e39fd495b8eb2f81e46c9d5c0.docx",
+  "ossWordOfdPath": "prod/20260730/7241dc6e39fd495b8eb2f81e46c9d5c0.ofd",
+  "ossWordOfdSize": 221064,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040db44ea7e7f",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd9859b018063bede001ba9",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2022-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2e8de2710df",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb09d015549cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2018-11-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128115bad51cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2014-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "12338dd1ff824a6f9c52ca41f377f4d7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dd1d2a50bcbf4bf4959545f346b0b0cf",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1742d0d5a1a4e05b53bfc32762281a7",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "59508bd98ece40e9b9f4727c559d35bc",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cdfc77433b94eaba8b4c7740c8c4798",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba18708043c04665bf8ee59e451f89c5",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

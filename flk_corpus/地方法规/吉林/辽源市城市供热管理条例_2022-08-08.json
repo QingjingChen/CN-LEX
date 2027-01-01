@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181842c261c01843c93eb2829dd",
+ "ossFile": {
+  "ossWordPath": "prod/20220808/cf8d9aba1b894105802ac1cec375c1d5.doc",
+  "ossWordOfdPath": "prod/20220808/cf8d9aba1b894105802ac1cec375c1d5.ofd",
+  "ossWordOfdSize": 164906,
+  "ossPdfPath": "prod/20220808/6197447fe7f144dabde62d8adb039b3c.pdf",
+  "ossPdfOfdPath": "prod/20220808/6197447fe7f144dabde62d8adb039b3c.ofd",
+  "ossPdfOfdSize": 17551611
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01843c93eb2829dd",
+   "title": "辽源市城市供热管理条例",
+   "gbrq": "2022-08-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e1810172794cd9b777ee",
+   "title": "辽源市城市供热管理条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459fb0c0184642766140bb1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018460e66c5e1024",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018460e736c20b94",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c01846427409e0bae",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018460e745d61036",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2022-08-08",
+ "sxrq": "2022-08-08",
+ "title": "辽源市城市供热管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

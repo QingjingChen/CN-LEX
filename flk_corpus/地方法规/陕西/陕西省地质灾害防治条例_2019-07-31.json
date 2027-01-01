@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817fc0f0f0017fd5084e9f15d5",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/972a87c094b24f499e24a05d870fc067.doc",
+  "ossWordOfdPath": "prod/20190731/972a87c094b24f499e24a05d870fc067.ofd",
+  "ossWordOfdSize": 174175,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fc0f0f0017fd5084e9f15d5",
+   "title": "陕西省地质灾害防治条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017443bb527b04a5",
+   "title": "陕西省地质灾害防治条例",
+   "gbrq": "2017-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe2df95017fe4b862c10544",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe4b874ad054c",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fe4b86e881033",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省地质灾害防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

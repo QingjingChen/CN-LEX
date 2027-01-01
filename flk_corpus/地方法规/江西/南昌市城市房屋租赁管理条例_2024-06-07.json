@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff8081819150458d0191690962063142",
+ "ossFile": {
+  "ossWordPath": "prod/20240607/d7b130e346be4797b464fccc01025a62.docx",
+  "ossWordOfdPath": "prod/20240607/d7b130e346be4797b464fccc01025a62.ofd",
+  "ossWordOfdSize": 74708,
+  "ossPdfPath": "prod/20240607/612ff212868249bbac41f3859e45b512.pdf",
+  "ossPdfOfdPath": "prod/20240607/612ff212868249bbac41f3859e45b512.ofd",
+  "ossPdfOfdSize": 723561
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d0191690962063142",
+   "title": "南昌市城市房屋租赁管理条例",
+   "gbrq": "2024-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612876c2b134af",
+   "title": "南昌市城市房屋租赁管理条例",
+   "gbrq": "2010-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191a1134e7e6a6b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191a112aea67394",
+   "title": "南昌市人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191a112b5ca6a3d",
+   "title": "南昌市人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191a1132fb873b9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191a11342956c0f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191a1133cdf6c0c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191a11354c56c15",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2024-06-07",
+ "sxrq": "2024-06-07",
+ "title": "南昌市城市房屋租赁管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

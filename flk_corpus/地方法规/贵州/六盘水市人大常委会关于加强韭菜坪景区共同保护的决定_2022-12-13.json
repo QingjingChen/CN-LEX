@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818186266fdc01862fdd66c52e2c",
+ "ossFile": {
+  "ossWordPath": "prod/20221213/3de7cc0bd0a34ec5b6a6fcb3a216d462.docx",
+  "ossWordOfdPath": "prod/20221213/3de7cc0bd0a34ec5b6a6fcb3a216d462.ofd",
+  "ossWordOfdSize": 74295,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "94192796868d4f2fa8e61443161ad226",
+   "title": "六盘水市人民代表大会常务委员会关于修改《六盘水市水城河保护条例》等七件地方性法规和《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06623b90c15a0",
+   "title": "六盘水市人大常委会关于加强韭菜坪景区共同保护的决定",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186266fdc01862fdd66c52e2c",
+   "title": "六盘水市人大常委会关于加强韭菜坪景区共同保护的决定",
+   "gbrq": "2022-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb220188b289fa854399",
+   "title": "关于《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b28990d84390",
+   "title": "贵州省人民代表大会常务委员会关于批准《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b289d1a84395",
+   "title": "关于《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b289bdb344c5",
+   "title": "贵州省人民代表大会法制委员会关于《六盘水市韭菜坪景区保护条例》《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b289a8ee4392",
+   "title": "关于《六盘水市韭菜坪景区保护条例》《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "六盘水市人民代表大会常务委员会",
+ "gbrq": "2022-12-13",
+ "sxrq": "2023-03-01",
+ "title": "六盘水市人大常委会关于加强韭菜坪景区共同保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

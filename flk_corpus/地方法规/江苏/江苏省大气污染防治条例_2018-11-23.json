@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebc1f59c43569",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/132969803edb43b28348202dc2b225c0.doc",
+  "ossWordOfdPath": "prod/20181123/132969803edb43b28348202dc2b225c0.ofd",
+  "ossWordOfdSize": 263789,
+  "ossPdfPath": "prod/20181123/3ae5f67ccc5a468cb1a6c3f111791319.PDF",
+  "ossPdfOfdPath": "prod/20181123/3ae5f67ccc5a468cb1a6c3f111791319.ofd",
+  "ossPdfOfdSize": 21516731
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bb2cad515db",
+   "title": "江苏省大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebc1f59c43569",
+   "title": "江苏省大气污染防治条例",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2018-11-23",
+ "title": "江苏省大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

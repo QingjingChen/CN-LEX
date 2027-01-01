@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff808181927f09310193192f357e2bcc",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/bbf013ed593a458a8e6f13a54e2aae6a.docx",
+  "ossWordOfdPath": "prod/20240927/bbf013ed593a458a8e6f13a54e2aae6a.ofd",
+  "ossWordOfdSize": 280820,
+  "ossPdfPath": "prod/20240927/742a8c9ab26943d1bbbf46ae8b00f321.pdf",
+  "ossPdfOfdPath": "prod/20240927/742a8c9ab26943d1bbbf46ae8b00f321.ofd",
+  "ossPdfOfdSize": 731606
+ },
+ "xgwj": [
+  {
+   "bbbs": "d438381d10f346cdbf6154864dec182c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019c51574b614bc1",
+   "title": "上海市优化营商环境条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193192f357e2bcc",
+   "title": "上海市优化营商环境条例",
+   "gbrq": "2024-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24da9e018cebef1e8e57df",
+   "title": "上海市优化营商环境条例",
+   "gbrq": "2023-11-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c0184409d92d13490",
+   "title": "上海市优化营商环境条例",
+   "gbrq": "2021-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081729c65d801729cfb7271033e",
+   "title": "上海市优化营商环境条例",
+   "gbrq": "2020-04-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194f7bb63354221",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第三十七号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f7bb46584214",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f7bb4d746b93",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f7bb6f656ba0",
+   "title": "关于《上海市优化营商环境条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f7bb7467422e",
+   "title": "上海市人民代表大会法制委员会关于《上海市优化营商环境条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f7bb796e4231",
+   "title": "上海市人民代表大会财政经济委员会关于《上海市优化营商环境条例修正案（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2024-11-01",
+ "title": "上海市优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

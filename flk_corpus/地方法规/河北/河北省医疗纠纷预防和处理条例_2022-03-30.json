@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181806420f3018068f4a8980e02",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/8950d24712c649fb8191d3d2ba1ec75b.docx",
+  "ossWordOfdPath": "prod/20220330/8950d24712c649fb8191d3d2ba1ec75b.ofd",
+  "ossWordOfdSize": 203968,
+  "ossPdfPath": "prod/20220330/1dd26004868840568f6a7fe929376300.pdf",
+  "ossPdfOfdPath": "prod/20220330/1dd26004868840568f6a7fe929376300.ofd",
+  "ossPdfOfdSize": 885687
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c018097e3aebc0170",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f236018097e3a0f30144",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c018097e393c6016d",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c018097e3837e0168",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-07-01",
+ "title": "河北省医疗纠纷预防和处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

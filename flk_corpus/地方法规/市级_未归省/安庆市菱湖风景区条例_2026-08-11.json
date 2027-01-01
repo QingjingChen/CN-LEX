@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a08a56da7a5c95",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/fd616a0955b543b5afe10b160e3d645f.docx",
+  "ossWordOfdPath": "prod/20260811/fd616a0955b543b5afe10b160e3d645f.ofd",
+  "ossWordOfdSize": 138811,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a56da7a5c95",
+   "title": "安庆市菱湖风景区条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182fddabe01831c0ab43c6150",
+   "title": "安庆市菱湖风景区条例",
+   "gbrq": "2022-08-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "69bed6a287284dc1b30c7f5fa8b970f9",
+   "title": "安庆市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "afc6b1e1d7c0433982cfa0115526fff1",
+   "title": "安庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6cb6b4ba3e8244429bd896e5d06cc074",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a6a30cdecaa44f195b6f7a4b3db3aa4",
+   "title": "关于《安庆市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e57a6e288fd44bb2a87b620b455bc14d",
+   "title": "关于《安庆市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9a0b82e81764075a8de0e2827cf1251",
+   "title": "关于《安庆市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安庆市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "安庆市菱湖风景区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

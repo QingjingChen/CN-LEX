@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808176d5cbce0176d65ea1e2012c",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/bcd1df79235f4c5cb5c30f1a20a28377.doc",
+  "ossWordOfdPath": "prod/20201209/bcd1df79235f4c5cb5c30f1a20a28377.ofd",
+  "ossWordOfdSize": 160663,
+  "ossPdfPath": "prod/20201209/987b9129dc0843a49eacadd0af23d96d.PDF",
+  "ossPdfOfdPath": "prod/20201209/987b9129dc0843a49eacadd0af23d96d.ofd",
+  "ossPdfOfdSize": 7520692
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d382104ed4a5a",
+   "title": "苏州市供水条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d3821197a3d68",
+   "title": "苏州市供水条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d382120863d6b",
+   "title": "苏州市供水条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d38210cb14a5c",
+   "title": "苏州市供水条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-03-22",
+ "title": "苏州市供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

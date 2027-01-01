@@ -1,0 +1,81 @@
+{
+ "bbbs": "f6e12be5065e44eca8f0f0515e3775ba",
+ "ossFile": {
+  "ossWordPath": "prod/20261201/c3cb468fb0dc46c293d402ff4d2bca77.docx",
+  "ossWordOfdPath": "prod/20261201/c3cb468fb0dc46c293d402ff4d2bca77.ofd",
+  "ossWordOfdSize": 169005,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ee876f8e84cd49c197c9ae8fbe54a23e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ff27cb1d4d640afbb1353761a260adb",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a517f4a347ac43378585e41d58f41dea",
+   "title": "关于修改《唐山市生态环境保护条例》等四部法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "95f9d7ca06b44d2a8ee456c7668ecf7e",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市生态环境保护条例〉等四部法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d35eb971b7924f73ae056c59f5bc1ca9",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081819aedd759019b024ec4d71788",
+   "title": "唐山市城市市容和环境卫生条例"
+  },
+  {
+   "bbbs": "ff808181971b83ab01979abbfde36903",
+   "title": "唐山市集中式饮用水水源地保护管理条例"
+  },
+  {
+   "bbbs": "ff808181844232f70185763f26d15d3d",
+   "title": "唐山市生态环境保护条例"
+  },
+  {
+   "bbbs": "ff8081817bf35874017c1091ef981f6e",
+   "title": "唐山市大气污染防治若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2026-12-01",
+ "sxrq": "2026-12-01",
+ "title": "唐山市人民代表大会常务委员会关于修改《唐山市生态环境保护条例》等四部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

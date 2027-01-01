@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818185e7f7ab018600ac182a0e61",
+ "ossFile": {
+  "ossWordPath": "prod/20230103/73389223a72c49169b9629ed9cc7b1bd.doc",
+  "ossWordOfdPath": "prod/20230103/73389223a72c49169b9629ed9cc7b1bd.ofd",
+  "ossWordOfdSize": 106746,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185e7f7ab018600ac182a0e61",
+   "title": "包头市科学技术普及条例",
+   "gbrq": "2023-01-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281e94a75fed",
+   "title": "包头市科学技术普及条例",
+   "gbrq": "2005-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181864a61070186590480860593",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a610701865903f2c00583",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市地名管理条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e122541658304be3954eb96d9f947403",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a61070186590452ad058d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a61070186590461c40591",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181864a6140018659046efe055a",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2023-01-03",
+ "sxrq": "2023-01-03",
+ "title": "包头市科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

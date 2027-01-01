@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b972234a7b77",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/1ac254d41a254901b5599b49b09870e2.docx",
+  "ossWordOfdPath": "prod/20200820/1ac254d41a254901b5599b49b09870e2.ofd",
+  "ossWordOfdSize": 142066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b972234a7b77",
+   "title": "广州市全民健身条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284d151d0bd6",
+   "title": "广州市全民健身条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c264a11af1154af982cef28422734ecc",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6b33536440114454b3164bdbe513028f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "153d7edb993c47768122b2a59e9f5d9d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e86c514f41b40c4befbc05805959d7e",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7d4f8653e7984553b165b356f6aba91c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a3a638080944210a76e91f0e7a15f15",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

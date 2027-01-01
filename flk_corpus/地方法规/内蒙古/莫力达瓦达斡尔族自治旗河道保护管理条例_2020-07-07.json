@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80808174bf92f10174d8ab942c11fd",
+ "ossFile": {
+  "ossWordPath": "prod/20200707/615bbdd0e0a1407caa9005b24d91036b.doc",
+  "ossWordOfdPath": "prod/20200707/615bbdd0e0a1407caa9005b24d91036b.ofd",
+  "ossWordOfdSize": 125796,
+  "ossPdfPath": "prod/20200707/2c9676961acf4e62b840fcd4b2a692f2.pdf",
+  "ossPdfOfdPath": "prod/20200707/2c9676961acf4e62b840fcd4b2a692f2.ofd",
+  "ossPdfOfdSize": 265861
+ },
+ "xgwj": [
+  {
+   "bbbs": "483b433013be4f2480d915ed998acfdf",
+   "title": "莫力达瓦达斡尔族自治旗人民代表大会关于修改《莫力达瓦达斡尔族自治旗河道保护管理条例》《莫力达瓦达斡尔族自治旗城市市容和环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197befdc62174b6",
+   "title": "莫力达瓦达斡尔族自治旗河道保护管理条例",
+   "gbrq": "2025-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174bf92f10174d8ab942c11fd",
+   "title": "莫力达瓦达斡尔族自治旗河道保护管理条例",
+   "gbrq": "2020-07-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c254ce9f44111",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018160057bad1037",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c254cf165414d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c254cee96414a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c254cf3b640cb",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c254cf5ff4119",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莫力达瓦达斡尔族自治旗人民代表大会",
+ "gbrq": "2020-07-07",
+ "sxrq": "2020-09-01",
+ "title": "莫力达瓦达斡尔族自治旗河道保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

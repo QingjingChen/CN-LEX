@@ -1,0 +1,50 @@
+{
+ "bbbs": "4028abcc61277793016127f3bf5d33c1",
+ "ossFile": {
+  "ossWordPath": "prod/20100115/d34db03e424e4d34b510c7df40533e15.docx",
+  "ossWordOfdPath": "prod/20100115/d34db03e424e4d34b510c7df40533e15.ofd",
+  "ossWordOfdSize": 80157,
+  "ossPdfPath": "prod/20100115/36c932a1e82442adbdbd2eb530421bac.pdf",
+  "ossPdfOfdPath": "prod/20100115/36c932a1e82442adbdbd2eb530421bac.ofd",
+  "ossPdfOfdSize": 86011
+ },
+ "xgwj": [
+  {
+   "bbbs": "c6b5ad1158a54692a409566a381e6df4",
+   "title": "广州市人民代表大会常务委员会关于废止《广州市荣誉市民称号授予条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b97366eb7b94",
+   "title": "广州市荣誉市民称号授予条例",
+   "gbrq": "2020-08-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3bf5d33c1",
+   "title": "广州市荣誉市民称号授予条例",
+   "gbrq": "2010-01-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db1044019240f8f6b53165",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2010-01-15",
+ "sxrq": null,
+ "title": "广州市荣誉市民称号授予条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

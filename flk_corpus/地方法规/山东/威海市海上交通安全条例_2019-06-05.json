@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016bac5cf0092adc",
+ "ossFile": {
+  "ossWordPath": "prod/20190605/6a6437488ab04e77927749ccf0a039ee.docx",
+  "ossWordOfdPath": "prod/20190605/6a6437488ab04e77927749ccf0a039ee.ofd",
+  "ossWordOfdSize": 168336,
+  "ossPdfPath": "prod/20190605/85f501c3855149e891d5ad95b441e085.pdf",
+  "ossPdfOfdPath": "prod/20190605/85f501c3855149e891d5ad95b441e085.ofd",
+  "ossPdfOfdSize": 6179143
+ },
+ "xgwj": [
+  {
+   "bbbs": "c7b444379fc247c9a0f4cdfdbbd20b10",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市海上交通安全条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b6b8423018b6f63be180de0",
+   "title": "威海市海上交通安全条例",
+   "gbrq": "2023-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016bac5cf0092adc",
+   "title": "威海市海上交通安全条例",
+   "gbrq": "2019-06-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2019-06-05",
+ "sxrq": "2019-07-01",
+ "title": "威海市海上交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

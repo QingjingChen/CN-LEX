@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819014e99a019034c1b9e3366c",
+ "ossFile": {
+  "ossWordPath": "prod/20240606/49f1f4dc7df04dbf99e754416c0fcdc0.docx",
+  "ossWordOfdPath": "prod/20240606/49f1f4dc7df04dbf99e754416c0fcdc0.ofd",
+  "ossWordOfdSize": 133752,
+  "ossPdfPath": "prod/20240606/5a35304508334f6b91395115f56ead82.pdf",
+  "ossPdfOfdPath": "prod/20240606/5a35304508334f6b91395115f56ead82.ofd",
+  "ossPdfOfdSize": 400899
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b019059fb872c2cd2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019059fb60e733ff",
+   "title": "关于批准《青龙满族自治县立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019059fb72f52cce",
+   "title": "关于《青龙满族自治县立法条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019059fb4cca33fb",
+   "title": "关于《青龙满族自治县立法条例》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青龙满族自治县人民代表大会",
+ "gbrq": "2024-06-06",
+ "sxrq": "2024-06-06",
+ "title": "青龙满族自治县立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

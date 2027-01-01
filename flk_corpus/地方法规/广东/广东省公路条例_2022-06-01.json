@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff80818181669d24018170a45ad04c89",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/fe96d8f1802b4a6686b9291ea6aef3c0.docx",
+  "ossWordOfdPath": "prod/20220601/fe96d8f1802b4a6686b9291ea6aef3c0.ofd",
+  "ossWordOfdSize": 172694,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c5d2c313532d3",
+   "title": "广东省公路条例",
+   "gbrq": "2023-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181669d24018170a45ad04c89",
+   "title": "广东省公路条例",
+   "gbrq": "2022-06-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cbfa1683d10fd",
+   "title": "广东省公路条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612858307c1784",
+   "title": "广东省公路条例",
+   "gbrq": "2014-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818268074901828ab906e70d97",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828ab9265e25ac",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901828ab941d50d9c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828ab975fa0d3a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828ab95cb525b1",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-06-01",
+ "title": "广东省公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

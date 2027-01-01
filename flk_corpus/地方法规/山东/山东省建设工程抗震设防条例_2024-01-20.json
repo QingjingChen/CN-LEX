@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818def4e1c018df8fe02c22d02",
+ "ossFile": {
+  "ossWordPath": "prod/20240120/60c3e1b431a443e7bced33e8420a5f1d.docx",
+  "ossWordOfdPath": "prod/20240120/60c3e1b431a443e7bced33e8420a5f1d.ofd",
+  "ossWordOfdSize": 147786,
+  "ossPdfPath": "prod/20240120/0e67b8e27da748d49ab094df87270f80.pdf",
+  "ossPdfOfdPath": "prod/20240120/0e67b8e27da748d49ab094df87270f80.ofd",
+  "ossPdfOfdSize": 3904726
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018df8fe02c22d02",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2024-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d017424a1eaf57404",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b26816e1e",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2017-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b01918debb4235d87",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901918deb95c85c4b",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01918deb9d645d7c",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省水资源条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001918debc131653a",
+   "title": "关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01918debc6cf5d8e",
+   "title": "山东省人大法制委员会关于《〈山东省水资源条例〉等六件地方性法规修正案（草案）》和《〈山东省行政复议条例〉等二件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-01-20",
+ "sxrq": "2024-01-20",
+ "title": "山东省建设工程抗震设防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

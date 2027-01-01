@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181799df6140179b1ebdd9e328d",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/5cdd79c1b5bb402480a46b62762b4181.docx",
+  "ossWordOfdPath": "prod/20210331/5cdd79c1b5bb402480a46b62762b4181.ofd",
+  "ossWordOfdSize": 117588,
+  "ossPdfPath": "prod/20210331/b743b0d63f8d4833b08a0c0d33544638.pdf",
+  "ossPdfOfdPath": "prod/20210331/b743b0d63f8d4833b08a0c0d33544638.ofd",
+  "ossPdfOfdSize": 2367746
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cd91e1ca13c4f",
+   "title": "公告77号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd91e2da73cad",
+   "title": "公告77号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd91e68cb19b7",
+   "title": "关于《山西省统计条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd91e7c2919bd",
+   "title": "关于《山西省统计条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd91e41e719b2",
+   "title": "山西省人大法制委员会关于《山西省统计条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd91e564a3cb2",
+   "title": "山西省人大法制委员会关于《山西省统计条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-06-01",
+ "title": "山西省统计条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817c7932cd017c92bdf834462c",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/208318605e8d4efa829cbf547085f243.doc",
+  "ossWordOfdPath": "prod/20210928/208318605e8d4efa829cbf547085f243.ofd",
+  "ossWordOfdSize": 161035,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c9c8ebea50e20",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c8e7d910f0b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c8e872e0e1b",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c8e63630e19",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c8eaff70f12",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-11-01",
+ "title": "广西壮族自治区法治宣传教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

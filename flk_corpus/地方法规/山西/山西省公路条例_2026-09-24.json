@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181a22bcb4901a239d616c638fe",
+ "ossFile": {
+  "ossWordPath": "prod/20260924/69588ee7fa384208a3635b3325d9339b.docx",
+  "ossWordOfdPath": "prod/20260924/69588ee7fa384208a3635b3325d9339b.ofd",
+  "ossWordOfdSize": 160760,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a239d616c638fe",
+   "title": "山西省公路条例",
+   "gbrq": "2026-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe404c3f61",
+   "title": "山西省公路条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ffbcd924d9cc456697813a440219cc15",
+   "title": "山西省人民代表大会常务委员会公告（第七十九号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8ed475203f1640d3ba54c83ee8ece1f6",
+   "title": "关于《山西省公路（修订草案）条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d9abb69a92a445795803326d1d5009f",
+   "title": "关于《山西省公路（修订草案）条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2026-09-24",
+ "sxrq": "2027-01-01",
+ "title": "山西省公路条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

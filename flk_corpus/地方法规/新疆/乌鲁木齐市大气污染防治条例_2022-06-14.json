@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081818180929401818ac6600460e2",
+ "ossFile": {
+  "ossWordPath": "prod/20220614/db8970b8a8664b008bf3840e06ede49d.doc",
+  "ossWordOfdPath": "prod/20220614/db8970b8a8664b008bf3840e06ede49d.ofd",
+  "ossWordOfdSize": 192799,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60069331b32d41f5aa064759e2609d14",
+   "title": "乌鲁木齐市人民代表大会常务委员会关于废止《乌鲁木齐市旅游景区管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818180929401818ac6600460e2",
+   "title": "乌鲁木齐市大气污染防治条例",
+   "gbrq": "2022-06-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a9a3557017a9f7a85de1e93",
+   "title": "乌鲁木齐市大气污染防治条例",
+   "gbrq": "2021-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed4afebf13f9f",
+   "title": "乌鲁木齐市大气污染防治条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f135f46016f2165c4a71ab7",
+   "title": "乌鲁木齐市大气污染防治条例",
+   "gbrq": "2014-04-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181b84baac01116",
+   "title": "乌鲁木齐市第十七届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b84bbc2a114d",
+   "title": "乌鲁木齐市人民代表大会常务委员会关于修改《乌鲁木齐市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b84b60da09b6",
+   "title": "新疆维吾尔自治区人民代表大会常务委员会关于批准《乌鲁木齐市人民代表大会常务委员会关于修改〈乌鲁木齐市大气污染防治条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b84b86ef09b9",
+   "title": "关于提请审议《乌鲁木齐市大气污染防治条例（修改草案）》的议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b84b74df1144",
+   "title": "关于乌鲁木齐市人民政府《关于提请审议乌鲁木齐市大气污染防治条例修改草案的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181b84bcd421150",
+   "title": "关于《乌鲁木齐市人民代表大会常务委员会关于修改〈乌鲁木齐市大气污染防治条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乌鲁木齐市人民代表大会常务委员会",
+ "gbrq": "2022-06-14",
+ "sxrq": "2022-06-14",
+ "title": "乌鲁木齐市大气污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

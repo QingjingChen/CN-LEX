@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a080728cc31c3b",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/14850d60acb24d24877c04c1c52d96df.docx",
+  "ossWordOfdPath": "prod/20260811/14850d60acb24d24877c04c1c52d96df.ofd",
+  "ossWordOfdSize": 168801,
+  "ossPdfPath": "prod/20260811/39d0ccab033b4d05b475dc8cbb51fb2f.PDF",
+  "ossPdfOfdPath": "prod/20260811/39d0ccab033b4d05b475dc8cbb51fb2f.ofd",
+  "ossPdfOfdSize": 6518902
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a080728cc31c3b",
+   "title": "徐州市排水与污水处理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba688825240168ac2bf1eb0a19",
+   "title": "徐州市排水与污水处理条例",
+   "gbrq": "2019-01-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "72ace42f03464ff7a3eb0175669df3cb",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c76f1f84e7c947868b34066a122d1937",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d05b88b7e0a1453ca3a3ec66f8f209e0",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6965ff8ebac84070a53a6cc142ec66bb",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f64c9c4ed0e04135adef1343c1001b5e",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "徐州市排水与污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80808177e75f8801788b60828c3f45",
+ "ossFile": {
+  "ossWordPath": "prod/20210324/323591bdf7aa4762b6463184ac43161d.docx",
+  "ossWordOfdPath": "prod/20210324/323591bdf7aa4762b6463184ac43161d.ofd",
+  "ossWordOfdSize": 173825,
+  "ossPdfPath": "prod/20210324/5944bbf847d14b3abe21d2aecb4c26fe.pdf",
+  "ossPdfOfdPath": "prod/20210324/5944bbf847d14b3abe21d2aecb4c26fe.ofd",
+  "ossPdfOfdSize": 5260355
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f8801788b60828c3f45",
+   "title": "山东省县乡两级人民代表大会选举实施细则",
+   "gbrq": "2021-03-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128863e7a3de1",
+   "title": "山东省县乡两级人民代表大会选举实施细则",
+   "gbrq": "2015-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d37c1972b3a94",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37c17bcf3a89",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省县乡两级人民代表大会选举实施细则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d37c19f0d3ee7",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省县乡两级人民代表大会选举实施细则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37c1854b3a8e",
+   "title": "关于《山东省县乡两级人民代表大会选举实施细则（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-03-24",
+ "sxrq": "2021-03-24",
+ "title": "山东省县乡两级人民代表大会选举实施细则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

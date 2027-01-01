@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817a389105017a505abfa214fc",
+ "ossFile": {
+  "ossWordPath": "prod/20210330/1fcb3b7d67aa4f349e5d69fec5f2dfae.docx",
+  "ossWordOfdPath": "prod/20210330/1fcb3b7d67aa4f349e5d69fec5f2dfae.ofd",
+  "ossWordOfdSize": 178090,
+  "ossPdfPath": "prod/20210330/3f1d297f14524dabb013cd54e1a2873d.pdf",
+  "ossPdfOfdPath": "prod/20210330/3f1d297f14524dabb013cd54e1a2873d.ofd",
+  "ossPdfOfdSize": 271288
+ },
+ "xgwj": [
+  {
+   "bbbs": "b34dbca6e924440fbe4f497400c82f44",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08551b85e2e61",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a389105017a505abfa214fc",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2021-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f40f684a90e7f",
+   "title": "阜阳市城市市容和环境卫生管理条例",
+   "gbrq": "2019-12-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a57b243aa132f",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01902ff2ba6d781d",
+   "title": "阜阳市人民代表大会常务委员会关于修改《阜阳市城市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a57b23c0b1328",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a57b24266130a",
+   "title": "关于修改《阜阳市城市市容和环境卫生管理条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a57b23f1e1385",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改〈阜阳市城市市容和环境卫生管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a57b246a4138e",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改〈阜阳市城市市容和环境卫生管理条例〉的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2021-03-30",
+ "sxrq": "2021-03-30",
+ "title": "阜阳市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

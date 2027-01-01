@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150458d0191a24ffe005058",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/b47ece3b1f404c6f95c0dc58dccd0cac.docx",
+  "ossWordOfdPath": "prod/20240731/b47ece3b1f404c6f95c0dc58dccd0cac.ofd",
+  "ossWordOfdSize": 108276,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e6214312221459abe83af63b4bb29f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db552201922d01768619ce",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201922d01899519d4",
+   "title": "关于《海南经济特区排污许可管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01922d019b061c8c",
+   "title": "海南省人大法制委员会关于《海南经济特区排污许可管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201922d01af2219d7",
+   "title": "海南省人大常委会环境资源工作委员会 关于《海南经济特区排污许可管理条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401922d01c06319ae",
+   "title": "海南省人大法制委员会关于《海南经济特区排污许可管理条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401922d01d2f519b0",
+   "title": "关于《海南经济特区排污许可管理条例》变通上位法情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-09-01",
+ "title": "海南经济特区排污许可管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

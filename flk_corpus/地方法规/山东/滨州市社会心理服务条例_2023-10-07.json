@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b6b8423018b6f366c250c9b",
+ "ossFile": {
+  "ossWordPath": "prod/20231007/5b57196665d74be7bce9f789d16057cc.docx",
+  "ossWordOfdPath": "prod/20231007/5b57196665d74be7bce9f789d16057cc.ofd",
+  "ossWordOfdSize": 119692,
+  "ossPdfPath": "prod/20231007/969022b5de9a4f55a41e3a8cfa6ef908.pdf",
+  "ossPdfOfdPath": "prod/20231007/969022b5de9a4f55a41e3a8cfa6ef908.ofd",
+  "ossPdfOfdSize": 2043980
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b9fceb57f1792",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9fcf38d7179f",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市社会心理服务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9fcef6983fb8",
+   "title": "关于《滨州市社会心理服务条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9fcf0bbe179b",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市社会心理服务条例（草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9fcf263f3f76",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市社会心理服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2023-10-07",
+ "sxrq": "2024-01-01",
+ "title": "滨州市社会心理服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818180e0a613018114312cf417a8",
+ "ossFile": {
+  "ossWordPath": "prod/20220429/c7e7dc98a82245ba810b3f1fdf5dec6c.docx",
+  "ossWordOfdPath": "prod/20220429/c7e7dc98a82245ba810b3f1fdf5dec6c.ofd",
+  "ossWordOfdSize": 180088,
+  "ossPdfPath": "prod/20220429/2ef1068fef6d4abb87074784e9279971.pdf",
+  "ossPdfOfdPath": "prod/20220429/2ef1068fef6d4abb87074784e9279971.ofd",
+  "ossPdfOfdSize": 677912
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180e0a613018114312cf417a8",
+   "title": "鞍山市大气污染防治条例",
+   "gbrq": "2022-04-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c101710b9b6dc80a92",
+   "title": "鞍山市大气污染防治条例",
+   "gbrq": "2019-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c86b01811df5ccf80260",
+   "title": "关于修改《鞍山市大气污染防治条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019004cdc6a0656c",
+   "title": "鞍山市人民代表大会常务委员会关于修改《鞍山市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01811df567d10255",
+   "title": "关于修改《鞍山市大气污染防治条例》的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501811df593a9022e",
+   "title": "关于修改《鞍山市大气污染防治条例》的决定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301811df5a6570214",
+   "title": "关于修改《鞍山市大气污染防治条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501811df57e69022a",
+   "title": "关于修改《鞍山市大气污染防治条例》的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2022-04-29",
+ "sxrq": "2022-04-29",
+ "title": "鞍山市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081818345fada01835a24c1533d33",
+ "ossFile": {
+  "ossWordPath": "prod/20220419/c25184d2100c44fea99fb86c6a3f1daa.doc",
+  "ossWordOfdPath": "prod/20220419/c25184d2100c44fea99fb86c6a3f1daa.ofd",
+  "ossWordOfdSize": 224387,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1643a9ff923d494f8035522b937896be",
+   "title": "商洛市人民代表大会常务委员会关于修改《商洛市大气污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feae26cc81ac9",
+   "title": "商洛市大气污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818345fada01835a24c1533d33",
+   "title": "商洛市大气污染防治条例",
+   "gbrq": "2022-04-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fff8018610c895360682",
+   "title": "《商洛市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff8018610c820820674",
+   "title": "《商洛市大气污染防治条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff8018610c8675b067b",
+   "title": "《商洛市大气污染防治条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018610c850550ab5",
+   "title": "《商洛市大气污染防治条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018610c83a670ab1",
+   "title": "《商洛市大气污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018610c8aac00ac2",
+   "title": "《商洛市大气污染防治条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff8018610c8c1750688",
+   "title": "《商洛市大气污染防治条例》审查结果报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "商洛市人民代表大会常务委员会",
+ "gbrq": "2022-04-19",
+ "sxrq": "2022-10-01",
+ "title": "商洛市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

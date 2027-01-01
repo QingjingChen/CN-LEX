@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282139e062f3",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/6896f535de4940c78ed341c95af01dab.docx",
+  "ossWordOfdPath": "prod/19700101/6896f535de4940c78ed341c95af01dab.ofd",
+  "ossWordOfdSize": 141614,
+  "ossPdfPath": "prod/19700101/51d3383c6ae24739929a2b4b11b68d50.pdf",
+  "ossPdfOfdPath": "prod/19700101/51d3383c6ae24739929a2b4b11b68d50.ofd",
+  "ossPdfOfdSize": 1340060
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017beccbb9b9037b",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191def79cfd1d3c",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": "2024-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a7596076208a4",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": "2021-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282139e062f3",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2017-03-01",
+ "title": "南充市城市园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

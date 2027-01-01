@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ce18110e19",
+ "ossFile": {
+  "ossWordPath": "prod/20101203/ee5130c19b534f9f83c4a66e1a14e3d8.doc",
+  "ossWordOfdPath": "prod/20101203/ee5130c19b534f9f83c4a66e1a14e3d8.ofd",
+  "ossWordOfdSize": 127646,
+  "ossPdfPath": "prod/20101203/974c86a593c04eb7afd267c3856a61ef.pdf",
+  "ossPdfOfdPath": "prod/20101203/974c86a593c04eb7afd267c3856a61ef.ofd",
+  "ossPdfOfdSize": 1866004
+ },
+ "xgwj": [
+  {
+   "bbbs": "07ee8aa7efc1454cab755817c6f0c5d0",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区湿地保护条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a10f158c077119",
+   "title": "内蒙古自治区农村牧区饮用水供水条例",
+   "gbrq": "2026-09-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ce18110e19",
+   "title": "内蒙古自治区农村牧区饮用水供水条例",
+   "gbrq": "2010-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2010-12-03",
+ "sxrq": null,
+ "title": "内蒙古自治区农村牧区饮用水供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

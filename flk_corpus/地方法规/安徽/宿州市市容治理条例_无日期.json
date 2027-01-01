@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d0ce46107f",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/036e23680371476787f41d92f8461dd0.docx",
+  "ossWordOfdPath": "prod/19700101/036e23680371476787f41d92f8461dd0.ofd",
+  "ossWordOfdSize": 169375,
+  "ossPdfPath": "prod/19700101/38b1fcb1d5f5439aae7d35538266ed77.pdf",
+  "ossPdfOfdPath": "prod/19700101/38b1fcb1d5f5439aae7d35538266ed77.ofd",
+  "ossPdfOfdSize": 295119
+ },
+ "xgwj": [
+  {
+   "bbbs": "48ca1f3341304a36acdd2089dbb3e43e",
+   "title": "宿州市人民代表大会常务委员会关于修改《宿州市市容治理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc2ae9c017dc62473430857",
+   "title": "宿州市市容治理条例",
+   "gbrq": "2021-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0ce46107f",
+   "title": "宿州市市容治理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2017-03-01",
+ "title": "宿州市市容治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

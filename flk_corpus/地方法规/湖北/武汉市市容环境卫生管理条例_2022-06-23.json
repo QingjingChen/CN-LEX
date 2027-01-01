@@ -1,0 +1,112 @@
+{
+ "bbbs": "ff808181821b262901822371ae9223c3",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/d5bfedca67e34f70a16f69ad98438066.doc",
+  "ossWordOfdPath": "prod/20220623/d5bfedca67e34f70a16f69ad98438066.ofd",
+  "ossWordOfdSize": 206470,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17342a8144db48c9a015516bc2409f8a",
+   "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0478c9fde7946",
+   "title": "武汉市市容环境卫生管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b262901822371ae9223c3",
+   "title": "武汉市市容环境卫生管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd29d5628b5",
+   "title": "武汉市市容环境卫生管理条例",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182edcd62f51db9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182edcc0d4f1d9c",
+   "title": "废止决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182edccbdbd1da3",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182edccdcd41da4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182edcdb2481dbd",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5cec0182edcde9441de7",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182edce16911dc4",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182edce38b21dc7",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市市容环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

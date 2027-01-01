@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081819014ec3f01902f53519d6c8f",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/38692afe6b0b4b0ca17d4f4a6b375a51.docx",
+  "ossWordOfdPath": "prod/20240530/38692afe6b0b4b0ca17d4f4a6b375a51.ofd",
+  "ossWordOfdSize": 163200,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c6a944eed15d4cdb9a8f7fc9febff506",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区水资源管理条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a15d7259da70c4",
+   "title": "宁夏回族自治区水资源管理条例",
+   "gbrq": "2026-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819014ec3f01902f53519d6c8f",
+   "title": "宁夏回族自治区水资源管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e11f942003",
+   "title": "宁夏回族自治区水资源管理条例",
+   "gbrq": "2016-10-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b019045d9157b7fa8",
+   "title": "公告（修改〈宁夏回族自治区湿地保护条例〉等三件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019048ea35c409c1",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区湿地保护条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019045d906767f7c",
+   "title": "说明（修改〈宁夏回族自治区湿地保护条例〉等三件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019045d8fc98084b",
+   "title": "审议结果的报告（修改〈宁夏回族自治区湿地保护条例〉等三件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "宁夏回族自治区水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

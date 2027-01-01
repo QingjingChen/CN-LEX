@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817ddb1774017de17c77cd0f96",
+ "ossFile": {
+  "ossWordPath": "prod/20211208/190090bc829946be9fbdd9cd15593862.docx",
+  "ossWordOfdPath": "prod/20211208/190090bc829946be9fbdd9cd15593862.ofd",
+  "ossWordOfdSize": 172240,
+  "ossPdfPath": "prod/20211208/b96ba7b833f8485c8d1acba162a8b514.pdf",
+  "ossPdfOfdPath": "prod/20211208/b96ba7b833f8485c8d1acba162a8b514.ofd",
+  "ossPdfOfdSize": 5046200
+ },
+ "xgwj": [
+  {
+   "bbbs": "59f1fe7ce82d481dae6c44a4d3241c1c",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市大气污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06b3841970f91",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ddb1774017de17c77cd0f96",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2021-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612808bd4b4ab9",
+   "title": "绍兴市水资源保护条例",
+   "gbrq": "2016-10-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f6799de790f5b",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市水资源保护条例〉的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6799f7b10f0f",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市水资源保护条例〉的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6799ee360f31",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市水资源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6799c6640f27",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市水资源保护条例〉的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6799d6a90f5a",
+   "title": "绍兴市人民代表大会常务委员会关于修改〈绍兴市水资源保护条例〉的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6799cf050f03",
+   "title": "关于《杭州市西湖龙井茶保护管理条例》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绍兴市人民代表大会常务委员会",
+ "gbrq": "2021-12-08",
+ "sxrq": "2021-12-08",
+ "title": "绍兴市水资源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

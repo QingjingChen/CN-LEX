@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181842c261c018543dae81d4fad",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/f45b61db56ed4694ae329bf50756817e.docx",
+  "ossWordOfdPath": "prod/20221212/f45b61db56ed4694ae329bf50756817e.ofd",
+  "ossWordOfdSize": 138798,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c018543dae81d4fad",
+   "title": "包头市物业管理条例",
+   "gbrq": "2022-12-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612868629c2710",
+   "title": "包头市物业管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20186008ec7dc4c6d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20186008ee2da4c71",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40186008f008d4cbb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20186008f17e74c77",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20186008f2fcd4c7b",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2023-01-01",
+ "title": "包头市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

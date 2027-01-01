@@ -1,0 +1,65 @@
+{
+ "bbbs": "ff8081817cac3b2d017cbb8a231a16a0",
+ "ossFile": {
+  "ossWordPath": "prod/20201204/a91d91f70ceb4ff7a2a309a026c8e23a.doc",
+  "ossWordOfdPath": "prod/20201204/a91d91f70ceb4ff7a2a309a026c8e23a.ofd",
+  "ossWordOfdSize": 146525,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac3b2d017cbb8a26f316a5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb8a29c21683",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb8a28bf1682",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612826437968c5",
+   "title": "珠海经济特区安全生产条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612886c5c73e4d",
+   "title": "珠海市森林防火条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612830ae18743b",
+   "title": "珠海经济特区土地管理条例"
+  },
+  {
+   "bbbs": "2c90e5b9688824190168db6b89c60bd7",
+   "title": "珠海经济特区前山河流域管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2020-12-04",
+ "sxrq": "2020-12-04",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区安全生产条例》等四项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364da140183b6b1366f5b1f",
+ "ossFile": {
+  "ossWordPath": "prod/20220525/25277d53fb67414cb28709702c454f54.docx",
+  "ossWordOfdPath": "prod/20220525/25277d53fb67414cb28709702c454f54.ofd",
+  "ossWordOfdSize": 90190,
+  "ossPdfPath": "prod/20220525/e19062ac34324a158cd46299e6c57f12.pdf",
+  "ossPdfOfdPath": "prod/20220525/e19062ac34324a158cd46299e6c57f12.ofd",
+  "ossPdfOfdSize": 841502
+ },
+ "xgwj": [
+  {
+   "bbbs": "eb6a2d7ffce54bbd823a7e13cea24eb2",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省各级人民代表大会常务委员会人事任免条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019efc7614d231e4",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2026-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183b6b1366f5b1f",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2022-05-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282c179a6f26",
+   "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+   "gbrq": "2012-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189725ae841173f",
+   "title": "黔常备〔2022〕11号--《贵州省各级人民代表大会常务委员会人事任免条例修正案》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401897259fb511731",
+   "title": "黔常备〔2022〕11号--《贵州省各级人民代表大会人事任免条例修正案》法规文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189725ab8180394",
+   "title": "黔常备〔2022〕11号--关于《贵州省各级人民代表大会常务委员会人事任免条例修正案(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189725b01211742",
+   "title": "黔常备〔2022〕11号--贵州省人民代表大会法制委员会关于《贵州省各级人民代表大会常务委员会人事任免条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2022-05-25",
+ "sxrq": "2022-06-01",
+ "title": "贵州省各级人民代表大会常务委员会人事任免条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181968021090196af4ac0ee1672",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/ae7fa363795c4de1810d2f49be768350.docx",
+  "ossWordOfdPath": "prod/20250402/ae7fa363795c4de1810d2f49be768350.ofd",
+  "ossWordOfdSize": 108300,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1819e841e1efa",
+   "title": "阳泉市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181968021090196af4ac0ee1672",
+   "title": "阳泉市机动车和非道路移动机械排放污染防治条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196ccd227be4b4f",
+   "title": "阳泉市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ccd1ade24ac2",
+   "title": "关于批准《阳泉市机动车和非道路移动机械排放污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ccd1eb924aca",
+   "title": "《阳泉市机动车和非道路移动机械排放污染防治条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ccd1c3804ac5",
+   "title": "山西省人大法制委员会关于《阳泉市机动车和非道路移动机械排放污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ccd1d73c4b43",
+   "title": "阳泉市人大法制委员会《阳泉市机动车和非道路移动机械排放污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-05-01",
+ "title": "阳泉市机动车和非道路移动机械排放污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

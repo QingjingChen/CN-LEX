@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5b96c128b4c016c7627ffb40991",
+ "ossFile": {
+  "ossWordPath": "prod/20190709/6ffc7a864e384effae9ba34eb7840d17.docx",
+  "ossWordOfdPath": "prod/20190709/6ffc7a864e384effae9ba34eb7840d17.ofd",
+  "ossWordOfdSize": 137059,
+  "ossPdfPath": "prod/20190709/83678e44fd064e1082e73e1768286af1.pdf",
+  "ossPdfOfdPath": "prod/20190709/83678e44fd064e1082e73e1768286af1.ofd",
+  "ossPdfOfdSize": 313194
+ },
+ "xgwj": [
+  {
+   "bbbs": "157b16addc57483583c2e8511f790f76",
+   "title": "驻马店市人民代表大会常务委员会关于修改《驻马店市城市市容和环境卫生管理条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a080744f230f8e",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818190734f1d0190a45947726f71",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2024-07-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c7627ffb40991",
+   "title": "驻马店市山体保护条例",
+   "gbrq": "2019-07-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "驻马店市人民代表大会常务委员会",
+ "gbrq": "2019-07-09",
+ "sxrq": "2019-09-01",
+ "title": "驻马店市山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

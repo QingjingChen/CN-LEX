@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0ad08e0b61c6b",
+ "ossFile": {
+  "ossWordPath": "prod/20260807/f27f79bffdd64e9a8864fbfc12ad2090.docx",
+  "ossWordOfdPath": "prod/20260807/f27f79bffdd64e9a8864fbfc12ad2090.ofd",
+  "ossWordOfdSize": 123359,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0ad08e0b61c6b",
+   "title": "沈阳市林地建设保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176dc0c5dcd0898",
+   "title": "沈阳市林地建设保护条例",
+   "gbrq": "2020-12-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c87e86f4b82143f6a97d29f04b6436a1",
+   "title": "沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5dc29b4d5134809a9a4566b916445b5",
+   "title": "沈阳市人民代表大会常务委员会关于修改《沈阳市水污染防治条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f2a868d481874b47915d0a0effb093bb",
+   "title": "沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0868f2b9ab64d30b5f23a8749ae6d4c",
+   "title": "沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c5390a397220483d8e76df3a9f0729f6",
+   "title": "市人大法制委员会关于《沈阳市人民代表大会常务委员会关于修改〈沈阳市水污染防治条例〉等六部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沈阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-07",
+ "sxrq": "2026-08-15",
+ "title": "沈阳市林地建设保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

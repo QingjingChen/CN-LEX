@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816ea719d7016eb156fc05641f",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/9b64bf4b90f54fb384d60c1d698a0196.docx",
+  "ossWordOfdPath": "prod/20180930/9b64bf4b90f54fb384d60c1d698a0196.ofd",
+  "ossWordOfdSize": 125785,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "251cfe6662b14ec19df51c9219636114",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区实施〈中华人民共和国人民防空法〉办法》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b074ce81438fd",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ef5a243073361",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb156fc05641f",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f2aa103288",
+   "title": "广西壮族自治区水文条例",
+   "gbrq": "2007-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "广西壮族自治区水文条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281fe7e8616d",
+ "ossFile": {
+  "ossWordPath": "prod/20170929/5963c43766af47958b6874156b4295ea.doc",
+  "ossWordOfdPath": "prod/20170929/5963c43766af47958b6874156b4295ea.ofd",
+  "ossWordOfdSize": 135684,
+  "ossPdfPath": "prod/20170929/9b8451cc3cdc477ebd26ccd6356eca41.pdf",
+  "ossPdfOfdPath": "prod/20170929/9b8451cc3cdc477ebd26ccd6356eca41.ofd",
+  "ossPdfOfdSize": 171066
+ },
+ "xgwj": [
+  {
+   "bbbs": "4e8d3b2fb6f84166ad542d08f4d9ac6c",
+   "title": "黄山市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08a6cc4bf3a59",
+   "title": "齐云山风景名胜区保护管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281fe7e8616d",
+   "title": "齐云山风景名胜区保护管理条例",
+   "gbrq": "2017-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2017-09-29",
+ "sxrq": "2018-01-01",
+ "title": "齐云山风景名胜区保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

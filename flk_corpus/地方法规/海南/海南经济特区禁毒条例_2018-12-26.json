@@ -1,0 +1,77 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167f26ea01b4d80",
+ "ossFile": {
+  "ossWordPath": "prod/20181226/3b754c8e68dc499a9a9567ba48476f7b.docx",
+  "ossWordOfdPath": "prod/20181226/3b754c8e68dc499a9a9567ba48476f7b.ofd",
+  "ossWordOfdSize": 210296,
+  "ossPdfPath": "prod/20181226/8977a3cd887b40abacb49a576a945535.pdf",
+  "ossPdfOfdPath": "prod/20181226/8977a3cd887b40abacb49a576a945535.ofd",
+  "ossPdfOfdSize": 680657
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "2c90e5bb65c68cfd0167f26ea01b4d80",
+   "title": "海南经济特区禁毒条例",
+   "gbrq": "2018-12-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612804054845a6",
+   "title": "海南经济特区禁毒条例",
+   "gbrq": "2010-03-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180a82c470c0d04",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a82c583d0d0a",
+   "title": "关于《海南经济特区禁毒条例（修订草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a82c73730d16",
+   "title": "海南省人大法制委员会关于《海南经济特区禁毒条例（修订草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a82c65c20d10",
+   "title": "海南省人大法制委员会关于《海南经济特区禁毒条例（修订草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a82c23ff0cf8",
+   "title": "海南省人大常委会内务司法工作委员会关于《海南经济特区禁毒条例 （修订草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2018-12-26",
+ "sxrq": "2019-01-01",
+ "title": "海南经济特区禁毒条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

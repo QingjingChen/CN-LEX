@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181862eda2a018634fe590f1e76",
+ "ossFile": {
+  "ossWordPath": "prod/20221221/cb7083e4fe8c4d7da1cdda0174caacbb.docx",
+  "ossWordOfdPath": "prod/20221221/cb7083e4fe8c4d7da1cdda0174caacbb.ofd",
+  "ossWordOfdSize": 113228,
+  "ossPdfPath": "prod/20221221/cf77eca26c5f4e20a287bc4bfa9c18f1.pdf",
+  "ossPdfOfdPath": "prod/20221221/cf77eca26c5f4e20a287bc4bfa9c18f1.ofd",
+  "ossPdfOfdSize": 2016689
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818648e31d01864a4039bc010c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a4058fc0111",
+   "title": "关于《山东省华侨权益保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a4068460114",
+   "title": "山东省人大法制委员会关于《山东省华侨权益保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-12-21",
+ "sxrq": "2023-01-01",
+ "title": "山东省华侨权益保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

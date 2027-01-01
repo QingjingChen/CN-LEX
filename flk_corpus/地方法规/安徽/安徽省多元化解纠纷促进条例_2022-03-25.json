@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818073c95d0180746869ae1023",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/1576917436a74f48a4b46be89dce572c.docx",
+  "ossWordOfdPath": "prod/20220325/1576917436a74f48a4b46be89dce572c.ofd",
+  "ossWordOfdSize": 154993,
+  "ossPdfPath": "prod/20220325/8f01af6c44af4d89a40397b3001a4591.pdf",
+  "ossPdfOfdPath": "prod/20220325/8f01af6c44af4d89a40397b3001a4591.ofd",
+  "ossPdfOfdSize": 338916
+ },
+ "xgwj": [
+  {
+   "bbbs": "97a78dae95f8420a85b53aa037542ca4",
+   "title": "安徽省人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d1f5128ea21a7",
+   "title": "安徽省多元化解纠纷促进条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818073c95d0180746869ae1023",
+   "title": "安徽省多元化解纠纷促进条例",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ddb4ff873e6d",
+   "title": "安徽省多元化解纠纷促进条例",
+   "gbrq": "2018-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d368a3b300506",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e2885d7951d57",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省多元化解纠纷促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f09310193f79253265156",
+ "ossFile": {
+  "ossWordPath": "prod/20241121/f9d27fd42350431e93ef781982931460.docx",
+  "ossWordOfdPath": "prod/20241121/f9d27fd42350431e93ef781982931460.ofd",
+  "ossWordOfdSize": 176487,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01944db2c7aa4de2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944db3192b4df5",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市数字经济促进条例》的决定 ",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944db2f3d04deb",
+   "title": "关于《济南市数字经济促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944db306464df0",
+   "title": "济南市人民代表大会法制委员会关于《济南市数字经济促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2024-11-21",
+ "sxrq": "2025-01-01",
+ "title": "济南市数字经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182fddda5018316a69be4344b",
+ "ossFile": {
+  "ossWordPath": "prod/20220801/efb3dd21f74243f7a0b3b132a93215ee.docx",
+  "ossWordOfdPath": "prod/20220801/efb3dd21f74243f7a0b3b132a93215ee.ofd",
+  "ossWordOfdSize": 131223,
+  "ossPdfPath": "prod/20220801/274413d400d041f0b4e013bc096d0242.PDF",
+  "ossPdfOfdPath": "prod/20220801/274413d400d041f0b4e013bc096d0242.ofd",
+  "ossPdfOfdSize": 3274948
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818340093f018340c22d310081",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340093f018340c1a7f8007a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b47018340c1db8e0068",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818340069e018340c15c38006e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "围场满族蒙古族自治县人民代表大会",
+ "gbrq": "2022-08-01",
+ "sxrq": "2022-08-09",
+ "title": "围场满族蒙古族自治县立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

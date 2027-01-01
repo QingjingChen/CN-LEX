@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d170bdb018d1b59eb9a10e3",
+ "ossFile": {
+  "ossWordPath": "prod/20231220/c8e2d19046354311b7c0c4035adfd21a.docx",
+  "ossWordOfdPath": "prod/20231220/c8e2d19046354311b7c0c4035adfd21a.ofd",
+  "ossWordOfdSize": 168676,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "df0376c1f28a4dc88c409db41c675901",
+   "title": "西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2791fca46244a",
+   "title": "西宁市生态环境保护条例",
+   "gbrq": "2026-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d170bdb018d1b59eb9a10e3",
+   "title": "西宁市生态环境保护条例",
+   "gbrq": "2023-12-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e9d9cdf353bde",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e9d9ccb8e3bf4",
+   "title": "青海省人民代表大会常务委员会关于批准《西宁市生态环境保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e9d9cf57d3bf8",
+   "title": "关于《西宁市生态环境保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e9d9d1d9c3be6",
+   "title": "青海省人大环境资源保护委员会关于《西宁市生态环境保护条例》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e9d9d08f53d3b",
+   "title": "青海省人大环境资源保护委员会关于《西宁市生态环境保护条例》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": "2023-12-20",
+ "sxrq": "2024-01-01",
+ "title": "西宁市生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

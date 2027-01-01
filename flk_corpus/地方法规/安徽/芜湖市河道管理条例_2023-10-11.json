@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b81a500018b82dd11da0b60",
+ "ossFile": {
+  "ossWordPath": "prod/20231011/63d39f99818242898b9103e1237f2e94.docx",
+  "ossWordOfdPath": "prod/20231011/63d39f99818242898b9103e1237f2e94.ofd",
+  "ossWordOfdSize": 141290,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b9fd46f9c3fcb",
+   "title": "芜湖市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9fd40ab517a5",
+   "title": "关于批准《芜湖市河道管理条例》决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9fd4440c17a7",
+   "title": "关于《芜湖市河道管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9fd42da63fc8",
+   "title": "芜湖市河道管理条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9fd483ac3fcf",
+   "title": "审查意见的报告-芜湖市河道管理条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2023-10-11",
+ "sxrq": "2024-05-01",
+ "title": "芜湖市河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

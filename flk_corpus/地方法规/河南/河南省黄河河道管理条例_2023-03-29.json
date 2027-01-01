@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818187c29b140187c5f564a614e8",
+ "ossFile": {
+  "ossWordPath": "prod/20230329/e2754398cca24c3dad512864a55fd7c7.docx",
+  "ossWordOfdPath": "prod/20230329/e2754398cca24c3dad512864a55fd7c7.ofd",
+  "ossWordOfdSize": 173816,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360188004ce99b007a",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90188004cc5550f3f",
+   "title": "关于《河南省黄河河道管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90188004cb2b20f3c",
+   "title": "关于《河南省黄河河道管理条例（草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360188004c9e380071",
+   "title": "关于《河南省黄河河道管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2023-03-29",
+ "sxrq": "2023-07-01",
+ "title": "河南省黄河河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

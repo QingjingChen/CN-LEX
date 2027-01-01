@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808175265dd401756d9807443acd",
+ "ossFile": {
+  "ossWordPath": "prod/20200930/9b7cb92515a64ce89d092831c4725bc4.docx",
+  "ossWordOfdPath": "prod/20200930/9b7cb92515a64ce89d092831c4725bc4.ofd",
+  "ossWordOfdSize": 172420,
+  "ossPdfPath": "prod/20200930/26c08f7d033b492586505200646fc196.pdf",
+  "ossPdfOfdPath": "prod/20200930/26c08f7d033b492586505200646fc196.ofd",
+  "ossPdfOfdSize": 313998
+ },
+ "xgwj": [
+  {
+   "bbbs": "35bce2d1b081442ca8a2cfcf61e28f8e",
+   "title": "昆明市人民代表大会常务委员会关于废止和修改《昆明市九乡风景名胜区保护条例》等13件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a13d23c8554d17",
+   "title": "昆明市爱国卫生工作条例",
+   "gbrq": "2026-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd401756d9807443acd",
+   "title": "昆明市爱国卫生工作条例",
+   "gbrq": "2020-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2020-09-30",
+ "sxrq": "2020-12-01",
+ "title": "昆明市爱国卫生工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

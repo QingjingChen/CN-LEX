@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818454cda0018455341c85007e",
+ "ossFile": {
+  "ossWordPath": "prod/20200729/6e1e2948204344b4b0c274711b5bd5b9.doc",
+  "ossWordOfdPath": "prod/20200729/6e1e2948204344b4b0c274711b5bd5b9.ofd",
+  "ossWordOfdSize": 93578,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818454cf5f018455345a4b0081",
+   "title": "天津市人民代表大会常务委员会公告（第五十一号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018455346dd50084",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市海洋环境保护条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018455347d990088",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市海洋环境保护条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808175265dd40175f8e184c621ad",
+   "title": "天津市海洋环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2020-07-29",
+ "sxrq": "2020-07-29",
+ "title": "天津市人民代表大会常务委员会关于修改《天津市海洋环境保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

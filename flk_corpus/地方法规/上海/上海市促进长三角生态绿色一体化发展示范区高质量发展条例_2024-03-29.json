@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818e750aac018ef0c1393a2187",
+ "ossFile": {
+  "ossWordPath": "prod/20240329/9e4831c7912849f69d06bae163c568a1.docx",
+  "ossWordOfdPath": "prod/20240329/9e4831c7912849f69d06bae163c568a1.ofd",
+  "ossWordOfdSize": 188427,
+  "ossPdfPath": "prod/20240329/2fcd11b1b38c44259744361d2da80606.pdf",
+  "ossPdfOfdPath": "prod/20240329/2fcd11b1b38c44259744361d2da80606.ofd",
+  "ossPdfOfdSize": 494609
+ },
+ "xgwj": [
+  {
+   "bbbs": "d101cbf85d97453a85f29d1cce7bd1ac",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市妇女权益保障条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019319e11cf840df",
+   "title": "上海市促进长三角生态绿色一体化发展示范区高质量发展条例",
+   "gbrq": "2024-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750aac018ef0c1393a2187",
+   "title": "上海市促进长三角生态绿色一体化发展示范区高质量发展条例",
+   "gbrq": "2024-03-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018ff8093652643e",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff808e2e96434",
+   "title": "关于《上海市促进长三角生态绿色一体化发展示范区高质量发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff808f99c6439",
+   "title": "上海市人民代表大会法制委员会关于《上海市促进长三角生态绿色一体化发展示范区高质量发展条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018ff8090fc16d2f",
+   "title": "上海市人民代表大会法制委员会关于《上海市促进长三角生态绿色一体化发展示范区高质量发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff809221b643c",
+   "title": "上海市人民代表大会财政经济委员会关于《上海市促进长三角生态绿色一体化发展示范区高质量发展条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-03-29",
+ "sxrq": "2024-05-01",
+ "title": "上海市促进长三角生态绿色一体化发展示范区高质量发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

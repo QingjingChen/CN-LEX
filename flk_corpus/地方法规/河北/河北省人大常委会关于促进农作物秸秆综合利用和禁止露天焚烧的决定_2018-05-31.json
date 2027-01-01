@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff80808172b5f24f01732700a8c033ca",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/4535b9628c3a47629310eaee1f0a51a6.docx",
+  "ossWordOfdPath": "prod/20180531/4535b9628c3a47629310eaee1f0a51a6.ofd",
+  "ossWordOfdSize": 112306,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0196ee4cf234f",
+   "title": "河北省人民代表大会常务委员会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193d251eb6c3ce3",
+   "title": "河北省人民代表大会常务委员会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+   "gbrq": "2024-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b968882419016897395c3a0113",
+   "title": "河北省人民代表大会常务委员会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f01732700a8c033ca",
+   "title": "河北省人大常委会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+   "gbrq": "2018-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281a34105b2b",
+   "title": "河北省人民代表大会常务委员会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+   "gbrq": "2015-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017bf828522a15b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf8285fe415ea",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf82855b315e7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf82862cb15b9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "河北省人大常委会关于促进农作物秸秆综合利用和禁止露天焚烧的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

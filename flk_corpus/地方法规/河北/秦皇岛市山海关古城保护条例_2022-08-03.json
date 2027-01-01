@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182fdda2a01831601f0002b59",
+ "ossFile": {
+  "ossWordPath": "prod/20220803/8ae8f147a55049c59d48c769f96f78b8.docx",
+  "ossWordOfdPath": "prod/20220803/8ae8f147a55049c59d48c769f96f78b8.ofd",
+  "ossWordOfdSize": 148157,
+  "ossPdfPath": "prod/20220803/1dfc7d0d1a11433b84781d8fcf1e4088.pdf",
+  "ossPdfOfdPath": "prod/20220803/1dfc7d0d1a11433b84781d8fcf1e4088.ofd",
+  "ossPdfOfdSize": 209569
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818183400b470183410d8e9800ad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b470183410cfdaf00a2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b470183410d4a9900a7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818183400b470183410d28e000a3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2022-08-03",
+ "sxrq": "2022-09-01",
+ "title": "秦皇岛市山海关古城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364da140183c660e16c1532",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/9157378f9f11411aa679ec7fc0ad4444.docx",
+  "ossWordOfdPath": "prod/20220929/9157378f9f11411aa679ec7fc0ad4444.ofd",
+  "ossWordOfdSize": 129708,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183cb64cada35ed",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cb64d62b35ed",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cb64ede335f2",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cb64e25635f2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2023-01-01",
+ "title": "广东省版权条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

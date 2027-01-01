@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081819c46f9bb019cb2c8ab521c16",
+ "ossFile": {
+  "ossWordPath": "prod/20251208/e42bf2fd2a914b728ba16f1299af906d.docx",
+  "ossWordOfdPath": "prod/20251208/e42bf2fd2a914b728ba16f1299af906d.ofd",
+  "ossWordOfdSize": 157790,
+  "ossPdfPath": "prod/20251208/5ae6e908a58d4b1ab4bc0fddc2a6749f.pdf",
+  "ossPdfOfdPath": "prod/20251208/5ae6e908a58d4b1ab4bc0fddc2a6749f.ofd",
+  "ossPdfOfdSize": 835678
+ },
+ "xgwj": [
+  {
+   "bbbs": "93c29febd88f4535a9486bb9c6acb41b",
+   "title": "大同市人民代表大会常务委员会关于修改《大同市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a1a942cf5f2812",
+   "title": "大同市生活垃圾分类管理条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819c46f9bb019cb2c8ab521c16",
+   "title": "大同市生活垃圾分类管理条例",
+   "gbrq": "2025-12-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a08c57eb2223412d91f93be907b54e11",
+   "title": "大同市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d45965b986141508f0a8634c755dd4e",
+   "title": "山西省人民代表大会常务委员会关于批准《大同市生活垃圾分类管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0d2323497d64a6c9ee7a017c98b7c05",
+   "title": "关于《大同市生活垃圾分类管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9927b7a2c9134c4d9e10f2e1dc11ec2e",
+   "title": "山西省人大法制委员会关于《大同市生活垃圾分类管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "564ed992ef96414388b3590df3405a66",
+   "title": "大同市人民代表大会法制委员会关于《大同市生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2025-12-08",
+ "sxrq": "2026-05-01",
+ "title": "大同市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

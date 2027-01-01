@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818188c8b06b0188dd0b283c4b9b",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/6add35f60fb94518b02a8d87b6428ddc.docx",
+  "ossWordOfdPath": "prod/20230531/6add35f60fb94518b02a8d87b6428ddc.ofd",
+  "ossWordOfdSize": 215563,
+  "ossPdfPath": "prod/20230531/86bc85167fd84a35a76ee976bbbd29a3.pdf",
+  "ossPdfOfdPath": "prod/20230531/86bc85167fd84a35a76ee976bbbd29a3.ofd",
+  "ossPdfOfdSize": 371705
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0188dd0b283c4b9b",
+   "title": "福建省消防条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f5efe83634",
+   "title": "福建省消防条例",
+   "gbrq": "2012-12-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7430b01893db4f5ac0f59",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893db509ec0f42",
+   "title": "关于《福建省消防条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01893db53b400f0f",
+   "title": "关于《福建省消防条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893db5660a0f4b",
+   "title": "关于《福建省消防条例（修订草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01893db551f40f11",
+   "title": "关于《福建省消防条例（修订草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893db521800f43",
+   "title": "关于《福建省消防条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-09-01",
+ "title": "福建省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

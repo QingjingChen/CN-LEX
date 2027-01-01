@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808081749157b20174a0657f220879",
+ "ossFile": {
+  "ossWordPath": "prod/20200715/eab1004267e442faa47a0b9985b1c9b5.docx",
+  "ossWordOfdPath": "prod/20200715/eab1004267e442faa47a0b9985b1c9b5.ofd",
+  "ossWordOfdSize": 153476,
+  "ossPdfPath": "prod/20200715/a935e4e1ac1d4d8a91f33d22dff1883e.pdf",
+  "ossPdfOfdPath": "prod/20200715/a935e4e1ac1d4d8a91f33d22dff1883e.ofd",
+  "ossPdfOfdSize": 288069
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c34eb46f45433",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c34eb287f542e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c34eb2ab754a9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c34eb1c3054a3",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c34eb369e5431",
+   "title": "云常备（2020）38号云南省红河哈尼族彝族自治州多元化解矛盾纠纷促进条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "红河哈尼族彝族自治州人民代表大会",
+ "gbrq": "2020-07-15",
+ "sxrq": "2020-08-01",
+ "title": "云南省红河哈尼族彝族自治州多元化解矛盾纠纷促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

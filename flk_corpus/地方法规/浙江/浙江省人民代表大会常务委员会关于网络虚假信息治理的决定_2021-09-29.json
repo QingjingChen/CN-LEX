@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817c92ddac017ca1caa5ef78a2",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/11b908adb5fe44e0aa54b7169912dfa3.docx",
+  "ossWordOfdPath": "prod/20210929/11b908adb5fe44e0aa54b7169912dfa3.ofd",
+  "ossWordOfdSize": 122840,
+  "ossPdfPath": "prod/20210929/2d67ff6bf1704b469b00f6c8fd31906d.pdf",
+  "ossPdfOfdPath": "prod/20210929/2d67ff6bf1704b469b00f6c8fd31906d.ofd",
+  "ossPdfOfdSize": 991540
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ca64f37017ca73ef9a0012c",
+   "title": "浙江省人民代表大会常务委员会关于网络虚假信息治理的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca64f37017ca73f05330132",
+   "title": "关于《浙江省人民代表大会常务委员会 关于网络虚假信息治理的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca64f37017ca73f069e0136",
+   "title": "关于《浙江省人民代表大会常务委员会关于网络 虚假信息治理的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "浙江省人民代表大会常务委员会关于网络虚假信息治理的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

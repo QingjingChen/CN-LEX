@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818182ee3ce70182f2d1b98a0ef2",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/ae64b580e38642649857116a9df60052.docx",
+  "ossWordOfdPath": "prod/20220804/ae64b580e38642649857116a9df60052.ofd",
+  "ossWordOfdSize": 153239,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "987399339c63496fa772b4e26ac88034",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市员工工资支付条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc4885b332ea9",
+   "title": "深圳市员工工资支付条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee3ce70182f2d1b98a0ef2",
+   "title": "深圳市员工工资支付条例",
+   "gbrq": "2022-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019b733a5d9e0782",
+   "title": "深圳市员工工资支付条例",
+   "gbrq": "2019-08-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284250d901d1",
+   "title": "深圳市员工工资支付条例",
+   "gbrq": "2009-10-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2d03a7bf7ee74878a9df8ae97a0cd6d1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f6dcf1062288499182f14f6672c7c681",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b12c501b59b4b1493a5b7aa998788cd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29ee5b902259488faddc54a427195199",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad54eee5a8f647f3a75e3aecb6ae5b4d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e51e3d01bd0f4dcf8ea989659d006d71",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-08-04",
+ "title": "深圳市员工工资支付条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

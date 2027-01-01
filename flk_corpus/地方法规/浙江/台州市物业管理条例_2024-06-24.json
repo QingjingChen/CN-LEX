@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181907351a501907c9c00476049",
+ "ossFile": {
+  "ossWordPath": "prod/20240624/55d8cfc2c4e4497996d95bcbd9795ab7.docx",
+  "ossWordOfdPath": "prod/20240624/55d8cfc2c4e4497996d95bcbd9795ab7.ofd",
+  "ossWordOfdSize": 218040,
+  "ossPdfPath": "prod/20240624/b2caac0ae98a4cfcb67763a234c9f359.pdf",
+  "ossPdfOfdPath": "prod/20240624/b2caac0ae98a4cfcb67763a234c9f359.ofd",
+  "ossPdfOfdSize": 372654
+ },
+ "xgwj": [
+  {
+   "bbbs": "216c3778eb594271abc8887170577a6f",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dce11a3f83c5c",
+   "title": "台州市物业管理条例",
+   "gbrq": "2026-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907351a501907c9c00476049",
+   "title": "台州市物业管理条例",
+   "gbrq": "2024-06-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178f864108c43ea",
+   "title": "台州市物业管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019584d2485f7545",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市长潭水库饮用水水源保护条例》等两件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019584d21ed255e0",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市长潭水库饮用水水源保护条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019584d2248055e2",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市长潭水库饮用水水源保护条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019584d2353f7538",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市长潭水库饮用水水源保护条例》等两件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019584d23fc255ee",
+   "title": "台州市人民代表大会常务委员会关于修改《台州市长潭水库饮用水水源保护条例》等两件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019584d23a03753d",
+   "title": "关于《杭州老字号传承与发展条例》等十件报批的地方性法规、单行条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "台州市人民代表大会常务委员会",
+ "gbrq": "2024-06-24",
+ "sxrq": "2024-06-24",
+ "title": "台州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

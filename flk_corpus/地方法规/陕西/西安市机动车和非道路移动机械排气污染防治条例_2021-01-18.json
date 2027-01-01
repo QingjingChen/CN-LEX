@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808177e75f8801784a31ff266b21",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/c3bd7e2cc46543099ed67b49520ad405.doc",
+  "ossWordOfdPath": "prod/20210118/c3bd7e2cc46543099ed67b49520ad405.ofd",
+  "ossWordOfdSize": 154842,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feebfbf8a1996",
+   "title": "西安市机动车和非道路移动机械排气污染防治条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019448cc6c407fd7",
+   "title": "西安市机动车和非道路移动机械排气污染防治条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f8801784a31ff266b21",
+   "title": "西安市机动车和非道路移动机械排气污染防治条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128495dde085a",
+   "title": "西安市机动车和非道路移动机械排气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-04-01",
+ "title": "西安市机动车和非道路移动机械排气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

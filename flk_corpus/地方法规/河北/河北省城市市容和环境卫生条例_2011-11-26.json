@@ -1,0 +1,86 @@
+{
+ "bbbs": "4028abcc612777930161284a72d30956",
+ "ossFile": {
+  "ossWordPath": "prod/20111126/de298b4c46724729be554a2e0a469ce6.docx",
+  "ossWordOfdPath": "prod/20111126/de298b4c46724729be554a2e0a469ce6.ofd",
+  "ossWordOfdSize": 192369,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce0ed018cce0179ae3426",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0196e30833d7f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018ca4f3af7c694f",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f4ece97463582",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284a72d30956",
+   "title": "河北省城市市容和环境卫生条例",
+   "gbrq": "2011-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c018097251c4c00ed",
+   "title": "公告（第49号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a57018097252d8d01a8",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f23601809724fb2800ce",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a5701809724e6fe01a2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2011-11-26",
+ "sxrq": "2011-11-26",
+ "title": "河北省城市市容和环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

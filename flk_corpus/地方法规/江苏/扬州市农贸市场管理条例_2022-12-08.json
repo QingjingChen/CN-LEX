@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181857bca5e0185852b8a8716ae",
+ "ossFile": {
+  "ossWordPath": "prod/20221208/ed0e4b2fba6447cc8a70480b8481ba49.doc",
+  "ossWordOfdPath": "prod/20221208/ed0e4b2fba6447cc8a70480b8481ba49.ofd",
+  "ossWordOfdSize": 150600,
+  "ossPdfPath": "prod/20221208/094b1ed5e3db4f099b57596a89859b53.PDF",
+  "ossPdfOfdPath": "prod/20221208/094b1ed5e3db4f099b57596a89859b53.ofd",
+  "ossPdfOfdSize": 4644543
+ },
+ "xgwj": [
+  {
+   "bbbs": "b57d1e38cec24e0bba667fcdf593dea5",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018a2530f4df1738",
+   "title": "扬州市农贸市场管理条例",
+   "gbrq": "2023-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bca5e0185852b8a8716ae",
+   "title": "扬州市农贸市场管理条例",
+   "gbrq": "2022-12-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016bb749c6402d43",
+   "title": "扬州市农贸市场管理条例",
+   "gbrq": "2019-06-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181858636c601858f9f46ea0271",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市农贸市场管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858f9e8e690275",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市农贸市场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858f9f5f72028a",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市农贸市场管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858f9f8abf027b",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市农贸市场管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858f9f77c1028d",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市农贸市场管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2022-12-08",
+ "sxrq": "2022-12-08",
+ "title": "扬州市农贸市场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

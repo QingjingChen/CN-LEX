@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016eba2470d06136",
+ "ossFile": {
+  "ossWordPath": "prod/20150528/a83d8041f3054d3683644d90df9e39a2.docx",
+  "ossWordOfdPath": "prod/20150528/a83d8041f3054d3683644d90df9e39a2.ofd",
+  "ossWordOfdSize": 128552,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fc0f3b7017fd50953f60966",
+   "title": "陕西省产品质量监督管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eba2470d06136",
+   "title": "陕西省产品质量监督管理条例",
+   "gbrq": "2015-05-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2015-05-28",
+ "sxrq": "2015-05-28",
+ "title": "陕西省产品质量监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

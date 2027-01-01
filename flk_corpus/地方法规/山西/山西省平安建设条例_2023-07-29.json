@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818a1cb546018a5f776d331b28",
+ "ossFile": {
+  "ossWordPath": "prod/20230729/3ebd6f9ca4284848b330c15704c787cb.docx",
+  "ossWordOfdPath": "prod/20230729/3ebd6f9ca4284848b330c15704c787cb.ofd",
+  "ossWordOfdSize": 152626,
+  "ossPdfPath": "prod/20230729/00cf356698be4cecb36890f977388dec.pdf",
+  "ossPdfOfdPath": "prod/20230729/00cf356698be4cecb36890f977388dec.ofd",
+  "ossPdfOfdSize": 3120908
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018bd7302d463226",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bd72fc8315ad8",
+   "title": "山西省平安建设条例草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bd72f98ce5afa",
+   "title": "山西省平安建设条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-07-29",
+ "sxrq": "2023-09-01",
+ "title": "山西省平安建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

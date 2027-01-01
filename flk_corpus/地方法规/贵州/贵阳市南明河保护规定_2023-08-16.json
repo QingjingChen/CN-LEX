@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a1cb709018a8dd278ae29ee",
+ "ossFile": {
+  "ossWordPath": "prod/20230816/3a2935dacf9e4595bb02b813ad93eed8.docx",
+  "ossWordOfdPath": "prod/20230816/3a2935dacf9e4595bb02b813ad93eed8.ofd",
+  "ossWordOfdSize": 131378,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b95594ef01046",
+   "title": "贵阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9558dc641041",
+   "title": "贵州省人民代表大会常务委员会关于批准《贵阳市南明河保护规定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b95592142381a",
+   "title": "关于《贵阳市南明河保护规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b955908583831",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市南明河保护规定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b955966091048",
+   "title": "关于《贵阳市南明河保护规定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2023-08-16",
+ "sxrq": "2023-12-01",
+ "title": "贵阳市南明河保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

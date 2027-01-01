@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286aa3f32931",
+ "ossFile": {
+  "ossWordPath": "prod/20120429/16f0d777657f4e5e9f29cb26fa1d3302.docx",
+  "ossWordOfdPath": "prod/20120429/16f0d777657f4e5e9f29cb26fa1d3302.ofd",
+  "ossWordOfdSize": 139840,
+  "ossPdfPath": "prod/20120429/c60a40621a2e48ae9310d5edb437b04f.pdf",
+  "ossPdfOfdPath": "prod/20120429/c60a40621a2e48ae9310d5edb437b04f.ofd",
+  "ossPdfOfdSize": 2435010
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b2dcc0182236b2b51265e",
+   "title": "武汉市公共场所治安管理规定",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286aa3f32931",
+   "title": "武汉市公共场所治安管理规定",
+   "gbrq": "2012-04-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2012-04-29",
+ "sxrq": "2012-04-29",
+ "title": "武汉市公共场所治安管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

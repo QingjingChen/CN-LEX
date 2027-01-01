@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a080710edf7160",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/fb1e0728057a4ce4847683f280159e0d.docx",
+  "ossWordOfdPath": "prod/20260811/fb1e0728057a4ce4847683f280159e0d.ofd",
+  "ossWordOfdSize": 189763,
+  "ossPdfPath": "prod/20260811/df4b42c4c46a4349b45e36bf58c46c0d.PDF",
+  "ossPdfOfdPath": "prod/20260811/df4b42c4c46a4349b45e36bf58c46c0d.ofd",
+  "ossPdfOfdSize": 8118555
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a080710edf7160",
+   "title": "徐州市生活垃圾管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301758832722d5544",
+   "title": "徐州市生活垃圾管理条例",
+   "gbrq": "2020-10-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f2bfe2d5360c4b65b192619c51c14c4d",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd8a240adf904ce9903808dca6a2ae83",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac50a807c3e7461783a2c0d15096c132",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51e84a298a6e48a5a1b3be455c2cd8ea",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60fd1015171a4a63b0897d774d0c06fd",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "徐州市生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

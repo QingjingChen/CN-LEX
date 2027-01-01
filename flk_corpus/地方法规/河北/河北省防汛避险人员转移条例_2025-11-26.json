@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819aedd63e019b1ff4c20f4511",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/867df182eb114363bfd5ea6315a2b232.docx",
+  "ossWordOfdPath": "prod/20251126/867df182eb114363bfd5ea6315a2b232.ofd",
+  "ossWordOfdSize": 188651,
+  "ossPdfPath": "prod/20251126/42fea0a496fe46e9b484ba8ce83a7deb.pdf",
+  "ossPdfOfdPath": "prod/20251126/42fea0a496fe46e9b484ba8ce83a7deb.ofd",
+  "ossPdfOfdSize": 1605881
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b1ff4c20f4511",
+   "title": "河北省防汛避险人员转移条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d170a71018d5ebbe3bf7dea",
+   "title": "河北省防汛避险人员转移条例",
+   "gbrq": "2024-01-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "160e8aa809bb4fb9860bbe18753eeab5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "578d91cfb0994c1187266bb7f38817ab",
+   "title": "关于《河北省防汛避险人员转移条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "89cfec6b1a2d4da3a45e6ab9db5e3316",
+   "title": "关于《河北省防汛避险人员转移条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-11-26",
+ "title": "河北省防汛避险人员转移条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

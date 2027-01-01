@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612803ad424557",
+ "ossFile": {
+  "ossWordPath": "prod/20070921/31bff8c5e4c142d7a7a617568bab2881.docx",
+  "ossWordOfdPath": "prod/20070921/31bff8c5e4c142d7a7a617568bab2881.ofd",
+  "ossWordOfdSize": 143810,
+  "ossPdfPath": "prod/20070921/a854bbc18d27473dbb2de15307a4891e.pdf",
+  "ossPdfOfdPath": "prod/20070921/a854bbc18d27473dbb2de15307a4891e.ofd",
+  "ossPdfOfdSize": 2331136
+ },
+ "xgwj": [
+  {
+   "bbbs": "c74d55bce1294a308424a11b45bbb31c",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ac8a1eb249c",
+   "title": "江西省科学技术普及条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612803ad424557",
+   "title": "江西省科学技术普及条例",
+   "gbrq": "2007-09-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2007-09-21",
+ "sxrq": "2007-12-01",
+ "title": "江西省科学技术普及条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

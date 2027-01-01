@@ -1,0 +1,57 @@
+{
+ "bbbs": "9e0c6d876b75437e9839e4ad6328e6c8",
+ "ossFile": {
+  "ossWordPath": "prod/20240329/edc3a89c98be4013b06b64fb89f95a89.docx",
+  "ossWordOfdPath": "prod/20240329/edc3a89c98be4013b06b64fb89f95a89.ofd",
+  "ossWordOfdSize": 46591,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f05cf6a5d65a3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f05cf4018659e",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f05cf25b664e7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817c7932cd017c8319d4a437f5",
+   "title": "北京市机动车停车条例"
+  },
+  {
+   "bbbs": "ff808081713927d101717683ae8d49bd",
+   "title": "北京市物业管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2024-03-29",
+ "sxrq": "2024-03-29",
+ "title": "北京市人民代表大会常务委员会关于修改《北京市机动车停车条例》等二部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

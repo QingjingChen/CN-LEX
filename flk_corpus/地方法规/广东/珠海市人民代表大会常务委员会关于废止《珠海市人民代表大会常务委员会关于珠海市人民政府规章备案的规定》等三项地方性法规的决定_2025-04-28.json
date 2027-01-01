@@ -1,0 +1,77 @@
+{
+ "bbbs": "b0d49e05e6ab4a4d96b6e975a42f874d",
+ "ossFile": {
+  "ossWordPath": "prod/20250428/e997d652233848ad894fb2509c7a5bc0.docx",
+  "ossWordOfdPath": "prod/20250428/e997d652233848ad894fb2509c7a5bc0.ofd",
+  "ossWordOfdSize": 41379,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001973e71335e147e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401973e7147e50db8",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01973e71202f160a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401973e715b390dbc",
+   "title": "废止决定草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401973e716fd50dbf",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816fbc57c101709a5c1f382977",
+   "title": "珠海市人民代表大会常务委员会关于依法全力做好新型冠状病毒肺炎疫情防控工作的决定"
+  },
+  {
+   "bbbs": "4028abcc6127779301612829c2d06ca2",
+   "title": "珠海市人民代表大会常务委员会关于珠海市人民政府规章备案的规定"
+  },
+  {
+   "bbbs": "4028abcc612777930161283076ac73fe",
+   "title": "珠海市人民代表大会代表建议、批评和意见办理规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-04-28",
+ "sxrq": "2025-04-28",
+ "title": "珠海市人民代表大会常务委员会关于废止《珠海市人民代表大会常务委员会关于珠海市人民政府规章备案的规定》等三项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818e750aac018eb66a4e0247b8",
+ "ossFile": {
+  "ossWordPath": "prod/20240326/7dc778f4d18a436b926192f880a259f5.docx",
+  "ossWordOfdPath": "prod/20240326/7dc778f4d18a436b926192f880a259f5.ofd",
+  "ossWordOfdSize": 187467,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60f1037c033744598896fb331857f371",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省渭河保护条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a15dd2041f778a",
+   "title": "陕西省地下水条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750aac018eb66a4e0247b8",
+   "title": "陕西省地下水条例",
+   "gbrq": "2024-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e919ed286d",
+   "title": "陕西省地下水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018ebb812b8c42fb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ecbcd3e544c3c",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省地下水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ebb811e3742f5",
+   "title": "《陕西省地下水条例等三部地方性法规》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ebb81185442b6",
+   "title": "《陕西省地下水条例等三部地方性法规》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2024-03-26",
+ "sxrq": "2024-03-26",
+ "title": "陕西省地下水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

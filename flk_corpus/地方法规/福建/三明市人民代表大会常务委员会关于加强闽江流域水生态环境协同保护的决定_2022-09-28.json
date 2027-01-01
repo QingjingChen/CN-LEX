@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844232f701844f8766a13530",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/ecadc6ffaebd471c98fe3f9eb08f41c8.docx",
+  "ossWordOfdPath": "prod/20220928/ecadc6ffaebd471c98fe3f9eb08f41c8.ofd",
+  "ossWordOfdSize": 77340,
+  "ossPdfPath": "prod/20220928/1642778adcea48daafe802ed51cb43ef.pdf",
+  "ossPdfOfdPath": "prod/20220928/1642778adcea48daafe802ed51cb43ef.ofd",
+  "ossPdfOfdSize": 176134
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d40184657bd9c41145",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d40184657be9891148",
+   "title": "福建省人民代表大会常务委员会关于批准福州、泉州、三明、莆田、南平、龙岩、宁德市人民代表大会常务委员会关于加强闽江流域水生态环境协同保护的决定的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d0184657bf9560c84",
+   "title": "关于《三明市人民代表大会常务委员会关于加强闽江流域水生态环境协同保护的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d0184657c09200c87",
+   "title": "关于福州、泉州、三明、莆田、南平、龙岩、宁德市人民代表大会常务委员会关于加强闽江流域水生态环境协同保护的决定审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-09-28",
+ "title": "三明市人民代表大会常务委员会关于加强闽江流域水生态环境协同保护的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

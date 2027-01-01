@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819b697249019bda5fc4cd6f6b",
+ "ossFile": {
+  "ossWordPath": "prod/20251211/f0d757016e6f408381a9915356a297b4.docx",
+  "ossWordOfdPath": "prod/20251211/f0d757016e6f408381a9915356a297b4.ofd",
+  "ossWordOfdSize": 153526,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9a6f817895d34394b5c1d6dee314f123",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "553a0897b4004419828edb85393d2e84",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "85ea59091d184ae8b371bb74f8893684",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca04b43081db442fa97435e2179b06df",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "72fed27e0cb7495bb3454e8969a42d53",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fee341c833f548fe8a9f8647f4402416",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "韶关市人民代表大会常务委员会",
+ "gbrq": "2025-12-11",
+ "sxrq": "2026-05-01",
+ "title": "韶关市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

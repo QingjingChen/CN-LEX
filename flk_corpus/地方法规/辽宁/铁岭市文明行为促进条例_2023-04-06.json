@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818187c29b500187cb684866254b",
+ "ossFile": {
+  "ossWordPath": "prod/20230406/665591a01aae4fb18101d2dd71ef4856.docx",
+  "ossWordOfdPath": "prod/20230406/665591a01aae4fb18101d2dd71ef4856.ofd",
+  "ossWordOfdSize": 220124,
+  "ossPdfPath": "prod/20230406/c76248eba7ca45b89781dc0e70b313c7.pdf",
+  "ossPdfOfdPath": "prod/20230406/c76248eba7ca45b89781dc0e70b313c7.ofd",
+  "ossPdfOfdSize": 646357
+ },
+ "xgwj": [
+  {
+   "bbbs": "65e9148d2aa849da9e756090246a866b",
+   "title": "铁岭市人民代表大会常务委员会关于修改《铁岭市城市市容和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a0d833ba8a7ee4",
+   "title": "铁岭市文明行为促进条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500187cb684866254b",
+   "title": "铁岭市文明行为促进条例",
+   "gbrq": "2023-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed55018814738d5b0651",
+   "title": "《铁岭市文明行为促进条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018814733299064c",
+   "title": "铁岭市文明行为促进条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201881473620a0652",
+   "title": "《铁岭市文明行为促进条例》起草工作的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018814734e2106b2",
+   "title": "《铁岭市文明行为促进条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018814739d3006be",
+   "title": "铁岭市文明行为促进条例审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铁岭市人民代表大会常务委员会",
+ "gbrq": "2023-04-06",
+ "sxrq": "2023-05-01",
+ "title": "铁岭市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

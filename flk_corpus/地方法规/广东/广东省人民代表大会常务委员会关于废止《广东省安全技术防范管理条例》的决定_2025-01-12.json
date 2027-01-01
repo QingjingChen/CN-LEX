@@ -1,0 +1,61 @@
+{
+ "bbbs": "a296a13f1cfe4b5d98739af4020bedc8",
+ "ossFile": {
+  "ossWordPath": "prod/20250112/b6ad0d8f93254a0481480676e03a2ca7.docx",
+  "ossWordOfdPath": "prod/20250112/b6ad0d8f93254a0481480676e03a2ca7.ofd",
+  "ossWordOfdSize": 29107,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818197af9ccc0197f7757a982547",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197f775a6167617",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197f775bb4f7ccc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197f775902a7613",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284ff1330fbd",
+   "title": "广东省安全技术防范管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-01-12",
+ "sxrq": "2025-01-12",
+ "title": "广东省人民代表大会常务委员会关于废止《广东省安全技术防范管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

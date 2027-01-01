@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282d1b55704e",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/866b7a7ad2324953ae9107f2c0328ce4.docx",
+  "ossWordOfdPath": "prod/20171130/866b7a7ad2324953ae9107f2c0328ce4.ofd",
+  "ossWordOfdSize": 110230,
+  "ossPdfPath": "prod/20171130/fef3d75da28340cf89671af1db19b7b2.pdf",
+  "ossPdfOfdPath": "prod/20171130/fef3d75da28340cf89671af1db19b7b2.ofd",
+  "ossPdfOfdSize": 4629459
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab1e548cc0384ba88b2cde64ea97a3ed",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a064f13c2709a9",
+   "title": "浙江省公益林和森林公园条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282d1b55704e",
+   "title": "浙江省公益林和森林公园条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-03-12",
+ "title": "浙江省公益林和森林公园条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

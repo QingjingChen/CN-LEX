@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff808181927f127601966639b9c174a6",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/116d1a9e8167478a8ffaa56ca49bab47.docx",
+  "ossWordOfdPath": "prod/20250326/116d1a9e8167478a8ffaa56ca49bab47.ofd",
+  "ossWordOfdSize": 134252,
+  "ossPdfPath": "prod/20250326/a9512f764a8c44a2827916a0a707c114.pdf",
+  "ossPdfOfdPath": "prod/20250326/a9512f764a8c44a2827916a0a707c114.ofd",
+  "ossPdfOfdSize": 267705
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601966639b9c174a6",
+   "title": "福建省农业机械管理条例",
+   "gbrq": "2025-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178fcfb48874bc8",
+   "title": "福建省农业机械管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285fe9d21f12",
+   "title": "福建省农业机械管理条例",
+   "gbrq": "2005-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019674c21ee60af0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c1cab30a68",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省农业机械管理条例》《福建省道路运输条例》两项地方性法规的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197f8b0082c268a",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省农业机械管理条例》《福建省道路运输条例》两项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c226ba0a9e",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c233bd0af7",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c22b620af3",
+   "title": "关于《〈福建省农业机械管理条例〉〈福建省道路运输条例〉两项地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-03-26",
+ "title": "福建省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

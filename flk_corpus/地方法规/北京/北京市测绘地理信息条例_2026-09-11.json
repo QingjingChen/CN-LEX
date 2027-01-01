@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a0d27b8a3e6f8e",
+ "ossFile": {
+  "ossWordPath": "prod/20260911/ae25a6a4888f456093ee254b8b0d033b.docx",
+  "ossWordOfdPath": "prod/20260911/ae25a6a4888f456093ee254b8b0d033b.ofd",
+  "ossWordOfdSize": 187555,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9e772ab0609a43c5895f1e802311a899",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a7eee262820f4840a8826de5b849f6a7",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "41b5f15b1f08488893581594c303a4c7",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31667d47db414df3be5e0ba43db45b90",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3094e26300494f9b90566f4063cbdb77",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2e5ac9158eea4ca788372e5a055c823d",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-09-11",
+ "sxrq": "2027-01-01",
+ "title": "北京市测绘地理信息条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,105 @@
+{
+ "bbbs": "ff8081817cbadfae017ccc1716115782",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/e833b829a38a487688c0691b5967ee58.docx",
+  "ossWordOfdPath": "prod/20210930/e833b829a38a487688c0691b5967ee58.ofd",
+  "ossWordOfdSize": 190988,
+  "ossPdfPath": "prod/20210930/71d456a633944af68f3d1f067684c95c.pdf",
+  "ossPdfOfdPath": "prod/20210930/71d456a633944af68f3d1f067684c95c.ofd",
+  "ossPdfOfdSize": 969850
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017ccc1716115782",
+   "title": "海南省矿产资源管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f01730d5bad8f2678",
+   "title": "海南省矿产资源管理条例",
+   "gbrq": "2020-06-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd01668b198e6c0659",
+   "title": "海南省矿产资源管理条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612869edb42882",
+   "title": "海南省矿产资源管理条例",
+   "gbrq": "2012-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d2c071a4c2f7a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2c0721a02f7c",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a6e085800535",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2c070cd02f79",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2c0704c92f76",
+   "title": "矿产资源审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2c06fe79223a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e99a868fe044b",
+   "title": "矿产资源审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省矿产资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

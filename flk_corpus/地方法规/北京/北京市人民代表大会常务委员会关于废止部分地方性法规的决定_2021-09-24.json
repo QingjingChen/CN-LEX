@@ -1,0 +1,65 @@
+{
+ "bbbs": "ff8081817be7bfc9017c9b42adb8073a",
+ "ossFile": {
+  "ossWordPath": "prod/20210924/d770ca7c5a0e47adb2e89725404740c1.docx",
+  "ossWordOfdPath": "prod/20210924/d770ca7c5a0e47adb2e89725404740c1.ofd",
+  "ossWordOfdSize": 30272,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c9b42c6b2079b",
+   "title": "废止公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b42b6360740",
+   "title": "废止和修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b42b407073f",
+   "title": "废止和修改审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96214c5010164885a81e96b9c",
+   "title": "北京市社会治安综合治理条例"
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01648842811602f7",
+   "title": "北京市反不正当竞争条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d859961751",
+   "title": "北京市邮政通信条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281105655171",
+   "title": "北京市信息化促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-09-24",
+ "sxrq": "2021-09-24",
+ "title": "北京市人民代表大会常务委员会关于废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

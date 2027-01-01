@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181865edc140186d89e0d8023fe",
+ "ossFile": {
+  "ossWordPath": "prod/20200117/215a6203f50241ff80068d641f9e2aeb.docx",
+  "ossWordOfdPath": "prod/20200117/215a6203f50241ff80068d641f9e2aeb.ofd",
+  "ossWordOfdSize": 134920,
+  "ossPdfPath": "prod/20200117/5e12eac3a5734acb87836ae586c3a6f7.pdf",
+  "ossPdfOfdPath": "prod/20200117/5e12eac3a5734acb87836ae586c3a6f7.ofd",
+  "ossPdfOfdSize": 453502
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0186d89e56f92289",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d89e663824c2",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市人民代表大会常务委员会关于修改〈威海市城市风貌保护条例〉等五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d89e77c7240a",
+   "title": "关于《威海市城市风貌保护条例》等五件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186d89e884524c9",
+   "title": "关于《〈威海市城市风貌保护条例〉等五件地方性法规修正案（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161282f9ab97316",
+   "title": "威海市节约用水条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282a856f6d6f",
+   "title": "威海市饮用水水源地保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281b20605c36",
+   "title": "威海市居民养老服务保障条例"
+  },
+  {
+   "bbbs": "2c90e5ba6200715a016425550c9c743c",
+   "title": "威海市海岸带保护条例"
+  },
+  {
+   "bbbs": "ff808081713927d1017158a5a8172183",
+   "title": "威海市城市风貌保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2020-01-17",
+ "sxrq": "2020-01-17",
+ "title": "威海市人民代表大会常务委员会关于修改《威海市城市风貌保护条例》等五件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

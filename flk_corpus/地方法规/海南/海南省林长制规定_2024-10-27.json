@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f09310192c1c3578b679e",
+ "ossFile": {
+  "ossWordPath": "prod/20241027/9bf70137604e413ab1702018adca3b9e.docx",
+  "ossWordOfdPath": "prod/20241027/9bf70137604e413ab1702018adca3b9e.ofd",
+  "ossWordOfdSize": 122022,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192d21869c833fd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d2187ca4349e",
+   "title": "关于《海南省林长制规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d21890c03403",
+   "title": "海南省人大法制委员会关于《海南省林长制规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d218a53434a6",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省林长制规定（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d218b85b34a9",
+   "title": "海南省人大法制委员会关于《海南省林长制规定（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2024-10-27",
+ "sxrq": "2024-11-01",
+ "title": "海南省林长制规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

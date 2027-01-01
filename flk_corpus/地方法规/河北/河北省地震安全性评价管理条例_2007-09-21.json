@@ -1,0 +1,80 @@
+{
+ "bbbs": "4028abcc61277793016128601e551f3f",
+ "ossFile": {
+  "ossWordPath": "prod/20070921/64fa73fd7fc54c92a3a08eb503aa00e8.docx",
+  "ossWordOfdPath": "prod/20070921/64fa73fd7fc54c92a3a08eb503aa00e8.ofd",
+  "ossWordOfdSize": 88689,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce0ed018cce0179ae3426",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188d322d50188fc0cde65178b",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2023-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a6eb78882286f",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128601e551f3f",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2007-09-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dad6bb5b60a3d",
+   "title": "公告(第84号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad6ba2b50a9e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad6b968d0a9c",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad6b8f5e0a19",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2007-09-21",
+ "sxrq": "2007-11-01",
+ "title": "河北省地震安全性评价管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

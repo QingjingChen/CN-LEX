@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80808176f4df3701773d90ed495e40",
+ "ossFile": {
+  "ossWordPath": "prod/20201229/a049344a1b1e4e8e8d7ff7b33deda18f.docx",
+  "ossWordOfdPath": "prod/20201229/a049344a1b1e4e8e8d7ff7b33deda18f.ofd",
+  "ossWordOfdSize": 170845,
+  "ossPdfPath": "prod/20201229/4b9df7f7d13943e0819d399d6b4eed29.pdf",
+  "ossPdfOfdPath": "prod/20201229/4b9df7f7d13943e0819d399d6b4eed29.ofd",
+  "ossPdfOfdSize": 247708
+ },
+ "xgwj": [
+  {
+   "bbbs": "c71b2ab5b48e436da7a359966f400134",
+   "title": "马鞍山市人民代表大会常务委员会关于修改《马鞍山市生活垃圾分类管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08a2c183d4d2e",
+   "title": "马鞍山市生活垃圾分类管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176f4df3701773d90ed495e40",
+   "title": "马鞍山市生活垃圾分类管理条例",
+   "gbrq": "2020-12-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c33ac39cc139d",
+   "title": "马鞍山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33ac68d5134e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33ac5185134a",
+   "title": "关于《马鞍山市生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33ac7ea11351",
+   "title": "关于《马鞍山市生活垃圾分类管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33ac964f13a7",
+   "title": "关于《马鞍山市生活垃圾分类管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "马鞍山市人民代表大会常务委员会",
+ "gbrq": "2020-12-29",
+ "sxrq": "2021-05-01",
+ "title": "马鞍山市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

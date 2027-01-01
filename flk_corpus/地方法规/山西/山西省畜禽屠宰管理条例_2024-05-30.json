@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181907350630190954359de042f",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/835878ca9def45c49f93a15fe501240f.docx",
+  "ossWordOfdPath": "prod/20240530/835878ca9def45c49f93a15fe501240f.ofd",
+  "ossWordOfdSize": 147686,
+  "ossPdfPath": "prod/20240530/95616f10cc4f4115935b6f81e08c8378.pdf",
+  "ossPdfOfdPath": "prod/20240530/95616f10cc4f4115935b6f81e08c8378.ofd",
+  "ossPdfOfdSize": 4370014
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190954359de042f",
+   "title": "山西省畜禽屠宰管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612815cc045691",
+   "title": "山西省畜禽屠宰管理条例",
+   "gbrq": "2008-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191a136f6146c7e",
+   "title": "公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917d4f673958b8",
+   "title": "关于《山西省畜禽屠宰管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917d4f4fb358b6",
+   "title": "关于《山西省畜禽屠宰管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-09-01",
+ "title": "山西省畜禽屠宰管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

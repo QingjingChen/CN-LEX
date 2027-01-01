@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808176f4df3701773d7cbfb15dc2",
+ "ossFile": {
+  "ossWordPath": "prod/20210104/e74425b550cf41ac9a1e908931455823.docx",
+  "ossWordOfdPath": "prod/20210104/e74425b550cf41ac9a1e908931455823.ofd",
+  "ossWordOfdSize": 138584,
+  "ossPdfPath": "prod/20210104/9430ded1d353478db61c512c5ceabf21.pdf",
+  "ossPdfOfdPath": "prod/20210104/9430ded1d353478db61c512c5ceabf21.ofd",
+  "ossPdfOfdSize": 211431
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c33f3978d148f",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33f3deb71455",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33f3c8cc1452",
+   "title": "关于《合肥市城市集中供热管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33f3b336144e",
+   "title": "关于《合肥市城市集中供热管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c33f3f6df149a",
+   "title": "关于《合肥市城市集中供热管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2021-01-04",
+ "sxrq": "2021-02-01",
+ "title": "合肥市城市集中供热管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

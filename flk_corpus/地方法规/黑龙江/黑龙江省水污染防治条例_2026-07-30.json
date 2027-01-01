@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a03cacbbdc35d5",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/7e3cd2223ea8496a83ab95d1231e3ad1.docx",
+  "ossWordOfdPath": "prod/20260730/7e3cd2223ea8496a83ab95d1231e3ad1.ofd",
+  "ossWordOfdSize": 167528,
+  "ossPdfPath": "prod/20260730/0a8bd72ee91043ff8b3ad2c5697da559.pdf",
+  "ossPdfOfdPath": "prod/20260730/0a8bd72ee91043ff8b3ad2c5697da559.ofd",
+  "ossPdfOfdSize": 335047
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03cacbbdc35d5",
+   "title": "黑龙江省水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818bd27b26018bf086039e7c77",
+   "title": "黑龙江省水污染防治条例",
+   "gbrq": "2023-11-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c7db4b8e91364af88ba1d2fc05f096f8",
+   "title": "《黑龙江省人民代表大会常务委员会关于修改、废止〈黑龙江省大气污染防治条例〉等二十一部地方性法规和法规性质决定的决定》公告70号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "96dacf80643d402e864c5e3c3960fc70",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止《黑龙江省大气污染防治条例》等二十一部地方性法规和法规性质决定的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d2e2a76e4eb4b079d6961776606eaa7",
+   "title": "关于《关于修改、废止〈黑龙江省大气污染防治条例〉等十二部省级地方性法规的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cb12bbde8d443c19a8ea3869b2f1944",
+   "title": "关于《关于修改、废止〈黑龙江省森林植物园保护条例〉等六部地方性法规和〈黑龙江省人大常委会关于进一步加强“三北”防护林体系工程建设的决定〉等三项法规性质决定的建议》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1a76db4dd024738a3f2410904644faf",
+   "title": "关于清理涉及生态环境法典省级地方性法规和法规性质决定相关议案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-07-30",
+ "title": "黑龙江省水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

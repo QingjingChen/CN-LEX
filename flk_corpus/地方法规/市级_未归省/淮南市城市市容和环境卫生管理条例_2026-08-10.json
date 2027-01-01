@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54ab801a0855a339b2eb0",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/e5136c6fafcf4dbca7068adf82e593b1.docx",
+  "ossWordOfdPath": "prod/20260810/e5136c6fafcf4dbca7068adf82e593b1.ofd",
+  "ossWordOfdSize": 204206,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0855a339b2eb0",
+   "title": "淮南市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed02dde4b2eec",
+   "title": "淮南市城市市容和环境卫生管理条例",
+   "gbrq": "2018-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612838d4847851",
+   "title": "淮南市城市市容和环境卫生管理条例",
+   "gbrq": "2012-06-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d9f821a3a9db426f899b4e5a9ef6061f",
+   "title": "淮南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ce6785ddb0b846569239840d587ebe9d",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e39a7a5255094b808abb4a4099a6de9e",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bcf3801bcc5448729f441cdb7966cabf",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a7aca6b011804367b5625604f24ac3dd",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ef22aa26bcdf47afa1b59990eefa2b48",
+   "title": "关于《淮南市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "淮南市城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

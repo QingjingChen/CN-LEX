@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161286791392647",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/750a9eeb93c845b7ba97d4063902c2b7.docx",
+  "ossWordOfdPath": "prod/19700101/750a9eeb93c845b7ba97d4063902c2b7.ofd",
+  "ossWordOfdSize": 183395,
+  "ossPdfPath": "prod/19700101/af420ba8c41e45b78440badf9de0bf42.pdf",
+  "ossPdfOfdPath": "prod/19700101/af420ba8c41e45b78440badf9de0bf42.ofd",
+  "ossPdfOfdSize": 4527423
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ad84c1224e2",
+   "title": "江西省邮政条例",
+   "gbrq": "2021-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d8cb980b46",
+   "title": "江西省邮政条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286791392647",
+   "title": "江西省邮政条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2011-10-01",
+ "title": "江西省邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

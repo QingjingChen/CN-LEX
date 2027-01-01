@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e00906b017e0fa2996a3904",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/abda7aca12f74d3c9679cbe27338a1c2.docx",
+  "ossWordOfdPath": "prod/20211209/abda7aca12f74d3c9679cbe27338a1c2.ofd",
+  "ossWordOfdSize": 105504,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e66f9ef182365",
+   "title": "常德市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e66f9d0a1543d",
+   "title": "湖南省人民代表大会常务委员会关于批准《常德市养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e66f9e0e7561e",
+   "title": "关于《常德市养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e66f9d8c42362",
+   "title": "湖南省人民代表大会法制委员会关于《常德市养犬管理条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常德市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2022-01-01",
+ "title": "常德市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

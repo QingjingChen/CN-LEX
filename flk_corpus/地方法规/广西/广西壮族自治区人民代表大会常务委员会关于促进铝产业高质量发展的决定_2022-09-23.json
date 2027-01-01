@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181841e0f0401842c178e5714d0",
+ "ossFile": {
+  "ossWordPath": "prod/20220923/0c5b72c73164440e9aaf9d8b1df958f5.doc",
+  "ossWordOfdPath": "prod/20220923/0c5b72c73164440e9aaf9d8b1df958f5.ofd",
+  "ossWordOfdSize": 169020,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d1018441f7dc361cbe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018441f7b5fe1cb6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018441f79bbc1c26",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2022-09-23",
+ "sxrq": "2022-09-23",
+ "title": "广西壮族自治区人民代表大会常务委员会关于促进铝产业高质量发展的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

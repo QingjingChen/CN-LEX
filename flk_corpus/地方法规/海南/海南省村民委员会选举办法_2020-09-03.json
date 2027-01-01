@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff80808174681d4a01746cfefa970d0a",
+ "ossFile": {
+  "ossWordPath": "prod/20200903/89cad2a0d40a456bbdce1f7219ce9151.doc",
+  "ossWordOfdPath": "prod/20200903/89cad2a0d40a456bbdce1f7219ce9151.ofd",
+  "ossWordOfdSize": 175128,
+  "ossPdfPath": "prod/20200903/45f39b77eb1347b6843c65dd2d8ca1b7.pdf",
+  "ossPdfOfdPath": "prod/20200903/45f39b77eb1347b6843c65dd2d8ca1b7.ofd",
+  "ossPdfOfdSize": 736358
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017ee2bac1251949",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省人口与计划生育条例》等二件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b73a9d5560fdb",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e8f9b80017e965b05647bed",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2021-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174681d4a01746cfefa970d0a",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2020-09-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285aa82d1a05",
+   "title": "海南省村民委员会选举办法",
+   "gbrq": "2015-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180d0ac37f726ee",
+   "title": "公告（村民委员会选举办法修改）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180d0ab693426e0",
+   "title": "公布文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d0ab87582620",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180d0ab7ba40e65",
+   "title": "海南省人大法制委员会关于《海南省村民委员会选举办法修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180d0ac43b526ef",
+   "title": "海南省人大社会建设委员会关于对海南省村委会选举办法修正案草案的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-09-03",
+ "sxrq": "2020-09-03",
+ "title": "海南省村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

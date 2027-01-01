@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817e008c43017e28e9ab045ec9",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/028d4a98812e434b9aed05e6a5e6d34b.docx",
+  "ossWordOfdPath": "prod/20211203/028d4a98812e434b9aed05e6a5e6d34b.ofd",
+  "ossWordOfdSize": 174077,
+  "ossPdfPath": "prod/20211203/600524c11b834858bffe7efbff7fe79f.pdf",
+  "ossPdfOfdPath": "prod/20211203/600524c11b834858bffe7efbff7fe79f.ofd",
+  "ossPdfOfdSize": 5387978
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e28e9ab045ec9",
+   "title": "山东省动物防疫条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128740d2631fe",
+   "title": "山东省动物防疫条例",
+   "gbrq": "2017-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e2ee93d64107b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2ee94ddd1080",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180dd3398332f24",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2ee943ed4305",
+   "title": "关于《〈山东省动物防疫条例〉等七件地方性法规修正案（草案）》和《〈山东省农业__环境保护条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "山东省动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

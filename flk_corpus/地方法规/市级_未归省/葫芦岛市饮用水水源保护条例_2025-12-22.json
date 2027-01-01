@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081819bdff260019bf8406c38007d",
+ "ossFile": {
+  "ossWordPath": "prod/20251222/5b40938c3bd84ea7942633ef62ee1315.docx",
+  "ossWordOfdPath": "prod/20251222/5b40938c3bd84ea7942633ef62ee1315.ofd",
+  "ossWordOfdSize": 131322,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3d4a4ba1b20749488a0edd6e058a9953",
+   "title": "葫芦岛市人民代表大会常务委员会关于修改《葫芦岛市城市市容和环境卫生管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a0d860d3e37ffb",
+   "title": "葫芦岛市饮用水水源保护条例",
+   "gbrq": "2026-08-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819bdff260019bf8406c38007d",
+   "title": "葫芦岛市饮用水水源保护条例",
+   "gbrq": "2025-12-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080817486163e01748a71f8bb0213",
+   "title": "葫芦岛市饮用水水源保护条例",
+   "gbrq": "2020-08-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612830a6fa7432",
+   "title": "葫芦岛市饮用水水源保护条例",
+   "gbrq": "2017-04-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ce12a69782194137b9fb127b2cd17ece",
+   "title": "《葫芦岛市饮用水水源保护条例》公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "547f714f09b24578adce3b1aa0656dcf",
+   "title": "《葫芦岛市饮用水水源保护条例》的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "58eb8159a023418ab204bfc7c38eb1a4",
+   "title": "《葫芦岛市饮用水水源保护条例》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a02bf05d2094dc39be2fd573f70bf74",
+   "title": "《葫芦岛市饮用水水源保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4fbfd48b838f4c63ad07fa5ce40ecfc5",
+   "title": "《葫芦岛市饮用水水源保护条例》的审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "葫芦岛市人民代表大会常务委员会",
+ "gbrq": "2025-12-22",
+ "sxrq": "2026-01-01",
+ "title": "葫芦岛市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

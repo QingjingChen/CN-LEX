@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180641e14018068e60fb26de7",
+ "ossFile": {
+  "ossWordPath": "prod/20220408/ecef2b573e8945d5b34ac1fb26b30d44.doc",
+  "ossWordOfdPath": "prod/20220408/ecef2b573e8945d5b34ac1fb26b30d44.ofd",
+  "ossWordOfdSize": 99652,
+  "ossPdfPath": "prod/20220408/415eca136c0b46b882afe26a24fd7e90.pdf",
+  "ossPdfOfdPath": "prod/20220408/415eca136c0b46b882afe26a24fd7e90.ofd",
+  "ossPdfOfdSize": 396218
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c01809c7c292202d3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a5701809c7bf64e036f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a5701809c7c10f00372",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f23601809c7c052a02a6",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2022-04-08",
+ "sxrq": "2022-05-01",
+ "title": "邯郸市志愿服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

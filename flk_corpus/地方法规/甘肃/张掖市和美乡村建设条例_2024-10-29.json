@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f0e7b0193435533004611",
+ "ossFile": {
+  "ossWordPath": "prod/20241029/b1ce07efee6e4630b71cc8dc7a12809a.docx",
+  "ossWordOfdPath": "prod/20241029/b1ce07efee6e4630b71cc8dc7a12809a.ofd",
+  "ossWordOfdSize": 173091,
+  "ossPdfPath": "prod/20241029/917df55ce9ff447da09c167915c39688.pdf",
+  "ossPdfOfdPath": "prod/20241029/917df55ce9ff447da09c167915c39688.ofd",
+  "ossPdfOfdSize": 3209763
+ },
+ "xgwj": [
+  {
+   "bbbs": "c3006bcd53304677ac0eb0afcfe1bdc2",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a04106e04003db",
+   "title": "张掖市和美乡村建设条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0193435533004611",
+   "title": "张掖市和美乡村建设条例",
+   "gbrq": "2024-10-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193ba023d245a0a",
+   "title": "张掖市和美乡村建设条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ba01ee575996",
+   "title": "张掖市和美乡村建设条例的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193ba0215af5a03",
+   "title": "张掖市和美乡村建设条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ba0202f75998",
+   "title": "张掖市和美乡村建设条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ba0250d359a1",
+   "title": "张掖市和美乡村建设条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张掖市人民代表大会常务委员会",
+ "gbrq": "2024-10-29",
+ "sxrq": "2024-12-01",
+ "title": "张掖市和美乡村建设条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

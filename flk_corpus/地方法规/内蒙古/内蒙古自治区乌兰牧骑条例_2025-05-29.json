@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181971b897301978cc351e73df8",
+ "ossFile": {
+  "ossWordPath": "prod/20250529/95d8cdfcd62941a19155d93a6b81bf16.docx",
+  "ossWordOfdPath": "prod/20250529/95d8cdfcd62941a19155d93a6b81bf16.ofd",
+  "ossWordOfdSize": 109890,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301978cc351e73df8",
+   "title": "内蒙古自治区乌兰牧骑条例",
+   "gbrq": "2025-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed4e9fed84336",
+   "title": "内蒙古自治区乌兰牧骑条例",
+   "gbrq": "2019-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197d377eace648a",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第五十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d377c1f06ae8",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区农作物种子条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d377dd7e6aef",
+   "title": "关于《〈内蒙古自治区农作物种子条例〉等5件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197d377d871139a",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区农作物种子条例》等5件地方性法规（修正草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2025-05-29",
+ "sxrq": "2025-07-01",
+ "title": "内蒙古自治区乌兰牧骑条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

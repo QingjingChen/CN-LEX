@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181971b86bf01979abb6f423d32",
+ "ossFile": {
+  "ossWordPath": "prod/20250603/c682646fe67e42cbbbf81f70a6c143e6.docx",
+  "ossWordOfdPath": "prod/20250603/c682646fe67e42cbbbf81f70a6c143e6.ofd",
+  "ossWordOfdSize": 173634,
+  "ossPdfPath": "prod/20250603/fcf4bc82cf2b4f55825fe04a0911f128.pdf",
+  "ossPdfOfdPath": "prod/20250603/fcf4bc82cf2b4f55825fe04a0911f128.ofd",
+  "ossPdfOfdSize": 8052304
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf01979abb6f423d32",
+   "title": "唐山市地方立法条例",
+   "gbrq": "2025-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164e9c5603d08a8",
+   "title": "唐山市地方立法条例",
+   "gbrq": "2018-06-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197c37ef3e75a48",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37e9fbd5a27",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c8df4c5d6766",
+   "title": "唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37ed92e5a3d",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37ee9495a43",
+   "title": "关于修改、废止部分地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37ededb5a40",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37ee417611a",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改、废止部分地方性法的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会",
+ "gbrq": "2025-06-03",
+ "sxrq": "2025-06-03",
+ "title": "唐山市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

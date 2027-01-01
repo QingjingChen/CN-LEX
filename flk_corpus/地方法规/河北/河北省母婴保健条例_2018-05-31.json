@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72aa4019a13ffdfd63bec",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/3e853d6971754bbb802c4dd7f981da92.docx",
+  "ossWordOfdPath": "prod/20180531/3e853d6971754bbb802c4dd7f981da92.ofd",
+  "ossWordOfdSize": 141515,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ac920c3d665a3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ac9207cd76596",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ac921039465b5",
+   "title": "关于《河北省人民代表大会常务委员会关于修改部分法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ac920ee7665af",
+   "title": "关于《河北省人民代表大会常务委员会关于修改部分法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "河北省母婴保健条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

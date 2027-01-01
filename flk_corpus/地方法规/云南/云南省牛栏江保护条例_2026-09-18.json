@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a1380236e90e5c",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/b769cee0ae3043ad8b7fcd31578b151e.docx",
+  "ossWordOfdPath": "prod/20260918/b769cee0ae3043ad8b7fcd31578b151e.ofd",
+  "ossWordOfdSize": 166012,
+  "ossPdfPath": "prod/20260918/532fd7e08cd742e69f2564b02425b865.pdf",
+  "ossPdfOfdPath": "prod/20260918/532fd7e08cd742e69f2564b02425b865.ofd",
+  "ossPdfOfdSize": 334480
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1380236e90e5c",
+   "title": "云南省牛栏江保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd0b4b1bd3",
+   "title": "云南省牛栏江保护条例",
+   "gbrq": "2012-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "dcf3da73bb414b7fbfa7292946598dc1",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "376462faaa354a1b932499c48a828aab",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5f0b66f0b7d4e109f978f019418bc19",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "557ae953d5e54029a00d5b31b54c2e6b",
+   "title": "云南省人民代表大会法制委员会关于《修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be13cef473734bf69dd7d315fb21a0fa",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《修改和废止部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省牛栏江保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

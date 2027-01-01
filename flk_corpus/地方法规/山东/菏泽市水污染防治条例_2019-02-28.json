@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb692e8155016975d254765caa",
+ "ossFile": {
+  "ossWordPath": "prod/20190228/5d9b3e2866c5428c8f3438a9aa1fde2a.docx",
+  "ossWordOfdPath": "prod/20190228/5d9b3e2866c5428c8f3438a9aa1fde2a.ofd",
+  "ossWordOfdSize": 203433,
+  "ossPdfPath": "prod/20190228/3b53d025b47242488d76ab7f683b9d2d.pdf",
+  "ossPdfOfdPath": "prod/20190228/3b53d025b47242488d76ab7f683b9d2d.ofd",
+  "ossPdfOfdSize": 8527597
+ },
+ "xgwj": [
+  {
+   "bbbs": "62d961a437b34682979b4d687b08f53a",
+   "title": "菏泽市人民代表大会常务委员会关于修改《菏泽市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0246bf2106b69",
+   "title": "菏泽市水污染防治条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb692e8155016975d254765caa",
+   "title": "菏泽市水污染防治条例",
+   "gbrq": "2019-02-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2019-02-28",
+ "sxrq": "2019-04-01",
+ "title": "菏泽市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

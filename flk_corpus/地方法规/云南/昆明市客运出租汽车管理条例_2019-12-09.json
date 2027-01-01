@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c10170898391bc16c3",
+ "ossFile": {
+  "ossWordPath": "prod/20191209/0d68108041684c92b023360bff29e66b.docx",
+  "ossWordOfdPath": "prod/20191209/0d68108041684c92b023360bff29e66b.ofd",
+  "ossWordOfdSize": 193362,
+  "ossPdfPath": "prod/20191209/13c3bc0de2f34925b70fef59d2cb62d3.pdf",
+  "ossPdfOfdPath": "prod/20191209/13c3bc0de2f34925b70fef59d2cb62d3.ofd",
+  "ossPdfOfdSize": 650141
+ },
+ "xgwj": [
+  {
+   "bbbs": "1f3fe5133e634ec7ae5d82490c34682c",
+   "title": "昆明市人民代表大会常务委员会关于修改《昆明市轿子山国家级自然保护区条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1394fac551d5f",
+   "title": "昆明市客运出租汽车管理条例",
+   "gbrq": "2021-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170898391bc16c3",
+   "title": "昆明市客运出租汽车管理条例",
+   "gbrq": "2019-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2019-12-09",
+ "sxrq": "2020-01-01",
+ "title": "昆明市客运出租汽车管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

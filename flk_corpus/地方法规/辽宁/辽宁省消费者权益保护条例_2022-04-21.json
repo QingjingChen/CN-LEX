@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff80818180e0a44101811403ef750ecf",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/f97d9b39e8f5499fb6ad52e432f69d7c.docx",
+  "ossWordOfdPath": "prod/20220421/f97d9b39e8f5499fb6ad52e432f69d7c.ofd",
+  "ossWordOfdSize": 191394,
+  "ossPdfPath": "prod/20220421/d000aaa876224156a9cf8469bf8ed9e3.pdf",
+  "ossPdfOfdPath": "prod/20220421/d000aaa876224156a9cf8469bf8ed9e3.ofd",
+  "ossPdfOfdSize": 638335
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180e0a44101811403ef750ecf",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5d4d80176d66c2367019c",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e181017206c845ab3ae1",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612810a0355103",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2016-03-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf001919185412865dd",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019191854b265e37",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191918529575e34",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019191851f7565d5",
+   "title": "省人大法制委关于修改《辽宁省食品安全条例》等10件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-04-21",
+ "title": "辽宁省消费者权益保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

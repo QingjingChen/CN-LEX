@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817c92ddac017c97ad73525e99",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/4e0fe94180c448cd887c29eaecc6f937.doc",
+  "ossWordOfdPath": "prod/20210729/4e0fe94180c448cd887c29eaecc6f937.ofd",
+  "ossWordOfdSize": 143213,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f803159683d44678a3862447a94eea37",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区旗县级人民代表大会议事规则》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018cae5211ef1e86",
+   "title": "内蒙古自治区旗县级人民代表大会议事规则",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c92ddac017c97ad73525e99",
+   "title": "内蒙古自治区旗县级人民代表大会议事规则",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cfe0a40fb3",
+   "title": "内蒙古自治区旗县级人民代表大会议事规则",
+   "gbrq": "2016-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c9c59efbf0d4f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c59f7060d52",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c59fc9c0d54",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c59e6080e5b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "内蒙古自治区旗县级人民代表大会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

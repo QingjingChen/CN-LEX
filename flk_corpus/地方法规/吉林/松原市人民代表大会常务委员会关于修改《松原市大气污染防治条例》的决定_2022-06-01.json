@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80818181a8104b0181dcb5f0901c25",
+ "ossFile": {
+  "ossWordPath": "prod/20220601/6e33699af5ae4a0eba9fa966bec7ddd2.doc",
+  "ossWordOfdPath": "prod/20220601/6e33699af5ae4a0eba9fa966bec7ddd2.ofd",
+  "ossWordOfdSize": 37563,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181dcb6568423a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dcb61a4b1c29",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dcb62ff823a3",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808176f4df37017739f21c7a5b55",
+   "title": "松原市大气污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "松原市人民代表大会常务委员会",
+ "gbrq": "2022-06-01",
+ "sxrq": "2022-06-01",
+ "title": "松原市人民代表大会常务委员会关于修改《松原市大气污染防治条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

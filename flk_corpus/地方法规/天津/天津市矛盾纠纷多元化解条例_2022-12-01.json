@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181857bbb76018585915d3b14db",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/e9df2c0fa31d431ba4fa46ec134f57fb.docx",
+  "ossWordOfdPath": "prod/20221201/e9df2c0fa31d431ba4fa46ec134f57fb.ofd",
+  "ossWordOfdSize": 164842,
+  "ossPdfPath": "prod/20221201/e9b99a65eb9f406cb656ca8309bc8188.pdf",
+  "ossPdfOfdPath": "prod/20221201/e9b99a65eb9f406cb656ca8309bc8188.ofd",
+  "ossPdfOfdSize": 915778
+ },
+ "xgwj": [
+  {
+   "bbbs": "ee125a5da9c147b29e55a369000d768f",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市矛盾纠纷多元化解条例》、《天津市平安建设条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019e8736db9645d6",
+   "title": "天津市矛盾纠纷多元化解条例",
+   "gbrq": "2026-05-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb76018585915d3b14db",
+   "title": "天津市矛盾纠纷多元化解条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185f63a7fd54514",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f63a52b5450d",
+   "title": "关于《天津市矛盾纠纷多元化解条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f63a3ccf4502",
+   "title": "关于《天津市矛盾纠纷多元化解条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f63a1ece4504",
+   "title": "关于《天津市矛盾纠纷多元化解条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "天津市矛盾纠纷多元化解条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

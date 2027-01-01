@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817e7ac344017e7b4f575503d1",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/bac4cc52d9d8497686befebc2221a153.docx",
+  "ossWordOfdPath": "prod/20211203/bac4cc52d9d8497686befebc2221a153.ofd",
+  "ossWordOfdSize": 158403,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e7ac344017e7b4f575503d1",
+   "title": "长春市城市绿化条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0163724488c546b8",
+   "title": "长春市城市绿化条例",
+   "gbrq": "2018-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612886a57c3e34",
+   "title": "长春市城市绿化条例",
+   "gbrq": "2014-08-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee2f35858172e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2f364d91a64",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2f33bf91726",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2f342ca1b36",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

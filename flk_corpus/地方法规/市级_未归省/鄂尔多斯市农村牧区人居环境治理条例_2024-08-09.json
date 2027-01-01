@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081819150458d019192e5dbe21967",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/0d4e9e12df4d44bea20409b473f9e456.docx",
+  "ossWordOfdPath": "prod/20240809/0d4e9e12df4d44bea20409b473f9e456.ofd",
+  "ossWordOfdSize": 173513,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bb46f334f1194a8ebe9455d4ed8168e5",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市生态环境保护条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05722454f47b3",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150458d019192e5dbe21967",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cbbfec64a0b25",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2021-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167e9aa6213478c",
+   "title": "鄂尔多斯市农村牧区人居环境治理条例",
+   "gbrq": "2018-10-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191c61f7d7f7757",
+   "title": "鄂尔多斯市第五届人民代表大会常务委员会公告第四十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9551f7ae569e436bb6ea0fb924a1c70d",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市文明行为促进条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c61f895f775c",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市文明行为促进条例〉等5件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c61f906d792a",
+   "title": "关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市文明行为促进条例〉等5件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c61f96e2792c",
+   "title": "鄂尔多斯市人民代表大会法制委员会关于《鄂尔多斯市文明行为促进条例》等5件地方性法规（修正草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c61f9e6e792f",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市文明行为促进条例〉等5件地方性法规的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-08-09",
+ "title": "鄂尔多斯市农村牧区人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

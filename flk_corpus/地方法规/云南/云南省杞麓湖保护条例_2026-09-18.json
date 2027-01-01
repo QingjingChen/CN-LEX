@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a13457a065787d",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/2e89509dffd84297acf30a12640ce8f9.docx",
+  "ossWordOfdPath": "prod/20260918/2e89509dffd84297acf30a12640ce8f9.ofd",
+  "ossWordOfdSize": 254641,
+  "ossPdfPath": "prod/20260918/a35dc3fef27747249d60df84e35f0331.pdf",
+  "ossPdfOfdPath": "prod/20260918/a35dc3fef27747249d60df84e35f0331.ofd",
+  "ossPdfOfdSize": 429958
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13457a065787d",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818b1e3847018b26b10050165d",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2023-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba67fb093a01681166247a00f1",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e7b9b226ea",
+   "title": "云南省杞麓湖保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a11270304f284c3f963c83cd3d2a6e6a",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "14b896c11048460d855d4c1a770da2ae",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省曲靖独木水库保护条例》等7件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bbb634960c184139891661727ba55eb2",
+   "title": "关于《关于废止和修改〈云南省曲靖独木水库保护条例〉等7件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "998fe63d33214f4db0ab68b491258e29",
+   "title": "云南省人民代表大会法制委员会关于《废止和修改〈云南省曲靖独木水库保护条例〉等7件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2026-09-18",
+ "title": "云南省杞麓湖保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

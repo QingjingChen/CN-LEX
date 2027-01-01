@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba688825240168ac2bf1eb0a19",
+ "ossFile": {
+  "ossWordPath": "prod/20190109/4d149b5de8bb4b27805f258b72ca2026.doc",
+  "ossWordOfdPath": "prod/20190109/4d149b5de8bb4b27805f258b72ca2026.ofd",
+  "ossWordOfdSize": 167231,
+  "ossPdfPath": "prod/20190109/97a2d54e46bc4194851836efe5021f7a.PDF",
+  "ossPdfOfdPath": "prod/20190109/97a2d54e46bc4194851836efe5021f7a.ofd",
+  "ossPdfOfdSize": 4587862
+ },
+ "xgwj": [
+  {
+   "bbbs": "35deeadeb365422cb7edeb208062d006",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a080728cc31c3b",
+   "title": "徐州市排水与污水处理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168ac2bf1eb0a19",
+   "title": "徐州市排水与污水处理条例",
+   "gbrq": "2019-01-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2019-01-09",
+ "sxrq": "2019-03-01",
+ "title": "徐州市排水与污水处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

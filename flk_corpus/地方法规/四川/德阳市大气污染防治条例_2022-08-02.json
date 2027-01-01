@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364d9f601837cac7d94328e",
+ "ossFile": {
+  "ossWordPath": "prod/20220802/20bdc90eaa204aa1ae669a3d523624b1.doc",
+  "ossWordOfdPath": "prod/20220802/20bdc90eaa204aa1ae669a3d523624b1.ofd",
+  "ossWordOfdSize": 179850,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8eec2af6f356427d953eb606c581f4b5",
+   "title": "德阳市人民代表大会常务委员会关于修改《德阳市城市管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13e79250e3a48",
+   "title": "德阳市大气污染防治条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f601837cac7d94328e",
+   "title": "德阳市大气污染防治条例",
+   "gbrq": "2022-08-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183c66fc9883242",
+   "title": "《德阳市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183c66f96323237",
+   "title": "批准《德阳市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183c66fb117323c",
+   "title": "《德阳市大气污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183c66fa4363254",
+   "title": "《德阳市大气污染防治条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德阳市人民代表大会常务委员会",
+ "gbrq": "2022-08-02",
+ "sxrq": "2022-11-01",
+ "title": "德阳市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

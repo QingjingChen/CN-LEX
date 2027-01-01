@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818198a7eafa0198a7ec59300013",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/fb5d7f7e135342b98d8244860a4cd9b1.docx",
+  "ossWordOfdPath": "prod/20250730/fb5d7f7e135342b98d8244860a4cd9b1.ofd",
+  "ossWordOfdSize": 115186,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198a7ec59300013",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2025-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebab8548b69ed",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282dbfd3710e",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2017-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198d61a859e0da9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d61a55a60dc2",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市实施〈中华人民共和国全国人民代表大会和地方各级人民代表大会代表法〉办法》等四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d61a9aa70dda",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d61aa3700ddd",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "天津市人民代表大会常务委员会执法检查办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

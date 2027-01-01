@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818198a7eafa0198cb05449d3c00",
+ "ossFile": {
+  "ossWordPath": "prod/20250808/f64f2453a94e4908ab9d9ffb463f5c99.docx",
+  "ossWordOfdPath": "prod/20250808/f64f2453a94e4908ab9d9ffb463f5c99.ofd",
+  "ossWordOfdSize": 145283,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198cb05449d3c00",
+   "title": "崇左市立法条例",
+   "gbrq": "2025-08-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d533c01437",
+   "title": "崇左市立法条例",
+   "gbrq": "2016-04-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a475b4cc659e1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a475ab042604e",
+   "title": "崇左市人民代表大会常务委员会关于修改《崇左市立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a475b1f8a6098",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a475b3b5560ac",
+   "title": "崇左市人大常委会关于《崇左市人民代表大会常务委员会关于修改〈崇左市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a475b2d2b60a3",
+   "title": "关于《崇左市人民代表大会常务委员会关于修改〈崇左市立法条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a475b345960a8",
+   "title": "自治区人大法制委员会关于《崇左市人民代表大会常务委员会关于修改〈崇左市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "崇左市人民代表大会",
+ "gbrq": "2025-08-08",
+ "sxrq": "2025-08-08",
+ "title": "崇左市立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

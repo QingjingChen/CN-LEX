@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e48631238d",
+ "ossFile": {
+  "ossWordPath": "prod/20150731/69f9ae3ab7cf4ade928355a7199bea82.docx",
+  "ossWordOfdPath": "prod/20150731/69f9ae3ab7cf4ade928355a7199bea82.ofd",
+  "ossWordOfdSize": 119827,
+  "ossPdfPath": "prod/20150731/6effacfb76c648c2b8a2ba05a7f41986.pdf",
+  "ossPdfOfdPath": "prod/20150731/6effacfb76c648c2b8a2ba05a7f41986.ofd",
+  "ossPdfOfdSize": 6172303
+ },
+ "xgwj": [
+  {
+   "bbbs": "98238fb5d73f457ea456e9f0e4371994",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省农业机械管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019400cb493b073b",
+   "title": "陕西省国家建设项目审计条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e48631238d",
+   "title": "陕西省国家建设项目审计条例",
+   "gbrq": "2015-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2015-07-31",
+ "sxrq": null,
+ "title": "陕西省国家建设项目审计条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818182257d32018272b156915c6d",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/448a16855a95487abe5a48067d498626.doc",
+  "ossWordOfdPath": "prod/20220727/448a16855a95487abe5a48067d498626.ofd",
+  "ossWordOfdSize": 53347,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182257d32018272b156915c6d",
+   "title": "海南省规章设定罚款限额规定",
+   "gbrq": "2022-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbd7003cc9",
+   "title": "海南省规章设定罚款限额规定",
+   "gbrq": "1996-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb50182a475f27c2bec",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826807490182a47498c413be",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省规章设定罚款限额规定》等二件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181829197770182a475bbcc0299",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182a4759f0c2be6",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-07-27",
+ "title": "海南省规章设定罚款限额规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

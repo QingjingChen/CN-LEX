@@ -1,0 +1,85 @@
+{
+ "bbbs": "8015c2bccca7487cb3ea79e866197704",
+ "ossFile": {
+  "ossWordPath": "prod/20251103/940152b7a634432989069477ce105a6e.docx",
+  "ossWordOfdPath": "prod/20251103/940152b7a634432989069477ce105a6e.ofd",
+  "ossWordOfdSize": 46920,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a806f21b90fc0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806ed5ef0fa8",
+   "title": "深圳市人民政府关于提请审议《深圳经济特区排水条例修正案（草案）》的议案及说明和修改对照稿",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806eea150fae",
+   "title": "深圳市人民政府关于提请审议《深圳经济特区排水条例修正案（草案）》的议案及说明和修改对照稿",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806eb0e20f9c",
+   "title": "关于《深圳经济特区排水条例修正案（草案）》审议结果的报告 及修改决定（草案）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806ec3310fa2",
+   "title": "关于《深圳经济特区排水条例修正案（草案）》审议结果的报告 及修改决定（草案）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806f34790fc6",
+   "title": "关于《深圳经济特区排水条例修正案（草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a806f469a0fcd",
+   "title": "关于《深圳经济特区排水条例修正案（草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081752b7d430175dfe1809d132c",
+   "title": "深圳经济特区排水条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2025-11-03",
+ "sxrq": "2026-01-01",
+ "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区排水条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

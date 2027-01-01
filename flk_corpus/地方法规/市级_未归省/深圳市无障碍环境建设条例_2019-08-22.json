@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819b697249019b7390e490039b",
+ "ossFile": {
+  "ossWordPath": "prod/20190822/5544afafc57441f19df3b87c3b010148.docx",
+  "ossWordOfdPath": "prod/20190822/5544afafc57441f19df3b87c3b010148.ofd",
+  "ossWordOfdSize": 152149,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "674a7f228d0e4f43a60341eed549c744",
+   "title": "深圳市人民代表大会常务委员会关于废止《深圳市无障碍环境建设条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b7390e490039b",
+   "title": "深圳市无障碍环境建设条例",
+   "gbrq": "2019-08-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e27cec216a",
+   "title": "深圳市无障碍环境建设条例",
+   "gbrq": "2009-12-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3ca42271472a4620bcf06575c57f3e0a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3cf07a59dfff4a74b19c10ea32eeeaee",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7ca2ea2ba85744f6bc265bcdec4f4f72",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29ee68180d1a4ec7ac071cbab25c5cca",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-08-22",
+ "sxrq": "2019-08-22",
+ "title": "深圳市无障碍环境建设条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

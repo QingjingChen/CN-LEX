@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016dd81d1e5e7d53",
+ "ossFile": {
+  "ossWordPath": "prod/20190819/509b7c3a6ada4a888cdfa4fb1d7e7ed2.docx",
+  "ossWordOfdPath": "prod/20190819/509b7c3a6ada4a888cdfa4fb1d7e7ed2.ofd",
+  "ossWordOfdSize": 162017,
+  "ossPdfPath": "prod/20190819/952b19b60234406ab3e8e8c1031b2ca3.pdf",
+  "ossPdfOfdPath": "prod/20190819/952b19b60234406ab3e8e8c1031b2ca3.ofd",
+  "ossPdfOfdSize": 348406
+ },
+ "xgwj": [
+  {
+   "bbbs": "395df3983c414aa3962308743e9473b7",
+   "title": "洛阳市人民代表大会常务委员会关于修改《洛阳市大气污染防治条例》等十二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e3e52ab72e9",
+   "title": "洛阳市大气污染防治条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dd81d1e5e7d53",
+   "title": "洛阳市大气污染防治条例",
+   "gbrq": "2019-08-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2019-08-19",
+ "sxrq": "2019-10-01",
+ "title": "洛阳市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

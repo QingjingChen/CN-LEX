@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a0850831543792",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/71c1fdfdeaf54930ae00934f31d4079e.docx",
+  "ossWordOfdPath": "prod/20260811/71c1fdfdeaf54930ae00934f31d4079e.ofd",
+  "ossWordOfdSize": 159907,
+  "ossPdfPath": "prod/20260811/6e50027b984847c5981e2c716ac23ae0.PDF",
+  "ossPdfOfdPath": "prod/20260811/6e50027b984847c5981e2c716ac23ae0.ofd",
+  "ossPdfOfdSize": 5961477
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0850831543792",
+   "title": "宿迁市扬尘污染防治条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc111c7c007a0",
+   "title": "宿迁市扬尘污染防治条例",
+   "gbrq": "2019-12-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "26d66cb4d576426a87253b02c2a2bd98",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1789343ba7134c80909d2b4eb7aeebae",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5c663022c5d64a0d976be5b0e5b86e97",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3c482da86964374ab390cec9015fd5b",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f9d82836b2e4c12ab90602eb3a1a6ae",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市扬尘污染防治条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿迁市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "宿迁市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

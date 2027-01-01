@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808081752b7d430175de6a47131089",
+ "ossFile": {
+  "ossWordPath": "prod/20200827/384da3a1c9a848f98804342275753acc.docx",
+  "ossWordOfdPath": "prod/20200827/384da3a1c9a848f98804342275753acc.ofd",
+  "ossWordOfdSize": 208516,
+  "ossPdfPath": "prod/20200827/428bdf73a5514b2698565734fa3be8d9.pdf",
+  "ossPdfOfdPath": "prod/20200827/428bdf73a5514b2698565734fa3be8d9.ofd",
+  "ossPdfOfdSize": 271318
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d430175de6a47131089",
+   "title": "云南省大理白族自治州自治条例",
+   "gbrq": "2020-08-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612842df8d025b",
+   "title": "云南省大理白族自治州自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c3dc50d78015b",
+   "title": "大理白族自治州人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3dc564620161",
+   "title": "云南省人民代表大会常务委员会关于批准《云南省大理白族自治州自治条例修正案》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3dc57d820165",
+   "title": "关于《云南省大理白族自治州自治条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3dc534b101bf",
+   "title": "云南省人民代表大会民族委员会关于《云南省大理白族自治州自治条例修正案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3dc5213d01bd",
+   "title": "云南省大理白族自治州自治条例修正案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3dc550d7015a",
+   "title": "云常备（2020）49号云南省大理白族自治州自治条例修正案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大理白族自治州人民代表大会",
+ "gbrq": "2020-08-27",
+ "sxrq": "2020-10-01",
+ "title": "云南省大理白族自治州自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

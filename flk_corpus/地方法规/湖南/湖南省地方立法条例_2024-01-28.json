@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818d1708e0018d68e7a80949f3",
+ "ossFile": {
+  "ossWordPath": "prod/20240128/a945c78a372e427da210c0e256bdb9c4.docx",
+  "ossWordOfdPath": "prod/20240128/a945c78a372e427da210c0e256bdb9c4.ofd",
+  "ossWordOfdSize": 162440,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d68e7a80949f3",
+   "title": "湖南省地方立法条例",
+   "gbrq": "2024-01-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9692e82530169322bd7da0b7e",
+   "title": "湖南省地方立法条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612813ec575487",
+   "title": "湖南省地方立法条例",
+   "gbrq": "2001-01-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e64ad7a6227ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e6500b125289b",
+   "title": "湖南省人民代表大会关于修改《湖南省地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e64ad70562763",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e64ad6a212734",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e64ad7f2f27f1",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会",
+ "gbrq": "2024-01-28",
+ "sxrq": "2024-02-01",
+ "title": "湖南省地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

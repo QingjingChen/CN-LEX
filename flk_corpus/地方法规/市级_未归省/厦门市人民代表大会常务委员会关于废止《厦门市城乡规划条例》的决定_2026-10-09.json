@@ -1,0 +1,61 @@
+{
+ "bbbs": "19c15005c1dd461abe7d58c469ffa8ef",
+ "ossFile": {
+  "ossWordPath": "prod/20261009/11bf87c68ee14420add9f1a397de0ad6.docx",
+  "ossWordOfdPath": "prod/20261009/11bf87c68ee14420add9f1a397de0ad6.ofd",
+  "ossWordOfdSize": 33408,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "197e92c48556443083f7dd2a06e1bdf9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4daf08de1d294837a99928ae38c58f26",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于废止〈厦门市城乡规划条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f52b833226642d19a28dfde2f34c73c",
+   "title": "关于《厦门市人民代表大会常务委员会关于废止〈厦门市城乡规划条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd8f65a457474eacb23ae13b58fade2d",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96a292396016ab05d199d0d07",
+   "title": "厦门市城乡规划条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2026-10-09",
+ "sxrq": "2027-01-01",
+ "title": "厦门市人民代表大会常务委员会关于废止《厦门市城乡规划条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

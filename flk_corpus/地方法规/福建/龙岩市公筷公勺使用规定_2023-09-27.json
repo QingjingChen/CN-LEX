@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b288414018b425db31203b9",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/2912b7a13a7941629772f117cbdaf039.docx",
+  "ossWordOfdPath": "prod/20230927/2912b7a13a7941629772f117cbdaf039.ofd",
+  "ossWordOfdSize": 54785,
+  "ossPdfPath": "prod/20230927/9cdf3c51995149cb81f9ab2822578ce2.pdf",
+  "ossPdfOfdPath": "prod/20230927/9cdf3c51995149cb81f9ab2822578ce2.ofd",
+  "ossPdfOfdSize": 128541
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b5b9a54251442",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b9a6a941395",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市公筷公勺使用规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b9a98471398",
+   "title": "关于《龙岩市公筷公勺使用规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5b9a819d1396",
+   "title": "关于《福州市城市养犬管理条例》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "龙岩市公筷公勺使用规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

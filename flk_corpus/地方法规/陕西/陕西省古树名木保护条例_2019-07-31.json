@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808081736ba742017434ae21587ce4",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/9a1725446b094cb0afc55eb4fb96bf25.doc",
+  "ossWordOfdPath": "prod/20190731/9a1725446b094cb0afc55eb4fb96bf25.ofd",
+  "ossWordOfdSize": 140627,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a15d9f929e0cf9",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba742017434ae21587ce4",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8dbfb282a",
+   "title": "陕西省古树名木保护条例",
+   "gbrq": "2010-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fcf21abf818f6",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fcf21c35318fc",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fcf21bd2c099d",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省古树名木保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817b38af50017b39bed0090356",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/1f04b9502f1e4a439084333d4edc05dc.docx",
+  "ossWordOfdPath": "prod/20210730/1f04b9502f1e4a439084333d4edc05dc.ofd",
+  "ossWordOfdSize": 177822,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "594c772bf9f843dea10c5322b5e818a0",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区城市绿化管理条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019633575fa07674",
+   "title": "宁夏回族自治区建筑管理条例",
+   "gbrq": "2025-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b38af50017b39bed0090356",
+   "title": "宁夏回族自治区建筑管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5fee801730d78d91925ca",
+   "title": "宁夏回族自治区建筑管理条例",
+   "gbrq": "2020-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284be1b90ab3",
+   "title": "宁夏回族自治区建筑管理条例",
+   "gbrq": "2015-05-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b4e49256a20c4",
+   "title": "公告（修改〈宁夏回族自治区城市绿化管理条例〉等四件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b4e4926cb20c7",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区城市绿化管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b4e4923fd2151",
+   "title": "说明（修改〈宁夏回族自治区城市绿化管理条例〉等四件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b4e4921fc20bc",
+   "title": "审议结果的报告（修改〈宁夏回族自治区城市绿化管理条例〉等四件地方性法规）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "宁夏回族自治区建筑管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

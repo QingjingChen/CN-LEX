@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818186024df30186169b41800c2f",
+ "ossFile": {
+  "ossWordPath": "prod/20230118/81bee9a4c2f24ebcbe76680169ac3fd2.docx",
+  "ossWordOfdPath": "prod/20230118/81bee9a4c2f24ebcbe76680169ac3fd2.ofd",
+  "ossWordOfdSize": 244513,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "941ac9b21d2041708fd2208fac398c20",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区大气污染防治条例》等6件地方性法规和废止《西藏自治区环境保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024df30186169b41800c2f",
+   "title": "西藏自治区环境保护条例",
+   "gbrq": "2023-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0166ae287c28085b",
+   "title": "西藏自治区环境保护条例",
+   "gbrq": "2018-10-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283d60ed7cdb",
+   "title": "西藏自治区环境保护条例",
+   "gbrq": "2013-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197594fdc032016",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197594f9cfd1945",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区道路交通安全条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197594fcebf200f",
+   "title": "《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197594fc723195c",
+   "title": "西藏自治区人民代表大会法制委员会对《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197594fe5e02019",
+   "title": "西藏自治区人民政府关于提请审议《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2023-01-18",
+ "sxrq": "2023-01-18",
+ "title": "西藏自治区环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

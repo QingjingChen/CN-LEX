@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817f3b2e8d017f4d978cad2f0f",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/6046823d5b6646a69ac60ee5dd0cfc37.docx",
+  "ossWordOfdPath": "prod/20211125/6046823d5b6646a69ac60ee5dd0cfc37.ofd",
+  "ossWordOfdSize": 190056,
+  "ossPdfPath": "prod/20211125/cd8df10fb30e4a8ab41b40194dc3684a.pdf",
+  "ossPdfOfdPath": "prod/20211125/cd8df10fb30e4a8ab41b40194dc3684a.ofd",
+  "ossPdfOfdSize": 3348673
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f906f0b66149e",
+   "title": "山西省人民代表大会常务委员会公告（第一百零四号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017f906f123c002f",
+   "title": "山西省人民代表大会常务委员会公告（第一百零四号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f906e04961472",
+   "title": "山西省人大常委会民族宗教侨务外事工作委员会关于《山西省传统村落保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f906e18d41474",
+   "title": "山西省人大常委会民族宗教侨务外事工作委员会关于《山西省传统村落保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9069d26d142e",
+   "title": "山西省人大法制委员会关于《山西省传统村落保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9069de3c142f",
+   "title": "山西省人大法制委员会关于《山西省传统村落保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2022-03-01",
+ "title": "山西省传统村落保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

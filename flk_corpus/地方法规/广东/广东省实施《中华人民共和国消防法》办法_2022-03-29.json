@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817fd9834101803bfff59559a0",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/a2b62fffdfd34e6696090c59a79c1bc3.docx",
+  "ossWordOfdPath": "prod/20220329/a2b62fffdfd34e6696090c59a79c1bc3.ofd",
+  "ossWordOfdSize": 178076,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9834101803bfff59559a0",
+   "title": "广东省实施《中华人民共和国消防法》办法",
+   "gbrq": "2022-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128571edf166e",
+   "title": "广东省实施《中华人民共和国消防法》办法",
+   "gbrq": "2010-07-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a236a01804a3223ab0036",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804a322f0300a9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01804a32396c0039",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-07-01",
+ "title": "广东省实施《中华人民共和国消防法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

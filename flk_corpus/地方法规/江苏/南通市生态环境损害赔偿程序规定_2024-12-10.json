@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f093101941aca31e2671d",
+ "ossFile": {
+  "ossWordPath": "prod/20241210/33b75cde0f9c46eea69330b57479aac5.docx",
+  "ossWordOfdPath": "prod/20241210/33b75cde0f9c46eea69330b57479aac5.ofd",
+  "ossWordOfdSize": 101181,
+  "ossPdfPath": "prod/20241210/84958ba54f674aa59dd0d370e705501c.PDF",
+  "ossPdfOfdPath": "prod/20241210/84958ba54f674aa59dd0d370e705501c.ofd",
+  "ossPdfOfdSize": 2660553
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d40d80afbcf419c83a0b25cf8a06aac",
+   "title": "南通市人民代表大会常务委员会关于修改《南通市畜禽养殖污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084109b2e20d4",
+   "title": "南通市生态环境损害赔偿程序规定",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101941aca31e2671d",
+   "title": "南通市生态环境损害赔偿程序规定",
+   "gbrq": "2024-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01942ad2a4dc317b",
+   "title": "南通市生态环境损害赔偿程序规定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01942ad2ba70317e",
+   "title": "南通市生态环境损害赔偿程序规定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942ad2ee082fdf",
+   "title": "南通市生态环境损害赔偿程序规定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01942ad2d0d52fdb",
+   "title": "南通市生态环境损害赔偿程序规定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南通市人民代表大会常务委员会",
+ "gbrq": "2024-12-10",
+ "sxrq": "2025-03-01",
+ "title": "南通市生态环境损害赔偿程序规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

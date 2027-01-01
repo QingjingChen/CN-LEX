@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181971b897301979b9e5f4d6314",
+ "ossFile": {
+  "ossWordPath": "prod/20241205/4cb52b30a4db49e2a277e1353292b865.docx",
+  "ossWordOfdPath": "prod/20241205/4cb52b30a4db49e2a277e1353292b865.ofd",
+  "ossWordOfdSize": 165430,
+  "ossPdfPath": "prod/20241205/c25bb464fd474b13a508d483ab6cab8d.pdf",
+  "ossPdfOfdPath": "prod/20241205/c25bb464fd474b13a508d483ab6cab8d.ofd",
+  "ossPdfOfdSize": 1071221
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197d462a6306ccd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d46253d36cc2",
+   "title": "关于批准《保定市城市更新条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197d462921a6656",
+   "title": "关于《保定市城市更新条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d46269596cc7",
+   "title": "关于《保定市城市更新条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197d4627d2f1576",
+   "title": "关于本次常委会会议拟批准的地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保定市人民代表大会常务委员会",
+ "gbrq": "2024-12-05",
+ "sxrq": "2024-12-30",
+ "title": "保定市城市更新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

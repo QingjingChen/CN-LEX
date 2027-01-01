@@ -1,0 +1,53 @@
+{
+ "bbbs": "2c90e5ba65c68cf70167afa8f05b24b9",
+ "ossFile": {
+  "ossWordPath": "prod/20181118/1dcb7efd6b1b45e9a69d3bb99de316ef.doc",
+  "ossWordOfdPath": "prod/20181118/1dcb7efd6b1b45e9a69d3bb99de316ef.ofd",
+  "ossWordOfdSize": 209675,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019ab8f8b3204d61",
+   "title": "武汉市物业管理条例",
+   "gbrq": "2025-10-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b2dcc018223748f3526e9",
+   "title": "武汉市物业管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167afa8f05b24b9",
+   "title": "武汉市物业管理条例",
+   "gbrq": "2018-11-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280483c64624",
+   "title": "武汉市物业管理条例",
+   "gbrq": "2010-11-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2018-11-18",
+ "sxrq": "2019-01-01",
+ "title": "武汉市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

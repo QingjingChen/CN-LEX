@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181844230ec01848a7ad7d47845",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/ce72bb704e5149cdb8b0c00ff3297315.docx",
+  "ossWordOfdPath": "prod/20210929/ce72bb704e5149cdb8b0c00ff3297315.ofd",
+  "ossWordOfdSize": 171207,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0196138661df4bf3",
+   "title": "贵州省消防条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01848a7ad7d47845",
+   "title": "贵州省消防条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f1276019300d718e24738",
+   "title": "贵州省消防条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128249f0166e4",
+   "title": "贵州省消防条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0195125372735270",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951253161c78dd",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195125386e35276",
+   "title": "黔常备〔2021〕28号--关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201951253999978e7",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

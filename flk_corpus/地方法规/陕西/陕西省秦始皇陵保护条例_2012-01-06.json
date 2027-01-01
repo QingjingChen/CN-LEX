@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161284708490622",
+ "ossFile": {
+  "ossWordPath": "prod/20120106/45870c3e0c5a4c51bf91f96b8c316787.docx",
+  "ossWordOfdPath": "prod/20120106/45870c3e0c5a4c51bf91f96b8c316787.ofd",
+  "ossWordOfdSize": 112485,
+  "ossPdfPath": "prod/20120106/8163d08e2faf4763bb7aa042458b7802.pdf",
+  "ossPdfOfdPath": "prod/20120106/8163d08e2faf4763bb7aa042458b7802.ofd",
+  "ossPdfOfdSize": 2388683
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15dd25c927a65",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a1cf04ce01a1ec98d0fe7226",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017434bb5eed7ff9",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284708490622",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2012-01-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2012-01-06",
+ "sxrq": "2012-01-06",
+ "title": "陕西省秦始皇陵保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

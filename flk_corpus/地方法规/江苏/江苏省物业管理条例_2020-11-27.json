@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80808175265dd40176d125f1cb4855",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/25aa0e91a3e34605a7ccbf44bb8408aa.doc",
+  "ossWordOfdPath": "prod/20201127/25aa0e91a3e34605a7ccbf44bb8408aa.ofd",
+  "ossWordOfdSize": 242513,
+  "ossPdfPath": "prod/20201127/1ef3e8d7fdbf44f49ebbb1de1b09a281.PDF",
+  "ossPdfOfdPath": "prod/20201127/1ef3e8d7fdbf44f49ebbb1de1b09a281.ofd",
+  "ossPdfOfdSize": 17760030
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccb1bc36f505e",
+   "title": "江苏省物业管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176d125f1cb4855",
+   "title": "江苏省物业管理条例",
+   "gbrq": "2020-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0a72b980726",
+   "title": "江苏省物业管理条例",
+   "gbrq": "2018-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea2193d60039",
+   "title": "江苏省物业管理条例",
+   "gbrq": "2012-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d381ec7ad4a2d",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省物业管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d381ed4c84a2f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省物业管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d381eb06c41bc",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省物业管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d381ede064a32",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省物业管理条例》等六件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2020-11-27",
+ "title": "江苏省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

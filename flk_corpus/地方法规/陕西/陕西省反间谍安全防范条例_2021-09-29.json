@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817f3b9178017f7a0f04725636",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/8378f9cf9ecb4b7daa4656c193f0bed5.doc",
+  "ossWordOfdPath": "prod/20210929/8378f9cf9ecb4b7daa4656c193f0bed5.ofd",
+  "ossWordOfdSize": 121111,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2430cdbd8ee7496189adc107cdc60d2a",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省国防教育条例》、《陕西省反间谍安全防范条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f588019db9843d03512d",
+   "title": "陕西省反间谍安全防范条例",
+   "gbrq": "2026-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f7a0f04725636",
+   "title": "陕西省反间谍安全防范条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017fa6140c0e2057",
+   "title": "《陕西省反间谍安全防范条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa613feb31fd2",
+   "title": "《陕西省反间谍安全防范条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa613f8692051",
+   "title": "《陕西省反间谍安全防范条例》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa613ef8a1fcd",
+   "title": "《陕西省反间谍安全防范条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-01",
+ "title": "陕西省反间谍安全防范条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181a22bc20001a23acc708335aa",
+ "ossFile": {
+  "ossWordPath": "prod/20261029/547ceeed63874b30956c28acf82c6bbb.docx",
+  "ossWordOfdPath": "prod/20261029/547ceeed63874b30956c28acf82c6bbb.ofd",
+  "ossWordOfdSize": 137227,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a23acc708335aa",
+   "title": "残疾预防和残疾人康复条例",
+   "gbrq": "2026-10-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f413166981c2e",
+   "title": "残疾预防和残疾人康复条例",
+   "gbrq": "2018-09-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9b845f1e319d432388f8771ffa90d030",
+   "title": "中华人民共和国国务院令第851号",
+   "titleHighLight": null,
+   "busiType": "国务院令",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b103ea081e840b0a24b12b05a49af23",
+   "title": "国务院关于修改和废止部分行政法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6efcb703746e4ce5a4fdf2272694a821",
+   "title": "其他",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "行政法规",
+ "zdjgName": "国务院",
+ "gbrq": "2026-10-29",
+ "sxrq": "2026-10-29",
+ "title": "残疾预防和残疾人康复条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819dba131e019dd81f461867d4",
+ "ossFile": {
+  "ossWordPath": "prod/20260407/5d29e4c0fd4f48e698273528569aa187.docx",
+  "ossWordOfdPath": "prod/20260407/5d29e4c0fd4f48e698273528569aa187.ofd",
+  "ossWordOfdSize": 104329,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f3018b3a2028488994839a2178778233",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "51178e75177747928a48513391ee7b2d",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7c1d92a911184dca89363cc3db5079b8",
+   "title": "关于《亳州市餐饮业油烟污染防治规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e3c6f71ae2b24d87af7a3449e44293f7",
+   "title": "关于《亳州市餐饮业油烟污染防治规定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae92525d0f174ec79daed6c352ac9a59",
+   "title": "关于《亳州市餐饮业油烟污染防治规定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2026-04-07",
+ "sxrq": "2026-05-01",
+ "title": "亳州市餐饮业油烟污染防治规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

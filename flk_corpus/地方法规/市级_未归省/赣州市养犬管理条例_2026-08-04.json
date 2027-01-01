@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181a1440cda01a1b00d41c57791",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/6f98ac8d143843339fdd3fbfc41d0568.docx",
+  "ossWordOfdPath": "prod/20260804/6f98ac8d143843339fdd3fbfc41d0568.ofd",
+  "ossWordOfdSize": 159745,
+  "ossPdfPath": "prod/20260804/a006717b799e4a069d5bc3bfc2db5145.pdf",
+  "ossPdfOfdPath": "prod/20260804/a006717b799e4a069d5bc3bfc2db5145.ofd",
+  "ossPdfOfdSize": 453104
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e85caa0fc099442c8814389414a3f40a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6663b62adf70473f8b35334171879e04",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "54b10884586849ac8f29f17dac1c25a9",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "663be9c849524f83b861a44c2ac3a9b1",
+   "title": "草案二次审议稿修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "93f93c81c9cf47caadd88a6101668665",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "64ad62f857f341e799d937c80b25eb97",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0475b46b05374b49bb342f44911b59f2",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "164ce71729b144959b0c5713fac0fe0e",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "699dbb5789424c558f75c7ffa2e90096",
+   "title": "法规的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-12-01",
+ "title": "赣州市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

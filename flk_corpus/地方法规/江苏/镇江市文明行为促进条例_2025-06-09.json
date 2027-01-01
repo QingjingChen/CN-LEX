@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818197ef49f70197f3342a5b1046",
+ "ossFile": {
+  "ossWordPath": "prod/20250609/594d91d974eb44f0910be2026e18f9a7.docx",
+  "ossWordOfdPath": "prod/20250609/594d91d974eb44f0910be2026e18f9a7.ofd",
+  "ossWordOfdSize": 173872,
+  "ossPdfPath": "prod/20250609/b8bb75d67b6844bf850827a034d1792e.PDF",
+  "ossPdfOfdPath": "prod/20250609/b8bb75d67b6844bf850827a034d1792e.ofd",
+  "ossPdfOfdSize": 4691169
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818197ef49f70197f3342a5b1046",
+   "title": "镇江市文明行为促进条例",
+   "gbrq": "2025-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174a08a160174a0caaf0f010f",
+   "title": "镇江市文明行为促进条例",
+   "gbrq": "2020-08-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b4019811ee92237c31",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019811ee83de02f5",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019811ee98207c34",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019811ee9ed502ff",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019811eea6727c3a",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2025-06-09",
+ "sxrq": "2025-06-09",
+ "title": "镇江市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

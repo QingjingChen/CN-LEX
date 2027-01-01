@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817dfa0ec0017e001e6c6014b5",
+ "ossFile": {
+  "ossWordPath": "prod/20211127/f156ae57d615483b836ec1b88667ccf2.doc",
+  "ossWordOfdPath": "prod/20211127/f156ae57d615483b836ec1b88667ccf2.ofd",
+  "ossWordOfdSize": 162113,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dfa0ec0017e001e6c6014b5",
+   "title": "河南省人口与计划生育条例",
+   "gbrq": "2021-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d01736bf510cb0062",
+   "title": "河南省人口与计划生育条例",
+   "gbrq": "2020-06-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612840a90c002a",
+   "title": "河南省人口与计划生育条例",
+   "gbrq": "2016-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e38f5d3d31518",
+   "title": "河南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38f5d922151c",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人口与计划生育条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38f5c8671517",
+   "title": "关于《关于修改〈河南省人口与计划生育条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38f5c3244626",
+   "title": "关于《关于修改〈河南省人口与计划生育条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38f5dfcd4631",
+   "title": "关于《关于修改〈河南省人口与计划生育条例〉的决定（草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2021-11-27",
+ "sxrq": "2021-11-27",
+ "title": "河南省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818364d9030183c6650fa83a0d",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/16d4e45e7b0c4b3ab0aa435dd2519dc9.docx",
+  "ossWordOfdPath": "prod/20220929/16d4e45e7b0c4b3ab0aa435dd2519dc9.ofd",
+  "ossWordOfdSize": 94436,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183cb6976ea3623",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183cb6984eb362d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183cb6993c8361a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-11-01",
+ "title": "广东省统计条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

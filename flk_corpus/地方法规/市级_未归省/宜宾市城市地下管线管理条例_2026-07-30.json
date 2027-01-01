@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0475508fc74d7",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/551e75a3ef324459a92b1749f8844ddb.docx",
+  "ossWordOfdPath": "prod/20260730/551e75a3ef324459a92b1749f8844ddb.ofd",
+  "ossWordOfdSize": 153990,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0475508fc74d7",
+   "title": "宜宾市城市地下管线管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601656b09a2fc0852",
+   "title": "宜宾市城市地下管线管理条例",
+   "gbrq": "2018-08-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "bb2f09175e68435391e300cee3a8eec9",
+   "title": "宜宾市第六届人民代表大会常务委员会公告（第6号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "18cb9796cc92466a8c5361a8c30f72e1",
+   "title": "关于修改《宜宾市翠屏山保护条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f9f4edc813a47ffbdf4f0a36596c952",
+   "title": "关于批准《宜宾市人民代表大会常务委员会关于修改〈宜宾市翠屏山保护条例〉等八件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4f5274c91eba47298555c6f69bbefc81",
+   "title": "关于《宜宾市人民代表大会常务委员会关于修改〈宜宾市翠屏山保护条例〉等八件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f94c6dfc08734dd3a4954d1657287276",
+   "title": "关于《宜宾市人民代表大会常务委员会关于修改〈宜宾市翠屏山保护条例〉等八件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜宾市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "宜宾市城市地下管线管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

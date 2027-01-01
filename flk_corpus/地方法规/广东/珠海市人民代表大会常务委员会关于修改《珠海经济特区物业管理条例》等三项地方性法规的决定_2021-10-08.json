@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817cac46cf017cbb9d1b9e16b5",
+ "ossFile": {
+  "ossWordPath": "prod/20211008/e0da9d7044a646838622541224becb8b.doc",
+  "ossWordOfdPath": "prod/20211008/e0da9d7044a646838622541224becb8b.ofd",
+  "ossWordOfdSize": 111029,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cac2ab8017cbb9d1e641769",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac2ab8017cbb9d20db176f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac3b2d017cbb9d1eca16ea",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cac46cf017cbb9d228416c1",
+   "title": "草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb65c68cfd0167c5e738c0328b",
+   "title": "珠海经济特区物业管理条例"
+  },
+  {
+   "bbbs": "2c90e5b9688824190168daaea61e0bb3",
+   "title": "珠海经济特区旅游条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281ffa186180",
+   "title": "珠海经济特区见义勇为人员奖励和保障条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2021-10-08",
+ "sxrq": "2021-10-08",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区物业管理条例》等三项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

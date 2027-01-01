@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808172b5f24f017345c9ca5e472e",
+ "ossFile": {
+  "ossWordPath": "prod/20200611/5dd835986aa44a999c87ca47cf679f1e.docx",
+  "ossWordOfdPath": "prod/20200611/5dd835986aa44a999c87ca47cf679f1e.ofd",
+  "ossWordOfdSize": 155424,
+  "ossPdfPath": "prod/20200611/75f65031faa34c9ea863d6e24e029741.pdf",
+  "ossPdfOfdPath": "prod/20200611/75f65031faa34c9ea863d6e24e029741.ofd",
+  "ossPdfOfdSize": 837705
+ },
+ "xgwj": [
+  {
+   "bbbs": "b4bb3f94191d43369011213f2aa5ccd0",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018a2c008772415d",
+   "title": "甘肃省地方立法条例",
+   "gbrq": "2023-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f017345c9ca5e472e",
+   "title": "甘肃省地方立法条例",
+   "gbrq": "2020-06-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282553e167b0",
+   "title": "甘肃省地方立法条例",
+   "gbrq": "2017-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2020-06-11",
+ "sxrq": "2020-07-01",
+ "title": "甘肃省地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

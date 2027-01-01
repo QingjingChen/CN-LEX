@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817ac3a228017ac6adeea40d78",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/b02caa3dd7b74792a4045d507abb45e7.doc",
+  "ossWordOfdPath": "prod/20210527/b02caa3dd7b74792a4045d507abb45e7.ofd",
+  "ossWordOfdSize": 176173,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f6cf019d899476df1048",
+   "title": "吉林省农作物种子条例",
+   "gbrq": "2026-03-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ac3a228017ac6adeea40d78",
+   "title": "吉林省农作物种子条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166c3af18dd0b63",
+   "title": "吉林省农作物种子条例",
+   "gbrq": "2018-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc6618017ae70ba2d8155e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70ba58e159b",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ae70b95821597",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ae70b92d11514",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "吉林省农作物种子条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

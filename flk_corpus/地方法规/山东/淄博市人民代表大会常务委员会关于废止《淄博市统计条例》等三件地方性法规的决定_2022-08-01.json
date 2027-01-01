@@ -1,0 +1,69 @@
+{
+ "bbbs": "d40156524c7e45a6a92d816b2248748b",
+ "ossFile": {
+  "ossWordPath": "prod/20220801/b6fb2a1f95844cdd89aab9fe81474d16.docx",
+  "ossWordOfdPath": "prod/20220801/b6fb2a1f95844cdd89aab9fe81474d16.ofd",
+  "ossWordOfdSize": 23144,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ee51254d44e6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee50f0e844d8",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于废止〈淄博市统计条例〉等三件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ee510e0644d6",
+   "title": "关于废止《淄博市统计条例》等三件地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ee51011644de",
+   "title": "淄博市人大法制委员会关于《淄博市人民政府关于提请审议废止〈淄博市统计条例〉等三件地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec08d1d580202",
+   "title": "淄博市土地监察条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e0f1791fcd",
+   "title": "淄博市农业技术推广若干规定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e566362471",
+   "title": "淄博市统计条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2022-08-01",
+ "sxrq": "2022-08-01",
+ "title": "淄博市人民代表大会常务委员会关于废止《淄博市统计条例》等三件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181818ea4040181c7f054de1796",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/e58b92ec475343e3b77a463c08692b7c.docx",
+  "ossWordOfdPath": "prod/20220330/e58b92ec475343e3b77a463c08692b7c.ofd",
+  "ossWordOfdSize": 137899,
+  "ossPdfPath": "prod/20220330/985f6257f1cf437e86a5be7098aff83e.pdf",
+  "ossPdfOfdPath": "prod/20220330/985f6257f1cf437e86a5be7098aff83e.ofd",
+  "ossPdfOfdSize": 258680
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181db603d5f177c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181db5ff3791779",
+   "title": "关于《福建省人口与计划生育条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181db5fde2f1777",
+   "title": "关于《福建省人口与计划生育条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181db6059eb1780",
+   "title": "关于《福建省人口与计划生育条例修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161287e6f4838fd",
+   "title": "福建省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-03-30",
+ "title": "福建省人民代表大会常务委员会关于修改《福建省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

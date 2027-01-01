@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e9b1ec8017efc42de006b01",
+ "ossFile": {
+  "ossWordPath": "prod/20220120/67bcb867db924c1c96c8870f3d69e5ec.doc",
+  "ossWordOfdPath": "prod/20220120/67bcb867db924c1c96c8870f3d69e5ec.ofd",
+  "ossWordOfdSize": 127130,
+  "ossPdfPath": "prod/20220120/9de7444660b64fc3ac5aaf0ba517024d.PDF",
+  "ossPdfOfdPath": "prod/20220120/9de7444660b64fc3ac5aaf0ba517024d.ofd",
+  "ossPdfOfdSize": 4218623
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b1ec8017efc42de006b01",
+   "title": "徐州市村集体经济组织财务管理条例",
+   "gbrq": "2022-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288722333e9a",
+   "title": "徐州市村集体经济组织财务管理条例",
+   "gbrq": "2006-08-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f6363f71a0c02",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f636424830c36",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6364082d0c30",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6364125b0c2c",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f63641c1d0c0a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-01-20",
+ "sxrq": "2022-03-01",
+ "title": "徐州市村集体经济组织财务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

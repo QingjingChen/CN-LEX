@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818e750aac018ef59ad2853632",
+ "ossFile": {
+  "ossWordPath": "prod/20240328/f6e94033f84f4606b3ce8b5ec961e49d.docx",
+  "ossWordOfdPath": "prod/20240328/f6e94033f84f4606b3ce8b5ec961e49d.ofd",
+  "ossWordOfdSize": 137452,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750aac018ef59ad2853632",
+   "title": "广西壮族自治区土地监察条例",
+   "gbrq": "2024-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb0e380f1535c",
+   "title": "广西壮族自治区土地监察条例",
+   "gbrq": "2019-07-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb15c2a4a6556",
+   "title": "广西壮族自治区土地监察条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612855d2341531",
+   "title": "广西壮族自治区土地监察条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018f343062ed0b59",
+   "title": "广西壮族自治区人大常委会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f4cce39960923",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区实施〈中华人民共和国人民防空法〉办法》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f3430357002e2",
+   "title": "自治区人大常委会主任会议关于《〈广西壮族自治区实施《中华人民共和国人民防空法》办法〉等七件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f3430210902e0",
+   "title": "自治区人大法制委员会关于《〈广西壮族自治区实施《中华人民共和国人民防空法》办法〉等七件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2024-03-28",
+ "sxrq": "2024-03-28",
+ "title": "广西壮族自治区土地监察条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

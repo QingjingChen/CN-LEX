@@ -1,0 +1,73 @@
+{
+ "bbbs": "95dd920115634c06975d9ae0b1718038",
+ "ossFile": {
+  "ossWordPath": "prod/20261124/203a20f305ef436a8d7760909fe66f7a.docx",
+  "ossWordOfdPath": "prod/20261124/203a20f305ef436a8d7760909fe66f7a.ofd",
+  "ossWordOfdSize": 179810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0fb712a45d664b71948b162a16fae767",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "26d6d8c3365b41efb68dc1b47ce428ef",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省海域使用管理条例〉等六部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3175ef9df66f4d3884dae58a9fff7b7b",
+   "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省海域使用管理条例〉等六部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96a292396016bc0f3c8ae2d54",
+   "title": "河北省文明行为促进条例"
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a0491cf3770b9",
+   "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定"
+  },
+  {
+   "bbbs": "ff80808177e75f8801786d00301a22d5",
+   "title": "白洋淀生态环境治理和保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281add3b5bea",
+   "title": "河北省国土保护和治理条例"
+  },
+  {
+   "bbbs": "ff80808174681d4a01746c5cf4530c54",
+   "title": "河北省海域使用管理条例"
+  },
+  {
+   "bbbs": "ff8081817b96962b017b9f1bf9db1096",
+   "title": "河北省乡村环境保护和治理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-11-24",
+ "sxrq": "2026-11-24",
+ "title": "河北省人民代表大会常务委员会关于修改《河北省海域使用管理条例》等六部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

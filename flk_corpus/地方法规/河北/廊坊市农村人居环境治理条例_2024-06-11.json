@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819014ec3f019034aed7e81463",
+ "ossFile": {
+  "ossWordPath": "prod/20240611/487ff19df8dd453a8aa56815952ab807.docx",
+  "ossWordOfdPath": "prod/20240611/487ff19df8dd453a8aa56815952ab807.ofd",
+  "ossWordOfdSize": 165216,
+  "ossPdfPath": "prod/20240611/89770ac3f30a42309db4b74f1151ea9e.pdf",
+  "ossPdfOfdPath": "prod/20240611/89770ac3f30a42309db4b74f1151ea9e.ofd",
+  "ossPdfOfdSize": 1921362
+ },
+ "xgwj": [
+  {
+   "bbbs": "bfacd8dd1e8645a0bb017dcd5ade49b0",
+   "title": "廊坊市人民代表大会常务委员会关于修改《廊坊市加强大气污染防治若干规定》等八部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a27dc701293bbc",
+   "title": "廊坊市农村人居环境治理条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819014ec3f019034aed7e81463",
+   "title": "廊坊市农村人居环境治理条例",
+   "gbrq": "2024-06-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819841138501984a3b5818001d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501984a3b16f90015",
+   "title": "关于批准《廊坊市农村人居环境治理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001984a3b43382867",
+   "title": "关于制定《廊坊市农村人居环境治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001984a3b2dea2864",
+   "title": "关于《廊坊市农村人居环境治理条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "廊坊市人民代表大会常务委员会",
+ "gbrq": "2024-06-11",
+ "sxrq": "2024-07-01",
+ "title": "廊坊市农村人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

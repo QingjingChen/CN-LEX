@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f127601967b36f2891279",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/083e327a2f574fe9831103de27cc4596.docx",
+  "ossWordOfdPath": "prod/20250401/083e327a2f574fe9831103de27cc4596.ofd",
+  "ossWordOfdSize": 157377,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967b36f2891279",
+   "title": "贵阳市地方立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288ab6b7416f",
+   "title": "贵阳市地方立法条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196a483dbb82f9b",
+   "title": "《贵阳市人民代表大会关于修改〈贵阳市地方立法条例〉的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196a48411343027",
+   "title": "贵阳市人民代表大会关于修改《贵阳市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196a483e0bb3004",
+   "title": "贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会关于修改〈贵阳市地方立法条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196a483e6552fa2",
+   "title": "关于《贵阳市人民代表大会关于修改〈贵阳市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196a483eb1b300a",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市人民代表大会关于修改〈贵阳市地方立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196a483f05d300c",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市人民代表大会关于修改〈贵阳市地方立法条例〉的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-04-01",
+ "title": "贵阳市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fd06af866254c",
+ "ossFile": {
+  "ossWordPath": "prod/20191128/5abed9cb160c4b1a84eca632bd9a7b2a.docx",
+  "ossWordOfdPath": "prod/20191128/5abed9cb160c4b1a84eca632bd9a7b2a.ofd",
+  "ossWordOfdSize": 202751,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "69d2a8ff80184fa4b52a5232424dc6ea",
+   "title": "乐山市人民代表大会常务委员会关于修改《乐山市集中式饮用水水源保护管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13ea1fe383d8c",
+   "title": "峨眉山世界文化和自然遗产保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fd06af866254c",
+   "title": "峨眉山世界文化和自然遗产保护条例",
+   "gbrq": "2019-11-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乐山市人民代表大会常务委员会",
+ "gbrq": "2019-11-28",
+ "sxrq": "2020-01-01",
+ "title": "峨眉山世界文化和自然遗产保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

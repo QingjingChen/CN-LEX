@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e0a3a71f83",
+ "ossFile": {
+  "ossWordPath": "prod/20160401/b12ae82cc06145188a81031cded96c0d.docx",
+  "ossWordOfdPath": "prod/20160401/b12ae82cc06145188a81031cded96c0d.ofd",
+  "ossWordOfdSize": 124212,
+  "ossPdfPath": "prod/20160401/a743eb280c8e4bc880ca392274ba5548.pdf",
+  "ossPdfOfdPath": "prod/20160401/a743eb280c8e4bc880ca392274ba5548.ofd",
+  "ossPdfOfdSize": 210107
+ },
+ "xgwj": [
+  {
+   "bbbs": "d5f892a31a8c4bf58477bc762d873148",
+   "title": "江门市人民代表大会常务委员会关于修改《江门市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f09310193046cd246710d",
+   "title": "江门市制定地方性法规条例",
+   "gbrq": "2024-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e0a3a71f83",
+   "title": "江门市制定地方性法规条例",
+   "gbrq": "2016-04-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会",
+ "gbrq": "2016-04-01",
+ "sxrq": null,
+ "title": "江门市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

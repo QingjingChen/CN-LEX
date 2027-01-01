@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818c24df58018c8a3bc7dd546e",
+ "ossFile": {
+  "ossWordPath": "prod/20231128/9e8a17b297ee4e32843e026ce7c908a2.docx",
+  "ossWordOfdPath": "prod/20231128/9e8a17b297ee4e32843e026ce7c908a2.ofd",
+  "ossWordOfdSize": 93594,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8e390c6f648a4e42b93439bc25625642",
+   "title": "池州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08a4864d837f4",
+   "title": "池州市旅游垃圾管理办法",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018c8a3bc7dd546e",
+   "title": "池州市旅游垃圾管理办法",
+   "gbrq": "2023-11-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c8f15c78820e3",
+   "title": "池州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8f15756920d9",
+   "title": "决议-池州市旅游垃圾管理办法",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8f159e4120dd",
+   "title": "关于《池州市旅游垃圾管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8f1589632192",
+   "title": "审查结果报告-池州市旅游垃圾管理办法",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8f15db3720e2",
+   "title": "审查意见的报告-池州市旅游垃圾管理办法",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "池州市人民代表大会常务委员会",
+ "gbrq": "2023-11-28",
+ "sxrq": "2024-01-01",
+ "title": "池州市旅游垃圾管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

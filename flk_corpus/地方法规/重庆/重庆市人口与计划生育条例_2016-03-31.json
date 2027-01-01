@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128688f952737",
+ "ossFile": {
+  "ossWordPath": "prod/20160331/1144cc9400cf4f79b75b71f3b10f2aab.docx",
+  "ossWordOfdPath": "prod/20160331/1144cc9400cf4f79b75b71f3b10f2aab.ofd",
+  "ossWordOfdSize": 175170,
+  "ossPdfPath": "prod/20160331/38fbac33c6d5481d92ead2c9387eaf70.pdf",
+  "ossPdfOfdPath": "prod/20160331/38fbac33c6d5481d92ead2c9387eaf70.ofd",
+  "ossPdfOfdSize": 3569182
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817e8b6cd8017e9af6151b053d",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市人口与计划生育条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017de10e7acd2b0a",
+   "title": "重庆市人口与计划生育条例",
+   "gbrq": "2021-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128688f952737",
+   "title": "重庆市人口与计划生育条例",
+   "gbrq": "2016-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2016-03-31",
+ "sxrq": "2016-04-01",
+ "title": "重庆市人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

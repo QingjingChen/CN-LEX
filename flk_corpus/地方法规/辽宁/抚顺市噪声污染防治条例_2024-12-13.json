@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181927f0e7b019469d156f16d6e",
+ "ossFile": {
+  "ossWordPath": "prod/20241213/8ac7db18d3e7463c8ab1ce414b43a4c4.docx",
+  "ossWordOfdPath": "prod/20241213/8ac7db18d3e7463c8ab1ce414b43a4c4.ofd",
+  "ossWordOfdSize": 130559,
+  "ossPdfPath": "prod/20241213/003e8aceb7564966941e780eb82883c5.pdf",
+  "ossPdfOfdPath": "prod/20241213/003e8aceb7564966941e780eb82883c5.ofd",
+  "ossPdfOfdSize": 720560
+ },
+ "xgwj": [
+  {
+   "bbbs": "9387821fe580412bbc1b400cfa6f9acb",
+   "title": "抚顺市人民代表大会常务委员会关于修改《抚顺市噪声污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a262a1a4e82e0b",
+   "title": "抚顺市噪声污染防治条例",
+   "gbrq": "2026-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019469d156f16d6e",
+   "title": "抚顺市噪声污染防治条例",
+   "gbrq": "2024-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194739900192e0b",
+   "title": "抚顺市噪声污染防治条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019473989e8478af",
+   "title": "抚顺市噪声污染防治条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947398d94778bd",
+   "title": "抚顺市噪声污染防治条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947398c5b078b7",
+   "title": "抚顺市噪声污染防治条例修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947398b28b78b2",
+   "title": "抚顺市噪声污染防治条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194739913492e11",
+   "title": "抚顺市噪声污染防治条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚顺市人民代表大会常务委员会",
+ "gbrq": "2024-12-13",
+ "sxrq": "2025-03-01",
+ "title": "抚顺市噪声污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "674a7f228d0e4f43a60341eed549c744",
+ "ossFile": {
+  "ossWordPath": "prod/20211207/3e96dd5271724c7897560c38f2ce9f7e.docx",
+  "ossWordOfdPath": "prod/20211207/3e96dd5271724c7897560c38f2ce9f7e.ofd",
+  "ossWordOfdSize": 36807,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a8640d9328d4428482e59e67bc665924",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63e84fd550e14ddc8815037ffdd2cf86",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e952d8267799492da9bf0a38f3426daf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de49393d274c4c0897975c7c59074bb9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b2b52a31f8144e849cfb205f51eccff9",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081819b697249019b7390e490039b",
+   "title": "深圳市无障碍环境建设条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2021-12-07",
+ "sxrq": "2021-12-07",
+ "title": "深圳市人民代表大会常务委员会关于废止《深圳市无障碍环境建设条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

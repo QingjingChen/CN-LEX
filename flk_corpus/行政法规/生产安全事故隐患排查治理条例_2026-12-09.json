@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff808181a22bcb4901a27c8f8d7f2f29",
+ "ossFile": {
+  "ossWordPath": "prod/20261209/47f7ce8ac6534cb8a96f8198f1c5c458.docx",
+  "ossWordOfdPath": "prod/20261209/47f7ce8ac6534cb8a96f8198f1c5c458.ofd",
+  "ossWordOfdSize": 155704,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "71189953776e4187b3af5a8bfc3c1d99",
+   "title": "中华人民共和国国务院令第853号",
+   "titleHighLight": null,
+   "busiType": "国务院令",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cdf49877288a4e8c87b4d547d7f15934",
+   "title": "其他",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "行政法规",
+ "zdjgName": "国务院",
+ "gbrq": "2026-12-09",
+ "sxrq": "2027-01-01",
+ "title": "生产安全事故隐患排查治理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

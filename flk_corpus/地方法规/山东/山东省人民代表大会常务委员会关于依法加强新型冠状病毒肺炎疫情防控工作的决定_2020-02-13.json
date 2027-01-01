@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8080816fbc57c10170759c877b7ac1",
+ "ossFile": {
+  "ossWordPath": "prod/20200213/2fc4a628d78a4a599c449911f45ec583.docx",
+  "ossWordOfdPath": "prod/20200213/2fc4a628d78a4a599c449911f45ec583.ofd",
+  "ossWordOfdSize": 153678,
+  "ossPdfPath": "prod/20200213/c4856fde81184acd92679cb128fab0b2.pdf",
+  "ossPdfOfdPath": "prod/20200213/c4856fde81184acd92679cb128fab0b2.ofd",
+  "ossPdfOfdSize": 437101
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186d8ad04762535",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186d8ad15682475",
+   "title": "关于《山东省人民代表大会常务委员会关于依法加强新型冠状病毒肺炎疫情防控工作的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2020-02-13",
+ "sxrq": "2020-02-13",
+ "title": "山东省人民代表大会常务委员会关于依法加强新型冠状病毒肺炎疫情防控工作的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

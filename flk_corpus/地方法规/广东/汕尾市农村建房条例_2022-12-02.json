@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181844232f7018533ce57bd7d55",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/f556ffc7afac43c89a1e2617be9fea83.docx",
+  "ossWordOfdPath": "prod/20221202/f556ffc7afac43c89a1e2617be9fea83.ofd",
+  "ossWordOfdSize": 179608,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859482c5018596079e9b00a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c50185960780f7009d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859607add700a8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859607bd71008b",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859607cbed00ae",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859607904f0084",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-01-01",
+ "title": "汕尾市农村建房条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

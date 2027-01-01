@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d40cea132e",
+ "ossFile": {
+  "ossWordPath": "prod/20051206/2abd94547839406dbad41c6760b0da78.docx",
+  "ossWordOfdPath": "prod/20051206/2abd94547839406dbad41c6760b0da78.ofd",
+  "ossWordOfdSize": 117679,
+  "ossPdfPath": "prod/20051206/e1f54c14d1cb4d64b0ce3a8fc584dcff.PDF",
+  "ossPdfOfdPath": "prod/20051206/e1f54c14d1cb4d64b0ce3a8fc584dcff.ofd",
+  "ossPdfOfdSize": 1749472
+ },
+ "xgwj": [
+  {
+   "bbbs": "3bf3c8ba21e34308a7d4a5a3052adc76",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b731fce8104ad",
+   "title": "徐州市档案条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d40cea132e",
+   "title": "徐州市档案条例",
+   "gbrq": "2005-12-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2005-12-06",
+ "sxrq": null,
+ "title": "徐州市档案条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

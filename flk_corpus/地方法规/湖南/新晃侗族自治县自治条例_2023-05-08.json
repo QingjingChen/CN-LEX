@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818996dba401899c752c9a5d04",
+ "ossFile": {
+  "ossWordPath": "prod/20230508/f6a380f7605141db9d51a10e435a6e0a.docx",
+  "ossWordOfdPath": "prod/20230508/f6a380f7605141db9d51a10e435a6e0a.ofd",
+  "ossWordOfdSize": 181324,
+  "ossPdfPath": "prod/20230508/4483280670b04740974606beace13975.pdf",
+  "ossPdfOfdPath": "prod/20230508/4483280670b04740974606beace13975.ofd",
+  "ossPdfOfdSize": 764172
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818996dba401899c752c9a5d04",
+   "title": "新晃侗族自治县自治条例",
+   "gbrq": "2023-05-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128639f1e22a5",
+   "title": "新晃侗族自治县自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018dbfca574b078a",
+   "title": "新晃侗族自治县第十八届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018de01df1770fb6",
+   "title": "新晃侗族自治县人民代表大会关于修改《新晃侗族自治县自治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfca41f4077f",
+   "title": "湖南省人民代表大会常务委员会关于批准《新晃侗族自治县人民代表大会关于修改〈新晃侗族自治县自治条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfca4bd40711",
+   "title": "关于《新晃侗族自治县人民代表大会关于修改〈新晃侗族自治县自治条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfca47f00782",
+   "title": "湖南省人民代表大会民族华侨外事委员会关于《新晃侗族自治县人民代表大会关于修改〈新晃侗族自治县自治条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新晃侗族自治县人民代表大会",
+ "gbrq": "2023-05-08",
+ "sxrq": "2023-05-08",
+ "title": "新晃侗族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

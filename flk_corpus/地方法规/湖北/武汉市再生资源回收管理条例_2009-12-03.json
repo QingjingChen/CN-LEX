@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128047ce0461c",
+ "ossFile": {
+  "ossWordPath": "prod/20091203/54ca5d4ee84e48eaa80c32e1f5646b6d.docx",
+  "ossWordOfdPath": "prod/20091203/54ca5d4ee84e48eaa80c32e1f5646b6d.ofd",
+  "ossWordOfdSize": 115925,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b1afc018223759d0823d2",
+   "title": "武汉市再生资源回收管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128047ce0461c",
+   "title": "武汉市再生资源回收管理条例",
+   "gbrq": "2009-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2009-12-03",
+ "sxrq": "2010-01-01",
+ "title": "武汉市再生资源回收管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

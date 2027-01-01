@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818180a12d01818f69ba6e0058",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/9e1667ebc924411d9bb34ef015c4de8e.doc",
+  "ossWordOfdPath": "prod/20220531/9e1667ebc924411d9bb34ef015c4de8e.ofd",
+  "ossWordOfdSize": 188418,
+  "ossPdfPath": "prod/20220531/a2aa408e90f148bb9397a9f129a55bef.PDF",
+  "ossPdfOfdPath": "prod/20220531/a2aa408e90f148bb9397a9f129a55bef.ofd",
+  "ossPdfOfdSize": 7303359
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea1a50181b89e185711ed",
+   "title": "江苏省精神卫生条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181b89e51cd0a9c",
+   "title": "江苏省精神卫生条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181b89e3f5711f1",
+   "title": "江苏省精神卫生条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181b89e2c6011ef",
+   "title": "江苏省精神卫生条例审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-09-01",
+ "title": "江苏省精神卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

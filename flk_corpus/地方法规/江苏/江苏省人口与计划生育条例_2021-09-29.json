@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cbae136017cc5c625bc3449",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/911b677e22b54a808ad2b39fb6214e6f.doc",
+  "ossWordOfdPath": "prod/20210929/911b677e22b54a808ad2b39fb6214e6f.ofd",
+  "ossWordOfdSize": 156649,
+  "ossPdfPath": "prod/20210929/60b86d510fd44a2ea1155823a75c79ed.PDF",
+  "ossPdfOfdPath": "prod/20210929/60b86d510fd44a2ea1155823a75c79ed.ofd",
+  "ossPdfOfdSize": 4838387
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017cc5c625bc3449",
+   "title": "江苏省人口与计划生育条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283b0d897a7d",
+   "title": "江苏省人口与计划生育条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017cdd696a8a001e",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省人口与计划生育条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017cdd6969fa0023",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省人口与计划生育条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017cdd696d0f0024",
+   "title": "关于《江苏省人口与计划生育条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017cdd696d1c0021",
+   "title": "关于《江苏省人口与计划生育条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017cdd696bc50021",
+   "title": "关于《江苏省人口与计划生育条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

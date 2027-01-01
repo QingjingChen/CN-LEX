@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd494019b024bf93a12c9",
+ "ossFile": {
+  "ossWordPath": "prod/20251201/acd3eb48c1bd40028b220fda812a72b0.docx",
+  "ossWordOfdPath": "prod/20251201/acd3eb48c1bd40028b220fda812a72b0.ofd",
+  "ossWordOfdSize": 131984,
+  "ossPdfPath": "prod/20251201/e7c3632923da4aa987b1c46fb1d216e2.pdf",
+  "ossPdfOfdPath": "prod/20251201/e7c3632923da4aa987b1c46fb1d216e2.ofd",
+  "ossPdfOfdSize": 353686
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0a2ca327e52040289eeb53b8544e730d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "21f5b1297bf1437fa75d00f033101b29",
+   "title": "关于批准《沧州市城市公共汽车客运管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b45f4fa59c8a47b7bf053bc5b48aeced",
+   "title": "关于《沧州市城市公共汽车客运管理规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d4f3fdee93b4f189b7749ecdcd51473",
+   "title": "关于《沧州市城市公共汽车客运管理规定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae5a5d91d3af4b87a5383180d0aad982",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沧州市人民代表大会常务委员会",
+ "gbrq": "2025-12-01",
+ "sxrq": "2026-01-01",
+ "title": "沧州市城市公共汽车客运管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

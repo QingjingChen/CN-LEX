@@ -1,0 +1,97 @@
+{
+ "bbbs": "ff8081819ff54ab801a040d340da45b6",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/6c5379f55b0a40af9ff91453b7d005cd.docx",
+  "ossWordOfdPath": "prod/20260730/6c5379f55b0a40af9ff91453b7d005cd.ofd",
+  "ossWordOfdSize": 130370,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040d340da45b6",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc5df8c933ca8",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2c270ee0f50",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281157ca51cb",
+   "title": "湖北省抗旱条例",
+   "gbrq": "2014-01-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7f205526190d4a278341b5df21b71217",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9c312381a42e40ef84e02839c155be2e",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "16c3832178174bd0ba1e5c73fb8a1b0e",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "700a50b182ea41fbaee02cc4e994b5df",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ad9916bfa934f1b9bbe8b40e2f52a2f",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a95773893a8b43239f6befcab2293ab4",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省抗旱条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

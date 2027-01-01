@@ -1,0 +1,74 @@
+{
+ "bbbs": "4028abcc61277793016127f49be334b8",
+ "ossFile": {
+  "ossWordPath": "prod/19981226/e7ce5f0f809740179cc52144e8b8b93e.docx",
+  "ossWordOfdPath": "prod/19981226/e7ce5f0f809740179cc52144e8b8b93e.ofd",
+  "ossWordOfdSize": 126339,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce0ed018cce0179ae3426",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f3b9178017f4ecca2232484",
+   "title": "河北省爱国卫生条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f49be334b8",
+   "title": "河北省爱国卫生条例",
+   "gbrq": "1998-12-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f632350ed0b62",
+   "title": "公告（第16号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f632342440b82",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f632339430b58",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f63232c9b0b81",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "1998-12-26",
+ "sxrq": "1998-12-26",
+ "title": "河北省爱国卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819b697220019b8d580f342b87",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/0445cee7dcf348e6873780d1041e1d49.docx",
+  "ossWordOfdPath": "prod/20251126/0445cee7dcf348e6873780d1041e1d49.ofd",
+  "ossWordOfdSize": 184567,
+  "ossPdfPath": "prod/20251126/e904f00635f7484f9380b142f880ab3f.pdf",
+  "ossPdfOfdPath": "prod/20251126/e904f00635f7484f9380b142f880ab3f.ofd",
+  "ossPdfOfdSize": 2562890
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b8d580f342b87",
+   "title": "浙江省湿地保护条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f593f835cb",
+   "title": "浙江省湿地保护条例",
+   "gbrq": "2012-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b7dcdcd2270c4e02b1691fcd35243fb5",
+   "title": "浙江省湿地保护条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "73b25253829b41fa9b947cfa8d59f726",
+   "title": "浙江省湿地保护条例（修订草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fbddab4878cc4f8588a4d6d62b92dd76",
+   "title": "浙江省湿地保护条例（审议结果报告）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-02-02",
+ "title": "浙江省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

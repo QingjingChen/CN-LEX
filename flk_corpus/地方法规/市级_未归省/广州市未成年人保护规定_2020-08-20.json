@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181927f09310193b97b88864ea0",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/0ccc4844d2d84204855672ebe8a4af3a.docx",
+  "ossWordOfdPath": "prod/20200820/0ccc4844d2d84204855672ebe8a4af3a.ofd",
+  "ossWordOfdSize": 209663,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ad76ab67a9c48458267a167ff55635c",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017cfec800964524",
+   "title": "广州市未成年人保护规定",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193b97b88864ea0",
+   "title": "广州市未成年人保护规定",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128549dcd1415",
+   "title": "广州市未成年人保护规定",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0604766bde9f4a958c58f983ce0893cd",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "010e059266ec4b96b71128bff78d9a37",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e234b964673e4c47b2c28e442720e6b1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "32ef45d8919b4496a7e76b1ed31d3464",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5ff3d67f79d14c0994af0373dc83a5f1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f34ee29c25c49a2ab674861c891c9e7",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市未成年人保护规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

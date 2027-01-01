@@ -1,0 +1,61 @@
+{
+ "bbbs": "cd9941c53cbd4b48965b05395e8e06b9",
+ "ossFile": {
+  "ossWordPath": "prod/20240801/247317244bbb46508a85f0fa594ea1d2.docx",
+  "ossWordOfdPath": "prod/20240801/247317244bbb46508a85f0fa594ea1d2.ofd",
+  "ossWordOfdSize": 116523,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019300d8e3fc5f75",
+   "title": "公告（第17号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019300d8940b607f",
+   "title": "关于批准《成都市人民代表大会常务委员会关于修改〈成都市专利保护和促进条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019300d8bc676083",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市专利保护和促进条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019300d8a8a05f6f",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市专利保护和促进条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161288585173d60",
+   "title": "成都市专利保护和促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2024-08-01",
+ "sxrq": "2024-08-01",
+ "title": "成都市人民代表大会常务委员会关于修改《成都市专利保护和促进条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

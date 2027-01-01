@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff8081817d99878a017dbd74d8076093",
+ "ossFile": {
+  "ossWordPath": "prod/20210611/6f6b0f226acd497e89b344e1dc66ac4e.docx",
+  "ossWordOfdPath": "prod/20210611/6f6b0f226acd497e89b344e1dc66ac4e.ofd",
+  "ossWordOfdSize": 186959,
+  "ossPdfPath": "prod/20210611/1fa90ed600a3463db26f96e6acadffdd.pdf",
+  "ossPdfOfdPath": "prod/20210611/1fa90ed600a3463db26f96e6acadffdd.ofd",
+  "ossPdfOfdSize": 4388846
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d99878a017dbd74d8076093",
+   "title": "海口市城镇园林绿化条例",
+   "gbrq": "2021-06-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286f91fa2db6",
+   "title": "海口市城镇园林绿化条例",
+   "gbrq": "2016-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de65407e032be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de654154531d7",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a74cea7409be",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市万绿园保护保护管理规定》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de652306631c5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de6524e3e31cf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de652439531cc",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de6523cb131c9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e3933075346c8",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2021-06-11",
+ "sxrq": "2021-06-11",
+ "title": "海口市城镇园林绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d283644017d2b4b048703ab",
+ "ossFile": {
+  "ossWordPath": "prod/20211011/aa94ad49bdd34349be9f2b0193bc67ee.docx",
+  "ossWordOfdPath": "prod/20211011/aa94ad49bdd34349be9f2b0193bc67ee.ofd",
+  "ossWordOfdSize": 157954,
+  "ossPdfPath": "prod/20211011/a754ed7a4c48400b9ba3c6fcd610410c.pdf",
+  "ossPdfOfdPath": "prod/20211011/a754ed7a4c48400b9ba3c6fcd610410c.ofd",
+  "ossPdfOfdSize": 234261
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c248f5d670ff7",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c249079d7100a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c24902b8a0fff",
+   "title": "关于《合肥市科技创新条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c248feb911002",
+   "title": "关于《合肥市科技创新条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c249055a61002",
+   "title": "关于《合肥市科技创新条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2021-10-11",
+ "sxrq": "2022-01-01",
+ "title": "合肥市科技创新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

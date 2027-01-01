@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818bd27b26018bf0951f427d43",
+ "ossFile": {
+  "ossWordPath": "prod/20231106/9eb165933126424b825411a52b4f0697.docx",
+  "ossWordOfdPath": "prod/20231106/9eb165933126424b825411a52b4f0697.ofd",
+  "ossWordOfdSize": 103959,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fdc5c1b31c7b43709296004cd00166cf",
+   "title": "牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1439160416916",
+   "title": "镜泊湖水域船舶管理条例",
+   "gbrq": "2026-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818bd27b26018bf0951f427d43",
+   "title": "镜泊湖水域船舶管理条例",
+   "gbrq": "2023-11-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c81c6d46d1274",
+   "title": "镜泊湖水域船舶管理条例-公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c81c6844f1311",
+   "title": "镜泊湖水域船舶管理条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c81c6acb71271",
+   "title": "镜泊湖水域船舶管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c81c69b7012ca",
+   "title": "镜泊湖水域船舶管理条例审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "牡丹江市人民代表大会常务委员会",
+ "gbrq": "2023-11-06",
+ "sxrq": "2024-03-01",
+ "title": "镜泊湖水域船舶管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

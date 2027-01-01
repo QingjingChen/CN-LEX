@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181857bbb76018585ca3aa415ee",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/eefcb403ec4c482ab7438dfe3303720e.docx",
+  "ossWordOfdPath": "prod/20221201/eefcb403ec4c482ab7438dfe3303720e.ofd",
+  "ossWordOfdSize": 159036,
+  "ossPdfPath": "prod/20221201/0c043967285b4e7a97fd2aa97a86feac.pdf",
+  "ossPdfOfdPath": "prod/20221201/0c043967285b4e7a97fd2aa97a86feac.ofd",
+  "ossPdfOfdSize": 903587
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bbb76018585ca3aa415ee",
+   "title": "天津市全民健身条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb6efa0bc5",
+   "title": "天津市全民健身条例",
+   "gbrq": "2006-05-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185f6499b9a4535",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6497b80453d",
+   "title": "关于《天津市全民健身条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6496bf6453a",
+   "title": "关于《天津市全民健身条例(修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6495afa4536",
+   "title": "关于《天津市全民健身条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "天津市全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

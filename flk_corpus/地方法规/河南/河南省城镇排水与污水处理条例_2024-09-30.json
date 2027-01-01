@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f09310192ad0d308d6dff",
+ "ossFile": {
+  "ossWordPath": "prod/20240930/b3d0c4cde5384c0c820e5e331d8fa067.docx",
+  "ossWordOfdPath": "prod/20240930/b3d0c4cde5384c0c820e5e331d8fa067.ofd",
+  "ossWordOfdSize": 184455,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040e1550252ff",
+   "title": "河南省城镇排水与污水处理条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192ad0d308d6dff",
+   "title": "河南省城镇排水与污水处理条例",
+   "gbrq": "2024-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192f5e383da4e52",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192f5e379a84f07",
+   "title": "关于《河南省城镇排水与污水处理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f5e375934e4b",
+   "title": "关于《河南省城镇排水与污水处理条例（草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f5e370e14e49",
+   "title": "关于《河南省城镇排水与污水处理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192f5e3883d4f12",
+   "title": "关于《河南省城镇排水与污水处理条例（草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2024-09-30",
+ "sxrq": "2025-02-01",
+ "title": "河南省城镇排水与污水处理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

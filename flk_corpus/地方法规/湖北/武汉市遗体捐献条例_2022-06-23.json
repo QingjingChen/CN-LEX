@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808181821b1afc018223752d4e23cd",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/3883fe7560304612990ec26a11c42adf.doc",
+  "ossWordOfdPath": "prod/20220623/3883fe7560304612990ec26a11c42adf.ofd",
+  "ossWordOfdSize": 100268,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b1afc018223752d4e23cd",
+   "title": "武汉市遗体捐献条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286ff8ea2e18",
+   "title": "武汉市遗体捐献条例",
+   "gbrq": "2010-01-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183ca116a6c33c5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ca110d5e33aa",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ca11405433ae",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ca114ec733c0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ca1178c333bd",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ca1185b833c1",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ca1194a333ce",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ca11a26033d2",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市遗体捐献条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

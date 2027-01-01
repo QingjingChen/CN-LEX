@@ -1,0 +1,57 @@
+{
+ "bbbs": "ff8081817d3be44f017d566b3d9b23ce",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/9b509f4d8ae64f06911ccf86fb144ade.docx",
+  "ossWordOfdPath": "prod/20211101/9b509f4d8ae64f06911ccf86fb144ade.ofd",
+  "ossWordOfdSize": 129611,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d566b702823d6",
+   "title": "公告第38号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d566b5a4223a0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d566b4fbf239e",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96a292396016bdfd7f410306f",
+   "title": "黑龙江省食品安全条例"
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed48074823c8b",
+   "title": "黑龙江省绿色食品管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2021-11-01",
+ "title": "黑龙江省人民代表大会常务委员会关于修改《黑龙江省食品安全条例》和《黑龙江省绿色食品管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

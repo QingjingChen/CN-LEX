@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f0e7b01965d0be4ef001c",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/5d10bb16cbd843b7bc43527646ff2eee.docx",
+  "ossWordOfdPath": "prod/20250403/5d10bb16cbd843b7bc43527646ff2eee.ofd",
+  "ossWordOfdSize": 153521,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01965d0be4ef001c",
+   "title": "内江市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822c55464c1",
+   "title": "内江市地方立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001971a98a0850aff",
+   "title": "内江市第八届人民代表大会常务委员会公告（2025年第1号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401971a9848bf0412",
+   "title": "四川省人民代表大会常务委员会关于批准《内江市人民代表大会关于修改〈内江市地方立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971a98770f0af9",
+   "title": "关于《内江市人民代表大会关于修改〈内江市地方立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971a985ed10af7",
+   "title": "关于《内江市人民代表大会关于修改〈内江市地方立法条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01971a98b62f0c6b",
+   "title": "内江市人民代表大会关于修改《内江市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内江市人民代表大会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-04-03",
+ "title": "内江市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

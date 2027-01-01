@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e89b1e27de",
+ "ossFile": {
+  "ossWordPath": "prod/20161201/6bfa5330c9e749a6ada05e00b2ef92cb.docx",
+  "ossWordOfdPath": "prod/20161201/6bfa5330c9e749a6ada05e00b2ef92cb.ofd",
+  "ossWordOfdSize": 168849,
+  "ossPdfPath": "prod/20161201/6768bbf5101e4f4f941bb521be71ac92.pdf",
+  "ossPdfOfdPath": "prod/20161201/6768bbf5101e4f4f941bb521be71ac92.ofd",
+  "ossPdfOfdSize": 223807
+ },
+ "xgwj": [
+  {
+   "bbbs": "ad91ed4f1878430fa076a73563422ced",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省岭南中药材保护条例》《广东省失业保险条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760194831aca724fcd",
+   "title": "广东省岭南中药材保护条例",
+   "gbrq": "2025-01-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e89b1e27de",
+   "title": "广东省岭南中药材保护条例",
+   "gbrq": "2016-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2016-12-01",
+ "sxrq": null,
+ "title": "广东省岭南中药材保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

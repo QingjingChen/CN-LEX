@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cd6290186a11df8045d0c",
+ "ossFile": {
+  "ossWordPath": "prod/20230131/298145f2a60c4474a56fdbcf460b80f2.docx",
+  "ossWordOfdPath": "prod/20230131/298145f2a60c4474a56fdbcf460b80f2.ofd",
+  "ossWordOfdSize": 108584,
+  "ossPdfPath": "prod/20230131/4f2adad89fd84b55bd1fc469e08b1423.pdf",
+  "ossPdfOfdPath": "prod/20230131/4f2adad89fd84b55bd1fc469e08b1423.ofd",
+  "ossPdfOfdSize": 1982345
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186da0c719b25e3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186da0cb89a23c9",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市单用途预付消费卡管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186da0c95d42543",
+   "title": "关于《聊城市单用途预付消费卡管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186da0ca5f62547",
+   "title": "关于《聊城市单用途预付消费卡管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2023-01-31",
+ "sxrq": "2023-05-01",
+ "title": "聊城市单用途预付消费卡管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

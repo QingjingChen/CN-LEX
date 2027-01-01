@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808081736bb19d017434b9cef97fe3",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/593b62dafb704ae4a381e89f04e190ee.doc",
+  "ossWordOfdPath": "prod/20190731/593b62dafb704ae4a381e89f04e190ee.ofd",
+  "ossWordOfdSize": 260970,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017434b9cef97fe3",
+   "title": "陕西省旅游条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612891527347fc",
+   "title": "陕西省旅游条例",
+   "gbrq": "2017-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284546b9049a",
+   "title": "陕西省旅游条例",
+   "gbrq": "2015-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fcf2bea041918",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fcf2bf93b09bd",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fcf2bf2502d99",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

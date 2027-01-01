@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081736ba74201744c38cef50650",
+ "ossFile": {
+  "ossWordPath": "prod/20200716/39191ab760d447cb8b487108b0c0c895.docx",
+  "ossWordOfdPath": "prod/20200716/39191ab760d447cb8b487108b0c0c895.ofd",
+  "ossWordOfdSize": 219175,
+  "ossPdfPath": "prod/20200716/a97236f458d6499d93022265b6d62d96.pdf",
+  "ossPdfOfdPath": "prod/20200716/a97236f458d6499d93022265b6d62d96.ofd",
+  "ossPdfOfdSize": 306900
+ },
+ "xgwj": [
+  {
+   "bbbs": "c4f86afd551e4d908ceba21c508c74c1",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08534f8172d51",
+   "title": "宿州市文明行为促进条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201744c38cef50650",
+   "title": "宿州市文明行为促进条例",
+   "gbrq": "2020-07-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c00702abb79ef",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c0070951d7976",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c0070753079f5",
+   "title": "关于宿州文明行为促进条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c007054c17972",
+   "title": "关于《宿州市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c006ffdbc79ea",
+   "title": "关于《宿州市文明行为促进条例》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2020-07-16",
+ "sxrq": "2020-08-01",
+ "title": "宿州市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

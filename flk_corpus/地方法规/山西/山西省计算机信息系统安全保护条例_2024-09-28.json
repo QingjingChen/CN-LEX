@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f0e7b0192f4f91f2e38de",
+ "ossFile": {
+  "ossWordPath": "prod/20240928/867f7d1cb65c4e6c84c396d56335e5e8.docx",
+  "ossWordOfdPath": "prod/20240928/867f7d1cb65c4e6c84c396d56335e5e8.ofd",
+  "ossWordOfdSize": 118038,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192f4f91f2e38de",
+   "title": "山西省计算机信息系统安全保护条例",
+   "gbrq": "2024-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612812a653532d",
+   "title": "山西省计算机信息系统安全保护条例",
+   "gbrq": "2008-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01936249d7072809",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019362495e8027fb",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省城市供水和节约用水管理条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01936249c2082805",
+   "title": "关于《山西省城市供水和节约用水管理条例》等三部地方性法规修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01936249ac622846",
+   "title": "山西省人大法制委员会关于《山西省城市供水和节约用水管理条例》等三部地方性法规修正草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-09-28",
+ "sxrq": "2024-09-28",
+ "title": "山西省计算机信息系统安全保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

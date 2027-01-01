@@ -1,0 +1,45 @@
+{
+ "bbbs": "ff808081736ba7420173c2e69f6a2778",
+ "ossFile": {
+  "ossWordPath": "prod/20200612/75ab03c7c2ab430ea04ce407ab9c9a22.docx",
+  "ossWordOfdPath": "prod/20200612/75ab03c7c2ab430ea04ce407ab9c9a22.ofd",
+  "ossWordOfdSize": 101936,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba7420173c2e69f6a2778",
+   "title": "湖南省城镇蔬菜基地管理条例",
+   "gbrq": "2020-06-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288b2beb41dc",
+   "title": "湖南省城镇蔬菜基地管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e130933fd1862",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2020-06-12",
+ "sxrq": "2020-06-12",
+ "title": "湖南省城镇蔬菜基地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

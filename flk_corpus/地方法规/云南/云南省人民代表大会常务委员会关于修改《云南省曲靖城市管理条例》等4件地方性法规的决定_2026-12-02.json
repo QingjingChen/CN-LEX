@@ -1,0 +1,65 @@
+{
+ "bbbs": "911224bb9b3b4f658095fef19dd7d894",
+ "ossFile": {
+  "ossWordPath": "prod/20261202/5cbd5452139f4cb1959edc33c9d36fec.docx",
+  "ossWordOfdPath": "prod/20261202/5cbd5452139f4cb1959edc33c9d36fec.ofd",
+  "ossWordOfdSize": 114114,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "71a557c923d544b096e264f15a7ee7c5",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "175bcb87fd4c44c5825d0fb11ca015c2",
+   "title": "《关于修改〈云南省曲靖城市管理条例〉等4件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "232b9c601e1946dca67d6c74e22631a5",
+   "title": "云南省人民代表大会法制委员会关于《修改〈云南省曲靖城市管理条例〉等4件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283ec6037e41",
+   "title": "云南省曲靖城市管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127c38e6a046f",
+   "title": "云南省丽江古城保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8ecf3283d",
+   "title": "云南省玉溪城市管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d314ea1250",
+   "title": "云南省普洱城市管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-12-02",
+ "sxrq": "2026-12-02",
+ "title": "云南省人民代表大会常务委员会关于修改《云南省曲靖城市管理条例》等4件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

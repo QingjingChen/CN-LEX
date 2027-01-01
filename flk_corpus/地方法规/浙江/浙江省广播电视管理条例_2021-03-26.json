@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80808177e75f880178d9a3456d1f01",
+ "ossFile": {
+  "ossWordPath": "prod/20210326/1fb134ea2eb74970b8ef43ee374c7d39.docx",
+  "ossWordOfdPath": "prod/20210326/1fb134ea2eb74970b8ef43ee374c7d39.ofd",
+  "ossWordOfdSize": 129702,
+  "ossPdfPath": "prod/20210326/e5f3a5fb75c349aeb8c889f6cd0271c8.pdf",
+  "ossPdfOfdPath": "prod/20210326/e5f3a5fb75c349aeb8c889f6cd0271c8.ofd",
+  "ossPdfOfdSize": 2901993
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178d9a3456d1f01",
+   "title": "浙江省广播电视管理条例",
+   "gbrq": "2021-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285970b818d2",
+   "title": "浙江省广播电视管理条例",
+   "gbrq": "2013-12-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d384bbf524699",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d384bd594469b",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d384c049e4ef7",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省防震减灾条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d384be33c4eec",
+   "title": "关于修改《浙江省防震减灾条例》等十件地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-03-26",
+ "sxrq": "2021-03-26",
+ "title": "浙江省广播电视管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

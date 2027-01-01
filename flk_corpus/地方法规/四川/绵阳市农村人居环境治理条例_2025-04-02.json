@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f127601965d0006b223ba",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/843ed4d6373a4a6f9b8832ddee8e913a.docx",
+  "ossWordOfdPath": "prod/20250402/843ed4d6373a4a6f9b8832ddee8e913a.ofd",
+  "ossWordOfdSize": 174191,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c1eb32cdcd1b46f497c8ee06d54471a6",
+   "title": "绵阳市人民代表大会常务委员会关于修改《绵阳市城市市容和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a04268aaea535b",
+   "title": "绵阳市农村人居环境治理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601965d0006b223ba",
+   "title": "绵阳市农村人居环境治理条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196765d115a0ea9",
+   "title": "绵阳市第八届人民代表大会常务委员会公告（第12号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196765cc1930e9d",
+   "title": "关于批准《绵阳市农村人居环境治理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196765ce9480e4f",
+   "title": "关于《绵阳市农村人居环境治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196765cd5f40e4b",
+   "title": "关于《绵阳市农村人居环境治理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绵阳市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-06-01",
+ "title": "绵阳市农村人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

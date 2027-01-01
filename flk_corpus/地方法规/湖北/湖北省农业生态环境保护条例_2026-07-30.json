@@ -1,0 +1,97 @@
+{
+ "bbbs": "ff8081819ff54a6401a040d4a0737df8",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/b14f36c4e90d4f81a04c9e9f69e25b3f.docx",
+  "ossWordOfdPath": "prod/20260730/b14f36c4e90d4f81a04c9e9f69e25b3f.ofd",
+  "ossWordOfdSize": 142322,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d4a0737df8",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2cabde30fbc",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb15757586435",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128075ef84931",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2006-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6d3adcab975c4e0d995548bf6c7f8fbc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5000b23d2b1e42638bbc96ecc86d3e89",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a5d2f9cb7ada4255bddda8f660d7e227",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e086e42c4da4a9cafb5cd0793320c0a",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "089051a8b2f84b7ead9cf9c50660200e",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b43fcc6a4844677a4b1e8e4ac17342d",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "湖北省农业生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

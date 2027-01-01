@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72aa4019a48d35f800219",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/3ad1237715ab44509f1fe1913cb715aa.docx",
+  "ossWordOfdPath": "prod/20251011/3ad1237715ab44509f1fe1913cb715aa.ofd",
+  "ossWordOfdSize": 152307,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a581f3e7b112d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a581f44ea1133",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a581f4b0b1139",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a581f5145113f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2026-01-01",
+ "title": "广东省现代企业制度建设促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

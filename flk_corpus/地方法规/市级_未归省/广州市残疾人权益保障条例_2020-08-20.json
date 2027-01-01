@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b95c8a377acf",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/788037a807fd44cd8214fb857420d106.docx",
+  "ossWordOfdPath": "prod/20200820/788037a807fd44cd8214fb857420d106.ofd",
+  "ossWordOfdSize": 176843,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b95c8a377acf",
+   "title": "广州市残疾人权益保障条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612858de55183e",
+   "title": "广州市残疾人权益保障条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7c55478933ac4cdfb72b02e34488e1b2",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "95287e04522946ab8a6f5c90ea597be5",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a71863e9e3e46d48fd0c5b91a3c2341",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5d72b11adaec4657bdde0de3a48c859e",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f68d8e126b4546f7a4d94da3dc5ddfb0",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d9822f41cd3a47dd97ad9fea72a19c54",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市残疾人权益保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

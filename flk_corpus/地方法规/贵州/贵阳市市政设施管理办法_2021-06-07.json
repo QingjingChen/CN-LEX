@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818364d9f60183c9d109d07103",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/3736cc24cdbb4275b3b0d1d7b7765af9.docx",
+  "ossWordOfdPath": "prod/20210607/3736cc24cdbb4275b3b0d1d7b7765af9.ofd",
+  "ossWordOfdSize": 163144,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9f60183c9d109d07103",
+   "title": "贵阳市市政设施管理办法",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec045f73a75c3",
+   "title": "贵阳市市政设施管理办法",
+   "gbrq": "2017-06-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612886db493e5e",
+   "title": "贵阳市市政设施管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fb0410184c1ac27680f81",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184c1abaad51016",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184c1abf4be101e",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184c1ac05e70ffc",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184c1ac17571021",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市市政设施管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

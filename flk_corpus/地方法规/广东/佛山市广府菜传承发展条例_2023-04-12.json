@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c296200187f90972df02f4",
+ "ossFile": {
+  "ossWordPath": "prod/20230412/1640f0e4330b4e45a8ffb4d31e3b7e10.docx",
+  "ossWordOfdPath": "prod/20230412/1640f0e4330b4e45a8ffb4d31e3b7e10.ofd",
+  "ossWordOfdSize": 117053,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed550188133ac96c05c4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188133a79d00602",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188133aa2f90607",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188133a913f0605",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188133ad8dc0611",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2023-04-12",
+ "sxrq": "2023-05-01",
+ "title": "佛山市广府菜传承发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

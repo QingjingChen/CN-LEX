@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808081736bb19d017424b81d63744e",
+ "ossFile": {
+  "ossWordPath": "prod/20200724/c65683c367de46e289795e6a1269d106.DOCX",
+  "ossWordOfdPath": "prod/20200724/c65683c367de46e289795e6a1269d106.ofd",
+  "ossWordOfdSize": 112129,
+  "ossPdfPath": "prod/20200724/5b8d257a7c1040e295fb1bb83d9687c2.pdf",
+  "ossPdfOfdPath": "prod/20200724/5b8d257a7c1040e295fb1bb83d9687c2.ofd",
+  "ossPdfOfdSize": 246736
+ },
+ "xgwj": [
+  {
+   "bbbs": "083d9e7d43b1419f86c27651b5faf7d3",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省各级人民代表大会常务委员会规范性文件备案审查条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b6f35b6c25bc",
+   "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017424b81d63744e",
+   "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2020-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182f85c8038224b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f85c9f4f0482",
+   "title": "关于《福建省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182f85cdd4c2257",
+   "title": "关于《福建省各级人民代表大会常务委员会规范性文件备案审查条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f85c5abd2240",
+   "title": "关于《福建省各级人民代表大会常务委员会规范性文件备案审查条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2020-07-24",
+ "sxrq": "2021-01-01",
+ "title": "福建省各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a06bbbaa7f1621",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/4d095e40f6cd40f496310ff2ee1f13c1.docx",
+  "ossWordOfdPath": "prod/20260731/4d095e40f6cd40f496310ff2ee1f13c1.ofd",
+  "ossWordOfdSize": 169780,
+  "ossPdfPath": "prod/20260731/33569c40ea4549f8853e8a3bb5aec234.PDF",
+  "ossPdfOfdPath": "prod/20260731/33569c40ea4549f8853e8a3bb5aec234.ofd",
+  "ossPdfOfdSize": 6027707
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bbbaa7f1621",
+   "title": "江苏省水利工程管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb9aeab11c49",
+   "title": "江苏省水利工程管理条例",
+   "gbrq": "2018-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c173614f85ac40ed9c4d586aff046d25",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f18388390b094b71acc4f3c85c0b8d73",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4555cc3ea2ec47f48c1fd0395e05e3d9",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fd06a53211347dc92dfd0f836bf53a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fdb1585117f048b29b220398a68ae395",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省水利工程管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

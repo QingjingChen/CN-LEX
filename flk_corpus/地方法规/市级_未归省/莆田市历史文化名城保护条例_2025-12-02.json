@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd494019b43f8bc5f4977",
+ "ossFile": {
+  "ossWordPath": "prod/20251202/134e7909b7e3461f86c9c137dfd77d39.docx",
+  "ossWordOfdPath": "prod/20251202/134e7909b7e3461f86c9c137dfd77d39.ofd",
+  "ossWordOfdSize": 161421,
+  "ossPdfPath": "prod/20251202/ded711ce9e95428f8d858e6fd8364bcc.pdf",
+  "ossPdfOfdPath": "prod/20251202/ded711ce9e95428f8d858e6fd8364bcc.ofd",
+  "ossPdfOfdSize": 292776
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0e8b362742c245f8a1112f23245ce190",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b00b598e94548b1a3517724062650c6",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a62b85f123eb40aa83a0aa914920a14d",
+   "title": "关于《莆田市历史文化名城保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1c52c513b370409da5b1c2bba7d7728c",
+   "title": "关于《漳州市人民代表大会常务委员会关于修改〈漳州市建筑垃圾管理办法〉的决定》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2025-12-02",
+ "sxrq": "2026-01-01",
+ "title": "莆田市历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff541ea01a05acda9da5ccc",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/4e764f1f8e27448db4396afa8bef83a3.docx",
+  "ossWordOfdPath": "prod/20260730/4e764f1f8e27448db4396afa8bef83a3.ofd",
+  "ossWordOfdSize": 140332,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05acda9da5ccc",
+   "title": "重庆市民兵预备役工作条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128695f6627fc",
+   "title": "重庆市民兵预备役工作条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4f9cac9e87b34008a7251ac82cd2b91f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "64f84517f4f4464fa574cd3e42a82132",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "01994cb782b84e4b86f40b98d484b0fd",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f6371460ed32434f8ea0cde15558a649",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市民兵预备役工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

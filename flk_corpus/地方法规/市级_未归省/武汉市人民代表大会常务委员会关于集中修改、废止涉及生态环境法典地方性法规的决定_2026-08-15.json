@@ -1,0 +1,137 @@
+{
+ "bbbs": "17342a8144db48c9a015516bc2409f8a",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/20aa5897306f43c6a7d17843191d27ca.docx",
+  "ossWordOfdPath": "prod/20260815/20aa5897306f43c6a7d17843191d27ca.ofd",
+  "ossWordOfdSize": 233650,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4e7f6752cc314793bea24217c44c51a2",
+   "title": "武汉市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ddc8cc7f3b7c4f408b660a962afa1258",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0eb61ba43bfb41acb239e07d7111d275",
+   "title": "武汉市人民代表大会常务委员会关于《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8de545572a224634bd00c44a0350f7d0",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4bfb71e59f074f72bd9b01cb90ec2c2b",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d5ccca8c3824df6a7315236fef7e494",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "adebfaa2b3f94cfe96b1b8b30c6daa1e",
+   "title": "武汉市人民代表大会常务委员会关于报请批准《武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736bb19d01741018c43c5cfc",
+   "title": "武汉市机动车和非道路移动机械排气污染防治条例"
+  },
+  {
+   "bbbs": "ff8080816f21a161016f22710870064b",
+   "title": "武汉东湖风景名胜区条例"
+  },
+  {
+   "bbbs": "ff808181821b262901822371ae9223c3",
+   "title": "武汉市市容环境卫生管理条例"
+  },
+  {
+   "bbbs": "ff808181821b2dcc0182236a5b3a2656",
+   "title": "武汉市城市综合管理条例"
+  },
+  {
+   "bbbs": "ff80808177e75f880178623cd30709a9",
+   "title": "武汉市城市绿化条例"
+  },
+  {
+   "bbbs": "ff808181821b26290182236edd3b239d",
+   "title": "武汉市建筑节能与新型墙体材料应用管理条例"
+  },
+  {
+   "bbbs": "ff808181821b2629018223715a5123c1",
+   "title": "武汉市实施《中华人民共和国循环经济促进法》办法"
+  },
+  {
+   "bbbs": "ff808181821b26290182236da5c22387",
+   "title": "武汉市湖泊保护条例"
+  },
+  {
+   "bbbs": "ff808181821b262901822369637e232c",
+   "title": "武汉市城市节约用水条例"
+  },
+  {
+   "bbbs": "ff808181821b2dcc0182237342d026d2",
+   "title": "武汉市水资源保护条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb9052f0199c",
+   "title": "武汉市湿地自然保护区条例"
+  },
+  {
+   "bbbs": "ff808181821b26290182236899aa231f",
+   "title": "武汉市城市公园管理条例"
+  },
+  {
+   "bbbs": "ff808181821b2dcc01822370e2d826b3",
+   "title": "武汉市实施《中华人民共和国环境保护法》办法"
+  },
+  {
+   "bbbs": "ff808181857bbb7601859fa18b0a48af",
+   "title": "武汉市地质灾害防治和地质环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

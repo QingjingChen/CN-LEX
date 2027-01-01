@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817c63656c017c78b05bc75e9e",
+ "ossFile": {
+  "ossWordPath": "prod/20210324/06bac297ee814bb297b4e29bc1d81be5.docx",
+  "ossWordOfdPath": "prod/20210324/06bac297ee814bb297b4e29bc1d81be5.ofd",
+  "ossWordOfdSize": 150810,
+  "ossPdfPath": "prod/20210324/27b8bda22cbe4793ac3959467c5a6ba2.pdf",
+  "ossPdfOfdPath": "prod/20210324/27b8bda22cbe4793ac3959467c5a6ba2.ofd",
+  "ossPdfOfdSize": 500585
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c63656c017c78b05bc75e9e",
+   "title": "上海市区和乡镇人民代表大会代表直接选举实施细则",
+   "gbrq": "2021-03-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284921750824",
+   "title": "上海市区县和乡镇人民代表大会代表直接选举实施细则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c82d79d107782",
+   "title": "上海市人民代表大会常务委员会公告（第六十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c82d79ed47786",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市区县和乡镇人民代表大会代表直接选举实施细则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c82d7a13276e6",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市区县和乡镇人民代表大会代表直接选举实施细则》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c82d7a4fe76ec",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市区县和乡镇人民代表大会代表直接选举实施细则》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c82d7a2fe76e9",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改〈上海市区县和乡镇人民代表大会代表直接选举实施细则〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-03-24",
+ "sxrq": "2021-04-01",
+ "title": "上海市区和乡镇人民代表大会代表直接选举实施细则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

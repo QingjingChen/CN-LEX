@@ -1,0 +1,50 @@
+{
+ "bbbs": "ff808081736bb19d01744c5c5c96096e",
+ "ossFile": {
+  "ossWordPath": "prod/20190809/9a2b912d589d4c72918c88b5518493f2.doc",
+  "ossWordOfdPath": "prod/20190809/9a2b912d589d4c72918c88b5518493f2.ofd",
+  "ossWordOfdSize": 132047,
+  "ossPdfPath": "prod/20190809/8ac9ac0949e6418b99866708022cd286.pdf",
+  "ossPdfOfdPath": "prod/20190809/8ac9ac0949e6418b99866708022cd286.ofd",
+  "ossPdfOfdSize": 646840
+ },
+ "xgwj": [
+  {
+   "bbbs": "b2c1e5aa5a0f4b5b87d332f2dbaf9217",
+   "title": "大同市人民代表大会常务委员会关于废止《大同市政务信息公开条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01744c5c5c96096e",
+   "title": "大同市政务信息公开条例",
+   "gbrq": "2019-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280656264807",
+   "title": "大同市政务信息公开条例",
+   "gbrq": "2004-06-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862b6174340b11",
+   "title": "大同市人民代表大会常务委员会关于废止《大同市政务信息公开条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2019-08-09",
+ "sxrq": "2019-10-01",
+ "title": "大同市政务信息公开条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

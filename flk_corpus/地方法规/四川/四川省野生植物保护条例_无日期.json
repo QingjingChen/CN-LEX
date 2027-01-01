@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281f18ca607d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/f6b5cd92dc5043f4ae3767788a914187.docx",
+  "ossWordOfdPath": "prod/19700101/f6b5cd92dc5043f4ae3767788a914187.ofd",
+  "ossWordOfdSize": 101330,
+  "ossPdfPath": "prod/19700101/25463fc9767246feb81d92cacf7081c0.pdf",
+  "ossPdfOfdPath": "prod/19700101/25463fc9767246feb81d92cacf7081c0.ofd",
+  "ossPdfOfdSize": 5184731
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03d7bf7c47474",
+   "title": "四川省野生植物保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281f18ca607d",
+   "title": "四川省野生植物保护条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省野生植物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

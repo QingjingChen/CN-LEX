@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f127601929d6dc5725b88",
+ "ossFile": {
+  "ossWordPath": "prod/20241009/9d992e34422a420bad23688ceb22172a.docx",
+  "ossWordOfdPath": "prod/20241009/9d992e34422a420bad23688ceb22172a.ofd",
+  "ossWordOfdSize": 143353,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "32c8bd06625642cabceb29228ac35c63",
+   "title": "乌兰察布市人民代表大会常务委员会关于修改《乌兰察布市粉尘污染防治条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0571670a846ec",
+   "title": "乌兰察布市城镇生活垃圾分类管理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601929d6dc5725b88",
+   "title": "乌兰察布市城镇生活垃圾分类管理条例",
+   "gbrq": "2024-10-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192f600c2574fb1",
+   "title": "乌兰察布市第五届人民代表大会常务委员会公告第八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192f600d5945050",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《乌兰察布市城镇生活垃圾分类管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f600e8c94fb6",
+   "title": "关于《乌兰察布市城镇生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f600fc654fb9",
+   "title": "乌兰察布市人民代表大会法制委员会关于《乌兰察布市城镇生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192f6010f56505c",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《乌兰察布市城镇生活垃圾分类管理条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "乌兰察布市人民代表大会常务委员会",
+ "gbrq": "2024-10-09",
+ "sxrq": "2024-12-01",
+ "title": "乌兰察布市城镇生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

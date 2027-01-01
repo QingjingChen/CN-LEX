@@ -1,0 +1,57 @@
+{
+ "bbbs": "ff8081817d99a39f017de5e71ccd3178",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/9beabb7b923f4048a26b45e7d7284723.docx",
+  "ossWordOfdPath": "prod/20211201/9beabb7b923f4048a26b45e7d7284723.ofd",
+  "ossWordOfdSize": 97232,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de5e73e48326c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de5e7474a3180",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017de5e756343270",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128504fbf1014",
+   "title": "广东省拆迁城镇华侨房屋规定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3ff8a3409",
+   "title": "关于落实电信用户真实身份信息登记制度的决定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2021-12-01",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省拆迁城镇华侨房屋规定》等两项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

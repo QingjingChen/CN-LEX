@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818187c2962001881f344c0c3fd5",
+ "ossFile": {
+  "ossWordPath": "prod/20230404/211249eff1af4caa8bba337fdbd316d5.docx",
+  "ossWordOfdPath": "prod/20230404/211249eff1af4caa8bba337fdbd316d5.ofd",
+  "ossWordOfdSize": 156620,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d11d13dec3d56",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d11d1183f60ce",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d11d1052b3d3c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d11d0f16c60c9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-04-04",
+ "sxrq": "2023-07-01",
+ "title": "吉林省标准化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

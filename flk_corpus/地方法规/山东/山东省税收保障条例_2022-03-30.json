@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818180adcc8a0180d10096786cab",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/b578eb6cb1e744138532f1f4e9041e96.docx",
+  "ossWordOfdPath": "prod/20220330/b578eb6cb1e744138532f1f4e9041e96.ofd",
+  "ossWordOfdSize": 122358,
+  "ossPdfPath": "prod/20220330/d5baa71946724ce59bd0aa4f568f6b3e.pdf",
+  "ossPdfOfdPath": "prod/20220330/d5baa71946724ce59bd0aa4f568f6b3e.ofd",
+  "ossPdfOfdSize": 578025
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ad8e2b0180db4f00b91411",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180db4f1fbf2c5e",
+   "title": "关于《山东省税收保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180db4f2c841418",
+   "title": "关于《山东省税收保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-07-01",
+ "title": "山东省税收保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

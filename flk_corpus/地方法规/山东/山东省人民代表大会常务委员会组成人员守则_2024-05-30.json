@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181907350630190c3bfc453311f",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/feb605efd4014414ba508eb72c1ed5f3.docx",
+  "ossWordOfdPath": "prod/20240530/feb605efd4014414ba508eb72c1ed5f3.ofd",
+  "ossWordOfdSize": 103807,
+  "ossPdfPath": "prod/20240530/a6602c6f4f024c4192ad7c883f28126a.pdf",
+  "ossPdfOfdPath": "prod/20240530/a6602c6f4f024c4192ad7c883f28126a.ofd",
+  "ossPdfOfdSize": 2061228
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190c3bfc453311f",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2024-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0162e1caadd53b24",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2018-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612846b6e605d2",
+   "title": "山东省人民代表大会常务委员会组成人员守则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d37007e9eaf440e8be3eb07b99fd81e1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6ffbc8f42764dcaa57b4b41aa41d4e6",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会议事规则》《山东省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5a64921d1238401a8e32924fb47441d8",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会议事规则》《山东省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "596afa2731a645b19bcb4294a5315495",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "db632d69147f4a3cb434769facf7048d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省人民代表大会常务委员会组成人员守则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

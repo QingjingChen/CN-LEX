@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808181981cf0ec01982fff8f345317",
+ "ossFile": {
+  "ossWordPath": "prod/20250623/bec17eb811a3433eb72543aee1b3e812.docx",
+  "ossWordOfdPath": "prod/20250623/bec17eb811a3433eb72543aee1b3e812.ofd",
+  "ossWordOfdSize": 149890,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981cf0ec01982fff8f345317",
+   "title": "武汉市气象灾害防御条例",
+   "gbrq": "2025-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164b08464d30409",
+   "title": "武汉市气象灾害防御条例",
+   "gbrq": "2018-06-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019831a773fb1fbe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a7387d17f8",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a7578a1807",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a766151fb6",
+   "title": "武汉市人民代表大会常务委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a75fb11fb4",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a77a6d1fc0",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a780271fc4",
+   "title": "武汉市人民代表大会常务委员会关于报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a78582181e",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2025-06-23",
+ "sxrq": "2025-06-23",
+ "title": "武汉市气象灾害防御条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

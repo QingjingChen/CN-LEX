@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818191d60d4101920454bec423c9",
+ "ossFile": {
+  "ossWordPath": "prod/20240806/08440bff2d23414a928e8d899c5b1b5a.docx",
+  "ossWordOfdPath": "prod/20240806/08440bff2d23414a928e8d899c5b1b5a.ofd",
+  "ossWordOfdSize": 138184,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d60d4101920454bec423c9",
+   "title": "忻州市地方立法条例",
+   "gbrq": "2024-08-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb681ce12801686915c40c15b2",
+   "title": "忻州市地方立法条例",
+   "gbrq": "2017-01-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01928e351c810589",
+   "title": "公告《忻州市地方立法条例》",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01929db819b00c76",
+   "title": "忻州市人民代表大会常务委员会关于修改《忻州市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401927468a3a74163",
+   "title": "批准决定《忻州市地方立法条例》",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401927468ac1c4169",
+   "title": "说明《忻州市地方立法条例（修正草案）》",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01927468a81543f8",
+   "title": "审议结果报告《忻州市地方立法条例》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "忻州市人民代表大会",
+ "gbrq": "2024-08-06",
+ "sxrq": "2024-08-06",
+ "title": "忻州市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

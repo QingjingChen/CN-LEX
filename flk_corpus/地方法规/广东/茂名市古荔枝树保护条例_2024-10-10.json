@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181927f12760193042e9c054c07",
+ "ossFile": {
+  "ossWordPath": "prod/20241010/2456fcda48dd4f349d3f363a5ec91c7a.docx",
+  "ossWordOfdPath": "prod/20241010/2456fcda48dd4f349d3f363a5ec91c7a.ofd",
+  "ossWordOfdSize": 157627,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d12cda171e454eada34121212858e692",
+   "title": "茂名市人民代表大会常务委员会关于修改《茂名市露天矿生态公园保护管理条例》 等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b99abca1bd8",
+   "title": "茂名市古荔枝树保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760193042e9c054c07",
+   "title": "茂名市古荔枝树保护条例",
+   "gbrq": "2024-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019305a97bdd665d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305a916ef6649",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305a9542c6656",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305a93f326653",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305a92b6b664d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019305a98ee66579",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2024-10-10",
+ "sxrq": "2025-01-01",
+ "title": "茂名市古荔枝树保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

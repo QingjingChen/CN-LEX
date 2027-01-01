@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818b6b8423018b6f63be180de0",
+ "ossFile": {
+  "ossWordPath": "prod/20230929/edfc868133c74c7abaf918ffa82d1dc1.docx",
+  "ossWordOfdPath": "prod/20230929/edfc868133c74c7abaf918ffa82d1dc1.ofd",
+  "ossWordOfdSize": 174446,
+  "ossPdfPath": "prod/20230929/86dcb7e6bcd4474583ae889e119eaa11.pdf",
+  "ossPdfOfdPath": "prod/20230929/86dcb7e6bcd4474583ae889e119eaa11.ofd",
+  "ossPdfOfdSize": 4388872
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b6b8423018b6f63be180de0",
+   "title": "威海市海上交通安全条例",
+   "gbrq": "2023-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016bac5cf0092adc",
+   "title": "威海市海上交通安全条例",
+   "gbrq": "2019-06-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019aa46034d73a72",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa45f90b23a44",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市海上交通安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa45fe8523a58",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市人民代表大会常务委员会关于修改〈威海市海上交通安全条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa4600e9d3a64",
+   "title": "关于《威海市海上交通安全条例修正案（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa45ffc293a5e",
+   "title": "关于《威海市海上交通安全条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2023-09-29",
+ "sxrq": "2023-09-29",
+ "title": "威海市海上交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf000801a20b8e5a151b28",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/67e995ed4ef8429abcb234eabc2cbba3.docx",
+  "ossWordOfdPath": "prod/20260805/67e995ed4ef8429abcb234eabc2cbba3.ofd",
+  "ossWordOfdSize": 177505,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b8e5a151b28",
+   "title": "茂名市高州水库水质保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016bdbfa6a3f3142",
+   "title": "茂名市高州水库水质保护条例",
+   "gbrq": "2019-04-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127deae221d76",
+   "title": "茂名市高州水库水质保护条例",
+   "gbrq": "2016-12-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "cdb780bfd7264632bc0cad4044a89c69",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "07baebb2b58641caa2f2656f917d20b7",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e37fee373a9147de9a71b5914f0cc847",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "53f743f73494471d851763f6d9a43ce6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3ab610ed95ee48c8b98e052a1fd6d9a3",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "茂名市高州水库水质保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

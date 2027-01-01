@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080817355b38701735ac8083e08aa",
+ "ossFile": {
+  "ossWordPath": "prod/20161017/f85aaee79f8b4f75b3b32f8d1c9c77a1.doc",
+  "ossWordOfdPath": "prod/20161017/f85aaee79f8b4f75b3b32f8d1c9c77a1.ofd",
+  "ossWordOfdSize": 172521,
+  "ossPdfPath": "prod/20161017/5944f7f46acc4414bdbd9d1634085652.PDF",
+  "ossPdfOfdPath": "prod/20161017/5944f7f46acc4414bdbd9d1634085652.ofd",
+  "ossPdfOfdSize": 3893604
+ },
+ "xgwj": [
+  {
+   "bbbs": "dbb2030ef86d46eb828c2bdd651efd1a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市地下水资源管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186548a90018658001bb267e8",
+   "title": "徐州市电梯安全管理条例",
+   "gbrq": "2023-01-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080817355b38701735ac8083e08aa",
+   "title": "徐州市电梯安全管理条例",
+   "gbrq": "2016-10-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2016-10-17",
+ "sxrq": "2017-01-01",
+ "title": "徐州市电梯安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

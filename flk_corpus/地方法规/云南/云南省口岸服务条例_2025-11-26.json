@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ad93f33019adcebc4cf19ee",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/854323eabd1f4d5385c0b572b0d398a6.docx",
+  "ossWordOfdPath": "prod/20251126/854323eabd1f4d5385c0b572b0d398a6.ofd",
+  "ossWordOfdSize": 143230,
+  "ossPdfPath": "prod/20251126/a5eea280fae042d08efb52b9131c4bb9.pdf",
+  "ossPdfOfdPath": "prod/20251126/a5eea280fae042d08efb52b9131c4bb9.ofd",
+  "ossPdfOfdSize": 332475
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019ae37d268879d5",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae37cffc079c9",
+   "title": "关于《云南口岸服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae37ceaa379c3",
+   "title": "云南省人民代表大会法制委员会关于《云南口岸服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019ae37d3a3279db",
+   "title": "云南省人民代表大会财政经济委员会关于《云南口岸服务条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-02-01",
+ "title": "云南省口岸服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f093101932ad40ab30bf8",
+ "ossFile": {
+  "ossWordPath": "prod/20241009/d74970fe22a342ed91d536067d591a95.docx",
+  "ossWordOfdPath": "prod/20241009/d74970fe22a342ed91d536067d591a95.ofd",
+  "ossWordOfdSize": 190289,
+  "ossPdfPath": "prod/20241009/128e3324655f4d8a8458897f02c92e72.pdf",
+  "ossPdfOfdPath": "prod/20241009/128e3324655f4d8a8458897f02c92e72.ofd",
+  "ossPdfOfdSize": 701016
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932ad40ab30bf8",
+   "title": "大连市社会信用条例",
+   "gbrq": "2024-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818179b2b3250179c50689a50797",
+   "title": "大连市社会信用条例",
+   "gbrq": "2021-04-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019342399dd4146a",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193423974211447",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01934239899e149b",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193423993c614a2",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019342398e2c149e",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01934239a30014ab",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的规定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会",
+ "gbrq": "2024-10-09",
+ "sxrq": "2024-10-09",
+ "title": "大连市社会信用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

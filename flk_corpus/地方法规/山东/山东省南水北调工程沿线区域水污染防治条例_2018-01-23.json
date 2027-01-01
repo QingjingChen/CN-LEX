@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec01a40ad6c0a",
+ "ossFile": {
+  "ossWordPath": "prod/20180123/b40581d6b8914815b1901e91b485a48e.docx",
+  "ossWordOfdPath": "prod/20180123/b40581d6b8914815b1901e91b485a48e.ofd",
+  "ossWordOfdSize": 171747,
+  "ossPdfPath": "prod/20180123/677e75f6c58344699c4a28a84ad73b8d.pdf",
+  "ossPdfOfdPath": "prod/20180123/677e75f6c58344699c4a28a84ad73b8d.ofd",
+  "ossPdfOfdSize": 5601928
+ },
+ "xgwj": [
+  {
+   "bbbs": "9587c555a1bb4945a62f748b8041119b",
+   "title": "山东省人民代表大会常务委员会关于废止《山东省环境噪声污染防治条例》等十一件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec01a40ad6c0a",
+   "title": "山东省南水北调工程沿线区域水污染防治条例",
+   "gbrq": "2018-01-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282657e368df",
+   "title": "山东省南水北调工程沿线区域水污染防治条例",
+   "gbrq": "2006-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-01-23",
+ "sxrq": "2018-01-23",
+ "title": "山东省南水北调工程沿线区域水污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181927f0e7b01940089fcf0023e",
+ "ossFile": {
+  "ossWordPath": "prod/20241210/1e51c39ed82041caaa67b032260c8ffe.docx",
+  "ossWordOfdPath": "prod/20241210/1e51c39ed82041caaa67b032260c8ffe.ofd",
+  "ossWordOfdSize": 187431,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bb46f334f1194a8ebe9455d4ed8168e5",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市生态环境保护条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05722a4b93a4f",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01940089fcf0023e",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2024-12-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818180641f88018064f5f99206f8",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2021-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016db4ac5fd466ad",
+   "title": "鄂尔多斯市大气污染防治条例",
+   "gbrq": "2019-09-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019416d5489e1d11",
+   "title": "鄂尔多斯市第五届人民代表大会常务委员会公告第五十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019416d50ee31cf0",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019416d54e951c48",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市大气污染防治条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019416d5543d1c4c",
+   "title": "关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市大气污染防治条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019416d55b361c4d",
+   "title": "鄂尔多斯市人民代表大会法制委员会关于《鄂尔多斯市大气污染防治条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019416d560501c51",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《鄂尔多斯市人民代表大会常务委员会关于修改〈鄂尔多斯市大气污染防治条例〉的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2024-12-10",
+ "sxrq": "2025-01-01",
+ "title": "鄂尔多斯市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

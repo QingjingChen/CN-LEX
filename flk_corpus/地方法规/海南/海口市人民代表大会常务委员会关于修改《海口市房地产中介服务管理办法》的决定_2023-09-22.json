@@ -1,0 +1,69 @@
+{
+ "bbbs": "dc6ad2b0b46f4fd49123c5e81c51cb8a",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/d19159ebd9cb4ef78dd92ad0864f20af.docx",
+  "ossWordOfdPath": "prod/20230922/d19159ebd9cb4ef78dd92ad0864f20af.ofd",
+  "ossWordOfdSize": 118150,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b5797e1c512eb",
+   "title": "公告(海口市人民代表大会常务委员会关于修改《海口市房地产中介服务管理办法》的决定)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5797953e122d",
+   "title": "海南省人民代表大会常务委员会关于批准《海口市人民代表大会常务委员会关于修改＜海口市房地产中介服务管理办法＞的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5797bad612e6",
+   "title": "关于《海口市人民代表大会常务委员会关于修改＜海口市房地产中介服务管理办法＞的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5797a6d812e5",
+   "title": "海南省人大法制委员会关于《海口市人民代表大会常务委员会关于修改＜海口市房地产中介服务管理办法＞的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5797f5df115e",
+   "title": "海南省人大法制委员会关于《海口市人民代表大会常务委员会关于修改＜海口市房地产中介服务管理办法＞的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280e01c54e6f",
+   "title": "海口市房地产中介服务管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2023-09-22",
+ "title": "海口市人民代表大会常务委员会关于修改《海口市房地产中介服务管理办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

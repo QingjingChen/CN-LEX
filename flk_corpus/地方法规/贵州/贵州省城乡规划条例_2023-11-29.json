@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818d0c93b6018d116dd49c1ce7",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/9dc7552d91ef436fae8800eba9183723.docx",
+  "ossWordOfdPath": "prod/20231129/9dc7552d91ef436fae8800eba9183723.ofd",
+  "ossWordOfdSize": 152597,
+  "ossPdfPath": "prod/20231129/56dff7e6f9a745b3986fed449589441f.pdf",
+  "ossPdfOfdPath": "prod/20231129/56dff7e6f9a745b3986fed449589441f.ofd",
+  "ossPdfOfdSize": 951538
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d116dd49c1ce7",
+   "title": "贵州省城乡规划条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf1748203d2b",
+   "title": "贵州省城乡规划条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc7bb30cce",
+   "title": "贵州省城乡规划条例",
+   "gbrq": "2009-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197c37ec5f15a36",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37e976d6100",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c37ec0d6610b",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉等地方性法规部分条款的决定》的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c37ecd6f5a3a",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉等地方性法规部分条款的决定》的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省城乡规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

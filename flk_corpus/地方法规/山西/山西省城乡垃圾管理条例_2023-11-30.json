@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818c24da9e018ccd42158b0587",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/02844eec479b4d288e74d52f2fbb017d.docx",
+  "ossWordOfdPath": "prod/20231130/02844eec479b4d288e74d52f2fbb017d.ofd",
+  "ossWordOfdSize": 181266,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cd332ff3e38d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd332c4553891",
+   "title": "关于《山西省城乡垃圾管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd332acdd15b2",
+   "title": "山西省人大法制委员会关于《山西省城乡垃圾管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "山西省城乡垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

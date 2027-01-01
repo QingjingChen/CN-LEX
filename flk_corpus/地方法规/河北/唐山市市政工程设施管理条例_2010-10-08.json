@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286033511f52",
+ "ossFile": {
+  "ossWordPath": "prod/20101008/91f546c323744cbfa487256aa3a71d40.docx",
+  "ossWordOfdPath": "prod/20101008/91f546c323744cbfa487256aa3a71d40.ofd",
+  "ossWordOfdSize": 129060,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "96a42d2f390e404ba5af974263bf801b",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市城市市容和环境卫生条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b024e5b621782",
+   "title": "唐山市市政工程设施管理条例",
+   "gbrq": "2025-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286033511f52",
+   "title": "唐山市市政工程设施管理条例",
+   "gbrq": "2010-10-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2010-10-08",
+ "sxrq": "2010-10-08",
+ "title": "唐山市市政工程设施管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

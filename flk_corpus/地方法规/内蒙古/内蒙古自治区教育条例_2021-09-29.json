@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817c92df1f017c977b5d5473c9",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/7c93409973ff4bb69948ec37614e7141.doc",
+  "ossWordOfdPath": "prod/20210929/7c93409973ff4bb69948ec37614e7141.ofd",
+  "ossWordOfdSize": 220208,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ca63ea2017ca685f5610034",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca64f37017ca685d8ad0034",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca63ea2017ca685fd5a003c",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca63ea2017ca685f9c10039",
+   "title": "(草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ca65719017ca685ee73003a",
+   "title": "（草案修改稿）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2022-01-01",
+ "title": "内蒙古自治区教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

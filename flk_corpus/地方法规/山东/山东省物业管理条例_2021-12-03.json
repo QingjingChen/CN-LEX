@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817e008c43017e0e3e63aa2fe9",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/0577753d0b614f8c88619e8747233843.docx",
+  "ossWordOfdPath": "prod/20211203/0577753d0b614f8c88619e8747233843.ofd",
+  "ossWordOfdSize": 233843,
+  "ossPdfPath": "prod/20211203/39e6022dd1cf4353b4d0bbea859c43a7.pdf",
+  "ossPdfOfdPath": "prod/20211203/39e6022dd1cf4353b4d0bbea859c43a7.ofd",
+  "ossPdfOfdSize": 7432473
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e0e3e63aa2fe9",
+   "title": "山东省物业管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbc658d2256d",
+   "title": "山东省物业管理条例",
+   "gbrq": "2018-09-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c49d3e0576",
+   "title": "山东省物业管理条例",
+   "gbrq": "2009-01-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e24b639ef0f5b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e24b63f9d0f5e",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180df3ddea61851",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180df3ded9b3089",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e24b628e341c2",
+   "title": "关于《〈山东省动物防疫条例〉等七件地方性法规修正案（草案）》和《〈山东省农业__环境保护条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "山东省物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

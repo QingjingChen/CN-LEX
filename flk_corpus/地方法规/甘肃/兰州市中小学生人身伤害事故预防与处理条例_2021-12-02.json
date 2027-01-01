@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817ddb1774017de4f5888614b1",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/8e39912b6a60462e9dc7bd1a990a2b02.docx",
+  "ossWordOfdPath": "prod/20211202/8e39912b6a60462e9dc7bd1a990a2b02.ofd",
+  "ossWordOfdSize": 183741,
+  "ossPdfPath": "prod/20211202/3e889e4008e248a88b45029ca78484c1.pdf",
+  "ossPdfOfdPath": "prod/20211202/3e889e4008e248a88b45029ca78484c1.ofd",
+  "ossPdfOfdSize": 4251195
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ddb1774017de4f5888614b1",
+   "title": "兰州市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2021-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282f1bcd728b",
+   "title": "兰州市中小学生人身伤害事故预防与处理条例",
+   "gbrq": "2017-10-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017edd6191b803c4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edd619e580033",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edd61642a0026",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017edd617c0a0029",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edd6175400387",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017edd61a66303c6",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2021-12-02",
+ "title": "兰州市中小学生人身伤害事故预防与处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817cbae136017ccb2a393f520d",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/616a113232244651b6d59490ea383431.docx",
+  "ossWordOfdPath": "prod/20210929/616a113232244651b6d59490ea383431.ofd",
+  "ossWordOfdSize": 106112,
+  "ossPdfPath": "prod/20210929/18c0a8694c0e48398aee74215b9ef858.pdf",
+  "ossPdfOfdPath": "prod/20210929/18c0a8694c0e48398aee74215b9ef858.ofd",
+  "ossPdfOfdSize": 1553392
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182fddabe018315ff485b296a",
+   "title": "河北省中小企业促进条例",
+   "gbrq": "2022-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb2a393f520d",
+   "title": "河北省中小企业促进条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127edf4982db9",
+   "title": "河北省中小企业促进条例",
+   "gbrq": "2007-05-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d1d93c64e1aa9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1d93cf590d72",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff5f9211554f",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d1d93b7d81aa4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d1d93ae9b1197",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省中小企业促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

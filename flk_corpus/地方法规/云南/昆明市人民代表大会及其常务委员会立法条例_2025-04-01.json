@@ -1,0 +1,109 @@
+{
+ "bbbs": "ff808181927f1276019655f57d60486f",
+ "ossFile": {
+  "ossWordPath": "prod/20250401/32611cb112fd46b9b2f2b4e28213626a.docx",
+  "ossWordOfdPath": "prod/20250401/32611cb112fd46b9b2f2b4e28213626a.ofd",
+  "ossWordOfdSize": 150735,
+  "ossPdfPath": "prod/20250401/0d0a7cdec8e3425eb2fb35e2c335a99b.pdf",
+  "ossPdfOfdPath": "prod/20250401/0d0a7cdec8e3425eb2fb35e2c335a99b.ofd",
+  "ossPdfOfdSize": 360710
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019655f57d60486f",
+   "title": "昆明市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016a57afeff40532",
+   "title": "昆明市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2019-04-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001967a6997981127",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967a6936281140",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市人民代表大会关于修改〈昆明市人民代表大会及其常务委员会制定地方性法规条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967a695d791145",
+   "title": "关于《昆明市人民代表大会及其常务委员会制定地方性法规条例（修正草案）》的说明 （人代会）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967a6970fd111e",
+   "title": "关于《昆明市人民代表大会及其常务委员会制定地方性法规条例（修正草案）》的说明 （常委会）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967a694a681119",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市人民代表大会及其常务委员会制定地方性法规条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967a69aafa112c",
+   "title": "云南省人民代表大会法制委员会关于《昆明市人民代表大会关于修改〈昆明市人民代表大会及其常务委员会制定地方性法规条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967a69bd8e1151",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市人民代表大会关于修改〈昆明市人民代表大会及其常务委员会制定地方性法规条例〉的决定（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967a69d02e1131",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市人民代表大会及其常务委员会制定地方性法规条例（修正草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967a69e2c51157",
+   "title": "昆明市人民代表大会关于修改《昆明市人民代表大会及其常务委员会制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会",
+ "gbrq": "2025-04-01",
+ "sxrq": "2025-04-01",
+ "title": "昆明市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

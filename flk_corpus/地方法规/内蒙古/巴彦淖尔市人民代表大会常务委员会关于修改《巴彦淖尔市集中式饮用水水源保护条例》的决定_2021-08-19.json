@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817d99a651017ddc3f832c2ca8",
+ "ossFile": {
+  "ossWordPath": "prod/20210819/1977f3c0a9974e9a944e32208cf23fef.doc",
+  "ossWordOfdPath": "prod/20210819/1977f3c0a9974e9a944e32208cf23fef.ofd",
+  "ossWordOfdSize": 69730,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017ddc3f8f032dfb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddc3fc8942e06",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc3f96e92cb1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc3fab492cb3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc3fbefd2cb8",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808081736ba7420173f0105f2a3da0",
+   "title": "巴彦淖尔市集中式饮用水水源保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "巴彦淖尔市人民代表大会常务委员会",
+ "gbrq": "2021-08-19",
+ "sxrq": "2021-08-19",
+ "title": "巴彦淖尔市人民代表大会常务委员会关于修改《巴彦淖尔市集中式饮用水水源保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

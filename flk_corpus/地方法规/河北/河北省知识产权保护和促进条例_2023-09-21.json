@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b288414018b45e64fab1b7f",
+ "ossFile": {
+  "ossWordPath": "prod/20230921/8e7ab02382c348ec94af3cccfb12b15b.docx",
+  "ossWordOfdPath": "prod/20230921/8e7ab02382c348ec94af3cccfb12b15b.ofd",
+  "ossWordOfdSize": 185696,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b5731eae210e5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5731d68c127a",
+   "title": "关于《河北省知识产权保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5731c51c11c6",
+   "title": "关于《河北省知识产权保护条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5731b18811c3",
+   "title": "关于《河北省知识产权保护和促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5731fef210e7",
+   "title": "关于《河北省知识产权保护和促进条例(草案)》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-09-21",
+ "sxrq": "2023-11-01",
+ "title": "河北省知识产权保护和促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

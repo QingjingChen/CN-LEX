@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817d99878a017dbd9f82ac6129",
+ "ossFile": {
+  "ossWordPath": "prod/20210623/b37a64a418cc49a599e675018393a287.docx",
+  "ossWordOfdPath": "prod/20210623/b37a64a418cc49a599e675018393a287.ofd",
+  "ossWordOfdSize": 92613,
+  "ossPdfPath": "prod/20210623/ce9bb189dcc44157b7ec4b721b964736.pdf",
+  "ossPdfOfdPath": "prod/20210623/ce9bb189dcc44157b7ec4b721b964736.ofd",
+  "ossPdfOfdSize": 236592
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017deaf7513e0030",
+   "title": "上海市人民代表大会常务委员会公告（第七十四号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deaf73b313316",
+   "title": "关于《上海市人民建议征集若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017deaf72f2b002b",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民建议征集若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-06-23",
+ "sxrq": "2021-07-01",
+ "title": "上海市人民建议征集若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

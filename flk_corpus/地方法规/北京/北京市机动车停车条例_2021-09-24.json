@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817c7932cd017c8319d4a437f5",
+ "ossFile": {
+  "ossWordPath": "prod/20210924/877714a5af634144b5f72629975aaa5f.docx",
+  "ossWordOfdPath": "prod/20210924/877714a5af634144b5f72629975aaa5f.ofd",
+  "ossWordOfdSize": 152623,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9e0c6d876b75437e9839e4ad6328e6c8",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市机动车停车条例》等二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750883018ef527203b737c",
+   "title": "北京市机动车停车条例",
+   "gbrq": "2024-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c7932cd017c8319d4a437f5",
+   "title": "北京市机动车停车条例",
+   "gbrq": "2021-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa8313016589814cc50d86",
+   "title": "北京市机动车停车条例",
+   "gbrq": "2018-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c9b46e8350810",
+   "title": "修改公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9b46f5d5083e",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b46e44d080c",
+   "title": "废止和修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9b46e2b20809",
+   "title": "废止和修改审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-09-24",
+ "sxrq": "2022-01-01",
+ "title": "北京市机动车停车条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c47ad40553",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/be227fe0e2b748be847f7a6784a9b8ee.docx",
+  "ossWordOfdPath": "prod/19700101/be227fe0e2b748be847f7a6784a9b8ee.ofd",
+  "ossWordOfdSize": 98615,
+  "ossPdfPath": "prod/19700101/c56afaeec4aa478b8b211d0bbc13d23c.pdf",
+  "ossPdfOfdPath": "prod/19700101/c56afaeec4aa478b8b211d0bbc13d23c.ofd",
+  "ossPdfOfdSize": 140035
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818f197cf0018fbe9c431a5914",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省实施〈中华人民共和国村民委员会组织法〉办法》等三件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f6e30172ca512f300ab2",
+   "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "2020-04-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c47ad40553",
+   "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "1997-10-01",
+ "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

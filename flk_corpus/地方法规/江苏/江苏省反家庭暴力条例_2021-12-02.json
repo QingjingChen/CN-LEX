@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff8081817e00906b017e0a2672e6233f",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/60df2ae94a4d44e584f491350b3bc6c7.doc",
+  "ossWordOfdPath": "prod/20211202/60df2ae94a4d44e584f491350b3bc6c7.ofd",
+  "ossWordOfdSize": 182437,
+  "ossPdfPath": "prod/20211202/8c5da7f15bcd4d14a8d8bd5d1fc72d54.PDF",
+  "ossPdfOfdPath": "prod/20211202/8c5da7f15bcd4d14a8d8bd5d1fc72d54.ofd",
+  "ossPdfOfdSize": 6914306
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01953c22c9f4492f",
+   "title": "江苏省反家庭暴力条例",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e00906b017e0a2672e6233f",
+   "title": "江苏省反家庭暴力条例",
+   "gbrq": "2021-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e37e1ba934408",
+   "title": "江苏省反家庭暴力条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e37e1d4954536",
+   "title": "江苏省反家庭暴力条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e37e1c82912e1",
+   "title": "江苏省反家庭暴力条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2022-03-01",
+ "title": "江苏省反家庭暴力条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

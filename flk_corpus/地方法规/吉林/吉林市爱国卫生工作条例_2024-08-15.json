@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819150458d0191742807a961f1",
+ "ossFile": {
+  "ossWordPath": "prod/20240815/3bebd27f451a4709b1b0934a7616560c.docx",
+  "ossWordOfdPath": "prod/20240815/3bebd27f451a4709b1b0934a7616560c.ofd",
+  "ossWordOfdSize": 183747,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf00191bc0ad4747b3b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191bc0a98bf71d3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191bc0abea9736b",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191bc0aad887b35",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2024-08-15",
+ "sxrq": "2024-08-15",
+ "title": "吉林市爱国卫生工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

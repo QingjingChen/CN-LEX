@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a085517bf33b38",
+ "ossFile": {
+  "ossWordPath": "prod/20260803/51177d66f9cd4a1cbf1460954fced305.docx",
+  "ossWordOfdPath": "prod/20260803/51177d66f9cd4a1cbf1460954fced305.ofd",
+  "ossWordOfdSize": 158876,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a085517bf33b38",
+   "title": "阜阳市生活垃圾管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba67fb093a01681bc9824f0269",
+   "title": "阜阳市生活垃圾管理条例",
+   "gbrq": "2018-12-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0ae2e365cb224d69a40c431612d3ae4f",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05e6a6198ea04e888be2e26c2950f052",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "801894d768ad40c49ed69653559d07fd",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f3cbf4011b9048db84052193b7f8ba9c",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6dc9d9c499f24b44ab8d4f1a21b8807a",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90987fe83404463a86991c7399989b9b",
+   "title": "关于《阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2026-08-03",
+ "sxrq": "2026-08-15",
+ "title": "阜阳市生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

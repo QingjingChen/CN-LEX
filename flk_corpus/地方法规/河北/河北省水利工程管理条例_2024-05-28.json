@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819014efb401902e789e6f10ae",
+ "ossFile": {
+  "ossWordPath": "prod/20240528/5a1683e9632b4739a41014f44aed62d5.docx",
+  "ossWordOfdPath": "prod/20240528/5a1683e9632b4739a41014f44aed62d5.ofd",
+  "ossWordOfdSize": 146492,
+  "ossPdfPath": "prod/20240528/69f222a11eaa474fab1b5b475ba29563.pdf",
+  "ossPdfOfdPath": "prod/20240528/69f222a11eaa474fab1b5b475ba29563.ofd",
+  "ossPdfOfdSize": 1355977
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014efb401902e789e6f10ae",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2024-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb1f3e7a50af",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612876fa6c34e6",
+   "title": "河北省水利工程管理条例",
+   "gbrq": "2011-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf001917426e9f15edf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01917e5a662b5b1d",
+   "title": "关于修改《河北省水利工程管理条例》等三部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001917427650f5ee7",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917427bd2155e7",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-05-28",
+ "sxrq": "2024-05-28",
+ "title": "河北省水利工程管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

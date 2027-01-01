@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbbc3f0b23a9",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/5dcca3cf754549b0bf0daf7aca0ffb01.doc",
+  "ossWordOfdPath": "prod/20181123/5dcca3cf754549b0bf0daf7aca0ffb01.ofd",
+  "ossWordOfdSize": 137105,
+  "ossPdfPath": "prod/20181123/440a6b13b64e4c678dec027eef2d752c.PDF",
+  "ossPdfOfdPath": "prod/20181123/440a6b13b64e4c678dec027eef2d752c.ofd",
+  "ossPdfOfdSize": 12216039
+ },
+ "xgwj": [
+  {
+   "bbbs": "50deeaf47b6c4f4685b00e52700a2d75",
+   "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019eee40b6c35ba6",
+   "title": "江苏省人民代表大会常务委员会关于加强饮用水水源地保护的决定",
+   "gbrq": "2026-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbbc3f0b23a9",
+   "title": "江苏省人民代表大会常务委员会关于加强饮用水源地保护的决定",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2018-11-23",
+ "title": "江苏省人民代表大会常务委员会关于加强饮用水源地保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

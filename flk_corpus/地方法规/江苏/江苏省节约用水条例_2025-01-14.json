@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818194a5cf2901953c2981ec6299",
+ "ossFile": {
+  "ossWordPath": "prod/20250114/00f023e6e284469eb555400af105ff11.docx",
+  "ossWordOfdPath": "prod/20250114/00f023e6e284469eb555400af105ff11.ofd",
+  "ossWordOfdSize": 158429,
+  "ossPdfPath": "prod/20250114/53cf109ac87847a2b6d6b5bcc19b9baf.PDF",
+  "ossPdfOfdPath": "prod/20250114/53cf109ac87847a2b6d6b5bcc19b9baf.ofd",
+  "ossPdfOfdSize": 6054879
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901953c2981ec6299",
+   "title": "江苏省节约用水条例",
+   "gbrq": "2025-01-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccfb330d3d",
+   "title": "江苏省节约用水条例",
+   "gbrq": "2016-01-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b4019780c767842e77",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019780c6eeaf3517",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019780c77fa03528",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019780c79298352c",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-01-14",
+ "sxrq": "2025-01-14",
+ "title": "江苏省节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f093101930940c8cb034a",
+ "ossFile": {
+  "ossWordPath": "prod/20241021/672d131e9c904dd3b22f11c4d4727f13.docx",
+  "ossWordOfdPath": "prod/20241021/672d131e9c904dd3b22f11c4d4727f13.ofd",
+  "ossWordOfdSize": 145887,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "395df3983c414aa3962308743e9473b7",
+   "title": "洛阳市人民代表大会常务委员会关于修改《洛阳市大气污染防治条例》等十二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e3f350c505a",
+   "title": "洛阳市伊洛河保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f093101930940c8cb034a",
+   "title": "洛阳市伊洛河保护条例",
+   "gbrq": "2024-10-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193191d0dd67388",
+   "title": "洛阳市第十六届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193191cbed17247",
+   "title": "河南省人民代表大会常务委员会关于批准《洛阳市伊洛河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193191ce6367251",
+   "title": "关于《洛阳市伊洛河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193191cd1b2724c",
+   "title": "关于郑州、开封、洛阳、新乡、许昌、漯河、南阳、驻马店八个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193191d20d7738b",
+   "title": "关于郑州、开封、洛阳、平顶山、新乡、许昌、漯河、南阳、驻马店九个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2024-10-21",
+ "sxrq": "2025-01-01",
+ "title": "洛阳市伊洛河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

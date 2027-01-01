@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f78e323815",
+ "ossFile": {
+  "ossWordPath": "prod/20121121/42724209fe364b11bc93a70514ab790a.docx",
+  "ossWordOfdPath": "prod/20121121/42724209fe364b11bc93a70514ab790a.ofd",
+  "ossWordOfdSize": 69342,
+  "ossPdfPath": "prod/20121121/5f801452d8024183ab2856bc08edc224.pdf",
+  "ossPdfOfdPath": "prod/20121121/5f801452d8024183ab2856bc08edc224.ofd",
+  "ossPdfOfdSize": 307982
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018d7866b5111666",
+   "title": "上海市安置帮教工作规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f78e323815",
+   "title": "上海市安置帮教工作规定",
+   "gbrq": "2012-11-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2012-11-21",
+ "sxrq": "2013-04-01",
+ "title": "上海市安置帮教工作规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

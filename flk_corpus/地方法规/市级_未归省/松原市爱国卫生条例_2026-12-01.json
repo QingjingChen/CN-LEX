@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181a22bc20001a29ca0515e74c3",
+ "ossFile": {
+  "ossWordPath": "prod/20261201/4f6dd329f4a84681b5124ee7bb5a4e4d.docx",
+  "ossWordOfdPath": "prod/20261201/4f6dd329f4a84681b5124ee7bb5a4e4d.ofd",
+  "ossWordOfdSize": 187974,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a29ca0515e74c3",
+   "title": "松原市爱国卫生条例",
+   "gbrq": "2026-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181a9352f0181b359638b11a3",
+   "title": "松原市爱国卫生条例",
+   "gbrq": "2022-05-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ad3ec334a5a648de988240d6b7565e58",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "431d336d4c5c4a2a9a2f04c9cec9d93f",
+   "title": "松原市人民代表大会常务委员会关于修改《松原市城市绿化条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aea1b5c2d50e4b619e817c040f310567",
+   "title": "吉林省人民代表大会常务委员会关于批准《松原市人民代表大会常务委员会关于修改〈松原市城市绿化条例〉等五部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f75c5f2280b94559bd7b082f6570a235",
+   "title": "松原市人大法制委员会关于《松原市人民代表大会常务委员会关于修改〈松原市城市绿化条例〉等五部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fc72fab150c458abc17fdd4f49e02d7",
+   "title": "松原市人大法制委员会关于《松原市人民代表大会常务委员会关于修改〈松原市城市绿化条例〉等五部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "15aab812ced44ed0b17021ffc93f290a",
+   "title": "吉林省人大法制委员会关于《松原市人民代表大会常务委员会关于修改〈松原市城市绿化条例〉等五部地方性法规的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "松原市人民代表大会常务委员会",
+ "gbrq": "2026-12-01",
+ "sxrq": "2026-12-01",
+ "title": "松原市爱国卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

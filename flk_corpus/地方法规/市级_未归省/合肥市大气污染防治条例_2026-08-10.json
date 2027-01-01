@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff54a6401a084f91b561006",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/e8a292cad1a44639a3fd1ef906feac6a.docx",
+  "ossWordOfdPath": "prod/20260810/e8a292cad1a44639a3fd1ef906feac6a.ofd",
+  "ossWordOfdSize": 149066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084f91b561006",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167e2ffe4f644b3",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": "2018-12-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd2a261bee",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "48857ae9c4ef49f5860d87dc894cf10a",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7856f6c6808f4af8a8b7cc45cc961506",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "040b4302df584871bdb8aa40cc70b35b",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1607b35115974d3dad316de790a39744",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3bb9895eb5114c0080e3e9bd39d4de2a",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4c0bc051778d4c54ae02ef61d84f7189",
+   "title": "关于《合肥市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-15",
+ "title": "合肥市大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008eb5017e0a5c0ba52738",
+ "ossFile": {
+  "ossWordPath": "prod/20211206/076f6017780245cd8976dc48a83f2d1a.docx",
+  "ossWordOfdPath": "prod/20211206/076f6017780245cd8976dc48a83f2d1a.ofd",
+  "ossWordOfdSize": 130595,
+  "ossPdfPath": "prod/20211206/4b7fa2c150994719939ff1097f8d8a78.pdf",
+  "ossPdfOfdPath": "prod/20211206/4b7fa2c150994719939ff1097f8d8a78.ofd",
+  "ossPdfOfdSize": 2492936
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e2f0dc07d435f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2f0ddeaa10e1",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市12345政务服务便民热线条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2f0dd2724241",
+   "title": "关于《潍坊市12345政务服务便民热线条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2f0dd86e4368",
+   "title": "关于《潍坊市12345政务服务便民热线条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2021-12-06",
+ "sxrq": "2021-12-15",
+ "title": "潍坊市12345政务服务便民热线条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

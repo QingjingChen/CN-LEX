@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e9b236f017efc4b3e12741a",
+ "ossFile": {
+  "ossWordPath": "prod/20220120/d38e848c74c848e282bca7ecb28427bf.doc",
+  "ossWordOfdPath": "prod/20220120/d38e848c74c848e282bca7ecb28427bf.ofd",
+  "ossWordOfdSize": 98810,
+  "ossPdfPath": "prod/20220120/53d7f809c769466ca344ce07b21f0711.PDF",
+  "ossPdfOfdPath": "prod/20220120/53d7f809c769466ca344ce07b21f0711.ofd",
+  "ossPdfOfdSize": 2123466
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017efc4b3e12741a",
+   "title": "徐州市堤坝管理条例",
+   "gbrq": "2022-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128723464303d",
+   "title": "徐州市堤坝管理条例",
+   "gbrq": "2006-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f63647efb0c3f",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6364a2520c52",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6364856c0c26",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f63648e440c44",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f636499120c4e",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-01-20",
+ "sxrq": "2022-03-01",
+ "title": "徐州市堤坝管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

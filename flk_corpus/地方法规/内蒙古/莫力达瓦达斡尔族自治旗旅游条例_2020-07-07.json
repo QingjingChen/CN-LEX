@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817b63b679017b819fc311752e",
+ "ossFile": {
+  "ossWordPath": "prod/20200707/0abe0b2b34b347709fdad4b0ab1baf31.doc",
+  "ossWordOfdPath": "prod/20200707/0abe0b2b34b347709fdad4b0ab1baf31.ofd",
+  "ossWordOfdSize": 101573,
+  "ossPdfPath": "prod/20200707/23e7ad13d1594c4d8e8b04d163646994.PDF",
+  "ossPdfOfdPath": "prod/20200707/23e7ad13d1594c4d8e8b04d163646994.ofd",
+  "ossPdfOfdSize": 247944
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181a8104b0181b3eae96f0530",
+   "title": "莫力达瓦达斡尔族自治旗人民代表大会关于修改《莫力达瓦达斡尔族自治旗达斡尔民族民间传统文化保护条例》等4部单行条例的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181669d2401817ffd6dcf0e11",
+   "title": "莫力达瓦达斡尔族自治旗旅游条例",
+   "gbrq": "2022-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b679017b819fc311752e",
+   "title": "莫力达瓦达斡尔族自治旗旅游条例",
+   "gbrq": "2020-07-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612813cfc25465",
+   "title": "莫力达瓦达斡尔族自治旗旅游条例",
+   "gbrq": "2010-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c2574e7964134",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c257503b6416c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c2574f2b94168",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c25750bb6416e",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莫力达瓦达斡尔族自治旗人民代表大会",
+ "gbrq": "2020-07-07",
+ "sxrq": "2020-09-01",
+ "title": "莫力达瓦达斡尔族自治旗旅游条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282b26816e1e",
+ "ossFile": {
+  "ossWordPath": "prod/20170930/cf8bbb096c1f4586a8e7c2107ca06935.docx",
+  "ossWordOfdPath": "prod/20170930/cf8bbb096c1f4586a8e7c2107ca06935.ofd",
+  "ossWordOfdSize": 133054,
+  "ossPdfPath": "prod/20170930/50fba53b555d4ef5a14151d74a19f966.pdf",
+  "ossPdfOfdPath": "prod/20170930/50fba53b555d4ef5a14151d74a19f966.ofd",
+  "ossPdfOfdSize": 529771
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018df8fe02c22d02",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2024-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017424a1eaf57404",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b26816e1e",
+   "title": "山东省建设工程抗震设防条例",
+   "gbrq": "2017-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2017-09-30",
+ "sxrq": "2017-12-01",
+ "title": "山东省建设工程抗震设防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

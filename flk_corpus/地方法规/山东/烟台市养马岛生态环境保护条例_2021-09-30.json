@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817d4c44fc017d54a20359180f",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/1764f7835ff14d18b61509940a379df1.docx",
+  "ossWordOfdPath": "prod/20210930/1764f7835ff14d18b61509940a379df1.ofd",
+  "ossWordOfdSize": 101482,
+  "ossPdfPath": "prod/20210930/b6671414ad3a450cb3ed4b3df02b5d7c.pdf",
+  "ossPdfOfdPath": "prod/20210930/b6671414ad3a450cb3ed4b3df02b5d7c.ofd",
+  "ossPdfOfdSize": 1290672
+ },
+ "xgwj": [
+  {
+   "bbbs": "c437ce3f4a084f8d8c477edda103a085",
+   "title": "烟台市人民代表大会常务委员会关于修改《烟台市海洋生态环境保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023d644825ef4",
+   "title": "烟台市养马岛生态环境保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d4c44fc017d54a20359180f",
+   "title": "烟台市养马岛生态环境保护条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3be44f017d5507556519e2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d550714d41989",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市养马岛生态环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d55074a8e1a05",
+   "title": "关于《烟台市养马岛生态环境保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d550741651a03",
+   "title": "关于《烟台市养马岛生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-11-01",
+ "title": "烟台市养马岛生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

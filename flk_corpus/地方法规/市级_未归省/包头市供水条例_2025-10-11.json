@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff8081819b697220019bda52928f4285",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/1c125c25ed4b4b8da1dbda732b7ed738.docx",
+  "ossWordOfdPath": "prod/20251011/1c125c25ed4b4b8da1dbda732b7ed738.ofd",
+  "ossWordOfdSize": 167331,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e27bba217c294cf9bfc4194f7a76543a",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市大气污染防治条例》等9件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056db4adc76bf",
+   "title": "包头市供水条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019bda52928f4285",
+   "title": "包头市供水条例",
+   "gbrq": "2025-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819150415e019192c9031a3ff4",
+   "title": "包头市供水条例",
+   "gbrq": "2024-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287d62f4388b",
+   "title": "包头市供水条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e0d68b532cab44f5b0f24e7c2695b138",
+   "title": "包头市第十六届人民代表大会常务委员会公告第三十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b61437acc1874215b99e40bcc9f537ef",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市供水条例》《包头市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4dde42d0dbf548838ddee4852efaae14",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《包头市人民代表大会常务委员会关于修改〈包头市供水条例〉〈包头市供热条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b029be600af047bfbbc157466f0c54f6",
+   "title": "关于《包头市人民代表大会常务委员会关于修改〈包头市供水条例〉〈包头市供热条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "91d480bbaac74569ad61f08a23eaf20f",
+   "title": "包头市人民代表大会法制委员会关于《包头市供水条例（修正草案修改稿）》《包头市供热条例（修正草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "349f9129295f4bfa942dd41c9430b101",
+   "title": "包头市人民代表大会法制委员会关于《包头市供水条例（修正草案）》《包头市供热条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1927840306e44c5b6049db5c6baf5e1",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《包头市人民代表大会常务委员会关于修改〈包头市供水条例〉〈包头市供热条例〉的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2025-12-01",
+ "title": "包头市供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819fad31e2019fee65512a0efa",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/40d8718d4c214899babff869305e4646.docx",
+  "ossWordOfdPath": "prod/20260729/40d8718d4c214899babff869305e4646.ofd",
+  "ossWordOfdSize": 121696,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fee65512a0efa",
+   "title": "陕西省野生植物保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa82060165b1fa09c41328",
+   "title": "陕西省野生植物保护条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e5b32724c6",
+   "title": "陕西省野生植物保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2fdfbfb0414240d3a0af28527040b240",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d39362e6bbb4c5fbaa4dddee064cf01",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省大气污染防治条例》等十部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "75bfd508dfb244c6811e9e7082397f47",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e42a6edd8b264501a211d860462d1ab4",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "陕西省野生植物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

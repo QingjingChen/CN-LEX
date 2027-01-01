@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808081752661b1017529ce138a017f",
+ "ossFile": {
+  "ossWordPath": "prod/20200924/7d393e1e7e8748c38fbf6218a3d12a59.docx",
+  "ossWordOfdPath": "prod/20200924/7d393e1e7e8748c38fbf6218a3d12a59.ofd",
+  "ossWordOfdSize": 178281,
+  "ossPdfPath": "prod/20200924/e505a2d346334757a970d60188c5e092.pdf",
+  "ossPdfOfdPath": "prod/20200924/e505a2d346334757a970d60188c5e092.ofd",
+  "ossPdfOfdSize": 1800415
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752661b1017529ce138a017f",
+   "title": "浙江省房屋使用安全管理条例",
+   "gbrq": "2020-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282cd6466ffc",
+   "title": "浙江省房屋使用安全管理条例",
+   "gbrq": "2017-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819879212301998ee318e179a7",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省房屋使用安全管理条例》等七件地方性法规的决定(公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301998ee30c79799f",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省房屋使用安全管理条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301998ee31ee379aa",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省房屋使用安全管理条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01998ee2f7577990",
+   "title": "关于法规清理三件修改决定（草案）和一件废止决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2020-09-24",
+ "sxrq": "2020-09-24",
+ "title": "浙江省房屋使用安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817d998531017d9eae7c870e01",
+ "ossFile": {
+  "ossWordPath": "prod/20211118/e69c3b57dafd4f9d8ce38ecfb637fc3b.doc",
+  "ossWordOfdPath": "prod/20211118/e69c3b57dafd4f9d8ce38ecfb637fc3b.ofd",
+  "ossWordOfdSize": 196007,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ec7baec59350413f805d664fcfbd4670",
+   "title": "通辽市人民代表大会常务委员会关于修改《通辽市城市市容和环境卫生管理条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198cbcc5c4944d3",
+   "title": "通辽市城市市容和环境卫生管理条例",
+   "gbrq": "2025-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818190734f1d0190952b6b9916c1",
+   "title": "通辽市城市市容和环境卫生管理条例",
+   "gbrq": "2024-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d998531017d9eae7c870e01",
+   "title": "通辽市城市市容和环境卫生管理条例",
+   "gbrq": "2021-11-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288cee844355",
+   "title": "通辽市城市市容和环境卫生管理条例",
+   "gbrq": "2016-12-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017ddc660c6f2d21",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddc6645d72d2b",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddc663bc12d2a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc6612ba2d29",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc6629d52d2e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc6634ce2d31",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通辽市人民代表大会常务委员会",
+ "gbrq": "2021-11-18",
+ "sxrq": "2021-11-18",
+ "title": "通辽市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

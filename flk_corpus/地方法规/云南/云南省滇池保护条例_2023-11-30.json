@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081818c24e05b018c905df35a2cbf",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/d9312c1cc2774db8afb4325650d63813.docx",
+  "ossWordOfdPath": "prod/20231130/d9312c1cc2774db8afb4325650d63813.ofd",
+  "ossWordOfdSize": 268717,
+  "ossPdfPath": "prod/20231130/9237e731348e43108aca0184e4f2909f.pdf",
+  "ossPdfOfdPath": "prod/20231130/9237e731348e43108aca0184e4f2909f.ofd",
+  "ossPdfOfdSize": 752278
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b3c3a0f6efc422eb80f5cc58c4b6716",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a1380a82fd2702",
+   "title": "云南省滇池保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018c905df35a2cbf",
+   "title": "云南省滇池保护条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750883018ec57641940534",
+   "title": "云南省滇池保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dc4e0c1b19",
+   "title": "云南省滇池保护条例",
+   "gbrq": "2012-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018f8991cb6a3022",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f89919cb92790",
+   "title": "关于《云南省滇池保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f89917489278b",
+   "title": "修改情况的报告（第六次会议）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f899188e0278e",
+   "title": "修改情况的报告（第五次会议）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f89916062301a",
+   "title": "云南省人民代表大会法制委员会关于《云南省滇池保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f8991dfac3024",
+   "title": "云南省人民代表大会环境与资源保护委员会关于《云南省滇池保护条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "云南省滇池保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

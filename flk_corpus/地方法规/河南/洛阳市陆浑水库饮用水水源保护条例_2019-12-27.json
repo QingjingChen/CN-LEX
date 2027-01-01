@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736ba7420173dcf75f8f31f7",
+ "ossFile": {
+  "ossWordPath": "prod/20191227/56062dc66cc64f7688effec115967f3d.docx",
+  "ossWordOfdPath": "prod/20191227/56062dc66cc64f7688effec115967f3d.ofd",
+  "ossWordOfdSize": 119203,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "395df3983c414aa3962308743e9473b7",
+   "title": "洛阳市人民代表大会常务委员会关于修改《洛阳市大气污染防治条例》等十二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e3f837b6754",
+   "title": "洛阳市陆浑水库饮用水水源保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420173dcf75f8f31f7",
+   "title": "洛阳市陆浑水库饮用水水源保护条例",
+   "gbrq": "2019-12-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d88ae1177f",
+   "title": "洛阳市陆浑水库饮用水水源保护条例",
+   "gbrq": "2006-12-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2019-12-27",
+ "sxrq": "2020-02-01",
+ "title": "洛阳市陆浑水库饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

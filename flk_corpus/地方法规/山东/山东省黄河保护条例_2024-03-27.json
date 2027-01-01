@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818e750883018f04947c7d2462",
+ "ossFile": {
+  "ossWordPath": "prod/20240327/cc919db6169349718777086310a498a7.docx",
+  "ossWordOfdPath": "prod/20240327/cc919db6169349718777086310a498a7.ofd",
+  "ossWordOfdSize": 222965,
+  "ossPdfPath": "prod/20240327/a1d7ed321f4a4512a1ebe4ff01703272.pdf",
+  "ossPdfOfdPath": "prod/20240327/a1d7ed321f4a4512a1ebe4ff01703272.ofd",
+  "ossPdfOfdSize": 8130640
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f294105b77e13",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f2940e219069b",
+   "title": "关于《山东省黄河保护条例（草案）》的 说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f2940cd6f7e0f",
+   "title": "山东省人大法制委员会 关于《山东省黄河保护条例（草案修改稿）》 修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f2940b8790697",
+   "title": "山东省人大法制委员会 关于《山东省黄河保护条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-03-27",
+ "sxrq": "2024-07-01",
+ "title": "山东省黄河保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

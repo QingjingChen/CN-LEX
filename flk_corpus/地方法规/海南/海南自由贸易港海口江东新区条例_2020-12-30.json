@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808176f4df370176f55499a500c4",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/7bfd7d7497ea43cd8903a9356d8aa824.docx",
+  "ossWordOfdPath": "prod/20201230/7bfd7d7497ea43cd8903a9356d8aa824.ofd",
+  "ossWordOfdSize": 137520,
+  "ossPdfPath": "prod/20201230/3e069608aff542c1b54131079786e8e1.pdf",
+  "ossPdfOfdPath": "prod/20201230/3e069608aff542c1b54131079786e8e1.ofd",
+  "ossPdfOfdSize": 548381
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194f42be5756b59",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f42bd0966b56",
+   "title": "关于《海南自由贸易港海口江东新区条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f42c1d666b5f",
+   "title": "海南省人大法制委员会关于《海南自由贸易港海口江东新区条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f42bf7f4418d",
+   "title": "海南省人大法制委员会关于《海南自由贸易港海口江东新区条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f42c0a9e4192",
+   "title": "海南省人大常委会财政经济工作委员会关于《海南自由贸易港海口江东新区条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "海南自由贸易港海口江东新区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

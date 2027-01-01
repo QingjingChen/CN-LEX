@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8080817208270701724fe9651426bb",
+ "ossFile": {
+  "ossWordPath": "prod/20200430/c1a777be3d1841178d8e7ccf345383ae.docx",
+  "ossWordOfdPath": "prod/20200430/c1a777be3d1841178d8e7ccf345383ae.ofd",
+  "ossWordOfdSize": 226269,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080817208270701724fe9651426bb",
+   "title": "安徽省食品安全条例",
+   "gbrq": "2020-04-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128301cdf73a4",
+   "title": "安徽省食品安全条例",
+   "gbrq": "2017-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bffd3998e75db",
+   "title": "公告25",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffd3f67c757f",
+   "title": "关于《安徽省食品安全条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffd3c096757c",
+   "title": "关于《安徽省食品安全条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffd430cb75e6",
+   "title": "（2）关于《安徽省食品安全条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffd459567586",
+   "title": "（3）关于《安徽省食品安全条例（修订草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-04-30",
+ "sxrq": "2020-06-01",
+ "title": "安徽省食品安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

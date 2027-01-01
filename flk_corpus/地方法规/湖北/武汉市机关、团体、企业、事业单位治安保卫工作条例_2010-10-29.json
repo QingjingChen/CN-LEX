@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286b8d002a09",
+ "ossFile": {
+  "ossWordPath": "prod/20101029/eeafdcfdc47f4cb4a48452157e50197f.docx",
+  "ossWordOfdPath": "prod/20101029/eeafdcfdc47f4cb4a48452157e50197f.ofd",
+  "ossWordOfdSize": 101947,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b1afc0182236de6f52370",
+   "title": "武汉市机关、团体、企业、事业单位治安保卫工作条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286b8d002a09",
+   "title": "武汉市机关、团体、企业、事业单位治安保卫工作条例",
+   "gbrq": "2010-10-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2010-10-29",
+ "sxrq": null,
+ "title": "武汉市机关、团体、企业、事业单位治安保卫工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

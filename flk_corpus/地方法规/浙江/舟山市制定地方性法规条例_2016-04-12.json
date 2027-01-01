@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612810960d50f6",
+ "ossFile": {
+  "ossWordPath": "prod/20160412/7c74ba58e41e4bb794de73be6c33df1e.docx",
+  "ossWordOfdPath": "prod/20160412/7c74ba58e41e4bb794de73be6c33df1e.ofd",
+  "ossWordOfdSize": 124692,
+  "ossPdfPath": "prod/20160412/f8579ecf361e4d6fb1c9c9fc6f129034.pdf",
+  "ossPdfOfdPath": "prod/20160412/f8579ecf361e4d6fb1c9c9fc6f129034.ofd",
+  "ossPdfOfdSize": 246995
+ },
+ "xgwj": [
+  {
+   "bbbs": "c22c7fd8742d489993969fd75e35224e",
+   "title": "舟山市人民代表大会常务委员会关于修改《舟山市制定地方性法规条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014ec3f01905e118f7b573d",
+   "title": "舟山市制定地方性法规条例",
+   "gbrq": "2024-06-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612810960d50f6",
+   "title": "舟山市制定地方性法规条例",
+   "gbrq": "2016-04-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "舟山市人民代表大会",
+ "gbrq": "2016-04-12",
+ "sxrq": "2016-04-12",
+ "title": "舟山市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

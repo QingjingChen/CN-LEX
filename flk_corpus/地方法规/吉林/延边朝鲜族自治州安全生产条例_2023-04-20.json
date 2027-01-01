@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c2962001882831b6c471f9",
+ "ossFile": {
+  "ossWordPath": "prod/20230420/790a71e62e3d41f4ae499c460fc40c22.docx",
+  "ossWordOfdPath": "prod/20230420/790a71e62e3d41f4ae499c460fc40c22.ofd",
+  "ossWordOfdSize": 175283,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a02661bf32ead",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0265a15b2ea1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a0265ec9c2da2",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a0265d4ad2d9f",
+   "title": "修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0265bc062ea5",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "延边朝鲜族自治州人大常务委员会",
+ "gbrq": "2023-04-20",
+ "sxrq": "2023-04-20",
+ "title": "延边朝鲜族自治州安全生产条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

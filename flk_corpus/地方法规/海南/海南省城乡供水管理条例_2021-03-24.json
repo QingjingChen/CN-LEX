@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f880178f8d37081454d",
+ "ossFile": {
+  "ossWordPath": "prod/20210324/0d8048954aac448cbb54190284f2029c.doc",
+  "ossWordOfdPath": "prod/20210324/0d8048954aac448cbb54190284f2029c.ofd",
+  "ossWordOfdSize": 140156,
+  "ossPdfPath": "prod/20210324/d9c4996cc0d84e47a60d780fb234ccf1.pdf",
+  "ossPdfOfdPath": "prod/20210324/d9c4996cc0d84e47a60d780fb234ccf1.ofd",
+  "ossPdfOfdSize": 2996059
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6a0501797efbc6a70b2a",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501797efbc1e10b21",
+   "title": "关于《海南省城乡供水管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01797efbc0aa0b64",
+   "title": "海南省人大法制委员会关于《海南省城乡供水管理条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01797efbbe420b63",
+   "title": "海南省人大法制委员会关于《海南省城乡供水管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01797efbc4260b68",
+   "title": "海南省人大常委会农村工委关于《海南省城乡供水管理条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-03-24",
+ "sxrq": "2021-05-01",
+ "title": "海南省城乡供水管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

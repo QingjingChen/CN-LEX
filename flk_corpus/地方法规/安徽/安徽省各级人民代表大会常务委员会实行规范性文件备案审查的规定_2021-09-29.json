@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d7e735a017d8eba55232105",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/032d17f0f769460c9016bfd2a798b648.docx",
+  "ossWordOfdPath": "prod/20210929/032d17f0f769460c9016bfd2a798b648.ofd",
+  "ossWordOfdSize": 130710,
+  "ossPdfPath": "prod/20210929/ea2d98f99fb44055a81405cac7a7541f.pdf",
+  "ossPdfOfdPath": "prod/20210929/ea2d98f99fb44055a81405cac7a7541f.ofd",
+  "ossPdfOfdSize": 202195
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e735a017d8eba55232105",
+   "title": "安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ece722e4a0394",
+   "title": "安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定",
+   "gbrq": "2017-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e6f7f2261e",
+   "title": "安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dae7828d00cf1",
+   "title": "公告52",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dae783d600d13",
+   "title": "关于《安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae7848de0cf6",
+   "title": "关于《安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dae7850540d5b",
+   "title": "关于《安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2022-01-01",
+ "title": "安徽省各级人民代表大会常务委员会实行规范性文件备案审查的规定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

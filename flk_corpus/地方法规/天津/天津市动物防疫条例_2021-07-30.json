@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817b149f83017b2a4ecb842580",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/0492f1f08a81416e8a787130c9adc96f.doc",
+  "ossWordOfdPath": "prod/20210730/0492f1f08a81416e8a787130c9adc96f.ofd",
+  "ossWordOfdSize": 238393,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b149f83017b2a4ecb842580",
+   "title": "天津市动物防疫条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef89bed942eb1",
+   "title": "天津市动物防疫条例",
+   "gbrq": "2010-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af243ed017b2e7c9cdf143d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2e7c9d591401",
+   "title": "关于《天津市动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2e7c9e791403",
+   "title": "关于《天津市动物防疫条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2e7c9f7f1406",
+   "title": "关于《天津市动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-12-01",
+ "title": "天津市动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

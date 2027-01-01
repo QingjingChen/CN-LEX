@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182b5a31a0182c44b09fb137f",
+ "ossFile": {
+  "ossWordPath": "prod/20220803/2240155f25f049a78d5635636aace9b7.docx",
+  "ossWordOfdPath": "prod/20220803/2240155f25f049a78d5635636aace9b7.ofd",
+  "ossWordOfdSize": 95536,
+  "ossPdfPath": "prod/20220803/415d2f33c1304c4b9ee3742e62b831fd.pdf",
+  "ossPdfOfdPath": "prod/20220803/415d2f33c1304c4b9ee3742e62b831fd.ofd",
+  "ossPdfOfdSize": 1161164
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c220182d3b400420304",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d3b497ea030b",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市献血办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182d3b454290323",
+   "title": "关于《聊城市献血条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d3b475b70309",
+   "title": "关于《聊城市献血办法（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2022-08-03",
+ "sxrq": "2022-10-01",
+ "title": "聊城市献血办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

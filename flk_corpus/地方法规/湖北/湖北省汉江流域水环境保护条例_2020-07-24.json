@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808081736bb19d017400855d754beb",
+ "ossFile": {
+  "ossWordPath": "prod/20200724/da6755784a2a4edb9b583e12f1a3b710.doc",
+  "ossWordOfdPath": "prod/20200724/da6755784a2a4edb9b583e12f1a3b710.ofd",
+  "ossWordOfdSize": 206178,
+  "ossPdfPath": "prod/20200724/0d98b3cf0a74479cae2543a475e5a7fb.pdf",
+  "ossPdfOfdPath": "prod/20200724/0d98b3cf0a74479cae2543a475e5a7fb.ofd",
+  "ossPdfOfdSize": 8327628
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181a8104b0181dc45cafb1a14",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a040d18acc459d",
+   "title": "湖北省汉江流域水环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017cc5e836d03795",
+   "title": "湖北省汉江流域水环境保护条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017400855d754beb",
+   "title": "湖北省汉江流域水环境保护条例",
+   "gbrq": "2020-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234d9ee018248d9425408a1",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248d8e6d20896",
+   "title": "关于《湖北省汉江流域水污染防治条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248d8c0120896",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省汉江流域水环境保护条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248d929b12856",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《湖北省汉江流域水污染防治条例（修订草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248d95cb908a3",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省汉江流域水污染防治条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248d909d9089a",
+   "title": "湖北省人民政府关于提请审议《湖北省汉江流域水污染防治条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2020-07-24",
+ "sxrq": "2020-12-01",
+ "title": "湖北省汉江流域水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

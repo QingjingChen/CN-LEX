@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a22132f018a91eb3dce31a6",
+ "ossFile": {
+  "ossWordPath": "prod/20230821/a15cc7d22f0c4c8fbda4b946e9f5bff8.docx",
+  "ossWordOfdPath": "prod/20230821/a15cc7d22f0c4c8fbda4b946e9f5bff8.ofd",
+  "ossWordOfdSize": 140892,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194f803dae142a2",
+   "title": "安阳市第十五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f8038d0b6bf2",
+   "title": "河南省人民代表大会常务委员会关于批准《安阳市燃气管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f803b596429f",
+   "title": "关于《安阳市燃气管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f803a1496bf6",
+   "title": "关于洛阳、安阳、焦作、濮阳、漯河五个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f803edcc6c04",
+   "title": "关于洛阳、安阳、焦作、濮阳、漯河五个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安阳市人民代表大会常务委员会",
+ "gbrq": "2023-08-21",
+ "sxrq": "2023-10-01",
+ "title": "安阳市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

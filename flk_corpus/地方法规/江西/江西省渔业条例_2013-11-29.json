@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161286203902118",
+ "ossFile": {
+  "ossWordPath": "prod/20131129/a8d42d575ca94b0ab8b05013451f989f.docx",
+  "ossWordOfdPath": "prod/20131129/a8d42d575ca94b0ab8b05013451f989f.ofd",
+  "ossWordOfdSize": 171264,
+  "ossPdfPath": "prod/20131129/7db7d1af88cc418bbd823706416eef00.pdf",
+  "ossPdfOfdPath": "prod/20131129/7db7d1af88cc418bbd823706416eef00.ofd",
+  "ossPdfOfdSize": 2645892
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da1401837770fbec3da5",
+   "title": "江西省渔业条例",
+   "gbrq": "2022-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9ae0715098f",
+   "title": "江西省渔业条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286203902118",
+   "title": "江西省渔业条例",
+   "gbrq": "2013-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2013-11-29",
+ "sxrq": "2013-11-29",
+ "title": "江西省渔业条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

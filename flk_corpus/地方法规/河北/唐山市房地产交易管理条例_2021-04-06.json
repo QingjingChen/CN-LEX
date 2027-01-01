@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181791bc99d017955c1d3a61538",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/aa568250a15d4ee08fd2e5ed877ad35b.docx",
+  "ossWordOfdPath": "prod/20210406/aa568250a15d4ee08fd2e5ed877ad35b.ofd",
+  "ossWordOfdSize": 145058,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181791bc99d017955c1d3a61538",
+   "title": "唐山市房地产交易管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba688825240168a7448033086f",
+   "title": "唐山市房地产交易管理条例",
+   "gbrq": "2018-09-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179d12b28214b34",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d12b327e15ea",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179d12b131e157b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d12b195c4b2c",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d12b172e15da",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-04-06",
+ "title": "唐山市房地产交易管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

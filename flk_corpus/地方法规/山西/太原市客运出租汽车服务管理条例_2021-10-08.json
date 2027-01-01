@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817dc68a44017dc74e2ed80530",
+ "ossFile": {
+  "ossWordPath": "prod/20211008/86d4f0bb716844859ae47d5f25d2d925.docx",
+  "ossWordOfdPath": "prod/20211008/86d4f0bb716844859ae47d5f25d2d925.ofd",
+  "ossWordOfdSize": 169251,
+  "ossPdfPath": "prod/20211008/87e421934246476d8c77d7172ed6f352.pdf",
+  "ossPdfOfdPath": "prod/20211008/87e421934246476d8c77d7172ed6f352.ofd",
+  "ossPdfOfdSize": 4556065
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68a44017dc74e2ed80530",
+   "title": "太原市客运出租汽车服务管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f21a161016f279274cd1025",
+   "title": "太原市客运出租汽车服务管理条例",
+   "gbrq": "2017-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017deb10faf50069",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb11064f3348",
+   "title": "关于修改《太原市客运出租汽车服务管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb1057b13340",
+   "title": "山西省人民代表大会常务委员会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017deb1075970061",
+   "title": "关于《太原市客运出租汽车服务管理条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017deb10697e0060",
+   "title": "《客运出租汽车服务管理条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2021-10-08",
+ "sxrq": "2021-10-08",
+ "title": "太原市客运出租汽车服务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

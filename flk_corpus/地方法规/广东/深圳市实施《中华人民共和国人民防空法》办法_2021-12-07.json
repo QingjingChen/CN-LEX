@@ -1,0 +1,97 @@
+{
+ "bbbs": "ff8081817e8f99c0017e953f077a32a2",
+ "ossFile": {
+  "ossWordPath": "prod/20211207/e2e37ab86bb04a51bb1245a23a38dbde.doc",
+  "ossWordOfdPath": "prod/20211207/e2e37ab86bb04a51bb1245a23a38dbde.ofd",
+  "ossWordOfdSize": 166540,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f99c0017e953f077a32a2",
+   "title": "深圳市实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2021-12-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d01740fe3d06f5b16",
+   "title": "深圳市实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167ba3a4dc4261b",
+   "title": "深圳市实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2018-10-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e6cca025f0",
+   "title": "深圳市实施《中华人民共和国人民防空法》办法",
+   "gbrq": "2009-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee7f1d8761f7a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7f1e63f1e79",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7f101e41e6c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7f1146d1f74",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee7f1095d1b50",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7f1eccc1f7d",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2021-12-07",
+ "sxrq": "2021-12-07",
+ "title": "深圳市实施《中华人民共和国人民防空法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

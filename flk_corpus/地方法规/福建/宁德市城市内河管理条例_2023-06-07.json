@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818188c8b06b0188dda47e2c4e89",
+ "ossFile": {
+  "ossWordPath": "prod/20230607/a28bd3a6a5284bf0801709ccbc110cce.docx",
+  "ossWordOfdPath": "prod/20230607/a28bd3a6a5284bf0801709ccbc110cce.ofd",
+  "ossWordOfdSize": 135435,
+  "ossPdfPath": "prod/20230607/f8244b598b07412bb7a27413d060ba81.pdf",
+  "ossPdfOfdPath": "prod/20230607/f8244b598b07412bb7a27413d060ba81.ofd",
+  "ossPdfOfdSize": 258080
+ },
+ "xgwj": [
+  {
+   "bbbs": "06b26cc4d2034012818bcef4b19acab4",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a19bad38554f31",
+   "title": "宁德市城市内河管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b0188dda47e2c4e89",
+   "title": "宁德市城市内河管理条例",
+   "gbrq": "2023-06-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189a189805d20ca",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189a189960120ce",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市城市内河管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189a189abc220d1",
+   "title": "关于《宁德市城市内河管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a189bf2b0e08",
+   "title": "关于《福州市大气污染防治办法》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会常务委员会",
+ "gbrq": "2023-06-07",
+ "sxrq": "2023-09-01",
+ "title": "宁德市城市内河管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

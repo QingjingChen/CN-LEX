@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818186024faf0186154a27966b88",
+ "ossFile": {
+  "ossWordPath": "prod/20221209/fca78f1bc49248568ff9266cb5c24c31.docx",
+  "ossWordOfdPath": "prod/20221209/fca78f1bc49248568ff9266cb5c24c31.ofd",
+  "ossWordOfdSize": 187245,
+  "ossPdfPath": "prod/20221209/abcf03ec4028427f96c2efdb0d5f2f4b.pdf",
+  "ossPdfOfdPath": "prod/20221209/abcf03ec4028427f96c2efdb0d5f2f4b.ofd",
+  "ossPdfOfdSize": 3916127
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f01862b11f454097b",
+   "title": "山西省人民代表大会常务委员会公告（126号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b11c1dd0968",
+   "title": "山西省数字经济条例起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f01862b11af750962",
+   "title": "《山西省数字经济促进条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2022-12-09",
+ "sxrq": "2023-01-01",
+ "title": "山西省数字经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

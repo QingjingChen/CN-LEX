@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fee7ce401d",
+ "ossFile": {
+  "ossWordPath": "prod/19981221/e28f7212417b4a8790d7c5c29baff6db.docx",
+  "ossWordOfdPath": "prod/19981221/e28f7212417b4a8790d7c5c29baff6db.ofd",
+  "ossWordOfdSize": 64600,
+  "ossPdfPath": "prod/19981221/0de5267e8fea4997b323a70b5f7113bc.pdf",
+  "ossPdfOfdPath": "prod/19981221/0de5267e8fea4997b323a70b5f7113bc.ofd",
+  "ossPdfOfdSize": 1340894
+ },
+ "xgwj": [
+  {
+   "bbbs": "89152f6df91a4400b1c07e5b507210ce",
+   "title": "江西省人民代表大会常务委员会关于废止1件和修改11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920a9d7e8d243d",
+   "title": "江西省保护人民代表大会代表人身自由的规定",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fee7ce401d",
+   "title": "江西省保护人民代表大会代表人身自由的规定",
+   "gbrq": "1998-12-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "1998-12-21",
+ "sxrq": null,
+ "title": "江西省保护人民代表大会代表人身自由的规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

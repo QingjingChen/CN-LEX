@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081819aedd494019b4a6e681a20bc",
+ "ossFile": {
+  "ossWordPath": "prod/20251020/4294bc7cca9748c4b8a0bfd2809652d3.docx",
+  "ossWordOfdPath": "prod/20251020/4294bc7cca9748c4b8a0bfd2809652d3.ofd",
+  "ossWordOfdSize": 156031,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "36e0041207874439a2aaa3122d20aee0",
+   "title": "娄底市人民代表大会常务委员会关于修改《娄底市孙水河保护条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b4a6e681a20bc",
+   "title": "娄底市仙女寨区域生态环境保护条例",
+   "gbrq": "2025-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f0172bfc163e904b7",
+   "title": "娄底市仙女寨区域生态环境保护条例",
+   "gbrq": "2019-12-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "988ab51c7d5d426ca3244bce70afaed1",
+   "title": "娄底市人民代表大会常务委员会公告2号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "57f5fd216e444d98967da77338c0aff4",
+   "title": "娄底市人民代表大会常务委员会关于修改《娄底市人民代表大会及其常务委员会制定地方性法规条例》《娄底市仙女寨区域生态环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fa807369621e4252974213f530a2500e",
+   "title": "湖南省人民代表大会常务委员会关于批准《娄底市人民代表大会常务委员会关于修改〈娄底市人民代表大会及其常务委员会制定地方性法规条例〉〈娄底市仙女寨区域生态环境保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4f617bfcc1de44c1b601557754c4462d",
+   "title": "关于《娄底市人民代表大会常务委员会关于修改〈娄底市人民代表大会及其常务委员会制定地方性法规条例〉〈娄底市仙女寨区域生态环境保护条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28bcbaf166934aeba3ca4d20ef6e7df4",
+   "title": "关于《娄底市人民代表大会常务委员会关于修改〈娄底市人民代表大会及其常务委员会制定地方性法规条例〉〈娄底市仙女寨区域生态环境保护条例〉的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "娄底市人民代表大会常务委员会",
+ "gbrq": "2025-10-20",
+ "sxrq": "2025-10-20",
+ "title": "娄底市仙女寨区域生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

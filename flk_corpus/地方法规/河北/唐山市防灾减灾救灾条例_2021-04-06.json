@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f880179072293905d31",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/93754a37146b4694aa4d9fc80bf2cfde.doc",
+  "ossWordOfdPath": "prod/20210406/93754a37146b4694aa4d9fc80bf2cfde.ofd",
+  "ossWordOfdSize": 175628,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f2a7ef62f1f28",
+   "title": "公 告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2a7f1e2f032e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2a7eed711f26",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2a7f11bd032b",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-07-01",
+ "title": "唐山市防灾减灾救灾条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

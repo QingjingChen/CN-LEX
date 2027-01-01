@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612800700341c2",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/26cdb8489ad44d3bad35d3bca766b440.docx",
+  "ossWordOfdPath": "prod/19700101/26cdb8489ad44d3bad35d3bca766b440.ofd",
+  "ossWordOfdSize": 181811,
+  "ossPdfPath": "prod/19700101/5156ab60609243f292e5f93c095a6777.pdf",
+  "ossPdfOfdPath": "prod/19700101/5156ab60609243f292e5f93c095a6777.ofd",
+  "ossPdfOfdSize": 3365296
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d9a4a4c8087d",
+   "title": "江西省湿地保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612800700341c2",
+   "title": "江西省湿地保护条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": "2012-05-01",
+ "title": "江西省湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

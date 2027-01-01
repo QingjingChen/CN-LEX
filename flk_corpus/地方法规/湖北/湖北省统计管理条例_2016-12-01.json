@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc6127779301612858920d17e6",
+ "ossFile": {
+  "ossWordPath": "prod/20161201/92c8e90885ea48698dbbd67eedb7c521.docx",
+  "ossWordOfdPath": "prod/20161201/92c8e90885ea48698dbbd67eedb7c521.ofd",
+  "ossWordOfdSize": 103084,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01855285155d63cc",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9862501806004585f07db",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2022-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4cc3263196b",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612858920d17e6",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2016-12-01",
+ "sxrq": "2016-12-01",
+ "title": "湖北省统计管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

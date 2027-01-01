@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808177e75f880178637b6edf0ebf",
+ "ossFile": {
+  "ossWordPath": "prod/20210225/b0e69564eae84a85946b9615786b536d.doc",
+  "ossWordOfdPath": "prod/20210225/b0e69564eae84a85946b9615786b536d.ofd",
+  "ossWordOfdSize": 96862,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178637b6edf0ebf",
+   "title": "武汉市人才市场管理条例",
+   "gbrq": "2021-02-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280430c845cd",
+   "title": "武汉市人才市场管理条例",
+   "gbrq": "2001-04-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2021-02-25",
+ "sxrq": "2021-02-25",
+ "title": "武汉市人才市场管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

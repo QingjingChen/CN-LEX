@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f127601932ad3246c5350",
+ "ossFile": {
+  "ossWordPath": "prod/20241009/1d33217d2a684323ab4d0bd4b521d94e.docx",
+  "ossWordOfdPath": "prod/20241009/1d33217d2a684323ab4d0bd4b521d94e.ofd",
+  "ossWordOfdSize": 192891,
+  "ossPdfPath": "prod/20241009/e40ba1f794ef421ea42f5fd4ce739f51.pdf",
+  "ossPdfOfdPath": "prod/20241009/e40ba1f794ef421ea42f5fd4ce739f51.ofd",
+  "ossPdfOfdSize": 684320
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601932ad3246c5350",
+   "title": "大连市文明行为促进条例",
+   "gbrq": "2024-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081713927d1017186d5d4a96093",
+   "title": "大连市文明行为促进条例",
+   "gbrq": "2019-10-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01934239bf771480",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193423974031497",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01934239ac641473",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01934239b591147a",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01934239b0c314b3",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01934239c42114bf",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的规定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2024-10-09",
+ "sxrq": "2024-10-09",
+ "title": "大连市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

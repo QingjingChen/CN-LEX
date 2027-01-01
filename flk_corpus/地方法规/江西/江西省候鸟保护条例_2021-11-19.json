@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f3b2e8d017f52a5835a77ad",
+ "ossFile": {
+  "ossWordPath": "prod/20211119/28716b7249ca427384ae1958735c8429.doc",
+  "ossWordOfdPath": "prod/20211119/28716b7249ca427384ae1958735c8429.ofd",
+  "ossWordOfdSize": 188024,
+  "ossPdfPath": "prod/20211119/10a17ceba8ab480897a55e57e25fc11e.pdf",
+  "ossPdfOfdPath": "prod/20211119/10a17ceba8ab480897a55e57e25fc11e.ofd",
+  "ossPdfOfdSize": 979107
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f674531e80e6e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f674524900eab",
+   "title": "关于《江西省候鸟保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f67451eae0e67",
+   "title": "《江西省候鸟__保护条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f674517620e64",
+   "title": "《江西省候鸟__保护条例（草案二次审议稿）》__审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f674538700e83",
+   "title": "《江西省候鸟保护条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-11-19",
+ "sxrq": "2022-01-01",
+ "title": "江西省候鸟保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

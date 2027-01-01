@@ -1,0 +1,42 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebaff568f7381",
+ "ossFile": {
+  "ossWordPath": "prod/20181220/dcb2a4ae398e485a81cd4bfb9e9436d3.docx",
+  "ossWordOfdPath": "prod/20181220/dcb2a4ae398e485a81cd4bfb9e9436d3.ofd",
+  "ossWordOfdSize": 166164,
+  "ossPdfPath": "prod/20181220/643b83458e534d3ca7a5e687ae31d34d.pdf",
+  "ossPdfOfdPath": "prod/20181220/643b83458e534d3ca7a5e687ae31d34d.ofd",
+  "ossPdfOfdSize": 609089
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebaff568f7381",
+   "title": "上海市绿化条例",
+   "gbrq": "2018-12-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb35c8f77eb0",
+   "title": "上海市绿化条例",
+   "gbrq": "2017-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612863d04422d2",
+   "title": "上海市绿化条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2018-12-20",
+ "sxrq": "2019-01-01",
+ "title": "上海市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72c4f019a100d91f024f6",
+ "ossFile": {
+  "ossWordPath": "prod/20250929/dabc940548e74089847ea3398a7b7675.docx",
+  "ossWordOfdPath": "prod/20250929/dabc940548e74089847ea3398a7b7675.ofd",
+  "ossWordOfdSize": 142210,
+  "ossPdfPath": "prod/20250929/af113c5660f14b7d93b55ab5304ffa46.pdf",
+  "ossPdfOfdPath": "prod/20250929/af113c5660f14b7d93b55ab5304ffa46.ofd",
+  "ossPdfOfdSize": 2894973
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a24c482e84731",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c44320464c",
+   "title": "山东省人民代表大会常务委员会关于批准《枣庄市企业技术改造促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c46050472c",
+   "title": "关于《枣庄市企业技术改造促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c448fd4650",
+   "title": "关于《枣庄市企业技术改造促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "枣庄市人民代表大会常务委员会",
+ "gbrq": "2025-09-29",
+ "sxrq": "2025-12-01",
+ "title": "枣庄市企业技术改造促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

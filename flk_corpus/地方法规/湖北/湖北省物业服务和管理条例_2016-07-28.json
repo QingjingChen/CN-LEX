@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016128059d124744",
+ "ossFile": {
+  "ossWordPath": "prod/20160728/b50d64ada0ef4db89473ade6f88624cd.docx",
+  "ossWordOfdPath": "prod/20160728/b50d64ada0ef4db89473ade6f88624cd.ofd",
+  "ossWordOfdSize": 208047,
+  "ossPdfPath": "prod/20160728/4b07436ddbbf41d7bff9f93bd6b7f2a1.pdf",
+  "ossPdfOfdPath": "prod/20160728/4b07436ddbbf41d7bff9f93bd6b7f2a1.ofd",
+  "ossPdfOfdSize": 467167
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816facb59c016fb2a4f2360dbd",
+   "title": "湖北省物业服务和管理条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4bdb4761810",
+   "title": "湖北省物业服务和管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128059d124744",
+   "title": "湖北省物业服务和管理条例",
+   "gbrq": "2016-07-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2016-07-28",
+ "sxrq": "2016-10-01",
+ "title": "湖北省物业服务和管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

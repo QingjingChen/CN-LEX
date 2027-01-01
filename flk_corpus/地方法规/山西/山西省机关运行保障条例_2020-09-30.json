@@ -1,0 +1,106 @@
+{
+ "bbbs": "ff808081752b7d430176a6fa7e6b30f7",
+ "ossFile": {
+  "ossWordPath": "prod/20200930/5581e28957254ab7b975df68593c146b.docx",
+  "ossWordOfdPath": "prod/20200930/5581e28957254ab7b975df68593c146b.ofd",
+  "ossWordOfdSize": 126533,
+  "ossPdfPath": "prod/20200930/88370d4f3cf242018b4656bb1ef16c93.pdf",
+  "ossPdfOfdPath": "prod/20200930/88370d4f3cf242018b4656bb1ef16c93.ofd",
+  "ossPdfOfdSize": 3120529
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018fed2eac5a619c",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省实施〈中华人民共和国土地管理法〉办法》《山西省机关运行保障条例》《山西省各级人民代表大会选举实施细则》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880177f6f1f6b30e17",
+   "title": "山西省机关运行保障条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176a6fa7e6b30f7",
+   "title": "山西省机关运行保障条例",
+   "gbrq": "2020-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf001902436b4177c65",
+   "title": "山西省人民代表大会常务委员会公告（第五十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01902436c7b473dc",
+   "title": "山西省人民代表大会常务委员会公告（第五十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019024365cd87c5c",
+   "title": "关于《山西省机关运行保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190243641587c5a",
+   "title": "关于《山西省机关运行保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901902436749973c9",
+   "title": "山西省人大法制委员会关于《山西省机关运行保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01902436895e73d7",
+   "title": "山西省人大法制委员会关于《山西省机关运行保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001902437068c7c6b",
+   "title": "山西省人大常委会法制工作委员会关于《山西省机关运行保障条例（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01902436dc9073df",
+   "title": "山西省人大常委会法制工作委员会关于《山西省机关运行保障条例（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2020-09-30",
+ "sxrq": "2021-01-01",
+ "title": "山西省机关运行保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

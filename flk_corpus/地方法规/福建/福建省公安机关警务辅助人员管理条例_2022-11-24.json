@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181844232f7018529e5c9106c31",
+ "ossFile": {
+  "ossWordPath": "prod/20221124/cbdcf40143cb41f5b045ac9e64e91585.docx",
+  "ossWordOfdPath": "prod/20221124/cbdcf40143cb41f5b045ac9e64e91585.ofd",
+  "ossWordOfdSize": 158621,
+  "ossPdfPath": "prod/20221124/cb56804ab8034b64932f662ed268faa6.pdf",
+  "ossPdfOfdPath": "prod/20221124/cb56804ab8034b64932f662ed268faa6.ofd",
+  "ossPdfOfdSize": 301076
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc786601853011949116b3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601853011ae1116b6",
+   "title": "关于《福建省公安机关警务辅助人员管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01853011d50916e5",
+   "title": "关于《福建省公安机关警务辅助人员管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601853011e7e916c0",
+   "title": "关于《福建省公安机关警务辅助人员管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601853011c41116b9",
+   "title": "关于《福建省公安机关警务辅助人员管理条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-11-24",
+ "sxrq": "2023-01-01",
+ "title": "福建省公安机关警务辅助人员管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

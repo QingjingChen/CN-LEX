@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817cbadfae017ccb171a485044",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/4ffbf9e91ea9445b9d289147dd1a844c.docx",
+  "ossWordOfdPath": "prod/20210929/4ffbf9e91ea9445b9d289147dd1a844c.ofd",
+  "ossWordOfdSize": 219828,
+  "ossPdfPath": "prod/20210929/74f754f6aea14306bc5600f7196a8c1d.pdf",
+  "ossPdfOfdPath": "prod/20210929/74f754f6aea14306bc5600f7196a8c1d.ofd",
+  "ossPdfOfdSize": 1811797
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbadfae017ccb171a485044",
+   "title": "河北省实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ee758c2e3c",
+   "title": "河北省实施《中华人民共和国道路交通安全法》办法",
+   "gbrq": "2006-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d13bddcdf0f34",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bde3401811",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f15f79270816",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d13bdc3b6180b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d13bdbd4e0f2e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省实施《中华人民共和国道路交通安全法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

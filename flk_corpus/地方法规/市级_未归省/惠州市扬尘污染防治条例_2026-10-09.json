@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf065401a20b1de3f45fe6",
+ "ossFile": {
+  "ossWordPath": "prod/20261009/07364a2644fc499fabc0a9474b257e30.docx",
+  "ossWordOfdPath": "prod/20261009/07364a2644fc499fabc0a9474b257e30.ofd",
+  "ossWordOfdSize": 134099,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a20b1de3f45fe6",
+   "title": "惠州市扬尘污染防治条例",
+   "gbrq": "2026-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40175e5e801481050",
+   "title": "惠州市扬尘污染防治条例",
+   "gbrq": "2020-10-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a9b75601eb87459c9047219fa0fe3565",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7bd33a1f82694b83826bfed32d71cd0b",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "75539b5498f34de6ad67c10789c736b7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d7d26bbc0ef34ca5a943d7d925eccbcb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b371d849e935484d9a4b5f8eebd9088c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "惠州市人民代表大会常务委员会",
+ "gbrq": "2026-10-09",
+ "sxrq": "2026-10-09",
+ "title": "惠州市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

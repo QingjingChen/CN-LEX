@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808175265dd40176cc5237d544ba",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/991092cdc0574efd890bc4d439cbe13c.docx",
+  "ossWordOfdPath": "prod/20201127/991092cdc0574efd890bc4d439cbe13c.ofd",
+  "ossWordOfdSize": 140235,
+  "ossPdfPath": "prod/20201127/ce6dfa4fe2a444d4bbaa15f6aa308d99.pdf",
+  "ossPdfOfdPath": "prod/20201127/ce6dfa4fe2a444d4bbaa15f6aa308d99.ofd",
+  "ossPdfOfdSize": 210311
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c3410ebbf14b2",
+   "title": "芜湖市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c341141a414c1",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c341101c714b5",
+   "title": "关于《芜湖市养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c34112c4214bd",
+   "title": "关于《芜湖市养犬管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c341119cf14f4",
+   "title": "关于《芜湖市养犬管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-05-01",
+ "title": "芜湖市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

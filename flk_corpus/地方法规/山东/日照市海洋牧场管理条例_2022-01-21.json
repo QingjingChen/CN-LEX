@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817f214a63017f24d298d11f62",
+ "ossFile": {
+  "ossWordPath": "prod/20220121/255abb40d46c4cf3a4d8ea0744b72ebc.docx",
+  "ossWordOfdPath": "prod/20220121/255abb40d46c4cf3a4d8ea0744b72ebc.ofd",
+  "ossWordOfdSize": 159457,
+  "ossPdfPath": "prod/20220121/9be8c5c42c4740ea8f26f5a131f6378c.pdf",
+  "ossPdfOfdPath": "prod/20220121/9be8c5c42c4740ea8f26f5a131f6378c.ofd",
+  "ossPdfOfdSize": 3060372
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f25e032017f2fcd7f6d058f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fcdb3dd21c0",
+   "title": "山东省人民代表大会常务委员会关于批准《日照市海洋牧场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fcd9ff60594",
+   "title": "关于《日照市海洋牧场管理条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f2fcda98f21be",
+   "title": "关于《日照市海洋牧场管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "日照市人民代表大会常务委员会",
+ "gbrq": "2022-01-21",
+ "sxrq": "2022-05-01",
+ "title": "日照市海洋牧场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

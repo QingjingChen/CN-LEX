@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817f9b447e017f9b8762cd0a2c",
+ "ossFile": {
+  "ossWordPath": "prod/20190530/dec2ab19092646ee86b20ae1f091b0e5.doc",
+  "ossWordOfdPath": "prod/20190530/dec2ab19092646ee86b20ae1f091b0e5.ofd",
+  "ossWordOfdSize": 101845,
+  "ossPdfPath": "prod/20190530/293af3afda364e4e94639f1d2d0885e6.pdf",
+  "ossPdfOfdPath": "prod/20190530/293af3afda364e4e94639f1d2d0885e6.ofd",
+  "ossPdfOfdSize": 604517
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f9b447e017f9b8762cd0a2c",
+   "title": "辽宁省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "2019-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612809b6004b75",
+   "title": "辽宁省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "1992-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017fab795ded235e",
+   "title": "省十三届人大常委会公告第30号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fab79644f2361",
+   "title": "关于修改三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fab7971dd22bc",
+   "title": "辽宁省实施城市居民委员会组织法办法等3个修正案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fab796a4f2365",
+   "title": "居民委员会组织法审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fab7950dd22b3",
+   "title": "修正《城市居民委员会组织法》审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2019-05-30",
+ "sxrq": "2019-05-30",
+ "title": "辽宁省实施《中华人民共和国城市居民委员会组织法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

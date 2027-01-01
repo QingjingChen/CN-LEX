@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181791b8077017979e0bd823b02",
+ "ossFile": {
+  "ossWordPath": "prod/20210429/8d953ef86902466b9614fca2001b85d0.doc",
+  "ossWordOfdPath": "prod/20210429/8d953ef86902466b9614fca2001b85d0.ofd",
+  "ossWordOfdSize": 114306,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a636a017988ac1f4819fd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017988ac133b195d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b017988ac1b311923",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017988ac18331962",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017988ac15801961",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b017988ac20951927",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会常务委员会",
+ "gbrq": "2021-04-29",
+ "sxrq": "2021-05-01",
+ "title": "潮州市畲族文化保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

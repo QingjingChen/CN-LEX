@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1ed6a30817848",
+ "ossFile": {
+  "ossWordPath": "prod/20261106/65188b549fa5401994fbee706e7fe056.docx",
+  "ossWordOfdPath": "prod/20261106/65188b549fa5401994fbee706e7fe056.ofd",
+  "ossWordOfdSize": 159175,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1ed6a30817848",
+   "title": "湘潭市韶山灌区工程管护条例",
+   "gbrq": "2026-11-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e008eb5017e339d4b290888",
+   "title": "湘潭市韶山灌区工程管护条例",
+   "gbrq": "2021-12-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6391d2dff00c4ca79ffac226aa85a39c",
+   "title": "湘潭市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba52cbef7be64b32b0d49e58ed561e6b",
+   "title": "湘潭市人大常委会关于修改《湘潭市城市市容和环境卫生管理条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cdf4249b1be74158be37bc73d9da6d31",
+   "title": "湖南省人民代表大会常务委员会关于批准《湘潭市人大常委会关于修改〈湘潭市城市市容和环境卫生管理条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c40aad974bb0405bb0e7a81383a5ded7",
+   "title": "关于《湘潭市人大常委会关于修改〈湘潭市城市市容和环境卫生管理条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "280ba704f1d44e01a28d4bcd437914bd",
+   "title": "湖南省人民代表大会法制委员会关于《湘潭市人大常委会关于修改〈湘潭市城市市容和环境卫生管理条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湘潭市人民代表大会常务委员会",
+ "gbrq": "2026-11-06",
+ "sxrq": "2026-12-01",
+ "title": "湘潭市韶山灌区工程管护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

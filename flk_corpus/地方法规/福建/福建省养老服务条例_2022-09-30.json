@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818364d9f601840e32791676d3",
+ "ossFile": {
+  "ossWordPath": "prod/20220930/11c421325bd641e1b424a1423cb7328c.docx",
+  "ossWordOfdPath": "prod/20220930/11c421325bd641e1b424a1423cb7328c.ofd",
+  "ossWordOfdSize": 222407,
+  "ossPdfPath": "prod/20220930/e2e06014d1624ada8b1680783b74c0bc.pdf",
+  "ossPdfOfdPath": "prod/20220930/e2e06014d1624ada8b1680783b74c0bc.ofd",
+  "ossPdfOfdSize": 379663
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d101842b8a640110dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b8a729a10e1",
+   "title": "关于《福建省养老服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842b8a906e103c",
+   "title": "关于《福建省养老服务条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842b8a9ee5103f",
+   "title": "关于《福建省养老服务条例（草案修改二稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842b8a80f61037",
+   "title": "关于《福建省养老服务条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842b8aad5c1043",
+   "title": "关于《福建省养老服务条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-09-30",
+ "sxrq": "2023-01-01",
+ "title": "福建省养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

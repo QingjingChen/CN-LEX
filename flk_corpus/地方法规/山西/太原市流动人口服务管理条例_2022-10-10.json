@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181844232f701852d664cbc7221",
+ "ossFile": {
+  "ossWordPath": "prod/20221010/c4b2a84ae6fb4fa99d250f7a5ecbe026.docx",
+  "ossWordOfdPath": "prod/20221010/c4b2a84ae6fb4fa99d250f7a5ecbe026.ofd",
+  "ossWordOfdSize": 147120,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701852d664cbc7221",
+   "title": "太原市流动人口服务管理条例",
+   "gbrq": "2022-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f21a161016f278b1c0e0fd4",
+   "title": "太原市流动人口服务管理条例",
+   "gbrq": "2017-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128136db853fd",
+   "title": "太原市流动人口服务管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d56018977a4f29405fe",
+   "title": "太原市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189fc40fd022c87",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市城市绿化条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018977a47d9705f5",
+   "title": "山西省人民代表大会常务委员会关于批准《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018977a4ae7019bf",
+   "title": "关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018977a4998905f6",
+   "title": "太原市人大法制委员会关于《太原市人民代表大会常务委员会关于修改〈太原市城市绿化条例〉等四件地方性法规的决定（草案）审议结果的报告》",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2022-10-10",
+ "sxrq": "2022-10-10",
+ "title": "太原市流动人口服务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

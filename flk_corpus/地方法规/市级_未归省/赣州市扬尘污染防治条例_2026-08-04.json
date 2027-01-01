@@ -1,0 +1,101 @@
+{
+ "bbbs": "ff808181a1cf000801a1e8b379017f24",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/05d75320e908401cbce888d28d474cb2.docx",
+  "ossWordOfdPath": "prod/20260804/05d75320e908401cbce888d28d474cb2.ofd",
+  "ossWordOfdSize": 170976,
+  "ossPdfPath": "prod/20260804/5990e35e118c4aba9790449c57d1c329.pdf",
+  "ossPdfOfdPath": "prod/20260804/5990e35e118c4aba9790449c57d1c329.ofd",
+  "ossPdfOfdSize": 460382
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a1e8b379017f24",
+   "title": "赣州市扬尘污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818a1cb709018a2c1de7e15842",
+   "title": "赣州市扬尘污染防治条例",
+   "gbrq": "2023-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f5372f70060443bba930f00556bb898b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "231730edac7f4a3d9d5f41b9c38caab6",
+   "title": "赣州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5d2bcf5ae07044b4baefe1b7a7357543",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a94278667af437eb44bd368a32204d1",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "42b17b5888e041698996f1d8f7ba54e3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "485c9e90a558464393ba47da23cf7b62",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "147f70f261704cc18a46f08d2f3a7495",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a02adba6c9b447484ea4d2981ca907c",
+   "title": "决定的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "赣州市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

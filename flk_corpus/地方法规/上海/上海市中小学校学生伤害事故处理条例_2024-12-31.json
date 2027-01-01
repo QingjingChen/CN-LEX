@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f127601955fc30c7d2b24",
+ "ossFile": {
+  "ossWordPath": "prod/20241231/26c527693cec4b828a5c4b2f7a2795c3.docx",
+  "ossWordOfdPath": "prod/20241231/26c527693cec4b828a5c4b2f7a2795c3.ofd",
+  "ossWordOfdSize": 118879,
+  "ossPdfPath": "prod/20241231/fff2fa826a1c46f281789a17ee1c2591.pdf",
+  "ossPdfOfdPath": "prod/20241231/fff2fa826a1c46f281789a17ee1c2591.ofd",
+  "ossPdfOfdSize": 628564
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601955fc30c7d2b24",
+   "title": "上海市中小学校学生伤害事故处理条例",
+   "gbrq": "2024-12-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859cf2e1931",
+   "title": "上海市中小学校学生伤害事故处理条例",
+   "gbrq": "2011-11-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01958e4267ac5e31",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e119d4e2d20",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e11a5be4cc1",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e11d7902d46",
+   "title": "关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e11dc6c2d4a",
+   "title": "上海市人民代表大会法制委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e11e1bd4ce0",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-12-31",
+ "sxrq": "2025-01-01",
+ "title": "上海市中小学校学生伤害事故处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

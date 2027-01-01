@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818182a9c2fe0182b58bdc18300e",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/eb11e88749734c4db57ba1a8263ee46d.doc",
+  "ossWordOfdPath": "prod/20220728/eb11e88749734c4db57ba1a8263ee46d.ofd",
+  "ossWordOfdSize": 163706,
+  "ossPdfPath": "prod/20220728/dcc0f0e44dda4cbc898be3ecaf76a594.pdf",
+  "ossPdfOfdPath": "prod/20220728/dcc0f0e44dda4cbc898be3ecaf76a594.ofd",
+  "ossPdfOfdSize": 307559
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182a9c2fe0182b58bdc18300e",
+   "title": "云南省维西傈僳族自治县城市管理条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016dd7c66ea048da",
+   "title": "云南省维西傈僳族自治县城市管理条例",
+   "gbrq": "2019-09-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fa420018363c632860131",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018363c5a09000f1",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018363c6401b0134",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018363c615e8010a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018363c607bb012a",
+   "title": "报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "维西傈僳族自治县人民代表大会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "云南省维西傈僳族自治县城市管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

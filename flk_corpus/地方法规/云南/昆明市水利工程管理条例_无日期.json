@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc61277793016127f10b7b30d1",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a9f8f516919042bdad18697654bf01ba.docx",
+  "ossWordOfdPath": "prod/19700101/a9f8f516919042bdad18697654bf01ba.ofd",
+  "ossWordOfdSize": 130642,
+  "ossPdfPath": "prod/19700101/73aa30273eab4e52ae44df6c77fd711c.pdf",
+  "ossPdfOfdPath": "prod/19700101/73aa30273eab4e52ae44df6c77fd711c.ofd",
+  "ossPdfOfdSize": 9783988
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ee7603e2d264ca6a12da023cdb43c76",
+   "title": "昆明市人民代表大会常务委员会关于废止《昆明市水利工程管理条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018abcd5f4c52747",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018abcd60c35274a",
+   "title": "昆明市人民代表大会常务委员会关于废止《昆明市水利工程管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "昆明市水利工程管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

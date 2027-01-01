@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150444501919d71c4f7327f",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/9df9eadeefe34c3dbc48230db25d9147.docx",
+  "ossWordOfdPath": "prod/20240809/9df9eadeefe34c3dbc48230db25d9147.ofd",
+  "ossWordOfdSize": 158031,
+  "ossPdfPath": "prod/20240809/3a81740d9e344812981815857d1555c1.PDF",
+  "ossPdfOfdPath": "prod/20240809/3a81740d9e344812981815857d1555c1.ofd",
+  "ossPdfOfdSize": 4155210
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150444501919d71c4f7327f",
+   "title": "常州市文明行为促进条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017098c2222c24a3",
+   "title": "常州市文明行为促进条例",
+   "gbrq": "2020-01-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191c65eda807aa2",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c65ec9000257",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c65edfee78e1",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c65ee69c025f",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c65eeb430261",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市轨道交通条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-09-01",
+ "title": "常州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

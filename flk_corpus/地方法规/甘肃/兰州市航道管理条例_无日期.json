@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280320de44c8",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/f0993bf8044e47c691489590bca22181.docx",
+  "ossWordOfdPath": "prod/19700101/f0993bf8044e47c691489590bca22181.ofd",
+  "ossWordOfdSize": 120450,
+  "ossPdfPath": "prod/19700101/3d636edd42154322b4c703137290b1be.pdf",
+  "ossPdfOfdPath": "prod/19700101/3d636edd42154322b4c703137290b1be.ofd",
+  "ossPdfOfdSize": 811568
+ },
+ "xgwj": [
+  {
+   "bbbs": "9b3bc25d66d6495ebca2ecd7776cc470",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d113af81b19f8",
+   "title": "兰州市航道管理条例",
+   "gbrq": "2023-12-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280320de44c8",
+   "title": "兰州市航道管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "兰州市航道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

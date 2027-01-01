@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f0931019292f723e53091",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/aa3f7868885e46909594b6157a6078d3.docx",
+  "ossWordOfdPath": "prod/20181129/aa3f7868885e46909594b6157a6078d3.ofd",
+  "ossWordOfdSize": 168302,
+  "ossPdfPath": "prod/20181129/57b8b0a548714904876c6d0f6bf13bd4.pdf",
+  "ossPdfOfdPath": "prod/20181129/57b8b0a548714904876c6d0f6bf13bd4.ofd",
+  "ossPdfOfdSize": 752768
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019292f723e53091",
+   "title": "云南省土地管理条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285295e61244",
+   "title": "云南省土地管理条例",
+   "gbrq": "2015-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192bc272df32095",
+   "title": "云南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bc268c652039",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bc27218d2090",
+   "title": "关于废止和修改部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bc271b14208d",
+   "title": "云南省人民代表大会法制委员会关于云南省人民政府提请审议的《关于废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "云南省土地管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

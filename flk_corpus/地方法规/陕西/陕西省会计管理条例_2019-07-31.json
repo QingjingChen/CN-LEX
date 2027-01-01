@@ -1,0 +1,66 @@
+{
+ "bbbs": "ff8081817fd9859b017fe9d0a3f371ef",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/4b51191f083240af8ab67c8ac9fdf67d.doc",
+  "ossWordOfdPath": "prod/20190731/4b51191f083240af8ab67c8ac9fdf67d.ofd",
+  "ossWordOfdSize": 124654,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ce00e8c7a92c4de6aeb467e01b6ddc6d",
+   "title": "陕西省人民代表大会常务委员会关于废止《陕西省重大建设项目稽察条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9859b017fe9d0a3f371ef",
+   "title": "陕西省会计管理条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e58f5b249f",
+   "title": "陕西省会计管理条例",
+   "gbrq": "2008-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe93264018016be09ea0b02",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95018016be1751119f",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018016be107c0ace",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省会计管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

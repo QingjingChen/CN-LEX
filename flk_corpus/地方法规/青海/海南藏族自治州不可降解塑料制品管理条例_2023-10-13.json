@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818ba41cb4018bae57d75f3c0c",
+ "ossFile": {
+  "ossWordPath": "prod/20231013/5058a44c86d347ba92650d1db3aafdb4.docx",
+  "ossWordOfdPath": "prod/20231013/5058a44c86d347ba92650d1db3aafdb4.ofd",
+  "ossWordOfdSize": 132841,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d4096a45d3322",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4096ef1c3590",
+   "title": "青海省人民代表大会常务委员会关于批准《海南藏族自治州不可降解塑料制品管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4096b3ab11f0",
+   "title": "关于《海南藏族自治州不可降解塑料制品管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d4096cbd53326",
+   "title": "青海省人大环境资源保护委员会关于《海南藏族自治州不可降解塑料制品管理条例》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4096db6211f8",
+   "title": "青海省人大环境资源保护委员会关于《海南藏族自治州不可降解塑料制品管理条例》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南藏族自治州人大常委会",
+ "gbrq": "2023-10-13",
+ "sxrq": "2024-01-01",
+ "title": "海南藏族自治州不可降解塑料制品管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a04782e9b90689",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/92b99ec268fe4bd88722aba0d17e5da2.docx",
+  "ossWordOfdPath": "prod/20260729/92b99ec268fe4bd88722aba0d17e5da2.ofd",
+  "ossWordOfdSize": 160765,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a04782e9b90689",
+   "title": "福州市城市内河管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016a43ecc00801a4",
+   "title": "福州市城市内河管理办法",
+   "gbrq": "2019-04-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2565dcac3e2e4803a19f6c9f2ce623e3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a89ffbfa92b4ae7800bc22b65cf551a",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会常务委员会关于修改〈福州市城市内河管理办法〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "078b0b03ca034abf88e637669d65b38c",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市城市内河管理办法〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65a5e7544e704e7795df022e85a60535",
+   "title": "福州市人民代表大会常务委员会关于修改《福州市城市内河管理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90c271833207477f82aa632a52e3fb77",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市城市内河管理办法〉的决定》等三项决定审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "福州市城市内河管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

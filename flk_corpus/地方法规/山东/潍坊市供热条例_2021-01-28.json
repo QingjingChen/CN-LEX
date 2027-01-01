@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f880177eca993e70794",
+ "ossFile": {
+  "ossWordPath": "prod/20210128/6513f1c80d124f699c5944771fc3602b.docx",
+  "ossWordOfdPath": "prod/20210128/6513f1c80d124f699c5944771fc3602b.ofd",
+  "ossWordOfdSize": 154079,
+  "ossPdfPath": "prod/20210128/4bed70d5514d41bab88bda9a1a5be922.pdf",
+  "ossPdfOfdPath": "prod/20210128/4bed70d5514d41bab88bda9a1a5be922.ofd",
+  "ossPdfOfdSize": 3740354
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d37bf00564752",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37bf17a44756",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37bf0d7e3a7b",
+   "title": "关于《潍坊市供热条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37bef2d83a78",
+   "title": "关于《潍坊市供热条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2021-01-28",
+ "sxrq": "2021-05-01",
+ "title": "潍坊市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

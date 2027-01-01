@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808175265dd401756d263fc73980",
+ "ossFile": {
+  "ossWordPath": "prod/20200930/a49b4748b95e4fec85cce785033ab6f5.docx",
+  "ossWordOfdPath": "prod/20200930/a49b4748b95e4fec85cce785033ab6f5.ofd",
+  "ossWordOfdSize": 118402,
+  "ossPdfPath": "prod/20200930/71bccf4017654f138ee7817a2ab183f4.pdf",
+  "ossPdfOfdPath": "prod/20200930/71bccf4017654f138ee7817a2ab183f4.ofd",
+  "ossPdfOfdSize": 471197
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b2f31ce1415f7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2f31c4ef15f6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2f31d3841652",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2f31d222164f",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b2f31d0e0164e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三沙市人民代表大会常务委员会",
+ "gbrq": "2020-09-30",
+ "sxrq": "2020-09-30",
+ "title": "三沙市西沙群岛爱国卫生管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

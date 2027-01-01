@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff541ea01a0240333d868c5",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/167ff95b45794fd4a850280188f0efc3.docx",
+  "ossWordOfdPath": "prod/20260724/167ff95b45794fd4a850280188f0efc3.ofd",
+  "ossWordOfdSize": 153675,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0240333d868c5",
+   "title": "威海市城市风貌保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170762e91190193",
+   "title": "威海市城市风貌保护条例",
+   "gbrq": "2020-01-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017158a5a8172183",
+   "title": "威海市城市风貌保护条例",
+   "gbrq": "2016-09-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c7ddff3c03b046e4bd7ff4c34c5a8c4b",
+   "title": "威海市人民代表大会常务委员会公告第114号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "525988f8ff5c44cf805787d0d4bdc8dd",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市城市风貌保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ee4f305ec528476fa5c5d63503e43cce",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市人民代表大会常务委员会关于修改〈威海市城市风貌保护条例〉等六件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3bc479245fcf421da29fec1ed36e101b",
+   "title": "关于《威海市城市风貌保护条例》等六件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6e2a569227d44582a704d9ffabd578b1",
+   "title": "关于《〈威海市城市风貌保护条例〉等六件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "威海市城市风貌保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

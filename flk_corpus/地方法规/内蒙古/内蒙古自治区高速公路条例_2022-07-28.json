@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818182d3c73b0182d7e5e2060a28",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/3cc1cbecc4494be78fe28a546e2622c7.doc",
+  "ossWordOfdPath": "prod/20220728/3cc1cbecc4494be78fe28a546e2622c7.ofd",
+  "ossWordOfdSize": 174174,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0390f9e8ab2545658ffab0036b398f15",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公路条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c88400198a1c934db3275",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2025-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182d3c73b0182d7e5e2060a28",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ef743e2f45",
+   "title": "内蒙古自治区高速公路条例",
+   "gbrq": "2015-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183ea8261ac4366",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ea81fdab4361",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ea826df9436a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183ea8279254383",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-09-01",
+ "title": "内蒙古自治区高速公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

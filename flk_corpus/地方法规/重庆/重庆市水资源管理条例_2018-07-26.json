@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb44b7d401a5",
+ "ossFile": {
+  "ossWordPath": "prod/20180726/4ab3ae472a9a4590aeb3d18a662e952a.docx",
+  "ossWordOfdPath": "prod/20180726/4ab3ae472a9a4590aeb3d18a662e952a.ofd",
+  "ossWordOfdSize": 179146,
+  "ossPdfPath": "prod/20180726/afd182771ae14572be32aadda06e7e18.pdf",
+  "ossPdfOfdPath": "prod/20180726/afd182771ae14572be32aadda06e7e18.ofd",
+  "ossPdfOfdSize": 810588
+ },
+ "xgwj": [
+  {
+   "bbbs": "3848a9c4dd8c433ea88f22cc5e6658ff",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市人民代表大会常务委员会议事规则》《重庆市水资源管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187976d360f1b78",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2023-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb44b7d401a5",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867a4c32659",
+   "title": "重庆市水资源管理条例",
+   "gbrq": "2015-05-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2018-07-26",
+ "sxrq": "2018-07-26",
+ "title": "重庆市水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

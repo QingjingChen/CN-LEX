@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e0a5f6acd25d0",
+ "ossFile": {
+  "ossWordPath": "prod/20211206/b4484d964bf642cba2632ebe9af23017.docx",
+  "ossWordOfdPath": "prod/20211206/b4484d964bf642cba2632ebe9af23017.ofd",
+  "ossWordOfdSize": 104034,
+  "ossPdfPath": "prod/20211206/12d91298a6474511a91d40a80f6088bc.pdf",
+  "ossPdfOfdPath": "prod/20211206/12d91298a6474511a91d40a80f6088bc.ofd",
+  "ossPdfOfdSize": 1396909
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e37c0c72443ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e37c0df6344d7",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e37c0d2ed126b",
+   "title": "关于《烟台市优化营商环境条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e37c0d932126e",
+   "title": "关于《烟台市优化营商环境条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2021-12-06",
+ "sxrq": "2022-01-01",
+ "title": "烟台市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

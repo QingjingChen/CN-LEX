@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181a1440bbc01a175fdac5b5518",
+ "ossFile": {
+  "ossWordPath": "prod/20261014/9f90a97294b747909d9f3b8e511356d9.docx",
+  "ossWordOfdPath": "prod/20261014/9f90a97294b747909d9f3b8e511356d9.ofd",
+  "ossWordOfdSize": 146910,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a175fdac5b5518",
+   "title": "辽源市杨木水库饮用水水源保护条例",
+   "gbrq": "2026-10-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f350e43343",
+   "title": "辽源市杨木水库饮用水水源保护条例",
+   "gbrq": "2016-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0cbed35dd9f44a21aac2817f99876f08",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e63feaf314474b15be9a7ff1402b5e7d",
+   "title": "辽源市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4635f9c253cc4e858c6de54695bcf7bf",
+   "title": "吉林省人民代表大会常务委员会关于批准《辽源市人民代表大会常务委员会关于修改部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8427e240867d4a13857224bf48803f8c",
+   "title": "关于《辽源市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5ac507f094aa48b3b49861cfc6200f83",
+   "title": "关于《辽源市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "14adcba6b58346d3bf6074d0c24deade",
+   "title": "吉林省人大法制委员会关于《辽源市人民代表大会常务委员会关于修改部分地方性法规的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2026-10-14",
+ "sxrq": "2026-10-14",
+ "title": "辽源市杨木水库饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

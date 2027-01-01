@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612845f4470527",
+ "ossFile": {
+  "ossWordPath": "prod/20141127/44b428ed2e434640bada09d176d3c761.docx",
+  "ossWordOfdPath": "prod/20141127/44b428ed2e434640bada09d176d3c761.ofd",
+  "ossWordOfdSize": 137437,
+  "ossPdfPath": "prod/20141127/5afed314626f4053bf585abf4d8c48a2.pdf",
+  "ossPdfOfdPath": "prod/20141127/5afed314626f4053bf585abf4d8c48a2.ofd",
+  "ossPdfOfdSize": 5993560
+ },
+ "xgwj": [
+  {
+   "bbbs": "470eeba8c64e4ecc901aeacbf840c55d",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省节约能源条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190ed8de1112953",
+   "title": "陕西省测绘成果管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612845f4470527",
+   "title": "陕西省测绘成果管理条例",
+   "gbrq": "2014-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2014-11-27",
+ "sxrq": null,
+ "title": "陕西省测绘成果管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

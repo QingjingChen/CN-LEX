@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff80818185c967e20185cd7dfffd3594",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/463569abc0834775b82fcca01299aa4c.docx",
+  "ossWordOfdPath": "prod/20221129/463569abc0834775b82fcca01299aa4c.ofd",
+  "ossWordOfdSize": 128739,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c967e20185cd7dfffd3594",
+   "title": "青海省人民代表大会常务委员会关于加强经济工作监督的决定",
+   "gbrq": "2022-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818187c29b5001881d639d2f441b",
+   "title": "青海省人民代表大会常务委员会关于加强经济工作监督的决定",
+   "gbrq": "2007-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181869cd6290186e7fb797159dd",
+   "title": "青海省人民代表大会常务委员会关于加强经济工作监督的决定",
+   "gbrq": "2001-11-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bb88c916a4b42",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb88cbfe622ac",
+   "title": "省人大财政经济委员会关于《青海省人民代表大会常务委员会关于加强经济工作监督的决定（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb88cab6b4af0",
+   "title": "青海省人大财政经济委员会关于《青海省人民代表大会常务委员会关于加强经济工作监督的决定（修订草案）》审议情况的汇报",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2022-11-29",
+ "title": "青海省人民代表大会常务委员会关于加强经济工作监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

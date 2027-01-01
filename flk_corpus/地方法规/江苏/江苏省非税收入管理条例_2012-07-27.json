@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d96fa11856",
+ "ossFile": {
+  "ossWordPath": "prod/20120727/acbf19439265427485bcb77dcbd35a5e.docx",
+  "ossWordOfdPath": "prod/20120727/acbf19439265427485bcb77dcbd35a5e.ofd",
+  "ossWordOfdSize": 121208,
+  "ossPdfPath": "prod/20120727/0edc948a4e81489b901ff75e19820f83.PDF",
+  "ossPdfOfdPath": "prod/20120727/0edc948a4e81489b901ff75e19820f83.ofd",
+  "ossPdfOfdSize": 1954111
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01953c278e7f49e3",
+   "title": "江苏省非税收入管理条例",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d96fa11856",
+   "title": "江苏省非税收入管理条例",
+   "gbrq": "2012-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2012-07-27",
+ "sxrq": null,
+ "title": "江苏省非税收入管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

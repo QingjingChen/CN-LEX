@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8080816fbc57c1017065c9e6277075",
+ "ossFile": {
+  "ossWordPath": "prod/20200210/8e32eeadd6484f5b99c7047ac3f1ccb8.docx",
+  "ossWordOfdPath": "prod/20200210/8e32eeadd6484f5b99c7047ac3f1ccb8.ofd",
+  "ossWordOfdSize": 127518,
+  "ossPdfPath": "prod/20200210/a4640b5f441e4a20ad7789bd3c670120.pdf",
+  "ossPdfOfdPath": "prod/20200210/a4640b5f441e4a20ad7789bd3c670120.ofd",
+  "ossPdfOfdSize": 258766
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180b267075a1a83",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b2671cf01a85",
+   "title": "关于《海南省人民代表大会常务委员会关于依法防控新型冠状病毒肺炎疫情 坚决打赢疫情防控阻击战的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b26712b103b4",
+   "title": "海南省人大法制委员会关于《海南省人民代表大会常务委员会关于依法防控新型冠状病毒肺炎疫情 坚决打赢疫情防控阻击战的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-02-10",
+ "sxrq": "2020-02-10",
+ "title": "海南省人民代表大会常务委员会关于依法防控新型冠状病毒肺炎疫情 坚决打赢疫情防控阻击战的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

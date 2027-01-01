@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818188321ae101888fb5bf940cd1",
+ "ossFile": {
+  "ossWordPath": "prod/20230526/af268bfcc8ce4b9481600a4f7ff67a11.docx",
+  "ossWordOfdPath": "prod/20230526/af268bfcc8ce4b9481600a4f7ff67a11.ofd",
+  "ossWordOfdSize": 170161,
+  "ossPdfPath": "prod/20230526/e77f0db4d1d7452ba06f75a1971a5c38.pdf",
+  "ossPdfOfdPath": "prod/20230526/e77f0db4d1d7452ba06f75a1971a5c38.ofd",
+  "ossPdfOfdSize": 641171
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed55018895900cca3ccd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188958fe96f3ccb",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188958fd4ac3c79",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188958fbfd23c77",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018895901f523cd0",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-05-26",
+ "sxrq": "2023-07-01",
+ "title": "江西省促进革命老区振兴发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

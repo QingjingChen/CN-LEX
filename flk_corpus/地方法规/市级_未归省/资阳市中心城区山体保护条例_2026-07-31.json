@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a0478d896e075c",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/4a8a1c1316e64663abd23e1d17863447.docx",
+  "ossWordOfdPath": "prod/20260731/4a8a1c1316e64663abd23e1d17863447.ofd",
+  "ossWordOfdSize": 136194,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0478d896e075c",
+   "title": "资阳市中心城区山体保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a75b4916009a6",
+   "title": "资阳市中心城区山体保护条例",
+   "gbrq": "2021-06-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0b3942bb4c534e5283abe25d4689cbd6",
+   "title": "资阳市第五届人民代表大会常务委员会公告（第31号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d288f7b90a704408b0d484e5c031622c",
+   "title": "资阳市人民代表大会常务委员会关于修改《资阳市大气污染防治条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "217ca84beff94eba97d9a905d7b622e2",
+   "title": "关于批准《资阳市人民代表大会常务委员会关于修改〈资阳市大气污染防治条例〉等五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7a2c0ea1c2614cf3a4d72edecc9c1a76",
+   "title": "关于《资阳市人民代表大会常务委员会关于修改〈资阳市大气污染防治条例〉等五部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d6e5969435cc47a9a3a8db995a40b411",
+   "title": "关于《资阳市人民代表大会常务委员会关于修改〈资阳市大气污染防治条例〉等五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "资阳市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "资阳市中心城区山体保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

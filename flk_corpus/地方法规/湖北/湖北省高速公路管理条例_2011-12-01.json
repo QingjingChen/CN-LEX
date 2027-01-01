@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286c63672acc",
+ "ossFile": {
+  "ossWordPath": "prod/20111201/b44508a353be40ac87840f6ef8b6c941.docx",
+  "ossWordOfdPath": "prod/20111201/b44508a353be40ac87840f6ef8b6c941.ofd",
+  "ossWordOfdSize": 177659,
+  "ossPdfPath": "prod/20111201/894b44dd13ad4fab9c31c30b3a044900.pdf",
+  "ossPdfOfdPath": "prod/20111201/894b44dd13ad4fab9c31c30b3a044900.ofd",
+  "ossPdfOfdSize": 81289
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b962dcb8b79402891240a7b6764d264",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701855288326e261f",
+   "title": "湖北省高速公路管理条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286c63672acc",
+   "title": "湖北省高速公路管理条例",
+   "gbrq": "2011-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2011-12-01",
+ "sxrq": "2012-01-01",
+ "title": "湖北省高速公路管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

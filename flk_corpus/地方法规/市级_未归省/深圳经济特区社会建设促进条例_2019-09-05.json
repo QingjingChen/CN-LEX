@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf01d3003aad",
+ "ossFile": {
+  "ossWordPath": "prod/20190905/c565a15ecf0d4053b14e4042e3e1fa58.docx",
+  "ossWordOfdPath": "prod/20190905/c565a15ecf0d4053b14e4042e3e1fa58.ofd",
+  "ossWordOfdSize": 193073,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e67e569ed3434624a432a2806a03db4f",
+   "title": "深圳市人民代表大会关于废止《深圳经济特区社会建设促进条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01966c4d28bb039f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c4ca4790341",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966c4d15b40352",
+   "title": "关于提请审议《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966c4d01f10398",
+   "title": "关于《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会",
+ "gbrq": "2019-09-05",
+ "sxrq": "2019-09-05",
+ "title": "深圳经济特区社会建设促进条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

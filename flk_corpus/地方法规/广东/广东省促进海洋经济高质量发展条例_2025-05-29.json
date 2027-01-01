@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181971b86bf019777ddc09e3b8a",
+ "ossFile": {
+  "ossWordPath": "prod/20250529/44b92740b1454b75844c8db6f4151e09.docx",
+  "ossWordOfdPath": "prod/20250529/44b92740b1454b75844c8db6f4151e09.ofd",
+  "ossWordOfdSize": 177408,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8bf00ecde9a24aaf91f2826e0694b588",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省渔业管理条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a210b07a58077b",
+   "title": "广东省促进海洋经济高质量发展条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b86bf019777ddc09e3b8a",
+   "title": "广东省促进海洋经济高质量发展条例",
+   "gbrq": "2025-05-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001977cecf9f532d3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001977ced020f32d5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001977cecc0ee32c4",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001977cecc6b932c7",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-05-29",
+ "sxrq": "2025-07-01",
+ "title": "广东省促进海洋经济高质量发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54a6401a05abdb6a8116d",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/4b2e9d1c03344e85aeab81d669f3da3c.docx",
+  "ossWordOfdPath": "prod/20260730/4b2e9d1c03344e85aeab81d669f3da3c.ofd",
+  "ossWordOfdSize": 220918,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05abdb6a8116d",
+   "title": "重庆市公路管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818179faa403017a179381d7104f",
+   "title": "重庆市公路管理条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaef35027187",
+   "title": "重庆市公路管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4aa8334c8",
+   "title": "重庆市公路管理条例",
+   "gbrq": "2015-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e11589ac82ea46479ad91c4c7ebc965c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3e7d6552bd9d486a96d4451bbc3cb277",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "49d12ba145944653b69fb2d7b735eb8d",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "efbdac953b884d95b59eb7dc31a86cc7",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市公路管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

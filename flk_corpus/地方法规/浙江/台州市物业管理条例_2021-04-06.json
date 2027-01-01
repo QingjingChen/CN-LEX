@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80808177e75f880178f864108c43ea",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/a447738b4870428c9196ab734857069f.doc",
+  "ossWordOfdPath": "prod/20210406/a447738b4870428c9196ab734857069f.ofd",
+  "ossWordOfdSize": 221225,
+  "ossPdfPath": "prod/20210406/cf8cdb548c8b4b1792058a6cd15fd2d5.pdf",
+  "ossPdfOfdPath": "prod/20210406/cf8cdb548c8b4b1792058a6cd15fd2d5.ofd",
+  "ossPdfOfdSize": 364733
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dce11a3f83c5c",
+   "title": "台州市物业管理条例",
+   "gbrq": "2026-04-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181907351a501907c9c00476049",
+   "title": "台州市物业管理条例",
+   "gbrq": "2024-06-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178f864108c43ea",
+   "title": "台州市物业管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181798e77f80179a11262d60daa",
+   "title": "台州市物业管理条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181799c40240179a1125d19078d",
+   "title": "台州市物业管理条例（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181799c40240179a1125fee0790",
+   "title": "台州市物业管理条例(草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181798e6d810179a11259980dc2",
+   "title": "关于《宁波市法治乡村建设促进条例》等十三件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "台州市人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-05-01",
+ "title": "台州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

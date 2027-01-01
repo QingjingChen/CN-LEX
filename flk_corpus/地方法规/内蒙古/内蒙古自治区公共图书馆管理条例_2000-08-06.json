@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612822a50b649a",
+ "ossFile": {
+  "ossWordPath": "prod/20000806/b6e10a80ca244d268b6e25df52497f45.doc",
+  "ossWordOfdPath": "prod/20000806/b6e10a80ca244d268b6e25df52497f45.ofd",
+  "ossWordOfdSize": 108979,
+  "ossPdfPath": "prod/20000806/f11cffd7f51f485bb2b6c4bc14f641e0.pdf",
+  "ossPdfOfdPath": "prod/20000806/f11cffd7f51f485bb2b6c4bc14f641e0.ofd",
+  "ossPdfOfdSize": 2224689
+ },
+ "xgwj": [
+  {
+   "bbbs": "a4d6f28fbc6a4c2eb25e95ab4c52f9a2",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区法制宣传教育条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182d3f5810182d7dbbbb608e5",
+   "title": "内蒙古自治区公共图书馆条例",
+   "gbrq": "2022-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612822a50b649a",
+   "title": "内蒙古自治区公共图书馆管理条例",
+   "gbrq": "2000-08-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2000-08-06",
+ "sxrq": "2000-08-06",
+ "title": "内蒙古自治区公共图书馆管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

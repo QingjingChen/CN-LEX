@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081713927d1017185f38a785e29",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/898ac57b13dd45d1a6460f9a43bbe24d.docx",
+  "ossWordOfdPath": "prod/20200408/898ac57b13dd45d1a6460f9a43bbe24d.ofd",
+  "ossWordOfdSize": 140850,
+  "ossPdfPath": "prod/20200408/427d1a0aa1ea40ef92911e4a46fc21cc.pdf",
+  "ossPdfOfdPath": "prod/20200408/427d1a0aa1ea40ef92911e4a46fc21cc.ofd",
+  "ossPdfOfdSize": 211384
+ },
+ "xgwj": [
+  {
+   "bbbs": "073d9434e4554e3f8eb32a23975b1bed",
+   "title": "合肥市人民代表大会常务委员会关于修改《合肥市养犬管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701844f8965713559",
+   "title": "合肥市养犬管理条例",
+   "gbrq": "2022-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017185f38a785e29",
+   "title": "合肥市养犬管理条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bffedc07a7703",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffee1d31770e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffee3af276a1",
+   "title": "关于《合肥市养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffedf6ba770a",
+   "title": "关于《合肥市养犬管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bffee5c2a76a3",
+   "title": "关于《合肥市养犬管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-06-01",
+ "title": "合肥市养犬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

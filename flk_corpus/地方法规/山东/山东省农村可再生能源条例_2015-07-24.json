@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283527dd752d",
+ "ossFile": {
+  "ossWordPath": "prod/20150724/0d79bdf237f24e728536598dff5b6b96.docx",
+  "ossWordOfdPath": "prod/20150724/0d79bdf237f24e728536598dff5b6b96.ofd",
+  "ossWordOfdSize": 127791,
+  "ossPdfPath": "prod/20150724/9beeda815ef4433a8a68bf2309f44c88.pdf",
+  "ossPdfOfdPath": "prod/20150724/9beeda815ef4433a8a68bf2309f44c88.ofd",
+  "ossPdfOfdSize": 6016523
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba742017423def9b76f91",
+   "title": "山东省农村可再生能源条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283527dd752d",
+   "title": "山东省农村可再生能源条例",
+   "gbrq": "2015-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2015-07-24",
+ "sxrq": null,
+ "title": "山东省农村可再生能源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

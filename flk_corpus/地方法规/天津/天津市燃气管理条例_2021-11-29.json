@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d7e729d017d8e7d2a181ceb",
+ "ossFile": {
+  "ossWordPath": "prod/20211129/2c1c2ec66c8545dba5bd8ac8e95692f8.doc",
+  "ossWordOfdPath": "prod/20211129/2c1c2ec66c8545dba5bd8ac8e95692f8.ofd",
+  "ossWordOfdSize": 193966,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e729d017d8e7d2a181ceb",
+   "title": "天津市燃气管理条例",
+   "gbrq": "2021-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec027d2de6e99",
+   "title": "天津市燃气管理条例",
+   "gbrq": "2018-12-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef8b2a6b52f20",
+   "title": "天津市燃气管理条例",
+   "gbrq": "2010-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dd66c5eef2a9d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dd66c662e2aa1",
+   "title": "关于《天津市燃气管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd66c7748297c",
+   "title": "关于《天津市燃气管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dd66c7d5b297e",
+   "title": "关于《天津市燃气管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-11-29",
+ "sxrq": "2022-01-01",
+ "title": "天津市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

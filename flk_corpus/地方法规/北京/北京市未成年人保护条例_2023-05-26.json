@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181889571e00188ad4a228e30e0",
+ "ossFile": {
+  "ossWordPath": "prod/20230526/87a82e5a8ab645ca8231cbb9c403054d.docx",
+  "ossWordOfdPath": "prod/20230526/87a82e5a8ab645ca8231cbb9c403054d.ofd",
+  "ossWordOfdSize": 219440,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181889571e00188ad4a228e30e0",
+   "title": "北京市未成年人保护条例",
+   "gbrq": "2023-05-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286e39412c78",
+   "title": "北京市未成年人保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189d42bca682813",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d42bf91e2728",
+   "title": "修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189d42b9ff31496",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189d42b889a280c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189d42be0f2149b",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189d42c0d0014a0",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2023-05-26",
+ "sxrq": "2023-06-01",
+ "title": "北京市未成年人保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

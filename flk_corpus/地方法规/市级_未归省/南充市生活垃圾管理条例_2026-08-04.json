@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a22bcb4901a29cda37702c7d",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/4c4ed467f65d489e91a0f084079ca718.docx",
+  "ossWordOfdPath": "prod/20260804/4c4ed467f65d489e91a0f084079ca718.ofd",
+  "ossWordOfdSize": 163490,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29cda37702c7d",
+   "title": "南充市生活垃圾管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f12760194061ee1872f9a",
+   "title": "南充市生活垃圾管理条例",
+   "gbrq": "2024-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "392fa670c2d0499e87cd95865905d396",
+   "title": "南充市第七届人民代表大会常务委员会公告（第33号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1171f7f0dc294a3c89418a4502bf188a",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城镇环境卫生管理条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e02fa08023ec4c5bb9dbc5dbb3ace481",
+   "title": "关于批准《南充市人民代表大会常务委员会关于修改〈南充市城镇环境卫生管理条例〉等五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a648e4bd09f445b9d2f6ab8b59b6bf3",
+   "title": "关于《南充市人民代表大会常务委员会关于修改〈南充市城镇环境卫生管理条例〉等五件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "56294c20e8ba41468c1f4cad6d9f4893",
+   "title": "关于《南充市人民代表大会常务委员会关于修改〈南充市城镇环境卫生管理条例〉等五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "南充市生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

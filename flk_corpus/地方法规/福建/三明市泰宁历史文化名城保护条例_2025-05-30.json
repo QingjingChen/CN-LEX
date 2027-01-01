@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b89730197a068ef637a4e",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/8e2a7038582c4969b59c44f152603033.docx",
+  "ossWordOfdPath": "prod/20250530/8e2a7038582c4969b59c44f152603033.ofd",
+  "ossWordOfdSize": 159003,
+  "ossPdfPath": "prod/20250530/1b3f6f84d82641e1a6ab2ba6176133ee.pdf",
+  "ossPdfOfdPath": "prod/20250530/1b3f6f84d82641e1a6ab2ba6176133ee.ofd",
+  "ossPdfOfdSize": 290331
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197ab33b1a24f20",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ab33c7474806",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市泰宁历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ab33dd67480a",
+   "title": "关于《三明市泰宁历史文化名城保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ab33f3db480e",
+   "title": "关于《福州市人民代表大会常务委员会关于修改〈福州市物业管理若干规定〉的决定》等六部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-10-01",
+ "title": "三明市泰宁历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

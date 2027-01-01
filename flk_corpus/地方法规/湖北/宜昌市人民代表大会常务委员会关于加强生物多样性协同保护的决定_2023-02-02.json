@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff80818187c29b500187c5815e4b08ff",
+ "ossFile": {
+  "ossWordPath": "prod/20230202/65ee50d34e0d478f877e2968ae0a0db0.docx",
+  "ossWordOfdPath": "prod/20230202/65ee50d34e0d478f877e2968ae0a0db0.ofd",
+  "ossWordOfdSize": 122778,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2bddfcd09f1a4e1786a497c8e2a969dd",
+   "title": "宜昌市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e4ffc4a6904",
+   "title": "宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500187c5815e4b08ff",
+   "title": "宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+   "gbrq": "2023-02-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a0116bbda2d90",
+   "title": "宜昌市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a011693242d8a",
+   "title": "湖北省人民代表大会常务委员会关于批准《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a011721f31a0f",
+   "title": "宜昌市人民代表大会常务委员会关于《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0116cfd32d95",
+   "title": "湖北省人民代表大会常务委员会关于宜昌市人民代表大会常务委员会报请批准《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a0116e4421a07",
+   "title": "宜昌市人民代表大会常务委员会关于报请批准《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0116f8652d99",
+   "title": "湖北省人民代表大会法制委员会关于《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a01170dbc1a0c",
+   "title": "湖北省人民代表大会法制委员会关于《宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "宜昌市人民代表大会常务委员会",
+ "gbrq": "2023-02-02",
+ "sxrq": "2023-02-02",
+ "title": "宜昌市人民代表大会常务委员会关于加强生物多样性协同保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

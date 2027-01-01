@@ -1,0 +1,53 @@
+{
+ "bbbs": "fd4de896670d40e4ae802715aecda0e5",
+ "ossFile": {
+  "ossWordPath": "prod/20200605/d7182bd30f34406db8cb5489c9b9fae2.docx",
+  "ossWordOfdPath": "prod/20200605/d7182bd30f34406db8cb5489c9b9fae2.ofd",
+  "ossWordOfdSize": 32723,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "cd81b6ea826e4498951fd919eef69b6d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e4d3f359653d4bcdadd621ee20f5edf4",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f6c5a475cbd4ab4920a9d748641080e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081819f4b6cb3019f5ea47f4c3af6",
+   "title": "北京市食品安全条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2020-06-05",
+ "sxrq": "2020-06-05",
+ "title": "北京市人民代表大会常务委员会关于废止《北京市食品安全条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

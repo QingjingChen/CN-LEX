@@ -1,0 +1,61 @@
+{
+ "bbbs": "26adbf5788544c51b9395e46e05aef57",
+ "ossFile": {
+  "ossWordPath": "prod/20230727/845a834ed3fe40f3ad10628c569a8cb6.docx",
+  "ossWordOfdPath": "prod/20230727/845a834ed3fe40f3ad10628c569a8cb6.ofd",
+  "ossWordOfdSize": 130145,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b1a1c05a53076",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b1a1bd14c314d",
+   "title": "关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会及其常务委员会立法条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b1a1c3527307b",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于修改湖北省人民代表大会及其常务委员会立法条例的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b1a1c1f553128",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省人民代表大会常务委员会关于修改湖北省人民代表大会及其常务委员会立法条例的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285cfb801c36",
+   "title": "湖北省人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2023-07-27",
+ "sxrq": "2023-07-27",
+ "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

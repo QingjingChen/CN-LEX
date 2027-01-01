@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808175265dd40176a74908c4250d",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/b0d7d1ad60094d5baa751ff31ab36e38.docx",
+  "ossWordOfdPath": "prod/20200408/b0d7d1ad60094d5baa751ff31ab36e38.ofd",
+  "ossWordOfdSize": 113125,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "fef687ba2f55437987fefd566db53546",
+   "title": "邵阳市人民代表大会常务委员会关于修改《邵阳市人民代表大会及其常务委员会制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901951d83f3c06454",
+   "title": "邵阳市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2025-01-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176a74908c4250d",
+   "title": "邵阳市人民代表大会及其常务委员会制定地方性法规条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邵阳市人民代表大会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-06-01",
+ "title": "邵阳市人民代表大会及其常务委员会制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

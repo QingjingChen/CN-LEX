@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182fddda501831604ad8e3320",
+ "ossFile": {
+  "ossWordPath": "prod/20220729/19408d5b44044bffa90840f98fe2cb87.docx",
+  "ossWordOfdPath": "prod/20220729/19408d5b44044bffa90840f98fe2cb87.ofd",
+  "ossWordOfdSize": 155344,
+  "ossPdfPath": "prod/20220729/3bfc11694f7e4698bb84c45681c98246.pdf",
+  "ossPdfOfdPath": "prod/20220729/3bfc11694f7e4698bb84c45681c98246.ofd",
+  "ossPdfOfdSize": 5064271
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183d05cb48a37a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d05cc7a9379b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d05cea7137b1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d05cd3a6379e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青龙满族自治县人民代表大会",
+ "gbrq": "2022-07-29",
+ "sxrq": "2022-08-08",
+ "title": "青龙满族自治县村集体经济组织财务管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24e05b018cfc99da3426f1",
+ "ossFile": {
+  "ossWordPath": "prod/20231214/6533fae8f8224d9f9637743101696e99.docx",
+  "ossWordOfdPath": "prod/20231214/6533fae8f8224d9f9637743101696e99.ofd",
+  "ossWordOfdSize": 107375,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d3b93e47b10ba",
+   "title": "株洲市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3b93cfc90f3f",
+   "title": "湖南省人民代表大会常务委员会关于批准《株洲市公共安全视频图像信息系统管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3b93db7e0f45",
+   "title": "关于《株洲市公共安全视频图像信息系统管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3b93d5560f42",
+   "title": "湖南省人民代表大会法制委员会关于《株洲市公共安全视频图像信息系统管理条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "株洲市人民代表大会常务委员会",
+ "gbrq": "2023-12-14",
+ "sxrq": "2024-03-01",
+ "title": "株洲市公共安全视频图像信息系统管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

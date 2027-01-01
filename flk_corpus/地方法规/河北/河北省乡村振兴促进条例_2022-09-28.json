@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818364d9f6018408086bda66ef",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/346db34f75fb40628bee26dda8c26dd4.docx",
+  "ossWordOfdPath": "prod/20220928/346db34f75fb40628bee26dda8c26dd4.ofd",
+  "ossWordOfdSize": 271556,
+  "ossPdfPath": "prod/20220928/ed187d10181a43139257e1ec4af6ddfc.pdf",
+  "ossPdfOfdPath": "prod/20220928/ed187d10181a43139257e1ec4af6ddfc.ofd",
+  "ossPdfOfdSize": 1158551
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184125721018413df3b2d01c2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018413df1f6c0202",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018413df10d901b6",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018413df02dd01b3",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018413df4ad9020a",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2023-01-01",
+ "title": "河北省乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817dc2b0fd017dc62cd7240899",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/bb52146986b1426dbed3b17fd30704f6.docx",
+  "ossWordOfdPath": "prod/20211202/bb52146986b1426dbed3b17fd30704f6.ofd",
+  "ossWordOfdSize": 145000,
+  "ossPdfPath": "prod/20211202/11151d3daf5c462db7df49cce799736e.pdf",
+  "ossPdfOfdPath": "prod/20211202/11151d3daf5c462db7df49cce799736e.ofd",
+  "ossPdfOfdSize": 222819
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c24642d640e87",
+   "title": "六安市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c24639e500e5c",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c2463cd7e0e60",
+   "title": "关于《六安市养犬管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c2463b7fa0e7b",
+   "title": "关于《六安市养犬管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c2463e8450e83",
+   "title": "《六安市养犬管理条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2022-03-01",
+ "title": "六安市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

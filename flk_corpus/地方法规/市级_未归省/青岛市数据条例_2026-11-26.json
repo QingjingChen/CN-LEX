@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a22bcb4901a29bc2f6081d6a",
+ "ossFile": {
+  "ossWordPath": "prod/20261126/a9c402989b214611a1841a3a271851e4.docx",
+  "ossWordOfdPath": "prod/20261126/a9c402989b214611a1841a3a271851e4.ofd",
+  "ossWordOfdSize": 183502,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ceb128f5a442483187bfa68eb59e76b2",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4bfca62a172a425fbb9eb65a9ff47177",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市数据条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77ebd2fbc7204b81a6ea2d08db6a314a",
+   "title": "关于《青岛市数据条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "573ec3e2a4ec44f4bf23a9c1bfafb4ea",
+   "title": "关于《青岛市数据条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3de321ad5c6a404aa156e1a66c87ebeb",
+   "title": "关于《青岛市数据条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-11-26",
+ "sxrq": "2027-01-01",
+ "title": "青岛市数据条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

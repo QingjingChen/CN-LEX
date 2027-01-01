@@ -1,0 +1,61 @@
+{
+ "bbbs": "ad78ee8332dc40e392e0b88ac4de2321",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/6b38ae624fa246bcbb53a51f04858c47.docx",
+  "ossWordOfdPath": "prod/20260730/6b38ae624fa246bcbb53a51f04858c47.ofd",
+  "ossWordOfdSize": 42474,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "97d9b2112fea4fdc941692a9ffdb21a8",
+   "title": "天津市人民代表大会常务委员会公告（第六十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c558312a12b4422e93a6bcdafead6217",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市清洁生产促进条例〉等三部地方性法规的决定 》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b610bb16e46e449b9a20af04fe11c349",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市清洁生产促进条例〉等三部地方性法规的决定 》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816fbc57c10170513363495d60",
+   "title": "天津市人民代表大会常务委员会关于禁止食用野生动物的决定"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb5791950704",
+   "title": "天津市清洁生产促进条例"
+  },
+  {
+   "bbbs": "ff808081736ba742017405855f074db3",
+   "title": "天津市海洋环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "天津市人民代表大会常务委员会关于废止《天津市清洁生产促进条例》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

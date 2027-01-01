@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e9cc752934",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/7b284a9cc05e45399bbbb63c66045455.docx",
+  "ossWordOfdPath": "prod/19700101/7b284a9cc05e45399bbbb63c66045455.ofd",
+  "ossWordOfdSize": 134541,
+  "ossPdfPath": "prod/19700101/02e31d3a48f64e09ac6a0014b62f53de.pdf",
+  "ossPdfOfdPath": "prod/19700101/02e31d3a48f64e09ac6a0014b62f53de.ofd",
+  "ossPdfOfdSize": 5236295
+ },
+ "xgwj": [
+  {
+   "bbbs": "4b5a4684129a4effba33578c3dc372df",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省燃气管理条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019c4f9bae2b2c35",
+   "title": "陕西省建筑保护条例",
+   "gbrq": "2025-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9cc752934",
+   "title": "陕西省建筑保护条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省建筑保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,36 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0364d9572a3",
+ "ossFile": {
+  "ossWordPath": "prod/20180123/a9bf276b7b384bdb9efde2fa42f28d05.docx",
+  "ossWordOfdPath": "prod/20180123/a9bf276b7b384bdb9efde2fa42f28d05.ofd",
+  "ossWordOfdSize": 212049,
+  "ossPdfPath": "prod/20180123/745918cdd6c24d3e9c984558d4da5a28.pdf",
+  "ossPdfOfdPath": "prod/20180123/745918cdd6c24d3e9c984558d4da5a28.ofd",
+  "ossPdfOfdSize": 9034929
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec0364d9572a3",
+   "title": "山东省道路运输条例",
+   "gbrq": "2018-01-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283d94537d11",
+   "title": "山东省道路运输条例",
+   "gbrq": "2015-07-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-01-23",
+ "sxrq": "2018-01-23",
+ "title": "山东省道路运输条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

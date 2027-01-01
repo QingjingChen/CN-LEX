@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a040debfcc7efe",
+ "ossFile": {
+  "ossWordPath": "prod/20260801/5afa4b1043854aa9aeb17e5e429d20d1.docx",
+  "ossWordOfdPath": "prod/20260801/5afa4b1043854aa9aeb17e5e429d20d1.ofd",
+  "ossWordOfdSize": 141928,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040debfcc7efe",
+   "title": "河南省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2026-08-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec02bfac66f7b",
+   "title": "河南省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283e6b797de9",
+   "title": "河南省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "58b8c46e22d04f0ea3d25cda7d28345e",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "40fb1debd4f04004943baec53508f847",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "499f17242dfe455e8f83c61738ab0772",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1af71772432e44aab96850b3bc0f4e07",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2026-08-01",
+ "sxrq": "2026-08-15",
+ "title": "河南省实施《中华人民共和国野生动物保护法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

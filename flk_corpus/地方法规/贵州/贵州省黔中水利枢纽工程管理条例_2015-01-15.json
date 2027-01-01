@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127d016cf0fe3",
+ "ossFile": {
+  "ossWordPath": "prod/20150115/58eac4c2917b4c7bb0266f768846862c.docx",
+  "ossWordOfdPath": "prod/20150115/58eac4c2917b4c7bb0266f768846862c.ofd",
+  "ossWordOfdSize": 133466,
+  "ossPdfPath": "prod/20150115/d42b67f5f0074cbc83a37c61774cd1d6.pdf",
+  "ossPdfOfdPath": "prod/20150115/d42b67f5f0074cbc83a37c61774cd1d6.ofd",
+  "ossPdfOfdSize": 258684
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ad81f595e5c",
+   "title": "贵州省黔中水利枢纽工程管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01931e46dae14e96",
+   "title": "贵州省黔中水利枢纽工程管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d016cf0fe3",
+   "title": "贵州省黔中水利枢纽工程管理条例",
+   "gbrq": "2015-01-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2015-01-15",
+ "sxrq": "2015-03-01",
+ "title": "贵州省黔中水利枢纽工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

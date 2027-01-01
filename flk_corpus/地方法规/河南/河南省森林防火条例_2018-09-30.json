@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebff5620c64f8",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/c647dd8bbd8f408b8ad36a49bc9e192a.docx",
+  "ossWordOfdPath": "prod/20180930/c647dd8bbd8f408b8ad36a49bc9e192a.ofd",
+  "ossWordOfdSize": 165036,
+  "ossPdfPath": "prod/20180930/9de8a5c732224a1da43709a28e9ab8f3.PDF",
+  "ossPdfOfdPath": "prod/20180930/9de8a5c732224a1da43709a28e9ab8f3.ofd",
+  "ossPdfOfdSize": 4860770
+ },
+ "xgwj": [
+  {
+   "bbbs": "ab334e423d8748c093fd4c6e9b24266e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040ddb21b7edc",
+   "title": "河南省森林防火条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebff5620c64f8",
+   "title": "河南省森林防火条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9bde12924",
+   "title": "河南省森林防火条例",
+   "gbrq": "2011-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-09-30",
+ "title": "河南省森林防火条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

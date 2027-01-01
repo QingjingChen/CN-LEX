@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818185e7f939018601c9e51f43f8",
+ "ossFile": {
+  "ossWordPath": "prod/20230116/af73dd878e8549878735c2f699024ffb.docx",
+  "ossWordOfdPath": "prod/20230116/af73dd878e8549878735c2f699024ffb.ofd",
+  "ossWordOfdSize": 139176,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185e7f939018601c9e51f43f8",
+   "title": "黑龙江省人民代表大会议事规则",
+   "gbrq": "2023-01-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cd73c50d8e",
+   "title": "黑龙江省人民代表大会议事规则",
+   "gbrq": "1990-03-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6740186341145390176",
+   "title": "公告第6号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018634112376017b",
+   "title": "黑龙江省人民代表大会议事规则说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee01863411100f017a",
+   "title": "黑龙江省人民代表大会议事规则审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会",
+ "gbrq": "2023-01-16",
+ "sxrq": "2023-01-16",
+ "title": "黑龙江省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

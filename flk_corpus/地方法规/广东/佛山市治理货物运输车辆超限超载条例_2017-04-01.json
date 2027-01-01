@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161281e300c5f7d",
+ "ossFile": {
+  "ossWordPath": "prod/20170401/ba4c42628ea94537904eea2d4bbb485c.docx",
+  "ossWordOfdPath": "prod/20170401/ba4c42628ea94537904eea2d4bbb485c.ofd",
+  "ossWordOfdSize": 123211,
+  "ossPdfPath": "prod/20170401/e8dab2bd49dd4f03bf904b6e1ba2ca9f.pdf",
+  "ossPdfOfdPath": "prod/20170401/e8dab2bd49dd4f03bf904b6e1ba2ca9f.ofd",
+  "ossPdfOfdSize": 2506347
+ },
+ "xgwj": [
+  {
+   "bbbs": "4c9d90a0522f4ad8a78cc6bea8dab22f",
+   "title": "佛山市人民代表大会常务委员会关于修改《佛山市历史文化街区和历史建筑保护条例》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01740f24a72b5915",
+   "title": "佛山市治理货物运输车辆超限超载条例",
+   "gbrq": "2020-05-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281e300c5f7d",
+   "title": "佛山市治理货物运输车辆超限超载条例",
+   "gbrq": "2017-04-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2017-04-01",
+ "sxrq": "2017-07-01",
+ "title": "佛山市治理货物运输车辆超限超载条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

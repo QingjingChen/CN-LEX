@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282df9b0714e",
+ "ossFile": {
+  "ossWordPath": "prod/20171120/6f9b079889794cd983834b5143c13945.doc",
+  "ossWordOfdPath": "prod/20171120/6f9b079889794cd983834b5143c13945.ofd",
+  "ossWordOfdSize": 129349,
+  "ossPdfPath": "prod/20171120/9fb0cfb9fc944aa6b77c5c25922b95c7.pdf",
+  "ossPdfOfdPath": "prod/20171120/9fb0cfb9fc944aa6b77c5c25922b95c7.ofd",
+  "ossPdfOfdSize": 175634
+ },
+ "xgwj": [
+  {
+   "bbbs": "36bba864117e40b4bf7931cc52ae3242",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0855b0433151e",
+   "title": "淮南市寿州古城保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282df9b0714e",
+   "title": "淮南市寿州古城保护条例",
+   "gbrq": "2017-11-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2017-11-20",
+ "sxrq": "2017-12-08",
+ "title": "淮南市寿州古城保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

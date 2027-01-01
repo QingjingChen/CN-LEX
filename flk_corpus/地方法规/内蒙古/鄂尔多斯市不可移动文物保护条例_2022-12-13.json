@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181844232f7018543e1e6d311ae",
+ "ossFile": {
+  "ossWordPath": "prod/20221213/64415554ce12434e9091b54b60d00c03.docx",
+  "ossWordOfdPath": "prod/20221213/64415554ce12434e9091b54b60d00c03.ofd",
+  "ossWordOfdSize": 136937,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9b11deb808134469829f5d6b13ff7f91",
+   "title": "鄂尔多斯市人民代表大会常务委员会关于修改《鄂尔多斯市不可移动文物保护条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a289e72b06bd2",
+   "title": "鄂尔多斯市不可移动文物保护条例",
+   "gbrq": "2025-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f7018543e1e6d311ae",
+   "title": "鄂尔多斯市不可移动文物保护条例",
+   "gbrq": "2022-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818576470501857ae53efe02fa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576477801857ae550e002a8",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576477801857ae5655202ab",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576477801857ae5799602ae",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818576470501857ae58f960305",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2022-12-13",
+ "sxrq": "2023-03-01",
+ "title": "鄂尔多斯市不可移动文物保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

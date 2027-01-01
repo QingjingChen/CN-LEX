@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808081736ba742017434285f5c7a0e",
+ "ossFile": {
+  "ossWordPath": "prod/20190927/8aad0749877b4627bcce6dee2c828da0.doc",
+  "ossWordOfdPath": "prod/20190927/8aad0749877b4627bcce6dee2c828da0.ofd",
+  "ossWordOfdSize": 177291,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fee64eb760ead",
+   "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba742017434285f5c7a0e",
+   "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+   "gbrq": "2019-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283e2ccb7da9",
+   "title": "陕西省煤炭石油天然气开发环境保护条例",
+   "gbrq": "2007-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017fa6d71c45221a",
+   "title": "《陕西省煤炭石油天然气开发生态环境保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa6d70cc22215",
+   "title": "《陕西省煤炭石油天然气开发生态环境保护条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017fa6d7056f2187",
+   "title": "《陕西省煤炭石油天然气开发生态环境保护条例》修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fa6d6fb052211",
+   "title": "《陕西省煤炭石油天然气开发生态环境保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-09-27",
+ "sxrq": "2019-12-01",
+ "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

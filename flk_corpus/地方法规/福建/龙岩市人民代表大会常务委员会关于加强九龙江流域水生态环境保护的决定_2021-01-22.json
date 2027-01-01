@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f88017843bc8ee561b4",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/b0b1729b1dc546ccb7249db05df75723.docx",
+  "ossWordOfdPath": "prod/20210122/b0b1729b1dc546ccb7249db05df75723.ofd",
+  "ossWordOfdSize": 78874,
+  "ossPdfPath": "prod/20210122/96c5c76579a449659f5d928f40c14c9d.pdf",
+  "ossPdfOfdPath": "prod/20210122/96c5c76579a449659f5d928f40c14c9d.ofd",
+  "ossPdfOfdSize": 178433
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8c7550179d5fce2361dc2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179d5fcd0ab1db7",
+   "title": "福建省人民代表大会常务委员会关于批准厦门、漳州、泉州、龙岩市人民代表大会常务委员会《关于加强九龙江流域水生态环境协同保护的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d5fcd443537f",
+   "title": "关于《龙岩市人民代表大会常务委员会关于加强九龙江流域水生态环境协同保护的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d5fcd9f25381",
+   "title": "关于厦门、漳州、泉州、龙岩市人民代表大会常务委员会关于加强九龙江流域水生态环境协同保护的决定审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "龙岩市人民代表大会常务委员会关于加强九龙江流域水生态环境保护的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

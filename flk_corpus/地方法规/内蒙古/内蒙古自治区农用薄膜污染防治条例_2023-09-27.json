@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818b287dfc018b50c5656d4ad1",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/bd2c93c48de7469d9ff49ad1b4b849da.docx",
+  "ossWordOfdPath": "prod/20230927/bd2c93c48de7469d9ff49ad1b4b849da.ofd",
+  "ossWordOfdSize": 121575,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "07ee8aa7efc1454cab755817c6f0c5d0",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区湿地保护条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a10f1667e9755e",
+   "title": "内蒙古自治区农用薄膜污染防治条例",
+   "gbrq": "2026-09-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b287dfc018b50c5656d4ad1",
+   "title": "内蒙古自治区农用薄膜污染防治条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b89c2428f0559",
+   "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第十二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b89c24bc92d86",
+   "title": "关于《内蒙古自治区农用薄膜污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b89c25e202d50",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区农用薄膜污染防治条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b89c258922d87",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区农用薄膜污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-11-01",
+ "title": "内蒙古自治区农用薄膜污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

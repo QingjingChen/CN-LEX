@@ -1,0 +1,61 @@
+{
+ "bbbs": "0bc5fd44de6b469fbab8e4ace09f4377",
+ "ossFile": {
+  "ossWordPath": "prod/20250328/a5378ef40e8841b288626467944eaa76.docx",
+  "ossWordOfdPath": "prod/20250328/a5378ef40e8841b288626467944eaa76.ofd",
+  "ossWordOfdSize": 123359,
+  "ossPdfPath": "prod/20250328/ee15dc5d42bb4a1e8c3538181d78f02c.pdf",
+  "ossPdfOfdPath": "prod/20250328/ee15dc5d42bb4a1e8c3538181d78f02c.ofd",
+  "ossPdfOfdSize": 230509
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019670f75257089a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019670f7657f089d",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市人民代表大会关于修改〈宁德市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019670f7785608fb",
+   "title": "关于《宁德市人民代表大会关于修改〈宁德市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019670f78a8f08a3",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f9331139e2",
+   "title": "宁德市人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "宁德市人民代表大会",
+ "gbrq": "2025-03-28",
+ "sxrq": "2025-03-28",
+ "title": "宁德市人民代表大会关于修改《宁德市人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

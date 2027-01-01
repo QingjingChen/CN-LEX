@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba6a291d8f016d5c44d9835e4f",
+ "ossFile": {
+  "ossWordPath": "prod/20190904/2813f3bc213443d5917c85c00e29b598.doc",
+  "ossWordOfdPath": "prod/20190904/2813f3bc213443d5917c85c00e29b598.ofd",
+  "ossWordOfdSize": 218461,
+  "ossPdfPath": "prod/20190904/f00c906ec05d45d0b261138fdd9f480b.pdf",
+  "ossPdfOfdPath": "prod/20190904/f00c906ec05d45d0b261138fdd9f480b.ofd",
+  "ossPdfOfdSize": 542986
+ },
+ "xgwj": [
+  {
+   "bbbs": "0f82558e04bf42beb0cb075a4c81faa8",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区注册会计师条例》等十二项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d612018f7fb498fd402a",
+   "title": "深圳经济特区道路交通安全违法行为处罚条例",
+   "gbrq": "2024-05-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016d5c44d9835e4f",
+   "title": "深圳经济特区道路交通安全违法行为处罚条例",
+   "gbrq": "2019-09-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612872d45930cf",
+   "title": "深圳经济特区道路交通安全违法行为处罚条例",
+   "gbrq": "2014-11-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-09-04",
+ "sxrq": "2019-11-01",
+ "title": "深圳经济特区道路交通安全违法行为处罚条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

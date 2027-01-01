@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b97839757bae",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/94984c7532f24a4fa2bef4c42c6742bf.docx",
+  "ossWordOfdPath": "prod/20200820/94984c7532f24a4fa2bef4c42c6742bf.ofd",
+  "ossWordOfdSize": 154755,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b97839757bae",
+   "title": "广州市生态公益林条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286a406128d2",
+   "title": "广州市生态公益林条例",
+   "gbrq": "2017-04-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "30a504aa5730469ab7abbae61e2f3047",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e9efc1fa5ed4f6cb86a0e659d1a2677",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e7fb9fcd3e614e1d8ac53b4dacde8a1d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7007cd86cbee4c3eaa4e8763ba1a7a66",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2eadc1ed19414bfda628231cf305ba48",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7ef32dfc78c042a08bc1428416ed015d",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市生态公益林条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

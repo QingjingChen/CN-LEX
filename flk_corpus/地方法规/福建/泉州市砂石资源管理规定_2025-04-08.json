@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f127601966744c925078e",
+ "ossFile": {
+  "ossWordPath": "prod/20250408/0280ef412e3b4f72880fb56317d88461.docx",
+  "ossWordOfdPath": "prod/20250408/0280ef412e3b4f72880fb56317d88461.ofd",
+  "ossWordOfdSize": 107390,
+  "ossPdfPath": "prod/20250408/af9a331fbf6c4ebeb1118d3dbb4539fa.pdf",
+  "ossPdfOfdPath": "prod/20250408/af9a331fbf6c4ebeb1118d3dbb4539fa.ofd",
+  "ossPdfOfdSize": 226035
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019674c180f30a47",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c186300a98",
+   "title": "福建省人民代表大会常务委员会关于批准《泉州市砂石资源管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c18b610a9d",
+   "title": "关于《泉州市砂石资源管理规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c190780a4b",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泉州市人民代表大会常务委员会",
+ "gbrq": "2025-04-08",
+ "sxrq": "2025-07-01",
+ "title": "泉州市砂石资源管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

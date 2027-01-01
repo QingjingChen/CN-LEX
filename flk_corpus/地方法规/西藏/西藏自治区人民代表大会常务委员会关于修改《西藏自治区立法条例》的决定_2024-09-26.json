@@ -1,0 +1,61 @@
+{
+ "bbbs": "5322843cb51d4c26aff2e9afb7b0aa7d",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/3ee92dfe7be747578f48805012f3de4e.docx",
+  "ossWordOfdPath": "prod/20240926/3ee92dfe7be747578f48805012f3de4e.ofd",
+  "ossWordOfdSize": 95056,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01936d0872bc30ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01936d08474630a5",
+   "title": "关于《西藏自治区立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01936d08329630fd",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01936d08871030b1",
+   "title": "西藏自治区人民代表大会常务委员会主任会议关于提请审议《西藏自治区立法条例（修正草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818225750b018280e4368618de",
+   "title": "西藏自治区立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-10-01",
+ "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

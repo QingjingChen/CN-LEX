@@ -1,0 +1,76 @@
+{
+ "bbbs": "ff808181907350630191253308de2779",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/107e21858b7540d2ab3848a6007ed3a0.docx",
+  "ossWordOfdPath": "prod/20240731/107e21858b7540d2ab3848a6007ed3a0.ofd",
+  "ossWordOfdSize": 133107,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e6214312221459abe83af63b4bb29f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630191253308de2779",
+   "title": "海南省建筑垃圾管理规定",
+   "gbrq": "2024-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191bc4a77a173f4",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191bc4a64a473f0",
+   "title": "关于《海南省建筑垃圾管理规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191bc4a9f9573f8",
+   "title": "海南省人大法制委员会关于《海南省建筑垃圾管理规定（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191bc4a8b517253",
+   "title": "海南省人大法制委员会关于《海南省建筑垃圾管理规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191bc4ab27973fb",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南省建筑垃圾管理规定（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-11-01",
+ "title": "海南省建筑垃圾管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

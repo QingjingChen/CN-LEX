@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b6b80c1018b6f40118d0c5c",
+ "ossFile": {
+  "ossWordPath": "prod/20230928/c211cf4d8afc471e93711600db3facf3.docx",
+  "ossWordOfdPath": "prod/20230928/c211cf4d8afc471e93711600db3facf3.ofd",
+  "ossWordOfdSize": 170525,
+  "ossPdfPath": "prod/20230928/69755b793cd74f01b891992722c50fa7.pdf",
+  "ossPdfOfdPath": "prod/20230928/69755b793cd74f01b891992722c50fa7.ofd",
+  "ossPdfOfdSize": 4072615
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b79e845b6230a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b79e895fa221d",
+   "title": "山东省人民代表大会常务委员会关于批准《德州市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b79e86ec82311",
+   "title": "关于《德州市供热条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b79e8803f2340",
+   "title": "关于《德州市供热条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德州市人民代表大会常务委员会",
+ "gbrq": "2023-09-28",
+ "sxrq": "2023-11-01",
+ "title": "德州市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

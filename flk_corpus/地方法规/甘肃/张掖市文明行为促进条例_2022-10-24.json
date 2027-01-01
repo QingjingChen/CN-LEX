@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181842c261c01852d770e9d30fb",
+ "ossFile": {
+  "ossWordPath": "prod/20221024/b684b3a27d9e423095b809b6013a0cbd.docx",
+  "ossWordOfdPath": "prod/20221024/b684b3a27d9e423095b809b6013a0cbd.ofd",
+  "ossWordOfdSize": 196011,
+  "ossPdfPath": "prod/20221024/1d84527a87894f1da322cc23e086dd1b.pdf",
+  "ossPdfOfdPath": "prod/20221024/1d84527a87894f1da322cc23e086dd1b.ofd",
+  "ossPdfOfdSize": 2701217
+ },
+ "xgwj": [
+  {
+   "bbbs": "c3006bcd53304677ac0eb0afcfe1bdc2",
+   "title": "张掖市人民代表大会常务委员会关于修改《张掖市城市道路交通管理条例》等七部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0410387b903a5",
+   "title": "张掖市文明行为促进条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01852d770e9d30fb",
+   "title": "张掖市文明行为促进条例",
+   "gbrq": "2022-10-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d01854d9bb5a2228d",
+   "title": "张掖市文明行为促进条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854d9b6cd7228e",
+   "title": "张掖市文明行为促进条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854d9b92e22295",
+   "title": "张掖市文明行为促进条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854d9b80d42283",
+   "title": "张掖市文明行为促进条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854d9bc7322290",
+   "title": "张掖市文明行为促进条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "张掖市人民代表大会常务委员会",
+ "gbrq": "2022-10-24",
+ "sxrq": "2022-11-01",
+ "title": "张掖市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

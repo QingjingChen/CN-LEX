@@ -1,0 +1,73 @@
+{
+ "bbbs": "265fbec648744df094bd556eb60c7c48",
+ "ossFile": {
+  "ossWordPath": "prod/20250331/9d67df80a16049f68293b0322ecc4599.docx",
+  "ossWordOfdPath": "prod/20250331/9d67df80a16049f68293b0322ecc4599.ofd",
+  "ossWordOfdSize": 85453,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019680c0cb8e20ef",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680c07dd820e0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680c0a4612071",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680c0909920e2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680c0dee0207a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb65c68cfd01673fb5642817cf",
+   "title": "肇庆市扬尘污染防治条例"
+  },
+  {
+   "bbbs": "ff8081818ba420dc018bb6fed22600b1",
+   "title": "肇庆市优化营商环境条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "肇庆市人民代表大会常务委员会",
+ "gbrq": "2025-03-31",
+ "sxrq": "2025-03-31",
+ "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市扬尘污染防治条例》、《肇庆市优化营商环境条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

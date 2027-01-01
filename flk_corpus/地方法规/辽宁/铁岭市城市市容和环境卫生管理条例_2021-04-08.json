@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818179b2ae250179c54734c20895",
+ "ossFile": {
+  "ossWordPath": "prod/20210408/80fdb9b9686d4d949fb7722d791135f0.doc",
+  "ossWordOfdPath": "prod/20210408/80fdb9b9686d4d949fb7722d791135f0.ofd",
+  "ossWordOfdSize": 189914,
+  "ossPdfPath": "prod/20210408/9d30132193ba4c0bb192f6933e2ae8f7.pdf",
+  "ossPdfOfdPath": "prod/20210408/9d30132193ba4c0bb192f6933e2ae8f7.ofd",
+  "ossPdfOfdSize": 685000
+ },
+ "xgwj": [
+  {
+   "bbbs": "65e9148d2aa849da9e756090246a866b",
+   "title": "铁岭市人民代表大会常务委员会关于修改《铁岭市城市市容和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a0d830fc1a7ee0",
+   "title": "铁岭市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2ae250179c54734c20895",
+   "title": "铁岭市城市市容和环境卫生管理条例",
+   "gbrq": "2021-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179eca1ec0179f4d55a8f2914",
+   "title": "铁岭市城市市容和环境卫生管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f4d54f5428fa",
+   "title": "铁岭市城市市容和环境卫生管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f4d555872907",
+   "title": "铁岭市城市市容和环境卫生管理条例起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f4d5577b283c",
+   "title": "铁岭市城市市容和环境卫生管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f4d553682836",
+   "title": "铁岭市城市市容和环境卫生管理条例修改情况汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f4d55101281e",
+   "title": "铁岭市城市市容和环境卫生管理条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铁岭市人民代表大会常务委员会",
+ "gbrq": "2021-04-08",
+ "sxrq": "2021-05-01",
+ "title": "铁岭市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

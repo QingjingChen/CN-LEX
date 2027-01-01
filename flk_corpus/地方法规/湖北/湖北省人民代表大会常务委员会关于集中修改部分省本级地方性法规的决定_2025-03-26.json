@@ -1,0 +1,73 @@
+{
+ "bbbs": "1f6ba6febc6a47a3b5eda0a4fd96c9c8",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/dc7f18d19a5e44f8a5647530ce305f4d.docx",
+  "ossWordOfdPath": "prod/20250326/dc7f18d19a5e44f8a5647530ce305f4d.ofd",
+  "ossWordOfdSize": 85516,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b110130196187064c3156b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d019618703b011648",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196187026b01560",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301961870789c156f",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181844230ec01855297551950f1",
+   "title": "湖北省优化营商环境条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285daf3d1ce9",
+   "title": "湖北省集体合同条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612808aa624aa8",
+   "title": "湖北省企业民主管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612810f452515d",
+   "title": "湖北省企业工会条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-03-26",
+ "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

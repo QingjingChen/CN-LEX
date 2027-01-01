@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808176f4df3701773d867cda5ded",
+ "ossFile": {
+  "ossWordPath": "prod/20210104/c80647b13be44ed19fa663afb872aa6b.docx",
+  "ossWordOfdPath": "prod/20210104/c80647b13be44ed19fa663afb872aa6b.ofd",
+  "ossWordOfdSize": 185127,
+  "ossPdfPath": "prod/20210104/f47b051027bf437a91063e334b735799.pdf",
+  "ossPdfOfdPath": "prod/20210104/f47b051027bf437a91063e334b735799.ofd",
+  "ossPdfOfdSize": 265787
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c33ae25e613b3",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33adc6581362",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33addcab1366",
+   "title": "关于《阜阳市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33adf428136d",
+   "title": "关于《阜阳市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c33adaef8135e",
+   "title": "关于《阜阳市文明行为促进条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2021-01-04",
+ "sxrq": "2021-03-01",
+ "title": "阜阳市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

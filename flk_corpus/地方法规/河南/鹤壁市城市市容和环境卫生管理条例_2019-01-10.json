@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb690500d6016913d72e230f04",
+ "ossFile": {
+  "ossWordPath": "prod/20190110/d6632e8a7b3f438284be1e76d904427c.docx",
+  "ossWordOfdPath": "prod/20190110/d6632e8a7b3f438284be1e76d904427c.ofd",
+  "ossWordOfdSize": 168337,
+  "ossPdfPath": "prod/20190110/cb348258b36c4ab8a0489465585071a1.PDF",
+  "ossPdfOfdPath": "prod/20190110/cb348258b36c4ab8a0489465585071a1.ofd",
+  "ossPdfOfdSize": 4309630
+ },
+ "xgwj": [
+  {
+   "bbbs": "dd4c756e291e4ecfba087e0a3f1083c2",
+   "title": "鹤壁市人民代表大会常务委员会关于修改《鹤壁市大气污染防治条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06f1ef9945413",
+   "title": "鹤壁市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb690500d6016913d72e230f04",
+   "title": "鹤壁市城市市容和环境卫生管理条例",
+   "gbrq": "2019-01-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a01636c31dcce44c7",
+   "title": "鹤壁市城市市容和环境卫生管理条例",
+   "gbrq": "2018-04-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤壁市人民代表大会常务委员会",
+ "gbrq": "2019-01-10",
+ "sxrq": "2019-01-10",
+ "title": "鹤壁市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

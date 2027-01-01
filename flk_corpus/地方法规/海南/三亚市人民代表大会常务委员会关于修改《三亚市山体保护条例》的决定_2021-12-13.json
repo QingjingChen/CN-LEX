@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817e6c466b017e7689ce4605e4",
+ "ossFile": {
+  "ossWordPath": "prod/20211213/666619165b5547b2bae55bf62b439ffe.doc",
+  "ossWordOfdPath": "prod/20211213/666619165b5547b2bae55bf62b439ffe.ofd",
+  "ossWordOfdSize": 142867,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e6c4949017e768a304805bc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e7689e14a05e8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4949017e768a168b05b7",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e768a098505e5",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e7689fa9e05e9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280c952e4d0d",
+   "title": "三亚市山体保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2021-12-13",
+ "sxrq": "2021-12-13",
+ "title": "三亚市人民代表大会常务委员会关于修改《三亚市山体保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

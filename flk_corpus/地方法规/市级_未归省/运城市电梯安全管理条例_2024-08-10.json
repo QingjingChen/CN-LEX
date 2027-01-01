@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818191d6169401920478434777f9",
+ "ossFile": {
+  "ossWordPath": "prod/20240810/a3ec2813516f43ff8c5ce968f09fad67.docx",
+  "ossWordOfdPath": "prod/20240810/a3ec2813516f43ff8c5ce968f09fad67.ofd",
+  "ossWordOfdSize": 177751,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8d586fb68e91409f9490c830de919b51",
+   "title": "运城市人民代表大会常务委员会关于修改《运城市电梯安全管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019e872ba75944d8",
+   "title": "运城市电梯安全管理条例",
+   "gbrq": "2026-04-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d6169401920478434777f9",
+   "title": "运城市电梯安全管理条例",
+   "gbrq": "2024-08-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a01928ee6490a0624",
+   "title": "运城市电梯安全管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01927467fca943a8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01927467e08d4396",
+   "title": "起草情况说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401927467db4c4116",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "运城市人民代表大会常务委员会",
+ "gbrq": "2024-08-10",
+ "sxrq": "2024-09-01",
+ "title": "运城市电梯安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

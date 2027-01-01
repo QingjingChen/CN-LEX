@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161287f66543986",
+ "ossFile": {
+  "ossWordPath": "prod/20170603/437dc081349d438eaa603b476d041a82.doc",
+  "ossWordOfdPath": "prod/20170603/437dc081349d438eaa603b476d041a82.ofd",
+  "ossWordOfdSize": 146880,
+  "ossPdfPath": "prod/20170603/fbc03c7f69a242c59fe98efc4e52046d.PDF",
+  "ossPdfOfdPath": "prod/20170603/fbc03c7f69a242c59fe98efc4e52046d.ofd",
+  "ossPdfOfdSize": 9407320
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccb366aee5314",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287f66543986",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c83f620921",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2006-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2017-06-03",
+ "sxrq": "2017-07-01",
+ "title": "江苏省机动车维修管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

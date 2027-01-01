@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a0bc9b0a01a13483cf097c13",
+ "ossFile": {
+  "ossWordPath": "prod/20260930/dd9a2ccbe7c145a4a499fc0e005c2c8d.docx",
+  "ossWordOfdPath": "prod/20260930/dd9a2ccbe7c145a4a499fc0e005c2c8d.ofd",
+  "ossWordOfdSize": 125878,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a13483cf097c13",
+   "title": "海南省机动车排气污染防治规定",
+   "gbrq": "2026-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d99878a017dc1198bc864a1",
+   "title": "海南省机动车排气污染防治规定",
+   "gbrq": "2021-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbe6c93cda",
+   "title": "海南省机动车排气污染防治规定",
+   "gbrq": "2016-01-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "85a22fc2cbe0421cb54823ca05fb7d7b",
+   "title": "公告（海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c97689e130cb447cb6a424fa3a348df3",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省建筑垃圾管理规定》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf2a517161b1468ea1a712ddf67528fd",
+   "title": "关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bacae8d151df4a17bc564d38190722a5",
+   "title": "海南省人大法制委员会关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cb02d26b1f3040a6aa657b653005aa0b",
+   "title": "海南省人大常委会环境资源工作委员会关于《〈海南省建筑垃圾管理规定〉等七件法规的修正草案》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2026-09-30",
+ "sxrq": "2026-09-30",
+ "title": "海南省机动车排气污染防治规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

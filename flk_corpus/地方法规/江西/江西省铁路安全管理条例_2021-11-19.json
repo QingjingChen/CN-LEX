@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817f3b2e8d017f43984e1d17d4",
+ "ossFile": {
+  "ossWordPath": "prod/20211119/a09a25e5d04343bb89d26e00bedbcbfa.docx",
+  "ossWordOfdPath": "prod/20211119/a09a25e5d04343bb89d26e00bedbcbfa.ofd",
+  "ossWordOfdSize": 207455,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fb47e441b02ae",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb47e4ed202b1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fb47e59e802b7",
+   "title": "修改情况的汇报  ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb47e6027125b",
+   "title": "审议结果的报告  ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-11-19",
+ "sxrq": "2022-01-01",
+ "title": "江西省铁路安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

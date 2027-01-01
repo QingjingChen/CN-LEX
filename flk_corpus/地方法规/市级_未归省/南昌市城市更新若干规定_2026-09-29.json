@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181a22bc96801a278e651e17672",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/deded21b228740a5b16d378cb356b5d8.docx",
+  "ossWordOfdPath": "prod/20260929/deded21b228740a5b16d378cb356b5d8.ofd",
+  "ossWordOfdSize": 123284,
+  "ossPdfPath": "prod/20260929/3507c4d420d940c69ef27bcc5ed561f5.pdf",
+  "ossPdfOfdPath": "prod/20260929/3507c4d420d940c69ef27bcc5ed561f5.ofd",
+  "ossPdfOfdSize": 389984
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a98552cec3104f4d9e40dd84c6e6b1f1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd091e0784c54412b9f698a277db3ddd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fed789981e214708a347c124ec900a77",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82080072287449d4beb58a1f01f0fd6e",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "78f9dda5026c4292a48c3230539d8580",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "58b47fa9a3e640eb9d6ef532cd48e5db",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "68843946917c49e3925c2bb965c90f5c",
+   "title": "法规的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2027-01-01",
+ "title": "南昌市城市更新若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

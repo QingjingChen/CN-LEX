@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e060ab1f4b",
+ "ossFile": {
+  "ossWordPath": "prod/20160603/f97bd3fa886e4ce985ea9cbc9059bffc.docx",
+  "ossWordOfdPath": "prod/20160603/f97bd3fa886e4ce985ea9cbc9059bffc.ofd",
+  "ossWordOfdSize": 130191,
+  "ossPdfPath": "prod/20160603/71978df9e5514a50affa4c6b42a63d38.pdf",
+  "ossPdfOfdPath": "prod/20160603/71978df9e5514a50affa4c6b42a63d38.ofd",
+  "ossPdfOfdSize": 578717
+ },
+ "xgwj": [
+  {
+   "bbbs": "c58f951f402741c181a13bc45a507f7d",
+   "title": "肇庆市人民代表大会常务委员会关于修改《肇庆市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014ec3f01905c810def493f",
+   "title": "肇庆市制定地方性法规条例",
+   "gbrq": "2024-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e060ab1f4b",
+   "title": "肇庆市制定地方性法规条例",
+   "gbrq": "2016-06-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "肇庆市人民代表大会",
+ "gbrq": "2016-06-03",
+ "sxrq": "2016-06-03",
+ "title": "肇庆市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818182257d32018262cd31143366",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/d99c65cf8d6f4e1f8d2ddf804965968c.doc",
+  "ossWordOfdPath": "prod/20220728/d99c65cf8d6f4e1f8d2ddf804965968c.ofd",
+  "ossWordOfdSize": 201364,
+  "ossPdfPath": "prod/20220728/14f77aa8a4bb48bdba67e3cfea64e340.pdf",
+  "ossPdfOfdPath": "prod/20220728/14f77aa8a4bb48bdba67e3cfea64e340.ofd",
+  "ossPdfOfdSize": 672250
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182257d32018262cd31143366",
+   "title": "云南省实施《中华人民共和国未成年人保护法》办法",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e3442b2242",
+   "title": "云南省实施《中华人民共和国未成年人保护法》办法",
+   "gbrq": "1997-04-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501826c11b3fe18df",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c1171cd007f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c114ed8007c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "云南省实施《中华人民共和国未成年人保护法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

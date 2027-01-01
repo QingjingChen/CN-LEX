@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016eb4d490731ab3",
+ "ossFile": {
+  "ossWordPath": "prod/20171129/c4b2970c74c64ad38f9dcc934dbf99f5.doc",
+  "ossWordOfdPath": "prod/20171129/c4b2970c74c64ad38f9dcc934dbf99f5.ofd",
+  "ossWordOfdSize": 132825,
+  "ossPdfPath": "prod/20171129/cc0fea2e7618420f95ebb1f4b1002805.pdf",
+  "ossPdfOfdPath": "prod/20171129/cc0fea2e7618420f95ebb1f4b1002805.ofd",
+  "ossPdfOfdSize": 2856086
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09e15df46ac0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止省本级生态环境保护相关地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb09471dc48c4",
+   "title": "湖北省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2018-11-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4d490731ab3",
+   "title": "湖北省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2017-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286245362153",
+   "title": "湖北省实施《中华人民共和国野生动物保护法》办法",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2017-11-29",
+ "sxrq": "2017-11-29",
+ "title": "湖北省实施《中华人民共和国野生动物保护法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

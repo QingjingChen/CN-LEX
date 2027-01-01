@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba6200715a01620963aee20ac8",
+ "ossFile": {
+  "ossWordPath": "prod/20171123/9433d9fc1bdc4f7cbec4e0bd5b3754bd.docx",
+  "ossWordOfdPath": "prod/20171123/9433d9fc1bdc4f7cbec4e0bd5b3754bd.ofd",
+  "ossWordOfdSize": 139404,
+  "ossPdfPath": "prod/20171123/9a56c2373422482f9ab1463c6264a667.pdf",
+  "ossPdfOfdPath": "prod/20171123/9a56c2373422482f9ab1463c6264a667.ofd",
+  "ossPdfOfdSize": 539840
+ },
+ "xgwj": [
+  {
+   "bbbs": "ae33f069b3d540fda0035f55cce1e853",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a332fe2017a388a63a308e1",
+   "title": "上海市农村集体资产监督管理条例",
+   "gbrq": "2020-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba6200715a01620963aee20ac8",
+   "title": "上海市农村集体资产监督管理条例",
+   "gbrq": "2017-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2017-11-23",
+ "sxrq": "2018-04-01",
+ "title": "上海市农村集体资产监督管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

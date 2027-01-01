@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff541ea01a080adbd032002",
+ "ossFile": {
+  "ossWordPath": "prod/20260813/6c1ed8992e9e4aa5b8fee82fe6db09a4.docx",
+  "ossWordOfdPath": "prod/20260813/6c1ed8992e9e4aa5b8fee82fe6db09a4.ofd",
+  "ossWordOfdSize": 183819,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a080adbd032002",
+   "title": "郑州市贾鲁河保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0931019454bb20ac4a08",
+   "title": "郑州市贾鲁河保护条例",
+   "gbrq": "2024-12-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fcc4f04ab1ef7",
+   "title": "郑州市贾鲁河保护条例",
+   "gbrq": "2020-01-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6bf0d277340f495d93e5d4c0b16c39a2",
+   "title": "郑州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c3698d10ad3e4f0f8f3a3372c37e36c4",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市大气污染防治条例》等九部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f30eb1056c7d47278a69c14512a54e4e",
+   "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改〈郑州市大气污染防治条例〉等九部地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aa1842d36a22420782436c69d1ba22e8",
+   "title": "关于《郑州市人民代表大会常务委员会关于修改〈郑州市大气污染防治条例〉等九部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f62eeade96342eca2ff6fc1f69b6e77",
+   "title": "关于郑州、开封等十七个设区的市修改生态环境法典涉及地方性法规的决定审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7cc75a468bee4810ac7c240f5b74996b",
+   "title": "关于郑州、开封等十七个设区的市修改生态环境法典涉及地方性法规的决定审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2026-08-13",
+ "sxrq": "2026-08-15",
+ "title": "郑州市贾鲁河保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

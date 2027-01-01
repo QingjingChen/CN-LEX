@@ -1,0 +1,36 @@
+{
+ "bbbs": "ff8080816e5f2a0a016e6299cfc615a9",
+ "ossFile": {
+  "ossWordPath": "prod/20190927/7d86fd00c5e24930b1620880880c62df.docx",
+  "ossWordOfdPath": "prod/20190927/7d86fd00c5e24930b1620880880c62df.ofd",
+  "ossWordOfdSize": 196775,
+  "ossPdfPath": "prod/20190927/e7bea3eb53834125a5e3fc5bdf138d92.pdf",
+  "ossPdfOfdPath": "prod/20190927/e7bea3eb53834125a5e3fc5bdf138d92.ofd",
+  "ossPdfOfdSize": 453301
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d116d1d111cc6",
+   "title": "贵州省电梯条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816e5f2a0a016e6299cfc615a9",
+   "title": "贵州省电梯条例",
+   "gbrq": "2019-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2019-09-27",
+ "sxrq": "2020-01-01",
+ "title": "贵州省电梯条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

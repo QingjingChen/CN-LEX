@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817f26b5f7017f2ad528f74854",
+ "ossFile": {
+  "ossWordPath": "prod/20010110/1144a329ffad4ad0897c1ac12f5657f3.docx",
+  "ossWordOfdPath": "prod/20010110/1144a329ffad4ad0897c1ac12f5657f3.ofd",
+  "ossWordOfdSize": 128516,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd401769960a0091ef0",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2020-12-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430176b7694f9c4739",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2018-04-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286989d52823",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2010-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f26b5f7017f2ad528f74854",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2001-01-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f25e032017f2fd86b0605c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fd83b2605b9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fd8530505be",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f2fd8452305bb",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2001-01-10",
+ "sxrq": "2001-06-01",
+ "title": "邯郸市客运出租汽车管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

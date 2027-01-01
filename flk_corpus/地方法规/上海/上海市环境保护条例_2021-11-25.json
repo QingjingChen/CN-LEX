@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff8081817f3b9178017f542dacee26e7",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/c611425e1a074cce98adfbc3d7ea456a.docx",
+  "ossWordOfdPath": "prod/20211125/c611425e1a074cce98adfbc3d7ea456a.ofd",
+  "ossWordOfdSize": 232227,
+  "ossPdfPath": "prod/20211125/93125fbfd8824c5aaa3e1c5fb8ffa0dc.pdf",
+  "ossPdfOfdPath": "prod/20211125/93125fbfd8824c5aaa3e1c5fb8ffa0dc.ofd",
+  "ossPdfOfdSize": 1114523
+ },
+ "xgwj": [
+  {
+   "bbbs": "467bd5c7205a4d0a913b2c2c1995503c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市环境保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844230ec0184e0e08477363c",
+   "title": "上海市环境保护条例",
+   "gbrq": "2022-07-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f542dacee26e7",
+   "title": "上海市环境保护条例",
+   "gbrq": "2021-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfcdf59f5b8c",
+   "title": "上海市环境保护条例",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb9a823d1c28",
+   "title": "上海市环境保护条例",
+   "gbrq": "2017-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b77731acc",
+   "title": "上海市环境保护条例",
+   "gbrq": "2016-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f9660c5941b09",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第九十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9660cd341b24",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市献血条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9660d6081b27",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市献血条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f9660bd811b08",
+   "title": "关于《〈上海市献血条例〉等4件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9660b32a1b1a",
+   "title": "上海市人民代表大会法制委员会关于《〈上海市献血条例〉等4件地方性法规修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f9668a9481b44",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《〈上海市献血条例〉等4件地方性法规修正案（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2021-12-01",
+ "title": "上海市环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

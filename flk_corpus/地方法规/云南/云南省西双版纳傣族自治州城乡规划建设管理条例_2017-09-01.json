@@ -1,0 +1,61 @@
+{
+ "bbbs": "4028abcc61277793016128292a516bfb",
+ "ossFile": {
+  "ossWordPath": "prod/20170901/1dbcf8615f1941a9a3b3745950fdbdd4.docx",
+  "ossWordOfdPath": "prod/20170901/1dbcf8615f1941a9a3b3745950fdbdd4.ofd",
+  "ossWordOfdSize": 156543,
+  "ossPdfPath": "prod/20170901/74903d6d0f9241c0b631e4dad31bb9d5.pdf",
+  "ossPdfOfdPath": "prod/20170901/74903d6d0f9241c0b631e4dad31bb9d5.ofd",
+  "ossPdfOfdSize": 3170671
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc61277793016128292a516bfb",
+   "title": "云南省西双版纳傣族自治州城乡规划建设管理条例",
+   "gbrq": "2017-09-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d82cfe1724",
+   "title": "云南省西双版纳傣族自治州城乡规划建设管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d20593f576967",
+   "title": "西双版纳傣族自治州公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2059017e45e9",
+   "title": "云南省人民代表大会常务委员会关于批准《云南省西双版纳傣族自治州城乡规划建设管理条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d205916a46966",
+   "title": "云南省人民代表大会民族委员会关于《云南省西双版纳傣族自治州城乡规划建设管理条例（修订）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西双版纳傣族自治州人民代表大会",
+ "gbrq": "2017-09-01",
+ "sxrq": "2017-10-01",
+ "title": "云南省西双版纳傣族自治州城乡规划建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

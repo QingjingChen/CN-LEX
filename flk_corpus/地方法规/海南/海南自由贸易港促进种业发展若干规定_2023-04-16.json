@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c2962001880eceb05b027a",
+ "ossFile": {
+  "ossWordPath": "prod/20230416/db139658a9444c99999f070f827f4055.doc",
+  "ossWordOfdPath": "prod/20230416/db139658a9444c99999f070f827f4055.ofd",
+  "ossWordOfdSize": 122271,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed55018899d7d50c3ed6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018899d7acf93f8b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed55018899d79b503ecf",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018899d783763f87",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb22018899d7e6373e68",
+   "title": "一审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2023-04-16",
+ "sxrq": "2023-05-01",
+ "title": "海南自由贸易港促进种业发展若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

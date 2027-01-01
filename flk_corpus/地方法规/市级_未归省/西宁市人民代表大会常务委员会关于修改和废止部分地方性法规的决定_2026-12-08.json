@@ -1,0 +1,89 @@
+{
+ "bbbs": "df0376c1f28a4dc88c409db41c675901",
+ "ossFile": {
+  "ossWordPath": "prod/20261208/4c7b1a5b7a52459580149a35ed84f0aa.docx",
+  "ossWordOfdPath": "prod/20261208/4c7b1a5b7a52459580149a35ed84f0aa.ofd",
+  "ossWordOfdSize": 132850,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "d06e28f3ffcc4243ace6b1cd206acb4f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d84adcd9621241679d7d06223365cbec",
+   "title": "青海省人民代表大会常务委员会关于批准《西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fb5d1b4c02a4403ba46f96acb3ad29f9",
+   "title": "关于《西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e41b187adfbf45a1b41953245881dde7",
+   "title": "青海省人大环境资源保护委员会关于《西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c8c0c80fdf634307bd7cfeed62556b6e",
+   "title": "青海省人大环境资源保护委员会关于《西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181927f12760196cda5087c3883",
+   "title": "西宁市大气污染防治条例"
+  },
+  {
+   "bbbs": "ff80818185c967e20185cd6e92b434b3",
+   "title": "西宁市生活垃圾分类管理条例"
+  },
+  {
+   "bbbs": "ff8081818d170bdb018d1b59eb9a10e3",
+   "title": "西宁市生态环境保护条例"
+  },
+  {
+   "bbbs": "ff80818179c0e42e0179d0a92aa720c4",
+   "title": "西宁市服务行业环境保护管理条例"
+  },
+  {
+   "bbbs": "ff808181927f09310194438ef0106e6d",
+   "title": "西宁市湟水流域水生态环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe940a3fbf",
+   "title": "西宁市城市建设档案管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": "2026-12-08",
+ "sxrq": "2026-12-08",
+ "title": "西宁市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818188d322d50188dd1b95af35c8",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/444f8ae424f549878fa9110052f45cf3.docx",
+  "ossWordOfdPath": "prod/20230531/444f8ae424f549878fa9110052f45cf3.ofd",
+  "ossWordOfdSize": 133267,
+  "ossPdfPath": "prod/20230531/1eed8178bb86406ebc2bd3d2bea3214d.pdf",
+  "ossPdfOfdPath": "prod/20230531/1eed8178bb86406ebc2bd3d2bea3214d.ofd",
+  "ossPdfOfdSize": 475348
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188d322d50188dd1b95af35c8",
+   "title": "甘肃省人民代表大会常务委员会议事规则",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612867a858265d",
+   "title": "甘肃省人民代表大会常务委员会议事规则",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a15c17c432fde",
+   "title": "甘肃省人民代表大会常务委员会议事规则的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15c152e23101",
+   "title": "甘肃省人民代表大会常务委员会议事规则说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15c13ec530fd",
+   "title": "甘肃省人民代表大会常务委员会议事规则修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15c12a9630f8",
+   "title": "甘肃省人民代表大会常务委员会议事规则审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-07-01",
+ "title": "甘肃省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

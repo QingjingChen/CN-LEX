@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819fad3f6e019feecf651f1a69",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/d168f167628c41c0bb922d7ac7d5da6b.docx",
+  "ossWordOfdPath": "prod/20260811/d168f167628c41c0bb922d7ac7d5da6b.ofd",
+  "ossWordOfdSize": 162845,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feecf651f1a69",
+   "title": "西安市节约用水条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818199e72aa4019a29bb7836129e",
+   "title": "西安市节约用水条例",
+   "gbrq": "2025-10-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8ea8907263764a13a01c505e4cbf35a3",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bbe8082ea5454cceaab92f1dbc260a9f",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff58f5118dcb42638add2d58f3301194",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a0b80a6a662e466abcf77de8922f9a9b",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0393638f2ab24fef8fd5667a1ec40abc",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市大气污染防治条例〉等二十一部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "西安市节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

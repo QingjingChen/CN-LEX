@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff54ab801a0137e073a0059",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/7a1791a5f7794830b91f76d5c4297d23.docx",
+  "ossWordOfdPath": "prod/20260805/7a1791a5f7794830b91f76d5c4297d23.ofd",
+  "ossWordOfdSize": 150727,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ae8b8fcdbde848f5a71cec43fbc676ca",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fd8cda6cd2874706a9dd1d8b7cc7d249",
+   "title": "吉林省人民代表大会常务委员会关于批准《长春市知识产权保护与促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2ac25a48af9d41f9b69875cac9789767",
+   "title": "关于《长春市知识产权保护与促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "898fab5722dc4f6e86a04c8fa0909a91",
+   "title": "长春市人民代表大会法制委员会关于《长春市知识产权保护与促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6953894bc617467688ab2c362143ac0d",
+   "title": "吉林省人大法制委员会关于《长春市知识产权保护与促进条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-09-01",
+ "title": "长春市知识产权保护与促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

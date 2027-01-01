@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181844232f701848a7452ef1a74",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/3353c4b0d7fd4e2aa36d97e336b383eb.docx",
+  "ossWordOfdPath": "prod/20210929/3353c4b0d7fd4e2aa36d97e336b383eb.ofd",
+  "ossWordOfdSize": 173798,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701848a7452ef1a74",
+   "title": "贵州省建筑市场管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300f09a6c075e",
+   "title": "贵州省建筑市场管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf0635963b44",
+   "title": "贵州省建筑市场管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c455d90534",
+   "title": "贵州省建筑市场管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0194977779961738",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019497771a02172f",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019497778e0f173a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201949777a2694771",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省建筑市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

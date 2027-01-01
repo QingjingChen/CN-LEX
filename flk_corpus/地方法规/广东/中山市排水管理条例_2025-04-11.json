@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181927f127601967fe838613d09",
+ "ossFile": {
+  "ossWordPath": "prod/20250411/64d83de2b2d64338b13fe1796155e3ce.docx",
+  "ossWordOfdPath": "prod/20250411/64d83de2b2d64338b13fe1796155e3ce.ofd",
+  "ossWordOfdSize": 160052,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d9fd7badf1e74f509228de3119a7155d",
+   "title": "中山市人民代表大会常务委员会关于修改《中山市水环境保护条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b83bbe26d4f",
+   "title": "中山市排水管理条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601967fe838613d09",
+   "title": "中山市排水管理条例",
+   "gbrq": "2025-04-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196ae978ffb3b47",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ae972a1e3bb4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ae9767063bc0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ae9752903bbb",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ae973e013bb8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ae97a33c3b48",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2025-04-11",
+ "sxrq": "2025-05-01",
+ "title": "中山市排水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

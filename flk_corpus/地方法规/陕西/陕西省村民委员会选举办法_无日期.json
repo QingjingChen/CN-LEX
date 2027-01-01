@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283af9a37a6c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/db76836426eb4641a7d595123686aa36.docx",
+  "ossWordOfdPath": "prod/19700101/db76836426eb4641a7d595123686aa36.ofd",
+  "ossWordOfdSize": 153969,
+  "ossPdfPath": "prod/19700101/7ec246c3cf5b493b87198a1649c8c09e.pdf",
+  "ossPdfOfdPath": "prod/19700101/7ec246c3cf5b493b87198a1649c8c09e.ofd",
+  "ossPdfOfdSize": 4376602
+ },
+ "xgwj": [
+  {
+   "bbbs": "42e53a56c13c44f8b42c362bc1ad27ca",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省实施〈中华人民共和国农业技术推广法〉办法》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018e54d75a4e7db6",
+   "title": "陕西省村民委员会选举办法",
+   "gbrq": "2024-01-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283af9a37a6c",
+   "title": "陕西省村民委员会选举办法",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

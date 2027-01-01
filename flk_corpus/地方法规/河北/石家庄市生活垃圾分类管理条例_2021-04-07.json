@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808177e75f880179070902c15c66",
+ "ossFile": {
+  "ossWordPath": "prod/20210407/31e7420c10054ce69214d886df6a0896.doc",
+  "ossWordOfdPath": "prod/20210407/31e7420c10054ce69214d886df6a0896.ofd",
+  "ossWordOfdSize": 193424,
+  "ossPdfPath": "prod/20210407/2288205a6b224ecaa09140797c26b0ef.pdf",
+  "ossPdfOfdPath": "prod/20210407/2288205a6b224ecaa09140797c26b0ef.ofd",
+  "ossPdfOfdSize": 9239253
+ },
+ "xgwj": [
+  {
+   "bbbs": "d34116b6e16342819d601943c46fdb8a",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市河道管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27ccf25a806ad",
+   "title": "石家庄市生活垃圾分类管理条例",
+   "gbrq": "2026-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880179070902c15c66",
+   "title": "石家庄市生活垃圾分类管理条例",
+   "gbrq": "2021-04-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dae17acb10ca9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae17868b0c29",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dae178d9c0c2c",
+   "title": "说 明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dae17b47a0cad",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2021-04-07",
+ "sxrq": "2021-05-01",
+ "title": "石家庄市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819dba0be4019dd204e1264f2d",
+ "ossFile": {
+  "ossWordPath": "prod/20240814/30ecdda077b34923a45d211431f1b074.docx",
+  "ossWordOfdPath": "prod/20240814/30ecdda077b34923a45d211431f1b074.ofd",
+  "ossWordOfdSize": 164444,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3bb2cb538a614f85a0ce33bfdf45d0a2",
+   "title": "长治市人民代表大会常务委员会关于修改《长治市辛安泉饮用水水源地保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a186ab915d7819",
+   "title": "长治市沁河流域生态保护与修复条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819dba0be4019dd204e1264f2d",
+   "title": "长治市沁河流域生态修复与保护条例",
+   "gbrq": "2024-08-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a9a330e017a9eda8c101a55",
+   "title": "长治市沁河流域生态修复与保护条例",
+   "gbrq": "2021-06-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3693a67d5cc24b20b6255c725667d5a7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "32b6a2f36147424ea29bc57da63263e2",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aee135a9aa674c9fbd792afa054c9f7e",
+   "title": "省人大常委会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b617a3a937cc407fa3c4ca6e20c2941b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "beb89ad362dc4b96a2a6cd1b9666dd2a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长治市人民代表大会常务委员会",
+ "gbrq": "2024-08-14",
+ "sxrq": "2024-08-14",
+ "title": "长治市沁河流域生态修复与保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

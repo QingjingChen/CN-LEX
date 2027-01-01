@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161285c085d1b54",
+ "ossFile": {
+  "ossWordPath": "prod/20161130/53bec6cd27c04d14be230a90cdd59fe3.docx",
+  "ossWordOfdPath": "prod/20161130/53bec6cd27c04d14be230a90cdd59fe3.ofd",
+  "ossWordOfdSize": 151307,
+  "ossPdfPath": "prod/20161130/379c936831354dcea8458fbf493bbab8.pdf",
+  "ossPdfOfdPath": "prod/20161130/379c936831354dcea8458fbf493bbab8.ofd",
+  "ossPdfOfdSize": 4717144
+ },
+ "xgwj": [
+  {
+   "bbbs": "e9d7672224384393ba2b413d15eb2ac3",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省电信设施建设与保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d43017673bd55e40747",
+   "title": "海南省电信设施建设与保护条例",
+   "gbrq": "2020-12-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285c085d1b54",
+   "title": "海南省电信设施建设与保护条例",
+   "gbrq": "2016-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2016-11-30",
+ "sxrq": "2017-01-01",
+ "title": "海南省电信设施建设与保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

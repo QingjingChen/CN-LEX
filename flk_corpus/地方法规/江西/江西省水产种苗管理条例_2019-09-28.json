@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818191d616940191d9aad5d40964",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/8d8160d0b8bf4b31939fb061c33884da.docx",
+  "ossWordOfdPath": "prod/20190928/8d8160d0b8bf4b31939fb061c33884da.ofd",
+  "ossWordOfdSize": 121545,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d616940191d9aad5d40964",
+   "title": "江西省水产种苗管理条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01644f3143fb7920",
+   "title": "江西省水产种苗管理条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128618e1020a9",
+   "title": "江西省水产种苗管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d019240aa3cd73232",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019240aa74bf2f3d",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db5522019238408ef924bb",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192384087e926f8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省水产种苗管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818181d8254f0182110682fd2afc",
+ "ossFile": {
+  "ossWordPath": "prod/20220615/7e83a4135c9c4902a1c8dac72a999757.doc",
+  "ossWordOfdPath": "prod/20220615/7e83a4135c9c4902a1c8dac72a999757.ofd",
+  "ossWordOfdSize": 142314,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "97f0e32ec6bc4105909e29966b381f85",
+   "title": "开封市人民代表大会常务委员会关于修改《开封市扬尘污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08086bb637365",
+   "title": "开封市城市饮用水水源保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181d8254f0182110682fd2afc",
+   "title": "开封市城市饮用水水源保护条例",
+   "gbrq": "2022-06-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec08d7f7a020b",
+   "title": "开封市城市饮用水水源保护条例",
+   "gbrq": "2019-01-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282634a868b7",
+   "title": "开封市城市饮用水水源保护条例",
+   "gbrq": "2017-04-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea018242e09a392612",
+   "title": "开封市第十五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018242df63b2062b",
+   "title": "开封市人民代表大会常务委员会关于修改《开封市城市饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018242e039260632",
+   "title": "河南省人民代表大会常务委员会关于批准《开封市人民代表大会常务委员会关于修改〈开封市城市饮用水水源保护条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018242e0670d0648",
+   "title": "关于《开封市人民代表大会常务委员会关于修改〈开封市城市饮用水水源保护条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018242e04dd80636",
+   "title": "关于郑州、开封、平顶山、安阳、新乡、驻马店六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018242e0b7b90656",
+   "title": "关于郑州、开封、平顶山、安阳、新乡、驻马店六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "开封市人民代表大会常务委员会",
+ "gbrq": "2022-06-15",
+ "sxrq": "2022-06-15",
+ "title": "开封市城市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

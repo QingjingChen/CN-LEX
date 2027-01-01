@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181971b83ab0197c3eddcb93e24",
+ "ossFile": {
+  "ossWordPath": "prod/20250609/e939267f142c430b9c9583d1d546b1a2.docx",
+  "ossWordOfdPath": "prod/20250609/e939267f142c430b9c9583d1d546b1a2.ofd",
+  "ossWordOfdSize": 140338,
+  "ossPdfPath": "prod/20250609/17fdf1fd60fd4c68b368d900b000f780.PDF",
+  "ossPdfOfdPath": "prod/20250609/17fdf1fd60fd4c68b368d900b000f780.ofd",
+  "ossPdfOfdSize": 5083674
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818197af9ccc0197d43c9e141549",
+   "title": "无锡市数据条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197d43cb358154d",
+   "title": "无锡市数据条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197d43cdb89662a",
+   "title": "无锡市数据条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197d43cc6606c95",
+   "title": "无锡市数据条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2025-06-09",
+ "sxrq": "2025-08-01",
+ "title": "无锡市数据条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

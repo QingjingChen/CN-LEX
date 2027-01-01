@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff8081817fd9859b018063bede001ba9",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/45c8a13c02ed4d89bbbff43148274ea0.doc",
+  "ossWordOfdPath": "prod/20220331/45c8a13c02ed4d89bbbff43148274ea0.ofd",
+  "ossWordOfdSize": 202913,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040db44ea7e7f",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9859b018063bede001ba9",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2022-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2e8de2710df",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb09d015549cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2018-11-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128115bad51cf",
+   "title": "湖北省水污染防治条例",
+   "gbrq": "2014-01-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180bb2f26412042",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb2f3eac08d6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及行政处罚内容的省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb2f4b7e08d8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb2f568b1fb4",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb2f622408df",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180bb2f323f2044",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-03-31",
+ "title": "湖北省水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

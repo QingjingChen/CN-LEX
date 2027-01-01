@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff54a64019fff226fd740f4",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/ae80f4e9a9664b86a46f1d825b5f6ffd.docx",
+  "ossWordOfdPath": "prod/20260730/ae80f4e9a9664b86a46f1d825b5f6ffd.ofd",
+  "ossWordOfdSize": 150431,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "144e4dbdb62a46978efb16fc166fad2c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3b08ec077a384793a6cff5b366a7c834",
+   "title": "重庆市人民政府关于《重庆市数据安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6b648fd7873247c6a8cd8f9a2c280ace",
+   "title": "重庆市人大法制委员会关于《重庆市数据安全管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d6b05d73d348456baacac0cc979103ca",
+   "title": "重庆市人大法制委员会关于《重庆市数据安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ab213c770214b919cc1a8ac10418ef7",
+   "title": "重庆市人大监察和司法委员会关于《重庆市数据安全管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-09-01",
+ "title": "重庆市数据安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

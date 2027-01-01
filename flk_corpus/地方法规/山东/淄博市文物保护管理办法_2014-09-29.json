@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128560113155c",
+ "ossFile": {
+  "ossWordPath": "prod/20140929/93d9e7d2bd054fa7a9d4fd5a919b423a.docx",
+  "ossWordOfdPath": "prod/20140929/93d9e7d2bd054fa7a9d4fd5a919b423a.ofd",
+  "ossWordOfdSize": 130379,
+  "ossPdfPath": "prod/20140929/dbf406f50169423ab4ac3f33c9e0b562.pdf",
+  "ossPdfOfdPath": "prod/20140929/dbf406f50169423ab4ac3f33c9e0b562.ofd",
+  "ossPdfOfdSize": 12040305
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d898b9f62493",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市节约能源条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301758cde3c785967",
+   "title": "淄博市文物保护管理办法",
+   "gbrq": "2020-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128560113155c",
+   "title": "淄博市文物保护管理办法",
+   "gbrq": "2014-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2014-09-29",
+ "sxrq": null,
+ "title": "淄博市文物保护管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

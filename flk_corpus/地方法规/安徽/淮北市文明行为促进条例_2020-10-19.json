@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80808175265dd401761ceb116c4018",
+ "ossFile": {
+  "ossWordPath": "prod/20201019/f00a871af42f495295daf2557f4d11b9.docx",
+  "ossWordOfdPath": "prod/20201019/f00a871af42f495295daf2557f4d11b9.ofd",
+  "ossWordOfdSize": 203933,
+  "ossPdfPath": "prod/20201019/3e5aff44ab78412e80ef5d65fe500986.pdf",
+  "ossPdfOfdPath": "prod/20201019/3e5aff44ab78412e80ef5d65fe500986.ofd",
+  "ossPdfOfdSize": 292272
+ },
+ "xgwj": [
+  {
+   "bbbs": "98eff28e64694009901f5ccb21484afc",
+   "title": "淮北市人民代表大会常务委员会关于修改《淮北市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a085012e84107d",
+   "title": "淮北市文明行为促进条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd401761ceb116c4018",
+   "title": "淮北市文明行为促进条例",
+   "gbrq": "2020-10-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816f3cbb3c016f40f099390cb5",
+   "title": "淮北市文明行为促进条例",
+   "gbrq": "2019-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c3d00794e005e",
+   "title": "淮北市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ff05281cd625b",
+   "title": "淮北市人民代表大会常务委员会关于修改《淮北市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3d00b7b600dd",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3d0038720057",
+   "title": "关于修改《淮北市文明行为促进条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c3d00a36b0063",
+   "title": "关于《淮北市人民代表大会常务委员会关于修改〈淮北市文明行为促进条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3d008d2d00d9",
+   "title": "关于《淮北市人民代表大会常务委员会关于修改〈淮北市文明行为促进条例〉的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮北市人民代表大会常务委员会",
+ "gbrq": "2020-10-19",
+ "sxrq": "2020-10-19",
+ "title": "淮北市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

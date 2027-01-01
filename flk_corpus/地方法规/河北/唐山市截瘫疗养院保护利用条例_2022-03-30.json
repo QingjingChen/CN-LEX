@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180641e1401806a4f164e1001",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/6cafc892201a4c8da5f9fe0b287130c2.docx",
+  "ossWordOfdPath": "prod/20220330/6cafc892201a4c8da5f9fe0b287130c2.ofd",
+  "ossWordOfdSize": 98826,
+  "ossPdfPath": "prod/20220330/bebf0b20fa244c819651321ca55fef68.pdf",
+  "ossPdfOfdPath": "prod/20220330/bebf0b20fa244c819651321ca55fef68.ofd",
+  "ossPdfOfdSize": 2473032
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818071f23501807426dfec01ca",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818071fafb01807426b5ed01c8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc01807426cc9701e2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc01807426c0f501df",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-05-01",
+ "title": "唐山市截瘫疗养院保护利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

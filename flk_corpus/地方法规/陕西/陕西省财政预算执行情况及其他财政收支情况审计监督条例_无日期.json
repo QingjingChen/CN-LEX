@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d61d36151a",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/7a2f68bc25314fb4a124469a3e26c7a3.docx",
+  "ossWordOfdPath": "prod/19700101/7a2f68bc25314fb4a124469a3e26c7a3.ofd",
+  "ossWordOfdSize": 79413,
+  "ossPdfPath": "prod/19700101/a1b3348d34944537b3b4a800005525ce.pdf",
+  "ossPdfOfdPath": "prod/19700101/a1b3348d34944537b3b4a800005525ce.ofd",
+  "ossPdfOfdSize": 2003656
+ },
+ "xgwj": [
+  {
+   "bbbs": "42e53a56c13c44f8b42c362bc1ad27ca",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省实施〈中华人民共和国农业技术推广法〉办法》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def4e1c018e54d75a417db4",
+   "title": "陕西省财政预算执行情况及其他财政收支情况审计监督条例",
+   "gbrq": "2024-01-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d61d36151a",
+   "title": "陕西省财政预算执行情况及其他财政收支情况审计监督条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省财政预算执行情况及其他财政收支情况审计监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

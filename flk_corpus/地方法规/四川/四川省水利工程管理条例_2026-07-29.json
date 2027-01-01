@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff541ea01a03d7a1407484d",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/5ceff6b2172049ce8adec65c4d3fd032.docx",
+  "ossWordOfdPath": "prod/20260729/5ceff6b2172049ce8adec65c4d3fd032.ofd",
+  "ossWordOfdSize": 171239,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7a1407484d",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d556746017d753f0a2818b9",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288bca7e4265",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128234ffb6560",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "1998-08-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1f29d4c215ba4e9f9a66b8ead8668a17",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第114号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "53125d2a8ca34165947bd891e49c15af",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3bf5ff128acc45679eda22c0e41faf64",
+   "title": "关于修改和废止部分地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9de2fc8ea9e14bafa6508500d3ebff3a",
+   "title": "关于《四川省人民政府关于提请审议修改和废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省水利工程管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

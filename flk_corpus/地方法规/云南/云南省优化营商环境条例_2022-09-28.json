@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844230ec01846c4589200bbb",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/73be455269654674b60626f8cf3c0875.doc",
+  "ossWordOfdPath": "prod/20220928/73be455269654674b60626f8cf3c0875.ofd",
+  "ossWordOfdSize": 247273,
+  "ossPdfPath": "prod/20220928/06a41ac04d08476fb565473dfcaa7b07.pdf",
+  "ossPdfOfdPath": "prod/20220928/06a41ac04d08476fb565473dfcaa7b07.ofd",
+  "ossPdfOfdSize": 663726
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818594800701859b25533d0461",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859b25330f048e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859b2523c30455",
+   "title": "结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859b25629b0464",
+   "title": "意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-12-01",
+ "title": "云南省优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

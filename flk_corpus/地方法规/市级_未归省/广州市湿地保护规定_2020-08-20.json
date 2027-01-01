@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b978ff867bba",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/f8e0657b77644e55a8e7c54e209fc80f.docx",
+  "ossWordOfdPath": "prod/20200820/f8e0657b77644e55a8e7c54e209fc80f.ofd",
+  "ossWordOfdSize": 199685,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b978ff867bba",
+   "title": "广州市湿地保护规定",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282e25aa717f",
+   "title": "广州市湿地保护规定",
+   "gbrq": "2017-12-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6d319908120a4f87aafbdbdabf91a4f2",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6565517cffbe4a16ba513db9545f541d",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "719789627b0e47259fbcf5333e837752",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f90e9453157848599407caa7cc1172bc",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2abb496539414ad8a6830271f97dfc04",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3b20dfebaa594f0d8ff065638fd70ceb",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市湿地保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

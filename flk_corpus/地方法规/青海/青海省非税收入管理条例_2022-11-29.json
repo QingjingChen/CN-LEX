@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818185c9665f0185cd36fcc119d4",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/be209a64f7104280b7fd91abbbdb526b.docx",
+  "ossWordOfdPath": "prod/20221129/be209a64f7104280b7fd91abbbdb526b.ofd",
+  "ossWordOfdSize": 90664,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c9665f0185cd36fcc119d4",
+   "title": "青海省非税收入管理条例",
+   "gbrq": "2022-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0174106d3d8d6141",
+   "title": "青海省非税收入管理条例",
+   "gbrq": "2020-07-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ff9ed640d8",
+   "title": "青海省非税收入管理条例",
+   "gbrq": "2009-05-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185fcc9e9ec4a80",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fcc94bef4a67",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省邮政条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fcca4a974a8a",
+   "title": "关于《青海省邮政条例》等五部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fcc9fdcc4a84",
+   "title": "青海省人大法制委员会关于《〈青海省邮政条例〉等五部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185fcca28324ad5",
+   "title": "青海省人大财政经济委员会关于《青海省人民政府关于提请审议〈《青海省邮政条例》等五部地方性法规修正案（草案）〉的议案》中财经方面法规的审议意见(书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2022-11-29",
+ "title": "青海省非税收入管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

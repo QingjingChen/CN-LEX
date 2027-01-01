@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d35835128b",
+ "ossFile": {
+  "ossWordPath": "prod/20090326/6d9bf30b82dc4fa985d10f653419e8f8.docx",
+  "ossWordOfdPath": "prod/20090326/6d9bf30b82dc4fa985d10f653419e8f8.ofd",
+  "ossWordOfdSize": 144994,
+  "ossPdfPath": "prod/20090326/0bf7a8d0b281466e835bce882531bf24.PDF",
+  "ossPdfOfdPath": "prod/20090326/0bf7a8d0b281466e835bce882531bf24.ofd",
+  "ossPdfOfdSize": 4187719
+ },
+ "xgwj": [
+  {
+   "bbbs": "3db97067e3d147998815e84ef873b68e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b4e0e73e90eb0",
+   "title": "河南省就业促进条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d35835128b",
+   "title": "河南省就业促进条例",
+   "gbrq": "2009-03-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2009-03-26",
+ "sxrq": null,
+ "title": "河南省就业促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

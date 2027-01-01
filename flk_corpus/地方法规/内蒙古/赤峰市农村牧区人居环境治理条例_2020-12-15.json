@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817b63b679017b71d0b41f0977",
+ "ossFile": {
+  "ossWordPath": "prod/20201215/43c38db968b74380929b4e7a12987121.doc",
+  "ossWordOfdPath": "prod/20201215/43c38db968b74380929b4e7a12987121.ofd",
+  "ossWordOfdSize": 168219,
+  "ossPdfPath": "prod/20201215/f9a31eff0e084976bb29d3bd7edceaf6.pdf",
+  "ossPdfOfdPath": "prod/20201215/f9a31eff0e084976bb29d3bd7edceaf6.ofd",
+  "ossPdfOfdSize": 378328
+ },
+ "xgwj": [
+  {
+   "bbbs": "a4f2dc421c9c44c59559675f7248f84c",
+   "title": "赤峰市人民代表大会常务委员会关于修改《赤峰市禁牧休牧和草畜平衡条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a07aafcd0e7725",
+   "title": "赤峰市农村牧区人居环境治理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f701853f38b00b0bde",
+   "title": "赤峰市农村牧区人居环境治理条例",
+   "gbrq": "2022-10-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b679017b71d0b41f0977",
+   "title": "赤峰市农村牧区人居环境治理条例",
+   "gbrq": "2020-12-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017ce44f75870357",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce44f7a9f0358",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce44f76c4035a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce44f78530354",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce44f79430360",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赤峰市人民代表大会常务委员会",
+ "gbrq": "2020-12-15",
+ "sxrq": "2021-05-01",
+ "title": "赤峰市农村牧区人居环境治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

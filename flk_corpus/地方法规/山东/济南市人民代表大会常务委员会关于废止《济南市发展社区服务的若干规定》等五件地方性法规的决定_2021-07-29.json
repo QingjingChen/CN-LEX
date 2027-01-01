@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817b6471a2017b7cd2886f0960",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/88e4801635bb4363b247c80ce11f967a.docx",
+  "ossWordOfdPath": "prod/20210729/88e4801635bb4363b247c80ce11f967a.ofd",
+  "ossWordOfdSize": 28424,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817b6472a3017b7cd2919609c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6472a3017b7cd28ba509be",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市人民代表大会常务委员会关于废止〈济南市发展社区服务的若干规定〉等五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6471a2017b7cd28f8c0969",
+   "title": "关于《济南市人民代表大会常务委员会关于废止〈济南市发展社区服务的若干规定〉等五件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6450e6017b7cd28e460a43",
+   "title": "市人大法制委员会关于《济南市人民代表大会常务委员会关于废止〈济南市发展社区服务的若干规定〉等五件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128400db47f8a",
+   "title": "济南市发展社区服务的若干规定"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f3f89133ff",
+   "title": "济南市社会保障基金审计监督办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161284b3e8d0a12",
+   "title": "济南市城镇企业职工基本养老保险条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127c6d3b807a5",
+   "title": "济南市执法责任制条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e67945259d",
+   "title": "济南市汽车维修管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "济南市人民代表大会常务委员会关于废止《济南市发展社区服务的若干规定》等五件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

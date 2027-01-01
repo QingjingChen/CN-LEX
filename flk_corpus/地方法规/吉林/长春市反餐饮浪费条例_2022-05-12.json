@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818181a938250181b2809b1b5f13",
+ "ossFile": {
+  "ossWordPath": "prod/20220512/662648ee42014ee196758dd11d5cbcc2.docx",
+  "ossWordOfdPath": "prod/20220512/662648ee42014ee196758dd11d5cbcc2.ofd",
+  "ossWordOfdSize": 129191,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185f680f37d457f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f680ad5c4564",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f680d0b04576",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f680c0644568",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2022-05-12",
+ "sxrq": "2022-06-01",
+ "title": "长春市反餐饮浪费条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

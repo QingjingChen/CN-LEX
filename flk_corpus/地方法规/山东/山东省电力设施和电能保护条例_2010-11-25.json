@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d91d7a1800",
+ "ossFile": {
+  "ossWordPath": "prod/20101125/6f600c5208e246b990ed0497bdce85aa.docx",
+  "ossWordOfdPath": "prod/20101125/6f600c5208e246b990ed0497bdce85aa.ofd",
+  "ossWordOfdSize": 191365,
+  "ossPdfPath": "prod/20101125/7663676c2d7448c8817a64718a32bfcd.pdf",
+  "ossPdfOfdPath": "prod/20101125/7663676c2d7448c8817a64718a32bfcd.ofd",
+  "ossPdfOfdSize": 5562167
+ },
+ "xgwj": [
+  {
+   "bbbs": "a9b7dd7fe49649ff8802eaf217fa6798",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省黄河河道管理条例》《山东省黄河防汛条例》《山东省电力设施和电能保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0190c3d8ceff7acb",
+   "title": "山东省电力设施和电能保护条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d91d7a1800",
+   "title": "山东省电力设施和电能保护条例",
+   "gbrq": "2010-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2010-11-25",
+ "sxrq": null,
+ "title": "山东省电力设施和电能保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d30561123e",
+ "ossFile": {
+  "ossWordPath": "prod/20021130/e5d648f7cb3143f9be450702b9875ecc.docx",
+  "ossWordOfdPath": "prod/20021130/e5d648f7cb3143f9be450702b9875ecc.ofd",
+  "ossWordOfdSize": 97941,
+  "ossPdfPath": "prod/20021130/61764cffd14242d7a8f681d264326b0f.PDF",
+  "ossPdfOfdPath": "prod/20021130/61764cffd14242d7a8f681d264326b0f.ofd",
+  "ossPdfOfdSize": 2567388
+ },
+ "xgwj": [
+  {
+   "bbbs": "abd07450f0fe45f88fc1967a4967c53c",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省统计管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301975ddbe25a7154",
+   "title": "河南省人工影响天气管理条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d30561123e",
+   "title": "河南省人工影响天气管理条例",
+   "gbrq": "2002-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2002-11-30",
+ "sxrq": null,
+ "title": "河南省人工影响天气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

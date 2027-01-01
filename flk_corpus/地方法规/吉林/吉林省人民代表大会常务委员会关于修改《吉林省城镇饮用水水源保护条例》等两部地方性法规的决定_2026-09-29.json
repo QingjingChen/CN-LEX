@@ -1,0 +1,57 @@
+{
+ "bbbs": "089452a85bac42438b373fc38074d9b6",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/9d255def60cc4635af3a4868cd367e44.docx",
+  "ossWordOfdPath": "prod/20260929/9d255def60cc4635af3a4868cd367e44.ofd",
+  "ossWordOfdSize": 102126,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "c6a1bfc2a4c34355b4bdd2ff2fc86a12",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "899c76198c944eb4a3821496574b0a61",
+   "title": "吉林省人大环境与资源保护委员会《关于修改〈吉林省城镇饮用水水源保护条例〉等两部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d6ed851bafb4085afd982f0c1468339",
+   "title": "吉林省人大法制委员会关于《关于修改〈吉林省城镇饮用水水源保护条例〉等两部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818185e7f9390186009eb2362ee0",
+   "title": "吉林省黑土地保护条例"
+  },
+  {
+   "bbbs": "ff808181971b86bf01975ddb3a2f6ce5",
+   "title": "吉林省城镇饮用水水源保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "吉林省人民代表大会常务委员会关于修改《吉林省城镇饮用水水源保护条例》等两部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

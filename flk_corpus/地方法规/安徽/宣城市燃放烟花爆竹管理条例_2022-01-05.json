@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e581772017e700f33130b93",
+ "ossFile": {
+  "ossWordPath": "prod/20220105/4ca686e0d5044c308a1a6a95680dafae.doc",
+  "ossWordOfdPath": "prod/20220105/4ca686e0d5044c308a1a6a95680dafae.ofd",
+  "ossWordOfdSize": 93740,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017edc3aa14601c7",
+   "title": "宣城市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edc3a7d2d01b1",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017edc3a8eba0d16",
+   "title": "关于《宣城市燃放烟花爆竹管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017edc3a893f01b3",
+   "title": "关于《宣城市燃放烟花爆竹管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017edc3a95530d18",
+   "title": "关于《宣城市燃放烟花爆竹管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宣城市人民代表大会常务委员会",
+ "gbrq": "2022-01-05",
+ "sxrq": "2022-05-01",
+ "title": "宣城市燃放烟花爆竹管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

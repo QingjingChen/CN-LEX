@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819150444501919d684e3f325f",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/f6e337ab63684e899c73f72023bb86e2.docx",
+  "ossWordOfdPath": "prod/20240809/f6e337ab63684e899c73f72023bb86e2.ofd",
+  "ossWordOfdSize": 275155,
+  "ossPdfPath": "prod/20240809/5582f7bb15ee4749a5a485e1869da0a8.PDF",
+  "ossPdfOfdPath": "prod/20240809/5582f7bb15ee4749a5a485e1869da0a8.ofd",
+  "ossPdfOfdSize": 20086509
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150444501919d684e3f325f",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817ca25a70017ca696dab10e9d",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2021-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba688825240168ac3428c30a26",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2019-01-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191c66f86067955",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c66f6fe1794b",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c66f8d197958",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c66f92af7959",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c66f9a0102c5",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-09-01",
+ "title": "常州市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

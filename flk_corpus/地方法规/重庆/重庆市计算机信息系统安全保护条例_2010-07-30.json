@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612874502a323a",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/4064b4e87b0c47749baa8e3da040046c.docx",
+  "ossWordOfdPath": "prod/20100730/4064b4e87b0c47749baa8e3da040046c.ofd",
+  "ossWordOfdSize": 102796,
+  "ossPdfPath": "prod/20100730/327b7a6c51844f5284926223387414f1.pdf",
+  "ossPdfOfdPath": "prod/20100730/327b7a6c51844f5284926223387414f1.ofd",
+  "ossPdfOfdSize": 1521286
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a01842d5fc4f80570",
+   "title": "重庆市计算机信息系统安全保护条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612874502a323a",
+   "title": "重庆市计算机信息系统安全保护条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": "2010-07-30",
+ "title": "重庆市计算机信息系统安全保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808174bf97d20174c43d616103f1",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/3b20a8e5cd2b44ae827e476ecf35c018.docx",
+  "ossWordOfdPath": "prod/20200805/3b20a8e5cd2b44ae827e476ecf35c018.ofd",
+  "ossWordOfdSize": 140100,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e8405edb38a04311b5f92716936f8045",
+   "title": "郑州市人民代表大会常务委员会关于废止《郑州市基本农田保护条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808174bf97d20174c43d616103f1",
+   "title": "郑州市水资源管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285145031103",
+   "title": "郑州市水资源管理条例",
+   "gbrq": "2008-12-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-08-05",
+ "title": "郑州市水资源管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

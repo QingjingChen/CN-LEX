@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819f691991019f6e20eb4217bf",
+ "ossFile": {
+  "ossWordPath": "prod/20191127/6c6185043465479dbf55c735cddaa35f.docx",
+  "ossWordOfdPath": "prod/20191127/6c6185043465479dbf55c735cddaa35f.ofd",
+  "ossWordOfdSize": 108146,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f691991019f6e20eb4217bf",
+   "title": "北京市体育设施管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612810aa8b5110",
+   "title": "北京市体育设施管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "22134daddc9f434391e3312ea65e03f5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5cda4b942d814c709c475b0f89237a7a",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9d952c89ffe6465dad6c119d36fe36e7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a9cd731807dd40698e6ea77b131e1192",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2019-11-27",
+ "sxrq": "2019-11-27",
+ "title": "北京市体育设施管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

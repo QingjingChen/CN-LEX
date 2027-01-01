@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817d556746017d754ea2d1194e",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/93fb11fec2854601b2a9a87b9e55e8af.docx",
+  "ossWordOfdPath": "prod/20210929/93fb11fec2854601b2a9a87b9e55e8af.ofd",
+  "ossWordOfdSize": 126332,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b3caea1c8a7b4d19b99c229407371bc2",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省人口与计划生育条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b2b65f9852f95",
+   "title": "四川省人口与计划生育条例",
+   "gbrq": "2025-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d556746017d754ea2d1194e",
+   "title": "四川省人口与计划生育条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128734c2b3144",
+   "title": "四川省人口与计划生育条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e3886a6984508",
+   "title": "公告（计划生育）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e3886ab6c13eb",
+   "title": "修改决定（终稿）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e388699a1463c",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3886939b4639",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "四川省人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

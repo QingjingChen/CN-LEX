@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128147a235512",
+ "ossFile": {
+  "ossWordPath": "prod/20050331/c9c520d09fe2449c801f77dc7fac39d1.docx",
+  "ossWordOfdPath": "prod/20050331/c9c520d09fe2449c801f77dc7fac39d1.ofd",
+  "ossWordOfdSize": 132307,
+  "ossPdfPath": "prod/20050331/13b0963ee1264365a7ce7db897238f38.pdf",
+  "ossPdfOfdPath": "prod/20050331/13b0963ee1264365a7ce7db897238f38.ofd",
+  "ossPdfOfdSize": 253941
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e24b14de7408a",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e0e3cc9682fd0",
+   "title": "山东省商品房销售条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128147a235512",
+   "title": "山东省商品房销售条例",
+   "gbrq": "2005-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2005-03-31",
+ "sxrq": "2005-07-01",
+ "title": "山东省商品房销售条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081752b7d43017692e7970722ae",
+ "ossFile": {
+  "ossWordPath": "prod/20201208/9a459a8466294db4afea194d9161fe0a.doc",
+  "ossWordOfdPath": "prod/20201208/9a459a8466294db4afea194d9161fe0a.ofd",
+  "ossWordOfdSize": 346504,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ad76ab67a9c48458267a167ff55635c",
+   "title": "广州市人民代表大会常务委员会关于清理广州市地方性法规中与民法典不一致条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d6169401921cac2fea377a",
+   "title": "广州市物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cea66e8017cfee937f34809",
+   "title": "广州市物业管理条例",
+   "gbrq": "2021-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d43017692e7970722ae",
+   "title": "广州市物业管理条例",
+   "gbrq": "2020-12-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-12-08",
+ "sxrq": "2021-01-01",
+ "title": "广州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

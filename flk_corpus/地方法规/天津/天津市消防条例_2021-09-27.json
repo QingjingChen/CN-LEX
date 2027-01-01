@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817c793497017c7c7d9e8f0369",
+ "ossFile": {
+  "ossWordPath": "prod/20210927/a770940d8c4e47b8b66d56b23308cbbf.doc",
+  "ossWordOfdPath": "prod/20210927/a770940d8c4e47b8b66d56b23308cbbf.ofd",
+  "ossWordOfdSize": 190637,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c793497017c7c7d9e8f0369",
+   "title": "天津市消防条例",
+   "gbrq": "2021-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cd855b0d9a",
+   "title": "天津市消防条例",
+   "gbrq": "2009-11-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c819ebba7745b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c819ec014745f",
+   "title": "关于《天津市消防条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c819eb8177442",
+   "title": "关于《天津市消防条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c819eba4e7443",
+   "title": "关于《天津市消防条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-09-27",
+ "sxrq": "2021-11-09",
+ "title": "天津市消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818ba41cb4018ba768217209a6",
+ "ossFile": {
+  "ossWordPath": "prod/20230928/dc85aab71e7148bf991e0d560a10ad21.docx",
+  "ossWordOfdPath": "prod/20230928/dc85aab71e7148bf991e0d560a10ad21.ofd",
+  "ossWordOfdSize": 253357,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "59d0f85edec34bd59e587016c8d86a8f",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省赤水河流域保护条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d4579614675",
+   "title": "四川省泸沽湖保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba41cb4018ba768217209a6",
+   "title": "四川省泸沽湖保护条例",
+   "gbrq": "2023-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018badfa6beb4448",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第17号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018badfa3abd4450",
+   "title": "关于《四川省泸沽湖保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018badfa23604443",
+   "title": "关于《四川省泸沽湖保护条例(草案修改稿)》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018badf9fda4444c",
+   "title": "关于《四川省泸沽湖保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2023-09-28",
+ "sxrq": "2023-12-01",
+ "title": "四川省泸沽湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

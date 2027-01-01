@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff808181927f0e7b019448ca43766b58",
+ "ossFile": {
+  "ossWordPath": "prod/20241030/a350dcc563674e15acd168248b9e23b7.docx",
+  "ossWordOfdPath": "prod/20241030/a350dcc563674e15acd168248b9e23b7.ofd",
+  "ossWordOfdSize": 119483,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c945bf161f3445ee87e0b406fea1ff09",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市大气污染防治条例》等二十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feecfdd771a7e",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019448ca43766b58",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2024-10-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd98625017fda6923c722e8",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849e3ee08d0",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2010-11-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019460bf8f9d15eb",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019460bee4255d85",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019460bf345f15df",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019460bf6a795d96",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019460bf45ef5d8f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019460bf575815e5",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019460bfa34515ee",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市市政工程设施管理条例〉等二十部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2024-10-30",
+ "sxrq": "2024-10-30",
+ "title": "西安市蔬菜基地管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

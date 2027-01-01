@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba681ce0d40168797531ab1620",
+ "ossFile": {
+  "ossWordPath": "prod/20181229/4db0883b841148e081d228b826f7303a.docx",
+  "ossWordOfdPath": "prod/20181229/4db0883b841148e081d228b826f7303a.ofd",
+  "ossWordOfdSize": 109805,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "56c84e24404b4fd794994be4438d1e9a",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ad1f12f4f01",
+   "title": "重庆市燃放烟花爆竹管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d40168797531ab1620",
+   "title": "重庆市燃放烟花爆竹管理条例",
+   "gbrq": "2018-12-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285d1a7d1c56",
+   "title": "重庆市燃放烟花爆竹管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2018-12-29",
+ "sxrq": "2019-02-01",
+ "title": "重庆市燃放烟花爆竹管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

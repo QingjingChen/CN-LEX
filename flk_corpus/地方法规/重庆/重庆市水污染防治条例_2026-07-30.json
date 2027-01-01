@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff541ea01a05ad4cadc5d4e",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/0787e0ddb6aa47b0a42d8a6f12f5333a.docx",
+  "ossWordOfdPath": "prod/20260730/0787e0ddb6aa47b0a42d8a6f12f5333a.ofd",
+  "ossWordOfdSize": 213095,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05ad4cadc5d4e",
+   "title": "重庆市水污染防治条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0174488f9173078f",
+   "title": "重庆市水污染防治条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "9d1f69a249cc42ebac293ca8c28248af",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "155075f19b094d16a1ab782ec6bc00f8",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9efd2efc838349c7a53369781fdf4f39",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5d5690eb6174401bc2bcc9760d00461",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市水污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

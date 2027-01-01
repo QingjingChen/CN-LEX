@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff80818188c8b06b018906a510fa5401",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/d795ce090de146d3b36bfcbcf5e12dfb.docx",
+  "ossWordOfdPath": "prod/20230531/d795ce090de146d3b36bfcbcf5e12dfb.ofd",
+  "ossWordOfdSize": 157676,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05732d8527ee9",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b018906a510fa5401",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181d8254f0181f6c1ec5b5d1e",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176939aa1ae1823",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2020-06-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612828b10e6b7f",
+   "title": "湖南省饮用水水源保护条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a1fedace035c4",
+   "title": "公告（第2号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018aeb53a0a72bc8",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a1fed968236aa",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1fed82dc35c1",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案））》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "湖南省饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

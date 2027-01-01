@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817e8f99c0017e966c694642c2",
+ "ossFile": {
+  "ossWordPath": "prod/20211213/fc86a92530e0479095de7193202c0d6e.doc",
+  "ossWordOfdPath": "prod/20211213/fc86a92530e0479095de7193202c0d6e.ofd",
+  "ossWordOfdSize": 124430,
+  "ossPdfPath": "prod/20211213/42c7864de7f44dc8ad6decedfb5a7ec2.pdf",
+  "ossPdfOfdPath": "prod/20211213/42c7864de7f44dc8ad6decedfb5a7ec2.ofd",
+  "ossPdfOfdSize": 3494911
+ },
+ "xgwj": [
+  {
+   "bbbs": "be2cff4398c5408d96d9e2b513075798",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市房屋租赁管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844230ec018489fe6ebb76eb",
+   "title": "海口市房屋租赁管理条例",
+   "gbrq": "2022-10-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e8f99c0017e966c694642c2",
+   "title": "海口市房屋租赁管理条例",
+   "gbrq": "2021-12-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280f88244ff5",
+   "title": "海口市房屋租赁管理条例",
+   "gbrq": "2015-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee27e3f1b199d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee27e4a911596",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee27e0eeb18fd",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee27e294c1902",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee27e14371995",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee27e20a91589",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2021-12-13",
+ "sxrq": "2021-12-13",
+ "title": "海口市房屋租赁管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

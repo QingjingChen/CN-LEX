@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818197ef49f70197f334eba6104f",
+ "ossFile": {
+  "ossWordPath": "prod/20250609/c0cb46cc475240d9b4cd7fccd6146ba4.docx",
+  "ossWordOfdPath": "prod/20250609/c0cb46cc475240d9b4cd7fccd6146ba4.ofd",
+  "ossWordOfdSize": 271180,
+  "ossPdfPath": "prod/20250609/bdacf45ab10a4567a65e7b551116492a.PDF",
+  "ossPdfOfdPath": "prod/20250609/bdacf45ab10a4567a65e7b551116492a.ofd",
+  "ossPdfOfdSize": 20974830
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818197ef49f70197f334eba6104f",
+   "title": "镇江市住宅物业管理条例",
+   "gbrq": "2025-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e00906b017e0ab980e228bd",
+   "title": "镇江市住宅物业管理条例",
+   "gbrq": "2021-12-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019807b806e200e5",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807b7a1b800de",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807b81c1f00e9",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019807b8314500eb",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019807b846757a46",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市金山焦山北固山南山风景名胜区保护条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2025-06-09",
+ "sxrq": "2025-06-09",
+ "title": "镇江市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

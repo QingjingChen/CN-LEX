@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081819b697249019bc4d6b7f1365f",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/60b5e278f25941ada692358fd9d721a2.docx",
+  "ossWordOfdPath": "prod/20251126/60b5e278f25941ada692358fd9d721a2.ofd",
+  "ossWordOfdSize": 279213,
+  "ossPdfPath": "prod/20251126/4449b71ec44941bfbe91427e67628db7.pdf",
+  "ossPdfOfdPath": "prod/20251126/4449b71ec44941bfbe91427e67628db7.ofd",
+  "ossPdfOfdSize": 967366
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc4d6b7f1365f",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844232f70185392545ff0461",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2022-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d6169401920aa794140ca4",
+   "title": "江西省未成年人保护条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d89304dfd",
+   "title": "江西省未成年人保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "088cf85723e94e83a5d31b440b980d05",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3423d641bdf24796b0ac815c1f6c519e",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc4a25f94cd7492da91de800db90c58c",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "357c43916dd7434e94f5e7b6bfb04267",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "322d4518349d4c1fbcab7cf7798da434",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-12-01",
+ "title": "江西省未成年人保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

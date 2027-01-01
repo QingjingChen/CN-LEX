@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e7da43270e",
+ "ossFile": {
+  "ossWordPath": "prod/20120928/dc3fb55b2dbd45799d048a1153822868.docx",
+  "ossWordOfdPath": "prod/20120928/dc3fb55b2dbd45799d048a1153822868.ofd",
+  "ossWordOfdSize": 171300,
+  "ossPdfPath": "prod/20120928/589b35dcce8d45948e15bda5b9d60102.PDF",
+  "ossPdfOfdPath": "prod/20120928/589b35dcce8d45948e15bda5b9d60102.ofd",
+  "ossPdfOfdSize": 5783644
+ },
+ "xgwj": [
+  {
+   "bbbs": "3db97067e3d147998815e84ef873b68e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b4e0e1f8a0ea2",
+   "title": "河南省供用电条例",
+   "gbrq": "2025-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e7da43270e",
+   "title": "河南省供用电条例",
+   "gbrq": "2012-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2012-09-28",
+ "sxrq": null,
+ "title": "河南省供用电条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

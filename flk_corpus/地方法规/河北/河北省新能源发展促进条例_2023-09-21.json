@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b2884d0018b45e287c171db",
+ "ossFile": {
+  "ossWordPath": "prod/20230921/5819f66504484097965290d326ffeeb7.docx",
+  "ossWordOfdPath": "prod/20230921/5819f66504484097965290d326ffeeb7.ofd",
+  "ossWordOfdSize": 170382,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b5a3a59dc12ca",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5a3a3523137a",
+   "title": "关于《河北省新能源发展促进条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5a3a48de12c9",
+   "title": "关于《河北省新能源发展促进条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5a3a3c0e1202",
+   "title": "关于《河北省新能源发展促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-09-21",
+ "sxrq": "2023-11-01",
+ "title": "河北省新能源发展促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

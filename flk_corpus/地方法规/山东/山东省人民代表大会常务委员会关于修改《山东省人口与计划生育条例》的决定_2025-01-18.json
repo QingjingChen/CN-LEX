@@ -1,0 +1,53 @@
+{
+ "bbbs": "7041f8e5fbb546218d52a6867d84d5b0",
+ "ossFile": {
+  "ossWordPath": "prod/20250118/dc9f7fbbaaa9493f9e24f7e1f435f40f.docx",
+  "ossWordOfdPath": "prod/20250118/dc9f7fbbaaa9493f9e24f7e1f435f40f.ofd",
+  "ossWordOfdSize": 88205,
+  "ossPdfPath": "prod/20250118/96e4d987c4084b35b057b990b94cca0e.pdf",
+  "ossPdfOfdPath": "prod/20250118/96e4d987c4084b35b057b990b94cca0e.ofd",
+  "ossPdfOfdSize": 1315426
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197aa3cc0f346c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197aa3c963d46ae",
+   "title": "关于《山东省人口与计划生育条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197aa3c820446ab",
+   "title": "关于《山东省人口与计划生育条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818182b5a6d30182c43e984f1605",
+   "title": "山东省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-01-18",
+ "sxrq": "2025-01-18",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

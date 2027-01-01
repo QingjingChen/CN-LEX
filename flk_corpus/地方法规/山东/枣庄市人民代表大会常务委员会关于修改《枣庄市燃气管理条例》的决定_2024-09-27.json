@@ -1,0 +1,61 @@
+{
+ "bbbs": "bcafcbc1efef44089004ec57a1714b3d",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/f83d459d7714416bb27301def0785eda.docx",
+  "ossWordOfdPath": "prod/20240927/f83d459d7714416bb27301def0785eda.ofd",
+  "ossWordOfdSize": 111447,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192e690023d4bcf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192e68faef64bc2",
+   "title": "山东省人民代表大会常务委员会关于批准《枣庄市人民代表大会常务委员会关于修改〈枣庄市燃气管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192e68fd9724b0a",
+   "title": "关于《枣庄市燃气管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192e68fc3134bc7",
+   "title": "关于《枣庄市燃气管理条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817e008c43017e0a7491d52675",
+   "title": "枣庄市燃气管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "枣庄市人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2024-09-27",
+ "title": "枣庄市人民代表大会常务委员会关于修改《枣庄市燃气管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

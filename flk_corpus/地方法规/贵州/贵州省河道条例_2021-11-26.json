@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364d9030183c6416aa9718f",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/00b8e3a3fd7c47a6adce16316c24633e.docx",
+  "ossWordOfdPath": "prod/20211126/00b8e3a3fd7c47a6adce16316c24633e.ofd",
+  "ossWordOfdSize": 169298,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05aec339e5140",
+   "title": "贵州省河道条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9030183c6416aa9718f",
+   "title": "贵州省河道条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb692e81550169a31faeac6ad0",
+   "title": "贵州省河道条例",
+   "gbrq": "2019-01-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fae550184bcfaacfd0d7b",
+   "title": "黔常备〔2021〕41号--《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184bcfa78d30d78",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会常务委员会关于修改《《贵州省水资源保护条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184bcfad0c70dbd",
+   "title": "黔常备〔2021〕41号-- 关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184bcfae1250d3f",
+   "title": "黔常备〔2021〕41号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省水资源保护条例〉等地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-12-01",
+ "title": "贵州省河道条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1017084f9b3820c71",
+ "ossFile": {
+  "ossWordPath": "prod/20191217/7e63906870ed46fca8fce7ccfaff2e77.docx",
+  "ossWordOfdPath": "prod/20191217/7e63906870ed46fca8fce7ccfaff2e77.ofd",
+  "ossWordOfdSize": 189440,
+  "ossPdfPath": "prod/20191217/c594a323fe534bce860de103ca6fd5bc.pdf",
+  "ossPdfOfdPath": "prod/20191217/c594a323fe534bce860de103ca6fd5bc.ofd",
+  "ossPdfOfdSize": 474308
+ },
+ "xgwj": [
+  {
+   "bbbs": "5811fb7d5988488b9a7d26d3fdbfcc4e",
+   "title": "长春市人民代表大会常务委员会关于修改《长春市电梯安全管理条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24e05b018c8a454f680a78",
+   "title": "长春市电梯安全管理条例",
+   "gbrq": "2023-12-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017084f9b3820c71",
+   "title": "长春市电梯安全管理条例",
+   "gbrq": "2019-12-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2019-12-17",
+ "sxrq": "2020-03-01",
+ "title": "长春市电梯安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

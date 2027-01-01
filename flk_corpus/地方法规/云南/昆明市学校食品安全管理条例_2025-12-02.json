@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819aedd63e019b06e160482d30",
+ "ossFile": {
+  "ossWordPath": "prod/20251202/3a1b807adf154ad88d51ef1debfc624b.docx",
+  "ossWordOfdPath": "prod/20251202/3a1b807adf154ad88d51ef1debfc624b.ofd",
+  "ossWordOfdSize": 147386,
+  "ossPdfPath": "prod/20251202/ab8cecefca964a0798fc8ddd9ba6b63e.pdf",
+  "ossPdfOfdPath": "prod/20251202/ab8cecefca964a0798fc8ddd9ba6b63e.ofd",
+  "ossPdfOfdSize": 321794
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b201e6e4f2062",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b201e22d6204a",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市学校食品安全管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b201e48b82056",
+   "title": "关于《昆明市校园食品安全管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b201e358a2050",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市校园食品安全管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b201e81582068",
+   "title": "云南省人民代表大会法制委员会关于《昆明市学校食品安全管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b201e940a206e",
+   "title": "昆明市人民代表大会教育科学文化卫生委员会关于《昆明市校园食品安全管理条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2025-12-02",
+ "sxrq": "2026-03-01",
+ "title": "昆明市学校食品安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

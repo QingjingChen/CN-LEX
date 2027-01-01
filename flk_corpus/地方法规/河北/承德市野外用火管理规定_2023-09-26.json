@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b288414018b45c9444a18ad",
+ "ossFile": {
+  "ossWordPath": "prod/20230926/2ad07f67a6da40b18f0a857903822771.docx",
+  "ossWordOfdPath": "prod/20230926/2ad07f67a6da40b18f0a857903822771.ofd",
+  "ossWordOfdSize": 126767,
+  "ossPdfPath": "prod/20230926/d3eee4ee35a74e418fab787f8f9556f1.pdf",
+  "ossPdfOfdPath": "prod/20230926/d3eee4ee35a74e418fab787f8f9556f1.ofd",
+  "ossPdfOfdSize": 2089620
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b5a3c1b6113be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5a3c04481254",
+   "title": "关于批准《承德市野外用火管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5a3c13a6125a",
+   "title": "关于制定《承德市野外用火管理规定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b5a3c0d0a1317",
+   "title": "关于《承德市野外用火管理规定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2023-09-26",
+ "sxrq": "2023-09-30",
+ "title": "承德市野外用火管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818f19d70e018f528864931926",
+ "ossFile": {
+  "ossWordPath": "prod/20240407/c450dc3ded0f4201a443e42360acc328.docx",
+  "ossWordOfdPath": "prod/20240407/c450dc3ded0f4201a443e42360acc328.ofd",
+  "ossWordOfdSize": 138998,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e27bba217c294cf9bfc4194f7a76543a",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市大气污染防治条例》等9件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056dae1fc34ea",
+   "title": "包头市建筑垃圾管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d70e018f528864931926",
+   "title": "包头市建筑垃圾管理条例",
+   "gbrq": "2024-04-07",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018fa0b5995e428a",
+   "title": "包头市第十六届人民代表大会常务委员会公告第十四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa0b5ac083a8c",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《包头市建筑垃圾管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fa0b5ed943abe",
+   "title": "关于《包头市建筑垃圾管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa0b5c22e3a90",
+   "title": "包头市人民代表大会常务委员会关于《包头市建筑垃圾管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa0b5d84c3a91",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《包头市建筑垃圾管理条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2024-04-07",
+ "sxrq": "2024-06-01",
+ "title": "包头市建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

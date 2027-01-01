@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364d9f601837cc377173373",
+ "ossFile": {
+  "ossWordPath": "prod/20220803/33826a509e494bb0bf140810c11943e7.doc",
+  "ossWordOfdPath": "prod/20220803/33826a509e494bb0bf140810c11943e7.ofd",
+  "ossWordOfdSize": 236279,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b44f1bd8e9bd447bbb5b058d1a2a04b5",
+   "title": "攀枝花市人民代表大会常务委员会关于修改《攀枝花市城市市容和环境卫生管理条例》、《攀枝花市文明行为促进条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0423dbe1651a0",
+   "title": "攀枝花市文明行为促进条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f601837cc377173373",
+   "title": "攀枝花市文明行为促进条例",
+   "gbrq": "2022-08-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181841257210184140310440237",
+   "title": "攀枝花市文明行为促进条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101841402d97b0227",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101841402f6640231",
+   "title": "关于攀枝花市文明行为促进条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101841402e8ce0273",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "攀枝花市人民代表大会常务委员会",
+ "gbrq": "2022-08-03",
+ "sxrq": "2022-08-15",
+ "title": "攀枝花市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

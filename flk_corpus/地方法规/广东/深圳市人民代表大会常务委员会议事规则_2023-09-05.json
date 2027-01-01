@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818a1cb546018ab01e29163e40",
+ "ossFile": {
+  "ossWordPath": "prod/20230905/f59a50bdd9594249bd9fd73e8a0eba9e.docx",
+  "ossWordOfdPath": "prod/20230905/f59a50bdd9594249bd9fd73e8a0eba9e.ofd",
+  "ossWordOfdSize": 132653,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018ab01e29163e40",
+   "title": "深圳市人民代表大会常务委员会议事规则",
+   "gbrq": "2023-09-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016b1b24496416ec",
+   "title": "深圳市人民代表大会常务委员会议事规则",
+   "gbrq": "2019-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612879a51c36cc",
+   "title": "深圳市人民代表大会常务委员会议事规则",
+   "gbrq": "2007-06-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b226f0122784d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b226f07a07851",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b226ee91a7843",
+   "title": "关于提请审议《深圳市人民代表大会常务委员会议事规则（修订草案）》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b226ef12c77e7",
+   "title": "关于提请审议《深圳市人民代表大会常务委员会议事规则（修订草案）》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b226edfad77e2",
+   "title": "关于《深圳市人民代表大会常务委员会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b226ee34f7783",
+   "title": "关于《深圳市人民代表大会常务委员会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2023-09-05",
+ "sxrq": "2023-09-05",
+ "title": "深圳市人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

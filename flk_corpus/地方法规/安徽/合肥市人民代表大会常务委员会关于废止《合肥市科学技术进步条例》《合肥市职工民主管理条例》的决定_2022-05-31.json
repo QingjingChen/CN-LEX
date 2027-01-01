@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081818119c86b01817f68a7b9231d",
+ "ossFile": {
+  "ossWordPath": "prod/20220531/6e68ed902a69479cb42fc9ca3910c03b.doc",
+  "ossWordOfdPath": "prod/20220531/6e68ed902a69479cb42fc9ca3910c03b.ofd",
+  "ossWordOfdSize": 36340,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181814c94c201817f6ca6a61523",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01817f6cf16d2325",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301817f6cbaef230d",
+   "title": "关于《合肥市人民代表大会常务委员会关于废止〈合肥市科学技术进步条例〉〈合肥市职工民主管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181814c94c201817f6ccc5f1527",
+   "title": "关于《合肥市人民代表大会常务委员会关于废止〈合肥市科学技术进步条例〉〈合肥市职工民主管理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01817f6cde102324",
+   "title": "关于《合肥市人民代表大会常务委员会关于废止〈合肥市科学技术进步条例〉〈合肥市职工民主管理条例〉的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161283c1b8b7b89",
+   "title": "合肥市科学技术进步条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ca2cb00add",
+   "title": "合肥市职工民主管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2022-05-31",
+ "sxrq": "2022-05-31",
+ "title": "合肥市人民代表大会常务委员会关于废止《合肥市科学技术进步条例》《合肥市职工民主管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

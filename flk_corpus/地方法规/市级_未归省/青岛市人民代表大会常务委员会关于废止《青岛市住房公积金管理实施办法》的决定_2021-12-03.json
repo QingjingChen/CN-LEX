@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817d99a651017e2eff2177421d",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/256db45813e44615b60ea6e776647910.docx",
+  "ossWordOfdPath": "prod/20211203/256db45813e44615b60ea6e776647910.ofd",
+  "ossWordOfdSize": 21051,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e2eff2c9f4220",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2eff48234347",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会 关于废止〈青岛市住房公积金管理实施办法〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2eff3a7d4344",
+   "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》《关于提请__废止〈青岛市住房公积金管理实施办法〉的议案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2eff40d510b9",
+   "title": "关于《关于提请废止〈青岛市住房公积金管理实施办法〉的议案》审议结果的书面报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127dbc5581a95",
+   "title": "青岛市住房公积金管理实施办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "青岛市人民代表大会常务委员会关于废止《青岛市住房公积金管理实施办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

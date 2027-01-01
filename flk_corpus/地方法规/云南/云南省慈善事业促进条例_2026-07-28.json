@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff541ea01a01d2d7a3636a9",
+ "ossFile": {
+  "ossWordPath": "prod/20260728/1d828d5a083c4b59a3dc9e54006a8251.docx",
+  "ossWordOfdPath": "prod/20260728/1d828d5a083c4b59a3dc9e54006a8251.ofd",
+  "ossWordOfdSize": 144364,
+  "ossPdfPath": "prod/20260728/6a4550ddd77248b2a2100590c3b038c5.pdf",
+  "ossPdfOfdPath": "prod/20260728/6a4550ddd77248b2a2100590c3b038c5.ofd",
+  "ossPdfOfdSize": 335715
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "7835f29add6047efb76049a10809e597",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e02caca8d7e4150927b68a55c552bcb",
+   "title": "关于《云南省慈善事业促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77544cfcfe3943a3881bc9c12577cdb8",
+   "title": "云南省人民代表大会法制委员会关于《云南省慈善事业促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b3052f343154d40b55a8154a3288f2a",
+   "title": "云南省人民代表大会社会建设委员会关于《云南省慈善事业促进条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-07-28",
+ "sxrq": "2026-09-05",
+ "title": "云南省慈善事业促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

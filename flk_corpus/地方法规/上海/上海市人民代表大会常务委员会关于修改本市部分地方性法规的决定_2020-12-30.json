@@ -1,0 +1,73 @@
+{
+ "bbbs": "ae33f069b3d540fda0035f55cce1e853",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/4790fba3dce24663aa984879c672f422.docx",
+  "ossWordOfdPath": "prod/20201230/4790fba3dce24663aa984879c672f422.ofd",
+  "ossWordOfdSize": 102912,
+  "ossPdfPath": "prod/20201230/03d9d06c1c57487fabc970ee10c825f2.pdf",
+  "ossPdfOfdPath": "prod/20201230/03d9d06c1c57487fabc970ee10c825f2.ofd",
+  "ossPdfOfdSize": 246333
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0d4c43b7606345df815d5067d39634d5",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第六十号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "efd049bad7e5426bb824f99c6f3cbcc1",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba688825240168db7543880b93",
+   "title": "上海市住宅物业管理规定"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaf593db723a",
+   "title": "上海市建筑市场管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec37492bed",
+   "title": "上海市建设工程质量和安全管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbe2050c2da4",
+   "title": "上海市地下空间规划建设条例"
+  },
+  {
+   "bbbs": "2c90e5ba6200715a01620963aee20ac8",
+   "title": "上海市农村集体资产监督管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed34302cf4",
+   "title": "上海市合同格式条款监督条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285b08321a63",
+   "title": "上海市技术市场条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161285cd8f31c14",
+   "title": "上海市遗体捐献条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

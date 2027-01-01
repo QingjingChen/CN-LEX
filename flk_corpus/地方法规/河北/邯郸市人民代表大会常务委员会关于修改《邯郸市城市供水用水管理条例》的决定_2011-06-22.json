@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818093f23601809db514a603b5",
+ "ossFile": {
+  "ossWordPath": "prod/20110622/31d0bef9d6ae4be38ddbe62459d4c015.docx",
+  "ossWordOfdPath": "prod/20110622/31d0bef9d6ae4be38ddbe62459d4c015.ofd",
+  "ossWordOfdSize": 84703,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f23601809db56a5b03bf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f23601809db5333003b9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809db5524203ed",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c01809db5457e03ea",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817f3b9178017f44bc9b5b61ff",
+   "title": "邯郸市城市供水用水管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2011-06-22",
+ "sxrq": "2011-06-22",
+ "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市供水用水管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

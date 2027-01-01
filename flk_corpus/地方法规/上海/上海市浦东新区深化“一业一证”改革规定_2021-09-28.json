@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e008eb5017e29c0d279666e",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/1b650bf88bec44a9aa614040a788eb6f.docx",
+  "ossWordOfdPath": "prod/20210928/1b650bf88bec44a9aa614040a788eb6f.ofd",
+  "ossWordOfdSize": 86200,
+  "ossPdfPath": "prod/20210928/473053e22dc6490bb2f416150f854a47.pdf",
+  "ossPdfOfdPath": "prod/20210928/473053e22dc6490bb2f416150f854a47.ofd",
+  "ossPdfOfdSize": 180226
+ },
+ "xgwj": [
+  {
+   "bbbs": "361443fb2b6547b181ecfe0913bb9e28",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901955f3283f45bc7",
+   "title": "上海市浦东新区深化“一业一证”改革规定",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008eb5017e29c0d279666e",
+   "title": "上海市浦东新区深化“一业一证”改革规定",
+   "gbrq": "2021-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019536d8a3851359",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第八十四号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019536d8b775135c",
+   "title": "关于《上海市浦东新区深化“一业一证”改革规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019536d8cc771361",
+   "title": "上海市人民代表大会法制委员会关于《上海市浦东新区深化“一业一证”改革规定（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019536d8e3981369",
+   "title": "上海市人民代表大会法制委员会关于《上海市浦东新区深化“一业一证”改革规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019536d8f7dd136c",
+   "title": "关于《上海市浦东新区深化“一业一证”改革规定》创新变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-10-01",
+ "title": "上海市浦东新区深化“一业一证”改革规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

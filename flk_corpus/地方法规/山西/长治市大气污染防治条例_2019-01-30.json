@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808172b5f24f017345e331db47cc",
+ "ossFile": {
+  "ossWordPath": "prod/20190130/fafc1c39a76a4191888db5b23ca5f272.docx",
+  "ossWordOfdPath": "prod/20190130/fafc1c39a76a4191888db5b23ca5f272.ofd",
+  "ossWordOfdSize": 171317,
+  "ossPdfPath": "prod/20190130/bf278c5db62c4c2bbc5030a9f2f89e2d.pdf",
+  "ossPdfOfdPath": "prod/20190130/bf278c5db62c4c2bbc5030a9f2f89e2d.ofd",
+  "ossPdfOfdSize": 2120040
+ },
+ "xgwj": [
+  {
+   "bbbs": "3bb2cb538a614f85a0ce33bfdf45d0a2",
+   "title": "长治市人民代表大会常务委员会关于修改《长治市辛安泉饮用水水源地保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a186a9f0a63e3b",
+   "title": "长治市大气污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f017345e331db47cc",
+   "title": "长治市大气污染防治条例",
+   "gbrq": "2019-01-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长治市人民代表大会常务委员会",
+ "gbrq": "2019-01-30",
+ "sxrq": "2019-07-01",
+ "title": "长治市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

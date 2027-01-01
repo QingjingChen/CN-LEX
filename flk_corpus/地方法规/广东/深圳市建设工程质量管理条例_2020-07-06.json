@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808081736ba74201740f6255ca55f8",
+ "ossFile": {
+  "ossWordPath": "prod/20200706/c4961324cd01493786a0b5a5f0ee5b7d.docx",
+  "ossWordOfdPath": "prod/20200706/c4961324cd01493786a0b5a5f0ee5b7d.ofd",
+  "ossWordOfdSize": 184341,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "19ea092068274844a926fec16f97292f",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市建设工程质量管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f99c0017e954da68f3384",
+   "title": "深圳市建设工程质量管理条例",
+   "gbrq": "2021-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201740f6255ca55f8",
+   "title": "深圳市建设工程质量管理条例",
+   "gbrq": "2020-07-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128506a5a102c",
+   "title": "深圳市建设工程质量管理条例",
+   "gbrq": "2004-07-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "14c9643ade3b4e76bf288693970385b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "34ec8dccc4b745169d798ae4ae78e418",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d8e37a4620c476aa66f73dee827878b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e255f225186849c1a38529169bfe1509",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "984a7e3c820e44d9bc0c92637b8ebd1b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "02ee82b0b620433087a5eb77f221f0f6",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2020-07-06",
+ "sxrq": "2020-07-06",
+ "title": "深圳市建设工程质量管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

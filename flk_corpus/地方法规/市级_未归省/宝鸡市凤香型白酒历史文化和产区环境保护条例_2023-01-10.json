@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181a22bcb4901a259ae0a632758",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/140b5597cf224f1c992ebfb92e91f41e.docx",
+  "ossWordOfdPath": "prod/20230110/140b5597cf224f1c992ebfb92e91f41e.ofd",
+  "ossWordOfdSize": 177438,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "11c0c9aaaabb44febc1421910f2faba2",
+   "title": "宝鸡市人民代表大会常务委员会关于修改《宝鸡市烟花爆竹销售燃放安全管理条例》、《宝鸡市凤香型白酒历史文化和产区环境保护条例》两部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a24facce67687c",
+   "title": "宝鸡市凤香型白酒历史文化和产区环境保护条例",
+   "gbrq": "2026-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a22bcb4901a259ae0a632758",
+   "title": "宝鸡市凤香型白酒历史文化和产区环境保护条例",
+   "gbrq": "2023-01-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d055396435ad478a846e266ccd752faa",
+   "title": "《宝鸡市凤香型白酒历史文化和产区环境保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "10f23698a46b4e239b2a491e7d6da90c",
+   "title": "《宝鸡市凤香型白酒历史文化和产区环境保护条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0bf4c8938da437ba9d1430293287d79",
+   "title": "《宝鸡市凤香型白酒历史文化和产区环境保护条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "39f10d8dfced476884ef8ac8d5819816",
+   "title": "《宝鸡市凤香型白酒历史文化和产区环境保护条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宝鸡市人民代表大会常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-05-01",
+ "title": "宝鸡市凤香型白酒历史文化和产区环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

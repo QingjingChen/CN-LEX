@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a083f8a4d303b0",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/1abf6c7690d4480c9917b641313ad72f.docx",
+  "ossWordOfdPath": "prod/20260811/1abf6c7690d4480c9917b641313ad72f.ofd",
+  "ossWordOfdSize": 1586828,
+  "ossPdfPath": "prod/20260811/31f6d6e561684e07bf103816c0d874b3.PDF",
+  "ossPdfOfdPath": "prod/20260811/31f6d6e561684e07bf103816c0d874b3.ofd",
+  "ossPdfOfdSize": 15202770
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a083f8a4d303b0",
+   "title": "常州市水生态环境保护条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818186548a900186580e6752687f",
+   "title": "常州市水生态环境保护条例",
+   "gbrq": "2023-02-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "005ab2c049ea4af2bee951a5eae63945",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "452b2bdb2663473d8b5cb991b515f469",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f83864191ab94e1580b6536e506e33e9",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7cf2c39d97e040038cb42b2ddb7f6d09",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "48f48aede5334c2abffde69ee0060b6c",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市水生态环境保护条例》等两件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "常州市水生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

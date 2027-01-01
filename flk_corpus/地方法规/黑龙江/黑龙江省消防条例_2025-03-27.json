@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff808181927f12760196a31fbebe031b",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/9563c8c10c3c4356a17c70ebb75ef5c6.docx",
+  "ossWordOfdPath": "prod/20250327/9563c8c10c3c4356a17c70ebb75ef5c6.ofd",
+  "ossWordOfdSize": 191963,
+  "ossPdfPath": "prod/20250327/671b68c63c204b948268b47e22a3bfd9.pdf",
+  "ossPdfOfdPath": "prod/20250327/671b68c63c204b948268b47e22a3bfd9.ofd",
+  "ossPdfOfdSize": 378558
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196a31fbebe031b",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d01737a68f3620b9b",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2020-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaf56d927229",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2018-06-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f2a5f23284",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2010-08-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196f75df0d37017",
+   "title": "《黑龙江省消防条例》公告47号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196f75dc8c07012",
+   "title": "关于《黑龙江省消防条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196f75db47d70f3",
+   "title": "关于《黑龙江省消防条例（修订草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196f75d9ff070ef",
+   "title": "关于《黑龙江省消防条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-05-01",
+ "title": "黑龙江省消防条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

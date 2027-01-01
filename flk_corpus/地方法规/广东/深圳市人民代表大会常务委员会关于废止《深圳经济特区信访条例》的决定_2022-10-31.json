@@ -1,0 +1,77 @@
+{
+ "bbbs": "d0a6fd431fc149619dac7cbc97acc907",
+ "ossFile": {
+  "ossWordPath": "prod/20221031/5851fc853d2e4474af2009e6af800091.docx",
+  "ossWordOfdPath": "prod/20221031/5851fc853d2e4474af2009e6af800091.ofd",
+  "ossWordOfdSize": 25807,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181847fb04101849e7dbf930526",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae5501849e7dd4c10513",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae5501849e7e0543051c",
+   "title": "关于提请审议废止《深圳经济特区信访条例》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac0501849e7e13dc0542",
+   "title": "关于提请审议废止《深圳经济特区信访条例》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb04101849e7df635052b",
+   "title": "关于废止《深圳经济特区信访条例》的审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac0501849e7de4030539",
+   "title": "关于废止《深圳经济特区信访条例》的审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebefd5b273a71",
+   "title": "深圳经济特区信访条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2022-10-31",
+ "sxrq": "2022-10-31",
+ "title": "深圳市人民代表大会常务委员会关于废止《深圳经济特区信访条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,149 @@
+{
+ "bbbs": "35bce2d1b081442ca8a2cfcf61e28f8e",
+ "ossFile": {
+  "ossWordPath": "prod/20260930/fc60690708244d488e0f3574e1c3c1a7.docx",
+  "ossWordOfdPath": "prod/20260930/fc60690708244d488e0f3574e1c3c1a7.ofd",
+  "ossWordOfdSize": 198796,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9335a10e840444dc861713baee63f654",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d795b6358154cf297ff34dcd058dc98",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市人民代表大会常务委员会关于废止和修改〈昆明市九乡风景名胜区保护条例〉等13件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4195b44cecb64d2c8dcfd28ba7c10823",
+   "title": "《关于废止和修改〈昆明市九乡风景名胜区保护条例〉等13件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c36552e261604e1095f78cca8e7c6659",
+   "title": "昆明市人民代表大会法制委员会关于《昆明市人民代表大会常务委员会关于废止和修改〈昆明市九乡风景名胜区保护条例〉等13件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6727aeade9954d20bcca79e605d19e57",
+   "title": "昆明市人民代表大会财政经济委员会对修改《昆明市再生资源回收管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7e2fc2201f544323a237453e11886835",
+   "title": "昆明市人民代表大会城乡建设环境保护委员会对废止《昆明市机动车排气污染防治条例》等3件地方性法规和修改《昆明市大气污染防治条例》等6件地方性法规审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "621b2a605ad845548d04f1b83cdaa3aa",
+   "title": "昆明市人民代表大会教育科学文化卫生委员会对修改《昆明市爱国卫生工作条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "993cb845880c4ed3aefd23a62c9423f6",
+   "title": "昆明市人民代表大会农业与农村委员会对废止《昆明市轿子山国家级自然保护区条例》和修改《昆明市清水海保护条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74b4c425714f4cda9101bb15262b0a50",
+   "title": "云南省人民代表大会法制委员会关于《昆明市人民代表大会常务委员会关于废止和修改〈昆明市九乡风景名胜区保护条例〉等13件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127d55da0145a",
+   "title": "昆明市再生资源回收管理条例"
+  },
+  {
+   "bbbs": "ff80808175265dd401756d9807443acd",
+   "title": "昆明市爱国卫生工作条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016b918c6d1a2741",
+   "title": "昆明市城镇绿化条例"
+  },
+  {
+   "bbbs": "ff8081819aedd494019b06e7af5d2e30",
+   "title": "昆明市城镇排水与污水处理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d4d5bc13dd",
+   "title": "昆明市石林风景名胜区保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d7f08d16ea",
+   "title": "昆明市河道管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e605a42522",
+   "title": "昆明市九乡风景名胜区保护条例"
+  },
+  {
+   "bbbs": "ff8081818c24e05b018caa12531f1738",
+   "title": "昆明市机动车排气污染防治条例"
+  },
+  {
+   "bbbs": "ff80808175265dd40176840c4c820342",
+   "title": "昆明市大气污染防治条例"
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170c1f9e0ce7fe9",
+   "title": "昆明市城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaddbdb26e18",
+   "title": "昆明市清水海保护条例"
+  },
+  {
+   "bbbs": "ff80818188321ae1018846744e552dff",
+   "title": "昆明市生活垃圾管理条例"
+  },
+  {
+   "bbbs": "ff808181a0bc9b0a01a1394dca811866",
+   "title": "昆明市轿子山国家级自然保护区条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2026-09-30",
+ "sxrq": "2026-09-30",
+ "title": "昆明市人民代表大会常务委员会关于废止和修改《昆明市九乡风景名胜区保护条例》等13件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

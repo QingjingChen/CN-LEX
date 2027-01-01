@@ -1,0 +1,113 @@
+{
+ "bbbs": "ff808181821b26290182237298e623c8",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/ea4d33cfba604d64adc90a28e3aabd3b.doc",
+  "ossWordOfdPath": "prod/20220623/ea4d33cfba604d64adc90a28e3aabd3b.ofd",
+  "ossWordOfdSize": 113852,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181821b26290182237298e623c8",
+   "title": "武汉市水土保持条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbad1fb7203d",
+   "title": "武汉市水土保持条例",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb76ef1c108f",
+   "title": "武汉市水土保持条例",
+   "gbrq": "2018-05-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280474064614",
+   "title": "武汉市水土保持条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181826bc2d001828a6ea5d90c6d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828a677c4824d3",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828a67db0924d7",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901828a6e63110cb7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828a6ec4eb0c71",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501828a6ee42e24e6",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828a6effa00c76",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001828a6f1bfc0c78",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市水土保持条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

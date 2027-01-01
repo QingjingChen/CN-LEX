@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb35eecd7ec6",
+ "ossFile": {
+  "ossWordPath": "prod/20190329/326702e8cea4443a92ac7e97b4e772f7.docx",
+  "ossWordOfdPath": "prod/20190329/326702e8cea4443a92ac7e97b4e772f7.ofd",
+  "ossWordOfdSize": 196028,
+  "ossPdfPath": "prod/20190329/a017ab5fb69743cca9a4d023c8e45603.pdf",
+  "ossPdfOfdPath": "prod/20190329/a017ab5fb69743cca9a4d023c8e45603.ofd",
+  "ossPdfOfdSize": 709229
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019300ca198d4700",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb35eecd7ec6",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2019-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d0cb05107b",
+   "title": "贵州省义务教育条例",
+   "gbrq": "2012-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2019-03-29",
+ "sxrq": "2019-03-29",
+ "title": "贵州省义务教育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

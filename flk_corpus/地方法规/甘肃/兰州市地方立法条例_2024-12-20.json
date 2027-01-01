@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f127601945e87427846ef",
+ "ossFile": {
+  "ossWordPath": "prod/20241220/f54a34f3445f4542a52206810e687341.docx",
+  "ossWordOfdPath": "prod/20241220/f54a34f3445f4542a52206810e687341.ofd",
+  "ossWordOfdSize": 158008,
+  "ossPdfPath": "prod/20241220/6bbc9d0c6f04447aadc5bf14ad158561.pdf",
+  "ossPdfOfdPath": "prod/20241220/6bbc9d0c6f04447aadc5bf14ad158561.ofd",
+  "ossPdfOfdSize": 6639392
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601945e87427846ef",
+   "title": "兰州市地方立法条例",
+   "gbrq": "2024-12-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286eb4f52ce9",
+   "title": "兰州市地方立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019469709faf6c00",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194697072dd22dc",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194697087a522e5",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194697093a822e9",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019469708e8d6bf5",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定的审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201946970a54622f1",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市地方立法条例》的决定的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会",
+ "gbrq": "2024-12-20",
+ "sxrq": "2024-12-20",
+ "title": "兰州市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

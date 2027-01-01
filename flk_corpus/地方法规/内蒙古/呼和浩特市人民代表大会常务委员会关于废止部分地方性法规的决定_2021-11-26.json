@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817dea9c18017e47f79dc31980",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/127e3ec04ec843e58295f98a5de61700.doc",
+  "ossWordOfdPath": "prod/20211126/127e3ec04ec843e58295f98a5de61700.ofd",
+  "ossWordOfdSize": 34806,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e47f7a8994a79",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e47f7fa63198c",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e47f7addc4c12",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e47f7e64c198b",
+   "title": "《呼和浩特市清真食品管理办法》议案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e47f8afb64a80",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612892f1da498f",
+   "title": "呼和浩特市民族教育条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161288e3e1a4496",
+   "title": "呼和浩特市社会市面蒙汉两种文字并用管理办法"
+  },
+  {
+   "bbbs": "4028abcc6127779301612892eb63498b",
+   "title": "呼和浩特市清真食品管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-11-26",
+ "title": "呼和浩特市人民代表大会常务委员会关于废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

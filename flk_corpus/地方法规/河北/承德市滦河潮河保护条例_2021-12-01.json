@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e00906b017e0522fa110c04",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/c96ac2dfe1224feaac7524b9566f5d41.docx",
+  "ossWordOfdPath": "prod/20211201/c96ac2dfe1224feaac7524b9566f5d41.ofd",
+  "ossWordOfdSize": 153156,
+  "ossPdfPath": "prod/20211201/cecfbbc08a32412ba71e76edc84518f8.pdf",
+  "ossPdfOfdPath": "prod/20211201/cecfbbc08a32412ba71e76edc84518f8.ofd",
+  "ossPdfOfdSize": 22426982
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e390c48164662",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e390c136b4658",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e390c3240154a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e390c1ee747ab",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2022-01-10",
+ "title": "承德市滦河潮河保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

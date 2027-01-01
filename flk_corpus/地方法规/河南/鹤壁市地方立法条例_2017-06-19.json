@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282ec8c77231",
+ "ossFile": {
+  "ossWordPath": "prod/20170619/27241e3431964d4b8bf4c939acaaab02.docx",
+  "ossWordOfdPath": "prod/20170619/27241e3431964d4b8bf4c939acaaab02.ofd",
+  "ossWordOfdSize": 122286,
+  "ossPdfPath": "prod/20170619/fa3b346c95bc49afac8b40282e38a695.pdf",
+  "ossPdfOfdPath": "prod/20170619/fa3b346c95bc49afac8b40282e38a695.ofd",
+  "ossPdfOfdSize": 2463466
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5d4b7fde4bc4fcdb35b1b4d879aa761",
+   "title": "鹤壁市人民代表大会常务委员会关于修改《鹤壁市地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f12c6b4019f444e52bc5aa4",
+   "title": "鹤壁市地方立法条例",
+   "gbrq": "2026-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282ec8c77231",
+   "title": "鹤壁市地方立法条例",
+   "gbrq": "2017-06-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤壁市人民代表大会",
+ "gbrq": "2017-06-19",
+ "sxrq": "2017-09-01",
+ "title": "鹤壁市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

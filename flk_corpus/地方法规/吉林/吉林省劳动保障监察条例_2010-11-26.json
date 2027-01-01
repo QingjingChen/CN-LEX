@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612847e98006fa",
+ "ossFile": {
+  "ossWordPath": "prod/20101126/cd67209de11947b19aa1a11b9d844c80.docx",
+  "ossWordOfdPath": "prod/20101126/cd67209de11947b19aa1a11b9d844c80.ofd",
+  "ossWordOfdSize": 117831,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "369db8660d9a4870aaae49fcc657b0ea",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省无线电管理条例》等9部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01941f61ffdc6fde",
+   "title": "吉林省劳动保障监察条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612847e98006fa",
+   "title": "吉林省劳动保障监察条例",
+   "gbrq": "2010-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2010-11-26",
+ "sxrq": null,
+ "title": "吉林省劳动保障监察条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

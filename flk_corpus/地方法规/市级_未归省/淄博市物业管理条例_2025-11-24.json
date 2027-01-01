@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819aedd63e019b356356360837",
+ "ossFile": {
+  "ossWordPath": "prod/20251124/3458ee81df2e48e3a637592234be68ee.docx",
+  "ossWordOfdPath": "prod/20251124/3458ee81df2e48e3a637592234be68ee.ofd",
+  "ossWordOfdSize": 262147,
+  "ossPdfPath": "prod/20251124/723e7fb7326249f4a34c3a79dfb7bc72.pdf",
+  "ossPdfOfdPath": "prod/20251124/723e7fb7326249f4a34c3a79dfb7bc72.ofd",
+  "ossPdfOfdSize": 11101208
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b356356360837",
+   "title": "淄博市物业管理条例",
+   "gbrq": "2025-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae136017cd9182fdd5c6a",
+   "title": "淄博市物业管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "39b158f1e64c47cd9694715f5ff2422c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0bb84f200caa486ea5deb7eed4216a74",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d1c4463f40464feb9760406e3f0ca7bd",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于修改〈淄博市物业管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "73bb985d0e7a4760982e1cc4403a4729",
+   "title": "关于《淄博市物业管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e17dc98ad80347be9c8d96049129fd3b",
+   "title": "淄博市人大法制委员会关于《淄博市物业管理条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2025-11-24",
+ "sxrq": "2025-11-24",
+ "title": "淄博市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

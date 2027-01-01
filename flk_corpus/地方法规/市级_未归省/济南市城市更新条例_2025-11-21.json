@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd494019b35511e9608c2",
+ "ossFile": {
+  "ossWordPath": "prod/20251121/b3f35bdd72d948eab955093471b985ae.docx",
+  "ossWordOfdPath": "prod/20251121/b3f35bdd72d948eab955093471b985ae.ofd",
+  "ossWordOfdSize": 167661,
+  "ossPdfPath": "prod/20251121/6c51064177904ed9a342a11977701f27.pdf",
+  "ossPdfOfdPath": "prod/20251121/6c51064177904ed9a342a11977701f27.ofd",
+  "ossPdfOfdSize": 4418559
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e0d456058b8249d09d943add758e6302",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "675a75fbf3d04baeb51a9dcfce54958c",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市城市更新条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dad7443e66a648e3944903cc0cd326a5",
+   "title": "关于《济南市城市更新条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "939db437e3af47f191268dd44da779b2",
+   "title": "济南市人民代表大会法制委员会关于《济南市城市更新条例（草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a9325e1db1de43bcb130a401d00cd717",
+   "title": "济南市人民代表大会法制委员会关于《济南市城市更新条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2025-11-21",
+ "sxrq": "2026-01-01",
+ "title": "济南市城市更新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

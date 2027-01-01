@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844232f701857ad126be671c",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/3ee1631822504356a3bc71e98a541cbd.docx",
+  "ossWordOfdPath": "prod/20221201/3ee1631822504356a3bc71e98a541cbd.ofd",
+  "ossWordOfdSize": 156965,
+  "ossPdfPath": "prod/20221201/121a8c5212794bbebe8c22b517485c20.pdf",
+  "ossPdfOfdPath": "prod/20221201/121a8c5212794bbebe8c22b517485c20.ofd",
+  "ossPdfOfdSize": 664451
+ },
+ "xgwj": [
+  {
+   "bbbs": "70f3b23acc2643568f379d7c5f21ab85",
+   "title": "文山壮族苗族自治州人民代表大会常务委员会关于修改《文山壮族苗族自治州河道管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29cb860b529b3",
+   "title": "文山壮族苗族自治州河道管理条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f701857ad126be671c",
+   "title": "文山壮族苗族自治州河道管理条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818648e31d01864a0aee0100b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a0ab1a300ac",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a0ac8980098",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648e31d01864a0b009000b8",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "文山壮族苗族自治州人大常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "文山壮族苗族自治州河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

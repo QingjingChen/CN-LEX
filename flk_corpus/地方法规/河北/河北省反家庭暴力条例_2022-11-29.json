@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181844230ec01857622869d1410",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/47bd45958c054cf6a82f1328fe6a6b27.docx",
+  "ossWordOfdPath": "prod/20221129/47bd45958c054cf6a82f1328fe6a6b27.ofd",
+  "ossWordOfdSize": 155616,
+  "ossPdfPath": "prod/20221129/53794b92f8c541aba98bc5ee58ec2039.pdf",
+  "ossPdfOfdPath": "prod/20221129/53794b92f8c541aba98bc5ee58ec2039.ofd",
+  "ossPdfOfdSize": 938065
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fb0c01860add57720668",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860add1494065e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860add2b280661",
+   "title": " 修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff801860adcf61b01f9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2023-01-01",
+ "title": "河北省反家庭暴力条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

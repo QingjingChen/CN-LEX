@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081818a22132f018a3c4765f1093d",
+ "ossFile": {
+  "ossWordPath": "prod/20230810/0ed92a6ccc464bbe880002f286972a95.docx",
+  "ossWordOfdPath": "prod/20230810/0ed92a6ccc464bbe880002f286972a95.ofd",
+  "ossWordOfdSize": 149429,
+  "ossPdfPath": "prod/20230810/62e266808de646b9a6bfeda25f5f27c1.pdf",
+  "ossPdfOfdPath": "prod/20230810/62e266808de646b9a6bfeda25f5f27c1.ofd",
+  "ossPdfOfdSize": 717043
+ },
+ "xgwj": [
+  {
+   "bbbs": "1841982ae7ff4393ab66bd6c21b7ed5a",
+   "title": "营口市人民代表大会常务委员会关于修改《营口市河流水污染防治条例》等两部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181983199e801983f8dd105539d",
+   "title": "营口市饮用水水源保护区污染防治条例",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a3c4765f1093d",
+   "title": "营口市饮用水水源保护区污染防治条例",
+   "gbrq": "2023-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017075df57a57dd1",
+   "title": "营口市饮用水水源保护区污染防治条例",
+   "gbrq": "2019-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612813b4775448",
+   "title": "营口市饮用水水源保护区污染防治条例",
+   "gbrq": "2016-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b941909553590",
+   "title": "营口市人大常委会关于修改营口市文明行为促进条例等三部地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c96cd8c8023bc",
+   "title": "营口市人民代表大会常务委员会关于修改《营口市文明行为促进条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9418e46c0da0",
+   "title": "关于修改《营口市文明行为促进条例》等三部地方性法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9418fa90358a",
+   "title": "《营口市人民代表大会常务委员会关于修改营口市文明行为促进条例等三部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b9418f0d43588",
+   "title": "《营口市人民代表大会常务委员会关于修改营口市文明行为促进条例等三部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b941913be3591",
+   "title": "关于修改《营口市文明行为促进条例》等三部地方性法规的决定审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "营口市人民代表大会常务委员会",
+ "gbrq": "2023-08-10",
+ "sxrq": "2023-08-10",
+ "title": "营口市饮用水水源保护区污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

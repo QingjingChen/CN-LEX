@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818199e72d6e019a520b7f9e1c09",
+ "ossFile": {
+  "ossWordPath": "prod/20250930/8cc32b650a424786be490eb3f04b4200.docx",
+  "ossWordOfdPath": "prod/20250930/8cc32b650a424786be490eb3f04b4200.ofd",
+  "ossWordOfdSize": 145507,
+  "ossPdfPath": "prod/20250930/faa67722a6d044138edf7ce99942e92c.PDF",
+  "ossPdfOfdPath": "prod/20250930/faa67722a6d044138edf7ce99942e92c.ofd",
+  "ossPdfOfdSize": 5386149
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a520b7f9e1c09",
+   "title": "江苏省文物保护条例",
+   "gbrq": "2025-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288d18a5437c",
+   "title": "江苏省文物保护条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cda8e10db3",
+   "title": "江苏省文物保护条例",
+   "gbrq": "2003-10-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019aa59821ce3c98",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa597c8573c85",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa59848423ca4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019aa59834d13c9e",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省高速公路条例》等四件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-09-30",
+ "sxrq": "2025-09-30",
+ "title": "江苏省文物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

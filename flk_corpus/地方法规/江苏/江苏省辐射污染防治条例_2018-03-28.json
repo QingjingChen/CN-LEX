@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0632d8d7a85",
+ "ossFile": {
+  "ossWordPath": "prod/20180328/b5b44e82cbb149ccb5e40994b57cbcc6.doc",
+  "ossWordOfdPath": "prod/20180328/b5b44e82cbb149ccb5e40994b57cbcc6.ofd",
+  "ossWordOfdSize": 155792,
+  "ossPdfPath": "prod/20180328/177f78a62d574c5eb39509e66db776a9.PDF",
+  "ossPdfOfdPath": "prod/20180328/177f78a62d574c5eb39509e66db776a9.ofd",
+  "ossPdfOfdSize": 12010402
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06bb6d4c13901",
+   "title": "江苏省辐射污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0632d8d7a85",
+   "title": "江苏省辐射污染防治条例",
+   "gbrq": "2018-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c6e76207bb",
+   "title": "江苏省辐射污染防治条例",
+   "gbrq": "2007-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-03-28",
+ "sxrq": "2018-05-01",
+ "title": "江苏省辐射污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

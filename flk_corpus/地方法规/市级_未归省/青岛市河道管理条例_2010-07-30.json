@@ -1,0 +1,48 @@
+{
+ "bbbs": "4028abcc61277793016127d6051f1508",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/a378c840270b41ce8e705ba8efd34a41.docx",
+  "ossWordOfdPath": "prod/20100730/a378c840270b41ce8e705ba8efd34a41.ofd",
+  "ossWordOfdSize": 150983,
+  "ossPdfPath": "prod/20100730/a36362920be74c00847a56a419d19ee3.pdf",
+  "ossPdfOfdPath": "prod/20100730/a36362920be74c00847a56a419d19ee3.ofd",
+  "ossPdfOfdSize": 4787760
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0235260065cfa",
+   "title": "青岛市河道管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017187160db46313",
+   "title": "青岛市河道管理条例",
+   "gbrq": "2020-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb39e3317f91",
+   "title": "青岛市河道管理条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d6051f1508",
+   "title": "青岛市河道管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": "2010-10-01",
+ "title": "青岛市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

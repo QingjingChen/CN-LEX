@@ -1,0 +1,87 @@
+{
+ "bbbs": "ff8081817bbfca98017bc00b5ea3009c",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/282e62b8d4ee4ea0abf8d851d0a105fe.docx",
+  "ossWordOfdPath": "prod/20210331/282e62b8d4ee4ea0abf8d851d0a105fe.ofd",
+  "ossWordOfdSize": 156449,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05c04d1172318",
+   "title": "湖南省南岳衡山风景名胜区保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bbfca98017bc00b5ea3009c",
+   "title": "湖南省南岳衡山风景名胜区保护条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176937cb0a02446",
+   "title": "湖南省南岳衡山风景名胜区保护条例",
+   "gbrq": "2020-06-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9692e825301693387ae440ca0",
+   "title": "湖南省南岳衡山风景名胜区保护条例",
+   "gbrq": "2018-07-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288a262340e8",
+   "title": "湖南省南岳风景名胜区保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c0cb1a4a11f52",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c0cb1a6031f5a",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c0cb19fda1f50",
+   "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c0cb19dc61f30",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省南岳衡山风景名胜区保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

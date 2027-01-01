@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127dbc9fb1a99",
+ "ossFile": {
+  "ossWordPath": "prod/20150731/593fbfb59efb4e0c9b0ea530435b5bf4.docx",
+  "ossWordOfdPath": "prod/20150731/593fbfb59efb4e0c9b0ea530435b5bf4.ofd",
+  "ossWordOfdSize": 117354,
+  "ossPdfPath": "prod/20150731/4875b4f52be04f6c916b342db626b2d1.pdf",
+  "ossPdfOfdPath": "prod/20150731/4875b4f52be04f6c916b342db626b2d1.ofd",
+  "ossPdfOfdSize": 190541
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c98f0018d116da97d165e",
+   "title": "贵州省农业机械管理条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300df60d706fd",
+   "title": "贵州省农业机械管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dbc9fb1a99",
+   "title": "贵州省农业机械管理条例",
+   "gbrq": "2015-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2015-07-31",
+ "sxrq": null,
+ "title": "贵州省农业机械管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

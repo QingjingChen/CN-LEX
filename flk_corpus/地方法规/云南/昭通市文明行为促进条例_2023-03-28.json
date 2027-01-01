@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818774f54101878e0df93a4691",
+ "ossFile": {
+  "ossWordPath": "prod/20230328/5930d8da59084e5f9f99178d2c33f363.docx",
+  "ossWordOfdPath": "prod/20230328/5930d8da59084e5f9f99178d2c33f363.ofd",
+  "ossWordOfdSize": 212111,
+  "ossPdfPath": "prod/20230328/e4536318951e427a8d761dbe1abeb1e9.pdf",
+  "ossPdfOfdPath": "prod/20230328/e4536318951e427a8d761dbe1abeb1e9.ofd",
+  "ossPdfOfdSize": 395877
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c49e2212edd4186b48e94c36de122bc",
+   "title": "昭通市人民代表大会常务委员会关于修改《昭通市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2ba2341c44c09",
+   "title": "昭通市文明行为促进条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818774f54101878e0df93a4691",
+   "title": "昭通市文明行为促进条例",
+   "gbrq": "2023-03-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187ac45dd32722f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa8da62d015a",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa8dce69015f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187ac45a9ff3c05",
+   "title": "报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187aa8e03170167",
+   "title": "云常备〔2023〕258号  总第3号昭通市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昭通市人民代表大会常务委员会",
+ "gbrq": "2023-03-28",
+ "sxrq": "2023-05-01",
+ "title": "昭通市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

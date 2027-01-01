@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181798d3c3b01799dda1b350cdf",
+ "ossFile": {
+  "ossWordPath": "prod/20210425/748dad9633a84048b917645deba47abd.doc",
+  "ossWordOfdPath": "prod/20210425/748dad9633a84048b917645deba47abd.ofd",
+  "ossWordOfdSize": 138019,
+  "ossPdfPath": "prod/20210425/18fa0b468da44ee182a1019710f68f1a.pdf",
+  "ossPdfOfdPath": "prod/20210425/18fa0b468da44ee182a1019710f68f1a.ofd",
+  "ossPdfOfdSize": 3017622
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8b4320179da0a431b20bf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179da0a049520b7",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da0a2d6855f6",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da0a1dde2055",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da0a4be95600",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天水市人民代表大会常务委员会",
+ "gbrq": "2021-04-25",
+ "sxrq": "2021-08-01",
+ "title": "天水市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

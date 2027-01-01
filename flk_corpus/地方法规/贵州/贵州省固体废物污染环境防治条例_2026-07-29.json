@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff54ab801a05ad3bfea4f38",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/90d31fab6c694e24afdc6739dfd147d7.docx",
+  "ossWordOfdPath": "prod/20260729/90d31fab6c694e24afdc6739dfd147d7.ofd",
+  "ossWordOfdSize": 185261,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ad3bfea4f38",
+   "title": "贵州省固体废物污染环境防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181989c88400198a7d204b60e8b",
+   "title": "贵州省固体废物污染环境防治条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0192b3280e7e75d8",
+   "title": "贵州省固体废物污染环境防治条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178443e29f0626a",
+   "title": "贵州省固体废物污染环境防治条例",
+   "gbrq": "2020-12-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c7f52e55b01c481ab80514f89d6733b6",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c12c881fbdaf42d69bd55f65f28f08e5",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0726b35946f24efebb7ddb3e94018128",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "518ecdcf428d418a9b7b5fbac90a40ed",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省固体废物污染环境防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

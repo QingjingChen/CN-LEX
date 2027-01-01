@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a06bbae774391a",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/e64ce0bb87ea4f469d6507895a3d7015.docx",
+  "ossWordOfdPath": "prod/20260731/e64ce0bb87ea4f469d6507895a3d7015.ofd",
+  "ossWordOfdSize": 187366,
+  "ossPdfPath": "prod/20260731/82f2c57b9d2c484da35cc918d520a682.PDF",
+  "ossPdfOfdPath": "prod/20260731/82f2c57b9d2c484da35cc918d520a682.ofd",
+  "ossPdfOfdSize": 7790347
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06bbae774391a",
+   "title": "江苏省洪泽湖保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd9859b01804af657d8487e",
+   "title": "江苏省洪泽湖保护条例",
+   "gbrq": "2022-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1ce23e88ac2d4428a36b3c693c181bbf",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed4d6985218f4170ab1b60b0aecb83f8",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "98e7f84108524e07af2fa837cea41628",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e49235fbe69c4ea4ab5ba36d9897264f",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0adee977639a45f392c2cfb97daf81f3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省洪泽湖保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

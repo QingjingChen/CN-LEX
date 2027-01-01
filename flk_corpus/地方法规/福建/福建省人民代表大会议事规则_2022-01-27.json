@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817e9b2546017ef713b6d219a5",
+ "ossFile": {
+  "ossWordPath": "prod/20220127/2a223be291304170ba0a791b9e07f37d.doc",
+  "ossWordOfdPath": "prod/20220127/2a223be291304170ba0a791b9e07f37d.ofd",
+  "ossWordOfdSize": 146500,
+  "ossPdfPath": "prod/20220127/25885d50125348919474b6a6b96867ae.pdf",
+  "ossPdfOfdPath": "prod/20220127/25885d50125348919474b6a6b96867ae.ofd",
+  "ossPdfOfdSize": 284656
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b2546017ef713b6d219a5",
+   "title": "福建省人民代表大会议事规则",
+   "gbrq": "2022-01-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285634bf158c",
+   "title": "福建省人民代表大会议事规则",
+   "gbrq": "2009-01-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fb08c4c8d00e2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb08c5a6524a5",
+   "title": "关于《福建省人民代表大会议事规则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fb08c52a424a1",
+   "title": "关于《福建省人民代表大会议事规则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会",
+ "gbrq": "2022-01-27",
+ "sxrq": "2022-01-27",
+ "title": "福建省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

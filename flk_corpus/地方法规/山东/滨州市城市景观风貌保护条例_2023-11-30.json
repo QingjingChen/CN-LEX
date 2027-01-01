@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24df58018caf43c8300289",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/d2cfd63cf384440b80090c4d3d2c4df4.docx",
+  "ossWordOfdPath": "prod/20231130/d2cfd63cf384440b80090c4d3d2c4df4.ofd",
+  "ossWordOfdSize": 137439,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cd372c0ba38e0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd373215b3943",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市城市景观风貌保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd372e79238e3",
+   "title": "关于《滨州市城市景观风貌保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd3730e813940",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市城市景观风貌保护条例（草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd372fa50393e",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市城市景观风貌保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "滨州市城市景观风貌保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

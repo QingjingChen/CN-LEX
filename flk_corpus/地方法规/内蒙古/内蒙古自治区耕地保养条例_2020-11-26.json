@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817b63b895017b7b1475e9440b",
+ "ossFile": {
+  "ossWordPath": "prod/20201126/9dff266e546c4e78bf6e4a12e178ea1d.doc",
+  "ossWordOfdPath": "prod/20201126/9dff266e546c4e78bf6e4a12e178ea1d.ofd",
+  "ossWordOfdSize": 113165,
+  "ossPdfPath": "prod/20201126/eb8968c9301e490799d30052dbe500ac.pdf",
+  "ossPdfOfdPath": "prod/20201126/eb8968c9301e490799d30052dbe500ac.ofd",
+  "ossPdfOfdSize": 248771
+ },
+ "xgwj": [
+  {
+   "bbbs": "8c04ce451f1445339161fb1de9969f2a",
+   "title": "内蒙古自治区人民代表大会常务委员会关于废止《内蒙古自治区地质环境保护条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b63b895017b7b1475e9440b",
+   "title": "内蒙古自治区耕地保养条例",
+   "gbrq": "2020-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e5940d24a4",
+   "title": "内蒙古自治区耕地保养条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ba965c4017baa1e2e510144",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ba96826017baa1e3d4f0144",
+   "title": "4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ba96826017baa1e38cd013e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ba965c4017baa1e3b2f0149",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2020-11-26",
+ "sxrq": "2020-11-26",
+ "title": "内蒙古自治区耕地保养条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

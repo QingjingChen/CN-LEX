@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e9b2546017ea530a5577ea3",
+ "ossFile": {
+  "ossWordPath": "prod/20220125/9a4b965724574c3f981191c3588d02b8.docx",
+  "ossWordOfdPath": "prod/20220125/9a4b965724574c3f981191c3588d02b8.ofd",
+  "ossWordOfdSize": 165538,
+  "ossPdfPath": "prod/20220125/21fe02480f1244648fbdd9d218071ee6.pdf",
+  "ossPdfOfdPath": "prod/20220125/21fe02480f1244648fbdd9d218071ee6.ofd",
+  "ossPdfOfdSize": 692295
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fbac6b5fe14d0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eddaddd24049e",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eddadefa304a3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017eddade2e2047f",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2022-01-25",
+ "sxrq": "2022-03-01",
+ "title": "丽江市旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

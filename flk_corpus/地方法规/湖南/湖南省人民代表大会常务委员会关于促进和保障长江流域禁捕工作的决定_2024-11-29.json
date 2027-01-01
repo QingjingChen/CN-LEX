@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760193f26412d94c92",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/7ebf3dd8c3544c67860b3f23de34b4f1.docx",
+  "ossWordOfdPath": "prod/20241129/7ebf3dd8c3544c67860b3f23de34b4f1.ofd",
+  "ossWordOfdSize": 94416,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193f26412d94c92",
+   "title": "湖南省人民代表大会常务委员会关于促进和保障长江流域禁捕工作的决定",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817ddb1774017ddc28ef2a030c",
+   "title": "湖南省人民代表大会常务委员会关于促进和保障长江流域禁捕工作的决定",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c6c8edcbcf3b4749ae257261296d3345",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第40号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8096050256004c1aa0c21b57394545e4",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd6ece2abd6c4743b6c6146585e6de4c",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4fd3814de9a74397a29f7fd83b8d2f01",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9850c64e1c746cb86745aac37b708e0",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2024-11-29",
+ "title": "湖南省人民代表大会常务委员会关于促进和保障长江流域禁捕工作的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

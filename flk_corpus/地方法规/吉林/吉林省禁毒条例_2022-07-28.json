@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d9030184175f05e136f1",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/168d2ee22236417594c7aefbe084657b.doc",
+  "ossWordOfdPath": "prod/20220728/168d2ee22236417594c7aefbe084657b.ofd",
+  "ossWordOfdSize": 156063,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101842c106a2810d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818412572101842c104d8b10d1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842c103ef31189",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842c102e8d1186",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-09-01",
+ "title": "吉林省禁毒条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

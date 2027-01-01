@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282bdf1d6ee7",
+ "ossFile": {
+  "ossWordPath": "prod/20170428/60f244dbf283443883c21f25e7c5adf7.doc",
+  "ossWordOfdPath": "prod/20170428/60f244dbf283443883c21f25e7c5adf7.ofd",
+  "ossWordOfdSize": 200051,
+  "ossPdfPath": "prod/20170428/3b866238071444a3abd1e58b4c78d983.pdf",
+  "ossPdfOfdPath": "prod/20170428/3b866238071444a3abd1e58b4c78d983.ofd",
+  "ossPdfOfdSize": 233684
+ },
+ "xgwj": [
+  {
+   "bbbs": "440ecf99853b461da435c82a069a5499",
+   "title": "安庆市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08a55d0ba4fc0",
+   "title": "安庆市城市管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282bdf1d6ee7",
+   "title": "安庆市城市管理条例",
+   "gbrq": "2017-04-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安庆市人民代表大会常务委员会",
+ "gbrq": "2017-04-28",
+ "sxrq": "2017-07-01",
+ "title": "安庆市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

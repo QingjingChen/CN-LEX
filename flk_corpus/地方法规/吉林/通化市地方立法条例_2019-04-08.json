@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96c128b4c016c6aa3490e050d",
+ "ossFile": {
+  "ossWordPath": "prod/20190408/8cc414df673148c2bbb3eb43c0a31e4f.doc",
+  "ossWordOfdPath": "prod/20190408/8cc414df673148c2bbb3eb43c0a31e4f.ofd",
+  "ossWordOfdSize": 160872,
+  "ossPdfPath": "prod/20190408/030712f1f6ef4915b8a4c9f6d46ff05b.pdf",
+  "ossPdfOfdPath": "prod/20190408/030712f1f6ef4915b8a4c9f6d46ff05b.ofd",
+  "ossPdfOfdSize": 4906449
+ },
+ "xgwj": [
+  {
+   "bbbs": "ee2cb99c53144857a9bee793eabc5823",
+   "title": "通化市人民代表大会常务委员会关于修改《通化市地方立法条例》等5部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a0475cbc35e46",
+   "title": "通化市地方立法条例",
+   "gbrq": "2025-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016c6aa3490e050d",
+   "title": "通化市地方立法条例",
+   "gbrq": "2019-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通化市人民代表大会",
+ "gbrq": "2019-04-08",
+ "sxrq": "2019-04-08",
+ "title": "通化市地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

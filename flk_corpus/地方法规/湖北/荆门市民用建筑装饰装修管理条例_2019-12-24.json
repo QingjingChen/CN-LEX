@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fc5ce64680db1",
+ "ossFile": {
+  "ossWordPath": "prod/20191224/060d401476934292bce22a0464f673f9.doc",
+  "ossWordOfdPath": "prod/20191224/060d401476934292bce22a0464f673f9.ofd",
+  "ossWordOfdSize": 107748,
+  "ossPdfPath": "prod/20191224/36bfa92efecb4219a87f76e3e59a9b45.pdf",
+  "ossPdfOfdPath": "prod/20191224/36bfa92efecb4219a87f76e3e59a9b45.ofd",
+  "ossPdfOfdSize": 195744
+ },
+ "xgwj": [
+  {
+   "bbbs": "586f937bdc364532b00f9f7984e4fb3e",
+   "title": "荆门市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd2739d018bfebe28172326",
+   "title": "荆门市民用建筑装饰装修管理条例",
+   "gbrq": "2023-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc5ce64680db1",
+   "title": "荆门市民用建筑装饰装修管理条例",
+   "gbrq": "2019-12-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2019-12-24",
+ "sxrq": "2020-04-01",
+ "title": "荆门市民用建筑装饰装修管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

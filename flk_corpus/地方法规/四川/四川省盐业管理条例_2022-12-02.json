@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181857bbb7601859b0db3a83e40",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/2a354234e26d48708928d4f216cdfc74.docx",
+  "ossWordOfdPath": "prod/20221202/2a354234e26d48708928d4f216cdfc74.ofd",
+  "ossWordOfdSize": 111994,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181857bbb7601859b0db3a83e40",
+   "title": "四川省盐业管理条例",
+   "gbrq": "2022-12-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612888e08a3fea",
+   "title": "四川省盐业管理条例",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185a10dbfe704d4",
+   "title": "公告（126号盐业管理条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185a10d98d40494",
+   "title": "关于《四川省盐业管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a10d830004c9",
+   "title": "四川省盐业管理条例（修订草案）的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185a10d6a0804c4",
+   "title": "关于《四川省盐业管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-01-01",
+ "title": "四川省盐业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

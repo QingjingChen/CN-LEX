@@ -1,0 +1,104 @@
+{
+ "bbbs": "ff80818181d8254f0182107ef99b27b8",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/cc43a7bc68f14e3aa284af6ff58b855d.docx",
+  "ossWordOfdPath": "prod/20220526/cc43a7bc68f14e3aa284af6ff58b855d.ofd",
+  "ossWordOfdSize": 148708,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea01821fa02950155a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c66901821f9fa9c215d8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c66901821f9ff8fd15e1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821fa0826d154c",
+   "title": "草案修改稿的修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01821fa06d62155f",
+   "title": "草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01821f9fc7fc1553",
+   "title": "草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821f9fe0c2153d",
+   "title": "自治区人大法制委员会关于《柳州市机动车停车条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214be4301821fa03e531543",
+   "title": "自治区人大法制委员会关于《柳州市机动车停车条例》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01821fa0544d155e",
+   "title": "柳州市人大常委会关于《柳州市机动车停车条例》的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c66901821fa098cc15ed",
+   "title": "草案审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "柳州市人民代表大会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-08-01",
+ "title": "柳州市机动车停车条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

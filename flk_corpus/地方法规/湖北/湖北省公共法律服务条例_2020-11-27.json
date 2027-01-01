@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80808175265dd401768cf4e96b0dd3",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/a715d108464e4ee1886a2f70d19a48c8.doc",
+  "ossWordOfdPath": "prod/20201127/a715d108464e4ee1886a2f70d19a48c8.ofd",
+  "ossWordOfdSize": 127191,
+  "ossPdfPath": "prod/20201127/d0bfbd1aba4f4d5683db57bda1f0e598.pdf",
+  "ossPdfOfdPath": "prod/20201127/d0bfbd1aba4f4d5683db57bda1f0e598.ofd",
+  "ossPdfOfdSize": 3249406
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818234d9ee018248e2e4e90919",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248e311b728d5",
+   "title": "关于《湖北省公共法律服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248e2fb460922",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省公共法律服务条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248e2b28d28d0",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省公共法律服务条例(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248e327850927",
+   "title": "湖北省人民代表大会监察和司法委员会关于《湖北省公共法律服务条例（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248e33d190920",
+   "title": "湖北省人民政府关于提请审议《湖北省公共法律服务条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-03-01",
+ "title": "湖北省公共法律服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

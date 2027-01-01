@@ -1,0 +1,95 @@
+{
+ "bbbs": "ff8081819ff54a6401a06bc55f8a164b",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/022b7db6c5d94aec867e13a47fa340aa.docx",
+  "ossWordOfdPath": "prod/20260731/022b7db6c5d94aec867e13a47fa340aa.ofd",
+  "ossWordOfdSize": 164518,
+  "ossPdfPath": "prod/20260731/a11e7112bd364ea79bd1949c769514ea.PDF",
+  "ossPdfOfdPath": "prod/20260731/a11e7112bd364ea79bd1949c769514ea.ofd",
+  "ossPdfOfdSize": 5585422
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bc55f8a164b",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174915f360174a065de1508bd",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2020-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd6cd142a10",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2018-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288e89f844de",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c64bcf071c",
+   "title": "江苏省野生动物保护条例",
+   "gbrq": "2012-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "25605499844f4b9496cf5171513d69bf",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60d3163c31144f23b8550563767deb34",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "915cbec991d64789b6c029c10bfb81ee",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a929c9f617e04af5b2c178a93e401d39",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36eb44f5de7a4f46931b90d50f48cd6e",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省野生动物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

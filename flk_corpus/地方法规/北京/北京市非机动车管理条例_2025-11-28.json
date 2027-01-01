@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ae8b564019aed97bf5838b2",
+ "ossFile": {
+  "ossWordPath": "prod/20251128/feb4269694964fbb8aedbe6298357b87.docx",
+  "ossWordOfdPath": "prod/20251128/feb4269694964fbb8aedbe6298357b87.ofd",
+  "ossWordOfdSize": 197678,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ae8b564019aed97bf5838b2",
+   "title": "北京市非机动车管理条例",
+   "gbrq": "2025-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd016733bba9dd168c",
+   "title": "北京市非机动车管理条例",
+   "gbrq": "2018-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b00f5f2c80b7a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b00f5cd0b0b6e",
+   "title": "修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b00f5b54a0b62",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b00f6056c0b80",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b00f617440b86",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2025-11-28",
+ "sxrq": "2026-05-01",
+ "title": "北京市非机动车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081713927d101718603654a5ede",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/e7200a9124f54d37aeec84059d7b159e.docx",
+  "ossWordOfdPath": "prod/20200408/e7200a9124f54d37aeec84059d7b159e.ofd",
+  "ossWordOfdSize": 178669,
+  "ossPdfPath": "prod/20200408/f2f8cfca571647c891452bc7d276419c.pdf",
+  "ossPdfOfdPath": "prod/20200408/f2f8cfca571647c891452bc7d276419c.ofd",
+  "ossPdfOfdSize": 265472
+ },
+ "xgwj": [
+  {
+   "bbbs": "6c15241b6dda447ebd98a06b91caa401",
+   "title": "黄山市人民代表大会常务委员会关于修改《黄山市住宅小区物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c296200187efe9a7667529",
+   "title": "黄山市住宅小区物业管理条例",
+   "gbrq": "2023-04-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d101718603654a5ede",
+   "title": "黄山市住宅小区物业管理条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c006d5fd57956",
+   "title": "黄山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c006daaca795c",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c006d10ce79d2",
+   "title": "关于《黄山市住宅小区物业管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c006d8b147959",
+   "title": "关于《黄山市住宅小区物业管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c006caa7079d0",
+   "title": "关于《黄山市住宅小区物业管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-07-01",
+ "title": "黄山市住宅小区物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

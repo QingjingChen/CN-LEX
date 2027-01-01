@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181844232f7018552f9185029ab",
+ "ossFile": {
+  "ossWordPath": "prod/20221125/b5feab9a7cff4ac5927a2796d3a39ff3.doc",
+  "ossWordOfdPath": "prod/20221125/b5feab9a7cff4ac5927a2796d3a39ff3.ofd",
+  "ossWordOfdSize": 209715,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181855675b3018556bd469e0025",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556bd1a68001f",
+   "title": "自治区人民政府关于《广西壮族自治区大数据发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556bd04ad001c",
+   "title": "自治区人大法制委员会关于《广西壮族自治区大数据发展条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556bce763001a",
+   "title": "自治区人大法制委员会关于《广西壮族自治区大数据发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556bd5d10002a",
+   "title": "自治区人大财政经济委员会关于《广西壮族自治区大数据发展条例（草案）》的审议报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2022-11-25",
+ "sxrq": "2023-01-01",
+ "title": "广西壮族自治区大数据发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,42 @@
+{
+ "bbbs": "4028abcc612777930161285ba30c1af4",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/09236e536ffe42e48f300294355c785b.docx",
+  "ossWordOfdPath": "prod/19700101/09236e536ffe42e48f300294355c785b.ofd",
+  "ossWordOfdSize": 163642,
+  "ossPdfPath": "prod/19700101/73bcb50da9f643a0b6e590a38b83a62c.pdf",
+  "ossPdfOfdPath": "prod/19700101/73bcb50da9f643a0b6e590a38b83a62c.ofd",
+  "ossPdfOfdSize": 290818
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601955fa519ff262a",
+   "title": "上海市公路管理条例",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081777d07c50177b3dfd88725c4",
+   "title": "上海市公路管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285ba30c1af4",
+   "title": "上海市公路管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "上海市公路管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

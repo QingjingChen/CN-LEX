@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612812686352f9",
+ "ossFile": {
+  "ossWordPath": "prod/20090321/53b94002127b4cef8509491f2d178f62.docx",
+  "ossWordOfdPath": "prod/20090321/53b94002127b4cef8509491f2d178f62.ofd",
+  "ossWordOfdSize": 181058,
+  "ossPdfPath": "prod/20090321/784b441bb8444005b80688b196a309df.pdf",
+  "ossPdfOfdPath": "prod/20090321/784b441bb8444005b80688b196a309df.ofd",
+  "ossPdfOfdSize": 3977068
+ },
+ "xgwj": [
+  {
+   "bbbs": "c74d55bce1294a308424a11b45bbb31c",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ac8c62b249d",
+   "title": "江西省就业促进条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812686352f9",
+   "title": "江西省就业促进条例",
+   "gbrq": "2009-03-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2009-03-21",
+ "sxrq": "2009-05-01",
+ "title": "江西省就业促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

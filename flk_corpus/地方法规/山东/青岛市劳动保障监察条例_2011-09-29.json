@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ea300b29a5",
+ "ossFile": {
+  "ossWordPath": "prod/20110929/c06567ec482a4c0791e00147f9e3f1ec.docx",
+  "ossWordOfdPath": "prod/20110929/c06567ec482a4c0791e00147f9e3f1ec.ofd",
+  "ossWordOfdSize": 151517,
+  "ossPdfPath": "prod/20110929/8b88864f0c334c4dbec0cc26bee20961.pdf",
+  "ossPdfOfdPath": "prod/20110929/8b88864f0c334c4dbec0cc26bee20961.ofd",
+  "ossPdfOfdSize": 5089241
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f072a2e017f39de4fe51953",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f214a63017f24b619d11d24",
+   "title": "青岛市劳动保障监察条例",
+   "gbrq": "2022-01-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ea300b29a5",
+   "title": "青岛市劳动保障监察条例",
+   "gbrq": "2011-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2011-09-29",
+ "sxrq": "2011-11-01",
+ "title": "青岛市劳动保障监察条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

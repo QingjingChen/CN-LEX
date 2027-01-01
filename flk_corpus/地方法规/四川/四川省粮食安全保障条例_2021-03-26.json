@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f880178fd7e963c4f06",
+ "ossFile": {
+  "ossWordPath": "prod/20210326/8a521c4a2367402f959da4a821405df4.docx",
+  "ossWordOfdPath": "prod/20210326/8a521c4a2367402f959da4a821405df4.ofd",
+  "ossWordOfdSize": 173032,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a636a017983c8b4e01204",
+   "title": "2 公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b017983c8b66011b9",
+   "title": "3 粮食安全保障条例（草案）的说明（一审）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b017983c8bace11c1",
+   "title": "4 关于《四川省粮食安全保障条例（草案修改稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017983c8b8f811bc",
+   "title": "5 四川省人大法制委员会关于《四川省粮食安全保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-03-26",
+ "sxrq": "2021-05-01",
+ "title": "四川省粮食安全保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

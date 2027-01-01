@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d706a815fb",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/ff928a6fb032499abd87cc58fe5a49f2.docx",
+  "ossWordOfdPath": "prod/20100917/ff928a6fb032499abd87cc58fe5a49f2.ofd",
+  "ossWordOfdSize": 138091,
+  "ossPdfPath": "prod/20100917/8d03b13065704f63bea21ed93ea745bd.pdf",
+  "ossPdfOfdPath": "prod/20100917/8d03b13065704f63bea21ed93ea745bd.ofd",
+  "ossPdfOfdSize": 294604
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601931e4c0ee416c2",
+   "title": "贵州省气象条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d706a815fb",
+   "title": "贵州省气象条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": null,
+ "title": "贵州省气象条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

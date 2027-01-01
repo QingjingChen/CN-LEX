@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181927f1276019666b4445c7e1a",
+ "ossFile": {
+  "ossWordPath": "prod/20250406/b298d117362c49a0956c3fd13881e897.docx",
+  "ossWordOfdPath": "prod/20250406/b298d117362c49a0956c3fd13881e897.ofd",
+  "ossWordOfdSize": 208142,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019666b4445c7e1a",
+   "title": "长春市市容和环境卫生管理条例",
+   "gbrq": "2025-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750aac018ef43eb9a92c2b",
+   "title": "长春市市容和环境卫生管理条例",
+   "gbrq": "2024-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288439653c69",
+   "title": "长春市市容和环境卫生管理条例",
+   "gbrq": "2017-01-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197ecbf85a86b54",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecbf57d871a9",
+   "title": "长春市人民代表大会常务委员会关于修改和废止《长春市森林资源管理条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecbf7fad71b1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ecbf8b4d6b56",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecbf90d271b9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2025-04-06",
+ "sxrq": "2025-04-06",
+ "title": "长春市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

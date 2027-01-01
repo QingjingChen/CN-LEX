@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817c92e0b4017ca1e4da4705d1",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/d0301f90c7ee47d0a24cd5131915467e.docx",
+  "ossWordOfdPath": "prod/20210930/d0301f90c7ee47d0a24cd5131915467e.ofd",
+  "ossWordOfdSize": 194335,
+  "ossPdfPath": "prod/20210930/cd4efb6da18c42688ac8425ba1dd1051.pdf",
+  "ossPdfOfdPath": "prod/20210930/cd4efb6da18c42688ac8425ba1dd1051.ofd",
+  "ossPdfOfdSize": 3456432
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd473a017ce90dc3d009ae",
+   "title": "浙江省土地管理条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd4f4a017ce90dc08c0a04",
+   "title": "关于《浙江省土地管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce90dbe9009a6",
+   "title": "关于《浙江省土地管理条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-11-01",
+ "title": "浙江省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f12760192b3073b7e186e",
+ "ossFile": {
+  "ossWordPath": "prod/20240925/5e9e3e4f0e06495fbb7d4ed23f694072.docx",
+  "ossWordOfdPath": "prod/20240925/5e9e3e4f0e06495fbb7d4ed23f694072.ofd",
+  "ossWordOfdSize": 203231,
+  "ossPdfPath": "prod/20240925/c3a1776a68954cd3a8c81347bd668262.pdf",
+  "ossPdfOfdPath": "prod/20240925/c3a1776a68954cd3a8c81347bd668262.ofd",
+  "ossPdfOfdSize": 1494567
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192fa3fe44852f3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192fa3fd01852ef",
+   "title": "关于《河北省平安建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192fa3fbd195231",
+   "title": "关于《河北省平安建设条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192fa3fa977522d",
+   "title": "关于《河北省平安建设条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-09-25",
+ "sxrq": "2024-11-01",
+ "title": "河北省平安建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081817d2837d2017d30b48c4415d2",
+ "ossFile": {
+  "ossWordPath": "prod/20211020/214944504fd944e8b53a0d12e48d6a9b.docx",
+  "ossWordOfdPath": "prod/20211020/214944504fd944e8b53a0d12e48d6a9b.ofd",
+  "ossWordOfdSize": 163675,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0a45045ff6d3c",
+   "title": "长沙市城市供水用水管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d30b48c4415d2",
+   "title": "长沙市城市供水用水管理条例",
+   "gbrq": "2021-10-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281d95d75ede",
+   "title": "长沙市城市供水用水管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d7a01d9b61285",
+   "title": "长沙市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7a01e1811289",
+   "title": "长沙市人民代表大会常务委员会关于修改《长沙市文明行为促进条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7a01c4021217",
+   "title": "湖南省人民代表大会常务委员会关于批准《长沙市人民代表大会常务委员会关于修改〈长沙市文明行为促进条例〉等六部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7a01cf80010d",
+   "title": "关于《长沙市人民代表大会常务委员会关于修改〈长沙市文明行为促进条例〉等六部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7a01c9b7010a",
+   "title": "湖南省人民代表大会法制委员会关于《长沙市人民代表大会常务委员会关于修改〈长沙市文明行为促进条例〉等六部地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长沙市人民代表大会常务委员会",
+ "gbrq": "2021-10-20",
+ "sxrq": "2021-10-20",
+ "title": "长沙市城市供水用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282f4feb72c8",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/bf43067a68ec48f8b43018922fd37540.docx",
+  "ossWordOfdPath": "prod/20171130/bf43067a68ec48f8b43018922fd37540.ofd",
+  "ossWordOfdSize": 160995,
+  "ossPdfPath": "prod/20171130/b664212ea7a746008acf1d7216d058b3.pdf",
+  "ossPdfOfdPath": "prod/20171130/b664212ea7a746008acf1d7216d058b3.ofd",
+  "ossPdfOfdSize": 935638
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fcabedc5b3b4b6788fc6c95fd629b05",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省林木种子条例》等18件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdc0dcfef3ae2",
+   "title": "江西省林木种子条例",
+   "gbrq": "2023-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191d9d536e80a6e",
+   "title": "江西省林木种子条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f4feb72c8",
+   "title": "江西省林木种子条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-01-01",
+ "title": "江西省林木种子条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

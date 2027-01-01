@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818d6a424b019053011d8807e1",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/7ce10356c2bc4442a03aba44a49ab001.docx",
+  "ossWordOfdPath": "prod/20210928/7ce10356c2bc4442a03aba44a49ab001.ofd",
+  "ossWordOfdSize": 117179,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901905301476907cf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b019053013b1f07ef",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901905301332207c7",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284b59560a32",
+   "title": "吉林省人口与计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "吉林省人民代表大会常务委员会关于修改《吉林省人口与计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181971b86bf0197c3f74a881275",
+ "ossFile": {
+  "ossWordPath": "prod/20250610/e51e616d1a5740839e5fb0a49f65896e.docx",
+  "ossWordOfdPath": "prod/20250610/e51e616d1a5740839e5fb0a49f65896e.ofd",
+  "ossWordOfdSize": 254170,
+  "ossPdfPath": "prod/20250610/8944ef28aa55443294e01d3a821b0557.PDF",
+  "ossPdfOfdPath": "prod/20250610/8944ef28aa55443294e01d3a821b0557.ofd",
+  "ossPdfOfdSize": 16358473
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197c3f74a881275",
+   "title": "徐州市住宅物业管理条例",
+   "gbrq": "2025-06-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbadfae017cc61385ab3b21",
+   "title": "徐州市住宅物业管理条例",
+   "gbrq": "2021-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197ecc0c9e76b84",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市住宅物业管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecc0ab0e71f1",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ecc0d06d6b89",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市住宅物业管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197ecc0df0d1ab4",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市住宅物业管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197ecc0d7811aaf",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市住宅物业管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2025-06-10",
+ "sxrq": "2025-06-10",
+ "title": "徐州市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a22132f018ab585f1a85581",
+ "ossFile": {
+  "ossWordPath": "prod/20230620/687507ec84294693a5f3de959f2ac05b.docx",
+  "ossWordOfdPath": "prod/20230620/687507ec84294693a5f3de959f2ac05b.ofd",
+  "ossWordOfdSize": 152353,
+  "ossPdfPath": "prod/20230620/f4c9c3b825974473810bb2768765c3e5.pdf",
+  "ossPdfOfdPath": "prod/20230620/f4c9c3b825974473810bb2768765c3e5.ofd",
+  "ossPdfOfdSize": 659033
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018abc06cc432636",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018abc06fc822652",
+   "title": "关于《上海市野生动物保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018abc0713012583",
+   "title": "上海市人民代表大会法制委员会关于《上海市野生动物保护条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018abc0729792587",
+   "title": "上海市人民代表大会法制委员会关于《上海市野生动物保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018abc074ade2589",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市野生动物保护条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-06-20",
+ "sxrq": "2023-10-01",
+ "title": "上海市野生动物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

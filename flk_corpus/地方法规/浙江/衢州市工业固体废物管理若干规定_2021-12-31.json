@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e34073e017e471babd01dbd",
+ "ossFile": {
+  "ossWordPath": "prod/20211231/42d5984029f44388894f3e3864c9d8ec.doc",
+  "ossWordOfdPath": "prod/20211231/42d5984029f44388894f3e3864c9d8ec.ofd",
+  "ossWordOfdSize": 104715,
+  "ossPdfPath": "prod/20211231/5cc1ebacbe7a4b63bd4aa8974747ea44.pdf",
+  "ossPdfOfdPath": "prod/20211231/5cc1ebacbe7a4b63bd4aa8974747ea44.ofd",
+  "ossPdfOfdSize": 2432455
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c4a17c49c2542c98e544d69c1580606",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市工业固体废物管理若干规定》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a215ab6fb81f58",
+   "title": "衢州市工业固体废物管理若干规定",
+   "gbrq": "2026-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e34073e017e471babd01dbd",
+   "title": "衢州市工业固体废物管理若干规定",
+   "gbrq": "2021-12-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e52dc28ef1dcd",
+   "title": "衢州市工业固体废物管理若干规定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e52dc0b2b4ebf",
+   "title": "衢州市工业固体废物管理若干规定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e52dc19a75041",
+   "title": "衢州市工业固体废物管理若干规定（起草说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e52dc11c91dc8",
+   "title": "关于《衢州市工业固体废物管理若干规定》等两件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2021-12-31",
+ "sxrq": "2022-05-01",
+ "title": "衢州市工业固体废物管理若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

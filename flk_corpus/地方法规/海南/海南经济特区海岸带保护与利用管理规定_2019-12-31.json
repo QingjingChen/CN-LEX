@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818180641e14018068bcb9bc6c51",
+ "ossFile": {
+  "ossWordPath": "prod/20191231/5176cfc87c43443590f4899fba9e7ee6.doc",
+  "ossWordOfdPath": "prod/20191231/5176cfc87c43443590f4899fba9e7ee6.ofd",
+  "ossWordOfdSize": 110132,
+  "ossPdfPath": "prod/20191231/4ab645a4b9e342a2901f90bb19a3d3b7.pdf",
+  "ossPdfOfdPath": "prod/20191231/4ab645a4b9e342a2901f90bb19a3d3b7.ofd",
+  "ossPdfOfdSize": 611849
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180641e14018068bcb9bc6c51",
+   "title": "海南经济特区海岸带保护与利用管理规定",
+   "gbrq": "2019-12-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285a7e3219dc",
+   "title": "海南经济特区海岸带保护与开发管理规定",
+   "gbrq": "2016-05-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb11401840e1a0e92598e",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01840e1a1c8159f3",
+   "title": "关于《海南经济特区海岸带保护与开发管理规定修正案（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01840e1a2bab59f8",
+   "title": "海南省人大法制委员会关于《海南经济特区海岸带保护与开发管理规定修正案（草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb11401840e19f54b5986",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南经济特区海岸带保护与开发管理规定修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f01840e1a01e259ed",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区海岸带保护与开发管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-12-31",
+ "sxrq": "2020-02-01",
+ "title": "海南经济特区海岸带保护与利用管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

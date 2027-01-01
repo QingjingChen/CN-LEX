@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181857bbb760185859a1ad7151d",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/6fee040bc1c043799d29e41d72898cac.docx",
+  "ossWordOfdPath": "prod/20221201/6fee040bc1c043799d29e41d72898cac.ofd",
+  "ossWordOfdSize": 185872,
+  "ossPdfPath": "prod/20221201/400c0629683c40839539b487b28e7c61.pdf",
+  "ossPdfOfdPath": "prod/20221201/400c0629683c40839539b487b28e7c61.ofd",
+  "ossPdfOfdSize": 931225
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185c4f62fc84155",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c4f607eb4165",
+   "title": "关于《天津市轨道交通运营安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c4f5f37c4162",
+   "title": "关于《天津市轨道交通运营安全条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c4f5d93f415e",
+   "title": "关于《天津市轨道交通运营安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "天津市轨道交通运营安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

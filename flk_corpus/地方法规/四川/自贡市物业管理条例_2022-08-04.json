@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364da1401837cc68df858e9",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/0209257da2d444b493fc82715ea02621.doc",
+  "ossWordOfdPath": "prod/20220804/0209257da2d444b493fc82715ea02621.ofd",
+  "ossWordOfdSize": 185900,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ddc96fabf2294ca182030beba61b4bc4",
+   "title": "自贡市人民代表大会常务委员会关于修改《自贡市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192b3293c66760a",
+   "title": "自贡市物业管理条例",
+   "gbrq": "2024-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da1401837cc68df858e9",
+   "title": "自贡市物业管理条例",
+   "gbrq": "2022-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282efc2f7267",
+   "title": "自贡市物业管理条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb68f0183d076b23b38aa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d076803a386c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d0769a4b3871",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d0768da438a1",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "自贡市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-10-01",
+ "title": "自贡市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

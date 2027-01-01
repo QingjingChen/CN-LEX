@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a143c8a1166cda",
+ "ossFile": {
+  "ossWordPath": "prod/20260922/a91e5b6b40d84b6b86b56a42af9adf62.docx",
+  "ossWordOfdPath": "prod/20260922/a91e5b6b40d84b6b86b56a42af9adf62.ofd",
+  "ossWordOfdSize": 127429,
+  "ossPdfPath": "prod/20260922/62cec1a45f774b42b43814b499fca146.pdf",
+  "ossPdfOfdPath": "prod/20260922/62cec1a45f774b42b43814b499fca146.ofd",
+  "ossPdfOfdSize": 302826
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a143c8a1166cda",
+   "title": "鹤岗市农村人居环境卫生管理条例",
+   "gbrq": "2026-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817d0e9df5017d224ca6de1b10",
+   "title": "鹤岗市农村人居环境卫生管理条例",
+   "gbrq": "2021-10-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "88ca6a27e97f4e1a824191f188541cc5",
+   "title": "鹤岗市第十七届人民代表大会常务委员会公告第20号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f8271fd4d18486489225399917df0c5",
+   "title": "鹤岗市人民代表大会常务委员会关于修改《鹤岗市饮用水水源保护条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2536f26693fb413182a5b10ff3fc7244",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29a9de6cac4a48b4a47fa86cf7f04412",
+   "title": "关于《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1bc6985d8ea4e05a8c6accf6f32a82a",
+   "title": "关于《鹤岗市人民代表大会常务委员会关于修改〈鹤岗市饮用水水源保护条例〉等五部地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤岗市人民代表大会常务委员会",
+ "gbrq": "2026-09-22",
+ "sxrq": "2026-09-22",
+ "title": "鹤岗市农村人居环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

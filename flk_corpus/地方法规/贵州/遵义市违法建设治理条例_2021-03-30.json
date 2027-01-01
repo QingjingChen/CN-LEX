@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081817c635ffe017c73732cf87185",
+ "ossFile": {
+  "ossWordPath": "prod/20210330/1b1540259c554acc870f313ad4825c6c.docx",
+  "ossWordOfdPath": "prod/20210330/1b1540259c554acc870f313ad4825c6c.ofd",
+  "ossWordOfdSize": 152066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f1566b9b344e4444a02e88b5c5b72f90",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市违法建设治理条例》等4件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c9751018d112bcf150e65",
+   "title": "遵义市违法建设治理条例",
+   "gbrq": "2023-12-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c635ffe017c73732cf87185",
+   "title": "遵义市违法建设治理条例",
+   "gbrq": "2021-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c81f4c9f176cb",
+   "title": "关于《遵义市违法建设治理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f106851fd16a6",
+   "title": "贵州省人民代表大会常务委员会关于批准《遵义市违法建设治理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c81f4e43e764b",
+   "title": "关于《遵义市违法建设治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c81f4e62e764d",
+   "title": "贵州省人民代表大会法制委员会关于《遵义市违法建设治理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c81f4e27a7649",
+   "title": "贵州省人民代表大会常务委员会关于批准《遵义市违法建设治理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c81f4d26376d2",
+   "title": "关于《遵义市违法建设治理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遵义市人民代表大会常务委员会",
+ "gbrq": "2021-03-30",
+ "sxrq": "2021-08-01",
+ "title": "遵义市违法建设治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

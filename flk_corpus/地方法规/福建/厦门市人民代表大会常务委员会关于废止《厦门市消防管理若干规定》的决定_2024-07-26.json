@@ -1,0 +1,61 @@
+{
+ "bbbs": "dc6dcee5049c47bc99459e97d691aa91",
+ "ossFile": {
+  "ossWordPath": "prod/20240726/ee726c0b83eb4b2fba07ba96420dfc4d.docx",
+  "ossWordOfdPath": "prod/20240726/ee726c0b83eb4b2fba07ba96420dfc4d.ofd",
+  "ossWordOfdSize": 32423,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf001919ceeb83c6f53",
+   "title": "公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001917eb096146320",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于废止〈厦门市消防管理若干规定〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901917eb0a8d05a39",
+   "title": "关于《厦门市人民代表大会常务委员会关于废止〈厦门市消防管理若干规定〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191b2669d1e6ced",
+   "title": "关于《福州市海上交通安全管理条例》等三部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161286a1eef28af",
+   "title": "厦门市消防管理若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2024-07-26",
+ "sxrq": "2024-07-26",
+ "title": "厦门市人民代表大会常务委员会关于废止《厦门市消防管理若干规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

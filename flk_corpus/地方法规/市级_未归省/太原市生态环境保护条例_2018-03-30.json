@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb6200722a0163ba5aba426c29",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/943470bc22ec446bbb2e98eff996cc66.doc",
+  "ossWordOfdPath": "prod/20180330/943470bc22ec446bbb2e98eff996cc66.ofd",
+  "ossWordOfdSize": 129069,
+  "ossPdfPath": "prod/20180330/4f5fa092b1ca44dd905f662ec8fe3369.pdf",
+  "ossPdfOfdPath": "prod/20180330/4f5fa092b1ca44dd905f662ec8fe3369.ofd",
+  "ossPdfOfdSize": 268925
+ },
+ "xgwj": [
+  {
+   "bbbs": "1e81cd8af5544e8ba4db1caba2b9ff23",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市晋祠泉域水资源保护条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a180a258ef1565",
+   "title": "太原市生态环境保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0163ba5aba426c29",
+   "title": "太原市生态环境保护条例",
+   "gbrq": "2018-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-05-01",
+ "title": "太原市生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

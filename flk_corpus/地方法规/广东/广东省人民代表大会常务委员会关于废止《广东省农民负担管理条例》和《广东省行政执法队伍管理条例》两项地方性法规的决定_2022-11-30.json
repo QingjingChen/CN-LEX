@@ -1,0 +1,65 @@
+{
+ "bbbs": "582a364f34b64e1bbcb7c155e44962c3",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/bfe61faa559945339467698465252b9e.docx",
+  "ossWordOfdPath": "prod/20221130/bfe61faa559945339467698465252b9e.ofd",
+  "ossWordOfdSize": 28975,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d01854cdcc7a8223d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854cdceb4f224f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854cdcfde02256",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854cdcd9a6224b",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127d7740f166e",
+   "title": "广东省农民负担管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128513ad510f9",
+   "title": "广东省行政执法队伍管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "广东省人民代表大会常务委员会关于废止《广东省农民负担管理条例》和《广东省行政执法队伍管理条例》两项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

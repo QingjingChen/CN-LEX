@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b6b5560018b6f5de979116d",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/a92e5a97c75445d198d9175a231ad6f9.docx",
+  "ossWordOfdPath": "prod/20230927/a92e5a97c75445d198d9175a231ad6f9.ofd",
+  "ossWordOfdSize": 182270,
+  "ossPdfPath": "prod/20230927/856dc09d274b4d7bbc1438b16d32a60a.pdf",
+  "ossPdfOfdPath": "prod/20230927/856dc09d274b4d7bbc1438b16d32a60a.ofd",
+  "ossPdfOfdSize": 4822856
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bc7dc00eb5164",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc7dc46d05107",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市全民健身条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc7dc14275168",
+   "title": "关于《青岛市全民健身条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bc7dc1ffc5102",
+   "title": "关于《青岛市全民健身条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bc7dc2506516d",
+   "title": "关于《青岛市全民健身条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2024-01-01",
+ "title": "青岛市全民健身条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "3804c1d7d7294b509f4886cf593d6dd3",
+ "ossFile": {
+  "ossWordPath": "prod/20261009/a6fd42d51b1c4a84bb182eb2a8dc0234.docx",
+  "ossWordOfdPath": "prod/20261009/a6fd42d51b1c4a84bb182eb2a8dc0234.ofd",
+  "ossWordOfdSize": 141190,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "a9cb75c75d03446ea1aa2959bab99cd7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "988ff14de5ed41b990c297001bfda5b7",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于修改〈厦门市环境保护条例〉等两部法规和废止〈厦门市城市供水节水条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e6c0acfa2d4f4280a7f52ed60d41d319",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改〈厦门市环境保护条例〉等两部法规和废止〈厦门市城市供水节水条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "668ff973e7bf40edb8e7d2b7ddf089fe",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebff92caf65f8",
+   "title": "厦门市城市供水节水条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4c7af34e6",
+   "title": "厦门市市容环境卫生管理条例"
+  },
+  {
+   "bbbs": "ff8081817a9a35ae017abdad3446262a",
+   "title": "厦门市环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2026-10-09",
+ "sxrq": "2026-10-09",
+ "title": "厦门市人民代表大会常务委员会关于修改《厦门市环境保护条例》等两部法规和废止《厦门市城市供水节水条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

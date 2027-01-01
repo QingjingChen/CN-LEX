@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818199e72d6e019a2d72f2ca0e68",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/2f4fe0d95e2249a8bcd394953bdf729a.docx",
+  "ossWordOfdPath": "prod/20251011/2f4fe0d95e2249a8bcd394953bdf729a.ofd",
+  "ossWordOfdSize": 135410,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3a88e4823d9d4758bdebbc1751bfec5b",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市大气污染防治条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056be4e2f335a",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a2d72f2ca0e68",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818188c8b06b01892a13ba7e4b50",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2021-08-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288645493de6",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2014-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a3330f73d512a",
+   "title": "呼和浩特市第十六届人民代表大会常务委员会公告第三十七号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a33307bc55238",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市节约用水管理条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a333121bf524f",
+   "title": "内蒙古自治区人民代表大会常务委员会关于批准《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市节约用水管理条例〉等5件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a3330e3265246",
+   "title": "关于《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市节约用水管理条例〉等5件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a3330ceb25125",
+   "title": "呼和浩特市人民代表大会法制委员会关于《呼和浩特市节约用水管理条例》等5件地方性法规（修正草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a33310c53512c",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市节约用水管理条例〉等5件地方性法规的决定》审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2025-10-11",
+ "title": "呼和浩特市城市房地产交易管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

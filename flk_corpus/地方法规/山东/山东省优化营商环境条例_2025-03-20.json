@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f1276019647f036431ef1",
+ "ossFile": {
+  "ossWordPath": "prod/20250320/e19395da68fe461fa447033ea280fd0d.docx",
+  "ossWordOfdPath": "prod/20250320/e19395da68fe461fa447033ea280fd0d.ofd",
+  "ossWordOfdSize": 205481,
+  "ossPdfPath": "prod/20250320/87a4d8cd9d6c44c1b9453705d80e4348.pdf",
+  "ossPdfOfdPath": "prod/20250320/87a4d8cd9d6c44c1b9453705d80e4348.ofd",
+  "ossPdfOfdSize": 6847928
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019647f036431ef1",
+   "title": "山东省优化营商环境条例",
+   "gbrq": "2025-03-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301758bde045b57b8",
+   "title": "山东省优化营商环境条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819879212301993bc0e2214128",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc10974413a",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a9f43059136c2",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc0ef4c412c",
+   "title": "关于《山东省优化营商环境条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bc0e9e44241",
+   "title": "山东省人大法制委员会关于《山东省人民代表大会常务委员会关于修改〈山东省优化营商环境条例〉的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc0d0e24120",
+   "title": "山东省人大法制委员会关于《山东省优化营商环境条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-03-20",
+ "sxrq": "2025-03-20",
+ "title": "山东省优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

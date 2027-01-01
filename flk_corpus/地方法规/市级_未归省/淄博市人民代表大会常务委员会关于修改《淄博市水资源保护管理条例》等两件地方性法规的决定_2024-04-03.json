@@ -1,0 +1,65 @@
+{
+ "bbbs": "89b39ed5213b4897b4864648dee5dc0a",
+ "ossFile": {
+  "ossWordPath": "prod/20240403/bfd49d2aba5a4843a0c73818b8d8f6e1.docx",
+  "ossWordOfdPath": "prod/20240403/bfd49d2aba5a4843a0c73818b8d8f6e1.ofd",
+  "ossWordOfdSize": 193783,
+  "ossPdfPath": "prod/20240403/333d6900d2a3445a855df66a78c2bc3c.pdf",
+  "ossPdfOfdPath": "prod/20240403/333d6900d2a3445a855df66a78c2bc3c.ofd",
+  "ossPdfOfdSize": 5200708
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "56bd0548df7742f5a4fa7143d320ec00",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c0c229155457439bbb0abedfd230be9f",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于修改〈淄博市水资源保护管理条例〉等两件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "94a12b5e7d8b4d8bb3d964fc6b8a2e6d",
+   "title": "关于《〈淄博市水资源保护管理条例〉等两件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9faf4cf2d44241efba8c7feaf0ef3fca",
+   "title": "淄博市人大法制委员会关于《〈淄博市水资源保护管理条例〉等两件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec09994c2046f",
+   "title": "淄博市水资源保护管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec095be3a035d",
+   "title": "淄博市市容和环境卫生管理办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2024-04-03",
+ "sxrq": "2024-04-03",
+ "title": "淄博市人民代表大会常务委员会关于修改《淄博市水资源保护管理条例》等两件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

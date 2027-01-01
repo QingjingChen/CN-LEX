@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808177e75f88017862e661750bcd",
+ "ossFile": {
+  "ossWordPath": "prod/20210225/5b9ea4154b794acab02ce0989f9ecaec.doc",
+  "ossWordOfdPath": "prod/20210225/5b9ea4154b794acab02ce0989f9ecaec.ofd",
+  "ossWordOfdSize": 116914,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eecd5538af9d4ac98f2fa2120408006d",
+   "title": "武汉市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f88017862e661750bcd",
+   "title": "武汉市艾滋病性病防治管理条例",
+   "gbrq": "2021-02-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128453c870491",
+   "title": "武汉市艾滋病性病防治管理条例",
+   "gbrq": "2015-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2021-02-25",
+ "sxrq": "2021-02-25",
+ "title": "武汉市艾滋病性病防治管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

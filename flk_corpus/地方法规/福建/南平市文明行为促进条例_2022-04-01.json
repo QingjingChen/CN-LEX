@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817fd9862501804631136936a2",
+ "ossFile": {
+  "ossWordPath": "prod/20220401/660263aaba7241cd8a8f3edfd491dfd7.docx",
+  "ossWordOfdPath": "prod/20220401/660263aaba7241cd8a8f3edfd491dfd7.ofd",
+  "ossWordOfdSize": 243228,
+  "ossPdfPath": "prod/20220401/4f03f5227cde4e09bb1bf21d211f4b1e.pdf",
+  "ossPdfOfdPath": "prod/20220401/4f03f5227cde4e09bb1bf21d211f4b1e.ofd",
+  "ossPdfOfdSize": 403372
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181804a1c5001804a47723b00f1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804a47518600e8",
+   "title": "福建省人民代表大会常务委员会关于批准《南平市文明行为促进条例和》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001804a475ee300ec",
+   "title": "关于《南平市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南平市人民代表大会常务委员会",
+ "gbrq": "2022-04-01",
+ "sxrq": "2022-06-01",
+ "title": "南平市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

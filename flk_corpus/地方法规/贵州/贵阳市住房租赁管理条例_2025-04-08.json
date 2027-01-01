@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f127601967b3ecbad1301",
+ "ossFile": {
+  "ossWordPath": "prod/20250408/04f7f199dfab4c70a85a36011779f988.docx",
+  "ossWordOfdPath": "prod/20250408/04f7f199dfab4c70a85a36011779f988.ofd",
+  "ossWordOfdSize": 139615,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf272f73369543c698321126ca271df6",
+   "title": "贵阳市人民代表大会常务委员会关于修改《贵阳市绿化条例》、《贵阳市城市轨道交通条例》、《贵阳市住房租赁管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a17c2a96db3410",
+   "title": "贵阳市住房租赁管理条例",
+   "gbrq": "2026-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601967b3ecbad1301",
+   "title": "贵阳市住房租赁管理条例",
+   "gbrq": "2025-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967b991d171468",
+   "title": "《贵阳市住房租赁管理条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967b993bd814a1",
+   "title": "贵州省人民代表大会常务委员会关于批准《贵阳市住房租赁管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967b9959ab14a5",
+   "title": "关于《贵阳市住房租赁管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967b9970b31476",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市住房租赁管理条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967b99846e1478",
+   "title": "贵州省人民代表大会法制委员会关于《贵阳市住房租赁管理条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2025-04-08",
+ "sxrq": "2025-08-01",
+ "title": "贵阳市住房租赁管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

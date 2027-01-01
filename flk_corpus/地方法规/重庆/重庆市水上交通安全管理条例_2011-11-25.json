@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128759ab03380",
+ "ossFile": {
+  "ossWordPath": "prod/20111125/394cc43c5ee04c46873f8045a0f05370.docx",
+  "ossWordOfdPath": "prod/20111125/394cc43c5ee04c46873f8045a0f05370.ofd",
+  "ossWordOfdSize": 181918,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a01842d54bac4053e",
+   "title": "重庆市水上交通安全管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128759ab03380",
+   "title": "重庆市水上交通安全管理条例",
+   "gbrq": "2011-11-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2011-11-25",
+ "sxrq": "2012-01-01",
+ "title": "重庆市水上交通安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

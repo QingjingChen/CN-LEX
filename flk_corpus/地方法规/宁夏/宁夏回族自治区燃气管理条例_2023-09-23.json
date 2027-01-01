@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818b288414018b41ed0fbd7dea",
+ "ossFile": {
+  "ossWordPath": "prod/20230923/3ccb6fd0e4224f5e888968e64b70e167.docx",
+  "ossWordOfdPath": "prod/20230923/3ccb6fd0e4224f5e888968e64b70e167.ofd",
+  "ossWordOfdSize": 202506,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b288414018b41ed0fbd7dea",
+   "title": "宁夏回族自治区燃气管理条例",
+   "gbrq": "2023-09-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283db42d7d2e",
+   "title": "宁夏回族自治区燃气管理条例",
+   "gbrq": "2015-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018b8f40ee8809a0",
+   "title": "公告（宁夏回族自治区燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b8f40b7a3099b",
+   "title": "说明（宁夏回族自治区燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b8f4092e531d8",
+   "title": "审议结果的报告（宁夏回族自治区燃气管理条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2023-09-23",
+ "sxrq": "2023-11-01",
+ "title": "宁夏回族自治区燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

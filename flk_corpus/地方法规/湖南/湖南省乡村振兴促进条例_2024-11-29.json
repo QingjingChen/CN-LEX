@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760193f26412794c91",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/af5d1e83afb14bd28c13ef36c11cf4f5.docx",
+  "ossWordOfdPath": "prod/20241129/af5d1e83afb14bd28c13ef36c11cf4f5.ofd",
+  "ossWordOfdSize": 170569,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193f26412794c91",
+   "title": "湖南省乡村振兴促进条例",
+   "gbrq": "2024-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844232f701851389009e4bef",
+   "title": "湖南省乡村振兴促进条例",
+   "gbrq": "2022-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "69d3388bb84349019d6ae75b6f860705",
+   "title": "湖南省第十四届人民代表大会常务委员会公告(第40号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0ecf5edad530451ebcf5798e3f58c289",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fceac1719de04f87abd5cb07d9c96f9d",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f52e3df66b24435e90f65170b8028f8b",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "953d1e9fdff441eaa288b6dcddf5f17b",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2024-11-29",
+ "title": "湖南省乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

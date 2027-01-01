@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612859ca46192c",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/fce0f4e8f2c84622a5e9e5c09d4d74c9.docx",
+  "ossWordOfdPath": "prod/19700101/fce0f4e8f2c84622a5e9e5c09d4d74c9.ofd",
+  "ossWordOfdSize": 123474,
+  "ossPdfPath": "prod/19700101/fd94a160618c4eb5b9103df4d5b69459.pdf",
+  "ossPdfOfdPath": "prod/19700101/fd94a160618c4eb5b9103df4d5b69459.ofd",
+  "ossPdfOfdSize": 237066
+ },
+ "xgwj": [
+  {
+   "bbbs": "fb114d034ae54477acee48f1411f47a7",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01955f2223e93f6e",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5c330018a17582f296a50",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": "2023-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612859ca46192c",
+   "title": "上海市制定地方性法规条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "上海市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

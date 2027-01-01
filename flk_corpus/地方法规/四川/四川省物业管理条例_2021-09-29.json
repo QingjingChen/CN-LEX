@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817d5567ce017d752c64da1a18",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/8b72b86f58d44bd9b9d98e7d23c8a49a.docx",
+  "ossWordOfdPath": "prod/20210929/8b72b86f58d44bd9b9d98e7d23c8a49a.ofd",
+  "ossWordOfdSize": 258167,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d5567ce017d752c64da1a18",
+   "title": "四川省物业管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa831301656afc104d07f7",
+   "title": "四川省物业管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612823925e65ae",
+   "title": "四川省物业管理条例",
+   "gbrq": "2012-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e3858d4394456",
+   "title": "第十三届第92号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3858613d457e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e385855fa457d",
+   "title": "物管条例修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e385845fa457c",
+   "title": "物管条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2022-05-01",
+ "title": "四川省物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

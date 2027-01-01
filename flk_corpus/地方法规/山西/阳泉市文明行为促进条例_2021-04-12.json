@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818179b2b3250179cab6252510f5",
+ "ossFile": {
+  "ossWordPath": "prod/20210412/06f67f0153f3424d8af909a99d51f498.docx",
+  "ossWordOfdPath": "prod/20210412/06f67f0153f3424d8af909a99d51f498.ofd",
+  "ossWordOfdSize": 179435,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1819fd8101f0d",
+   "title": "阳泉市文明行为促进条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2b3250179cab6252510f5",
+   "title": "阳泉市文明行为促进条例",
+   "gbrq": "2021-04-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179c5ca770179da945cba56f7",
+   "title": "阳泉市人大常委会公告（11号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179da9443002171",
+   "title": "山西省人大常委会批准决定（阳泉文明行为促进条例）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179da944d5321e5",
+   "title": "阳泉市文明行为促进条例起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179da9448cb56eb",
+   "title": "阳泉市文明行为促进条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2021-04-12",
+ "sxrq": "2021-05-01",
+ "title": "阳泉市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

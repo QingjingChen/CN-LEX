@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612867bbff2673",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/9b607605c80744408b85090db850aaf5.docx",
+  "ossWordOfdPath": "prod/19700101/9b607605c80744408b85090db850aaf5.ofd",
+  "ossWordOfdSize": 144482,
+  "ossPdfPath": "prod/19700101/055ec3638e5e410bbcfe480752f68880.pdf",
+  "ossPdfOfdPath": "prod/19700101/055ec3638e5e410bbcfe480752f68880.ofd",
+  "ossPdfOfdSize": 551742
+ },
+ "xgwj": [
+  {
+   "bbbs": "9387821fe580412bbc1b400cfa6f9acb",
+   "title": "抚顺市人民代表大会常务委员会关于修改《抚顺市噪声污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a262a1b02f2b84",
+   "title": "抚顺市城市环境卫生管理条例",
+   "gbrq": "2026-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612867bbff2673",
+   "title": "抚顺市城市环境卫生管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚顺市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "抚顺市城市环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

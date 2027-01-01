@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081817bc3006d017bc885e0580af0",
+ "ossFile": {
+  "ossWordPath": "prod/20210825/385381c8fc104b259badda67d1e56321.doc",
+  "ossWordOfdPath": "prod/20210825/385381c8fc104b259badda67d1e56321.ofd",
+  "ossWordOfdSize": 198578,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "62da783669fe489fb724d4d050a31255",
+   "title": "黄冈市人民代表大会常务委员会关于集中修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197c8f879f62711",
+   "title": "黄冈市养老服务促进条例",
+   "gbrq": "2025-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bc3006d017bc885e0580af0",
+   "title": "黄冈市养老服务促进条例",
+   "gbrq": "2021-08-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017bf31ac8200ac4",
+   "title": "黄冈市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf31abd5e0ab6",
+   "title": "湖北省人民代表大会常务委员会关于批准《黄冈市养老服务促进条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf31ac4d80abf",
+   "title": "黄冈市人民代表大会常务委员会关于《黄冈市养老服务促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017bf31ac0360ac9",
+   "title": "湖北省人民代表大会法制委员会关于《黄冈市养老服务促进条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf31ac2950abb",
+   "title": "湖北省人民代表大会法制委员会关于《黄冈市养老服务促进条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf31ac9ef0ac7",
+   "title": "湖北省人民代表大会常务委员会关于黄冈市人民代表大会常务委员报请批准《黄冈市养老服务促进条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017bf31acbb80aca",
+   "title": "黄冈市人民代表大会常务委员会关于报请批准《黄冈市养老服务促进条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄冈市人民代表大会常务委员会",
+ "gbrq": "2021-08-25",
+ "sxrq": "2021-11-01",
+ "title": "黄冈市养老服务促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

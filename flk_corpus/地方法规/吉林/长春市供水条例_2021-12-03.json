@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817e5817ac017e756091d82678",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/fe137a9eb2334a4aa1896ecaebc00c7a.docx",
+  "ossWordOfdPath": "prod/20211203/fe137a9eb2334a4aa1896ecaebc00c7a.ofd",
+  "ossWordOfdSize": 182218,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e5817ac017e756091d82678",
+   "title": "长春市供水条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181907350630190dd9b6ffe6cff",
+   "title": "长春市供水条例",
+   "gbrq": "2021-06-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b110130195db933d580c0c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195db93575f0cda",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195db93171a0c04",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195db936b2d0c13",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "长春市供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

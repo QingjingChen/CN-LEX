@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f09310192b8526dfe3859",
+ "ossFile": {
+  "ossWordPath": "prod/20240930/8313b07f84d64238a2c4d01679fb3e25.docx",
+  "ossWordOfdPath": "prod/20240930/8313b07f84d64238a2c4d01679fb3e25.ofd",
+  "ossWordOfdSize": 161450,
+  "ossPdfPath": "prod/20240930/05d248ade53b4218be8b71c84fbe5948.pdf",
+  "ossPdfOfdPath": "prod/20240930/05d248ade53b4218be8b71c84fbe5948.ofd",
+  "ossPdfOfdSize": 294317
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192c33c66f12c98",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c33c7b3c2c9b",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市电动自行车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c33c8ed32ca0",
+   "title": "关于《龙岩市电动自行车管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c33ca3572c9f",
+   "title": "关于《漳州市海绵城市建设管理条例》等七部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2024-09-30",
+ "sxrq": "2025-01-01",
+ "title": "龙岩市电动自行车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,118 @@
+{
+ "bbbs": "ff8081819b697220019bbf4d55775513",
+ "ossFile": {
+  "ossWordPath": "prod/20251223/0a8042b56eb048128a2e8e6a100158ae.docx",
+  "ossWordOfdPath": "prod/20251223/0a8042b56eb048128a2e8e6a100158ae.ofd",
+  "ossWordOfdSize": 217682,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1b2a34f4821449f090152371f5374010",
+   "title": "荆门市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0476854dc761d",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697220019bbf4d55775513",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2025-12-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818beaa195018bfebe265e5984",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2023-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612817676457f6",
+   "title": "荆门市城市管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0fff58d73fc84508aed70b1ac07c90ba",
+   "title": "荆门市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ef689e2439d148648fd719934c956c39",
+   "title": "荆门市人民代表大会常务委员会关于修改《荆门市城市管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ca73a469fac4a319490ee431d4b2a01",
+   "title": "湖北省人民代表大会常务委员会关于批准《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c688ebf2abba48ae88381b3c22c25b48",
+   "title": "荆门市人民代表大会常务委员会关于《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "30257a7f98d34bf1854cb30093d1a84c",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6c695fc3a9ab4aee9829406078aeba42",
+   "title": "荆门市人民代表大会常务委员会关于报请批准《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cda07b420ed441e3b6e6dff2f1300209",
+   "title": "湖北省人民代表大会法制委员会关于《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ea01e24df5db451cbb5ae0fb5b612e15",
+   "title": "湖北省人民代表大会常务委员会关于荆门市人民代表大会常务委员会报请批准《荆门市人民代表大会常务委员会关于修改〈荆门市城市管理条例〉的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆门市人民代表大会常务委员会",
+ "gbrq": "2025-12-23",
+ "sxrq": "2025-12-23",
+ "title": "荆门市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817d99a651017e24b14de7408a",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/d73b1541894c4c82b5f2fe093f5d30cd.docx",
+  "ossWordOfdPath": "prod/20211203/d73b1541894c4c82b5f2fe093f5d30cd.ofd",
+  "ossWordOfdSize": 243604,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e24b1592c418e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e24b166fc4092",
+   "title": "关于《〈山东省动物防疫条例〉等七件地方性法规修正案（草案）》和《〈山东省农业__环境保护条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b96c128b4c016e106a88be5572",
+   "title": "山东省学前教育条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128382f1077a7",
+   "title": "山东省药品使用条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128740d2631fe",
+   "title": "山东省动物防疫条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbc658d2256d",
+   "title": "山东省物业管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128147a235512",
+   "title": "山东省商品房销售条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161284af2bb09ca",
+   "title": "山东省城市房地产开发经营管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd0d0d22812",
+   "title": "山东省供热条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,73 @@
+{
+ "bbbs": "8a89467a55c542538a52bd744437da71",
+ "ossFile": {
+  "ossWordPath": "prod/20200806/2142b07f5a844ac88507530aa9872725.docx",
+  "ossWordOfdPath": "prod/20200806/2142b07f5a844ac88507530aa9872725.ofd",
+  "ossWordOfdSize": 142313,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "10dbb04bc521401d9cc8c575b7bf06d8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "46f644ce22a64414b83aa81452e2955c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f745f2d179444c09ec854ce2e8b811a",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "83d4bac91d1b485ab8601ba7998c3e00",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "84a17773f5cc48a2bbc7ea993ab100b4",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec000954b6777",
+   "title": "珠海市服务业环境管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612887792c3edc",
+   "title": "珠海市环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2020-08-06",
+ "sxrq": "2020-08-06",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海市环境保护条例》《珠海市服务业环境管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

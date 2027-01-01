@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181971b86bf0197c3b34f2c0dd6",
+ "ossFile": {
+  "ossWordPath": "prod/20250408/8a380436e6e54a0985c13b641db17d8f.docx",
+  "ossWordOfdPath": "prod/20250408/8a380436e6e54a0985c13b641db17d8f.ofd",
+  "ossWordOfdSize": 126023,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197e804e12e6a09",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197e80475927047",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197e804b7d6704c",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e804a40918fc",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e8048b7e18fa",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e804f7c01906",
+   "title": "法规的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197e8050c3c190a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "景德镇市人民代表大会常务委员会",
+ "gbrq": "2025-04-08",
+ "sxrq": "2025-05-01",
+ "title": "景德镇市瓷业文化遗产保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818188c8b06b0188d819a7203116",
+ "ossFile": {
+  "ossWordPath": "prod/20230529/bf1bcec5d4114ab5bd897edabd886680.docx",
+  "ossWordOfdPath": "prod/20230529/bf1bcec5d4114ab5bd897edabd886680.ofd",
+  "ossWordOfdSize": 144453,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c9467cafe9ba480cb02029d945720e59",
+   "title": "石嘴山市人民代表大会常务委员会关于修改《石嘴山市工业企业大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a037f8f138268e",
+   "title": "石嘴山市饮用水水源保护条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b0188d819a7203116",
+   "title": "石嘴山市饮用水水源保护条例",
+   "gbrq": "2023-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e406492310",
+   "title": "石嘴山市饮用水水源保护条例",
+   "gbrq": "2016-11-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445401898b121a801c96",
+   "title": "公告（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01898b08da821beb",
+   "title": "修改决定（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601898b0f60d7090e",
+   "title": "批准决定（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601898b1080820915",
+   "title": "说明（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c01898b0ff1861c0c",
+   "title": "审查意见的报告（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601898b12a8af0921",
+   "title": "审查情况的报告（石嘴山市饮用水水源保护条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石嘴山市人民代表大会常务委员会",
+ "gbrq": "2023-05-29",
+ "sxrq": "2023-05-29",
+ "title": "石嘴山市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

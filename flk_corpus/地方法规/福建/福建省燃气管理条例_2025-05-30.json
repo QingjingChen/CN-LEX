@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181971b897301979c95a1c86bbf",
+ "ossFile": {
+  "ossWordPath": "prod/20250530/7ab3d21f704a4402ab086dcc50da6b8d.docx",
+  "ossWordOfdPath": "prod/20250530/7ab3d21f704a4402ab086dcc50da6b8d.ofd",
+  "ossWordOfdSize": 189037,
+  "ossPdfPath": "prod/20250530/e85ab1acf12c4bbdaf384c903cb49039.pdf",
+  "ossPdfOfdPath": "prod/20250530/e85ab1acf12c4bbdaf384c903cb49039.ofd",
+  "ossPdfOfdSize": 340281
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301979c95a1c86bbf",
+   "title": "福建省燃气管理条例",
+   "gbrq": "2025-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286850992700",
+   "title": "福建省燃气管理条例",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197a9f88ba045a9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197a9f8a1ad4cad",
+   "title": "关于《福建省燃气管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197a9f8cccb4cb1",
+   "title": "关于《福建省燃气管理条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197a9f8e52445ba",
+   "title": "关于《福建省燃气管理条例（修订草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197a9f8b64145b1",
+   "title": "关于《福建省燃气管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-05-30",
+ "sxrq": "2025-11-01",
+ "title": "福建省燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

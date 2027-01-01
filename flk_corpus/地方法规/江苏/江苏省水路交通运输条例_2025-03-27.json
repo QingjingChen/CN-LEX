@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f127601967b7f46801885",
+ "ossFile": {
+  "ossWordPath": "prod/20250327/087fd51cb94e451588744444965c8e7e.docx",
+  "ossWordOfdPath": "prod/20250327/087fd51cb94e451588744444965c8e7e.ofd",
+  "ossWordOfdSize": 233357,
+  "ossPdfPath": "prod/20250327/e4d5116c4b034d1684c70b47bad6b341.PDF",
+  "ossPdfOfdPath": "prod/20250327/e4d5116c4b034d1684c70b47bad6b341.ofd",
+  "ossPdfOfdSize": 13185525
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601967b7f46801885",
+   "title": "江苏省水路交通运输条例",
+   "gbrq": "2025-03-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96a292396016a671cf08306ba",
+   "title": "江苏省水路交通运输条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967d6ec1e41900",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d6e65ec18f4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d6ed43d1904",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01967d6ee62e1908",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省动物防疫条例》等九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2025-03-27",
+ "sxrq": "2025-03-27",
+ "title": "江苏省水路交通运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5b96a292396016ae8df4f3211f6",
+ "ossFile": {
+  "ossWordPath": "prod/20190426/c314604b2e874ac38e2b8b70fe3ce20a.docx",
+  "ossWordOfdPath": "prod/20190426/c314604b2e874ac38e2b8b70fe3ce20a.ofd",
+  "ossWordOfdSize": 107763,
+  "ossPdfPath": "prod/20190426/358c9f08f4ab41a8a5d6d41f5b6940b0.pdf",
+  "ossPdfOfdPath": "prod/20190426/358c9f08f4ab41a8a5d6d41f5b6940b0.ofd",
+  "ossPdfOfdSize": 174270
+ },
+ "xgwj": [
+  {
+   "bbbs": "0f82558e04bf42beb0cb075a4c81faa8",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区注册会计师条例》等十二项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d612018f7f6f67f93ea9",
+   "title": "深圳经济特区欠薪保障条例",
+   "gbrq": "2024-05-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96a292396016ae8df4f3211f6",
+   "title": "深圳经济特区欠薪保障条例",
+   "gbrq": "2019-04-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287747af3539",
+   "title": "深圳经济特区欠薪保障条例",
+   "gbrq": "2008-04-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-04-26",
+ "sxrq": "2019-04-26",
+ "title": "深圳经济特区欠薪保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

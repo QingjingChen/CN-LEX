@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150415e0191695cebe23a08",
+ "ossFile": {
+  "ossWordPath": "prod/20240730/90a6e090e7d8430ca4e47b4cc0ad944b.docx",
+  "ossWordOfdPath": "prod/20240730/90a6e090e7d8430ca4e47b4cc0ad944b.ofd",
+  "ossWordOfdSize": 142804,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e0191695cebe23a08",
+   "title": "秦皇岛市停车场管理条例",
+   "gbrq": "2024-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c50101624b50fee71ddb",
+   "title": "秦皇岛市停车场管理条例",
+   "gbrq": "2017-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d019208db37b40ead",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01920e22d03610fa",
+   "title": "关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191dfc5ba670195",
+   "title": "关于批准《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dfc5e13e03cf",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dfc5ce2f03cc",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2024-07-30",
+ "sxrq": "2024-07-30",
+ "title": "秦皇岛市停车场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

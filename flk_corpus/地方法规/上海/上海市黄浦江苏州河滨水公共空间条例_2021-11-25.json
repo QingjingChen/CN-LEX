@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f420ac8017f4f6f8c5703a5",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/c9aeeb2f319443249c45abc84cf91e15.docx",
+  "ossWordOfdPath": "prod/20211125/c9aeeb2f319443249c45abc84cf91e15.ofd",
+  "ossWordOfdSize": 178523,
+  "ossPdfPath": "prod/20211125/c3fc3190b34a4df38487193518965b7a.pdf",
+  "ossPdfOfdPath": "prod/20211125/c3fc3190b34a4df38487193518965b7a.ofd",
+  "ossPdfOfdSize": 666181
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d8de017f6c9e3b220fc5",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6c9e34750ffe",
+   "title": "关于《上海市黄浦江苏州河滨水公共空间条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6c9e2eba0ffd",
+   "title": "上海市人民代表大会法制委员会关于《上海市黄浦江苏州河滨水公共空间条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6c9e287e0ffb",
+   "title": "上海市人民代表大会法制委员会关于《上海市黄浦江苏州河滨水公共空间条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f6c9e49261005",
+   "title": "上海市人民代表大会城市建设环境保护委员会《上海市黄浦江苏州河滨水公共空间条例（草案）》审议意见的报告)",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2022-01-01",
+ "title": "上海市黄浦江苏州河滨水公共空间条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

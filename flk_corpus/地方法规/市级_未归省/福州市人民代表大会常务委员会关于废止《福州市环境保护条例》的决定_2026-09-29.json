@@ -1,0 +1,61 @@
+{
+ "bbbs": "6311f2145da947f3a4b6e6a9708a9abc",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/3bee72b4c5dc4785be5fa9ee7bb873b2.docx",
+  "ossWordOfdPath": "prod/20260929/3bee72b4c5dc4785be5fa9ee7bb873b2.ofd",
+  "ossWordOfdSize": 34672,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4f0dee02ea364f81aa262d1b516e7daf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d02f0b80e68a48828063ffa848ad97f0",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会常务委员会关于废止〈福州市环境保护条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ede68c989584417977df193be9adcc5",
+   "title": "关于《福州市人民代表大会常务委员会关于废止〈福州市环境保护条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d2a0287eab4e4d38b385534b1a93fb94",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128615c772077",
+   "title": "福州市环境保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "福州市人民代表大会常务委员会关于废止《福州市环境保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

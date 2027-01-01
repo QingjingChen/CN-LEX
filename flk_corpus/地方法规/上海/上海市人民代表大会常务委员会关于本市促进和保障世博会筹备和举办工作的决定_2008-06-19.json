@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081819f12cba7019f36ab1eb01bb1",
+ "ossFile": {
+  "ossWordPath": "prod/20080619/8d52fe2fed8842c19a3e429c2e4c6dd9.docx",
+  "ossWordOfdPath": "prod/20080619/8d52fe2fed8842c19a3e429c2e4c6dd9.ofd",
+  "ossWordOfdSize": 77982,
+  "ossPdfPath": "prod/20080619/085e31f8664d4fffb4341fba76060f13.pdf",
+  "ossPdfOfdPath": "prod/20080619/085e31f8664d4fffb4341fba76060f13.ofd",
+  "ossPdfOfdSize": 522038
+ },
+ "xgwj": [
+  {
+   "bbbs": "6be3760f0dfc4bd0b80d365700ffac3c",
+   "title": "上海市人民代表大会常务委员会关于对部分法律性问题的决定和地方性法规解释宣告失效的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e4190ba0dd8f455cbdd3158268fafd9a",
+   "title": "上海市人民代表大会常务委员会公告〔十三届〕第二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0ad2b7e5ec9e49fea4cdf25d45a1099f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ff813dc5f2f4379827e5790bccd0a31",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2008-06-19",
+ "sxrq": "2008-06-19",
+ "title": "上海市人民代表大会常务委员会关于本市促进和保障世博会筹备和举办工作的决定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a0853d88363a3d",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/4842dc826da04704b37f5e8c975015bb.docx",
+  "ossWordOfdPath": "prod/20260812/4842dc826da04704b37f5e8c975015bb.ofd",
+  "ossWordOfdSize": 128252,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0853d88363a3d",
+   "title": "蚌埠市医疗废物管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182fddabe01831bfbc19460b8",
+   "title": "蚌埠市医疗废物管理条例",
+   "gbrq": "2022-08-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8e82e8f9a1614a069659113f62ccba5f",
+   "title": "蚌埠市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d6e1fdfe5a14008ac94af567021a452",
+   "title": "蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8121773da2294023ab290bd6d69f8288",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba2fb11e76944b62b78897a75bd7a75a",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fb12fe0bfd9840bcba1951ba53aad55e",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3dee71aa706a4a918e68c28780ce2bc4",
+   "title": "关于《蚌埠市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "蚌埠市医疗废物管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

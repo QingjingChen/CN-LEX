@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80808172b5f24f0172deb990b512f1",
+ "ossFile": {
+  "ossWordPath": "prod/20190927/d1113d965d5d4a8d9863f51ba3401564.doc",
+  "ossWordOfdPath": "prod/20190927/d1113d965d5d4a8d9863f51ba3401564.ofd",
+  "ossWordOfdSize": 108639,
+  "ossPdfPath": "prod/20190927/2f8a0648f0964bf3b64b55c6dfb751e9.pdf",
+  "ossPdfOfdPath": "prod/20190927/2f8a0648f0964bf3b64b55c6dfb751e9.ofd",
+  "ossPdfOfdSize": 166848
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818808ea8d0188b8120aab7be5",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省警务辅助人员条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907351a501909f6e8f733d2e",
+   "title": "山西省警务辅助人员条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188d322d5018928fb4cb151b3",
+   "title": "山西省警务辅助人员条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f24f0172deb990b512f1",
+   "title": "山西省警务辅助人员条例",
+   "gbrq": "2019-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d56018967f8e6fe0106",
+   "title": "《山西省警务辅助人员条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018967f8a9211443",
+   "title": "《山西省警务辅助人员条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018967f90ea21448",
+   "title": "《山西省警务辅助人员条例（草案）》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018967f8d24a14b5",
+   "title": "《山西省警务辅助人员条例（草案）》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018967f8f9ab0108",
+   "title": "关于《山西省警务辅助人员条例（草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018967f8be5c14b2",
+   "title": "关于《山西省警务辅助人员条例（草案）》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2019-09-27",
+ "sxrq": "2020-01-01",
+ "title": "山西省警务辅助人员条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817dc68c03017dda8d04571dde",
+ "ossFile": {
+  "ossWordPath": "prod/20211011/f18954b558484569a7e8bca279fcdbff.docx",
+  "ossWordOfdPath": "prod/20211011/f18954b558484569a7e8bca279fcdbff.ofd",
+  "ossWordOfdSize": 150258,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4ffbd6fee79b4d79ad432b31ca49a364",
+   "title": "宜宾市人民代表大会常务委员会关于修改《宜宾市翠屏山保护条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a04754bf1974cd",
+   "title": "宜宾市农村生活环境保护管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68c03017dda8d04571dde",
+   "title": "宜宾市农村生活环境保护管理条例",
+   "gbrq": "2021-10-11",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e38b7517f4583",
+   "title": "宜宾市农村生活环境保护管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e38b7387746bf",
+   "title": "关于批准《宜宾市农村生活环境保护管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38b744d2457f",
+   "title": "关于《宜宾市农村生活环境保护管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38b73e5e1464",
+   "title": "《宜宾市农村生活环境保护管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宜宾市人民代表大会常务委员会",
+ "gbrq": "2021-10-11",
+ "sxrq": "2022-01-01",
+ "title": "宜宾市农村生活环境保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816ea719d7016eb15757586435",
+ "ossFile": {
+  "ossWordPath": "prod/20171129/1aacd1d824964153bf09811530e35cec.doc",
+  "ossWordOfdPath": "prod/20171129/1aacd1d824964153bf09811530e35cec.ofd",
+  "ossWordOfdSize": 138765,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "94997d7da98646908bea4d7305feeea5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d4a0737df8",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2cabde30fbc",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb15757586435",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2017-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128075ef84931",
+   "title": "湖北省农业生态环境保护条例",
+   "gbrq": "2006-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2017-11-29",
+ "sxrq": "2017-11-29",
+ "title": "湖北省农业生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

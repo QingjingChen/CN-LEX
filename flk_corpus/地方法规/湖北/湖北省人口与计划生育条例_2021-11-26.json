@@ -1,0 +1,116 @@
+{
+ "bbbs": "ff8081817dc68c03017ddc2907cc23b6",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/961c41e6b50c4fd1b424eb5184d0eabb.doc",
+  "ossWordOfdPath": "prod/20211126/961c41e6b50c4fd1b424eb5184d0eabb.ofd",
+  "ossWordOfdSize": 164088,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818181eb5b8f0181f1460cdd02e1",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及公共卫生体系建设省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818160c35a0181611c94f002c9",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68c03017ddc2907cc23b6",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2021-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5fee801730f1ddc0d2804",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2020-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb2eef5091134",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285ef5751e29",
+   "title": "湖北省人口与计划生育条例",
+   "gbrq": "2016-01-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e5cb679f85375",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5cb136dd5170",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5cb68820537b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5cb68f43537e",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5cb69624519a",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5cb69ce420c9",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fb4be73bb126d",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2021-11-26",
+ "title": "湖北省人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

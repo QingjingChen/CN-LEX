@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f4841e349f",
+ "ossFile": {
+  "ossWordPath": "prod/19901231/7819f19907e74b899a10dafaf66e28e0.docx",
+  "ossWordOfdPath": "prod/19901231/7819f19907e74b899a10dafaf66e28e0.ofd",
+  "ossWordOfdSize": 40397,
+  "ossPdfPath": "prod/19901231/ec20d6a95a304fdca33db552d42927f4.pdf",
+  "ossPdfOfdPath": "prod/19901231/ec20d6a95a304fdca33db552d42927f4.ofd",
+  "ossPdfOfdSize": 18380314
+ },
+ "xgwj": [
+  {
+   "bbbs": "361443fb2b6547b181ecfe0913bb9e28",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901955f2f17835a6b",
+   "title": "上海市人民代表大会常务委员会主任会议议事规则",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4841e349f",
+   "title": "上海市人民代表大会常务委员会主任会议议事规则",
+   "gbrq": "1990-12-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "1990-12-31",
+ "sxrq": null,
+ "title": "上海市人民代表大会常务委员会主任会议议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

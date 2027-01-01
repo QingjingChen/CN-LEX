@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5ba692e7f820169c31a2e936be0",
+ "ossFile": {
+  "ossWordPath": "prod/20120112/1249b7e5a506458e828b873d9f5a8e53.docx",
+  "ossWordOfdPath": "prod/20120112/1249b7e5a506458e828b873d9f5a8e53.ofd",
+  "ossWordOfdSize": 194814,
+  "ossPdfPath": "prod/20120112/3aa78894241b4744abf31e7dd2de24af.PDF",
+  "ossPdfOfdPath": "prod/20120112/3aa78894241b4744abf31e7dd2de24af.ofd",
+  "ossPdfOfdSize": 3788934
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181927b2d1a019399b15cd24e12",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省公路条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c3c8baca3b7c",
+   "title": "江苏省公路条例",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a332fe2017a3688323f01df",
+   "title": "江苏省公路条例",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba692e7f820169c31a2e936be0",
+   "title": "江苏省公路条例",
+   "gbrq": "2012-01-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2012-01-12",
+ "sxrq": "2012-02-01",
+ "title": "江苏省公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

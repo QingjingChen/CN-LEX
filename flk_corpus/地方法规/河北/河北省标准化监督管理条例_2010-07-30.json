@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161287560e93349",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/06918d89ab58449f8f59497011e037c2.docx",
+  "ossWordOfdPath": "prod/20100730/06918d89ab58449f8f59497011e037c2.ofd",
+  "ossWordOfdSize": 127676,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "883048fb279c40869e6b9609e98e959f",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省多元化解纠纷条例》等六部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750883018ebc80771654be",
+   "title": "河北省标准化监督管理条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287560e93349",
+   "title": "河北省标准化监督管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": "2010-07-30",
+ "title": "河北省标准化监督管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

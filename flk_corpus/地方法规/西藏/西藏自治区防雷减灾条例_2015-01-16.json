@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f888a13927",
+ "ossFile": {
+  "ossWordPath": "prod/20150116/9a8a5d649fc9414a8bf854ef8eb3894e.doc",
+  "ossWordOfdPath": "prod/20150116/9a8a5d649fc9414a8bf854ef8eb3894e.ofd",
+  "ossWordOfdSize": 125098,
+  "ossPdfPath": "prod/20150116/ffcc34e7757a4c0cbf6ba7f38d39a7a5.pdf",
+  "ossPdfOfdPath": "prod/20150116/ffcc34e7757a4c0cbf6ba7f38d39a7a5.ofd",
+  "ossPdfOfdSize": 2957211
+ },
+ "xgwj": [
+  {
+   "bbbs": "03ad0a76129b42cebfb8ed47f1a72593",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区防雷减灾条例》等11件地方性法规和废止《西藏自治区地质环境管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b8973019752d9bce93297",
+   "title": "西藏自治区防雷减灾条例",
+   "gbrq": "2025-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f888a13927",
+   "title": "西藏自治区防雷减灾条例",
+   "gbrq": "2015-01-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2015-01-16",
+ "sxrq": null,
+ "title": "西藏自治区防雷减灾条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

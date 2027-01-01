@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24e05b018caf9dbed830b4",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/9be13078af97477e8a064ba13b8652e3.docx",
+  "ossWordOfdPath": "prod/20231130/9be13078af97477e8a064ba13b8652e3.ofd",
+  "ossWordOfdSize": 157827,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018ccd04f36c33a3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ccd0543fa336b",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市12345政务服务便民热线条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ccd051d0d107f",
+   "title": "关于《临沂市12345政务服务便民热线条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ccd0531373369",
+   "title": "关于《临沂市12345政务服务便民热线条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "临沂市12345政务服务便民热线条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

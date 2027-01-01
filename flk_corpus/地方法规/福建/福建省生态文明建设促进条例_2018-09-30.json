@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba65c68cf70166ce75636a0e51",
+ "ossFile": {
+  "ossWordPath": "prod/20180930/17dcd3d38063414db13eefab1084ecdc.docx",
+  "ossWordOfdPath": "prod/20180930/17dcd3d38063414db13eefab1084ecdc.ofd",
+  "ossWordOfdSize": 214595,
+  "ossPdfPath": "prod/20180930/6f590224d9124c6ab8fee520d580e6ef.pdf",
+  "ossPdfOfdPath": "prod/20180930/6f590224d9124c6ab8fee520d580e6ef.ofd",
+  "ossPdfOfdSize": 356332
+ },
+ "xgwj": [
+  {
+   "bbbs": "48283cf32e3449e4a5ec2b91d168e3eb",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省生态环境保护条例》等十五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a046bda2b8785d",
+   "title": "福建省生态文明建设促进条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166ce75636a0e51",
+   "title": "福建省生态文明建设促进条例",
+   "gbrq": "2018-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2018-09-30",
+ "sxrq": "2018-11-01",
+ "title": "福建省生态文明建设促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

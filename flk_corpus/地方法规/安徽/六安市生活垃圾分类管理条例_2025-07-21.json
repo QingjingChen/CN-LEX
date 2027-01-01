@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181987864eb01987e5b89683199",
+ "ossFile": {
+  "ossWordPath": "prod/20250721/6c079140f9b54ece8f50f9f81d914777.docx",
+  "ossWordOfdPath": "prod/20250721/6c079140f9b54ece8f50f9f81d914777.ofd",
+  "ossWordOfdSize": 129241,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "bc5622d240e74880b36a16327c6af479",
+   "title": "六安市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08a1f1bed4cb9",
+   "title": "六安市生活垃圾分类管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181987864eb01987e5b89683199",
+   "title": "六安市生活垃圾分类管理条例",
+   "gbrq": "2025-07-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a002c9fce26b6",
+   "title": "六安市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a002c272326a6",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a002c3c9726ae",
+   "title": "关于《六安市生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a002c2fd926aa",
+   "title": "关于《六安市生活垃圾分类管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a002c970c26b2",
+   "title": "关于《六安市生活垃圾分类管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六安市人民代表大会常务委员会",
+ "gbrq": "2025-07-21",
+ "sxrq": "2026-01-01",
+ "title": "六安市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

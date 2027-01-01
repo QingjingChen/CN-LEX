@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f8fb3c39a2",
+ "ossFile": {
+  "ossWordPath": "prod/20010531/50ebb1c5e67e4abeb0065d451f3ba072.docx",
+  "ossWordOfdPath": "prod/20010531/50ebb1c5e67e4abeb0065d451f3ba072.ofd",
+  "ossWordOfdSize": 95064,
+  "ossPdfPath": "prod/20010531/c9af8811e8d642dca3afd6f4593cdba2.pdf",
+  "ossPdfOfdPath": "prod/20010531/c9af8811e8d642dca3afd6f4593cdba2.ofd",
+  "ossPdfOfdSize": 83747
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb0e323545339",
+   "title": "湖北省劳动力市场管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8fb3c39a2",
+   "title": "湖北省劳动力市场管理条例",
+   "gbrq": "2001-05-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2001-05-31",
+ "sxrq": "2001-08-01",
+ "title": "湖北省劳动力市场管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

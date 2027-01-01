@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286458f12349",
+ "ossFile": {
+  "ossWordPath": "prod/20110928/8ac5dee021cd48bbb6d4c92f0e5dbb62.docx",
+  "ossWordOfdPath": "prod/20110928/8ac5dee021cd48bbb6d4c92f0e5dbb62.ofd",
+  "ossWordOfdSize": 162776,
+  "ossPdfPath": "prod/20110928/5caa2d7a6a2648c6bf9260ba2a07dacf.pdf",
+  "ossPdfOfdPath": "prod/20110928/5caa2d7a6a2648c6bf9260ba2a07dacf.ofd",
+  "ossPdfOfdSize": 6221437
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fe93264018026962564105f",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省城镇从业人员基本医疗保险条例》等二件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9834101800322ee0f7598",
+   "title": "海南省城镇从业人员基本医疗保险条例",
+   "gbrq": "2022-03-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286458f12349",
+   "title": "海南省城镇从业人员基本医疗保险条例",
+   "gbrq": "2011-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2011-09-28",
+ "sxrq": "2012-01-01",
+ "title": "海南省城镇从业人员基本医疗保险条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

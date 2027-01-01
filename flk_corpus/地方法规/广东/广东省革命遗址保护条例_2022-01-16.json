@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817fb1209d017fb5c1d5af3670",
+ "ossFile": {
+  "ossWordPath": "prod/20220116/20bcfbe9395a41038b395e73619b1176.docx",
+  "ossWordOfdPath": "prod/20220116/20bcfbe9395a41038b395e73619b1176.ofd",
+  "ossWordOfdSize": 155981,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817faa5dbe017fc0072f0506f1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fc007363306f4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fc0073ecc06f5",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fc00745b32ac2",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-01-16",
+ "sxrq": "2022-03-01",
+ "title": "广东省革命遗址保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181927f12760196adf068de39c1",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/10f1ef104d31456fa67f4e3440204756.docx",
+  "ossWordOfdPath": "prod/20250326/10f1ef104d31456fa67f4e3440204756.ofd",
+  "ossWordOfdSize": 169298,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b0196ca6e985e4a02",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196ca6e602c49f7",
+   "title": "关于《山西省乡村振兴促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196ca6e4c924989",
+   "title": "山西省人大法制委员会关于《山西省乡村振兴促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-07-01",
+ "title": "山西省乡村振兴促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5b96c128b4c016ddc6e08fd4b1f",
+ "ossFile": {
+  "ossWordPath": "prod/20190505/1645f62b41d64344b17c1a0d285eaf19.doc",
+  "ossWordOfdPath": "prod/20190505/1645f62b41d64344b17c1a0d285eaf19.ofd",
+  "ossWordOfdSize": 201160,
+  "ossPdfPath": "prod/20190505/cc16e7f0ff05495e91ccd06c3375cf8a.pdf",
+  "ossPdfOfdPath": "prod/20190505/cc16e7f0ff05495e91ccd06c3375cf8a.ofd",
+  "ossPdfOfdSize": 726153
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817af258f1017b4dcf28ea2036",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市物业管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b01894462e74d1253",
+   "title": "大连市物业管理条例",
+   "gbrq": "2023-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b14a0ad017b2e7ead9c339e",
+   "title": "大连市物业管理条例",
+   "gbrq": "2021-06-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016ddc6e08fd4b1f",
+   "title": "大连市物业管理条例",
+   "gbrq": "2019-05-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2019-05-05",
+ "sxrq": "2019-06-01",
+ "title": "大连市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

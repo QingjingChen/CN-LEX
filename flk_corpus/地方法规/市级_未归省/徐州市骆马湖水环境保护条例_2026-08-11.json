@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0807214c50f65",
+ "ossFile": {
+  "ossWordPath": "prod/20260811/46cbe64f210e4053ada4ad8d95819900.docx",
+  "ossWordOfdPath": "prod/20260811/46cbe64f210e4053ada4ad8d95819900.ofd",
+  "ossWordOfdSize": 169694,
+  "ossPdfPath": "prod/20260811/634abc08dd4941d3acf36ec488b4110c.PDF",
+  "ossPdfOfdPath": "prod/20260811/634abc08dd4941d3acf36ec488b4110c.ofd",
+  "ossPdfOfdSize": 6129786
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0807214c50f65",
+   "title": "徐州市骆马湖水环境保护条例",
+   "gbrq": "2026-08-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182ee3ce70182f18033840578",
+   "title": "徐州市骆马湖水环境保护条例",
+   "gbrq": "2022-08-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "cdb4db7a19264f07ab75637c47248744",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "182790911bc34c70906085ba14d3db1e",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a51ae71edf44555920403b843ef4875",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b31f9fdfa074b4db666b0e0d1447ced",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9b91521316eb431785eb70d38110f4e4",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2026-08-11",
+ "sxrq": "2026-08-15",
+ "title": "徐州市骆马湖水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818198a7ecd40198e456ce3a3b45",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/6434c050da8d4126a01928e145540b5c.docx",
+  "ossWordOfdPath": "prod/20250730/6434c050da8d4126a01928e145540b5c.ofd",
+  "ossWordOfdSize": 124105,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819879212301992d409d863410",
+   "title": "《陕西省机关运行保障条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01992d405f3434e9",
+   "title": "《陕西省机关运行保障条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01992d40884634f0",
+   "title": "《陕西省机关运行保障条例》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01992d40731f34ec",
+   "title": "《陕西省机关运行保障条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "陕西省机关运行保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

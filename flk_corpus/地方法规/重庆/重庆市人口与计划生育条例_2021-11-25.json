@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817dc68c03017de10e7acd2b0a",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/2a4c753608e54b1fa294799575b947e1.doc",
+  "ossWordOfdPath": "prod/20211125/2a4c753608e54b1fa294799575b947e1.ofd",
+  "ossWordOfdSize": 150278,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017de10e7acd2b0a",
+   "title": "重庆市人口与计划生育条例",
+   "gbrq": "2021-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128688f952737",
+   "title": "重庆市人口与计划生育条例",
+   "gbrq": "2016-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8ba40f017e9af6b191058c",
+   "title": "重庆市人口与计划生育条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e9af6beeb0550",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市人口与计划生育条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e9af6d7ed0553",
+   "title": "重庆市人民政府关于提请审议《重庆市人口与计划生育条例（修正草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e9af6cac70547",
+   "title": "重庆市人大法制委员会关于《重庆市人口与计划生育条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e9af6ea9c0595",
+   "title": "重庆市人大教育科学文化卫生委员会关于《重庆市人口与计划生育条例（修正草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2021-11-25",
+ "title": "重庆市人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

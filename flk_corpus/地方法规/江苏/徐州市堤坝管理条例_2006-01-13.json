@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128723464303d",
+ "ossFile": {
+  "ossWordPath": "prod/20060113/23d133d6f0c34e8a8de284febbe6e384.docx",
+  "ossWordOfdPath": "prod/20060113/23d133d6f0c34e8a8de284febbe6e384.ofd",
+  "ossWordOfdSize": 121890,
+  "ossPdfPath": "prod/20060113/b30a3e77e67840d1b5c0fda0ce6eb04f.PDF",
+  "ossPdfOfdPath": "prod/20060113/b30a3e77e67840d1b5c0fda0ce6eb04f.ofd",
+  "ossPdfOfdSize": 2455027
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f48d8de017f636440e50c3b",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017efc4b3e12741a",
+   "title": "徐州市堤坝管理条例",
+   "gbrq": "2022-01-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128723464303d",
+   "title": "徐州市堤坝管理条例",
+   "gbrq": "2006-01-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2006-01-13",
+ "sxrq": "2006-04-01",
+ "title": "徐州市堤坝管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

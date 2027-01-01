@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819f12cba7019f16932ba812fa",
+ "ossFile": {
+  "ossWordPath": "prod/20260527/4bb03d812c2145ee99f906faa6a42b82.docx",
+  "ossWordOfdPath": "prod/20260527/4bb03d812c2145ee99f906faa6a42b82.ofd",
+  "ossWordOfdSize": 199428,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819f12cba7019f16932ba812fa",
+   "title": "西藏自治区文物保护条例",
+   "gbrq": "2026-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cdb0404017cdee4ee671840",
+   "title": "西藏自治区文物保护条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec43e55591f35",
+   "title": "西藏自治区文物保护条例",
+   "gbrq": "2011-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "49fb7b87da904a4486ed3b18f1cb1f28",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99d0a6dd04bc404dac0c4807bc071e88",
+   "title": "关于《西藏自治区文物保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1f48773ec5c41fdb027d5c74acecf25",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区文物保护条例（修订草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3488caac7d6e4df08be1719d2695d64b",
+   "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区文物保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9ee8ab8015b14d05bef17fb6042897bd",
+   "title": "西藏自治区人民政府关于提请审议《西藏自治区文物保护条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会",
+ "gbrq": "2026-05-27",
+ "sxrq": "2026-09-01",
+ "title": "西藏自治区文物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

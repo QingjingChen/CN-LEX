@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817cdd483f017ce4be4c62288d",
+ "ossFile": {
+  "ossWordPath": "prod/19970629/ca364a7911c948d080de7663b84206dd.docx",
+  "ossWordOfdPath": "prod/19970629/ca364a7911c948d080de7663b84206dd.ofd",
+  "ossWordOfdSize": 133678,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817f072c99017f2a9d82921f64",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省档案工作条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cdd483f017ce4f6bda72bb9",
+   "title": "河北省档案工作条例",
+   "gbrq": "2002-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cdd483f017ce4be4c62288d",
+   "title": "河北省档案工作条例",
+   "gbrq": "1997-06-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cdd4739017ce4aa7c552176",
+   "title": "河北省档案工作条例",
+   "gbrq": "1995-11-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dad9019e70af3",
+   "title": "公告第89号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad9023540a89",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad9006d60aed",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad8ffc1b0a5f",
+   "title": "审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad902e9d0af5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "1997-06-29",
+ "sxrq": "1997-06-29",
+ "title": "河北省档案工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

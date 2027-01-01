@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817f3b2e8d017f53b35ea46337",
+ "ossFile": {
+  "ossWordPath": "prod/20211202/2a43e1549e2f4b8cbc252ff74b851871.docx",
+  "ossWordOfdPath": "prod/20211202/2a43e1549e2f4b8cbc252ff74b851871.ofd",
+  "ossWordOfdSize": 93015,
+  "ossPdfPath": "prod/20211202/999c838cf86f481b9cc2b3b50777098f.pdf",
+  "ossPdfOfdPath": "prod/20211202/999c838cf86f481b9cc2b3b50777098f.ofd",
+  "ossPdfOfdSize": 765345
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f90b222c2174f",
+   "title": "临汾市人大公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f90b1f69d1746",
+   "title": "山西省人大常委会批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017f90b2089402ee",
+   "title": "关于《临汾市国家湿地公园保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017f90b1ff3d02ec",
+   "title": "关于《临汾市国家湿地公园保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临汾市人民代表大会常务委员会",
+ "gbrq": "2021-12-02",
+ "sxrq": "2022-03-01",
+ "title": "临汾市国家湿地公园保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

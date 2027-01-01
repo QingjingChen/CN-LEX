@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e00906b017e0554dde10ded",
+ "ossFile": {
+  "ossWordPath": "prod/20211123/a5aeb5ed64604dfa9eeada657804a031.docx",
+  "ossWordOfdPath": "prod/20211123/a5aeb5ed64604dfa9eeada657804a031.ofd",
+  "ossWordOfdSize": 163084,
+  "ossPdfPath": "prod/20211123/ec6172d87f774b2bac832fc694b86a0b.pdf",
+  "ossPdfOfdPath": "prod/20211123/ec6172d87f774b2bac832fc694b86a0b.ofd",
+  "ossPdfOfdSize": 1556492
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e00906b017e0554dde10ded",
+   "title": "河北省人口与计划生育条例",
+   "gbrq": "2021-11-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287fba2c39b8",
+   "title": "河北省人口与计划生育条例",
+   "gbrq": "2016-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e392e12f8481a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e392dfd5f4814",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e392df2ad15b1",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e392de64f15ac",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e392e1d7f481c",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-11-23",
+ "sxrq": "2021-11-23",
+ "title": "河北省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

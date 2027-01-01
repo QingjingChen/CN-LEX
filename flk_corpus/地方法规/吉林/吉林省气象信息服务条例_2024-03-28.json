@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818e750aac018ef3ef81812745",
+ "ossFile": {
+  "ossWordPath": "prod/20240328/d789e13099ac4ec8b270145830c27633.docx",
+  "ossWordOfdPath": "prod/20240328/d789e13099ac4ec8b270145830c27633.ofd",
+  "ossWordOfdSize": 104408,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f097b83316a12",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f097b7e026a0f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f097b77526966",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f097b6eef6962",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2024-03-28",
+ "sxrq": "2024-05-01",
+ "title": "吉林省气象信息服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

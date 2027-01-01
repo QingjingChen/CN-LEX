@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818179faa403017a2dd315de2e90",
+ "ossFile": {
+  "ossWordPath": "prod/20210528/321775c7d2bd4cfc8a8fd9ba8a6d1ded.doc",
+  "ossWordOfdPath": "prod/20210528/321775c7d2bd4cfc8a8fd9ba8a6d1ded.ofd",
+  "ossWordOfdSize": 283465,
+  "ossPdfPath": "prod/20210528/baac1a8aef9a4557bf387bde7789bbb8.pdf",
+  "ossPdfOfdPath": "prod/20210528/baac1a8aef9a4557bf387bde7789bbb8.ofd",
+  "ossPdfOfdSize": 498913
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179faa403017a2dd315de2e90",
+   "title": "福建省食品安全条例",
+   "gbrq": "2021-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282a41636d26",
+   "title": "福建省食品安全条例",
+   "gbrq": "2017-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a3daa151e0a78",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a3daa17f40a25",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省食品安全条例》等涉及食品药品领域的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a3daa115a0a61",
+   "title": "关于《＜福建省食品安全条例＞等三项涉及食品药品安全领域的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a3daa0fa20a1b",
+   "title": "关于《＜福建省食品安全条例＞等三项涉及食品药品安全领域的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a3daa18eb0a7e",
+   "title": "关于《＜福建省食品安全条例＞等三项涉及食品药品安全领域的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-05-28",
+ "sxrq": "2021-05-28",
+ "title": "福建省食品安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

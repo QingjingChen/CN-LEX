@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817d2837d2017d46381963722b",
+ "ossFile": {
+  "ossWordPath": "prod/20210825/deb818bc45b6427589b64c08bcd74392.docx",
+  "ossWordOfdPath": "prod/20210825/deb818bc45b6427589b64c08bcd74392.ofd",
+  "ossWordOfdSize": 115330,
+  "ossPdfPath": "prod/20210825/8f56027cc1b149ff83e2a8dc8f4dc114.pdf",
+  "ossPdfOfdPath": "prod/20210825/8f56027cc1b149ff83e2a8dc8f4dc114.ofd",
+  "ossPdfOfdSize": 291400
+ },
+ "xgwj": [
+  {
+   "bbbs": "17c971f6d21c45fca648f84b5bd50169",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市市民体育健身条例》等4件地方性法规和废止《上海市酒类商品产销管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46f9bb019c5183a2a94f3b",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d46381963722b",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": "2021-08-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859674118c9",
+   "title": "上海市出版物发行管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d7e004ad014a3",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第七十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7e0041b9145a",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市出版物发行管理条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7e005a78145f",
+   "title": "关于《〈上海市出版物发行管理条例〉等3件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7e0069a814ac",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民政府关于提请审议〈上海市出版物发行管理条例〉等3件地方性法规修正案（草案）的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7e0060450351",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《上海市人民政府关于提请审议〈上海市出版物发行管理条例〉等3件地方性法规修正案（草案）的议案》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-08-25",
+ "sxrq": "2021-09-01",
+ "title": "上海市出版物发行管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

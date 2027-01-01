@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff808181842c261c0185055d2b7b78f8",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/6dd55be9ded34e079f6068b2afaaf306.docx",
+  "ossWordOfdPath": "prod/20221130/6dd55be9ded34e079f6068b2afaaf306.ofd",
+  "ossWordOfdSize": 161955,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8bf00ecde9a24aaf91f2826e0694b588",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省渔业管理条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c0185055d2b7b78f8",
+   "title": "广东省湿地保护条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176608b6b357688",
+   "title": "广东省湿地保护条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf7fbc335341",
+   "title": "广东省湿地保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612846ece4060a",
+   "title": "广东省湿地保护条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181855675b301855700bcc901ed",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818556718601855700692201bf",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b301855700e17d01f4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818556718601855700f45501d0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818556718601855700cf2e01cb",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "广东省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

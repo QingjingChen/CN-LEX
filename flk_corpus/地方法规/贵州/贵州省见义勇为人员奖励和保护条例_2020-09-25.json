@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181927f1276019300d93459473a",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/f4726cc25a904af283dfcfb479e9f862.docx",
+  "ossWordOfdPath": "prod/20200925/f4726cc25a904af283dfcfb479e9f862.ofd",
+  "ossWordOfdSize": 143640,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4a49af193a45436083ba0e4de6b24acb",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省未成年人保护条例》《贵州省民办教育促进条例》等八件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c88400198a7cdce3f0de6",
+   "title": "贵州省见义勇为人员奖励和保护条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019300d93459473a",
+   "title": "贵州省见义勇为人员奖励和保护条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d98774186f",
+   "title": "贵州省见义勇为人员奖励和保护条例",
+   "gbrq": "2015-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193151beabd6ec8",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193151b88ea6ebf",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193151c25976ed0",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193151c119b700f",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193151bfe21700b",
+   "title": "关于修改贵州省道路交通安全条例等地方性法规个别条款的决定草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "贵州省见义勇为人员奖励和保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

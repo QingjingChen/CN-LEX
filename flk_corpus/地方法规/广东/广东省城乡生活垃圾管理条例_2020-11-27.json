@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808175265dd4017660a313536c1a",
+ "ossFile": {
+  "ossWordPath": "prod/20201127/853339d10b1b4892a017d8cf586b95e2.docx",
+  "ossWordOfdPath": "prod/20201127/853339d10b1b4892a017d8cf586b95e2.ofd",
+  "ossWordOfdSize": 185783,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8bf00ecde9a24aaf91f2826e0694b588",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省渔业管理条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a210adf2910bf0",
+   "title": "广东省城乡生活垃圾管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd4017660a313536c1a",
+   "title": "广东省城乡生活垃圾管理条例",
+   "gbrq": "2020-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2020-11-27",
+ "sxrq": "2021-01-01",
+ "title": "广东省城乡生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167bbc34b8927a1",
+ "ossFile": {
+  "ossWordPath": "prod/20181010/0a1b2e59500e4a9b8cd96f122a94c100.docx",
+  "ossWordOfdPath": "prod/20181010/0a1b2e59500e4a9b8cd96f122a94c100.ofd",
+  "ossWordOfdSize": 100782,
+  "ossPdfPath": "prod/20181010/7934db7c0279487193b930f132a05d09.pdf",
+  "ossPdfOfdPath": "prod/20181010/7934db7c0279487193b930f132a05d09.ofd",
+  "ossPdfOfdSize": 225975
+ },
+ "xgwj": [
+  {
+   "bbbs": "3a446a0243be4fd49c488b795526c3b8",
+   "title": "长春市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e581772017e756455b87b26",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167bbc34b8927a1",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2018-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f7497c37c7",
+   "title": "长春市散装水泥管理条例",
+   "gbrq": "2010-08-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2018-10-10",
+ "sxrq": "2018-11-01",
+ "title": "长春市散装水泥管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e581772017e8f1efb032023",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/840fe7c247d5458196a1b0ded1031212.docx",
+  "ossWordOfdPath": "prod/20211203/840fe7c247d5458196a1b0ded1031212.ofd",
+  "ossWordOfdSize": 101074,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8eec2af6f356427d953eb606c581f4b5",
+   "title": "德阳市人民代表大会常务委员会关于修改《德阳市城市管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0424d77620cac",
+   "title": "德阳市华强沟水库饮用水水源保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e581772017e8f1efb032023",
+   "title": "德阳市华强沟水库饮用水水源保护条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee1652f9a02fa",
+   "title": "德阳市华强沟水库饮用水水源保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee164dd4f02f2",
+   "title": "关于批准《德阳市华强沟水库饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee16515f10652",
+   "title": "关于华强沟水源保护条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee165073b0647",
+   "title": "《德阳市华强沟水库饮用水水源保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "德阳市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-05-01",
+ "title": "德阳市华强沟水库饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

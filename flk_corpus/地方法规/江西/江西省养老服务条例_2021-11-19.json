@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d5567ce017d69c4afbd421e",
+ "ossFile": {
+  "ossWordPath": "prod/20211119/f7275ca7951c4281b283b9efc5f36f9e.docx",
+  "ossWordOfdPath": "prod/20211119/f7275ca7951c4281b283b9efc5f36f9e.ofd",
+  "ossWordOfdSize": 245948,
+  "ossPdfPath": "prod/20211119/8a7b48d0e3234343af4b38fe71412e68.pdf",
+  "ossPdfOfdPath": "prod/20211119/8a7b48d0e3234343af4b38fe71412e68.ofd",
+  "ossPdfOfdSize": 422637
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d5f7f94017d7ee0cecb16b5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7ee0bf22051c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f82fc017d7ee0b974163e",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d5f7f94017d7ee0ae9716ad",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d75a1e0017d7ee0d97e0524",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-11-19",
+ "sxrq": "2022-01-01",
+ "title": "江西省养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

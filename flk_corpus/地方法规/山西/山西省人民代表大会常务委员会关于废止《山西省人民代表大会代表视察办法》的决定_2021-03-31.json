@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817accaf34017ad2335310042b",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/4a9b0a0b896f47d292365bf97927535f.doc",
+  "ossWordOfdPath": "prod/20210331/4a9b0a0b896f47d292365bf97927535f.ofd",
+  "ossWordOfdSize": 21933,
+  "ossPdfPath": "prod/20210331/b8e80837b2a54b55a80c85abefd7740c.pdf",
+  "ossPdfOfdPath": "prod/20210331/b8e80837b2a54b55a80c85abefd7740c.ofd",
+  "ossPdfOfdSize": 245506
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817acc6618017ad23399ad048d",
+   "title": "山西省人民代表大会常务委员会公告（第七十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ad2339d170490",
+   "title": "山西省人民代表大会常务委员会公告（第七十八号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ad2337ee80487",
+   "title": "关于废止《山西省人民代表大会代表视察办法》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ad233967b043d",
+   "title": "关于废止《山西省人民代表大会代表视察办法》的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f5e51c3628",
+   "title": "山西省人民代表大会代表视察办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-04-01",
+ "title": "山西省人民代表大会常务委员会关于废止《山西省人民代表大会代表视察办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

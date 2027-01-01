@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818a1cb546018a2becf2b53e5e",
+ "ossFile": {
+  "ossWordPath": "prod/20230727/65418405fa6e406b93195c29b5fdd8a2.docx",
+  "ossWordOfdPath": "prod/20230727/65418405fa6e406b93195c29b5fdd8a2.ofd",
+  "ossWordOfdSize": 134937,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018a2becf2b53e5e",
+   "title": "吉林省人民代表大会常务委员会议事规则",
+   "gbrq": "2023-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017084b2bc4a0b01",
+   "title": "吉林省人民代表大会常务委员会议事规则",
+   "gbrq": "2019-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170a36b3f5d3576",
+   "title": "吉林省人民代表大会常务委员会议事规则",
+   "gbrq": "2016-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283f767c7ef3",
+   "title": "吉林省人民代表大会常务委员会议事规则",
+   "gbrq": "2011-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b65c110811998",
+   "title": "公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ca6859915058b",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省人民代表大会议事规则》等3部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b65c0e57918ba",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b65c0d2541993",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-07-27",
+ "sxrq": "2023-07-27",
+ "title": "吉林省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

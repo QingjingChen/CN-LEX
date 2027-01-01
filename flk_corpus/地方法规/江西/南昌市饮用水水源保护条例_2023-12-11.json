@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818d170bdb018d2fa2c2ff0f43",
+ "ossFile": {
+  "ossWordPath": "prod/20231211/792179a246b54510a4430eb08c1d49bf.docx",
+  "ossWordOfdPath": "prod/20231211/792179a246b54510a4430eb08c1d49bf.ofd",
+  "ossWordOfdSize": 145166,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b110130195b2ddfad5018d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b2dd9a870177",
+   "title": "关于批准《南昌市饮用水水源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195b2ddd20d0187",
+   "title": "《南昌市饮用水水源保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b2ddc05d017e",
+   "title": "《南昌市饮用水水源保护条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195b2ddadb30180",
+   "title": "《南昌市饮用水水源保护条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2023-12-11",
+ "sxrq": "2024-03-01",
+ "title": "南昌市饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

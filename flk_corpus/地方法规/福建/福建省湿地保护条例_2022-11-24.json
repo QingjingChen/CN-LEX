@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181844232f7018529e99f426c47",
+ "ossFile": {
+  "ossWordPath": "prod/20221124/48e6817e592342dea6daf956392e859b.docx",
+  "ossWordOfdPath": "prod/20221124/48e6817e592342dea6daf956392e859b.ofd",
+  "ossWordOfdSize": 169628,
+  "ossPdfPath": "prod/20221124/a7c9285946bd4f93a8d51871762818d5.pdf",
+  "ossPdfOfdPath": "prod/20221124/a7c9285946bd4f93a8d51871762818d5.ofd",
+  "ossPdfOfdSize": 309403
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f7018529e99f426c47",
+   "title": "福建省湿地保护条例",
+   "gbrq": "2022-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbb7ca3ca5",
+   "title": "福建省湿地保护条例",
+   "gbrq": "2016-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6ee018634b4e6db0236",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018634b4a783022a",
+   "title": "关于《福建省湿地保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018634b4f59f0239",
+   "title": "关于《福建省湿地保护条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018634b4c8ab0230",
+   "title": "关于《福建省湿地保护条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed674018634b4bafa0230",
+   "title": "关于《福建省湿地保护条例（修订草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-11-24",
+ "sxrq": "2023-01-01",
+ "title": "福建省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

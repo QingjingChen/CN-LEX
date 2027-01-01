@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818180ac48840180ac9fb9fc00b9",
+ "ossFile": {
+  "ossWordPath": "prod/20220406/031f1fd7a81d4163af4a417beaf903c1.doc",
+  "ossWordOfdPath": "prod/20220406/031f1fd7a81d4163af4a417beaf903c1.ofd",
+  "ossWordOfdSize": 33885,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180ac48840180aca1c7c400c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180aca1d2ec11b8",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180aca1df7511b9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ac48840180aca1eb3400ce",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ac48840180aca1f69900cf",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612885b2a53d7c",
+   "title": "鄂伦春自治旗民族教育条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282623fa68a2",
+   "title": "鄂伦春自治旗城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612825b297681f",
+   "title": "鄂伦春自治旗农药管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "鄂伦春自治旗人民代表大会",
+ "gbrq": "2022-04-06",
+ "sxrq": "2022-04-06",
+ "title": "鄂伦春自治旗人民代表大会关于废止《鄂伦春自治旗民族教育条例》《鄂伦春自治旗城市市容和环境卫生管理条例》和《鄂伦春自治旗农药管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

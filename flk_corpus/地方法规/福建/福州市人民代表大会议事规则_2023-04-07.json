@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818793d8520187bca3d44752c4",
+ "ossFile": {
+  "ossWordPath": "prod/20230407/396ae09e538748f5a0665090f7c185f4.docx",
+  "ossWordOfdPath": "prod/20230407/396ae09e538748f5a0665090f7c185f4.ofd",
+  "ossWordOfdSize": 146114,
+  "ossPdfPath": "prod/20230407/1cd53e2bac494ca1882f5cbcfb3e611b.pdf",
+  "ossPdfOfdPath": "prod/20230407/1cd53e2bac494ca1882f5cbcfb3e611b.ofd",
+  "ossPdfOfdSize": 282549
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed550188335d22c41f68",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188335d0e281f55",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会议事规则》的决定 ",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188335d35931f6b",
+   "title": "关于《福州市人民代表大会议事规则》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188335d46511f59",
+   "title": "关于《福州市人民代表大会议事规则》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会",
+ "gbrq": "2023-04-07",
+ "sxrq": "2023-04-07",
+ "title": "福州市人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

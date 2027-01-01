@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818185e7f939018600ada2783030",
+ "ossFile": {
+  "ossWordPath": "prod/20230103/dc14f04cbb2d4e98aa21b6ea6fd4da77.doc",
+  "ossWordOfdPath": "prod/20230103/dc14f04cbb2d4e98aa21b6ea6fd4da77.ofd",
+  "ossWordOfdSize": 125263,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e27bba217c294cf9bfc4194f7a76543a",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市大气污染防治条例》等9件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056dd5d3c76ff",
+   "title": "包头市地名管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185e7f939018600ada2783030",
+   "title": "包头市地名管理条例",
+   "gbrq": "2023-01-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288098d63a25",
+   "title": "包头市地名管理条例",
+   "gbrq": "2014-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee33601870806923532b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601870805e36c32a8",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市地名管理条例》等4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "988e9467f357428e81496d6e93b2407f",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01870806601e3022",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018708066fc532b3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140187080680a231df",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": "2023-01-03",
+ "sxrq": "2023-01-03",
+ "title": "包头市地名管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

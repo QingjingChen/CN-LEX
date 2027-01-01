@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817ed766ea017ee1b876d90690",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/17d8fbf100a14b488d982fe1ab94c18d.docx",
+  "ossWordOfdPath": "prod/20211125/17d8fbf100a14b488d982fe1ab94c18d.ofd",
+  "ossWordOfdSize": 45412,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee1b8a012069a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee1b8898206a5",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee1b883650694",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128739b10318f",
+   "title": "四川省《中华人民共和国道路交通安全法》实施办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2022-01-01",
+ "title": "四川省人民代表大会常务委员会关于修改《四川省〈中华人民共和国道路交通安全法〉实施办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

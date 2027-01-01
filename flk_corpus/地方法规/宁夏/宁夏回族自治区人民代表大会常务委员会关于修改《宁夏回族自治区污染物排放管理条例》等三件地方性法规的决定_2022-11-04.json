@@ -1,0 +1,61 @@
+{
+ "bbbs": "9bff57d2719e4695b971c21876cf20b7",
+ "ossFile": {
+  "ossWordPath": "prod/20221104/610f9610c3de4acb9a03e288f19d4a9a.docx",
+  "ossWordOfdPath": "prod/20221104/610f9610c3de4acb9a03e288f19d4a9a.ofd",
+  "ossWordOfdSize": 109168,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7b200184e7c7a1e70493",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184e7c781ea048e",
+   "title": "说明（宁夏回族自治区人民代表大会常务委员会关于修改〈宁夏回族自治区污染物排放管理条例〉等三件地方性法规的决定》）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d0184e7c76b680487",
+   "title": "审议结果的报告（宁夏回族自治区人民代表大会常务委员会关于修改〈宁夏回族自治区污染物排放管理条例〉等三件地方性法规的决定》）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebbff60d1312b",
+   "title": "宁夏回族自治区道路交通安全条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127c774d3084f",
+   "title": "宁夏回族自治区烟花爆竹安全管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb78ce281151",
+   "title": "宁夏回族自治区污染物排放管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2022-11-04",
+ "sxrq": "2022-11-04",
+ "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区污染物排放管理条例》等三件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

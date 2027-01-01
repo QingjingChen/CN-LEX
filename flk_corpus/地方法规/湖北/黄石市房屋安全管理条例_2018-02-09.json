@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb617a3f0f0161d51594c40983",
+ "ossFile": {
+  "ossWordPath": "prod/20180209/2bf9fe7e5a6045138b58742825f4b072.docx",
+  "ossWordOfdPath": "prod/20180209/2bf9fe7e5a6045138b58742825f4b072.ofd",
+  "ossWordOfdSize": 154195,
+  "ossPdfPath": "prod/20180209/83f327eed3cb48b985cece8459d4a372.pdf",
+  "ossPdfOfdPath": "prod/20180209/83f327eed3cb48b985cece8459d4a372.ofd",
+  "ossPdfOfdSize": 2291274
+ },
+ "xgwj": [
+  {
+   "bbbs": "b6a8b74ca76949e9885e6d926505fc44",
+   "title": "黄石市人民代表大会常务委员会关于修改《黄石市人民代表大会及其常务委员会立法条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0464666ca2374",
+   "title": "黄石市房屋安全管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb617a3f0f0161d51594c40983",
+   "title": "黄石市房屋安全管理条例",
+   "gbrq": "2018-02-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄石市人民代表大会常务委员会",
+ "gbrq": "2018-02-09",
+ "sxrq": "2018-05-01",
+ "title": "黄石市房屋安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

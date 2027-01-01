@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128293c726c10",
+ "ossFile": {
+  "ossWordPath": "prod/20171031/2f6ff49ebc064c58a5f07758cdf2960c.docx",
+  "ossWordOfdPath": "prod/20171031/2f6ff49ebc064c58a5f07758cdf2960c.ofd",
+  "ossWordOfdSize": 123091,
+  "ossPdfPath": "prod/20171031/00385298f8e84a91a91c69cd055bb8bd.pdf",
+  "ossPdfOfdPath": "prod/20171031/00385298f8e84a91a91c69cd055bb8bd.ofd",
+  "ossPdfOfdSize": 191814
+ },
+ "xgwj": [
+  {
+   "bbbs": "59f1fe7ce82d481dae6c44a4d3241c1c",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市大气污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06b38189b0f90",
+   "title": "绍兴市市容和环境卫生管理规定",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128293c726c10",
+   "title": "绍兴市市容和环境卫生管理规定",
+   "gbrq": "2017-10-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绍兴市人民代表大会常务委员会",
+ "gbrq": "2017-10-31",
+ "sxrq": "2017-12-01",
+ "title": "绍兴市市容和环境卫生管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

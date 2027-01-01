@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081818f19d612018f623cb23f2e6e",
+ "ossFile": {
+  "ossWordPath": "prod/20240423/7749bb315289409a9f4adae8d21eba84.docx",
+  "ossWordOfdPath": "prod/20240423/7749bb315289409a9f4adae8d21eba84.ofd",
+  "ossWordOfdSize": 120402,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "395df3983c414aa3962308743e9473b7",
+   "title": "洛阳市人民代表大会常务委员会关于修改《洛阳市大气污染防治条例》等十二部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e3ec36d5049",
+   "title": "洛阳市水资源条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d612018f623cb23f2e6e",
+   "title": "洛阳市水资源条例",
+   "gbrq": "2024-04-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817e9b1ec8017ed923ed4b7af9",
+   "title": "洛阳市水资源条例",
+   "gbrq": "2022-01-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f6fc7475c1a13",
+   "title": "洛阳市第十六届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f70e2aae92370",
+   "title": "洛阳市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f6fc732f51a0a",
+   "title": "河南省人民代表大会常务委员会关于批准《洛阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f6fc73e2c223d",
+   "title": "关于《洛阳市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f6fc738da1a0e",
+   "title": "关于开封、洛阳、商丘三个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f6fc74c2419d0",
+   "title": "关于开封、洛阳、商丘三个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "洛阳市人民代表大会常务委员会",
+ "gbrq": "2024-04-23",
+ "sxrq": "2024-04-23",
+ "title": "洛阳市水资源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

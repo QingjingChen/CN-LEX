@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364da14018419a69df210a9",
+ "ossFile": {
+  "ossWordPath": "prod/20221012/c6f82b01221a4616abf4b69438b2d83b.doc",
+  "ossWordOfdPath": "prod/20221012/c6f82b01221a4616abf4b69438b2d83b.ofd",
+  "ossWordOfdSize": 88762,
+  "ossPdfPath": "prod/20221012/4bf0f55e54eb42afb2f9192f05648f90.pdf",
+  "ossPdfOfdPath": "prod/20221012/4bf0f55e54eb42afb2f9192f05648f90.ofd",
+  "ossPdfOfdSize": 1029964
+ },
+ "xgwj": [
+  {
+   "bbbs": "0211d9dbb98e4e9ab6c3e3f8d4994949",
+   "title": "温州市人民代表大会常务委员会关于修改《温州市楠溪江保护管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06a805ee93da0",
+   "title": "温州市生态环境服务机构管理条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da14018419a69df210a9",
+   "title": "温州市生态环境服务机构管理条例",
+   "gbrq": "2022-10-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d1018440ac46511c3b",
+   "title": "温州市生态环境服务机构管理条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018440ab38591c28",
+   "title": "温州市生态环境服务机构管理条例（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184125721018440ac29b11bbe",
+   "title": "温州市生态环境服务机构管理条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d1018440ac1bcd1c2e",
+   "title": "关于《杭州市非道路移动机械排气污染防治规定》等五件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "温州市人民代表大会常务委员会",
+ "gbrq": "2022-10-12",
+ "sxrq": "2023-01-01",
+ "title": "温州市生态环境服务机构管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

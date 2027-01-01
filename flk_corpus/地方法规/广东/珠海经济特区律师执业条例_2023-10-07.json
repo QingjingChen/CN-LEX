@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818b288414018b376618101bd3",
+ "ossFile": {
+  "ossWordPath": "prod/20231007/212f84ccb4ca4cfdbfedbeac5cc8549d.docx",
+  "ossWordOfdPath": "prod/20231007/212f84ccb4ca4cfdbfedbeac5cc8549d.ofd",
+  "ossWordOfdSize": 126603,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c662b50bb0b16",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c662af2460a9e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c662adec60a9c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c662aca180a8a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c662b193b0b11",
+   "title": "《珠海经济特区律师执业保障条例（草案）》",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c662b2b6d0a91",
+   "title": "关于《珠海经济特区律师执业保障条例（草案）》的初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c662b3e270b14",
+   "title": "关于《珠海经济特区律师执业条例》变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2023-10-07",
+ "sxrq": "2023-12-01",
+ "title": "珠海经济特区律师执业条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818185c455590185c78ed5b61066",
+ "ossFile": {
+  "ossWordPath": "prod/20230104/dc3c3f6a71ab402ca6d6005ea56761cd.docx",
+  "ossWordOfdPath": "prod/20230104/dc3c3f6a71ab402ca6d6005ea56761cd.ofd",
+  "ossWordOfdSize": 124531,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fb0c018605f626d10506",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018605f5d5e704f9",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018605f5f58f04fe",
+   "title": "关于《宿州市生活垃圾分类管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c018605f5e5dc04fb",
+   "title": "关于《宿州市生活垃圾分类管理办法》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff8018605f605a30098",
+   "title": "审查意见的报告-宿州市生活垃圾分类管理办法",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2023-01-04",
+ "sxrq": "2023-02-15",
+ "title": "宿州市生活垃圾分类管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

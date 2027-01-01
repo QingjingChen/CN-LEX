@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181a1cf04ce01a20b62e18b699d",
+ "ossFile": {
+  "ossWordPath": "prod/20261016/8523dcd8ae9349578d4dd66bd63ef49f.docx",
+  "ossWordOfdPath": "prod/20261016/8523dcd8ae9349578d4dd66bd63ef49f.ofd",
+  "ossWordOfdSize": 159196,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fe45015a47b943a6a3f43007993fac34",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1204e6da901e4045ba17898734c071c4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f7e15de0c55f449ba890cef79dec515e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44fccee277d3412fb5bbf7022c64f650",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江门市人民代表大会常务委员会",
+ "gbrq": "2026-10-16",
+ "sxrq": "2026-11-01",
+ "title": "江门市电动自行车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

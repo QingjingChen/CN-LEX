@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101710b92882a0a14",
+ "ossFile": {
+  "ossWordPath": "prod/20191209/86aaea8e1bbd452096659b7d8c125794.doc",
+  "ossWordOfdPath": "prod/20191209/86aaea8e1bbd452096659b7d8c125794.ofd",
+  "ossWordOfdSize": 144743,
+  "ossPdfPath": "prod/20191209/5fb71a470130400390db4340de5ef739.pdf",
+  "ossPdfOfdPath": "prod/20191209/5fb71a470130400390db4340de5ef739.ofd",
+  "ossPdfOfdSize": 859334
+ },
+ "xgwj": [
+  {
+   "bbbs": "5c4488dec6434d81ab7e54dc8855805a",
+   "title": "沈阳市人民代表大会常务委员会关于修改《沈阳市湿地保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0a2b2d4755571",
+   "title": "沈阳市湿地保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101710b92882a0a14",
+   "title": "沈阳市湿地保护条例",
+   "gbrq": "2019-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沈阳市人民代表大会常务委员会",
+ "gbrq": "2019-12-09",
+ "sxrq": "2020-01-01",
+ "title": "沈阳市湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

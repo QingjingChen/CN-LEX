@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819f12cdb7019f4b51d0f1297a",
+ "ossFile": {
+  "ossWordPath": "prod/20260630/cc30229de65745e3ac5068ef103d9eaf.docx",
+  "ossWordOfdPath": "prod/20260630/cc30229de65745e3ac5068ef103d9eaf.ofd",
+  "ossWordOfdSize": 165509,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2433309be9d74c65a24444c7ad863e0e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4c01dbae66e24d94aa245ffa39353698",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "328dea7467994a5e8c69f76a80bb6232",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "69a11cc75d32409db8aec59934a5af2c",
+   "title": "变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2046976680664d20812f2d9349ceb5b4",
+   "title": "《珠海经济特区建筑垃圾管理条例》草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2026-06-30",
+ "sxrq": "2026-10-15",
+ "title": "珠海经济特区建筑垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

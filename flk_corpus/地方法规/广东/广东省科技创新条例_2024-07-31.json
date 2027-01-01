@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181915044450191550c2c2207ff",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/bcfd8dbb594f40aea30f8386e9c480f3.docx",
+  "ossWordOfdPath": "prod/20240731/bcfd8dbb594f40aea30f8386e9c480f3.ofd",
+  "ossWordOfdSize": 237596,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d019232f5f1012261",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191c6a6676e7a55",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c6a67d047c0c",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c6a6929403b8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2024-10-01",
+ "title": "广东省科技创新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

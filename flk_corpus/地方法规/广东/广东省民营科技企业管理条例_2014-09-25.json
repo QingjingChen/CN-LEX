@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612834d48e74de",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/7b90ec8c70e841bfa48dda4553aed7e6.docx",
+  "ossWordOfdPath": "prod/20140925/7b90ec8c70e841bfa48dda4553aed7e6.ofd",
+  "ossWordOfdSize": 97368,
+  "ossPdfPath": "prod/20140925/886d64c909304fbdbefdd1db05c41f86.pdf",
+  "ossPdfOfdPath": "prod/20140925/886d64c909304fbdbefdd1db05c41f86.ofd",
+  "ossPdfOfdSize": 2818739
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cbc73b2017cc04913cf00bd",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省促进科学技术进步条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301766ab5384f7eb3",
+   "title": "广东省民营科技企业管理条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612834d48e74de",
+   "title": "广东省民营科技企业管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": null,
+ "title": "广东省民营科技企业管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

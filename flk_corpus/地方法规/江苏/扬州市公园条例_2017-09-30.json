@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282eec4a7257",
+ "ossFile": {
+  "ossWordPath": "prod/20170930/66ba472ca8224b0ab622ace1cda7ce60.doc",
+  "ossWordOfdPath": "prod/20170930/66ba472ca8224b0ab622ace1cda7ce60.ofd",
+  "ossWordOfdSize": 149940,
+  "ossPdfPath": "prod/20170930/d7539083bd92499caee6818e0624b15b.PDF",
+  "ossPdfOfdPath": "prod/20170930/d7539083bd92499caee6818e0624b15b.ofd",
+  "ossPdfOfdSize": 3581439
+ },
+ "xgwj": [
+  {
+   "bbbs": "b57d1e38cec24e0bba667fcdf593dea5",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市公园条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084e53b27285d",
+   "title": "扬州市公园条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a1cb546018a2529df6a16ec",
+   "title": "扬州市公园条例",
+   "gbrq": "2023-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282eec4a7257",
+   "title": "扬州市公园条例",
+   "gbrq": "2017-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2017-09-30",
+ "sxrq": "2017-12-01",
+ "title": "扬州市公园条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

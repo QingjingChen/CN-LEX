@@ -1,0 +1,99 @@
+{
+ "bbbs": "ff80818185c455590185c8c9e79a22de",
+ "ossFile": {
+  "ossWordPath": "prod/20230104/459621d3c3ff415b98c417dde474b10e.docx",
+  "ossWordOfdPath": "prod/20230104/459621d3c3ff415b98c417dde474b10e.ofd",
+  "ossWordOfdSize": 105578,
+  "ossPdfPath": "prod/20230104/e4b25a737e2a4058ab258e726e26e9a9.pdf",
+  "ossPdfOfdPath": "prod/20230104/e4b25a737e2a4058ab258e726e26e9a9.ofd",
+  "ossPdfOfdSize": 594504
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c455590185c8c9e79a22de",
+   "title": "鞍山市节约能源条例",
+   "gbrq": "2023-01-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec01ef77a6d1f",
+   "title": "鞍山市节约能源条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612864ea5423d2",
+   "title": "鞍山市节约能源条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed619018633b66a3400b6",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018633b60acc00b6",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fe0d873a75cc6",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed674018633b6574a00a5",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018633b6965a00c4",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee018633b6871e00c1",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed674018633b6791e00aa",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定审查情况的说明 ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2023-01-04",
+ "sxrq": "2023-01-04",
+ "title": "鞍山市节约能源条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

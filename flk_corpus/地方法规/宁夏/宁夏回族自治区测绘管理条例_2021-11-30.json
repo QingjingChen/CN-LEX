@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817dc68c03017dd6e2d1b019c6",
+ "ossFile": {
+  "ossWordPath": "prod/20211130/64da364cf2ae45b08b234633158c7983.docx",
+  "ossWordOfdPath": "prod/20211130/64da364cf2ae45b08b234633158c7983.ofd",
+  "ossWordOfdSize": 147549,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817dc68c03017dd6e2d1b019c6",
+   "title": "宁夏回族自治区测绘管理条例",
+   "gbrq": "2021-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128748691326e",
+   "title": "宁夏回族自治区测绘管理条例",
+   "gbrq": "2004-03-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8ba40f017e8be30490009f",
+   "title": "公告（修改行政执法监督条例等四件）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e8be31045007b",
+   "title": "修改决定（修改行政执法监督条例等四件）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e8be2e6f20074",
+   "title": "说明（修改行政执法监督条例等四件）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017e8be2d61d0070",
+   "title": "审议结果的报告（修改行政执法监督条例等四件）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2021-11-30",
+ "sxrq": "2021-11-30",
+ "title": "宁夏回族自治区测绘管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

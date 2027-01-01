@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818198a7ecd40198f58517892869",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/f4abc51d012c495fbab83d06a0875932.docx",
+  "ossWordOfdPath": "prod/20250801/f4abc51d012c495fbab83d06a0875932.ofd",
+  "ossWordOfdSize": 211647,
+  "ossPdfPath": "prod/20250801/6c0a37183e234d78b5e12ed72195b76c.pdf",
+  "ossPdfOfdPath": "prod/20250801/6c0a37183e234d78b5e12ed72195b76c.ofd",
+  "ossPdfOfdSize": 7361792
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819879212301993d01173d44f7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993d00c27845e6",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市科技创新促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d00ed8444f2",
+   "title": "关于《烟台市科技创新促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993d00d87145e9",
+   "title": "关于《烟台市科技创新促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-09-01",
+ "title": "烟台市科技创新促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

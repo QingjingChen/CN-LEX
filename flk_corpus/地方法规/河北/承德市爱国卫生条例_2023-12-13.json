@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24df58018ca51c2a0552f1",
+ "ossFile": {
+  "ossWordPath": "prod/20231213/03968195f7774cb6bd821c91f8351f8d.docx",
+  "ossWordOfdPath": "prod/20231213/03968195f7774cb6bd821c91f8351f8d.ofd",
+  "ossWordOfdSize": 146167,
+  "ossPdfPath": "prod/20231213/c330f837c370452a80db35c121fb9a4d.pdf",
+  "ossPdfOfdPath": "prod/20231213/c330f837c370452a80db35c121fb9a4d.ofd",
+  "ossPdfOfdSize": 2233919
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ca906b5f50681",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ca90665b129ad",
+   "title": "关于批准《承德市爱国卫生条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ca9068d8c067c",
+   "title": "关于制定《承德市爱国卫生条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca9067aed29ac",
+   "title": "关于《承德市爱国卫生条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2023-12-13",
+ "sxrq": "2024-01-01",
+ "title": "承德市爱国卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

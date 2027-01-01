@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818e750bc6018f1511229e1ce9",
+ "ossFile": {
+  "ossWordPath": "prod/20240329/cb0470dbdbd247d986a29c804a5e94b7.docx",
+  "ossWordOfdPath": "prod/20240329/cb0470dbdbd247d986a29c804a5e94b7.ofd",
+  "ossWordOfdSize": 140090,
+  "ossPdfPath": "prod/20240329/199437e345154ae694386cdb574a6504.pdf",
+  "ossPdfOfdPath": "prod/20240329/199437e345154ae694386cdb574a6504.ofd",
+  "ossPdfOfdSize": 641807
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018f1511229e1ce9",
+   "title": "辽宁省矿产资源管理条例",
+   "gbrq": "2024-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10171065a46b376cf",
+   "title": "辽宁省矿产资源管理条例",
+   "gbrq": "2019-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba681ce0d4016882af9bc11765",
+   "title": "辽宁省矿产资源管理条例",
+   "gbrq": "2018-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612861e54720f8",
+   "title": "辽宁省矿产资源管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0ec27009b42d42f3956484810fb76590",
+   "title": "关于修改《辽宁省矿产资源管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a4022cb064ca4004b1fd20d209b03dcb",
+   "title": "关于修改《辽宁省矿产资源管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b4b0867b5764ec09baf302d3ecc7e1c",
+   "title": "关于修改《辽宁省矿产资源管理条例》的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "852d84e6c72e421f89212ee12faff501",
+   "title": "关于修改《辽宁省矿产资源管理条例》的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2024-03-29",
+ "sxrq": "2024-03-29",
+ "title": "辽宁省矿产资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

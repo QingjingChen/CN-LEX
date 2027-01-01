@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819dba131e019dd83562c86968",
+ "ossFile": {
+  "ossWordPath": "prod/20260407/7d440ff96da5461586f1789f6924653c.docx",
+  "ossWordOfdPath": "prod/20260407/7d440ff96da5461586f1789f6924653c.ofd",
+  "ossWordOfdSize": 137690,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "287f25c27a004a15a0eea58a5086478e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8aab22bd4e97496fab4f0cb110f04cd2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ddc2e8fe920b45afb5dd27bf3622dca1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b02c78671a8c48ee94e6fcaa260203a1",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4698d63e02fc4c4fa0b5dd5b4975ba24",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "adaad3ba68944b60a07032f8ea46bb2e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2026-04-07",
+ "sxrq": "2026-05-01",
+ "title": "东莞市挥发性有机物污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

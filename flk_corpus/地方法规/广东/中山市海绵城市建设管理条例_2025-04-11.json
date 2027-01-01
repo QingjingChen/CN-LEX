@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f0e7b01967febe7a065c3",
+ "ossFile": {
+  "ossWordPath": "prod/20250411/ce8def37e3c349f1898f6961c9c7a3e9.docx",
+  "ossWordOfdPath": "prod/20250411/ce8def37e3c349f1898f6961c9c7a3e9.ofd",
+  "ossWordOfdSize": 124463,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196adee99173ab0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196adee30ea3b25",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196adee6c893b2e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196adee57db3b29",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196adee44573aa0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196adeeac9f3ab5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中山市人民代表大会常务委员会",
+ "gbrq": "2025-04-11",
+ "sxrq": "2025-05-01",
+ "title": "中山市海绵城市建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

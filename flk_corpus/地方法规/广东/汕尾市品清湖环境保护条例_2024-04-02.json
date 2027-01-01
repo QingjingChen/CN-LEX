@@ -1,0 +1,124 @@
+{
+ "bbbs": "ff8081818f19d70e018f4cddc636056f",
+ "ossFile": {
+  "ossWordPath": "prod/20240402/07fa67d2b4c145d5a08473d499f360a3.docx",
+  "ossWordOfdPath": "prod/20240402/07fa67d2b4c145d5a08473d499f360a3.ofd",
+  "ossWordOfdSize": 169699,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "62c981aa6558422ebcf08acd388f4c2f",
+   "title": "汕尾市人民代表大会常务委员会关于修改《汕尾市水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b38be201338",
+   "title": "汕尾市品清湖环境保护条例",
+   "gbrq": "2026-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d70e018f4cddc636056f",
+   "title": "汕尾市品清湖环境保护条例",
+   "gbrq": "2024-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081749157b20174a047e0d30777",
+   "title": "汕尾市品清湖环境保护条例",
+   "gbrq": "2020-08-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016be03a1b01326c",
+   "title": "汕尾市品清湖环境保护条例",
+   "gbrq": "2019-04-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f1fb6728f",
+   "title": "汕尾市品清湖环境保护条例",
+   "gbrq": "2017-10-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b019680d27c922216",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d256272198",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680d2564e21ff",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d2564a2199",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d268f421a5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d2722a21ab",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019680d26d8e220e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019680d2811d21b5",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2024-04-02",
+ "sxrq": "2024-04-02",
+ "title": "汕尾市品清湖环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

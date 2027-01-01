@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818189b5c330018a0240ea6a363c",
+ "ossFile": {
+  "ossWordPath": "prod/20230802/e81d6aea927547049bfdfd6d27a32ada.docx",
+  "ossWordOfdPath": "prod/20230802/e81d6aea927547049bfdfd6d27a32ada.ofd",
+  "ossWordOfdSize": 128667,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c6a944eed15d4cdb9a8f7fc9febff506",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区水资源管理条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a15d725a1170c9",
+   "title": "宁夏回族自治区生态保护红线管理条例",
+   "gbrq": "2026-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5c330018a0240ea6a363c",
+   "title": "宁夏回族自治区生态保护红线管理条例",
+   "gbrq": "2023-08-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd016795b9558d1cc6",
+   "title": "宁夏回族自治区生态保护红线管理条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cc7d0738e0df3",
+   "title": "公告（关于修改《宁夏回族自治区生态保护红线管理条例》等两件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ce150fa2a1b35",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区生态保护红线管理条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cc7d06ad6314a",
+   "title": "说明（关于修改《宁夏回族自治区生态保护红线管理条例》等两件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cc7d065fc0def",
+   "title": "审议结果的报告（关于修改《宁夏回族自治区生态保护红线管理条例》等两件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2023-08-02",
+ "sxrq": "2023-10-01",
+ "title": "宁夏回族自治区生态保护红线管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

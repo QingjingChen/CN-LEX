@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818f19d612018f2e3e016e3b20",
+ "ossFile": {
+  "ossWordPath": "prod/20240407/c50a61d5e20f4aafa570a6885f9b9848.docx",
+  "ossWordOfdPath": "prod/20240407/c50a61d5e20f4aafa570a6885f9b9848.ofd",
+  "ossWordOfdSize": 164447,
+  "ossPdfPath": "prod/20240407/05ede75f447d4091833fd0bbc1bcf248.pdf",
+  "ossPdfOfdPath": "prod/20240407/05ede75f447d4091833fd0bbc1bcf248.ofd",
+  "ossPdfOfdSize": 1819543
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f349ad75a033f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f349a59e10bbb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f349aaf390bc5",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f349a84e70bc1",
+   "title": "草案二次审议稿修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f349a97740336",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f349a6ec60393",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f349aee9a039e",
+   "title": "初审报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f349b02a90343",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2024-04-07",
+ "sxrq": "2024-05-01",
+ "title": "赣州市科技创新促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

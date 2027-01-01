@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80808172b5f6e301730f0b3c742a1e",
+ "ossFile": {
+  "ossWordPath": "prod/20200603/8029ca3efd8e4a27a58bd9fd9a2575f8.doc",
+  "ossWordOfdPath": "prod/20200603/8029ca3efd8e4a27a58bd9fd9a2575f8.ofd",
+  "ossWordOfdSize": 149457,
+  "ossPdfPath": "prod/20200603/436a3e414060449ab1d65d145571ddd5.pdf",
+  "ossPdfOfdPath": "prod/20200603/436a3e414060449ab1d65d145571ddd5.ofd",
+  "ossPdfOfdSize": 4092596
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f6e301730f0b3c742a1e",
+   "title": "湖北省法律援助条例",
+   "gbrq": "2020-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280ee06f4f3b",
+   "title": "湖北省法律援助条例",
+   "gbrq": "2011-08-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181c7631d2a0f7f",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181c762e1c60f79",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c76393e51744",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c7636e6616cb",
+   "title": "《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c76380c61741",
+   "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c7635c4b16c8",
+   "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181c762f6601736",
+   "title": "湖北省人民政府关于提请审议《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2020-06-03",
+ "sxrq": "2020-06-03",
+ "title": "湖北省法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

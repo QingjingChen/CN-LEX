@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80808174a08f0e0174a0c7591d0130",
+ "ossFile": {
+  "ossWordPath": "prod/20200810/3e0fa27efef743f390188ac5d86e2e8a.doc",
+  "ossWordOfdPath": "prod/20200810/3e0fa27efef743f390188ac5d86e2e8a.ofd",
+  "ossWordOfdSize": 128151,
+  "ossPdfPath": "prod/20200810/995de948927b4fe89435608bb33d7444.PDF",
+  "ossPdfOfdPath": "prod/20200810/995de948927b4fe89435608bb33d7444.ofd",
+  "ossPdfOfdSize": 4746854
+ },
+ "xgwj": [
+  {
+   "bbbs": "700f2bd036a347cbb5c3d542b437ab9b",
+   "title": "徐州市人民代表大会常务委员会关于废止《徐州市大气污染防治条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017dc2e761b51fcf",
+   "title": "徐州市工业固体废物管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dc2e767b21fa4",
+   "title": "徐州市工业固体废物管理条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2e778322083",
+   "title": "徐州市工业固体废物管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dc2e7562f2082",
+   "title": "徐州市工业固体废物管理条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2020-08-10",
+ "sxrq": "2020-10-01",
+ "title": "徐州市工业固体废物管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

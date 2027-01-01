@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818225814401825da9490e2d96",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/bd2cfe2f9d7e44b5902f9dd6d78d8fc5.docx",
+  "ossWordOfdPath": "prod/20220727/bd2cfe2f9d7e44b5902f9dd6d78d8fc5.ofd",
+  "ossWordOfdSize": 212901,
+  "ossPdfPath": "prod/20220727/2c18a9084e184201989304a510b12b40.pdf",
+  "ossPdfOfdPath": "prod/20220727/2c18a9084e184201989304a510b12b40.ofd",
+  "ossPdfOfdSize": 653962
+ },
+ "xgwj": [
+  {
+   "bbbs": "b9f6fc7de15248f8b6d6319e99a6ab6e",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省消防条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a23660892c2b33",
+   "title": "辽宁省消防条例",
+   "gbrq": "2026-09-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818225814401825da9490e2d96",
+   "title": "辽宁省消防条例",
+   "gbrq": "2022-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e1810172067f23573668",
+   "title": "辽宁省消防条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127eee6882eb8",
+   "title": "辽宁省消防条例",
+   "gbrq": "2012-01-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181826bc2d001826bf584b6002b",
+   "title": "辽宁省消防条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826bf54e8d0050",
+   "title": "辽宁省消防条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826bf531e8004f",
+   "title": "辽宁省消防条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826bf51708004c",
+   "title": "辽宁省消防条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-11-09",
+ "title": "辽宁省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

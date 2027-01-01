@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128885a9d3f96",
+ "ossFile": {
+  "ossWordPath": "prod/20120113/d94d02f2723645b5b6f8647fa7a4af94.docx",
+  "ossWordOfdPath": "prod/20120113/d94d02f2723645b5b6f8647fa7a4af94.ofd",
+  "ossWordOfdSize": 114406,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865edc140186d8920a3423b2",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省清洁生产促进条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd40176b835f2ba3cd8",
+   "title": "山东省劳动和社会保障监察条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128885a9d3f96",
+   "title": "山东省劳动和社会保障监察条例",
+   "gbrq": "2012-01-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2012-01-13",
+ "sxrq": null,
+ "title": "山东省劳动和社会保障监察条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

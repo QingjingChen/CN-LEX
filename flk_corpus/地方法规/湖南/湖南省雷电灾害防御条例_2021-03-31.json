@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817b63b679017b777c047e5d59",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/d70d1e20c26a4494aa66ba470814b498.docx",
+  "ossWordOfdPath": "prod/20210331/d70d1e20c26a4494aa66ba470814b498.ofd",
+  "ossWordOfdSize": 131524,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c84ec580e309c",
+   "title": "湖南省雷电灾害防御条例",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b679017b777c047e5d59",
+   "title": "湖南省雷电灾害防御条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612812e81d5372",
+   "title": "湖南省雷电灾害防御条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b6472a3017b80f9e3f20b11",
+   "title": "２公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6472a3017b80f9e51d0b13",
+   "title": "３关于修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6471a2017b80f9e1a60aa1",
+   "title": "34说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b6472a3017b80f9dfd80b0c",
+   "title": "35审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省雷电灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

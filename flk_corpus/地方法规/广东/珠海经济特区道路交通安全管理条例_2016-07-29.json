@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161288cb2ea431f",
+ "ossFile": {
+  "ossWordPath": "prod/20160729/2b17d5acb6584f5787fa7c5182c4ae17.docx",
+  "ossWordOfdPath": "prod/20160729/2b17d5acb6584f5787fa7c5182c4ae17.ofd",
+  "ossWordOfdSize": 233443,
+  "ossPdfPath": "prod/20160729/408ec391acea4a23b87cc870bb4cbf3f.pdf",
+  "ossPdfOfdPath": "prod/20160729/408ec391acea4a23b87cc870bb4cbf3f.ofd",
+  "ossPdfOfdSize": 2445612
+ },
+ "xgwj": [
+  {
+   "bbbs": "91b21a9777ec45c294a142d663bc4db5",
+   "title": "珠海市人民代表大会常务委员会关于修改《珠海经济特区园林绿化条例》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181983198da0198551b47994ae5",
+   "title": "珠海经济特区道路交通安全管理条例",
+   "gbrq": "2025-06-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288cb2ea431f",
+   "title": "珠海经济特区道路交通安全管理条例",
+   "gbrq": "2016-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2016-07-29",
+ "sxrq": null,
+ "title": "珠海经济特区道路交通安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

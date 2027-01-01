@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff8081818073c95d018074535ec60c76",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/13997f4b1a754637a8fbfa928b9f3c1a.docx",
+  "ossWordOfdPath": "prod/20220325/13997f4b1a754637a8fbfa928b9f3c1a.ofd",
+  "ossWordOfdSize": 184706,
+  "ossPdfPath": "prod/20220325/c4394f5660db4d059bb77857419f1bf8.pdf",
+  "ossPdfOfdPath": "prod/20220325/c4394f5660db4d059bb77857419f1bf8.ofd",
+  "ossPdfOfdSize": 370348
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c95d018074535ec60c76",
+   "title": "安徽省实施《中华人民共和国水法》办法",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ecee6e17e0ac0",
+   "title": "安徽省实施《中华人民共和国水法》办法",
+   "gbrq": "2018-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128394b0e78c4",
+   "title": "安徽省实施《中华人民共和国水法》办法",
+   "gbrq": "2011-12-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d25c6a4474d62",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d59640e4c2c13",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省实施《中华人民共和国水法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128224ac16434",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a3479429d1cb47d5a809a365904f65c5.docx",
+  "ossWordOfdPath": "prod/19700101/a3479429d1cb47d5a809a365904f65c5.ofd",
+  "ossWordOfdSize": 105835,
+  "ossPdfPath": "prod/19700101/a999c88f923742f1aa123c046d16b015.pdf",
+  "ossPdfOfdPath": "prod/19700101/a999c88f923742f1aa123c046d16b015.ofd",
+  "ossPdfOfdSize": 923841
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7ae7ec4866",
+   "title": "四川省《中华人民共和国草原法》实施办法",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128224ac16434",
+   "title": "四川省《中华人民共和国草原法》实施办法",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省《中华人民共和国草原法》实施办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

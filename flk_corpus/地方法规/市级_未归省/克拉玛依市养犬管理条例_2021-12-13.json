@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817e9b2546017ee8d98c5a51bf",
+ "ossFile": {
+  "ossWordPath": "prod/20211213/a2e1b11f4c9b4e3dad5675b4783d8e72.doc",
+  "ossWordOfdPath": "prod/20211213/a2e1b11f4c9b4e3dad5675b4783d8e72.ofd",
+  "ossWordOfdSize": 162791,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "2f93ad67f0714814b3e8278cef4da537",
+   "title": "克拉玛依市人民代表大会常务委员会关于修改《克拉玛依市养犬管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27cb4d187050a",
+   "title": "克拉玛依市养犬管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b2546017ee8d98c5a51bf",
+   "title": "克拉玛依市养犬管理条例",
+   "gbrq": "2021-12-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822150163f2",
+   "title": "克拉玛依市养犬管理条例",
+   "gbrq": "2017-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ef79909f6267e",
+   "title": "克拉玛依市第十四届人民代表大会常务委员会公告（第19号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ef798e02f237a",
+   "title": "新疆维吾尔自治区人民代表大会常务委员会关于批准《克拉玛依市养犬管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ef798f2fd273f",
+   "title": "关于《克拉玛依市养犬管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ef798ebb6273b",
+   "title": "关于《克拉玛依市养犬管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ef79915b02680",
+   "title": "关于《克拉玛依市养犬管理条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "克拉玛依市人民代表大会常务委员会",
+ "gbrq": "2021-12-13",
+ "sxrq": "2022-04-01",
+ "title": "克拉玛依市养犬管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

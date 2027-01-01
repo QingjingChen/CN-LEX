@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817b63b895017b70de99eb0628",
+ "ossFile": {
+  "ossWordPath": "prod/20201126/49db6689407f4080884eca797ce602a2.doc",
+  "ossWordOfdPath": "prod/20201126/49db6689407f4080884eca797ce602a2.ofd",
+  "ossWordOfdSize": 143162,
+  "ossPdfPath": "prod/20201126/c5174c7f07794ca7a2602618f96604d4.pdf",
+  "ossPdfOfdPath": "prod/20201126/c5174c7f07794ca7a2602618f96604d4.ofd",
+  "ossPdfOfdSize": 338213
+ },
+ "xgwj": [
+  {
+   "bbbs": "484f920856e247e0ae6aacb5d99dd561",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区大气污染防治条例》等7件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056b3cdf77418",
+   "title": "内蒙古自治区土壤污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b895017b70de99eb0628",
+   "title": "内蒙古自治区土壤污染防治条例",
+   "gbrq": "2020-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cdd56cd017ce399111f02a7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce399129c02aa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd473a017ce399160c02a8",
+   "title": "修 改 情 况 的 报 告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cdd56cd017ce39914c702ad",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2020-11-26",
+ "sxrq": "2021-01-01",
+ "title": "内蒙古自治区土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

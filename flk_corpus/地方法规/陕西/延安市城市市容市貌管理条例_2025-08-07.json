@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818199e72aa40199ebffeed00eea",
+ "ossFile": {
+  "ossWordPath": "prod/20250807/634733802a3e491da4bf57d8a02ee575.docx",
+  "ossWordOfdPath": "prod/20250807/634733802a3e491da4bf57d8a02ee575.ofd",
+  "ossWordOfdSize": 237751,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c178a7bc8ee54215a12fa16f624e8f8b",
+   "title": "延安市人民代表大会常务委员会关于修改《延安市大气污染防治条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fd67114ea38de",
+   "title": "延安市城市市容市貌管理条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72aa40199ebffeed00eea",
+   "title": "延安市城市市容市貌管理条例",
+   "gbrq": "2025-08-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818199e72c4f019a3432d9e041b4",
+   "title": "延安市城市市容市貌管理条例",
+   "gbrq": "2017-06-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a813741e11529",
+   "title": "《延安市人民代表大会常务委员会关于修改延安市城市市容市貌管理条例的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81371a9314fd",
+   "title": "延安市人民代表大会常务委员会关于修改《延安市城市市容市貌管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a8137255b150a",
+   "title": "《延安市人民代表大会常务委员会关于修改延安市城市市容市貌管理条例的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81373519151c",
+   "title": "《延安市人民代表大会常务委员会关于修改延安市城市市容市貌管理条例的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81373ac91522",
+   "title": "《延安市人民代表大会常务委员会关于修改延安市城市市容市貌管理条例的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a8137303a1516",
+   "title": "《延安市人民代表大会常务委员会关于修改延安市城市市容市貌管理条例的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "延安市人民代表大会常务委员会",
+ "gbrq": "2025-08-07",
+ "sxrq": "2025-08-07",
+ "title": "延安市城市市容市貌管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

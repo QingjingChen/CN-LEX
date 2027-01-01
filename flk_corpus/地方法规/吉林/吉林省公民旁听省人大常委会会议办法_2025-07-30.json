@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818198a7ecd40198eabc4f6f6163",
+ "ossFile": {
+  "ossWordPath": "prod/20250730/d271fc12d7a449cc9fd3268ad2f73745.docx",
+  "ossWordOfdPath": "prod/20250730/d271fc12d7a449cc9fd3268ad2f73745.ofd",
+  "ossWordOfdSize": 64216,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7ecd40198eabc4f6f6163",
+   "title": "吉林省公民旁听省人大常委会会议办法",
+   "gbrq": "2025-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d4a35813ab",
+   "title": "吉林省公民旁听省人大常委会会议办法",
+   "gbrq": "2008-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993bc14d65427f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc0f5cd4130",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省档案条例》等部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc152b1415d",
+   "title": "《关于修改〈吉林省档案条例〉等部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc15f854162",
+   "title": "吉林省人大法制委员会《关于修改〈吉林省档案条例〉等部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-07-30",
+ "sxrq": "2025-07-30",
+ "title": "吉林省公民旁听省人大常委会会议办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

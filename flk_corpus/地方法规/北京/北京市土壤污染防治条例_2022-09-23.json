@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818364d9f60183ee15cac9236c",
+ "ossFile": {
+  "ossWordPath": "prod/20220923/a6134b566f2142b2925cc106f1f97ce6.doc",
+  "ossWordOfdPath": "prod/20220923/a6134b566f2142b2925cc106f1f97ce6.ofd",
+  "ossWordOfdSize": 166810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "499ad222c87a4b8691a9d2c119fc4a43",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a283283d6e50f7",
+   "title": "北京市土壤污染防治条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9f60183ee15cac9236c",
+   "title": "北京市土壤污染防治条例",
+   "gbrq": "2022-09-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183f86d25d952ed",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183f86d0d8c5305",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183f86d00a65302",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183f86cf3ef52fd",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183f86d32fb52f2",
+   "title": "立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183f86d3f3152f5",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2022-09-23",
+ "sxrq": "2023-01-01",
+ "title": "北京市土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

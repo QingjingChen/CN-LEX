@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24df58018c8a388d625436",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/f918e22edfae418781515bd1ffaf116f.docx",
+  "ossWordOfdPath": "prod/20231205/f918e22edfae418781515bd1ffaf116f.ofd",
+  "ossWordOfdSize": 114533,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cd74d10a93ab9",
+   "title": "铜陵市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd74cc05f3aad",
+   "title": "决议-铜陵市城市生活污水排放管理条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd74ce9473ab3",
+   "title": "关于《铜陵市城市生活污水排放管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd74cd5213ab0",
+   "title": "审查结果报告铜陵市城市生活污水排放管理条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd74d21fa1822",
+   "title": "审查意见的报告-铜陵市城市生活污水排放管理条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜陵市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-03-01",
+ "title": "铜陵市城市生活污水排放管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

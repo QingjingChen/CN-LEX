@@ -1,0 +1,88 @@
+{
+ "bbbs": "4028abcc612777930161282dbfd3710e",
+ "ossFile": {
+  "ossWordPath": "prod/20170927/12a90b784df14b87bd4f04c9348c152b.docx",
+  "ossWordOfdPath": "prod/20170927/12a90b784df14b87bd4f04c9348c152b.ofd",
+  "ossWordOfdSize": 110212,
+  "ossPdfPath": "prod/20170927/ae3ff60390d848789c269e7537a3dcb4.PDF",
+  "ossPdfOfdPath": "prod/20170927/ae3ff60390d848789c269e7537a3dcb4.ofd",
+  "ossPdfOfdSize": 3195600
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818a21e6c3018b1e1fa7c6335c",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市实施〈中华人民共和国城市居民委员会组织法〉办法》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7eafa0198a7ec59300013",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2025-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebab8548b69ed",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282dbfd3710e",
+   "title": "天津市人民代表大会常务委员会执法检查办法",
+   "gbrq": "2017-09-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b1e1d53e83351",
+   "title": "津常备〔2017〕9号--法规公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b1e1d344e3374",
+   "title": "津常备〔2017〕9号--法规草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b1e1d28a23370",
+   "title": "津常备〔2017〕9号--修改情况汇报 1",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b1e1d5a2d32ab",
+   "title": "津常备〔2017〕9号--修改情况汇报 2",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b1e1d3edc3350",
+   "title": "津常备〔2017〕9号--审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2017-09-27",
+ "sxrq": "2017-09-27",
+ "title": "天津市人民代表大会常务委员会执法检查办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

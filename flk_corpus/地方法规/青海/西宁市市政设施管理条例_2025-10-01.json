@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818199e72aa40199f10959292252",
+ "ossFile": {
+  "ossWordPath": "prod/20251001/32cdd187ebd84a0aadb1abc52576b577.docx",
+  "ossWordOfdPath": "prod/20251001/32cdd187ebd84a0aadb1abc52576b577.ofd",
+  "ossWordOfdSize": 179614,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa40199f10959292252",
+   "title": "西宁市市政设施管理条例",
+   "gbrq": "2025-10-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fea4303fd3",
+   "title": "西宁市市政设施管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0199ff8a37b0252b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199ff89dfd4251b",
+   "title": "青海省人民代表大会常务委员会关于批准《西宁市市政设施管理条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ff8a22012624",
+   "title": "关于《西宁市市政设施管理条例（修订）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230199ff8a0c342622",
+   "title": "青海省人大环境资源保护委员会关于《西宁市市政设施管理条例（修订）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0199ff89f5e0251f",
+   "title": "青海省人大环境资源保护委员会关于《西宁市市政设施管理条例（修订）》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": "2025-10-01",
+ "sxrq": "2026-01-01",
+ "title": "西宁市市政设施管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

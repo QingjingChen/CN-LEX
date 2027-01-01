@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818191504445019153e10ae90490",
+ "ossFile": {
+  "ossWordPath": "prod/20240725/b3244222c3054ae8b9d21c17a4eafe20.docx",
+  "ossWordOfdPath": "prod/20240725/b3244222c3054ae8b9d21c17a4eafe20.ofd",
+  "ossWordOfdSize": 184346,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf00191baf0aea67a0f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191baf043c07228",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191baf085727a0c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191baf06ee97086",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191baf05aa1722c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2024-07-25",
+ "sxrq": "2024-10-01",
+ "title": "临沂市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

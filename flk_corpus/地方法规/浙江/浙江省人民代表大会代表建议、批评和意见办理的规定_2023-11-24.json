@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818c24e05b018c6c5fdc965289",
+ "ossFile": {
+  "ossWordPath": "prod/20231124/807734a619c9488ba29978d30850dca9.docx",
+  "ossWordOfdPath": "prod/20231124/807734a619c9488ba29978d30850dca9.ofd",
+  "ossWordOfdSize": 144185,
+  "ossPdfPath": "prod/20231124/f4b02e5e33994537bc9984075d7ab59b.pdf",
+  "ossPdfOfdPath": "prod/20231124/f4b02e5e33994537bc9984075d7ab59b.ofd",
+  "ossPdfOfdSize": 2057304
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24e05b018c6c5fdc965289",
+   "title": "浙江省人民代表大会代表建议、批评和意见办理的规定",
+   "gbrq": "2023-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285bd6c91b25",
+   "title": "浙江省人民代表大会代表建议、批评和意见办理的规定",
+   "gbrq": "2016-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018c9e94c85a0223",
+   "title": "浙江省人民代表大会代表建议、批评和意见办理的规定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9e94dd942556",
+   "title": "浙江省人民代表大会代表建议、批评和意见办理的规定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9e94b3c6255f",
+   "title": "关于《浙江省人民代表大会代表建议、批评和意见办理的规定（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2023-11-24",
+ "sxrq": "2024-01-01",
+ "title": "浙江省人民代表大会代表建议、批评和意见办理的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

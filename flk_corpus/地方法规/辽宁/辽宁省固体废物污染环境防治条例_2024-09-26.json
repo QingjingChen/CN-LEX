@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181927f0931019325530cb6751c",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/850882f6b3ed4a3fba549f4f5e6fa60b.docx",
+  "ossWordOfdPath": "prod/20240926/850882f6b3ed4a3fba549f4f5e6fa60b.ofd",
+  "ossWordOfdSize": 189798,
+  "ossPdfPath": "prod/20240926/c9f94ee0126f4ed18c819a92f34c80f7.pdf",
+  "ossPdfOfdPath": "prod/20240926/c9f94ee0126f4ed18c819a92f34c80f7.ofd",
+  "ossPdfOfdSize": 704120
+ },
+ "xgwj": [
+  {
+   "bbbs": "b1e8f56663144a9d81ea269cf0623d6e",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省防沙治沙条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a23652bdd42f93",
+   "title": "辽宁省固体废物污染环境防治条例",
+   "gbrq": "2026-09-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0931019325530cb6751c",
+   "title": "辽宁省固体废物污染环境防治条例",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01933e7696dc11e2",
+   "title": "辽宁省固体废物污染环境防治条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01933e766d151257",
+   "title": "辽宁省固体废物污染环境防治条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01933e76594d11d9",
+   "title": "辽宁省固体废物污染环境防治条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01933e76443d124f",
+   "title": "辽宁省固体废物污染环境防治条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-12-01",
+ "title": "辽宁省固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

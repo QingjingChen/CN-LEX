@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081819ff541ea01a064e9cfb51769",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/cae3bd225fe14d02846d0dbd44b9ce6f.docx",
+  "ossWordOfdPath": "prod/20260731/cae3bd225fe14d02846d0dbd44b9ce6f.ofd",
+  "ossWordOfdSize": 198260,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a064e9cfb51769",
+   "title": "浙江省大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301768953dc7e188d",
+   "title": "浙江省大气污染防治条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285c2daa1b72",
+   "title": "浙江省大气污染防治条例",
+   "gbrq": "2016-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "0144ef4ab2ed40e3ab25819f4dd8fab3",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省大气污染防治条例》《浙江省机动车排气污染防治条例》两件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "63a68cfb05fa43abb09c315266f91f0c",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省大气污染防治条例》《浙江省机动车排气污染防治条例》两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d178fd84e34541f2be5abee8c46f0e81",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省大气污染防治条例》《浙江省机动车排气污染防治条例》两件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "浙江省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

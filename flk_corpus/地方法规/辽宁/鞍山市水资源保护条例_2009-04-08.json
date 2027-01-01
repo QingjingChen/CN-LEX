@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f5e96f362c",
+ "ossFile": {
+  "ossWordPath": "prod/20090408/98a9dd6068ac4164ae601fd9e365fe75.docx",
+  "ossWordOfdPath": "prod/20090408/98a9dd6068ac4164ae601fd9e365fe75.ofd",
+  "ossWordOfdSize": 113696,
+  "ossPdfPath": "prod/20090408/3333138c0e9646a098077b248bd86421.pdf",
+  "ossPdfOfdPath": "prod/20090408/3333138c0e9646a098077b248bd86421.ofd",
+  "ossPdfOfdSize": 437501
+ },
+ "xgwj": [
+  {
+   "bbbs": "59695dbfae4f4d46b2df61db162a8853",
+   "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818185c455590185c8cbe90d2305",
+   "title": "鞍山市水资源保护条例",
+   "gbrq": "2023-01-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f5e96f362c",
+   "title": "鞍山市水资源保护条例",
+   "gbrq": "2009-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2009-04-08",
+ "sxrq": "2009-05-01",
+ "title": "鞍山市水资源保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

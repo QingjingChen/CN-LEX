@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819150415e019169911bee3e06",
+ "ossFile": {
+  "ossWordPath": "prod/20240730/00e4a9bd1846446ca6796b1e4755f38c.docx",
+  "ossWordOfdPath": "prod/20240730/00e4a9bd1846446ca6796b1e4755f38c.ofd",
+  "ossWordOfdSize": 149709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150415e019169911bee3e06",
+   "title": "秦皇岛市制定地方性法规条例",
+   "gbrq": "2024-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601657a862be20b3e",
+   "title": "秦皇岛市制定地方性法规条例",
+   "gbrq": "2018-04-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d019208dc0bc10eb5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401920e16c7980e72",
+   "title": "关于修改、废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191dfc8f478017e",
+   "title": "关于批准《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191dfc919a903e2",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db55220191dfc907f00180",
+   "title": "关于《秦皇岛市人民代表大会常务委员会关于修改、废止部分地方性法规的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "秦皇岛市人民代表大会",
+ "gbrq": "2024-07-30",
+ "sxrq": "2024-07-30",
+ "title": "秦皇岛市制定地方性法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

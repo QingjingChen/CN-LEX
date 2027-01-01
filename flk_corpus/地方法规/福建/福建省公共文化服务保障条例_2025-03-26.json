@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b019665b1a38a3dad",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/96f4c4d0270646edb8b06183d4ebd12b.docx",
+  "ossWordOfdPath": "prod/20250326/96f4c4d0270646edb8b06183d4ebd12b.ofd",
+  "ossWordOfdSize": 173171,
+  "ossPdfPath": "prod/20250326/4ecaeddcc9964541ab7181bad88083cb.pdf",
+  "ossPdfOfdPath": "prod/20250326/4ecaeddcc9964541ab7181bad88083cb.ofd",
+  "ossPdfOfdSize": 313163
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001966d03350a06b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966d03475506c0",
+   "title": "关于《福建省公共文化服务保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966d036cb10709",
+   "title": "关于《福建省公共文化服务保障条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966d037fba070c",
+   "title": "关于《福建省公共文化服务保障条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966d035a8e0707",
+   "title": "关于《福建省公共文化服务保障条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-06-01",
+ "title": "福建省公共文化服务保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

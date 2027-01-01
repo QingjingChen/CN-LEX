@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818def4e1c018df937b4303588",
+ "ossFile": {
+  "ossWordPath": "prod/20240120/f7a86b3e7d7b4d82a99db57ec82cec7e.docx",
+  "ossWordOfdPath": "prod/20240120/f7a86b3e7d7b4d82a99db57ec82cec7e.ofd",
+  "ossWordOfdSize": 173444,
+  "ossPdfPath": "prod/20240120/ac5c71fa27e0447ba0030e16d62f0118.pdf",
+  "ossPdfOfdPath": "prod/20240120/ac5c71fa27e0447ba0030e16d62f0118.ofd",
+  "ossPdfOfdSize": 4234787
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018f14f9c2207403",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f14f9d69d739f",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市停车条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f14f998667397",
+   "title": "关于《济南市停车场建设和管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f14f97daf7393",
+   "title": "济南市人大法制委员会关于《济南市停车场建设和管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2024-01-20",
+ "sxrq": "2024-03-01",
+ "title": "济南市停车条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

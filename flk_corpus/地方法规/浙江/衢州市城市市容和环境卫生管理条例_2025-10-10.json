@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818199e72d6e019a14d9f2506d57",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/6ae5344c7bef445b95451cad32633221.docx",
+  "ossWordOfdPath": "prod/20251010/6ae5344c7bef445b95451cad32633221.ofd",
+  "ossWordOfdSize": 156759,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "014a01c1ec294de4b9f8d14fab1646c5",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市信安湖保护条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a215b03f291fbe",
+   "title": "衢州市城市市容和环境卫生管理条例",
+   "gbrq": "2026-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a14d9f2506d57",
+   "title": "衢州市城市市容和环境卫生管理条例",
+   "gbrq": "2025-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280e0fb64e7b",
+   "title": "衢州市城市市容和环境卫生管理条例",
+   "gbrq": "2016-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd019a24c4b442466b",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市城市市容和环境卫生管理条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c42f844643",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市城市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c48d4a4733",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市城市市容和环境卫生 管理条例》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a24c4a15a473a",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市城市市容和环境卫生管理条例》的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a24c498774662",
+   "title": "关于《杭州市水上交通发展与管理条例》等七件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2025-12-01",
+ "title": "衢州市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

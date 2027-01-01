@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d6e5b615d8",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/09e8c9f95f614234a7b2f10a83c8fb2d.docx",
+  "ossWordOfdPath": "prod/19700101/09e8c9f95f614234a7b2f10a83c8fb2d.ofd",
+  "ossWordOfdSize": 134887,
+  "ossPdfPath": "prod/19700101/e68cf0a0b6d84845ae0095fad9cdabf8.pdf",
+  "ossPdfOfdPath": "prod/19700101/e68cf0a0b6d84845ae0095fad9cdabf8.ofd",
+  "ossPdfOfdSize": 202949
+ },
+ "xgwj": [
+  {
+   "bbbs": "069a0706b4ab4683bf4d5ad3eaaf1049",
+   "title": "商洛市人民代表大会常务委员会关于修改《商洛市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181968021090196b293bee11f78",
+   "title": "商洛市制定地方性法规条例",
+   "gbrq": "2025-04-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d6e5b615d8",
+   "title": "商洛市制定地方性法规条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "商洛市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "商洛市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

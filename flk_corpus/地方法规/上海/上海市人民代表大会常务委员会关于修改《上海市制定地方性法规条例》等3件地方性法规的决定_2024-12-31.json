@@ -1,0 +1,61 @@
+{
+ "bbbs": "361443fb2b6547b181ecfe0913bb9e28",
+ "ossFile": {
+  "ossWordPath": "prod/20241231/9535c612d50e48b2a360a0e54309d281.docx",
+  "ossWordOfdPath": "prod/20241231/9535c612d50e48b2a360a0e54309d281.ofd",
+  "ossWordOfdSize": 106477,
+  "ossPdfPath": "prod/20241231/dd17d90c800e4af8a6b6a5b6360e1924.pdf",
+  "ossPdfOfdPath": "prod/20241231/dd17d90c800e4af8a6b6a5b6360e1924.ofd",
+  "ossPdfOfdSize": 628363
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001971b76bb190bff",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401971b76e92b050e",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市制定地方性法规条例〉等3件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401971b76fd090511",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市制定地方性法规条例〉等3件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817e008eb5017e29c0d279666e",
+   "title": "上海市浦东新区深化“一业一证”改革规定"
+  },
+  {
+   "bbbs": "ff80818189b5c330018a17582f296a50",
+   "title": "上海市制定地方性法规条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4841e349f",
+   "title": "上海市人民代表大会常务委员会主任会议议事规则"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-12-31",
+ "sxrq": "2025-01-01",
+ "title": "上海市人民代表大会常务委员会关于修改《上海市制定地方性法规条例》等3件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

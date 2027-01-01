@@ -1,0 +1,61 @@
+{
+ "bbbs": "a9b7dd7fe49649ff8802eaf217fa6798",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/a052d81aaff74973a0be1114a5c42c9e.docx",
+  "ossWordOfdPath": "prod/20240530/a052d81aaff74973a0be1114a5c42c9e.ofd",
+  "ossWordOfdSize": 165198,
+  "ossPdfPath": "prod/20240530/daae00c285ff401287f43c994aac2b3c.pdf",
+  "ossPdfOfdPath": "prod/20240530/daae00c285ff401287f43c994aac2b3c.ofd",
+  "ossPdfOfdSize": 3130009
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2e85fd02ec9f4943bd80f3447396be03",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8479f82adada4140ab671baf139abbcf",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d544e6103c8f44b385e24674082f1ad1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127d91d7a1800",
+   "title": "山东省电力设施和电能保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127da0cfc18f4",
+   "title": "山东省黄河防汛条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0313ecc7123",
+   "title": "山东省黄河河道管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省黄河河道管理条例》《山东省黄河防汛条例》《山东省电力设施和电能保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8080816fbc57c10170326981de4bec",
+ "ossFile": {
+  "ossWordPath": "prod/20200210/8c89b3e02d214a2382923562e06d8a0a.doc",
+  "ossWordOfdPath": "prod/20200210/8c89b3e02d214a2382923562e06d8a0a.ofd",
+  "ossWordOfdSize": 133778,
+  "ossPdfPath": "prod/20200210/e00904a2c9634c0596b18d791845fa3a.pdf",
+  "ossPdfOfdPath": "prod/20200210/e00904a2c9634c0596b18d791845fa3a.ofd",
+  "ossPdfOfdSize": 632571
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816fbc57c10170326981de4bec",
+   "title": "海南省永久基本农田保护规定",
+   "gbrq": "2020-02-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fb3cc83c2b",
+   "title": "海南省基本农田保护规定",
+   "gbrq": "2000-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181f6aedc0181fbc253b102f6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181f1a553600457",
+   "title": "关于《海南省基本农田保护规定修正案的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6b5030181fbc29c0402f8",
+   "title": "海南省人大法制委员会关于《海南省人民代表大会常务委员会关于修改海南省基本农田保护规定的决定（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6ab0f0181fbc2878602da",
+   "title": "海南省人大法制委员会关于《海南省基本农田保护规定修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6aedc0181fbc2703502f8",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省基本农田保护规定》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181f6aedc0181fbc2afc202fc",
+   "title": "海南省人大常委会农村工作委员会关于《海南省基本农田保护规定修正案（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-02-10",
+ "sxrq": "2020-03-01",
+ "title": "海南省永久基本农田保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

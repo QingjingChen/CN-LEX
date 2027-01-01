@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817a9ec324017aa3bf85fa04ee",
+ "ossFile": {
+  "ossWordPath": "prod/20210414/558f307d16e545bb8fa97583ca2e1654.doc",
+  "ossWordOfdPath": "prod/20210414/558f307d16e545bb8fa97583ca2e1654.ofd",
+  "ossWordOfdSize": 20855,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9f23c2017aa3bf8d4304b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9f23c2017aa3bf892b04ac",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa3bf8c8d0492",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa3bf8b0304f2",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161280c89a04d01",
+   "title": "兰州市价格监督检查条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2021-04-14",
+ "sxrq": "2021-04-14",
+ "title": "兰州市人民代表大会常务委员会关于废止《兰州市价格监督检查条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

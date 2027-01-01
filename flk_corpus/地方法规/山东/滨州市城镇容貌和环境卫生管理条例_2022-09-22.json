@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818364da140183ea196c9815d1",
+ "ossFile": {
+  "ossWordPath": "prod/20220922/4117aab1b06a4258acb84470cca980e8.docx",
+  "ossWordOfdPath": "prod/20220922/4117aab1b06a4258acb84470cca980e8.ofd",
+  "ossWordOfdSize": 207086,
+  "ossPdfPath": "prod/20220922/53c1b19183b74b3a9262be49ea6f5536.pdf",
+  "ossPdfOfdPath": "prod/20220922/53c1b19183b74b3a9262be49ea6f5536.ofd",
+  "ossPdfOfdSize": 5312254
+ },
+ "xgwj": [
+  {
+   "bbbs": "a0fe9966ace7497fbd19ef3d6ffab8a4",
+   "title": "滨州市人民代表大会常务委员会关于修改《滨州市城镇容貌和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a02459c98b6b2b",
+   "title": "滨州市城镇容貌和环境卫生管理条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183ea196c9815d1",
+   "title": "滨州市城镇容貌和环境卫生管理条例",
+   "gbrq": "2022-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01686007ac3f1316",
+   "title": "滨州市城镇容貌和环境卫生管理条例",
+   "gbrq": "2018-12-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d4018454e4a20a0008",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018454e66332001a",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市城镇容貌和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018454e62797000a",
+   "title": "关于《滨州市住宅物业管理条例》等三部法规修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cf5f018454e63ba80015",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市供热条例（修订草案修改稿）》《滨州市城镇容貌和环境卫生管理条例（修订草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454cda0018454e6509c0019",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市供热条例（修订草案）》滨州市城镇容貌和环境卫生管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2022-09-22",
+ "sxrq": "2022-11-01",
+ "title": "滨州市城镇容貌和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

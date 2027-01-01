@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081818a22132f018a5f25351b3e19",
+ "ossFile": {
+  "ossWordPath": "prod/20230809/f678ab15fe4f4857bbb50db6d341e399.docx",
+  "ossWordOfdPath": "prod/20230809/f678ab15fe4f4857bbb50db6d341e399.ofd",
+  "ossWordOfdSize": 139393,
+  "ossPdfPath": "prod/20230809/f08f31b3499d4ce8a661bc7e673b37c4.pdf",
+  "ossPdfOfdPath": "prod/20230809/f08f31b3499d4ce8a661bc7e673b37c4.ofd",
+  "ossPdfOfdSize": 6477965
+ },
+ "xgwj": [
+  {
+   "bbbs": "0c4a17c49c2542c98e544d69c1580606",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市工业固体废物管理若干规定》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a215ab9897557e",
+   "title": "衢州市市区电动自行车管理规定",
+   "gbrq": "2026-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a22132f018a5f25351b3e19",
+   "title": "衢州市市区电动自行车管理规定",
+   "gbrq": "2023-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280d6f7b4de5",
+   "title": "衢州市市区电动自行车管理规定",
+   "gbrq": "2016-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018ba3579c8a407d",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市市区电动自行车管理规定》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190066d4e736f52",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市市区电动自行车管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbc3aa3aa504b",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市市区电动自行车管理规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018ba3577efe1846",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市市区电动自行车管理规定》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba35792434038",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市市区电动自行车管理规定》的决定（起草说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba35787514079",
+   "title": "关于《龙港市社区治理条例》等六件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2023-08-09",
+ "sxrq": "2023-09-01",
+ "title": "衢州市市区电动自行车管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

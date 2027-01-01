@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280e0b9c4e77",
+ "ossFile": {
+  "ossWordPath": "prod/20161019/49ff4abbbe7549fc81187c9bfb3dae80.docx",
+  "ossWordOfdPath": "prod/20161019/49ff4abbbe7549fc81187c9bfb3dae80.ofd",
+  "ossWordOfdSize": 157333,
+  "ossPdfPath": "prod/20161019/c72ac622a41a4ed3b20c619333f14ab1.pdf",
+  "ossPdfOfdPath": "prod/20161019/c72ac622a41a4ed3b20c619333f14ab1.ofd",
+  "ossPdfOfdSize": 366432
+ },
+ "xgwj": [
+  {
+   "bbbs": "59f1fe7ce82d481dae6c44a4d3241c1c",
+   "title": "绍兴市人民代表大会常务委员会关于修改《绍兴市大气污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06b37cbc33373",
+   "title": "绍兴市大气污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280e0b9c4e77",
+   "title": "绍兴市大气污染防治条例",
+   "gbrq": "2016-10-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绍兴市人民代表大会常务委员会",
+ "gbrq": "2016-10-19",
+ "sxrq": null,
+ "title": "绍兴市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

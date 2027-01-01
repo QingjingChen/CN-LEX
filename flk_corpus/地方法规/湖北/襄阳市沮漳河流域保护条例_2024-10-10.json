@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181927f0e7b0192d267af16575a",
+ "ossFile": {
+  "ossWordPath": "prod/20241010/b62f11e2e933481dae2f267c61511439.docx",
+  "ossWordOfdPath": "prod/20241010/b62f11e2e933481dae2f267c61511439.ofd",
+  "ossWordOfdSize": 166799,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ec07a663e73c4ea0b429d89bd65d6b40",
+   "title": "襄阳市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08a3914044dc5",
+   "title": "襄阳市沮漳河流域保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b0192d267af16575a",
+   "title": "襄阳市沮漳河流域保护条例",
+   "gbrq": "2024-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019343cebbae18ea",
+   "title": "襄阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343ce6be618df",
+   "title": "湖北省人民代表大会常务委员会关于批准《襄阳市沮漳河流域保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019343ce95911882",
+   "title": "襄阳市人民代表大会常务委员会关于《襄阳市沮漳河流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019343ce80f8187e",
+   "title": "湖北省人民代表大会法制委员会关于《襄阳市沮漳河流域保护条例》修改建议的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019343ced0d91889",
+   "title": "湖北省人民代表大会常务委员会关于襄阳市人民代表大会常务委员会报请批准《襄阳市沮漳河流域保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cee4be18f1",
+   "title": "襄阳市人民代表大会常务委员会关于报请批准《襄阳市沮漳河流域保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019343cef7c318f4",
+   "title": "湖北省人民代表大会法制委员会关于《襄阳市沮漳河流域保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "襄阳市人民代表大会常务委员会",
+ "gbrq": "2024-10-10",
+ "sxrq": "2025-01-01",
+ "title": "襄阳市沮漳河流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

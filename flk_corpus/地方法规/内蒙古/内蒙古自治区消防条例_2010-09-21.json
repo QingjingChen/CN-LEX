@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612893265649c0",
+ "ossFile": {
+  "ossWordPath": "prod/20100921/153ab2cf0e484a3ba73a561985da1d02.doc",
+  "ossWordOfdPath": "prod/20100921/153ab2cf0e484a3ba73a561985da1d02.ofd",
+  "ossWordOfdSize": 156826,
+  "ossPdfPath": "prod/20100921/340c9f8f933f4cf4b6b1fe4264d81e38.pdf",
+  "ossPdfOfdPath": "prod/20100921/340c9f8f933f4cf4b6b1fe4264d81e38.ofd",
+  "ossPdfOfdSize": 2293988
+ },
+ "xgwj": [
+  {
+   "bbbs": "512079e29c964ae197be42ca937b91bf",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区消防条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f7018534bc611a7f79",
+   "title": "内蒙古自治区消防条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612893265649c0",
+   "title": "内蒙古自治区消防条例",
+   "gbrq": "2010-09-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2010-09-21",
+ "sxrq": "2010-12-01",
+ "title": "内蒙古自治区消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,89 @@
+{
+ "bbbs": "a6d115e3a6694a7dad1be15448b7cfed",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/2ad1f7b72a6147bca45ed9b327f3cb89.docx",
+  "ossWordOfdPath": "prod/20260804/2ad1f7b72a6147bca45ed9b327f3cb89.ofd",
+  "ossWordOfdSize": 121479,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "39e0386b9f094d2fbf7259fd4e499ebd",
+   "title": "朔州市人民代表大会常务委员会公告(第十号)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "297ce2c7b11347249c99a0aeeb74a7dc",
+   "title": "省人大常委会关于批准决定的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "72b314c1c7f3467abd43d1f658ceb859",
+   "title": "关于修改《朔州市饮用水水源地保护条例》等六部地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f79ecaa40ac4e2081a09bd789a40355",
+   "title": "市人大法制委审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f1f08d640214d2e8267fa745dd9bfa1",
+   "title": "省人大法制委关于决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818199614c1a01997fdb1299598e",
+   "title": "朔州市神头泉域水资源保护条例"
+  },
+  {
+   "bbbs": "ff80808174686e4f01747206ae5f047d",
+   "title": "朔州市饮用水水源地保护条例"
+  },
+  {
+   "bbbs": "ff80808174681d4a01747ad8ed8b1278",
+   "title": "朔州市大气污染防治条例"
+  },
+  {
+   "bbbs": "ff8081817fd98625018046207c743594",
+   "title": "朔州市固体废物污染环境防治条例"
+  },
+  {
+   "bbbs": "ff8081819e48b3aa019e821f3e022115",
+   "title": "朔州市扬尘污染防治条例"
+  },
+  {
+   "bbbs": "ff808181927f127601941aaebdf474a9",
+   "title": "朔州市城市垃圾管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "朔州市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-04",
+ "title": "朔州市人民代表大会常务委员会关于修改《朔州市饮用水水源地保护条例》等六部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

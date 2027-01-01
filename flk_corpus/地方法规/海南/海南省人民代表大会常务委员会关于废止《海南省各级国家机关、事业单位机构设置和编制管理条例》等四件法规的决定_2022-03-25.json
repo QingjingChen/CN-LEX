@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081817fe93571017fe9362a2b0000",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/078b8ab984b94e348fa0756368e663f4.doc",
+  "ossWordOfdPath": "prod/20220325/078b8ab984b94e348fa0756368e663f4.ofd",
+  "ossWordOfdSize": 45845,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe2df95017fe9366e9306dd",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571017fe9364fdc0005",
+   "title": "关于《海南省人民代表大会常务委员会关于废止〈海南省各级国家机关、事业单位机构设置和编制管理条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95017fe9365bbe06d8",
+   "title": "《关于废止〈海南省城镇从业人员基本养老保险条例〉等三件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571017fe9363da80003",
+   "title": "海南省人大法制委员会关于《海南省人民代表大会常务委员会关于废止〈海南省各级国家机关、事业单位机构设置和编制管理条例〉的决定（草案）》《关于废止〈海南省城镇从业人员基本养老保险条例〉等三件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571017fe93685b0000d",
+   "title": "海南省人大常委会法制工作委员会关于《关于废止〈海南省城镇从业人员基本养老保险条例〉等三件地方性法规的决定（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612801eea7437c",
+   "title": "海南省各级国家机关、事业单位机构设置和编制管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f8ba1f395e",
+   "title": "海南省人民代表大会常务委员会关于批准海南生态省建设规划纲要的决定"
+  },
+  {
+   "bbbs": "4028abcc6127779301612822092563e3",
+   "title": "海南省人民代表大会常务委员会关于批准《海南生态省建设规划纲要(2005年修编)》的决定"
+  },
+  {
+   "bbbs": "4028abcc612777930161285c03b31b4f",
+   "title": "海南省城镇从业人员基本养老保险条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "海南省人民代表大会常务委员会关于废止《海南省各级国家机关、事业单位机构设置和编制管理条例》等四件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

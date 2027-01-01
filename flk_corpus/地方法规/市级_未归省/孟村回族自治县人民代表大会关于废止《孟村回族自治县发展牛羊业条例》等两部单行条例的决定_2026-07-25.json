@@ -1,0 +1,65 @@
+{
+ "bbbs": "7424c613fbb345abb2bb344582183e0d",
+ "ossFile": {
+  "ossWordPath": "prod/20260725/61de6af6da9746c9882c15fcd49b4e7d.docx",
+  "ossWordOfdPath": "prod/20260725/61de6af6da9746c9882c15fcd49b4e7d.ofd",
+  "ossWordOfdSize": 32844,
+  "ossPdfPath": "prod/20260725/b3057439ad95448e85c3556e19045062.pdf",
+  "ossPdfOfdPath": "prod/20260725/b3057439ad95448e85c3556e19045062.ofd",
+  "ossPdfOfdSize": 220829
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "544d515d7bbc444e8400b3c22f297323",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "238cc116283b4b0a878640b68e124776",
+   "title": "关于批准《孟村回族自治县人民代表大会关于废止〈孟村回族自治县发展牛羊业条例〉等两部单行条例的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc48de0b805841f99708b4614dcd0d8b",
+   "title": "关于《孟村回族自治县人民代表大会关于废止〈孟村回族自治县发展牛羊业条例〉等两部单行条例的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0e864ccbd60416c8063b201bd2fc297",
+   "title": "关于《孟村回族自治县人民代表大会关于废止〈孟村回族自治县发展牛羊业条例〉等两部单行条例的决定》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161282020cc61ab",
+   "title": "孟村回族自治县发展牛羊业条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161282023b561af",
+   "title": "孟村回族自治县清真食品管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "孟村回族自治县人民代表大会常委",
+ "gbrq": "2026-07-25",
+ "sxrq": "2026-07-25",
+ "title": "孟村回族自治县人民代表大会关于废止《孟村回族自治县发展牛羊业条例》等两部单行条例的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

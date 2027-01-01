@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff541ea01a06b2975734178",
+ "ossFile": {
+  "ossWordPath": "prod/20260814/3e6557ddb77f483299aa21f7fa7bc1b2.docx",
+  "ossWordOfdPath": "prod/20260814/3e6557ddb77f483299aa21f7fa7bc1b2.ofd",
+  "ossWordOfdSize": 181715,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06b2975734178",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cd0f1f20c13ed",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2019-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281099c850fa",
+   "title": "湖州市市容和环境卫生管理条例",
+   "gbrq": "2016-10-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c230869749e84bc0beb0417a0ae283f7",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市美丽乡村建设条例》等七件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a731b17a8564d8b882684bcedc2325a",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市美丽乡村建设条例》等七件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be1b5b52a4724de8917e2a3a691deb02",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市美丽乡村建设条例》等七件地方性法规的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc3d3b0567ad402295c93488ca076bc3",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市美丽乡村建设条例》等七件地方性法规的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a6379fd0e704f50baa1caad81255bac",
+   "title": "关于《杭州市机关运行资产管理规定》等十二件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖州市人民代表大会常务委员会",
+ "gbrq": "2026-08-14",
+ "sxrq": "2026-08-15",
+ "title": "湖州市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819878641401987ea93f5938ad",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/318fbf2a1a8b4320bdc1f9070617edd1.docx",
+  "ossWordOfdPath": "prod/20250731/318fbf2a1a8b4320bdc1f9070617edd1.ofd",
+  "ossWordOfdSize": 117360,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819878641401987ea93f5938ad",
+   "title": "湖南省水文条例",
+   "gbrq": "2025-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817bc30062017bc3094595003f",
+   "title": "湖南省水文条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812fd785384",
+   "title": "湖南省水文条例",
+   "gbrq": "2006-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198ac73329607cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198ac7309c507c6",
+   "title": "关于《湖南省水文条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198ac72f60307c2",
+   "title": "关于《湖南省水文条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198ac72e25507bc",
+   "title": "关于《湖南省水文条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-10-01",
+ "title": "湖南省水文条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

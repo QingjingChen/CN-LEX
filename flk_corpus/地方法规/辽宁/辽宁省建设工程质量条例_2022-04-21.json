@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff80818180e0a441018113f18dfe0d6d",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/4b8d1a56a9b943cea5e5c0a9b65043e1.docx",
+  "ossWordOfdPath": "prod/20220421/4b8d1a56a9b943cea5e5c0a9b65043e1.ofd",
+  "ossWordOfdSize": 147202,
+  "ossPdfPath": "prod/20220421/ee64a7d7bbac423e9ea58b862e0d6e5e.pdf",
+  "ossPdfOfdPath": "prod/20220421/ee64a7d7bbac423e9ea58b862e0d6e5e.ofd",
+  "ossPdfOfdSize": 615509
+ },
+ "xgwj": [
+  {
+   "bbbs": "cca124c296b94260b3f87a61c8e4cacb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省建设工程质量条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b897301979693d62b4d17",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a441018113f18dfe0d6d",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d660d04a0149",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e1810171f1f144400d88",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2020-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128691e2727c0",
+   "title": "辽宁省建设工程质量条例",
+   "gbrq": "2004-06-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c86b01811d4d2f36013f",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fc7a5b84861ab",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省食品安全条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301811d4554980128",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c13501811d453d410117",
+   "title": "省人大法制委关于修改《辽宁省食品安全条例》等10件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-04-21",
+ "title": "辽宁省建设工程质量条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

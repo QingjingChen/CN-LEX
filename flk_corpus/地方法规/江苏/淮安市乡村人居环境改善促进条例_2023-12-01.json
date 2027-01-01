@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818c24e05b018ca4be66537cbf",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/d32479920dd44e318a8a8e1b07d0197e.docx",
+  "ossWordOfdPath": "prod/20231201/d32479920dd44e318a8a8e1b07d0197e.ofd",
+  "ossWordOfdSize": 148324,
+  "ossPdfPath": "prod/20231201/7635370047ec4da4b384de28a4a19048.PDF",
+  "ossPdfOfdPath": "prod/20231201/7635370047ec4da4b384de28a4a19048.ofd",
+  "ossPdfOfdSize": 4455564
+ },
+ "xgwj": [
+  {
+   "bbbs": "3becac2c0f804bce8efafa4b5d685188",
+   "title": "淮安市人民代表大会常务委员会关于修改《淮安市文明行为促进条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0843bd84b2fbf",
+   "title": "淮安市乡村人居环境改善促进条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018ca4be66537cbf",
+   "title": "淮安市乡村人居环境改善促进条例",
+   "gbrq": "2023-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cd778f9bb3bdb",
+   "title": "淮安市乡村人居环境改善促进条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd7790ef93b72",
+   "title": "淮安市乡村人居环境改善促进条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd779339f18e8",
+   "title": "淮安市乡村人居环境改善促进条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd77921fe3b75",
+   "title": "淮安市乡村人居环境改善促进条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮安市人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-01-01",
+ "title": "淮安市乡村人居环境改善促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

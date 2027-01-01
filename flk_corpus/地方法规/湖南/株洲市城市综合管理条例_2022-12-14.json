@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181857bca5e01858651dd2d1fd2",
+ "ossFile": {
+  "ossWordPath": "prod/20221214/75bb1611d7264bcfb4f8a0f5a92ef596.docx",
+  "ossWordOfdPath": "prod/20221214/75bb1611d7264bcfb4f8a0f5a92ef596.ofd",
+  "ossWordOfdSize": 213962,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "59aaa70dec3d4062b250247ef8efd8b4",
+   "title": "株洲市人民代表大会常务委员会关于修改《株洲市城市综合管理条例》等地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a18aa3246850f7",
+   "title": "株洲市城市综合管理条例",
+   "gbrq": "2026-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bca5e01858651dd2d1fd2",
+   "title": "株洲市城市综合管理条例",
+   "gbrq": "2022-12-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612829a2386c7e",
+   "title": "株洲市城市综合管理条例",
+   "gbrq": "2017-10-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185f6b116184698",
+   "title": "株洲市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6b082da4680",
+   "title": "株洲市人民代表大会常务委员会关于修改《株洲市农村村庄规划建设管理条例》等地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6b0be434688",
+   "title": "湖南省人民代表大会常务委员会关于批准《株洲市人民代表大会常务委员会关于修改〈株洲市农村村庄规划建设管理条例〉等地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185f6b0eda54690",
+   "title": "关于《株洲市人民代表大会常务委员会关于修改〈株洲市农村村庄规划建设管理条例〉等地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185f6b0d94c468d",
+   "title": "湖南省人民代表大会法制委员会关于《株洲市人民代表大会常务委员会关于修改〈株洲市农村村庄规划建设管理条例〉等地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "株洲市人民代表大会常务委员会",
+ "gbrq": "2022-12-14",
+ "sxrq": "2022-12-14",
+ "title": "株洲市城市综合管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

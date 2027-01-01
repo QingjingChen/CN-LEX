@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c230ed9019c454f16c35079",
+ "ossFile": {
+  "ossWordPath": "prod/20260108/da5b286f48344e9a83195c96bee8fea9.docx",
+  "ossWordOfdPath": "prod/20260108/da5b286f48344e9a83195c96bee8fea9.ofd",
+  "ossWordOfdSize": 142532,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "5a812375bbf84d7f935daf60ab7c295b",
+   "title": "淮南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d564abd478a449e2908e981980b7e7cb",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bddfd022971041d287177ad31dbb4142",
+   "title": "关于《淮南市淮南牛肉汤产业发展条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44cbff56c11a485c877b20a239239056",
+   "title": "关于《淮南市淮南牛肉汤产业发展条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d2b711db3a947c297a71a5394bf9d41",
+   "title": "关于《淮南市淮南牛肉汤产业发展条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2026-01-08",
+ "sxrq": "2026-02-01",
+ "title": "淮南市淮南牛肉汤产业发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

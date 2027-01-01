@@ -1,0 +1,3759 @@
+{
+ "bbbs": null,
+ "ossFile": null,
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2023-12-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181796a636a0179822a19640c92",
+   "title": "中华人民共和国刑法",
+   "gbrq": "2020-12-26",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2017-11-04",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2015-08-29",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2011-02-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c909fdd678bf17901678bf6922504bf",
+   "title": "中华人民共和国刑法",
+   "gbrq": "2009-08-27",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2009-02-28",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2006-06-29",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2005-02-28",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2002-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2001-12-29",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "2001-08-31",
+   "highLight": true
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "1999-12-25",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "1998-12-29",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "1997-03-14",
+   "highLight": false
+  },
+  {
+   "bbbs": null,
+   "title": "中华人民共和国刑法",
+   "gbrq": "1979-07-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "法律",
+ "zdjgName": "全国人民代表大会",
+ "gbrq": "2001-08-31",
+ "sxrq": "2001-08-31",
+ "title": "中华人民共和国刑法",
+ "sxx": 2,
+ "content": {
+  "id": "local-2001-0000",
+  "parentId": "00000000-0000-0000-0000-000000000000",
+  "title": "中华人民共和国刑法",
+  "index": 0,
+  "children": [
+   {
+    "id": "local-2001-0001",
+    "parentId": "local-2001-0000",
+    "title": "题注",
+    "index": 1,
+    "children": []
+   },
+   {
+    "id": "local-2001-0002",
+    "parentId": "local-2001-0000",
+    "title": "目录",
+    "index": 2,
+    "children": []
+   },
+   {
+    "id": "local-2001-0003",
+    "parentId": "local-2001-0000",
+    "title": "第一编 总则",
+    "index": 3,
+    "children": [
+     {
+      "id": "local-2001-0004",
+      "parentId": "local-2001-0003",
+      "title": "第一章 刑法的任务、基本原则和适用范围",
+      "index": 4,
+      "children": [
+       {
+        "id": "local-2001-0005",
+        "parentId": "local-2001-0004",
+        "title": "第一条",
+        "index": 5,
+        "children": []
+       },
+       {
+        "id": "local-2001-0006",
+        "parentId": "local-2001-0004",
+        "title": "第二条",
+        "index": 6,
+        "children": []
+       },
+       {
+        "id": "local-2001-0007",
+        "parentId": "local-2001-0004",
+        "title": "第三条",
+        "index": 7,
+        "children": []
+       },
+       {
+        "id": "local-2001-0008",
+        "parentId": "local-2001-0004",
+        "title": "第四条",
+        "index": 8,
+        "children": []
+       },
+       {
+        "id": "local-2001-0009",
+        "parentId": "local-2001-0004",
+        "title": "第五条",
+        "index": 9,
+        "children": []
+       },
+       {
+        "id": "local-2001-0010",
+        "parentId": "local-2001-0004",
+        "title": "第六条",
+        "index": 10,
+        "children": []
+       },
+       {
+        "id": "local-2001-0011",
+        "parentId": "local-2001-0004",
+        "title": "第七条",
+        "index": 11,
+        "children": []
+       },
+       {
+        "id": "local-2001-0012",
+        "parentId": "local-2001-0004",
+        "title": "第八条",
+        "index": 12,
+        "children": []
+       },
+       {
+        "id": "local-2001-0013",
+        "parentId": "local-2001-0004",
+        "title": "第九条",
+        "index": 13,
+        "children": []
+       },
+       {
+        "id": "local-2001-0014",
+        "parentId": "local-2001-0004",
+        "title": "第十条",
+        "index": 14,
+        "children": []
+       },
+       {
+        "id": "local-2001-0015",
+        "parentId": "local-2001-0004",
+        "title": "第十一条",
+        "index": 15,
+        "children": []
+       },
+       {
+        "id": "local-2001-0016",
+        "parentId": "local-2001-0004",
+        "title": "第十二条",
+        "index": 16,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0017",
+      "parentId": "local-2001-0003",
+      "title": "第二章 犯罪",
+      "index": 17,
+      "children": [
+       {
+        "id": "local-2001-0018",
+        "parentId": "local-2001-0017",
+        "title": "第一节 犯罪和刑事责任",
+        "index": 18,
+        "children": [
+         {
+          "id": "local-2001-0019",
+          "parentId": "local-2001-0018",
+          "title": "第十三条",
+          "index": 19,
+          "children": []
+         },
+         {
+          "id": "local-2001-0020",
+          "parentId": "local-2001-0018",
+          "title": "第十四条",
+          "index": 20,
+          "children": []
+         },
+         {
+          "id": "local-2001-0021",
+          "parentId": "local-2001-0018",
+          "title": "第十五条",
+          "index": 21,
+          "children": []
+         },
+         {
+          "id": "local-2001-0022",
+          "parentId": "local-2001-0018",
+          "title": "第十六条",
+          "index": 22,
+          "children": []
+         },
+         {
+          "id": "local-2001-0023",
+          "parentId": "local-2001-0018",
+          "title": "第十七条",
+          "index": 23,
+          "children": []
+         },
+         {
+          "id": "local-2001-0024",
+          "parentId": "local-2001-0018",
+          "title": "第十八条",
+          "index": 24,
+          "children": []
+         },
+         {
+          "id": "local-2001-0025",
+          "parentId": "local-2001-0018",
+          "title": "第十九条",
+          "index": 25,
+          "children": []
+         },
+         {
+          "id": "local-2001-0026",
+          "parentId": "local-2001-0018",
+          "title": "第二十条",
+          "index": 26,
+          "children": []
+         },
+         {
+          "id": "local-2001-0027",
+          "parentId": "local-2001-0018",
+          "title": "第二十一条",
+          "index": 27,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0028",
+        "parentId": "local-2001-0017",
+        "title": "第二节 犯罪的预备、未遂和中止",
+        "index": 28,
+        "children": [
+         {
+          "id": "local-2001-0029",
+          "parentId": "local-2001-0028",
+          "title": "第二十二条",
+          "index": 29,
+          "children": []
+         },
+         {
+          "id": "local-2001-0030",
+          "parentId": "local-2001-0028",
+          "title": "第二十三条",
+          "index": 30,
+          "children": []
+         },
+         {
+          "id": "local-2001-0031",
+          "parentId": "local-2001-0028",
+          "title": "第二十四条",
+          "index": 31,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0032",
+        "parentId": "local-2001-0017",
+        "title": "第三节 共同犯罪",
+        "index": 32,
+        "children": [
+         {
+          "id": "local-2001-0033",
+          "parentId": "local-2001-0032",
+          "title": "第二十五条",
+          "index": 33,
+          "children": []
+         },
+         {
+          "id": "local-2001-0034",
+          "parentId": "local-2001-0032",
+          "title": "第二十六条",
+          "index": 34,
+          "children": []
+         },
+         {
+          "id": "local-2001-0035",
+          "parentId": "local-2001-0032",
+          "title": "第二十七条",
+          "index": 35,
+          "children": []
+         },
+         {
+          "id": "local-2001-0036",
+          "parentId": "local-2001-0032",
+          "title": "第二十八条",
+          "index": 36,
+          "children": []
+         },
+         {
+          "id": "local-2001-0037",
+          "parentId": "local-2001-0032",
+          "title": "第二十九条",
+          "index": 37,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0038",
+        "parentId": "local-2001-0017",
+        "title": "第四节 单位犯罪",
+        "index": 38,
+        "children": [
+         {
+          "id": "local-2001-0039",
+          "parentId": "local-2001-0038",
+          "title": "第三十条",
+          "index": 39,
+          "children": []
+         },
+         {
+          "id": "local-2001-0040",
+          "parentId": "local-2001-0038",
+          "title": "第三十一条",
+          "index": 40,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0041",
+      "parentId": "local-2001-0003",
+      "title": "第三章 刑罚",
+      "index": 41,
+      "children": [
+       {
+        "id": "local-2001-0042",
+        "parentId": "local-2001-0041",
+        "title": "第一节 刑罚的种类",
+        "index": 42,
+        "children": [
+         {
+          "id": "local-2001-0043",
+          "parentId": "local-2001-0042",
+          "title": "第三十二条",
+          "index": 43,
+          "children": []
+         },
+         {
+          "id": "local-2001-0044",
+          "parentId": "local-2001-0042",
+          "title": "第三十三条",
+          "index": 44,
+          "children": []
+         },
+         {
+          "id": "local-2001-0045",
+          "parentId": "local-2001-0042",
+          "title": "第三十四条",
+          "index": 45,
+          "children": []
+         },
+         {
+          "id": "local-2001-0046",
+          "parentId": "local-2001-0042",
+          "title": "第三十五条",
+          "index": 46,
+          "children": []
+         },
+         {
+          "id": "local-2001-0047",
+          "parentId": "local-2001-0042",
+          "title": "第三十六条",
+          "index": 47,
+          "children": []
+         },
+         {
+          "id": "local-2001-0048",
+          "parentId": "local-2001-0042",
+          "title": "第三十七条",
+          "index": 48,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0049",
+        "parentId": "local-2001-0041",
+        "title": "第二节 管制",
+        "index": 49,
+        "children": [
+         {
+          "id": "local-2001-0050",
+          "parentId": "local-2001-0049",
+          "title": "第三十八条",
+          "index": 50,
+          "children": []
+         },
+         {
+          "id": "local-2001-0051",
+          "parentId": "local-2001-0049",
+          "title": "第三十九条",
+          "index": 51,
+          "children": []
+         },
+         {
+          "id": "local-2001-0052",
+          "parentId": "local-2001-0049",
+          "title": "第四十条",
+          "index": 52,
+          "children": []
+         },
+         {
+          "id": "local-2001-0053",
+          "parentId": "local-2001-0049",
+          "title": "第四十一条",
+          "index": 53,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0054",
+        "parentId": "local-2001-0041",
+        "title": "第三节 拘役",
+        "index": 54,
+        "children": [
+         {
+          "id": "local-2001-0055",
+          "parentId": "local-2001-0054",
+          "title": "第四十二条",
+          "index": 55,
+          "children": []
+         },
+         {
+          "id": "local-2001-0056",
+          "parentId": "local-2001-0054",
+          "title": "第四十三条",
+          "index": 56,
+          "children": []
+         },
+         {
+          "id": "local-2001-0057",
+          "parentId": "local-2001-0054",
+          "title": "第四十四条",
+          "index": 57,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0058",
+        "parentId": "local-2001-0041",
+        "title": "第四节 有期徒刑、无期徒刑",
+        "index": 58,
+        "children": [
+         {
+          "id": "local-2001-0059",
+          "parentId": "local-2001-0058",
+          "title": "第四十五条",
+          "index": 59,
+          "children": []
+         },
+         {
+          "id": "local-2001-0060",
+          "parentId": "local-2001-0058",
+          "title": "第四十六条",
+          "index": 60,
+          "children": []
+         },
+         {
+          "id": "local-2001-0061",
+          "parentId": "local-2001-0058",
+          "title": "第四十七条",
+          "index": 61,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0062",
+        "parentId": "local-2001-0041",
+        "title": "第五节 死刑",
+        "index": 62,
+        "children": [
+         {
+          "id": "local-2001-0063",
+          "parentId": "local-2001-0062",
+          "title": "第四十八条",
+          "index": 63,
+          "children": []
+         },
+         {
+          "id": "local-2001-0064",
+          "parentId": "local-2001-0062",
+          "title": "第四十九条",
+          "index": 64,
+          "children": []
+         },
+         {
+          "id": "local-2001-0065",
+          "parentId": "local-2001-0062",
+          "title": "第五十条",
+          "index": 65,
+          "children": []
+         },
+         {
+          "id": "local-2001-0066",
+          "parentId": "local-2001-0062",
+          "title": "第五十一条",
+          "index": 66,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0067",
+        "parentId": "local-2001-0041",
+        "title": "第六节 罚金",
+        "index": 67,
+        "children": [
+         {
+          "id": "local-2001-0068",
+          "parentId": "local-2001-0067",
+          "title": "第五十二条",
+          "index": 68,
+          "children": []
+         },
+         {
+          "id": "local-2001-0069",
+          "parentId": "local-2001-0067",
+          "title": "第五十三条",
+          "index": 69,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0070",
+        "parentId": "local-2001-0041",
+        "title": "第七节 剥夺政治权利",
+        "index": 70,
+        "children": [
+         {
+          "id": "local-2001-0071",
+          "parentId": "local-2001-0070",
+          "title": "第五十四条",
+          "index": 71,
+          "children": []
+         },
+         {
+          "id": "local-2001-0072",
+          "parentId": "local-2001-0070",
+          "title": "第五十五条",
+          "index": 72,
+          "children": []
+         },
+         {
+          "id": "local-2001-0073",
+          "parentId": "local-2001-0070",
+          "title": "第五十六条",
+          "index": 73,
+          "children": []
+         },
+         {
+          "id": "local-2001-0074",
+          "parentId": "local-2001-0070",
+          "title": "第五十七条",
+          "index": 74,
+          "children": []
+         },
+         {
+          "id": "local-2001-0075",
+          "parentId": "local-2001-0070",
+          "title": "第五十八条",
+          "index": 75,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0076",
+        "parentId": "local-2001-0041",
+        "title": "第八节 没收财产",
+        "index": 76,
+        "children": [
+         {
+          "id": "local-2001-0077",
+          "parentId": "local-2001-0076",
+          "title": "第五十九条",
+          "index": 77,
+          "children": []
+         },
+         {
+          "id": "local-2001-0078",
+          "parentId": "local-2001-0076",
+          "title": "第六十条",
+          "index": 78,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0079",
+      "parentId": "local-2001-0003",
+      "title": "第四章 刑罚的具体运用",
+      "index": 79,
+      "children": [
+       {
+        "id": "local-2001-0080",
+        "parentId": "local-2001-0079",
+        "title": "第一节 量刑",
+        "index": 80,
+        "children": [
+         {
+          "id": "local-2001-0081",
+          "parentId": "local-2001-0080",
+          "title": "第六十一条",
+          "index": 81,
+          "children": []
+         },
+         {
+          "id": "local-2001-0082",
+          "parentId": "local-2001-0080",
+          "title": "第六十二条",
+          "index": 82,
+          "children": []
+         },
+         {
+          "id": "local-2001-0083",
+          "parentId": "local-2001-0080",
+          "title": "第六十三条",
+          "index": 83,
+          "children": []
+         },
+         {
+          "id": "local-2001-0084",
+          "parentId": "local-2001-0080",
+          "title": "第六十四条",
+          "index": 84,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0085",
+        "parentId": "local-2001-0079",
+        "title": "第二节 累犯",
+        "index": 85,
+        "children": [
+         {
+          "id": "local-2001-0086",
+          "parentId": "local-2001-0085",
+          "title": "第六十五条",
+          "index": 86,
+          "children": []
+         },
+         {
+          "id": "local-2001-0087",
+          "parentId": "local-2001-0085",
+          "title": "第六十六条",
+          "index": 87,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0088",
+        "parentId": "local-2001-0079",
+        "title": "第三节 自首和立功",
+        "index": 88,
+        "children": [
+         {
+          "id": "local-2001-0089",
+          "parentId": "local-2001-0088",
+          "title": "第六十七条",
+          "index": 89,
+          "children": []
+         },
+         {
+          "id": "local-2001-0090",
+          "parentId": "local-2001-0088",
+          "title": "第六十八条",
+          "index": 90,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0091",
+        "parentId": "local-2001-0079",
+        "title": "第四节 数罪并罚",
+        "index": 91,
+        "children": [
+         {
+          "id": "local-2001-0092",
+          "parentId": "local-2001-0091",
+          "title": "第六十九条",
+          "index": 92,
+          "children": []
+         },
+         {
+          "id": "local-2001-0093",
+          "parentId": "local-2001-0091",
+          "title": "第七十条",
+          "index": 93,
+          "children": []
+         },
+         {
+          "id": "local-2001-0094",
+          "parentId": "local-2001-0091",
+          "title": "第七十一条",
+          "index": 94,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0095",
+        "parentId": "local-2001-0079",
+        "title": "第五节 缓刑",
+        "index": 95,
+        "children": [
+         {
+          "id": "local-2001-0096",
+          "parentId": "local-2001-0095",
+          "title": "第七十二条",
+          "index": 96,
+          "children": []
+         },
+         {
+          "id": "local-2001-0097",
+          "parentId": "local-2001-0095",
+          "title": "第七十三条",
+          "index": 97,
+          "children": []
+         },
+         {
+          "id": "local-2001-0098",
+          "parentId": "local-2001-0095",
+          "title": "第七十四条",
+          "index": 98,
+          "children": []
+         },
+         {
+          "id": "local-2001-0099",
+          "parentId": "local-2001-0095",
+          "title": "第七十五条",
+          "index": 99,
+          "children": []
+         },
+         {
+          "id": "local-2001-0100",
+          "parentId": "local-2001-0095",
+          "title": "第七十六条",
+          "index": 100,
+          "children": []
+         },
+         {
+          "id": "local-2001-0101",
+          "parentId": "local-2001-0095",
+          "title": "第七十七条",
+          "index": 101,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0102",
+        "parentId": "local-2001-0079",
+        "title": "第六节 减刑",
+        "index": 102,
+        "children": [
+         {
+          "id": "local-2001-0103",
+          "parentId": "local-2001-0102",
+          "title": "第七十八条",
+          "index": 103,
+          "children": []
+         },
+         {
+          "id": "local-2001-0104",
+          "parentId": "local-2001-0102",
+          "title": "第七十九条",
+          "index": 104,
+          "children": []
+         },
+         {
+          "id": "local-2001-0105",
+          "parentId": "local-2001-0102",
+          "title": "第八十条",
+          "index": 105,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0106",
+        "parentId": "local-2001-0079",
+        "title": "第七节 假释",
+        "index": 106,
+        "children": [
+         {
+          "id": "local-2001-0107",
+          "parentId": "local-2001-0106",
+          "title": "第八十一条",
+          "index": 107,
+          "children": []
+         },
+         {
+          "id": "local-2001-0108",
+          "parentId": "local-2001-0106",
+          "title": "第八十二条",
+          "index": 108,
+          "children": []
+         },
+         {
+          "id": "local-2001-0109",
+          "parentId": "local-2001-0106",
+          "title": "第八十三条",
+          "index": 109,
+          "children": []
+         },
+         {
+          "id": "local-2001-0110",
+          "parentId": "local-2001-0106",
+          "title": "第八十四条",
+          "index": 110,
+          "children": []
+         },
+         {
+          "id": "local-2001-0111",
+          "parentId": "local-2001-0106",
+          "title": "第八十五条",
+          "index": 111,
+          "children": []
+         },
+         {
+          "id": "local-2001-0112",
+          "parentId": "local-2001-0106",
+          "title": "第八十六条",
+          "index": 112,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0113",
+        "parentId": "local-2001-0079",
+        "title": "第八节 时效",
+        "index": 113,
+        "children": [
+         {
+          "id": "local-2001-0114",
+          "parentId": "local-2001-0113",
+          "title": "第八十七条",
+          "index": 114,
+          "children": []
+         },
+         {
+          "id": "local-2001-0115",
+          "parentId": "local-2001-0113",
+          "title": "第八十八条",
+          "index": 115,
+          "children": []
+         },
+         {
+          "id": "local-2001-0116",
+          "parentId": "local-2001-0113",
+          "title": "第八十九条",
+          "index": 116,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0117",
+      "parentId": "local-2001-0003",
+      "title": "第五章 其他规定",
+      "index": 117,
+      "children": [
+       {
+        "id": "local-2001-0118",
+        "parentId": "local-2001-0117",
+        "title": "第九十条",
+        "index": 118,
+        "children": []
+       },
+       {
+        "id": "local-2001-0119",
+        "parentId": "local-2001-0117",
+        "title": "第九十一条",
+        "index": 119,
+        "children": []
+       },
+       {
+        "id": "local-2001-0120",
+        "parentId": "local-2001-0117",
+        "title": "第九十二条",
+        "index": 120,
+        "children": []
+       },
+       {
+        "id": "local-2001-0121",
+        "parentId": "local-2001-0117",
+        "title": "第九十三条",
+        "index": 121,
+        "children": []
+       },
+       {
+        "id": "local-2001-0122",
+        "parentId": "local-2001-0117",
+        "title": "第九十四条",
+        "index": 122,
+        "children": []
+       },
+       {
+        "id": "local-2001-0123",
+        "parentId": "local-2001-0117",
+        "title": "第九十五条",
+        "index": 123,
+        "children": []
+       },
+       {
+        "id": "local-2001-0124",
+        "parentId": "local-2001-0117",
+        "title": "第九十六条",
+        "index": 124,
+        "children": []
+       },
+       {
+        "id": "local-2001-0125",
+        "parentId": "local-2001-0117",
+        "title": "第九十七条",
+        "index": 125,
+        "children": []
+       },
+       {
+        "id": "local-2001-0126",
+        "parentId": "local-2001-0117",
+        "title": "第九十八条",
+        "index": 126,
+        "children": []
+       },
+       {
+        "id": "local-2001-0127",
+        "parentId": "local-2001-0117",
+        "title": "第九十九条",
+        "index": 127,
+        "children": []
+       },
+       {
+        "id": "local-2001-0128",
+        "parentId": "local-2001-0117",
+        "title": "第一百条",
+        "index": 128,
+        "children": []
+       },
+       {
+        "id": "local-2001-0129",
+        "parentId": "local-2001-0117",
+        "title": "第一百零一条",
+        "index": 129,
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "local-2001-0130",
+    "parentId": "local-2001-0000",
+    "title": "第二编 分则",
+    "index": 130,
+    "children": [
+     {
+      "id": "local-2001-0131",
+      "parentId": "local-2001-0130",
+      "title": "第一章 危害国家安全罪",
+      "index": 131,
+      "children": [
+       {
+        "id": "local-2001-0132",
+        "parentId": "local-2001-0131",
+        "title": "第一百零二条",
+        "index": 132,
+        "children": []
+       },
+       {
+        "id": "local-2001-0133",
+        "parentId": "local-2001-0131",
+        "title": "第一百零三条",
+        "index": 133,
+        "children": []
+       },
+       {
+        "id": "local-2001-0134",
+        "parentId": "local-2001-0131",
+        "title": "第一百零四条",
+        "index": 134,
+        "children": []
+       },
+       {
+        "id": "local-2001-0135",
+        "parentId": "local-2001-0131",
+        "title": "第一百零五条",
+        "index": 135,
+        "children": []
+       },
+       {
+        "id": "local-2001-0136",
+        "parentId": "local-2001-0131",
+        "title": "第一百零六条",
+        "index": 136,
+        "children": []
+       },
+       {
+        "id": "local-2001-0137",
+        "parentId": "local-2001-0131",
+        "title": "第一百零七条",
+        "index": 137,
+        "children": []
+       },
+       {
+        "id": "local-2001-0138",
+        "parentId": "local-2001-0131",
+        "title": "第一百零八条",
+        "index": 138,
+        "children": []
+       },
+       {
+        "id": "local-2001-0139",
+        "parentId": "local-2001-0131",
+        "title": "第一百零九条",
+        "index": 139,
+        "children": []
+       },
+       {
+        "id": "local-2001-0140",
+        "parentId": "local-2001-0131",
+        "title": "第一百一十条",
+        "index": 140,
+        "children": []
+       },
+       {
+        "id": "local-2001-0141",
+        "parentId": "local-2001-0131",
+        "title": "第一百一十一条",
+        "index": 141,
+        "children": []
+       },
+       {
+        "id": "local-2001-0142",
+        "parentId": "local-2001-0131",
+        "title": "第一百一十二条",
+        "index": 142,
+        "children": []
+       },
+       {
+        "id": "local-2001-0143",
+        "parentId": "local-2001-0131",
+        "title": "第一百一十三条",
+        "index": 143,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0144",
+      "parentId": "local-2001-0130",
+      "title": "第二章 危害公共安全罪",
+      "index": 144,
+      "children": [
+       {
+        "id": "local-2001-0145",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十四条",
+        "index": 145,
+        "children": []
+       },
+       {
+        "id": "local-2001-0146",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十五条",
+        "index": 146,
+        "children": []
+       },
+       {
+        "id": "local-2001-0147",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十六条",
+        "index": 147,
+        "children": []
+       },
+       {
+        "id": "local-2001-0148",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十七条",
+        "index": 148,
+        "children": []
+       },
+       {
+        "id": "local-2001-0149",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十八条",
+        "index": 149,
+        "children": []
+       },
+       {
+        "id": "local-2001-0150",
+        "parentId": "local-2001-0144",
+        "title": "第一百一十九条",
+        "index": 150,
+        "children": []
+       },
+       {
+        "id": "local-2001-0151",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十条",
+        "index": 151,
+        "children": []
+       },
+       {
+        "id": "local-2001-0152",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十一条",
+        "index": 152,
+        "children": []
+       },
+       {
+        "id": "local-2001-0153",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十二条",
+        "index": 153,
+        "children": []
+       },
+       {
+        "id": "local-2001-0154",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十三条",
+        "index": 154,
+        "children": []
+       },
+       {
+        "id": "local-2001-0155",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十四条",
+        "index": 155,
+        "children": []
+       },
+       {
+        "id": "local-2001-0156",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十五条",
+        "index": 156,
+        "children": []
+       },
+       {
+        "id": "local-2001-0157",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十六条",
+        "index": 157,
+        "children": []
+       },
+       {
+        "id": "local-2001-0158",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十七条",
+        "index": 158,
+        "children": []
+       },
+       {
+        "id": "local-2001-0159",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十八条",
+        "index": 159,
+        "children": []
+       },
+       {
+        "id": "local-2001-0160",
+        "parentId": "local-2001-0144",
+        "title": "第一百二十九条",
+        "index": 160,
+        "children": []
+       },
+       {
+        "id": "local-2001-0161",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十条",
+        "index": 161,
+        "children": []
+       },
+       {
+        "id": "local-2001-0162",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十一条",
+        "index": 162,
+        "children": []
+       },
+       {
+        "id": "local-2001-0163",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十二条",
+        "index": 163,
+        "children": []
+       },
+       {
+        "id": "local-2001-0164",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十三条",
+        "index": 164,
+        "children": []
+       },
+       {
+        "id": "local-2001-0165",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十四条",
+        "index": 165,
+        "children": []
+       },
+       {
+        "id": "local-2001-0166",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十五条",
+        "index": 166,
+        "children": []
+       },
+       {
+        "id": "local-2001-0167",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十六条",
+        "index": 167,
+        "children": []
+       },
+       {
+        "id": "local-2001-0168",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十七条",
+        "index": 168,
+        "children": []
+       },
+       {
+        "id": "local-2001-0169",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十八条",
+        "index": 169,
+        "children": []
+       },
+       {
+        "id": "local-2001-0170",
+        "parentId": "local-2001-0144",
+        "title": "第一百三十九条",
+        "index": 170,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0171",
+      "parentId": "local-2001-0130",
+      "title": "第三章 破坏社会主义市场经济秩序罪",
+      "index": 171,
+      "children": [
+       {
+        "id": "local-2001-0172",
+        "parentId": "local-2001-0171",
+        "title": "第一节 生产、销售伪劣商品罪",
+        "index": 172,
+        "children": [
+         {
+          "id": "local-2001-0173",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十条",
+          "index": 173,
+          "children": []
+         },
+         {
+          "id": "local-2001-0174",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十一条",
+          "index": 174,
+          "children": []
+         },
+         {
+          "id": "local-2001-0175",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十二条",
+          "index": 175,
+          "children": []
+         },
+         {
+          "id": "local-2001-0176",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十三条",
+          "index": 176,
+          "children": []
+         },
+         {
+          "id": "local-2001-0177",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十四条",
+          "index": 177,
+          "children": []
+         },
+         {
+          "id": "local-2001-0178",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十五条",
+          "index": 178,
+          "children": []
+         },
+         {
+          "id": "local-2001-0179",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十六条",
+          "index": 179,
+          "children": []
+         },
+         {
+          "id": "local-2001-0180",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十七条",
+          "index": 180,
+          "children": []
+         },
+         {
+          "id": "local-2001-0181",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十八条",
+          "index": 181,
+          "children": []
+         },
+         {
+          "id": "local-2001-0182",
+          "parentId": "local-2001-0172",
+          "title": "第一百四十九条",
+          "index": 182,
+          "children": []
+         },
+         {
+          "id": "local-2001-0183",
+          "parentId": "local-2001-0172",
+          "title": "第一百五十条",
+          "index": 183,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0184",
+        "parentId": "local-2001-0171",
+        "title": "第二节 走私罪",
+        "index": 184,
+        "children": [
+         {
+          "id": "local-2001-0185",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十一条",
+          "index": 185,
+          "children": []
+         },
+         {
+          "id": "local-2001-0186",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十二条",
+          "index": 186,
+          "children": []
+         },
+         {
+          "id": "local-2001-0187",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十三条",
+          "index": 187,
+          "children": []
+         },
+         {
+          "id": "local-2001-0188",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十四条",
+          "index": 188,
+          "children": []
+         },
+         {
+          "id": "local-2001-0189",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十五条",
+          "index": 189,
+          "children": []
+         },
+         {
+          "id": "local-2001-0190",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十六条",
+          "index": 190,
+          "children": []
+         },
+         {
+          "id": "local-2001-0191",
+          "parentId": "local-2001-0184",
+          "title": "第一百五十七条",
+          "index": 191,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0192",
+        "parentId": "local-2001-0171",
+        "title": "第三节 妨害对公司、企业的管理秩序罪",
+        "index": 192,
+        "children": [
+         {
+          "id": "local-2001-0193",
+          "parentId": "local-2001-0192",
+          "title": "第一百五十八条",
+          "index": 193,
+          "children": []
+         },
+         {
+          "id": "local-2001-0194",
+          "parentId": "local-2001-0192",
+          "title": "第一百五十九条",
+          "index": 194,
+          "children": []
+         },
+         {
+          "id": "local-2001-0195",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十条",
+          "index": 195,
+          "children": []
+         },
+         {
+          "id": "local-2001-0196",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十一条",
+          "index": 196,
+          "children": []
+         },
+         {
+          "id": "local-2001-0197",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十二条",
+          "index": 197,
+          "children": []
+         },
+         {
+          "id": "local-2001-0198",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十二条之一",
+          "index": 198,
+          "children": []
+         },
+         {
+          "id": "local-2001-0199",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十三条",
+          "index": 199,
+          "children": []
+         },
+         {
+          "id": "local-2001-0200",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十四条",
+          "index": 200,
+          "children": []
+         },
+         {
+          "id": "local-2001-0201",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十五条",
+          "index": 201,
+          "children": []
+         },
+         {
+          "id": "local-2001-0202",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十六条",
+          "index": 202,
+          "children": []
+         },
+         {
+          "id": "local-2001-0203",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十七条",
+          "index": 203,
+          "children": []
+         },
+         {
+          "id": "local-2001-0204",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十八条",
+          "index": 204,
+          "children": []
+         },
+         {
+          "id": "local-2001-0205",
+          "parentId": "local-2001-0192",
+          "title": "第一百六十九条",
+          "index": 205,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0206",
+        "parentId": "local-2001-0171",
+        "title": "第四节 破坏金融管理秩序罪",
+        "index": 206,
+        "children": [
+         {
+          "id": "local-2001-0207",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十条",
+          "index": 207,
+          "children": []
+         },
+         {
+          "id": "local-2001-0208",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十一条",
+          "index": 208,
+          "children": []
+         },
+         {
+          "id": "local-2001-0209",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十二条",
+          "index": 209,
+          "children": []
+         },
+         {
+          "id": "local-2001-0210",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十三条",
+          "index": 210,
+          "children": []
+         },
+         {
+          "id": "local-2001-0211",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十四条",
+          "index": 211,
+          "children": []
+         },
+         {
+          "id": "local-2001-0212",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十五条",
+          "index": 212,
+          "children": []
+         },
+         {
+          "id": "local-2001-0213",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十六条",
+          "index": 213,
+          "children": []
+         },
+         {
+          "id": "local-2001-0214",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十七条",
+          "index": 214,
+          "children": []
+         },
+         {
+          "id": "local-2001-0215",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十八条",
+          "index": 215,
+          "children": []
+         },
+         {
+          "id": "local-2001-0216",
+          "parentId": "local-2001-0206",
+          "title": "第一百七十九条",
+          "index": 216,
+          "children": []
+         },
+         {
+          "id": "local-2001-0217",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十条",
+          "index": 217,
+          "children": []
+         },
+         {
+          "id": "local-2001-0218",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十一条",
+          "index": 218,
+          "children": []
+         },
+         {
+          "id": "local-2001-0219",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十二条",
+          "index": 219,
+          "children": []
+         },
+         {
+          "id": "local-2001-0220",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十三条",
+          "index": 220,
+          "children": []
+         },
+         {
+          "id": "local-2001-0221",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十四条",
+          "index": 221,
+          "children": []
+         },
+         {
+          "id": "local-2001-0222",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十五条",
+          "index": 222,
+          "children": []
+         },
+         {
+          "id": "local-2001-0223",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十六条",
+          "index": 223,
+          "children": []
+         },
+         {
+          "id": "local-2001-0224",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十七条",
+          "index": 224,
+          "children": []
+         },
+         {
+          "id": "local-2001-0225",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十八条",
+          "index": 225,
+          "children": []
+         },
+         {
+          "id": "local-2001-0226",
+          "parentId": "local-2001-0206",
+          "title": "第一百八十九条",
+          "index": 226,
+          "children": []
+         },
+         {
+          "id": "local-2001-0227",
+          "parentId": "local-2001-0206",
+          "title": "第一百九十条",
+          "index": 227,
+          "children": []
+         },
+         {
+          "id": "local-2001-0228",
+          "parentId": "local-2001-0206",
+          "title": "第一百九十一条",
+          "index": 228,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0229",
+        "parentId": "local-2001-0171",
+        "title": "第五节 金融诈骗罪",
+        "index": 229,
+        "children": [
+         {
+          "id": "local-2001-0230",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十二条",
+          "index": 230,
+          "children": []
+         },
+         {
+          "id": "local-2001-0231",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十三条",
+          "index": 231,
+          "children": []
+         },
+         {
+          "id": "local-2001-0232",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十四条",
+          "index": 232,
+          "children": []
+         },
+         {
+          "id": "local-2001-0233",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十五条",
+          "index": 233,
+          "children": []
+         },
+         {
+          "id": "local-2001-0234",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十六条",
+          "index": 234,
+          "children": []
+         },
+         {
+          "id": "local-2001-0235",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十七条",
+          "index": 235,
+          "children": []
+         },
+         {
+          "id": "local-2001-0236",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十八条",
+          "index": 236,
+          "children": []
+         },
+         {
+          "id": "local-2001-0237",
+          "parentId": "local-2001-0229",
+          "title": "第一百九十九条",
+          "index": 237,
+          "children": []
+         },
+         {
+          "id": "local-2001-0238",
+          "parentId": "local-2001-0229",
+          "title": "第二百条",
+          "index": 238,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0239",
+        "parentId": "local-2001-0171",
+        "title": "第六节 危害税收征管罪",
+        "index": 239,
+        "children": [
+         {
+          "id": "local-2001-0240",
+          "parentId": "local-2001-0239",
+          "title": "第二百零一条",
+          "index": 240,
+          "children": []
+         },
+         {
+          "id": "local-2001-0241",
+          "parentId": "local-2001-0239",
+          "title": "第二百零二条",
+          "index": 241,
+          "children": []
+         },
+         {
+          "id": "local-2001-0242",
+          "parentId": "local-2001-0239",
+          "title": "第二百零三条",
+          "index": 242,
+          "children": []
+         },
+         {
+          "id": "local-2001-0243",
+          "parentId": "local-2001-0239",
+          "title": "第二百零四条",
+          "index": 243,
+          "children": []
+         },
+         {
+          "id": "local-2001-0244",
+          "parentId": "local-2001-0239",
+          "title": "第二百零五条",
+          "index": 244,
+          "children": []
+         },
+         {
+          "id": "local-2001-0245",
+          "parentId": "local-2001-0239",
+          "title": "第二百零六条",
+          "index": 245,
+          "children": []
+         },
+         {
+          "id": "local-2001-0246",
+          "parentId": "local-2001-0239",
+          "title": "第二百零七条",
+          "index": 246,
+          "children": []
+         },
+         {
+          "id": "local-2001-0247",
+          "parentId": "local-2001-0239",
+          "title": "第二百零八条",
+          "index": 247,
+          "children": []
+         },
+         {
+          "id": "local-2001-0248",
+          "parentId": "local-2001-0239",
+          "title": "第二百零九条",
+          "index": 248,
+          "children": []
+         },
+         {
+          "id": "local-2001-0249",
+          "parentId": "local-2001-0239",
+          "title": "第二百一十条",
+          "index": 249,
+          "children": []
+         },
+         {
+          "id": "local-2001-0250",
+          "parentId": "local-2001-0239",
+          "title": "第二百一十一条",
+          "index": 250,
+          "children": []
+         },
+         {
+          "id": "local-2001-0251",
+          "parentId": "local-2001-0239",
+          "title": "第二百一十二条",
+          "index": 251,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0252",
+        "parentId": "local-2001-0171",
+        "title": "第七节 侵犯知识产权罪",
+        "index": 252,
+        "children": [
+         {
+          "id": "local-2001-0253",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十三条",
+          "index": 253,
+          "children": []
+         },
+         {
+          "id": "local-2001-0254",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十四条",
+          "index": 254,
+          "children": []
+         },
+         {
+          "id": "local-2001-0255",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十五条",
+          "index": 255,
+          "children": []
+         },
+         {
+          "id": "local-2001-0256",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十六条",
+          "index": 256,
+          "children": []
+         },
+         {
+          "id": "local-2001-0257",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十七条",
+          "index": 257,
+          "children": []
+         },
+         {
+          "id": "local-2001-0258",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十八条",
+          "index": 258,
+          "children": []
+         },
+         {
+          "id": "local-2001-0259",
+          "parentId": "local-2001-0252",
+          "title": "第二百一十九条",
+          "index": 259,
+          "children": []
+         },
+         {
+          "id": "local-2001-0260",
+          "parentId": "local-2001-0252",
+          "title": "第二百二十条",
+          "index": 260,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0261",
+        "parentId": "local-2001-0171",
+        "title": "第八节 扰乱市场秩序罪",
+        "index": 261,
+        "children": [
+         {
+          "id": "local-2001-0262",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十一条",
+          "index": 262,
+          "children": []
+         },
+         {
+          "id": "local-2001-0263",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十二条",
+          "index": 263,
+          "children": []
+         },
+         {
+          "id": "local-2001-0264",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十三条",
+          "index": 264,
+          "children": []
+         },
+         {
+          "id": "local-2001-0265",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十四条",
+          "index": 265,
+          "children": []
+         },
+         {
+          "id": "local-2001-0266",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十五条",
+          "index": 266,
+          "children": []
+         },
+         {
+          "id": "local-2001-0267",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十六条",
+          "index": 267,
+          "children": []
+         },
+         {
+          "id": "local-2001-0268",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十七条",
+          "index": 268,
+          "children": []
+         },
+         {
+          "id": "local-2001-0269",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十八条",
+          "index": 269,
+          "children": []
+         },
+         {
+          "id": "local-2001-0270",
+          "parentId": "local-2001-0261",
+          "title": "第二百二十九条",
+          "index": 270,
+          "children": []
+         },
+         {
+          "id": "local-2001-0271",
+          "parentId": "local-2001-0261",
+          "title": "第二百三十条",
+          "index": 271,
+          "children": []
+         },
+         {
+          "id": "local-2001-0272",
+          "parentId": "local-2001-0261",
+          "title": "第二百三十一条",
+          "index": 272,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0273",
+      "parentId": "local-2001-0130",
+      "title": "第四章 侵犯公民人身权利、民主权利罪",
+      "index": 273,
+      "children": [
+       {
+        "id": "local-2001-0274",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十二条",
+        "index": 274,
+        "children": []
+       },
+       {
+        "id": "local-2001-0275",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十三条",
+        "index": 275,
+        "children": []
+       },
+       {
+        "id": "local-2001-0276",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十四条",
+        "index": 276,
+        "children": []
+       },
+       {
+        "id": "local-2001-0277",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十五条",
+        "index": 277,
+        "children": []
+       },
+       {
+        "id": "local-2001-0278",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十六条",
+        "index": 278,
+        "children": []
+       },
+       {
+        "id": "local-2001-0279",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十七条",
+        "index": 279,
+        "children": []
+       },
+       {
+        "id": "local-2001-0280",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十八条",
+        "index": 280,
+        "children": []
+       },
+       {
+        "id": "local-2001-0281",
+        "parentId": "local-2001-0273",
+        "title": "第二百三十九条",
+        "index": 281,
+        "children": []
+       },
+       {
+        "id": "local-2001-0282",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十条",
+        "index": 282,
+        "children": []
+       },
+       {
+        "id": "local-2001-0283",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十一条",
+        "index": 283,
+        "children": []
+       },
+       {
+        "id": "local-2001-0284",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十二条",
+        "index": 284,
+        "children": []
+       },
+       {
+        "id": "local-2001-0285",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十三条",
+        "index": 285,
+        "children": []
+       },
+       {
+        "id": "local-2001-0286",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十四条",
+        "index": 286,
+        "children": []
+       },
+       {
+        "id": "local-2001-0287",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十五条",
+        "index": 287,
+        "children": []
+       },
+       {
+        "id": "local-2001-0288",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十六条",
+        "index": 288,
+        "children": []
+       },
+       {
+        "id": "local-2001-0289",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十七条",
+        "index": 289,
+        "children": []
+       },
+       {
+        "id": "local-2001-0290",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十八条",
+        "index": 290,
+        "children": []
+       },
+       {
+        "id": "local-2001-0291",
+        "parentId": "local-2001-0273",
+        "title": "第二百四十九条",
+        "index": 291,
+        "children": []
+       },
+       {
+        "id": "local-2001-0292",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十条",
+        "index": 292,
+        "children": []
+       },
+       {
+        "id": "local-2001-0293",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十一条",
+        "index": 293,
+        "children": []
+       },
+       {
+        "id": "local-2001-0294",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十二条",
+        "index": 294,
+        "children": []
+       },
+       {
+        "id": "local-2001-0295",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十三条",
+        "index": 295,
+        "children": []
+       },
+       {
+        "id": "local-2001-0296",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十四条",
+        "index": 296,
+        "children": []
+       },
+       {
+        "id": "local-2001-0297",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十五条",
+        "index": 297,
+        "children": []
+       },
+       {
+        "id": "local-2001-0298",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十六条",
+        "index": 298,
+        "children": []
+       },
+       {
+        "id": "local-2001-0299",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十七条",
+        "index": 299,
+        "children": []
+       },
+       {
+        "id": "local-2001-0300",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十八条",
+        "index": 300,
+        "children": []
+       },
+       {
+        "id": "local-2001-0301",
+        "parentId": "local-2001-0273",
+        "title": "第二百五十九条",
+        "index": 301,
+        "children": []
+       },
+       {
+        "id": "local-2001-0302",
+        "parentId": "local-2001-0273",
+        "title": "第二百六十条",
+        "index": 302,
+        "children": []
+       },
+       {
+        "id": "local-2001-0303",
+        "parentId": "local-2001-0273",
+        "title": "第二百六十一条",
+        "index": 303,
+        "children": []
+       },
+       {
+        "id": "local-2001-0304",
+        "parentId": "local-2001-0273",
+        "title": "第二百六十二条",
+        "index": 304,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0305",
+      "parentId": "local-2001-0130",
+      "title": "第五章 侵犯财产罪",
+      "index": 305,
+      "children": [
+       {
+        "id": "local-2001-0306",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十三条",
+        "index": 306,
+        "children": []
+       },
+       {
+        "id": "local-2001-0307",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十四条",
+        "index": 307,
+        "children": []
+       },
+       {
+        "id": "local-2001-0308",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十五条",
+        "index": 308,
+        "children": []
+       },
+       {
+        "id": "local-2001-0309",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十六条",
+        "index": 309,
+        "children": []
+       },
+       {
+        "id": "local-2001-0310",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十七条",
+        "index": 310,
+        "children": []
+       },
+       {
+        "id": "local-2001-0311",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十八条",
+        "index": 311,
+        "children": []
+       },
+       {
+        "id": "local-2001-0312",
+        "parentId": "local-2001-0305",
+        "title": "第二百六十九条",
+        "index": 312,
+        "children": []
+       },
+       {
+        "id": "local-2001-0313",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十条",
+        "index": 313,
+        "children": []
+       },
+       {
+        "id": "local-2001-0314",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十一条",
+        "index": 314,
+        "children": []
+       },
+       {
+        "id": "local-2001-0315",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十二条",
+        "index": 315,
+        "children": []
+       },
+       {
+        "id": "local-2001-0316",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十三条",
+        "index": 316,
+        "children": []
+       },
+       {
+        "id": "local-2001-0317",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十四条",
+        "index": 317,
+        "children": []
+       },
+       {
+        "id": "local-2001-0318",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十五条",
+        "index": 318,
+        "children": []
+       },
+       {
+        "id": "local-2001-0319",
+        "parentId": "local-2001-0305",
+        "title": "第二百七十六条",
+        "index": 319,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0320",
+      "parentId": "local-2001-0130",
+      "title": "第六章 妨害社会管理秩序罪",
+      "index": 320,
+      "children": [
+       {
+        "id": "local-2001-0321",
+        "parentId": "local-2001-0320",
+        "title": "第一节 扰乱公共秩序罪",
+        "index": 321,
+        "children": [
+         {
+          "id": "local-2001-0322",
+          "parentId": "local-2001-0321",
+          "title": "第二百七十七条",
+          "index": 322,
+          "children": []
+         },
+         {
+          "id": "local-2001-0323",
+          "parentId": "local-2001-0321",
+          "title": "第二百七十八条",
+          "index": 323,
+          "children": []
+         },
+         {
+          "id": "local-2001-0324",
+          "parentId": "local-2001-0321",
+          "title": "第二百七十九条",
+          "index": 324,
+          "children": []
+         },
+         {
+          "id": "local-2001-0325",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十条",
+          "index": 325,
+          "children": []
+         },
+         {
+          "id": "local-2001-0326",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十一条",
+          "index": 326,
+          "children": []
+         },
+         {
+          "id": "local-2001-0327",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十二条",
+          "index": 327,
+          "children": []
+         },
+         {
+          "id": "local-2001-0328",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十三条",
+          "index": 328,
+          "children": []
+         },
+         {
+          "id": "local-2001-0329",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十四条",
+          "index": 329,
+          "children": []
+         },
+         {
+          "id": "local-2001-0330",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十五条",
+          "index": 330,
+          "children": []
+         },
+         {
+          "id": "local-2001-0331",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十六条",
+          "index": 331,
+          "children": []
+         },
+         {
+          "id": "local-2001-0332",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十七条",
+          "index": 332,
+          "children": []
+         },
+         {
+          "id": "local-2001-0333",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十八条",
+          "index": 333,
+          "children": []
+         },
+         {
+          "id": "local-2001-0334",
+          "parentId": "local-2001-0321",
+          "title": "第二百八十九条",
+          "index": 334,
+          "children": []
+         },
+         {
+          "id": "local-2001-0335",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十条",
+          "index": 335,
+          "children": []
+         },
+         {
+          "id": "local-2001-0336",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十一条",
+          "index": 336,
+          "children": []
+         },
+         {
+          "id": "local-2001-0337",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十二条",
+          "index": 337,
+          "children": []
+         },
+         {
+          "id": "local-2001-0338",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十三条",
+          "index": 338,
+          "children": []
+         },
+         {
+          "id": "local-2001-0339",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十四条",
+          "index": 339,
+          "children": []
+         },
+         {
+          "id": "local-2001-0340",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十五条",
+          "index": 340,
+          "children": []
+         },
+         {
+          "id": "local-2001-0341",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十六条",
+          "index": 341,
+          "children": []
+         },
+         {
+          "id": "local-2001-0342",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十七条",
+          "index": 342,
+          "children": []
+         },
+         {
+          "id": "local-2001-0343",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十八条",
+          "index": 343,
+          "children": []
+         },
+         {
+          "id": "local-2001-0344",
+          "parentId": "local-2001-0321",
+          "title": "第二百九十九条",
+          "index": 344,
+          "children": []
+         },
+         {
+          "id": "local-2001-0345",
+          "parentId": "local-2001-0321",
+          "title": "第三百条",
+          "index": 345,
+          "children": []
+         },
+         {
+          "id": "local-2001-0346",
+          "parentId": "local-2001-0321",
+          "title": "第三百零一条",
+          "index": 346,
+          "children": []
+         },
+         {
+          "id": "local-2001-0347",
+          "parentId": "local-2001-0321",
+          "title": "第三百零二条",
+          "index": 347,
+          "children": []
+         },
+         {
+          "id": "local-2001-0348",
+          "parentId": "local-2001-0321",
+          "title": "第三百零三条",
+          "index": 348,
+          "children": []
+         },
+         {
+          "id": "local-2001-0349",
+          "parentId": "local-2001-0321",
+          "title": "第三百零四条",
+          "index": 349,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0350",
+        "parentId": "local-2001-0320",
+        "title": "第二节 妨害司法罪",
+        "index": 350,
+        "children": [
+         {
+          "id": "local-2001-0351",
+          "parentId": "local-2001-0350",
+          "title": "第三百零五条",
+          "index": 351,
+          "children": []
+         },
+         {
+          "id": "local-2001-0352",
+          "parentId": "local-2001-0350",
+          "title": "第三百零六条",
+          "index": 352,
+          "children": []
+         },
+         {
+          "id": "local-2001-0353",
+          "parentId": "local-2001-0350",
+          "title": "第三百零七条",
+          "index": 353,
+          "children": []
+         },
+         {
+          "id": "local-2001-0354",
+          "parentId": "local-2001-0350",
+          "title": "第三百零八条",
+          "index": 354,
+          "children": []
+         },
+         {
+          "id": "local-2001-0355",
+          "parentId": "local-2001-0350",
+          "title": "第三百零九条",
+          "index": 355,
+          "children": []
+         },
+         {
+          "id": "local-2001-0356",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十条",
+          "index": 356,
+          "children": []
+         },
+         {
+          "id": "local-2001-0357",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十一条",
+          "index": 357,
+          "children": []
+         },
+         {
+          "id": "local-2001-0358",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十二条",
+          "index": 358,
+          "children": []
+         },
+         {
+          "id": "local-2001-0359",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十三条",
+          "index": 359,
+          "children": []
+         },
+         {
+          "id": "local-2001-0360",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十四条",
+          "index": 360,
+          "children": []
+         },
+         {
+          "id": "local-2001-0361",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十五条",
+          "index": 361,
+          "children": []
+         },
+         {
+          "id": "local-2001-0362",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十六条",
+          "index": 362,
+          "children": []
+         },
+         {
+          "id": "local-2001-0363",
+          "parentId": "local-2001-0350",
+          "title": "第三百一十七条",
+          "index": 363,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0364",
+        "parentId": "local-2001-0320",
+        "title": "第三节 妨害国（边）境管理罪",
+        "index": 364,
+        "children": [
+         {
+          "id": "local-2001-0365",
+          "parentId": "local-2001-0364",
+          "title": "第三百一十八条",
+          "index": 365,
+          "children": []
+         },
+         {
+          "id": "local-2001-0366",
+          "parentId": "local-2001-0364",
+          "title": "第三百一十九条",
+          "index": 366,
+          "children": []
+         },
+         {
+          "id": "local-2001-0367",
+          "parentId": "local-2001-0364",
+          "title": "第三百二十条",
+          "index": 367,
+          "children": []
+         },
+         {
+          "id": "local-2001-0368",
+          "parentId": "local-2001-0364",
+          "title": "第三百二十一条",
+          "index": 368,
+          "children": []
+         },
+         {
+          "id": "local-2001-0369",
+          "parentId": "local-2001-0364",
+          "title": "第三百二十二条",
+          "index": 369,
+          "children": []
+         },
+         {
+          "id": "local-2001-0370",
+          "parentId": "local-2001-0364",
+          "title": "第三百二十三条",
+          "index": 370,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0371",
+        "parentId": "local-2001-0320",
+        "title": "第四节 妨害文物管理罪",
+        "index": 371,
+        "children": [
+         {
+          "id": "local-2001-0372",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十四条",
+          "index": 372,
+          "children": []
+         },
+         {
+          "id": "local-2001-0373",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十五条",
+          "index": 373,
+          "children": []
+         },
+         {
+          "id": "local-2001-0374",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十六条",
+          "index": 374,
+          "children": []
+         },
+         {
+          "id": "local-2001-0375",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十七条",
+          "index": 375,
+          "children": []
+         },
+         {
+          "id": "local-2001-0376",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十八条",
+          "index": 376,
+          "children": []
+         },
+         {
+          "id": "local-2001-0377",
+          "parentId": "local-2001-0371",
+          "title": "第三百二十九条",
+          "index": 377,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0378",
+        "parentId": "local-2001-0320",
+        "title": "第五节 危害公共卫生罪",
+        "index": 378,
+        "children": [
+         {
+          "id": "local-2001-0379",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十条",
+          "index": 379,
+          "children": []
+         },
+         {
+          "id": "local-2001-0380",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十一条",
+          "index": 380,
+          "children": []
+         },
+         {
+          "id": "local-2001-0381",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十二条",
+          "index": 381,
+          "children": []
+         },
+         {
+          "id": "local-2001-0382",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十三条",
+          "index": 382,
+          "children": []
+         },
+         {
+          "id": "local-2001-0383",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十四条",
+          "index": 383,
+          "children": []
+         },
+         {
+          "id": "local-2001-0384",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十五条",
+          "index": 384,
+          "children": []
+         },
+         {
+          "id": "local-2001-0385",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十六条",
+          "index": 385,
+          "children": []
+         },
+         {
+          "id": "local-2001-0386",
+          "parentId": "local-2001-0378",
+          "title": "第三百三十七条",
+          "index": 386,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0387",
+        "parentId": "local-2001-0320",
+        "title": "第六节 破坏环境资源保护罪",
+        "index": 387,
+        "children": [
+         {
+          "id": "local-2001-0388",
+          "parentId": "local-2001-0387",
+          "title": "第三百三十八条",
+          "index": 388,
+          "children": []
+         },
+         {
+          "id": "local-2001-0389",
+          "parentId": "local-2001-0387",
+          "title": "第三百三十九条",
+          "index": 389,
+          "children": []
+         },
+         {
+          "id": "local-2001-0390",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十条",
+          "index": 390,
+          "children": []
+         },
+         {
+          "id": "local-2001-0391",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十一条",
+          "index": 391,
+          "children": []
+         },
+         {
+          "id": "local-2001-0392",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十二条",
+          "index": 392,
+          "children": []
+         },
+         {
+          "id": "local-2001-0393",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十三条",
+          "index": 393,
+          "children": []
+         },
+         {
+          "id": "local-2001-0394",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十四条",
+          "index": 394,
+          "children": []
+         },
+         {
+          "id": "local-2001-0395",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十五条",
+          "index": 395,
+          "children": []
+         },
+         {
+          "id": "local-2001-0396",
+          "parentId": "local-2001-0387",
+          "title": "第三百四十六条",
+          "index": 396,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0397",
+        "parentId": "local-2001-0320",
+        "title": "第七节 走私、贩卖、运输、制造毒品罪",
+        "index": 397,
+        "children": [
+         {
+          "id": "local-2001-0398",
+          "parentId": "local-2001-0397",
+          "title": "第三百四十七条",
+          "index": 398,
+          "children": []
+         },
+         {
+          "id": "local-2001-0399",
+          "parentId": "local-2001-0397",
+          "title": "第三百四十八条",
+          "index": 399,
+          "children": []
+         },
+         {
+          "id": "local-2001-0400",
+          "parentId": "local-2001-0397",
+          "title": "第三百四十九条",
+          "index": 400,
+          "children": []
+         },
+         {
+          "id": "local-2001-0401",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十条",
+          "index": 401,
+          "children": []
+         },
+         {
+          "id": "local-2001-0402",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十一条",
+          "index": 402,
+          "children": []
+         },
+         {
+          "id": "local-2001-0403",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十二条",
+          "index": 403,
+          "children": []
+         },
+         {
+          "id": "local-2001-0404",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十三条",
+          "index": 404,
+          "children": []
+         },
+         {
+          "id": "local-2001-0405",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十四条",
+          "index": 405,
+          "children": []
+         },
+         {
+          "id": "local-2001-0406",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十五条",
+          "index": 406,
+          "children": []
+         },
+         {
+          "id": "local-2001-0407",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十六条",
+          "index": 407,
+          "children": []
+         },
+         {
+          "id": "local-2001-0408",
+          "parentId": "local-2001-0397",
+          "title": "第三百五十七条",
+          "index": 408,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0409",
+        "parentId": "local-2001-0320",
+        "title": "第八节 组织、强迫、引诱、容留、介绍卖淫罪",
+        "index": 409,
+        "children": [
+         {
+          "id": "local-2001-0410",
+          "parentId": "local-2001-0409",
+          "title": "第三百五十八条",
+          "index": 410,
+          "children": []
+         },
+         {
+          "id": "local-2001-0411",
+          "parentId": "local-2001-0409",
+          "title": "第三百五十九条",
+          "index": 411,
+          "children": []
+         },
+         {
+          "id": "local-2001-0412",
+          "parentId": "local-2001-0409",
+          "title": "第三百六十条",
+          "index": 412,
+          "children": []
+         },
+         {
+          "id": "local-2001-0413",
+          "parentId": "local-2001-0409",
+          "title": "第三百六十一条",
+          "index": 413,
+          "children": []
+         },
+         {
+          "id": "local-2001-0414",
+          "parentId": "local-2001-0409",
+          "title": "第三百六十二条",
+          "index": 414,
+          "children": []
+         }
+        ]
+       },
+       {
+        "id": "local-2001-0415",
+        "parentId": "local-2001-0320",
+        "title": "第九节 制作、贩卖、传播淫秽物品罪",
+        "index": 415,
+        "children": [
+         {
+          "id": "local-2001-0416",
+          "parentId": "local-2001-0415",
+          "title": "第三百六十三条",
+          "index": 416,
+          "children": []
+         },
+         {
+          "id": "local-2001-0417",
+          "parentId": "local-2001-0415",
+          "title": "第三百六十四条",
+          "index": 417,
+          "children": []
+         },
+         {
+          "id": "local-2001-0418",
+          "parentId": "local-2001-0415",
+          "title": "第三百六十五条",
+          "index": 418,
+          "children": []
+         },
+         {
+          "id": "local-2001-0419",
+          "parentId": "local-2001-0415",
+          "title": "第三百六十六条",
+          "index": 419,
+          "children": []
+         },
+         {
+          "id": "local-2001-0420",
+          "parentId": "local-2001-0415",
+          "title": "第三百六十七条",
+          "index": 420,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0421",
+      "parentId": "local-2001-0130",
+      "title": "第七章 危害国防利益罪",
+      "index": 421,
+      "children": [
+       {
+        "id": "local-2001-0422",
+        "parentId": "local-2001-0421",
+        "title": "第三百六十八条",
+        "index": 422,
+        "children": []
+       },
+       {
+        "id": "local-2001-0423",
+        "parentId": "local-2001-0421",
+        "title": "第三百六十九条",
+        "index": 423,
+        "children": []
+       },
+       {
+        "id": "local-2001-0424",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十条",
+        "index": 424,
+        "children": []
+       },
+       {
+        "id": "local-2001-0425",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十一条",
+        "index": 425,
+        "children": []
+       },
+       {
+        "id": "local-2001-0426",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十二条",
+        "index": 426,
+        "children": []
+       },
+       {
+        "id": "local-2001-0427",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十三条",
+        "index": 427,
+        "children": []
+       },
+       {
+        "id": "local-2001-0428",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十四条",
+        "index": 428,
+        "children": []
+       },
+       {
+        "id": "local-2001-0429",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十五条",
+        "index": 429,
+        "children": []
+       },
+       {
+        "id": "local-2001-0430",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十六条",
+        "index": 430,
+        "children": []
+       },
+       {
+        "id": "local-2001-0431",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十七条",
+        "index": 431,
+        "children": []
+       },
+       {
+        "id": "local-2001-0432",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十八条",
+        "index": 432,
+        "children": []
+       },
+       {
+        "id": "local-2001-0433",
+        "parentId": "local-2001-0421",
+        "title": "第三百七十九条",
+        "index": 433,
+        "children": []
+       },
+       {
+        "id": "local-2001-0434",
+        "parentId": "local-2001-0421",
+        "title": "第三百八十条",
+        "index": 434,
+        "children": []
+       },
+       {
+        "id": "local-2001-0435",
+        "parentId": "local-2001-0421",
+        "title": "第三百八十一条",
+        "index": 435,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0436",
+      "parentId": "local-2001-0130",
+      "title": "第八章 贪污贿赂罪",
+      "index": 436,
+      "children": [
+       {
+        "id": "local-2001-0437",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十二条",
+        "index": 437,
+        "children": []
+       },
+       {
+        "id": "local-2001-0438",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十三条",
+        "index": 438,
+        "children": []
+       },
+       {
+        "id": "local-2001-0439",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十四条",
+        "index": 439,
+        "children": []
+       },
+       {
+        "id": "local-2001-0440",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十五条",
+        "index": 440,
+        "children": []
+       },
+       {
+        "id": "local-2001-0441",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十六条",
+        "index": 441,
+        "children": []
+       },
+       {
+        "id": "local-2001-0442",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十七条",
+        "index": 442,
+        "children": []
+       },
+       {
+        "id": "local-2001-0443",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十八条",
+        "index": 443,
+        "children": []
+       },
+       {
+        "id": "local-2001-0444",
+        "parentId": "local-2001-0436",
+        "title": "第三百八十九条",
+        "index": 444,
+        "children": []
+       },
+       {
+        "id": "local-2001-0445",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十条",
+        "index": 445,
+        "children": []
+       },
+       {
+        "id": "local-2001-0446",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十一条",
+        "index": 446,
+        "children": []
+       },
+       {
+        "id": "local-2001-0447",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十二条",
+        "index": 447,
+        "children": []
+       },
+       {
+        "id": "local-2001-0448",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十三条",
+        "index": 448,
+        "children": []
+       },
+       {
+        "id": "local-2001-0449",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十四条",
+        "index": 449,
+        "children": []
+       },
+       {
+        "id": "local-2001-0450",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十五条",
+        "index": 450,
+        "children": []
+       },
+       {
+        "id": "local-2001-0451",
+        "parentId": "local-2001-0436",
+        "title": "第三百九十六条",
+        "index": 451,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0452",
+      "parentId": "local-2001-0130",
+      "title": "第九章 渎职罪",
+      "index": 452,
+      "children": [
+       {
+        "id": "local-2001-0453",
+        "parentId": "local-2001-0452",
+        "title": "第三百九十七条",
+        "index": 453,
+        "children": []
+       },
+       {
+        "id": "local-2001-0454",
+        "parentId": "local-2001-0452",
+        "title": "第三百九十八条",
+        "index": 454,
+        "children": []
+       },
+       {
+        "id": "local-2001-0455",
+        "parentId": "local-2001-0452",
+        "title": "第三百九十九条",
+        "index": 455,
+        "children": []
+       },
+       {
+        "id": "local-2001-0456",
+        "parentId": "local-2001-0452",
+        "title": "第四百条",
+        "index": 456,
+        "children": []
+       },
+       {
+        "id": "local-2001-0457",
+        "parentId": "local-2001-0452",
+        "title": "第四百零一条",
+        "index": 457,
+        "children": []
+       },
+       {
+        "id": "local-2001-0458",
+        "parentId": "local-2001-0452",
+        "title": "第四百零二条",
+        "index": 458,
+        "children": []
+       },
+       {
+        "id": "local-2001-0459",
+        "parentId": "local-2001-0452",
+        "title": "第四百零三条",
+        "index": 459,
+        "children": []
+       },
+       {
+        "id": "local-2001-0460",
+        "parentId": "local-2001-0452",
+        "title": "第四百零四条",
+        "index": 460,
+        "children": []
+       },
+       {
+        "id": "local-2001-0461",
+        "parentId": "local-2001-0452",
+        "title": "第四百零五条",
+        "index": 461,
+        "children": []
+       },
+       {
+        "id": "local-2001-0462",
+        "parentId": "local-2001-0452",
+        "title": "第四百零六条",
+        "index": 462,
+        "children": []
+       },
+       {
+        "id": "local-2001-0463",
+        "parentId": "local-2001-0452",
+        "title": "第四百零七条",
+        "index": 463,
+        "children": []
+       },
+       {
+        "id": "local-2001-0464",
+        "parentId": "local-2001-0452",
+        "title": "第四百零八条",
+        "index": 464,
+        "children": []
+       },
+       {
+        "id": "local-2001-0465",
+        "parentId": "local-2001-0452",
+        "title": "第四百零九条",
+        "index": 465,
+        "children": []
+       },
+       {
+        "id": "local-2001-0466",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十条",
+        "index": 466,
+        "children": []
+       },
+       {
+        "id": "local-2001-0467",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十一条",
+        "index": 467,
+        "children": []
+       },
+       {
+        "id": "local-2001-0468",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十二条",
+        "index": 468,
+        "children": []
+       },
+       {
+        "id": "local-2001-0469",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十三条",
+        "index": 469,
+        "children": []
+       },
+       {
+        "id": "local-2001-0470",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十四条",
+        "index": 470,
+        "children": []
+       },
+       {
+        "id": "local-2001-0471",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十五条",
+        "index": 471,
+        "children": []
+       },
+       {
+        "id": "local-2001-0472",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十六条",
+        "index": 472,
+        "children": []
+       },
+       {
+        "id": "local-2001-0473",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十七条",
+        "index": 473,
+        "children": []
+       },
+       {
+        "id": "local-2001-0474",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十八条",
+        "index": 474,
+        "children": []
+       },
+       {
+        "id": "local-2001-0475",
+        "parentId": "local-2001-0452",
+        "title": "第四百一十九条",
+        "index": 475,
+        "children": []
+       }
+      ]
+     },
+     {
+      "id": "local-2001-0476",
+      "parentId": "local-2001-0130",
+      "title": "第十章 军人违反职责罪",
+      "index": 476,
+      "children": [
+       {
+        "id": "local-2001-0477",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十条",
+        "index": 477,
+        "children": []
+       },
+       {
+        "id": "local-2001-0478",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十一条",
+        "index": 478,
+        "children": []
+       },
+       {
+        "id": "local-2001-0479",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十二条",
+        "index": 479,
+        "children": []
+       },
+       {
+        "id": "local-2001-0480",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十三条",
+        "index": 480,
+        "children": []
+       },
+       {
+        "id": "local-2001-0481",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十四条",
+        "index": 481,
+        "children": []
+       },
+       {
+        "id": "local-2001-0482",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十五条",
+        "index": 482,
+        "children": []
+       },
+       {
+        "id": "local-2001-0483",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十六条",
+        "index": 483,
+        "children": []
+       },
+       {
+        "id": "local-2001-0484",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十七条",
+        "index": 484,
+        "children": []
+       },
+       {
+        "id": "local-2001-0485",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十八条",
+        "index": 485,
+        "children": []
+       },
+       {
+        "id": "local-2001-0486",
+        "parentId": "local-2001-0476",
+        "title": "第四百二十九条",
+        "index": 486,
+        "children": []
+       },
+       {
+        "id": "local-2001-0487",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十条",
+        "index": 487,
+        "children": []
+       },
+       {
+        "id": "local-2001-0488",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十一条",
+        "index": 488,
+        "children": []
+       },
+       {
+        "id": "local-2001-0489",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十二条",
+        "index": 489,
+        "children": []
+       },
+       {
+        "id": "local-2001-0490",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十三条",
+        "index": 490,
+        "children": []
+       },
+       {
+        "id": "local-2001-0491",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十四条",
+        "index": 491,
+        "children": []
+       },
+       {
+        "id": "local-2001-0492",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十五条",
+        "index": 492,
+        "children": []
+       },
+       {
+        "id": "local-2001-0493",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十六条",
+        "index": 493,
+        "children": []
+       },
+       {
+        "id": "local-2001-0494",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十七条",
+        "index": 494,
+        "children": []
+       },
+       {
+        "id": "local-2001-0495",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十八条",
+        "index": 495,
+        "children": []
+       },
+       {
+        "id": "local-2001-0496",
+        "parentId": "local-2001-0476",
+        "title": "第四百三十九条",
+        "index": 496,
+        "children": []
+       },
+       {
+        "id": "local-2001-0497",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十条",
+        "index": 497,
+        "children": []
+       },
+       {
+        "id": "local-2001-0498",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十一条",
+        "index": 498,
+        "children": []
+       },
+       {
+        "id": "local-2001-0499",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十二条",
+        "index": 499,
+        "children": []
+       },
+       {
+        "id": "local-2001-0500",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十三条",
+        "index": 500,
+        "children": []
+       },
+       {
+        "id": "local-2001-0501",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十四条",
+        "index": 501,
+        "children": []
+       },
+       {
+        "id": "local-2001-0502",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十五条",
+        "index": 502,
+        "children": []
+       },
+       {
+        "id": "local-2001-0503",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十六条",
+        "index": 503,
+        "children": []
+       },
+       {
+        "id": "local-2001-0504",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十七条",
+        "index": 504,
+        "children": []
+       },
+       {
+        "id": "local-2001-0505",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十八条",
+        "index": 505,
+        "children": []
+       },
+       {
+        "id": "local-2001-0506",
+        "parentId": "local-2001-0476",
+        "title": "第四百四十九条",
+        "index": 506,
+        "children": []
+       },
+       {
+        "id": "local-2001-0507",
+        "parentId": "local-2001-0476",
+        "title": "第四百五十条",
+        "index": 507,
+        "children": []
+       },
+       {
+        "id": "local-2001-0508",
+        "parentId": "local-2001-0476",
+        "title": "第四百五十一条",
+        "index": 508,
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "local-2001-0509",
+    "parentId": "local-2001-0000",
+    "title": "附则",
+    "index": 509,
+    "children": [
+     {
+      "id": "local-2001-0510",
+      "parentId": "local-2001-0509",
+      "title": "第四百五十二条",
+      "index": 510,
+      "children": []
+     }
+    ]
+   },
+   {
+    "id": "local-2001-0511",
+    "parentId": "local-2001-0000",
+    "title": "附件一：",
+    "index": 511,
+    "children": []
+   },
+   {
+    "id": "local-2001-0512",
+    "parentId": "local-2001-0000",
+    "title": "附件二：",
+    "index": 512,
+    "children": []
+   }
+  ]
+ },
+ "xfFlag": 0
+}

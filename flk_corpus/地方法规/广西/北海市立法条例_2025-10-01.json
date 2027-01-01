@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818199e72c4f019a2516bcde73ce",
+ "ossFile": {
+  "ossWordPath": "prod/20251001/e097e14a85434a728a913640a084aac4.docx",
+  "ossWordOfdPath": "prod/20251001/e097e14a85434a728a913640a084aac4.ofd",
+  "ossWordOfdSize": 158429,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a2516bcde73ce",
+   "title": "北海市立法条例",
+   "gbrq": "2025-10-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cae59a0b4d",
+   "title": "北海市立法条例",
+   "gbrq": "2016-04-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a71c3c5a43078",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a6bfbf9019a71c3808308db",
+   "title": "北海市人民代表大会常务委员会关于修改《北海市立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a71c3ba463073",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a71c3d13f307e",
+   "title": "关于《北海市立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a71c3d7963081",
+   "title": "北海市人大常委会关于《北海市人民代表大会常务委员会关于修改〈北海市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a6bfbf9019a71c3cc120905",
+   "title": "自治区人大法制委员会关于《北海市人民代表大会常务委员会关于修改〈北海市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北海市人民代表大会",
+ "gbrq": "2025-10-01",
+ "sxrq": "2025-10-01",
+ "title": "北海市立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

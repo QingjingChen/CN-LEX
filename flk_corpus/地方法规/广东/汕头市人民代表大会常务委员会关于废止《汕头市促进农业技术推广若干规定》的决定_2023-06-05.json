@@ -1,0 +1,69 @@
+{
+ "bbbs": "0effbd38da224515975fd583f19c77ec",
+ "ossFile": {
+  "ossWordPath": "prod/20230605/dd511db39f6442afb7c2ebae42c3983a.docx",
+  "ossWordOfdPath": "prod/20230605/dd511db39f6442afb7c2ebae42c3983a.ofd",
+  "ossWordOfdSize": 34142,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b31c2aa907c24",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b31c24ca57ba8",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b31c27eec7c1d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b31c269bd7b21",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b31c2c14d7b27",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127d485e91394",
+   "title": "汕头市促进农业技术推广若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2023-06-05",
+ "sxrq": "2023-06-05",
+ "title": "汕头市人民代表大会常务委员会关于废止《汕头市促进农业技术推广若干规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

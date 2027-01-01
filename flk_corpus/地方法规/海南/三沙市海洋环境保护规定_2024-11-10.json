@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0931019367960d5c4c5a",
+ "ossFile": {
+  "ossWordPath": "prod/20241110/a256be1f573e4ab68c7e603f3e4a45db.docx",
+  "ossWordOfdPath": "prod/20241110/a256be1f573e4ab68c7e603f3e4a45db.ofd",
+  "ossWordOfdSize": 132288,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01937219955038c9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193721944f5394c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019372196bd738c0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019372195809394e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01937219aa3338cd",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三沙市人民代表大会常务委员会",
+ "gbrq": "2024-11-10",
+ "sxrq": "2024-11-10",
+ "title": "三沙市海洋环境保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

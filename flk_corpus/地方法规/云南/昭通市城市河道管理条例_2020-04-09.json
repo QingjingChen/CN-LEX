@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808171ba0ccc0171e7ebdd4e1528",
+ "ossFile": {
+  "ossWordPath": "prod/20200409/9797e280bfa9443d9f8029fae5b5a708.docx",
+  "ossWordOfdPath": "prod/20200409/9797e280bfa9443d9f8029fae5b5a708.ofd",
+  "ossWordOfdSize": 97741,
+  "ossPdfPath": "prod/20200409/3f7f8ac019f9490e8ff1ac2d8f8206e9.pdf",
+  "ossPdfOfdPath": "prod/20200409/3f7f8ac019f9490e8ff1ac2d8f8206e9.ofd",
+  "ossPdfOfdSize": 581884
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c49e2212edd4186b48e94c36de122bc",
+   "title": "昭通市人民代表大会常务委员会关于修改《昭通市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a2ba2112ec4990",
+   "title": "昭通市城市河道管理条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171ba0ccc0171e7ebdd4e1528",
+   "title": "昭通市城市河道管理条例",
+   "gbrq": "2020-04-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昭通市人民代表大会常务委员会",
+ "gbrq": "2020-04-09",
+ "sxrq": "2020-06-01",
+ "title": "昭通市城市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

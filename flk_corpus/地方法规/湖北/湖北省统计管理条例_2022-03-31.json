@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817fd9862501806004585f07db",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/ff50577a7b6742469caadf09db077ec3.doc",
+  "ossWordOfdPath": "prod/20220331/ff50577a7b6742469caadf09db077ec3.ofd",
+  "ossWordOfdSize": 90671,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b962dcb8b79402891240a7b6764d264",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c01855285155d63cc",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9862501806004585f07db",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2022-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb4cc3263196b",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612858920d17e6",
+   "title": "湖北省统计管理条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180bb0404fa1fcf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180bb04170c1fd0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及行政处罚内容的省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180bb0430c81fd3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb043d3b1f2f",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180bb04496d1fd7",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb04558a084a",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-03-31",
+ "title": "湖北省统计管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

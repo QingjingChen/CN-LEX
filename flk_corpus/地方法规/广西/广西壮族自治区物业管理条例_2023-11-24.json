@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081818c24df58018c803cab093453",
+ "ossFile": {
+  "ossWordPath": "prod/20231124/9bd2d27dc16447edba7e0bd645d2c9d0.docx",
+  "ossWordOfdPath": "prod/20231124/9bd2d27dc16447edba7e0bd645d2c9d0.ofd",
+  "ossWordOfdSize": 335083,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d09241b588264a5289ade91c425340fd",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区水利工程管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b074929b23895",
+   "title": "广西壮族自治区物业管理条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018c803cab093453",
+   "title": "广西壮族自治区物业管理条例",
+   "gbrq": "2023-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba74201744443c03802e0",
+   "title": "广西壮族自治区物业管理条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016eb5b3e0b12da3",
+   "title": "广西壮族自治区物业管理条例",
+   "gbrq": "2016-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e8dd3a8903600",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018edf31fa6850d6",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区物业管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8dd39fc33516",
+   "title": "自治区人民政府关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e8dd3949b35f9",
+   "title": "自治区人大法制委员会关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8dd3aeb9351e",
+   "title": "自治区人大法制委员会关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2023-11-24",
+ "sxrq": "2023-11-24",
+ "title": "广西壮族自治区物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

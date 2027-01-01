@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818188d322d50188fc0cde65178b",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/3749fa207be641d6a3fbef0c741c9cc0.docx",
+  "ossWordOfdPath": "prod/20230530/3749fa207be641d6a3fbef0c741c9cc0.ofd",
+  "ossWordOfdSize": 98899,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188d322d50188fc0cde65178b",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2023-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818a22132f018a6eb78882286f",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2017-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128601e551f3f",
+   "title": "河北省地震安全性评价管理条例",
+   "gbrq": "2007-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bb89a184a4b43",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2ae3f7545244",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省地震安全性评价管理条例》等七部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb89a27544b48",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb89a20464b47",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-05-30",
+ "title": "河北省地震安全性评价管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

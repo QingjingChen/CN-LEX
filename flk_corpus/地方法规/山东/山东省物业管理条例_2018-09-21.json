@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbc658d2256d",
+ "ossFile": {
+  "ossWordPath": "prod/20180921/c8618563666046ca8503509283cc2002.docx",
+  "ossWordOfdPath": "prod/20180921/c8618563666046ca8503509283cc2002.ofd",
+  "ossWordOfdSize": 254303,
+  "ossPdfPath": "prod/20180921/19a28bbc9f2e412e846fd610bf4bc8f1.pdf",
+  "ossPdfOfdPath": "prod/20180921/19a28bbc9f2e412e846fd610bf4bc8f1.ofd",
+  "ossPdfOfdSize": 11852940
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a651017e24b14de7408a",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省动物防疫条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e0e3e63aa2fe9",
+   "title": "山东省物业管理条例",
+   "gbrq": "2021-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbc658d2256d",
+   "title": "山东省物业管理条例",
+   "gbrq": "2018-09-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c49d3e0576",
+   "title": "山东省物业管理条例",
+   "gbrq": "2009-01-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-09-21",
+ "sxrq": "2018-09-21",
+ "title": "山东省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

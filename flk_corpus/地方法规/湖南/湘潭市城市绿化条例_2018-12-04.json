@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b9681cdbbd016859c70e0e0efe",
+ "ossFile": {
+  "ossWordPath": "prod/20181204/544326b8f6c944d6afbc3ab70f9954e6.docx",
+  "ossWordOfdPath": "prod/20181204/544326b8f6c944d6afbc3ab70f9954e6.ofd",
+  "ossWordOfdSize": 184633,
+  "ossPdfPath": "prod/20181204/2c9e75a81ab64f0f9c6f8e9147c1f3a6.pdf",
+  "ossPdfOfdPath": "prod/20181204/2c9e75a81ab64f0f9c6f8e9147c1f3a6.ofd",
+  "ossPdfOfdSize": 577261
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817e6c4d1f017e751d3bbe03cd",
+   "title": "湘潭市人大常委会关于修改《湘潭市城市市容和环境卫生管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e33a48b3405d9",
+   "title": "湘潭市城市绿化条例",
+   "gbrq": "2021-12-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd016859c70e0e0efe",
+   "title": "湘潭市城市绿化条例",
+   "gbrq": "2018-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湘潭市人民代表大会常务委员会",
+ "gbrq": "2018-12-04",
+ "sxrq": "2019-01-01",
+ "title": "湘潭市城市绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

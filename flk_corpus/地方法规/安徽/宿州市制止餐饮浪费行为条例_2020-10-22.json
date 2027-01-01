@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081752b7d4301761ce8496747ff",
+ "ossFile": {
+  "ossWordPath": "prod/20201022/78f82be0cfe244178c7931af0beae060.docx",
+  "ossWordOfdPath": "prod/20201022/78f82be0cfe244178c7931af0beae060.ofd",
+  "ossWordOfdSize": 120722,
+  "ossPdfPath": "prod/20201022/843d4128f0bc4144b62c0803c12912f1.pdf",
+  "ossPdfOfdPath": "prod/20201022/843d4128f0bc4144b62c0803c12912f1.ofd",
+  "ossPdfOfdSize": 219773
+ },
+ "xgwj": [
+  {
+   "bbbs": "c4f86afd551e4d908ceba21c508c74c1",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a085353ba22d53",
+   "title": "宿州市制止餐饮浪费行为条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d4301761ce8496747ff",
+   "title": "宿州市制止餐饮浪费行为条例",
+   "gbrq": "2020-10-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c3928fc4617cf",
+   "title": "宿州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c39299b4717d8",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3929cff817da",
+   "title": "关于《宿州市制止餐饮浪费行为条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3929440f17d5",
+   "title": "关于《宿州市制止餐饮浪费行为条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c39291dd417dd",
+   "title": "关于《宿州市制止餐饮浪费行为条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2020-10-22",
+ "sxrq": "2020-11-01",
+ "title": "宿州市制止餐饮浪费行为条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,65 @@
+{
+ "bbbs": "515d0c3e6ad64ec5a8c0130f769a5599",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/ed1d04759f394b7d949988a4e6016cbc.docx",
+  "ossWordOfdPath": "prod/20260723/ed1d04759f394b7d949988a4e6016cbc.ofd",
+  "ossWordOfdSize": 47366,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "eae0711d6b0c4b4bacac0ad2d9fa18e0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e531d32235174c87802683b2d99fe440",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省辐射污染防治条例〉等四部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "36235b5238814552b5cb3b94d2fd44ee",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省辐射污染防治条例〉等四部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285e6fa01da1",
+   "title": "河北省司法鉴定管理条例"
+  },
+  {
+   "bbbs": "ff80808174681d4a01746c7ab9010c77",
+   "title": "河北省辐射污染防治条例"
+  },
+  {
+   "bbbs": "ff80808174686e4f01746ca633ca01b2",
+   "title": "河北省环境保护公众参与条例"
+  },
+  {
+   "bbbs": "ff8081819014efb401902ee7f69e1381",
+   "title": "河北省实施《中华人民共和国森林法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "河北省人民代表大会常务委员会关于废止《河北省辐射污染防治条例》等四部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

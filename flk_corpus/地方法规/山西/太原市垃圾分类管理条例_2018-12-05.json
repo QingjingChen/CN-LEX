@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5ba692e7f82016998f6d4c5683d",
+ "ossFile": {
+  "ossWordPath": "prod/20181205/cff0b8eaf2d44184b804885991bbfb26.docx",
+  "ossWordOfdPath": "prod/20181205/cff0b8eaf2d44184b804885991bbfb26.ofd",
+  "ossWordOfdSize": 161518,
+  "ossPdfPath": "prod/20181205/e770f86dec8b4b488d33381ee0f4212b.pdf",
+  "ossPdfOfdPath": "prod/20181205/e770f86dec8b4b488d33381ee0f4212b.ofd",
+  "ossPdfOfdSize": 496855
+ },
+ "xgwj": [
+  {
+   "bbbs": "1e81cd8af5544e8ba4db1caba2b9ff23",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市晋祠泉域水资源保护条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a180a1649e1560",
+   "title": "太原市生活垃圾分类管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba692e7f82016998f6d4c5683d",
+   "title": "太原市垃圾分类管理条例",
+   "gbrq": "2018-12-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": "2018-12-05",
+ "sxrq": "2019-02-01",
+ "title": "太原市垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

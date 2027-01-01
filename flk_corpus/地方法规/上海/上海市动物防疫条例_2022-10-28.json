@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181868d680801869264036f7d25",
+ "ossFile": {
+  "ossWordPath": "prod/20221028/f0d10db1354e4749bbd388bde3afcd37.docx",
+  "ossWordOfdPath": "prod/20221028/f0d10db1354e4749bbd388bde3afcd37.ofd",
+  "ossWordOfdSize": 138934,
+  "ossPdfPath": "prod/20221028/dbcee32c371a42f6b5bb0ca7bcb3c549.pdf",
+  "ossPdfOfdPath": "prod/20221028/dbcee32c371a42f6b5bb0ca7bcb3c549.ofd",
+  "ossPdfOfdSize": 803447
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181868d680801869264036f7d25",
+   "title": "上海市动物防疫条例",
+   "gbrq": "2022-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285bd2fc1b21",
+   "title": "上海市动物防疫条例",
+   "gbrq": "2010-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186a648932c1978",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一三四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a648a4c21a09",
+   "title": "关于《上海市动物防疫条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a648b5821a0b",
+   "title": "上海市人民代表大会法制委员会关于《上海市动物防疫条例（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a648c6901a10",
+   "title": "上海市人民代表大会法制委员会关于《上海市动物防疫条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a648d7c31a14",
+   "title": "上海市人民代表大会农业与农村委员会关于《上海市动物防疫条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-10-28",
+ "sxrq": "2022-12-01",
+ "title": "上海市动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

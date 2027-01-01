@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127dd86071c4f",
+ "ossFile": {
+  "ossWordPath": "prod/20141127/20e477c972e944cf978555ecdf6dbf46.docx",
+  "ossWordOfdPath": "prod/20141127/20e477c972e944cf978555ecdf6dbf46.ofd",
+  "ossWordOfdSize": 140332,
+  "ossPdfPath": "prod/20141127/9afec56337004622840d7ee727ae81d3.pdf",
+  "ossPdfOfdPath": "prod/20141127/9afec56337004622840d7ee727ae81d3.ofd",
+  "ossPdfOfdSize": 4882653
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01742493219073bd",
+   "title": "山东省国有土地上房屋征收与补偿条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd86071c4f",
+   "title": "山东省国有土地上房屋征收与补偿条例",
+   "gbrq": "2014-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2014-11-27",
+ "sxrq": null,
+ "title": "山东省国有土地上房屋征收与补偿条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

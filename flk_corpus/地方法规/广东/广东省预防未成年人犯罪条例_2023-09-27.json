@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818b288414018b37ad43d31ea0",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/a0df4aab85bb4083ab8ab46acb00e92f.docx",
+  "ossWordOfdPath": "prod/20230927/a0df4aab85bb4083ab8ab46acb00e92f.ofd",
+  "ossWordOfdSize": 219099,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b288414018b37ad43d31ea0",
+   "title": "广东省预防未成年人犯罪条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c7406b081a",
+   "title": "广东省预防未成年人犯罪条例",
+   "gbrq": "2006-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b5a3d73f112b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5a3d7c7b1424",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b5a3d84151429",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-11-01",
+ "title": "广东省预防未成年人犯罪条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818189b5beeb0189bf93fbe02134",
+ "ossFile": {
+  "ossWordPath": "prod/20230628/7e626a39de704d51bc6b9054bef0ebbe.docx",
+  "ossWordOfdPath": "prod/20230628/7e626a39de704d51bc6b9054bef0ebbe.ofd",
+  "ossWordOfdSize": 92002,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5beeb0189bf93fbe02134",
+   "title": "吉林市高危体育经营活动管理条例",
+   "gbrq": "2023-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612826312c68b2",
+   "title": "吉林市高危体育经营活动管理条例",
+   "gbrq": "2009-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b6fcd247a1c9d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4dae84411912",
+   "title": "吉林市人民代表大会常务委员会关于废止和修改《吉林市清真食品管理条例》等15部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b6fcce4ad1c93",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b6fccf7ce1d87",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b6fccedf01c95",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2023-06-28",
+ "sxrq": "2023-08-01",
+ "title": "吉林市高危体育经营活动管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

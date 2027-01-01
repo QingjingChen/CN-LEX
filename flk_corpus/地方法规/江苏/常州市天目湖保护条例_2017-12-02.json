@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282cad026fd0",
+ "ossFile": {
+  "ossWordPath": "prod/20171202/5213b736db904e478d6ad68231e0bcda.doc",
+  "ossWordOfdPath": "prod/20171202/5213b736db904e478d6ad68231e0bcda.ofd",
+  "ossWordOfdSize": 169834,
+  "ossPdfPath": "prod/20171202/d991be0f712d43efbdc02b80ad99a86a.PDF",
+  "ossPdfOfdPath": "prod/20171202/d991be0f712d43efbdc02b80ad99a86a.ofd",
+  "ossPdfOfdSize": 4908456
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cc75d4a017cde73db1d0dd0",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca25a70017ca6b501eb0f6b",
+   "title": "常州市天目湖保护条例",
+   "gbrq": "2021-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282cad026fd0",
+   "title": "常州市天目湖保护条例",
+   "gbrq": "2017-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2017-12-02",
+ "sxrq": "2018-03-01",
+ "title": "常州市天目湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

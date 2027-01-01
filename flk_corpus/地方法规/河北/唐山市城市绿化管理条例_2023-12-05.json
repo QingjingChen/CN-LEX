@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818c24da9e018ca52536ad6bc1",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/1bac107f99514fa2be5313cbd07ea3bb.docx",
+  "ossWordOfdPath": "prod/20231205/1bac107f99514fa2be5313cbd07ea3bb.ofd",
+  "ossWordOfdSize": 168957,
+  "ossPdfPath": "prod/20231205/76a48259e08c46c4be9bc524ef9643ce.pdf",
+  "ossPdfOfdPath": "prod/20231205/76a48259e08c46c4be9bc524ef9643ce.ofd",
+  "ossPdfOfdSize": 6611953
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018ca52536ad6bc1",
+   "title": "唐山市城市绿化管理条例",
+   "gbrq": "2023-12-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24e05b018cd27de9c40fed",
+   "title": "唐山市城市绿化管理条例",
+   "gbrq": "2016-12-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019375e4c8d33afd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019375e4960c3b7b",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市地方公路条例》和《唐山市城市绿化管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019375e49d1a3ae1",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市地方公路条例》和《唐山市城市绿化管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019375e4b2663aee",
+   "title": "关于批准《唐山市人民代表大会常务委员会关于修改〈唐山市地方公路条例〉和〈唐山市城市绿化管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019375e4bea33b88",
+   "title": "关于修改《唐山市地方公路条例》和《唐山市城市绿化管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019375e4b8053af2",
+   "title": "关于《唐山市人民代表大会常务委员会关于修改〈唐山市地方公路条例〉和〈唐山市城市绿化管理条例〉的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-01-01",
+ "title": "唐山市城市绿化管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

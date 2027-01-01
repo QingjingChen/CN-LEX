@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a1394fac551d5f",
+ "ossFile": {
+  "ossWordPath": "prod/20210810/363d7475dc2a4e279ea727b92b1eac54.docx",
+  "ossWordOfdPath": "prod/20210810/363d7475dc2a4e279ea727b92b1eac54.ofd",
+  "ossWordOfdSize": 203128,
+  "ossPdfPath": "prod/20210810/38b3fda611474414803f880ec5ca50ad.pdf",
+  "ossPdfOfdPath": "prod/20210810/38b3fda611474414803f880ec5ca50ad.ofd",
+  "ossPdfOfdSize": 354906
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1394fac551d5f",
+   "title": "昆明市客运出租汽车管理条例",
+   "gbrq": "2021-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170898391bc16c3",
+   "title": "昆明市客运出租汽车管理条例",
+   "gbrq": "2019-12-09",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6f184d6af67e4263ac40312c627bd8d8",
+   "title": "昆明市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d3a49798cfb646c8bfc8c6dc855d05fb",
+   "title": "昆明市人民代表大会常务委员会关于修改《昆明市轿子山国家级自然保护区条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "620662a98272469eaa6db46f82f0cac6",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市人民代表大会常务委员会关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "275fb68c46c5425da25ed9be89decc1b",
+   "title": "关于对《关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29c1cc6281184c47ab1b7a602eea982b",
+   "title": "云南省人民代表大会法制委员会关于《昆明市人民代表大会常务委员会关于修改〈昆明市轿子山国家级自然保护区条例〉等三件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2021-08-10",
+ "sxrq": "2021-08-10",
+ "title": "昆明市客运出租汽车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

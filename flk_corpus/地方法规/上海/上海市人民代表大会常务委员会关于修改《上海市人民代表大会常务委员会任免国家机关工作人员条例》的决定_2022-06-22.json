@@ -1,0 +1,53 @@
+{
+ "bbbs": "cc98e44ec7db4c588796ed48837010c6",
+ "ossFile": {
+  "ossWordPath": "prod/20220622/27fb6c8850bd4ba49b8acd8a96f92a00.docx",
+  "ossWordOfdPath": "prod/20220622/27fb6c8850bd4ba49b8acd8a96f92a00.ofd",
+  "ossWordOfdSize": 61787,
+  "ossPdfPath": "prod/20220622/307cccd5a0b34390bdc5c61486f96880.pdf",
+  "ossPdfOfdPath": "prod/20220622/307cccd5a0b34390bdc5c61486f96880.ofd",
+  "ossPdfOfdSize": 541368
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc78660184f06831d9068b",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一一七号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7b200184f06856d5068a",
+   "title": "关于《上海市人民代表大会常务委员会任免国家机关工作人员条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660184f06845ea068d",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会任免国家机关工作人员条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161285b168f1a70",
+   "title": "上海市人民代表大会常务委员会任免国家机关工作人员条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-06-22",
+ "sxrq": "2022-06-22",
+ "title": "上海市人民代表大会常务委员会关于修改《上海市人民代表大会常务委员会任免国家机关工作人员条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

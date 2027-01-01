@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e008c43017e056117db0e48",
+ "ossFile": {
+  "ossWordPath": "prod/20211208/75a5cd0797a241b8bc6a358360e8dc71.doc",
+  "ossWordOfdPath": "prod/20211208/75a5cd0797a241b8bc6a358360e8dc71.ofd",
+  "ossWordOfdSize": 207628,
+  "ossPdfPath": "prod/20211208/1e8ac6c4af0e41eca594bac9bfda064d.pdf",
+  "ossPdfOfdPath": "prod/20211208/1e8ac6c4af0e41eca594bac9bfda064d.ofd",
+  "ossPdfOfdSize": 30469421
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf43815305464504a7fd9d5be253d5e8",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市河道采砂管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27e0f0cde11a1",
+   "title": "邢台市文明行为促进条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e056117db0e48",
+   "title": "邢台市文明行为促进条例",
+   "gbrq": "2021-12-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e3956141d4711",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3955e6694863",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e3955fbc6470d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e3955f0711612",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2021-12-08",
+ "sxrq": "2022-01-01",
+ "title": "邢台市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

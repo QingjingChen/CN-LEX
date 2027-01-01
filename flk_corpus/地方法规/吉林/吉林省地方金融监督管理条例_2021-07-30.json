@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817dc68a44017dc7229cb7023c",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/4ea896c061364520b13458b49005366b.doc",
+  "ossWordOfdPath": "prod/20210730/4ea896c061364520b13458b49005366b.ofd",
+  "ossWordOfdSize": 166697,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017deb4184cd00cf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb41783833b1",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017deb4170fc3358",
+   "title": "主要问题修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017deb41640400cd",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2022-01-01",
+ "title": "吉林省地方金融监督管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

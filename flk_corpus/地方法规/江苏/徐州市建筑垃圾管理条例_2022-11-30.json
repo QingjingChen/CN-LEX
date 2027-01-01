@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181857bbb76018584ebd0d9110d",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/31db93aeff744ad6a88d23d9f7fec0af.doc",
+  "ossWordOfdPath": "prod/20221130/31db93aeff744ad6a88d23d9f7fec0af.ofd",
+  "ossWordOfdSize": 119382,
+  "ossPdfPath": "prod/20221130/cc8962ba98474ddcb709cec6988b1e0d.PDF",
+  "ossPdfOfdPath": "prod/20221130/cc8962ba98474ddcb709cec6988b1e0d.ofd",
+  "ossPdfOfdSize": 3326891
+ },
+ "xgwj": [
+  {
+   "bbbs": "35deeadeb365422cb7edeb208062d006",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市市容和环境卫生管理条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0807183a71c1b",
+   "title": "徐州市建筑垃圾管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb76018584ebd0d9110d",
+   "title": "徐州市建筑垃圾管理条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181858636c601858f89cdf5019a",
+   "title": "徐州市建筑垃圾管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858f89dde2019e",
+   "title": "徐州市建筑垃圾管理条例批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858634d901858f89fb7f01c1",
+   "title": "徐州市建筑垃圾管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181858636c601858f89ec5401a0",
+   "title": "徐州市建筑垃圾管理条例审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2023-05-01",
+ "title": "徐州市建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

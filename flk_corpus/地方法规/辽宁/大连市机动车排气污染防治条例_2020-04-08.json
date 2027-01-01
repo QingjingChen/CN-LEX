@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808171e9e18101727e57a4837f91",
+ "ossFile": {
+  "ossWordPath": "prod/20200408/b9f162c6cae9458fa345958d85667576.doc",
+  "ossWordOfdPath": "prod/20200408/b9f162c6cae9458fa345958d85667576.ofd",
+  "ossWordOfdSize": 104092,
+  "ossPdfPath": "prod/20200408/92c9ccd7b3984881a2863af4df89ce17.pdf",
+  "ossPdfOfdPath": "prod/20200408/92c9ccd7b3984881a2863af4df89ce17.ofd",
+  "ossPdfOfdSize": 692875
+ },
+ "xgwj": [
+  {
+   "bbbs": "61303fc76e674076a01be48cd08d5ba5",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932ad1eaa20bec",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": "2024-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e18101727e57a4837f91",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": "2020-04-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128018ce2430a",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2020-04-08",
+ "sxrq": "2020-04-08",
+ "title": "大连市机动车排气污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

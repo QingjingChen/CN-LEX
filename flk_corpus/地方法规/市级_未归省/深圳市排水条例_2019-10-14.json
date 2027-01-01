@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819b697220019bd3ed336060eb",
+ "ossFile": {
+  "ossWordPath": "prod/20191014/659b7f70ca93446389417f557c8a2fd9.docx",
+  "ossWordOfdPath": "prod/20191014/659b7f70ca93446389417f557c8a2fd9.ofd",
+  "ossWordOfdSize": 173707,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a66da32bbf0e45878f9ae53b88086923",
+   "title": "深圳市人民代表大会常务委员会关于废止《深圳市排水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bd3ed336060eb",
+   "title": "深圳市排水条例",
+   "gbrq": "2019-10-14",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019bb185a4d2547d",
+   "title": "深圳市排水条例",
+   "gbrq": "2017-12-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e2c87021bf",
+   "title": "深圳市排水条例",
+   "gbrq": "2007-04-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6c17210cc3444f159a339599c60a0e0a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31df810d499841e399d273d1de2fd0ea",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ec15fa693c964877a786c32646318b96",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8c4fa0565f6b4942a240cb97d9116206",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "80d0e403742247668226cf03debdb91c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-10-14",
+ "sxrq": "2019-10-14",
+ "title": "深圳市排水条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

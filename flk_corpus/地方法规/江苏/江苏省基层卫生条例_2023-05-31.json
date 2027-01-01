@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818188c8adb8018928ed0c49496a",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/e8c068dca847419e9280fb64077d9cc9.docx",
+  "ossWordOfdPath": "prod/20230531/e8c068dca847419e9280fb64077d9cc9.ofd",
+  "ossWordOfdSize": 188846,
+  "ossPdfPath": "prod/20230531/353b3f874b194ce8a5b109b29542dd0b.PDF",
+  "ossPdfOfdPath": "prod/20230531/353b3f874b194ce8a5b109b29542dd0b.ofd",
+  "ossPdfOfdSize": 7399628
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a15eae67031e0",
+   "title": "江苏省基层卫生条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a15eb1f7831e7",
+   "title": "江苏省基层卫生条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a15eafb1c30b6",
+   "title": "江苏省基层卫生条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a15eb0cd21e42",
+   "title": "江苏省基层卫生条例审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-09-01",
+ "title": "江苏省基层卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

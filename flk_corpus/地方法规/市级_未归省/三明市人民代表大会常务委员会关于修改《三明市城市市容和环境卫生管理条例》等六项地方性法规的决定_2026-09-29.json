@@ -1,0 +1,81 @@
+{
+ "bbbs": "01cff2d4c356425d9a638eafb4e095da",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/089a7277c4fd4eb991041eb3f081fd9c.docx",
+  "ossWordOfdPath": "prod/20260929/089a7277c4fd4eb991041eb3f081fd9c.ofd",
+  "ossWordOfdSize": 136035,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "fee2a45492f445b5a26d4ce28b6dab65",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dce14d1fcee8420cb14b1d30df9111d3",
+   "title": "福建省人民代表大会常务委员会关于批准《三明市人民代表大会常务委员会关于修改〈三明市城市市容和环境卫生管理条例〉等六项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9aa66a5b58a24f8f90d55c93645593f5",
+   "title": "关于《三明市人民代表大会常务委员会关于修改〈三明市城市市容和环境卫生管理条例〉等六项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a494ccf254540b49d4ab9202d5be0df",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127fa9a8f3b6c",
+   "title": "三明市城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "2c90e5ba64fa8206016546002f620310",
+   "title": "三明市东牙溪和薯沙溪水库饮用水水源保护条例"
+  },
+  {
+   "bbbs": "ff8081817d2837d2017d3709fecf4442",
+   "title": "三明市三元区环城山体保护条例"
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016c73cd9b813c07",
+   "title": "三明市城市园林绿化管理条例"
+  },
+  {
+   "bbbs": "ff808081736bb19d017424e8a2de7498",
+   "title": "三明市城市扬尘污染防治条例"
+  },
+  {
+   "bbbs": "ff80808175265dd40175726e72884022",
+   "title": "三明市公共文明行为促进条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "三明市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "三明市人民代表大会常务委员会关于修改《三明市城市市容和环境卫生管理条例》等六项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

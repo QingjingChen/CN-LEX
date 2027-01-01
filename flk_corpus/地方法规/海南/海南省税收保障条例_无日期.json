@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f5e2363624",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/9bae32f9eb39444e9c73a182381bb336.docx",
+  "ossWordOfdPath": "prod/19700101/9bae32f9eb39444e9c73a182381bb336.ofd",
+  "ossWordOfdSize": 96681,
+  "ossPdfPath": "prod/19700101/00b2c8ba6f1a448cab4cc28edb9c4a76.pdf",
+  "ossPdfOfdPath": "prod/19700101/00b2c8ba6f1a448cab4cc28edb9c4a76.ofd",
+  "ossPdfOfdSize": 2593310
+ },
+ "xgwj": [
+  {
+   "bbbs": "76760ec3b8b54681b912e83f7c65bb8b",
+   "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bdea0d1276e9b",
+   "title": "海南省税收保障条例",
+   "gbrq": "2026-01-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f5e2363624",
+   "title": "海南省税收保障条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "海南省税收保障条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

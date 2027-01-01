@@ -1,0 +1,77 @@
+{
+ "bbbs": "bd9cb65bedf742cb838c50eb690b05e8",
+ "ossFile": {
+  "ossWordPath": "prod/20190425/48cc90f243b54933af2b138317fe0eb1.docx",
+  "ossWordOfdPath": "prod/20190425/48cc90f243b54933af2b138317fe0eb1.ofd",
+  "ossWordOfdSize": 134114,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198e5d783d0160d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5d71e5c15fb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5d75ba51605",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198e5d7472a156b",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5d732e415fd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e5d7977f160f",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127e3ee3622f3",
+   "title": "汕头市立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2019-04-25",
+ "sxrq": "2019-04-25",
+ "title": "汕头市人民代表大会关于修改《汕头市立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818a1cb709018b1c4fa05f7071",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/e737823d050545bda4db6de70f808e2e.docx",
+  "ossWordOfdPath": "prod/20230922/e737823d050545bda4db6de70f808e2e.ofd",
+  "ossWordOfdSize": 205036,
+  "ossPdfPath": "prod/20230922/afd2ede4895143fd8f6f6ff8711150a7.pdf",
+  "ossPdfOfdPath": "prod/20230922/afd2ede4895143fd8f6f6ff8711150a7.ofd",
+  "ossPdfOfdSize": 849301
+ },
+ "xgwj": [
+  {
+   "bbbs": "6ffd22e51a91468aabf315ffeaf5deee",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市生态文明教育促进条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fda1a9db5470a",
+   "title": "天津市城镇排水和再生水利用管理条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a1cb709018b1c4fa05f7071",
+   "title": "天津市城镇排水和再生水利用管理条例",
+   "gbrq": "2023-09-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018b60b6130517a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b60b5e25416f6",
+   "title": "关于《天津市城市排水和再生水利用管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b60b5bb591626",
+   "title": "关于《天津市城市排水和再生水利用管理条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b60b5a4531624",
+   "title": "关于《天津市城镇排水和再生水利用管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2024-04-01",
+ "title": "天津市城镇排水和再生水利用管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

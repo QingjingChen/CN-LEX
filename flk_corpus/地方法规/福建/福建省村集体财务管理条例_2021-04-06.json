@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80808177e75f880178fcf577354b8c",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/b7ef4b8f07ba4a3a88f529cdcb64c040.doc",
+  "ossWordOfdPath": "prod/20210406/b7ef4b8f07ba4a3a88f529cdcb64c040.ofd",
+  "ossWordOfdSize": 144467,
+  "ossPdfPath": "prod/20210406/0bd7606714384f08b1bd9cf3de44067d.pdf",
+  "ossPdfOfdPath": "prod/20210406/0bd7606714384f08b1bd9cf3de44067d.ofd",
+  "ossPdfOfdSize": 283912
+ },
+ "xgwj": [
+  {
+   "bbbs": "6b7d17eb361f4788b77669dbb755664b",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》《福建省土地监察条例》两项涉及行政复议的地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750aac018f0a1f369c6645",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": "2024-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fcf577354b8c",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612805fc4047a9",
+   "title": "福建省村集体财务管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179a8b4320179d6142b131ee8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8b4320179d61424df1edf",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省村集体财务管理条例》等三项涉及“放管服”改革的地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d61421df543f",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179a8c7550179d61426ac1e6f",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179c5ca770179d6141e12543e",
+   "title": "关于《＜福建省村集体财务管理条例＞等三项涉及“放管服”改革的地方性法规修正案（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-04-06",
+ "title": "福建省村集体财务管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

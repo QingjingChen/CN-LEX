@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819ff54a6401a056af25df73ae",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/5221b306e7d64970ba10927a6367935a.docx",
+  "ossWordOfdPath": "prod/20260729/5221b306e7d64970ba10927a6367935a.ofd",
+  "ossWordOfdSize": 185180,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a056af25df73ae",
+   "title": "内蒙古自治区大气污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9688824190168ef019faf127a",
+   "title": "内蒙古自治区大气污染防治条例",
+   "gbrq": "2018-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "00917d97cf684278bc1c9ea2e40f574c",
+   "title": "内蒙古自治区人民代表大会常务委员会公告〔十四届〕第九十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "33c78258c7494300a7fa14dfd6181504",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区大气污染防治条例》等7件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "98d57591e63e475bb2639b4c91bc1b72",
+   "title": "关于《〈内蒙古自治区大气污染防治条例〉等7件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "753b49fb35074a1fabf0695dfd60d133",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区大气污染防治条例〉等7件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "内蒙古自治区大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

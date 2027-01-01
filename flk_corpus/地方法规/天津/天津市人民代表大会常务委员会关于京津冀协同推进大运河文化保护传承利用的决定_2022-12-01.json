@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181857bc62f018585d11310158d",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/9cafec8add3c49bfb7fa13fd906d360d.docx",
+  "ossWordOfdPath": "prod/20221201/9cafec8add3c49bfb7fa13fd906d360d.ofd",
+  "ossWordOfdSize": 87911,
+  "ossPdfPath": "prod/20221201/48370bcc8d83486383b8bbd697fde4f0.pdf",
+  "ossPdfOfdPath": "prod/20221201/48370bcc8d83486383b8bbd697fde4f0.ofd",
+  "ossPdfOfdSize": 787088
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185c4fd469a41b8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c4fd32a841b6",
+   "title": "关于《天津市人民代表大会常务委员会关于京津冀协同推进大运河文化保护传承利用的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c4fd11584195",
+   "title": "关于《天津市人民代表大会常务委员会关于京津冀协同推进大运河文化保护传承利用的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-01-01",
+ "title": "天津市人民代表大会常务委员会关于京津冀协同推进大运河文化保护传承利用的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808172b5f24f0173370ee9ff4271",
+ "ossFile": {
+  "ossWordPath": "prod/20200623/0297994f1e6c48faba9b8bd729bbd49f.docx",
+  "ossWordOfdPath": "prod/20200623/0297994f1e6c48faba9b8bd729bbd49f.ofd",
+  "ossWordOfdSize": 42973,
+  "ossPdfPath": "prod/20200623/5b3b0fff0d3441d09a9abc2eb6555705.pdf",
+  "ossPdfOfdPath": "prod/20200623/5b3b0fff0d3441d09a9abc2eb6555705.ofd",
+  "ossPdfOfdSize": 361263
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180b2641a3b199a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b26403c31a5a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b2640f5e1996",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180b263f96f0382",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b263ec5c1991",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2020-06-23",
+ "sxrq": "2020-06-23",
+ "title": "三亚市人民代表大会常务委员会关于授权大社区综合服务中心行使有关行政管理权限的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818194a5cf2901958ecc16107124",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/7e5379bf3b95459e816833a47f9b039c.docx",
+  "ossWordOfdPath": "prod/20221201/7e5379bf3b95459e816833a47f9b039c.ofd",
+  "ossWordOfdSize": 130593,
+  "ossPdfPath": "prod/20221201/5f5c62cfed0f4aa89670798518b9127e.pdf",
+  "ossPdfOfdPath": "prod/20221201/5f5c62cfed0f4aa89670798518b9127e.ofd",
+  "ossPdfOfdSize": 956675
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818194a5cf2901958ecc16107124",
+   "title": "贵州省人民代表大会常务委员会议事规则",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cdf7ad0dfa",
+   "title": "贵州省人民代表大会常务委员会议事规则",
+   "gbrq": "2013-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819841138501984a8d343400dc",
+   "title": "关于《贵州省人民代表大会常务委员会议事规则修正案》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501984a8d111000d5",
+   "title": "关于《贵州省人民代表大会常务委员会议事规则修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501984a8cfe8e00d3",
+   "title": "关于《贵州省人民代表大会常务委员会议事规则修正案（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819841138501984a8cea6d00ce",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会议事规则修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-02-01",
+ "title": "贵州省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

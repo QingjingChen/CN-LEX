@@ -1,0 +1,61 @@
+{
+ "bbbs": "8348325ed2034d1caa491105ec12a635",
+ "ossFile": {
+  "ossWordPath": "prod/20240528/8fc2f13d49024f2d97495ffe19f1b869.docx",
+  "ossWordOfdPath": "prod/20240528/8fc2f13d49024f2d97495ffe19f1b869.ofd",
+  "ossWordOfdSize": 65972,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf00191256b486b5144",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190e7dfed0147b8",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00190e7dfd9a647b6",
+   "title": "关于《河北省人民代表大会常务委员会关于废止〈河北省建设工程抗震管理条例〉等四部法规的决定（草案）》和《河北省人民代表大会常务委员会关于修改〈河北省水利工程管理条例〉等三部法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817b969375017b9f20288a115a",
+   "title": "河北省邮政条例"
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccb1f3e7a50af",
+   "title": "河北省水利工程管理条例"
+  },
+  {
+   "bbbs": "ff8081819014ec3f019052b3363c0dd1",
+   "title": "河北省实施《中华人民共和国森林法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-05-28",
+ "sxrq": "2024-05-28",
+ "title": "河北省人民代表大会常务委员会关于修改《河北省水利工程管理条例》等三部法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

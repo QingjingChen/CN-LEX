@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebad57cb66c95",
+ "ossFile": {
+  "ossWordPath": "prod/20180726/f00de91bbb344b5eb23dd730c4312006.docx",
+  "ossWordOfdPath": "prod/20180726/f00de91bbb344b5eb23dd730c4312006.ofd",
+  "ossWordOfdSize": 137098,
+  "ossPdfPath": "prod/20180726/78b52671d49c4fcbab1f418a095ce29b.pdf",
+  "ossPdfOfdPath": "prod/20180726/78b52671d49c4fcbab1f418a095ce29b.ofd",
+  "ossPdfOfdSize": 795655
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819998eb470199e0c3a7e40e77",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2025-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c27da01842d55af10054e",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebad57cb66c95",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287145e82f5c",
+   "title": "重庆市水路运输管理条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2018-07-26",
+ "sxrq": "2018-07-26",
+ "title": "重庆市水路运输管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081818ba41cb4018bb6efc1e57deb",
+ "ossFile": {
+  "ossWordPath": "prod/20231010/3b623fb487aa41ea91f2fd41bf3cb1a5.docx",
+  "ossWordOfdPath": "prod/20231010/3b623fb487aa41ea91f2fd41bf3cb1a5.ofd",
+  "ossWordOfdSize": 228004,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ea8ae88c79a04eacbc2a37ee774e44ea",
+   "title": "河源市人民代表大会常务委员会关于修改《河源市农村生活垃圾治理条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a2105ef73535bd",
+   "title": "河源市文明行为促进条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818ba41cb4018bb6efc1e57deb",
+   "title": "河源市文明行为促进条例",
+   "gbrq": "2023-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c344c54ce1583",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c344c267c156d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c344c43bd1593",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c344c39031577",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c344c31011571",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c344c61a11588",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2023-10-10",
+ "sxrq": "2023-12-01",
+ "title": "河源市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

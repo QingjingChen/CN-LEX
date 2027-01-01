@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f127601929eacc539652b",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/723eeed4d596432db5f906c7bc0bc73e.docx",
+  "ossWordOfdPath": "prod/20240926/723eeed4d596432db5f906c7bc0bc73e.ofd",
+  "ossWordOfdSize": 112150,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040d973fe525c",
+   "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601929eacc539652b",
+   "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193479700ed1ad3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01934796d7971a74",
+   "title": "关于《湖北省人民代表大会常务委员会关于加强湿地保护的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01934796c2b01ac7",
+   "title": "关于《湖北省人民代表大会常务委员会关于加强湿地保护的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193479715791a7d",
+   "title": "湖北省人民政府关于提请审议《关于加强湿地保护的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019347972ac71ad9",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《湖北省人民代表大会常务委员会关于加强湿地保护的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-09-26",
+ "title": "湖北省人民代表大会常务委员会关于加强湿地保护的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

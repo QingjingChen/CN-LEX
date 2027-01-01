@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818364d9f601841754c1f72cb7",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/b373fb7b138742acb370059494ca01ba.doc",
+  "ossWordOfdPath": "prod/20220728/b373fb7b138742acb370059494ca01ba.ofd",
+  "ossWordOfdSize": 166807,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9f601841754c1f72cb7",
+   "title": "吉林省大气污染防治条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e2f7b921f5",
+   "title": "吉林省大气污染防治条例",
+   "gbrq": "2016-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459fb0c018460e3d0630b56",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018460e3b0ad0b53",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018460e3a1230ff9",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018460e38d550ff7",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "吉林省大气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

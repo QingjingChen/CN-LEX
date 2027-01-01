@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817e9b236f017f05776c213455",
+ "ossFile": {
+  "ossWordPath": "prod/20211224/dace31e7513142b2a0393da65e2ddad7.docx",
+  "ossWordOfdPath": "prod/20211224/dace31e7513142b2a0393da65e2ddad7.ofd",
+  "ossWordOfdSize": 147493,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6fd4622bd71f49009a2675f14d94c726",
+   "title": "七台河市人民代表大会常务委员会关于集中修改涉及生态环境法典部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a143c14f0d6413",
+   "title": "七台河市倭肯河流域水环境保护条例",
+   "gbrq": "2026-09-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b236f017f05776c213455",
+   "title": "七台河市倭肯河流域水环境保护条例",
+   "gbrq": "2021-12-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072a2e017f0c397b450e28",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f0c3951a40e46",
+   "title": "七台河倭肯河决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f0c3968410e4d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f0c395bf60e4a",
+   "title": "七台河倭肯河审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "七台河市人民代表大会常务委员会",
+ "gbrq": "2021-12-24",
+ "sxrq": "2022-03-01",
+ "title": "七台河市倭肯河流域水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

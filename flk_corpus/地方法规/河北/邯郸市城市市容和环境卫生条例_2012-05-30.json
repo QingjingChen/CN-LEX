@@ -1,0 +1,50 @@
+{
+ "bbbs": "4028abcc6127779301612816711f572b",
+ "ossFile": {
+  "ossWordPath": "prod/20120530/d46fc13102f64f868e4d1065b47a070d.docx",
+  "ossWordOfdPath": "prod/20120530/d46fc13102f64f868e4d1065b47a070d.ofd",
+  "ossWordOfdSize": 218452,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce31f018cfcee7a1e4c13",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市绿化条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f3b2e8d017f4998a07f72c8",
+   "title": "邯郸市城市市容和环境卫生条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612816711f572b",
+   "title": "邯郸市城市市容和环境卫生条例",
+   "gbrq": "2012-05-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f2360180975185f80112",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2012-05-30",
+ "sxrq": "2012-08-01",
+ "title": "邯郸市城市市容和环境卫生条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

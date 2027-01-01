@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818c24df58018ca3fabcdf39f2",
+ "ossFile": {
+  "ossWordPath": "prod/20231212/345cc80cfc6c4ef89bd77b01be142de8.docx",
+  "ossWordOfdPath": "prod/20231212/345cc80cfc6c4ef89bd77b01be142de8.ofd",
+  "ossWordOfdSize": 176300,
+  "ossPdfPath": "prod/20231212/848bc901b0f849daae0c5aa84ca755d1.PDF",
+  "ossPdfOfdPath": "prod/20231212/848bc901b0f849daae0c5aa84ca755d1.ofd",
+  "ossPdfOfdSize": 6089846
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ca3fabcdf39f2",
+   "title": "无锡市地名管理条例",
+   "gbrq": "2023-12-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cdcfdd0dd4",
+   "title": "无锡市地名管理条例",
+   "gbrq": "2010-04-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018cfd7fc00e4d70",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d02fbd8d14fff",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cfd7fcff12acd",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cfd7ff9e24d76",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cfd7fe6474d74",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市城市道路管理条例》等四件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2023-12-12",
+ "sxrq": "2023-12-12",
+ "title": "无锡市地名管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

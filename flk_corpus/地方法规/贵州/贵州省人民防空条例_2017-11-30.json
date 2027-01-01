@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf3a80b544a4",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/5aa23f5d98c5447889af138c0d4fa040.doc",
+  "ossWordOfdPath": "prod/20171130/5aa23f5d98c5447889af138c0d4fa040.ofd",
+  "ossWordOfdSize": 103841,
+  "ossPdfPath": "prod/20171130/9b56602efd31444f81fcda17ae6b5543.pdf",
+  "ossPdfOfdPath": "prod/20171130/9b56602efd31444f81fcda17ae6b5543.ofd",
+  "ossPdfOfdSize": 178599
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019300d8484d06d4",
+   "title": "贵州省人民防空条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf3a80b544a4",
+   "title": "贵州省人民防空条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd50491c16",
+   "title": "贵州省人民防空条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-01-01",
+ "title": "贵州省人民防空条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

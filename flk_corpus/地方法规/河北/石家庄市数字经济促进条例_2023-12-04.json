@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818c24da9e018ca5186be26b32",
+ "ossFile": {
+  "ossWordPath": "prod/20231204/da7a0b6b690640f0805580e9a6b7bdf9.docx",
+  "ossWordOfdPath": "prod/20231204/da7a0b6b690640f0805580e9a6b7bdf9.ofd",
+  "ossWordOfdSize": 196874,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018ca900c010064f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca9006c4e2981",
+   "title": "关于批准《石家庄市数字经济促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ca90099270649",
+   "title": "关于《石家庄市数字经济促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018ca90086732987",
+   "title": "关于《石家庄市数字经济促进条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2023-12-04",
+ "sxrq": "2023-12-31",
+ "title": "石家庄市数字经济促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

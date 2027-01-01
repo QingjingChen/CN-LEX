@@ -1,0 +1,77 @@
+{
+ "bbbs": "2c90e5bb692e815501698fc9180e6819",
+ "ossFile": {
+  "ossWordPath": "prod/20190223/043a5f88013048719799498d18c107b9.docx",
+  "ossWordOfdPath": "prod/20190223/043a5f88013048719799498d18c107b9.ofd",
+  "ossWordOfdSize": 130374,
+  "ossPdfPath": "prod/20190223/4cb8f624411a493299c51411d2aba856.pdf",
+  "ossPdfOfdPath": "prod/20190223/4cb8f624411a493299c51411d2aba856.ofd",
+  "ossPdfOfdSize": 593496
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019fc75036c77403",
+   "title": "三沙市制定地方性法规条例",
+   "gbrq": "2026-06-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb692e815501698fc9180e6819",
+   "title": "三沙市制定地方性法规条例",
+   "gbrq": "2019-02-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180a831cd6f0d97",
+   "title": "三沙市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a831e0e80cdf",
+   "title": "海南省人民代表大会常务委员会关于批准《三沙市制定地方性法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a831c0100d99",
+   "title": "关于《三沙市制定地方性法规条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a831edc90d9d",
+   "title": "海南省人大法制委员会关于《三沙市制定地方性法规条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a831fb2a0ce4",
+   "title": "海南省人大法制委员会关于《三沙市制定地方性法规条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三沙市人民代表大会",
+ "gbrq": "2019-02-23",
+ "sxrq": "2019-02-23",
+ "title": "三沙市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

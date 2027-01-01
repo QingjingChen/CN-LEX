@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818191d62db001920ad73dd024c7",
+ "ossFile": {
+  "ossWordPath": "prod/20210728/5fb8da5ef74941e2942d7027e088aab4.docx",
+  "ossWordOfdPath": "prod/20210728/5fb8da5ef74941e2942d7027e088aab4.ofd",
+  "ossWordOfdSize": 132386,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db001920ad73dd024c7",
+   "title": "江西省赣抚平原灌区管理条例",
+   "gbrq": "2021-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612857589e16aa",
+   "title": "江西省赣抚平原灌区管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01949617137515a5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019496165a0e158c",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省医疗纠纷预防与处理条例》等11件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201949616ea33460a",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01949616d240159d",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201949616b2734604",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-07-28",
+ "sxrq": "2021-07-28",
+ "title": "江西省赣抚平原灌区管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

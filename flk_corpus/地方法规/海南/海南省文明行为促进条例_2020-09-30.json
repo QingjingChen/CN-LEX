@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808081752b7d4301756987c28c3ab2",
+ "ossFile": {
+  "ossWordPath": "prod/20200930/3e06939b6a51445cace4a5d468edb0d2.doc",
+  "ossWordOfdPath": "prod/20200930/3e06939b6a51445cace4a5d468edb0d2.ofd",
+  "ossWordOfdSize": 204136,
+  "ossPdfPath": "prod/20200930/db2568775ad0499d84fd068d7d012c66.pdf",
+  "ossPdfOfdPath": "prod/20200930/db2568775ad0499d84fd068d7d012c66.ofd",
+  "ossPdfOfdSize": 756718
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180b24c410f1925",
+   "title": "海南省人民代表大会常务委员会公告20201026161202",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180b24c29561922",
+   "title": "关于《海南省文明行为促进条例（草案）》的说明20201026161419",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b24c1d9e19e6",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180b24c110019e3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-09-30",
+ "sxrq": "2021-01-01",
+ "title": "海南省文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

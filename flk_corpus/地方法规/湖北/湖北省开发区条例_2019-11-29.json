@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816f21a161016f36a5091a6338",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/4f44c0bcb6624261947ad0c573e6087c.doc",
+  "ossWordOfdPath": "prod/20191129/4f44c0bcb6624261947ad0c573e6087c.ofd",
+  "ossWordOfdSize": 141133,
+  "ossPdfPath": "prod/20191129/2591fe1bcf4248dd9130bc93f054cac8.pdf",
+  "ossPdfOfdPath": "prod/20191129/2591fe1bcf4248dd9130bc93f054cac8.ofd",
+  "ossPdfOfdSize": 3388502
+ },
+ "xgwj": [
+  {
+   "bbbs": "0a80cf6ab36f4e42b5176af1641908c6",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a040d2dc907dca",
+   "title": "湖北省开发区条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816f21a161016f36a5091a6338",
+   "title": "湖北省开发区条例",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2020-03-01",
+ "title": "湖北省开发区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008eb5017e08cae76a1cef",
+ "ossFile": {
+  "ossWordPath": "prod/20211221/0c61b6176990422fad146e89a0e59b6c.docx",
+  "ossWordOfdPath": "prod/20211221/0c61b6176990422fad146e89a0e59b6c.ofd",
+  "ossWordOfdSize": 93539,
+  "ossPdfPath": "prod/20211221/97f5926e638e43af894917aeb968cfd4.pdf",
+  "ossPdfOfdPath": "prod/20211221/97f5926e638e43af894917aeb968cfd4.ofd",
+  "ossPdfOfdSize": 211955
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e5c54d94e1fb1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c54aa591fa8",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州水仙花保护管理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e5c54c0ca5085",
+   "title": "关于《漳州水仙花保护管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c54e5df5229",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2021-12-21",
+ "sxrq": "2022-03-01",
+ "title": "漳州水仙花保护管理办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

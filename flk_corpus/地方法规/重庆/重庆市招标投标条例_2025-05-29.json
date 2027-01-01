@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181971b83ab01974365460f1f43",
+ "ossFile": {
+  "ossWordPath": "prod/20250529/62d8efd400584a3bbf0c48516a6012d0.docx",
+  "ossWordOfdPath": "prod/20250529/62d8efd400584a3bbf0c48516a6012d0.ofd",
+  "ossWordOfdSize": 213444,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01974365460f1f43",
+   "title": "重庆市招标投标条例",
+   "gbrq": "2025-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb7e8e9113ce",
+   "title": "重庆市招标投标条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612862589f2163",
+   "title": "重庆市招标投标条例",
+   "gbrq": "2016-08-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197539ce18118ca",
+   "title": "《重庆市招标投标条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197539c882d18c1",
+   "title": "关于《重庆市招标投标条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197539cb64a18c6",
+   "title": "关于《重庆市招标投标条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0197539c9d6119f6",
+   "title": "关于《重庆市招标投标条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0197539ccbc719f8",
+   "title": "关于《重庆市招标投标条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2025-05-29",
+ "sxrq": "2025-08-01",
+ "title": "重庆市招标投标条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

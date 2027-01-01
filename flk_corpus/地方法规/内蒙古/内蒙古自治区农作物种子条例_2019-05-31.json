@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736bb19d0173f062efe53f88",
+ "ossFile": {
+  "ossWordPath": "prod/20190531/51e337a8707241d1a3e9ca99b9b36af8.doc",
+  "ossWordOfdPath": "prod/20190531/51e337a8707241d1a3e9ca99b9b36af8.ofd",
+  "ossWordOfdSize": 132142,
+  "ossPdfPath": "prod/20190531/f3909a9c88124c8795c17b9645a6139e.pdf",
+  "ossPdfOfdPath": "prod/20190531/f3909a9c88124c8795c17b9645a6139e.ofd",
+  "ossPdfOfdSize": 309327
+ },
+ "xgwj": [
+  {
+   "bbbs": "d00c37e9f60945bebd9f2e41da428639",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区农作物种子条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01978cc1059c499b",
+   "title": "内蒙古自治区农作物种子条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d0173f062efe53f88",
+   "title": "内蒙古自治区农作物种子条例",
+   "gbrq": "2019-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284e372d0ce8",
+   "title": "内蒙古自治区农作物种子条例",
+   "gbrq": "2009-09-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2019-05-31",
+ "sxrq": "2019-07-01",
+ "title": "内蒙古自治区农作物种子条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

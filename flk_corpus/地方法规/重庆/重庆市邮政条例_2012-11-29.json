@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280773204946",
+ "ossFile": {
+  "ossWordPath": "prod/20121129/b025091959884d5d838130366c25b849.docx",
+  "ossWordOfdPath": "prod/20121129/b025091959884d5d838130366c25b849.ofd",
+  "ossWordOfdSize": 167167,
+  "ossPdfPath": "prod/20121129/57268d05a4a1430e8b882bdbac7f9de6.pdf",
+  "ossPdfOfdPath": "prod/20121129/57268d05a4a1430e8b882bdbac7f9de6.ofd",
+  "ossPdfOfdSize": 4310381
+ },
+ "xgwj": [
+  {
+   "bbbs": "380d29ce0eee4618ab1e8713cad75a9c",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市邮政条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0188dcd599484874",
+   "title": "重庆市邮政条例",
+   "gbrq": "2023-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280773204946",
+   "title": "重庆市邮政条例",
+   "gbrq": "2012-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2012-11-29",
+ "sxrq": "2013-03-01",
+ "title": "重庆市邮政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

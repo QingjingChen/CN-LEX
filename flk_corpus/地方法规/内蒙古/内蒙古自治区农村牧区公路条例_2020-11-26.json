@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817b63b679017b70e8c580073a",
+ "ossFile": {
+  "ossWordPath": "prod/20201126/4d2415ec9f954991a37a5cd0c6dea57f.doc",
+  "ossWordOfdPath": "prod/20201126/4d2415ec9f954991a37a5cd0c6dea57f.ofd",
+  "ossWordOfdSize": 175881,
+  "ossPdfPath": "prod/20201126/e7796bf271464e6f9cdbf2521e195688.pdf",
+  "ossPdfOfdPath": "prod/20201126/e7796bf271464e6f9cdbf2521e195688.ofd",
+  "ossPdfOfdSize": 352174
+ },
+ "xgwj": [
+  {
+   "bbbs": "0390f9e8ab2545658ffab0036b398f15",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公路条例》等4件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c86500198a1c8a9732f73",
+   "title": "内蒙古自治区农村牧区公路条例",
+   "gbrq": "2025-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b679017b70e8c580073a",
+   "title": "内蒙古自治区农村牧区公路条例",
+   "gbrq": "2020-11-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c26bb2a144526",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c26bb2d444527",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c26bb36f94529",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c26bb3326458b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2020-11-26",
+ "sxrq": "2021-01-01",
+ "title": "内蒙古自治区农村牧区公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161288c645a42d4",
+ "ossFile": {
+  "ossWordPath": "prod/20170603/a17df18e06684ce482b7c9de90d51d37.doc",
+  "ossWordOfdPath": "prod/20170603/a17df18e06684ce482b7c9de90d51d37.ofd",
+  "ossWordOfdSize": 162623,
+  "ossPdfPath": "prod/20170603/4986607b8d0a46dc88235e79323aa58f.PDF",
+  "ossPdfOfdPath": "prod/20170603/4986607b8d0a46dc88235e79323aa58f.ofd",
+  "ossPdfOfdSize": 10473432
+ },
+ "xgwj": [
+  {
+   "bbbs": "97b0c74ca74b4f6599b119acc4b6b153",
+   "title": "江苏省人民代表大会常务委员会关于废止《江苏省特种行业治安管理条例》等十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc612777930161288c645a42d4",
+   "title": "江苏省药品监督管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128349224749f",
+   "title": "江苏省药品监督管理条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2017-06-03",
+ "sxrq": "2017-07-01",
+ "title": "江苏省药品监督管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff54ab801a12ddb6da450ad",
+ "ossFile": {
+  "ossWordPath": "prod/20260918/dcaf912bac5f46fcbfab25bb986dbf8d.docx",
+  "ossWordOfdPath": "prod/20260918/dcaf912bac5f46fcbfab25bb986dbf8d.ofd",
+  "ossWordOfdSize": 175076,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ca28833a284e47dd92fa3aa08a1b5c29",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "78d3cc44b4ee4a7389d6a9f92d3bb40c",
+   "title": "关于《云南省粮食安全保障条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9454808dda5d4d0699ecac30049fcc41",
+   "title": "云南省人民代表大会法制委员会关于《云南省粮食安全保障条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b7963d3c439449d8016cbe676c2c53f",
+   "title": "云南省人民代表大会财政经济委员会关于《云南省粮食安全保障条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2026-09-18",
+ "sxrq": "2027-01-01",
+ "title": "云南省粮食安全保障条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

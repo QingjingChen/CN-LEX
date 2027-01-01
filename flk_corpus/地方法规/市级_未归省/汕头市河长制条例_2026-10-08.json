@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a20b4fc3e1155f",
+ "ossFile": {
+  "ossWordPath": "prod/20261008/1967ee2d3172438fbdca7a77a32f33c6.docx",
+  "ossWordOfdPath": "prod/20261008/1967ee2d3172438fbdca7a77a32f33c6.ofd",
+  "ossWordOfdSize": 139870,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b4fc3e1155f",
+   "title": "汕头市河长制条例",
+   "gbrq": "2026-10-08",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818186024df30186071f914121ce",
+   "title": "汕头市河长制条例",
+   "gbrq": "2023-01-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "44234039137a40a990836191ceccf6f2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65dfd1679b20422399271ac81883e0f6",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "33f3e9fa23be44bab76f351aacb9097b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "760cb127026441b88b71005cabf0e412",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d45d59f1b91c45419da3a660250e7800",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2026-10-08",
+ "sxrq": "2026-10-08",
+ "title": "汕头市河长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

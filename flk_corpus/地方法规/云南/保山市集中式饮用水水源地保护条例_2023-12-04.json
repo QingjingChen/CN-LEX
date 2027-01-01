@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818c24da9e018cf26dd1ac7bf5",
+ "ossFile": {
+  "ossWordPath": "prod/20231204/9ec10eb199e043d89bffd3ad1e9dca3b.docx",
+  "ossWordOfdPath": "prod/20231204/9ec10eb199e043d89bffd3ad1e9dca3b.ofd",
+  "ossWordOfdSize": 127698,
+  "ossPdfPath": "prod/20231204/c681d5324f65400ab6ff9134095bf9e0.pdf",
+  "ossPdfOfdPath": "prod/20231204/c681d5324f65400ab6ff9134095bf9e0.ofd",
+  "ossPdfOfdSize": 876802
+ },
+ "xgwj": [
+  {
+   "bbbs": "4029b60f86eb412b906d68eed35902f4",
+   "title": "保山市人民代表大会常务委员会关于修改《保山市昌宁田园城市保护条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29cb1ba0d28e8",
+   "title": "保山市集中式饮用水水源地保护条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018cf26dd1ac7bf5",
+   "title": "保山市集中式饮用水水源地保护条例",
+   "gbrq": "2023-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d2facce005751",
+   "title": "保山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2facbec47b0d",
+   "title": "云南省人民代表大会常务委员会关于批准《保山市集中式饮用水水源地保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2facc3df7b10",
+   "title": "关于《保山市集中式饮用水水源地保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d2facd3675752",
+   "title": "云南省人民代表大会法制委员会关于《保山市集中式饮用水水源地保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "保山市人民代表大会常务委员会",
+ "gbrq": "2023-12-04",
+ "sxrq": "2024-01-01",
+ "title": "保山市集中式饮用水水源地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

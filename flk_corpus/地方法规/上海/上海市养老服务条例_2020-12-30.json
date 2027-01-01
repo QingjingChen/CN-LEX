@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081729c65d801729cf3532902e8",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/7b8a2dc6e6e14efeb4eb59431bfe49af.docx",
+  "ossWordOfdPath": "prod/20201230/7b8a2dc6e6e14efeb4eb59431bfe49af.ofd",
+  "ossWordOfdSize": 235996,
+  "ossPdfPath": "prod/20201230/afdf00dd641540e385e14c7a7adf9939.pdf",
+  "ossPdfOfdPath": "prod/20201230/afdf00dd641540e385e14c7a7adf9939.ofd",
+  "ossPdfOfdSize": 1179976
+ },
+ "xgwj": [
+  {
+   "bbbs": "79d9098a1d4d45938529b90315339fc3",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def544c018dfa12238e7105",
+   "title": "上海市养老服务条例",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081729c65d801729cf3532902e8",
+   "title": "上海市养老服务条例",
+   "gbrq": "2020-12-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179ecfc920179f5a49c86389d",
+   "title": "上海市人民代表大会常务委员会公告（第五十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f5a49ea938a0",
+   "title": "关于《上海市养老服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179f5a49f5738c0",
+   "title": "上海市人民代表大会法制委员会关于《上海市养老服务条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179f5a4a182397c",
+   "title": "上海市人民代表大会法制委员会关于《上海市养老服务条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179ecfc920179f5a4a3b038a6",
+   "title": "上海市人民代表大会社会建设委员会关于《上海市养老服务条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-03-20",
+ "title": "上海市养老服务条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

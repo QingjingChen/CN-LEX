@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181927f09310192b3270ec60a71",
+ "ossFile": {
+  "ossWordPath": "prod/20240925/281a9c4dfc2d4fe1bdbbc647b7414708.docx",
+  "ossWordOfdPath": "prod/20240925/281a9c4dfc2d4fe1bdbbc647b7414708.ofd",
+  "ossWordOfdSize": 111494,
+  "ossPdfPath": "prod/20240925/91f59b8de95b48cda48722f89161f976.pdf",
+  "ossPdfOfdPath": "prod/20240925/91f59b8de95b48cda48722f89161f976.ofd",
+  "ossPdfOfdSize": 272911
+ },
+ "xgwj": [
+  {
+   "bbbs": "4a49af193a45436083ba0e4de6b24acb",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省未成年人保护条例》《贵州省民办教育促进条例》等八件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c86500198a7cf349d0535",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192b3270ec60a71",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2024-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c339970414",
+   "title": "贵州省民办教育促进条例",
+   "gbrq": "2005-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192bd81b6fc24c5",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192cd14b633301b",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bd81ca902493",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bd81de6b2497",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-09-25",
+ "sxrq": "2024-10-01",
+ "title": "贵州省民办教育促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

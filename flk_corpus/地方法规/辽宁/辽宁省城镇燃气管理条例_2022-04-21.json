@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818180e0a5d0018113fa47ee0dee",
+ "ossFile": {
+  "ossWordPath": "prod/20220421/1e5da10174154456ab7b77fae6c59b58.docx",
+  "ossWordOfdPath": "prod/20220421/1e5da10174154456ab7b77fae6c59b58.ofd",
+  "ossWordOfdSize": 176439,
+  "ossPdfPath": "prod/20220421/3ba7812bb09d47779477259408648d47.pdf",
+  "ossPdfOfdPath": "prod/20220421/3ba7812bb09d47779477259408648d47.ofd",
+  "ossPdfOfdSize": 629030
+ },
+ "xgwj": [
+  {
+   "bbbs": "e599061f6ff14ee18f6b9fe853310aa1",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇燃气管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46f9bb019cd15eab97510f",
+   "title": "辽宁省城镇燃气管理条例",
+   "gbrq": "2026-01-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a5d0018113fa47ee0dee",
+   "title": "辽宁省城镇燃气管理条例",
+   "gbrq": "2022-04-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5d4d80176d692953502dd",
+   "title": "辽宁省城镇燃气管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c86b01811d6e5ca70194",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901900614096e65f6",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省食品安全条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b01811d6e3b7e018d",
+   "title": "关于修改《辽宁省食品安全条例》等10件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c51301811d6e2974016b",
+   "title": "省人大法制委关于修改《辽宁省食品安全条例》等10件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2022-04-21",
+ "sxrq": "2022-04-21",
+ "title": "辽宁省城镇燃气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

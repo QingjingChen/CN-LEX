@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819dba0be4019dd83dec355474",
+ "ossFile": {
+  "ossWordPath": "prod/20260408/bfe284a0f28441cebb46a05f34ae9129.docx",
+  "ossWordOfdPath": "prod/20260408/bfe284a0f28441cebb46a05f34ae9129.ofd",
+  "ossWordOfdSize": 184354,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0c6f3e36f18946b3ace1433f08d87211",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e027bc2ce334a8685599b6580c33086",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a169e5314d2b40b99086e965639b4f61",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0397f6424f1640ea8fd439e1a7b402e0",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4e2423a02fe3430699054cc2df20594b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "951dbfe7429c4fc29bb973bb4ee06a90",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2026-04-08",
+ "sxrq": "2026-05-01",
+ "title": "广州市燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

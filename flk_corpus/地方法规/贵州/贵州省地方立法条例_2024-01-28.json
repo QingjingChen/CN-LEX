@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818d736ac1018d780aad2b14c2",
+ "ossFile": {
+  "ossWordPath": "prod/20240128/4763553c071d44e4881d0e2f9ccacf31.docx",
+  "ossWordOfdPath": "prod/20240128/4763553c071d44e4881d0e2f9ccacf31.ofd",
+  "ossWordOfdSize": 157850,
+  "ossPdfPath": "prod/20240128/9960920734a04a95bf2d7b7404750519.pdf",
+  "ossPdfOfdPath": "prod/20240128/9960920734a04a95bf2d7b7404750519.ofd",
+  "ossPdfOfdSize": 337067
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d780aad2b14c2",
+   "title": "贵州省地方立法条例",
+   "gbrq": "2024-01-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288cbc8f4327",
+   "title": "贵州省地方立法条例",
+   "gbrq": "2016-01-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018ec029ce5f45fe",
+   "title": "贵州省人民代表大会关于《贵州省人民代表大会关于修改〈贵州省地方立法条例〉的决定》公告-法规",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ed4ab83aa4ecf",
+   "title": "贵州省人民代表大会关于修改《贵州省地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ec029d40645ee",
+   "title": "关于《贵州省地方立法条例（修正草案）》 的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ec029d8d645f0",
+   "title": "贵州省第十四届人民代表大会法制委员会关于《贵州省人民代表大会关于修改贵州省地方立法条例的决定草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ec029dd644604",
+   "title": "贵州省第十四届人民代表大会法制委员会关于《贵州省地方立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会",
+ "gbrq": "2024-01-28",
+ "sxrq": "2024-01-31",
+ "title": "贵州省地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

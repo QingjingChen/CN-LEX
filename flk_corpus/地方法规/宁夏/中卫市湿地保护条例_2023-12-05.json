@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24da9e018c81516d4330aa",
+ "ossFile": {
+  "ossWordPath": "prod/20231205/73bbb709552a4fe68331d4b428089eb7.docx",
+  "ossWordOfdPath": "prod/20231205/73bbb709552a4fe68331d4b428089eb7.ofd",
+  "ossWordOfdSize": 137543,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c8b1e39ba1fee",
+   "title": "公告（中卫市湿地保护条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8b1e00fe1fe6",
+   "title": "批准决定（中卫市湿地保护条例）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8b1e14991fe7",
+   "title": "草案说明（中卫市湿地保护条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8b1e4d431f2d",
+   "title": "审查情况的报告（中卫市湿地保护条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8b1e5f9a1ff5",
+   "title": "审查意见的报告（中卫市湿地保护条例）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "中卫市人民代表大会常务委员会",
+ "gbrq": "2023-12-05",
+ "sxrq": "2024-01-01",
+ "title": "中卫市湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

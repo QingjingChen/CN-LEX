@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b0193b976cfa47bab",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/3d157beb85e44878a2b59630d44a5e2d.docx",
+  "ossWordOfdPath": "prod/20200820/3d157beb85e44878a2b59630d44a5e2d.ofd",
+  "ossWordOfdSize": 204021,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b976cfa47bab",
+   "title": "广州市生活垃圾分类管理条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010163427aa0592c61",
+   "title": "广州市生活垃圾分类管理条例",
+   "gbrq": "2018-04-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2e6e8e466afe4511a4859958cb768621",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d928227dc4e447091e8d0c073b9e66f",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac5a928ec509468c911cbe8c073627a7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e5d18a90872440bf9ad7754243faf713",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "49704f6328894de8afeb471620ef6faf",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f6994b47430a44f28bea3327ecaeb782",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

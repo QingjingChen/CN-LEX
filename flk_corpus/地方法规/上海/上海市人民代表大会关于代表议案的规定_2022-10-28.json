@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181868d68080186928558cb02b1",
+ "ossFile": {
+  "ossWordPath": "prod/20221028/25b6f952831c490f891e2de07c14949a.docx",
+  "ossWordOfdPath": "prod/20221028/25b6f952831c490f891e2de07c14949a.ofd",
+  "ossWordOfdSize": 94065,
+  "ossPdfPath": "prod/20221028/b345e20b36244b64ace39efb7cd6a413.pdf",
+  "ossPdfOfdPath": "prod/20221028/b345e20b36244b64ace39efb7cd6a413.ofd",
+  "ossPdfOfdSize": 757260
+ },
+ "xgwj": [
+  {
+   "bbbs": "52bb7be4d4a84989a7150d708d1588be",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市实施〈中华人民共和国全国人民代表大会和地方各级人民代表大会代表法〉办法》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019ac9c29eb31c82",
+   "title": "上海市人民代表大会关于代表议案的规定",
+   "gbrq": "2025-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181868d68080186928558cb02b1",
+   "title": "上海市人民代表大会关于代表议案的规定",
+   "gbrq": "2022-10-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128492ddd082c",
+   "title": "上海市人民代表大会关于代表议案的规定",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f6e018744d0896107a0",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第一三七号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018744cfd8b70751",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市实施<中华人民共和国全国人民代表大会和地方各级人民代表大会代表法>办法》等3件地方性法规和废止《上海市授予荣誉市民称号规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018744cfed0b0754",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市实施<中华人民共和国全国人民代表大会和地方各级人民代表大会代表法>办法》等3件地方性法规和废止《上海市授予荣誉市民称号规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018744d0995b0764",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市实施《中华人民共和国全国人民代表大会和地方各级人民代表大会代表法》办法〉等3件地方性法规和废止〈上海市授予荣誉市民称号规定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018744d0aa673dc4",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改〈上海市实施《中华人民共和国全国人民代表大会和地方各级人民代表大会代表法》办法〉等3件地方性法规和废止〈上海市授予荣誉市民称号规定〉的决定（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2022-10-28",
+ "sxrq": "2022-10-28",
+ "title": "上海市人民代表大会关于代表议案的规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

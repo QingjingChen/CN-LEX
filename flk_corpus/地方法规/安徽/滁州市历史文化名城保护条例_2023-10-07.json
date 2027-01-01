@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818b81a500018b82d166a20a62",
+ "ossFile": {
+  "ossWordPath": "prod/20231007/293f598899ef4fad8439ffcb9d88df0b.docx",
+  "ossWordOfdPath": "prod/20231007/293f598899ef4fad8439ffcb9d88df0b.ofd",
+  "ossWordOfdSize": 143378,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018ba40907fa18ad",
+   "title": "滁州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018ba408dcf618a6",
+   "title": "关于批准《滁州市历史文化名城保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba408f57e40c8",
+   "title": "关于《滁州市历史文化名城保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018ba408e8c618a8",
+   "title": "滁州市历史文化名城保护条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba409143c40a9",
+   "title": "审查意见的报告-滁州市历史文化名城保护条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滁州市人民代表大会常务委员会",
+ "gbrq": "2023-10-07",
+ "sxrq": "2024-01-01",
+ "title": "滁州市历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

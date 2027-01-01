@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8080816ecb2302016eceec6d900bbf",
+ "ossFile": {
+  "ossWordPath": "prod/20171024/7c7820414f72423893dec3893a5de98d.docx",
+  "ossWordOfdPath": "prod/20171024/7c7820414f72423893dec3893a5de98d.ofd",
+  "ossWordOfdSize": 213088,
+  "ossPdfPath": "prod/20171024/1d84f9238f054b69835fe3fa6f1c8b24.pdf",
+  "ossPdfOfdPath": "prod/20171024/1d84f9238f054b69835fe3fa6f1c8b24.ofd",
+  "ossPdfOfdSize": 6987619
+ },
+ "xgwj": [
+  {
+   "bbbs": "07a366eff47b49ac9da4ad1e9f1bf871",
+   "title": "沈阳市人民代表大会常务委员会关于修改《沈阳市水污染防治条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a094e4af1675dd",
+   "title": "沈阳市城市市容和环境卫生管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eceec6d900bbf",
+   "title": "沈阳市城市市容和环境卫生管理条例",
+   "gbrq": "2017-10-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287f44a63975",
+   "title": "沈阳市城市市容和环境卫生管理条例",
+   "gbrq": "2016-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "083e566e359640d3bdf651fd2e776f65",
+   "title": "沈阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d460136537d7468892fe647827878a34",
+   "title": "关于修改《沈阳市城市道路管理条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "19a8b135001e4147acce73fb3bb40877",
+   "title": "沈阳市人民代表大会常务委员会关于修改《沈阳市城市道路管理条例》等三部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a22e23a1dba4e6983e088b985a89f80",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f0cccf720957413cb1bb9da0e66061d1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "沈阳市人民代表大会常务委员会",
+ "gbrq": "2017-10-24",
+ "sxrq": "2017-12-01",
+ "title": "沈阳市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

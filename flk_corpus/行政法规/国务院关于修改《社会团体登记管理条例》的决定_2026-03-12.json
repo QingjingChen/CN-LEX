@@ -1,0 +1,45 @@
+{
+ "bbbs": "4788f3dea6bd41bb8da0fbe3befe248f",
+ "ossFile": {
+  "ossWordPath": "prod/20260312/108b4e77faf54ec481e3923ceb4faa17.docx",
+  "ossWordOfdPath": "prod/20260312/108b4e77faf54ec481e3923ceb4faa17.ofd",
+  "ossWordOfdSize": 48429,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "445a5a8e9018425ea4149e873a4c7ccc",
+   "title": "中华人民共和国国务院令第832号",
+   "titleHighLight": null,
+   "busiType": "国务院令",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "eca6691469144b009064d51186c80258",
+   "title": "其他",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816f3cbb3c016f40eed27f0c19",
+   "title": "社会团体登记管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "国务院",
+ "gbrq": "2026-03-12",
+ "sxrq": "2026-03-12",
+ "title": "国务院关于修改《社会团体登记管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

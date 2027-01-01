@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612881c2ac3ae8",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/b680ee6f6aca4f8d8cf4476a4d7b5da9.docx",
+  "ossWordOfdPath": "prod/19700101/b680ee6f6aca4f8d8cf4476a4d7b5da9.ofd",
+  "ossWordOfdSize": 149029,
+  "ossPdfPath": "prod/19700101/7345ec62f170491f94dffcdbabf7046c.pdf",
+  "ossPdfOfdPath": "prod/19700101/7345ec62f170491f94dffcdbabf7046c.ofd",
+  "ossPdfOfdSize": 330354
+ },
+ "xgwj": [
+  {
+   "bbbs": "445f3f28f1f84d78924b96054ae2ca67",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省饮用水水源保护管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d7604393e40",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819e48b44c019ed9a49ca04f78",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": "2019-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612881c2ac3ae8",
+   "title": "四川省饮用水水源保护管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "四川省饮用水水源保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

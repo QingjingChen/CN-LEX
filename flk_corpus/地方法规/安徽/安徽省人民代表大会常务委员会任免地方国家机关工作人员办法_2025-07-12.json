@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819878641401987e3e78122cff",
+ "ossFile": {
+  "ossWordPath": "prod/20250712/575152886e054e9f9b7de1360db0d2b1.docx",
+  "ossWordOfdPath": "prod/20250712/575152886e054e9f9b7de1360db0d2b1.ofd",
+  "ossWordOfdSize": 99815,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819878641401987e3e78122cff",
+   "title": "安徽省人民代表大会常务委员会任免地方国家机关工作人员办法",
+   "gbrq": "2025-07-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128363a177614",
+   "title": "安徽省人民代表大会常务委员会任免地方国家机关工作人员办法",
+   "gbrq": "2012-12-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01995feebfd76225",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01995feeb9b26220",
+   "title": "关于《安徽省人民代表大会常务委员会任免地方国家机关工作人员办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301995feeb3e7614e",
+   "title": "关于《安徽省人民代表大会常务委员会任免地方国家机关工作人员办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2025-07-12",
+ "sxrq": "2025-08-01",
+ "title": "安徽省人民代表大会常务委员会任免地方国家机关工作人员办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

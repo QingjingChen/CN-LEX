@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819150444501916932dc9e30b0",
+ "ossFile": {
+  "ossWordPath": "prod/20240809/f1f895c5141f42ef982866b401573058.docx",
+  "ossWordOfdPath": "prod/20240809/f1f895c5141f42ef982866b401573058.ofd",
+  "ossWordOfdSize": 175713,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019eca42d3f97403",
+   "title": "邯郸市城市更新条例",
+   "gbrq": "2026-06-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150444501916932dc9e30b0",
+   "title": "邯郸市城市更新条例",
+   "gbrq": "2024-08-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191c513713976de",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c5135c2a76d4",
+   "title": "关于批准《邯郸市城市更新条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c5136b7876da",
+   "title": "关于《邯郸市城市更新条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c513651d76d6",
+   "title": "关于《邯郸市城市更新条例》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2024-08-09",
+ "sxrq": "2024-09-01",
+ "title": "邯郸市城市更新条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebefc9d573a67",
+ "ossFile": {
+  "ossWordPath": "prod/20190905/1cc37a4b842d48aba36591ba11e19d73.docx",
+  "ossWordOfdPath": "prod/20190905/1cc37a4b842d48aba36591ba11e19d73.ofd",
+  "ossWordOfdSize": 151850,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283644017d30f9f73c171f",
+   "title": "深圳经济特区政府投资项目管理条例",
+   "gbrq": "2021-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebefc9d573a67",
+   "title": "深圳经济特区政府投资项目管理条例",
+   "gbrq": "2019-09-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9617a3e4901618279d0600029",
+   "title": "深圳经济特区政府投资项目管理条例",
+   "gbrq": "2018-01-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128185ce05910",
+   "title": "深圳经济特区政府投资项目管理条例",
+   "gbrq": "2014-08-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d0196531f966027fb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0196531f16ec27ea",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196531f81ce26e7",
+   "title": "关于提请审议《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》的议案、说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196531f6e9b26e5",
+   "title": "关于《〈深圳经济特区人才工作条例〉等二十九项法规的修正案(草案)》和《〈深圳市市、区人民代表大会常务委员会执法检查条例〉等六项法规的修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-09-05",
+ "sxrq": "2019-09-05",
+ "title": "深圳经济特区政府投资项目管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818364d90301840cb71b5f7e9c",
+ "ossFile": {
+  "ossWordPath": "prod/20220929/4f3b49c7d6d84d98a65374dfd813b4d1.docx",
+  "ossWordOfdPath": "prod/20220929/4f3b49c7d6d84d98a65374dfd813b4d1.ofd",
+  "ossWordOfdSize": 148714,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818412572101842b89bd4e1027",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b89a1b610c3",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b89cabc10cd",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181841250d101842b89d8c210cf",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-09-29",
+ "sxrq": "2022-11-01",
+ "title": "湖北省人民代表大会专门委员会工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

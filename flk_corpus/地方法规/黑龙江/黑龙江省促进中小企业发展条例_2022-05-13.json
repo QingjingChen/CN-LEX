@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818180e0a6130180f3ce82dd272b",
+ "ossFile": {
+  "ossWordPath": "prod/20220513/687ab1b5cdd44961810bdbe91122449c.docx",
+  "ossWordOfdPath": "prod/20220513/687ab1b5cdd44961810bdbe91122449c.ofd",
+  "ossWordOfdSize": 209195,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "214645238b5847c59cd52588b8eacee8",
+   "title": "黑龙江省人民代表大会常务委员会关于修改、废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff392019be9a592ec4d23",
+   "title": "黑龙江省促进中小企业发展条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818180e0a6130180f3ce82dd272b",
+   "title": "黑龙江省促进中小企业发展条例",
+   "gbrq": "2022-05-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c5130181467fe07e0bfd",
+   "title": "公告第49号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c5130181467fbaf10bf7",
+   "title": "黑龙江省促进中小企业发展条例（草案）说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c1350181467fa53a0c01",
+   "title": "中小企业修改情况的汇告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b0181467f8cf40c16",
+   "title": "黑龙江省促进中小企业发展条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2022-05-13",
+ "sxrq": "2022-05-13",
+ "title": "黑龙江省促进中小企业发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

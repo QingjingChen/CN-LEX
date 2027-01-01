@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817b63b895017b8146fc846be9",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/0fdd2be0f4fb441b9847072b75cecab0.doc",
+  "ossWordOfdPath": "prod/20210527/0fdd2be0f4fb441b9847072b75cecab0.ofd",
+  "ossWordOfdSize": 131183,
+  "ossPdfPath": "prod/20210527/0d6a0a1ef2cf419fbf08924232fb165c.pdf",
+  "ossPdfOfdPath": "prod/20210527/0d6a0a1ef2cf419fbf08924232fb165c.ofd",
+  "ossPdfOfdSize": 296177
+ },
+ "xgwj": [
+  {
+   "bbbs": "f4f8b76e9f0f4984ad3e56cd96d94723",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区大青山国家级自然保护区条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019ed8c4c7c82207",
+   "title": "内蒙古自治区大青山国家级自然保护区条例",
+   "gbrq": "2026-05-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b63b895017b8146fc846be9",
+   "title": "内蒙古自治区大青山国家级自然保护区条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d797031690",
+   "title": "内蒙古自治区大青山国家级自然保护区条例",
+   "gbrq": "2013-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817bb8f81a017bbf00fb8f0640",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f4fb017bbf0107c905c5",
+   "title": "4件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f727017bbf0101f505dd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bb8f4fb017bbf01054305c1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "内蒙古自治区大青山国家级自然保护区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

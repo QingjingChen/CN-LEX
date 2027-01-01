@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818182257d32018262b8c0f1330c",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/4cb1c6abb21a43878ea7118b3e942b37.doc",
+  "ossWordOfdPath": "prod/20220728/4cb1c6abb21a43878ea7118b3e942b37.ofd",
+  "ossWordOfdSize": 166160,
+  "ossPdfPath": "prod/20220728/7bc4784fe8a240c498661f3bf5617761.pdf",
+  "ossPdfOfdPath": "prod/20220728/7bc4784fe8a240c498661f3bf5617761.ofd",
+  "ossPdfOfdSize": 687380
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181826807490182a06832551331",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826807490182a067ecd41329",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb50182a06852782b55",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "云南省预算审查监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

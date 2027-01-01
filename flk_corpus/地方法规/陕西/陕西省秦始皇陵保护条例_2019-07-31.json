@@ -1,0 +1,78 @@
+{
+ "bbbs": "ff808081736bb19d017434bb5eed7ff9",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/c6a7ceffce7d4caca850615f43682346.doc",
+  "ossWordOfdPath": "prod/20190731/c6a7ceffce7d4caca850615f43682346.ofd",
+  "ossWordOfdSize": 119083,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60f1037c033744598896fb331857f371",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省渭河保护条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15dd25c927a65",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a1cf04ce01a1ec98d0fe7226",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017434bb5eed7ff9",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284708490622",
+   "title": "陕西省秦始皇陵保护条例",
+   "gbrq": "2012-01-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fce846c7b18bc",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fce8481dc18bf",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fce84799d2d46",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省秦始皇陵保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

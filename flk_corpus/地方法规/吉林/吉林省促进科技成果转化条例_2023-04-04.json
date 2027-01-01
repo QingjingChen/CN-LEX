@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818187c29b5001881f2e2a6f5df9",
+ "ossFile": {
+  "ossWordPath": "prod/20230404/e023a51885c54e0e882609be8781c93a.doc",
+  "ossWordOfdPath": "prod/20230404/e023a51885c54e0e882609be8781c93a.ofd",
+  "ossWordOfdSize": 178510,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a9e681c7c83482d89f3ae1693ef8632",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省人才发展条例》等部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29b6e685717f2",
+   "title": "吉林省促进科技成果转化条例",
+   "gbrq": "2026-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b5001881f2e2a6f5df9",
+   "title": "吉林省促进科技成果转化条例",
+   "gbrq": "2023-04-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128418f63010c",
+   "title": "吉林省促进科技成果转化条例",
+   "gbrq": "2001-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01886bf8bea634ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886bf8abed34ec",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201886bf8991833fa",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886bf884e034e8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-04-04",
+ "sxrq": "2023-05-04",
+ "title": "吉林省促进科技成果转化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

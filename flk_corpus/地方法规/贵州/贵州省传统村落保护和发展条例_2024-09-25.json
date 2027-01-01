@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181927f12760192b3239dea1986",
+ "ossFile": {
+  "ossWordPath": "prod/20240925/815d909b84104e258dec15420d4a5111.docx",
+  "ossWordOfdPath": "prod/20240925/815d909b84104e258dec15420d4a5111.ofd",
+  "ossWordOfdSize": 162045,
+  "ossPdfPath": "prod/20240925/f0eac08c1f884cc28f55ef6b6a4ad5d5.pdf",
+  "ossPdfOfdPath": "prod/20240925/f0eac08c1f884cc28f55ef6b6a4ad5d5.ofd",
+  "ossPdfOfdSize": 339474
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05aef128c5fb6",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760192b3239dea1986",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2024-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282b1a386e11",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2017-08-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192bd847b5424d8",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192cd180ef9303f",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省保健用品管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bd848d8824da",
+   "title": "贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192bd84a04024dd",
+   "title": "关于贵州省人民代表大会常务委员会关于修改贵州省保健用品管理条例等地方性法规部分条款的决定的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-09-25",
+ "sxrq": "2024-10-01",
+ "title": "贵州省传统村落保护和发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

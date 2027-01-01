@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817a388fca017a5fe61cd32456",
+ "ossFile": {
+  "ossWordPath": "prod/20210604/f5110e4c17c04c4a8df95c9101646a0b.doc",
+  "ossWordOfdPath": "prod/20210604/f5110e4c17c04c4a8df95c9101646a0b.ofd",
+  "ossWordOfdSize": 204706,
+  "ossPdfPath": "prod/20210604/472d757f5cb34a38967bd1d8e4134287.pdf",
+  "ossPdfOfdPath": "prod/20210604/472d757f5cb34a38967bd1d8e4134287.ofd",
+  "ossPdfOfdSize": 3282435
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a388fca017a5fe61cd32456",
+   "title": "杭州市文明行为促进条例",
+   "gbrq": "2021-06-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fd3e203e45",
+   "title": "杭州市文明行为促进条例",
+   "gbrq": "2016-01-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a861f5a017a8ff1962912d2",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a8ff197ab12d6",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dc2cf7bec1edf",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a8ff18f891286",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a8ff192bb128c",
+   "title": "杭州市人民代表大会常务委员会关于修改《杭州市文明行为促进条例》的决定(说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a8ff191351288",
+   "title": "关于《宁波市国土空间规划条例》等九件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2021-06-04",
+ "sxrq": "2021-07-01",
+ "title": "杭州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

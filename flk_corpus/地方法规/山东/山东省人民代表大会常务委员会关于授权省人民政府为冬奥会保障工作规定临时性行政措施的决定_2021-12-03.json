@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8081817e00906b017e0a2942b92360",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/77380bc9c96b40ed988dbae5f373625b.docx",
+  "ossWordOfdPath": "prod/20211203/77380bc9c96b40ed988dbae5f373625b.ofd",
+  "ossWordOfdSize": 37708,
+  "ossPdfPath": "prod/20211203/f600352fa452413083574a58c7ae959f.pdf",
+  "ossPdfOfdPath": "prod/20211203/f600352fa452413083574a58c7ae959f.ofd",
+  "ossPdfOfdSize": 204751
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e2e7048f74137",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2e7058e6413f",
+   "title": "关于《山东省人民代表大会常务委员会关于授权省人民政府为冬奥会保障工作规定临时性行政措施的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-01-28",
+ "title": "山东省人民代表大会常务委员会关于授权省人民政府为冬奥会保障工作规定临时性行政措施的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

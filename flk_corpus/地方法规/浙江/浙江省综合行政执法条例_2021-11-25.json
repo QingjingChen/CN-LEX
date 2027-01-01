@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081817d9e2664017da39736a22127",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/752f52ca272f40259641ce158ae5b8f1.docx",
+  "ossWordOfdPath": "prod/20211125/752f52ca272f40259641ce158ae5b8f1.ofd",
+  "ossWordOfdSize": 128656,
+  "ossPdfPath": "prod/20211125/4fbea20e9e244dfd903f6e965198b0ea.pdf",
+  "ossPdfOfdPath": "prod/20211125/4fbea20e9e244dfd903f6e965198b0ea.ofd",
+  "ossPdfOfdSize": 2130322
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017de169a300310b",
+   "title": "浙江省综合行政执法条例(公告)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de169972d2fe7",
+   "title": "关于《浙江省综合行政执法条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017de16990902fe5",
+   "title": "关于《浙江省综合行政执法条例（草案）》 审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2022-01-01",
+ "title": "浙江省综合行政执法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

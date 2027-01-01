@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181842c261c018534b7a0763d5d",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/e0eb6045216f495eb34f707198ea811b.doc",
+  "ossWordOfdPath": "prod/20220928/e0eb6045216f495eb34f707198ea811b.ofd",
+  "ossWordOfdSize": 150974,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c261c018534b7a0763d5d",
+   "title": "内蒙古自治区城镇供热条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b63b935017b7b5838ac7c09",
+   "title": "内蒙古自治区城镇供热条例",
+   "gbrq": "2020-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e94e2a28a7",
+   "title": "内蒙古自治区城镇供热条例",
+   "gbrq": "2011-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818648dfdd01864a46a43a0129",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a46b333012b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a46d1800132",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818648dfdd01864a46c289012e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-10-15",
+ "title": "内蒙古自治区城镇供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

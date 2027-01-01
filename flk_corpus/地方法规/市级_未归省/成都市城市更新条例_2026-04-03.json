@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819cf9f588019db93463434d14",
+ "ossFile": {
+  "ossWordPath": "prod/20260403/cf1dbb1cfa21468295a39cc4dbf7b5d7.docx",
+  "ossWordOfdPath": "prod/20260403/cf1dbb1cfa21468295a39cc4dbf7b5d7.ofd",
+  "ossWordOfdSize": 161980,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9b9ed3471c8b4d6b9babc81b5262decc",
+   "title": "成都市第十八届人民代表大会常务委员会公告（第35号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3594049754634892ae2d40fd99a34648",
+   "title": "关于批准《成都市城市更新条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "556c3f42b3d4426ba5b89b6e79111091",
+   "title": "关于《成都市城市更新条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "30483d9b617443bb923db3eef0588f5d",
+   "title": "关于《成都市城市更新条例》审查结果的报告 ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-04-03",
+ "sxrq": "2026-06-01",
+ "title": "成都市城市更新条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

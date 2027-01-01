@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818186266fdc01862ef624fb2471",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/31f4408ea00047089e9823a63f56a90a.docx",
+  "ossWordOfdPath": "prod/20221201/31f4408ea00047089e9823a63f56a90a.ofd",
+  "ossWordOfdSize": 176798,
+  "ossPdfPath": "prod/20221201/9e214b3d13d14e779c6f5ebb0de5d6ef.pdf",
+  "ossPdfOfdPath": "prod/20221201/9e214b3d13d14e779c6f5ebb0de5d6ef.ofd",
+  "ossPdfOfdSize": 956169
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186266fdc01862ef624fb2471",
+   "title": "贵州省信息基础设施条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127de94a51d5d",
+   "title": "贵州省信息基础设施条例",
+   "gbrq": "2014-03-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc14018677977747057b",
+   "title": "关于《贵州省信息基础设施条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc1401867797a07f0580",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省信息基础设施条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01867797d24f05a3",
+   "title": "关于《贵州省信息基础设施条例（修订草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01867797c22705a2",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省信息基础设施条例（修订草案三次审议修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab01867797b23105a0",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省信息基础设施条例（修订草案二次审议修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-03-01",
+ "title": "贵州省信息基础设施条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

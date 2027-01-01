@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0e07fe21515",
+ "ossFile": {
+  "ossWordPath": "prod/20190122/d8152ef5915a43a6b5f53f044bdb1bf6.docx",
+  "ossWordOfdPath": "prod/20190122/d8152ef5915a43a6b5f53f044bdb1bf6.ofd",
+  "ossWordOfdSize": 166590,
+  "ossPdfPath": "prod/20190122/840478023ff049eda848bf596f17380f.PDF",
+  "ossPdfOfdPath": "prod/20190122/840478023ff049eda848bf596f17380f.ofd",
+  "ossPdfOfdSize": 5301784
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017eed4261f6220b",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601930955368c5fd9",
+   "title": "郑州市城市园林绿化条例",
+   "gbrq": "2024-10-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b2546017ed8cc562c08d7",
+   "title": "郑州市城市园林绿化条例",
+   "gbrq": "2022-01-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0e07fe21515",
+   "title": "郑州市城市园林绿化条例",
+   "gbrq": "2019-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127d8071d1700",
+   "title": "郑州市城市园林绿化条例",
+   "gbrq": "2012-08-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2019-01-22",
+ "sxrq": "2019-01-22",
+ "title": "郑州市城市园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

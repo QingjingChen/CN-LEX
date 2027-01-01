@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff808181927f09310192e55635136ed0",
+ "ossFile": {
+  "ossWordPath": "prod/20241009/b2120ba8f3134cac9b5102d6bfae99d1.docx",
+  "ossWordOfdPath": "prod/20241009/b2120ba8f3134cac9b5102d6bfae99d1.ofd",
+  "ossWordOfdSize": 123760,
+  "ossPdfPath": "prod/20241009/cd830ead2e8447999519ce7f278cb95a.pdf",
+  "ossPdfOfdPath": "prod/20241009/cd830ead2e8447999519ce7f278cb95a.ofd",
+  "ossPdfOfdSize": 6008332
+ },
+ "xgwj": [
+  {
+   "bbbs": "d62c8220cfe84e1c8aab68ad1cfccb91",
+   "title": "萍乡市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a1edbd25e01d27",
+   "title": "萍乡市山口岩水库饮用水水源保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192e55635136ed0",
+   "title": "萍乡市山口岩水库饮用水水源保护条例",
+   "gbrq": "2024-10-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192ff55472f5914",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff552c965a4d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff553ced5a59",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff55375e5a54",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff5532be5a50",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff554c815919",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff55519d591c",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "萍乡市人民代表大会常务委员会",
+ "gbrq": "2024-10-09",
+ "sxrq": "2025-01-01",
+ "title": "萍乡市山口岩水库饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

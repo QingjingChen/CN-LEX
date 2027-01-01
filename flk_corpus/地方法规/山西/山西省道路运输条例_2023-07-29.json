@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818a1cb709018a62d13a8d4ff8",
+ "ossFile": {
+  "ossWordPath": "prod/20230729/5aa91807a77a49ca86eac64c93ec04a7.docx",
+  "ossWordOfdPath": "prod/20230729/5aa91807a77a49ca86eac64c93ec04a7.ofd",
+  "ossWordOfdSize": 158299,
+  "ossPdfPath": "prod/20230729/7af6bcbf578543f7ab68679b64cf6530.pdf",
+  "ossPdfOfdPath": "prod/20230729/7af6bcbf578543f7ab68679b64cf6530.ofd",
+  "ossPdfOfdSize": 3106554
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb709018a62d13a8d4ff8",
+   "title": "山西省道路运输条例",
+   "gbrq": "2023-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5fee80172bfd855cf04cc",
+   "title": "山西省道路运输条例",
+   "gbrq": "2019-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612868b291275a",
+   "title": "山西省道路运输条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018dbfc89372066f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc8784b0664",
+   "title": "关于《山西省道路运输条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc873030663",
+   "title": "关于《山西省道路运输条例（修订草案)》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018dbfc89ba20668",
+   "title": "山西省人大财政经济委员会关于《山西省道路运输条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-07-29",
+ "sxrq": "2023-11-01",
+ "title": "山西省道路运输条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

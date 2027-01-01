@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612884339d3c65",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/a55b1bb81acc4686a909cd93180d6ac6.doc",
+  "ossWordOfdPath": "prod/19700101/a55b1bb81acc4686a909cd93180d6ac6.ofd",
+  "ossWordOfdSize": 137637,
+  "ossPdfPath": "prod/19700101/8166a3c2b4bc4fd5b9a8915ba7c9875c.pdf",
+  "ossPdfOfdPath": "prod/19700101/8166a3c2b4bc4fd5b9a8915ba7c9875c.ofd",
+  "ossPdfOfdSize": 1735284
+ },
+ "xgwj": [
+  {
+   "bbbs": "48885877133e411ea91b6b35fd0728a9",
+   "title": "包头市人民代表大会常务委员会关于修改《包头市水土保持条例》等3件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150458d019192c9ada11888",
+   "title": "包头市河道管理条例",
+   "gbrq": "2024-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612884339d3c65",
+   "title": "包头市河道管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "包头市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "包头市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

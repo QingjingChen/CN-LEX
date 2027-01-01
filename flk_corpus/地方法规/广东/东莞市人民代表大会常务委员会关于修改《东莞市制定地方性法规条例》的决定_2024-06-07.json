@@ -1,0 +1,69 @@
+{
+ "bbbs": "395c2beedb944107b25983142ec478a3",
+ "ossFile": {
+  "ossWordPath": "prod/20240607/378f4c5a6847442e8f54792144d69755.docx",
+  "ossWordOfdPath": "prod/20240607/378f4c5a6847442e8f54792144d69755.ofd",
+  "ossWordOfdSize": 124010,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923ebb809f2d39",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923ebb36a83058",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923ebb5c122d35",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923ebb49892d32",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923ebb930b3067",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f0fcf830c2",
+   "title": "东莞市制定地方性法规条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2024-06-07",
+ "sxrq": "2024-06-07",
+ "title": "东莞市人民代表大会常务委员会关于修改《东莞市制定地方性法规条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

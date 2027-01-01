@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808081777d0c940177c9f1a6bf4b6c",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/93821920bdd34cd28f3c36cb7042af53.doc",
+  "ossWordOfdPath": "prod/20210122/93821920bdd34cd28f3c36cb7042af53.ofd",
+  "ossWordOfdSize": 129015,
+  "ossPdfPath": "prod/20210122/f6090717d2584ca09b8243b3e8a65d4f.pdf",
+  "ossPdfOfdPath": "prod/20210122/f6090717d2584ca09b8243b3e8a65d4f.ofd",
+  "ossPdfOfdSize": 608389
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d0c940177c9f1a6bf4b6c",
+   "title": "湖北省人民代表大会常务委员会议事规则",
+   "gbrq": "2021-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285925b01887",
+   "title": "湖北省人民代表大会常务委员会议事规则",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234d9ee018248e967ca0968",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248e975d70974",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb5018248e98db90978",
+   "title": "湖北省人民代表大会常务委员会关于修改《湖北省人民代表大会常务委员会议事规则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248e929920962",
+   "title": "关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018248e90a0a292c",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234d9ee018248e9a668096e",
+   "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《湖北省人民代表大会常务委员会关于修改〈湖北省人民代表大会常务委员会议事规则〉的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省人民代表大会常务委员会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

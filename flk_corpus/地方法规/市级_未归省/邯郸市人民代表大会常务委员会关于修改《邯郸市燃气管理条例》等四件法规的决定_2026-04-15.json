@@ -1,0 +1,81 @@
+{
+ "bbbs": "146fb49e7ae24e1fafbbe8c8fab7e806",
+ "ossFile": {
+  "ossWordPath": "prod/20260415/17e54e8c5db1490293372a64d19fa652.docx",
+  "ossWordOfdPath": "prod/20260415/17e54e8c5db1490293372a64d19fa652.ofd",
+  "ossWordOfdSize": 220415,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "23c626eea17c4d4bab1b176c89c0ea82",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "145ce558bbd64b4aab740a5f545d67e3",
+   "title": "关于批准《邯郸市人民代表大会常务委员会关于修改〈邯郸市燃气管理条例〉等四件法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad58f014f950472c84f2322162f62059",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市燃气管理条例》等四件法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "987b62998de2479d907567f8f34c51af",
+   "title": "关于《邯郸市人民代表大会常务委员会关于修改〈邯郸市燃气管理条例〉等四件法规的决定》初步审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "05815b573602401490c59ea1c307ebcd",
+   "title": "关于本次常委会会议拟通过、批准的地方性法规修改意见、审议结果和审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb6a291f86016bc0fb908d2e37",
+   "title": "邯郸市燃气管理条例"
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7b077f0039",
+   "title": "邯郸市气象灾害防御条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281866f3591c",
+   "title": "邯郸市妇女权益保障条例"
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f499e8dd0009b",
+   "title": "邯郸市居住证条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2026-04-15",
+ "sxrq": "2026-04-15",
+ "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市燃气管理条例》等四件法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

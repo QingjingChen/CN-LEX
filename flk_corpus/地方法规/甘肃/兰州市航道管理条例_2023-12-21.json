@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818d0c93b6018d113af81b19f8",
+ "ossFile": {
+  "ossWordPath": "prod/20231221/5e476c3acc6046fd8421e1fd89d5d39a.docx",
+  "ossWordOfdPath": "prod/20231221/5e476c3acc6046fd8421e1fd89d5d39a.ofd",
+  "ossWordOfdSize": 127206,
+  "ossPdfPath": "prod/20231221/e259524b71724b70b3395aafb07d3275.pdf",
+  "ossPdfOfdPath": "prod/20231221/e259524b71724b70b3395aafb07d3275.ofd",
+  "ossPdfOfdSize": 2494549
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c93b6018d113af81b19f8",
+   "title": "兰州市航道管理条例",
+   "gbrq": "2023-12-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280320de44c8",
+   "title": "兰州市航道管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d4f99e4e01c06",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d55056bd449ad",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f99d0633f73",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f99d98e3f74",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d4f99d74d3d09",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f99ec193f7c",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2023-12-21",
+ "sxrq": "2024-01-01",
+ "title": "兰州市航道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

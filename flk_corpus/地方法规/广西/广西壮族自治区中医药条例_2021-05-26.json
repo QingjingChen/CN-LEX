@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818179faa362017a176a4cd80f48",
+ "ossFile": {
+  "ossWordPath": "prod/20210526/84db2a513ae849e08f20928ca080e7e2.docx",
+  "ossWordOfdPath": "prod/20210526/84db2a513ae849e08f20928ca080e7e2.ofd",
+  "ossWordOfdSize": 187284,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a38ae8eaf0599",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a38ae940b04f8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a38ae95e80581",
+   "title": "修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a38ae974f05a4",
+   "title": "审议报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a38ae9a670501",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2021-05-26",
+ "sxrq": "2021-07-01",
+ "title": "广西壮族自治区中医药条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

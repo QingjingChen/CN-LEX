@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c46fcc5019c547b132a539e",
+ "ossFile": {
+  "ossWordPath": "prod/20260125/c7f41b9ea77849eeb16501fa006e9ec2.docx",
+  "ossWordOfdPath": "prod/20260125/c7f41b9ea77849eeb16501fa006e9ec2.ofd",
+  "ossWordOfdSize": 165658,
+  "ossPdfPath": "prod/20260125/1808338a5eac44d99ca3ca4c2f2cf94d.pdf",
+  "ossPdfOfdPath": "prod/20260125/1808338a5eac44d99ca3ca4c2f2cf94d.ofd",
+  "ossPdfOfdSize": 301851
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4f8fbf58d52f44beae6f09b9e5010e9b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f547ecb247f84e87a541ed06de51f20f",
+   "title": "关于《福建省反间谍工作条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e5ce5a64beb54d8c8aac21726fc908f2",
+   "title": "关于《福建省反间谍工作条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "56565e91cc0f4479b1c8bb9c95b90e83",
+   "title": "关于《福建省反间谍工作条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a963d892a06347bc980f0d99c0d7135f",
+   "title": "关于《福建省反间谍工作条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-01-25",
+ "sxrq": "2026-05-01",
+ "title": "福建省反间谍工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54a6401a046c47c8b2887",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/7308cf01033745bc818b92a21363b98b.docx",
+  "ossWordOfdPath": "prod/20260724/7308cf01033745bc818b92a21363b98b.ofd",
+  "ossWordOfdSize": 151858,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a046c47c8b2887",
+   "title": "福建省农业生态环境保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf05e0363b2e",
+   "title": "福建省农业生态环境保护条例",
+   "gbrq": "2018-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128684aeb26fb",
+   "title": "福建省农业生态环境保护条例",
+   "gbrq": "2010-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "646ed5b501094e188a1800e8d29de4ef",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61a4e31d867440f393a4c22422279509",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省生态环境保护条例》等十五项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed7c29f8bb104441a619c6b1557e5a42",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "278b71c95cc241158d9d9a397e54dc6a",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c59c3fee71f4419686c2fd3dd0ea54e6",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "福建省农业生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

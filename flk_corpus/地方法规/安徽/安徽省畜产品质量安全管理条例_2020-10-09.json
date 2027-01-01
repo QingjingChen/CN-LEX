@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808081752b7d4301760759728f3655",
+ "ossFile": {
+  "ossWordPath": "prod/20201009/954e4e8049884e4bb1b8f9539f39dac3.docx",
+  "ossWordOfdPath": "prod/20201009/954e4e8049884e4bb1b8f9539f39dac3.ofd",
+  "ossWordOfdSize": 132701,
+  "ossPdfPath": "prod/20201009/2b98c7e49c664510a59e860bd6782696.pdf",
+  "ossPdfOfdPath": "prod/20201009/2b98c7e49c664510a59e860bd6782696.ofd",
+  "ossPdfOfdSize": 318542
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301760759728f3655",
+   "title": "安徽省畜产品质量安全管理条例",
+   "gbrq": "2020-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec05c4e397991",
+   "title": "安徽省畜产品质量安全管理条例",
+   "gbrq": "2017-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d59e90149b",
+   "title": "安徽省畜产品质量安全管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018fbee359b15ad2",
+   "title": "公告36",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fc99f221d59f8",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省农产品质量安全条例》等法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbee330e85acf",
+   "title": "《关于修改〈安徽省农产品质量安全条例〉等法规的决定（草案）》有关说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbee31b175271",
+   "title": "关于修改《〈安徽省农产品质量安全条例〉等法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbee306fc526f",
+   "title": "《关于修改〈安徽省农产品质量安全条例〉等法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-10-09",
+ "sxrq": "2020-11-01",
+ "title": "安徽省畜产品质量安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

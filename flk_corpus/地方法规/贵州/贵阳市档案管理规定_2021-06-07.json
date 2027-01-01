@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818364da140183c9d13fdd797c",
+ "ossFile": {
+  "ossWordPath": "prod/20210607/99c15e974c5b4ecdbb9bc3815a6c0780.docx",
+  "ossWordOfdPath": "prod/20210607/99c15e974c5b4ecdbb9bc3815a6c0780.ofd",
+  "ossWordOfdSize": 98709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364da140183c9d13fdd797c",
+   "title": "贵阳市档案管理规定",
+   "gbrq": "2021-06-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0799e707ec5",
+   "title": "贵阳市档案管理规定",
+   "gbrq": "2017-06-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128893cf84024",
+   "title": "贵阳市档案管理规定",
+   "gbrq": "2004-06-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fac050184c1a973060ffc",
+   "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184c1a8414e0fe7",
+   "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fac050184c1a93f450ff4",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184c1a9538d0fd1",
+   "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184c1a962580f60",
+   "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-07",
+ "sxrq": "2021-06-07",
+ "title": "贵阳市档案管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

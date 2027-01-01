@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80808172b5f6e30172ca5564ea0ad1",
+ "ossFile": {
+  "ossWordPath": "prod/20200430/21f27dbb569c48c9b6544450caac2355.docx",
+  "ossWordOfdPath": "prod/20200430/21f27dbb569c48c9b6544450caac2355.ofd",
+  "ossWordOfdSize": 138163,
+  "ossPdfPath": "prod/20200430/4f423066c88c417dadae483ac7523d99.pdf",
+  "ossPdfOfdPath": "prod/20200430/4f423066c88c417dadae483ac7523d99.ofd",
+  "ossPdfOfdSize": 310504
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06b394db24272",
+   "title": "安徽省村民委员会选举办法",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808172b5f6e30172ca5564ea0ad1",
+   "title": "安徽省村民委员会选举办法",
+   "gbrq": "2020-04-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612841aa820128",
+   "title": "安徽省村民委员会选举办法",
+   "gbrq": "2011-06-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018fbea3dd4f511a",
+   "title": "公告26",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbebab36b519e",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省实施〈中华人民共和国村民委员会组织法〉办法》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbea3b3b75113",
+   "title": "修改三个法规说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbea41ac75120",
+   "title": "修改三个法规的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbea408665957",
+   "title": "修改三部法规审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-04-30",
+ "sxrq": "2020-04-30",
+ "title": "安徽省村民委员会选举办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

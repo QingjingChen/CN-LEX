@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817f0c5d3c017f205f67746612",
+ "ossFile": {
+  "ossWordPath": "prod/20211210/a7ce19ed8c3840cb87adf00651379afd.doc",
+  "ossWordOfdPath": "prod/20211210/a7ce19ed8c3840cb87adf00651379afd.ofd",
+  "ossWordOfdSize": 177560,
+  "ossPdfPath": "prod/20211210/4d7fdccee82d44dc9408e75d03e051d1.pdf",
+  "ossPdfOfdPath": "prod/20211210/4d7fdccee82d44dc9408e75d03e051d1.ofd",
+  "ossPdfOfdSize": 730728
+ },
+ "xgwj": [
+  {
+   "bbbs": "9387821fe580412bbc1b400cfa6f9acb",
+   "title": "抚顺市人民代表大会常务委员会关于修改《抚顺市噪声污染防治条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a262a17f072b82",
+   "title": "抚顺市生活垃圾分类管理条例",
+   "gbrq": "2026-10-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f0c5d3c017f205f67746612",
+   "title": "抚顺市生活垃圾分类管理条例",
+   "gbrq": "2021-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f25f8abaf1c16",
+   "title": "抚顺市生活垃圾分类管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f25f874210004",
+   "title": "抚顺市生活垃圾分类管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f25f88c160008",
+   "title": "抚顺市生活垃圾分类管理条例起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f25f895a81c0f",
+   "title": "抚顺市生活垃圾分类管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f25f87d4c1c0a",
+   "title": "抚顺市生活垃圾分类管理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚顺市人民代表大会常务委员会",
+ "gbrq": "2021-12-10",
+ "sxrq": "2022-05-01",
+ "title": "抚顺市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

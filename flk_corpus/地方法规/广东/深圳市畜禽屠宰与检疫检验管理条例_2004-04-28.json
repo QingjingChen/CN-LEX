@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e579d32487",
+ "ossFile": {
+  "ossWordPath": "prod/20040428/7c4b84c2dce64032a4874fbd1798ab70.docx",
+  "ossWordOfdPath": "prod/20040428/7c4b84c2dce64032a4874fbd1798ab70.ofd",
+  "ossWordOfdSize": 130800,
+  "ossPdfPath": "prod/20040428/18477288fc5e4dbb981daf05790074bd.pdf",
+  "ossPdfOfdPath": "prod/20040428/18477288fc5e4dbb981daf05790074bd.ofd",
+  "ossPdfOfdSize": 171779
+ },
+ "xgwj": [
+  {
+   "bbbs": "542f94be9a09499d8b327fab3798aadd",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市安全管理条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba74201740acd5e7252b7",
+   "title": "深圳市畜禽屠宰与检疫检验管理条例",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e579d32487",
+   "title": "深圳市畜禽屠宰与检疫检验管理条例",
+   "gbrq": "2004-04-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2004-04-28",
+ "sxrq": null,
+ "title": "深圳市畜禽屠宰与检疫检验管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

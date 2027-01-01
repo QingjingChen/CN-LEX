@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181927f093101932ad1eaa20bec",
+ "ossFile": {
+  "ossWordPath": "prod/20241009/79f9d6c370aa4b7b825f6965b26a3896.docx",
+  "ossWordOfdPath": "prod/20241009/79f9d6c370aa4b7b825f6965b26a3896.ofd",
+  "ossWordOfdSize": 109149,
+  "ossPdfPath": "prod/20241009/7cff9d0f65224ce498ffb7ef758ab33a.pdf",
+  "ossPdfOfdPath": "prod/20241009/7cff9d0f65224ce498ffb7ef758ab33a.ofd",
+  "ossPdfOfdSize": 663116
+ },
+ "xgwj": [
+  {
+   "bbbs": "f11855974cbf462e98fb90808152b500",
+   "title": "大连市人民代表大会常务委员会关于废止《大连市粉煤灰综合利用条例》和《大连市机动车排气污染防治条例》两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101932ad1eaa20bec",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": "2024-10-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e18101727e57a4837f91",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": "2020-04-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128018ce2430a",
+   "title": "大连市机动车排气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01933ea5991112c7",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01933ea4f512131e",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01933ea547dc12b7",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01933ea56fb212bf",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01933ea55b241329",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01933ea5ad8e1335",
+   "title": "大连市人民代表大会常务委员会关于修改《大连市环境保护条例》等六件地方性法规的规定审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大连市人民代表大会常务委员会",
+ "gbrq": "2024-10-09",
+ "sxrq": "2024-10-09",
+ "title": "大连市机动车排气污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

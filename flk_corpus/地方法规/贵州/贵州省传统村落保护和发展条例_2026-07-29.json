@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a05aef128c5fb6",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/8f7ed4e8b6ed469c90feb042ea209fb7.docx",
+  "ossWordOfdPath": "prod/20260729/8f7ed4e8b6ed469c90feb042ea209fb7.ofd",
+  "ossWordOfdSize": 166264,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05aef128c5fb6",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f12760192b3239dea1986",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282b1a386e11",
+   "title": "贵州省传统村落保护和发展条例",
+   "gbrq": "2017-08-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d81b80397dac4847826c4697040c984d",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "316f1a1c4718498e89f2c2507eec7997",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3a7c883ad34a41a09a4c29fc7cd86e75",
+   "title": "关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3d4209b6ab9f4adfa8a83e8ba1d1edfb",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于修改〈贵州省生态环境保护条例〉等二十五件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "贵州省传统村落保护和发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817a861f5a017a8f5f4ad6107d",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/4526933a54e9419f9e8e0631970c6c1d.docx",
+  "ossWordOfdPath": "prod/20210331/4526933a54e9419f9e8e0631970c6c1d.ofd",
+  "ossWordOfdSize": 22561,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a862291017a8f5f51a2104c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a861f5a017a8f5f503f1080",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a862291017a8f5f4e911048",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161288ed0fc451d",
+   "title": "甘肃省实施《中华人民共和国煤炭法》办法"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "甘肃省人民代表大会常务委员会关于废止《甘肃省实施〈中华人民共和国煤炭法〉办法》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

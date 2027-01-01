@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819aedd759019b3580269232e3",
+ "ossFile": {
+  "ossWordPath": "prod/20251125/e0fa4d6cca494b30aeafb8b38a6a7857.docx",
+  "ossWordOfdPath": "prod/20251125/e0fa4d6cca494b30aeafb8b38a6a7857.ofd",
+  "ossWordOfdSize": 120246,
+  "ossPdfPath": "prod/20251125/960614bc2010423999ec2cac0269708f.pdf",
+  "ossPdfOfdPath": "prod/20251125/960614bc2010423999ec2cac0269708f.ofd",
+  "ossPdfOfdSize": 2058214
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "5da3b1ca339e4aaeac2a75ceea91b420",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c263f311145e4d9aaef93a8953245004",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市温泉资源保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a6e625bc9d843f1a208469f514db1ca",
+   "title": "关于《威海市温泉保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "48308aaa5a36416d8570100c61a3bcca",
+   "title": "关于《威海市温泉资源保护条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "14ae485b15ca44549c6b14f3a269e8bb",
+   "title": "关于《威海市温泉保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2025-11-25",
+ "sxrq": "2026-01-01",
+ "title": "威海市温泉资源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

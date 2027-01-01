@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818198a7eafa0198f58c44cd7f08",
+ "ossFile": {
+  "ossWordPath": "prod/20250805/9a6bd82c9b6142e4ad1101ff755c40ff.docx",
+  "ossWordOfdPath": "prod/20250805/9a6bd82c9b6142e4ad1101ff755c40ff.ofd",
+  "ossWordOfdSize": 170222,
+  "ossPdfPath": "prod/20250805/2acafca76e2f40b1bf4286a9f42f1016.pdf",
+  "ossPdfOfdPath": "prod/20250805/2acafca76e2f40b1bf4286a9f42f1016.ofd",
+  "ossPdfOfdSize": 4013229
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993d2715044656",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993d26c069464e",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市体育发展条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d26eb72456f",
+   "title": "关于《聊城市体育发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993d26d6a4456b",
+   "title": "关于《聊城市体育发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2025-08-05",
+ "sxrq": "2025-10-01",
+ "title": "聊城市体育发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

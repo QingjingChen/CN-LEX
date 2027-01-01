@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817b52b1b0017b5834360f0dbd",
+ "ossFile": {
+  "ossWordPath": "prod/20201022/e9198d4f046b4c49964f9938e95eec15.doc",
+  "ossWordOfdPath": "prod/20201022/e9198d4f046b4c49964f9938e95eec15.ofd",
+  "ossWordOfdSize": 151984,
+  "ossPdfPath": "prod/20201022/bd931ff891304359aeadd77444f6919d.pdf",
+  "ossPdfOfdPath": "prod/20201022/bd931ff891304359aeadd77444f6919d.ofd",
+  "ossPdfOfdSize": 361519
+ },
+ "xgwj": [
+  {
+   "bbbs": "6dd849468cc24e509cac7f4030bd2d4c",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市节约用水管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a2d716f8d186f",
+   "title": "呼和浩特市节约用水管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182d3e4cf0182d7f54e9f098a",
+   "title": "呼和浩特市节约用水管理条例",
+   "gbrq": "2022-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b52b1b0017b5834360f0dbd",
+   "title": "呼和浩特市节约用水管理条例",
+   "gbrq": "2020-10-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282be8466ef1",
+   "title": "呼和浩特市节约用水管理条例",
+   "gbrq": "2003-04-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d30aed37228bb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d30af01a028c1",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d30aee1cf28be",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d30aeeb2b2453",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d30aef2453176",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d30aef9172459",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2020-10-22",
+ "sxrq": "2020-10-22",
+ "title": "呼和浩特市节约用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

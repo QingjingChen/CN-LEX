@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081819f12c6b4019f172887b517bf",
+ "ossFile": {
+  "ossWordPath": "prod/20040220/3a46832735ba4c72bcc001dc45306909.docx",
+  "ossWordOfdPath": "prod/20040220/3a46832735ba4c72bcc001dc45306909.ofd",
+  "ossWordOfdSize": 36208,
+  "ossPdfPath": "prod/20040220/b8306abe2e0e47d3914bd1f5464842d3.pdf",
+  "ossPdfOfdPath": "prod/20040220/b8306abe2e0e47d3914bd1f5464842d3.ofd",
+  "ossPdfOfdSize": 163872
+ },
+ "xgwj": [
+  {
+   "bbbs": "6be3760f0dfc4bd0b80d365700ffac3c",
+   "title": "上海市人民代表大会常务委员会关于对部分法律性问题的决定和地方性法规解释宣告失效的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ce64844f8c9042a98f049bdaa26e0b23",
+   "title": "上海市人民代表大会常务委员会公告〔十二届〕第三十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d4f65bc739374218a6374c9db6405834",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f36f779ff4fe45a5ae1097d65a195ebe",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2004-02-20",
+ "sxrq": "2004-03-01",
+ "title": "上海市人民代表大会常务委员会关于消费者权益保护委员会行使《上海市消费者权益保护条例》赋予消费者协会职能的解释",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

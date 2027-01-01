@@ -1,0 +1,107 @@
+{
+ "bbbs": "ff808181927f0e7b01960f19f7e73062",
+ "ossFile": {
+  "ossWordPath": "prod/20250120/1ab98621b5884aebb464c4943188eed9.docx",
+  "ossWordOfdPath": "prod/20250120/1ab98621b5884aebb464c4943188eed9.ofd",
+  "ossWordOfdSize": 154037,
+  "ossPdfPath": "prod/20250120/ece59ee9a7ad4f06aa13ed25b5bf25b2.pdf",
+  "ossPdfOfdPath": "prod/20250120/ece59ee9a7ad4f06aa13ed25b5bf25b2.ofd",
+  "ossPdfOfdSize": 884497
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01960f19f7e73062",
+   "title": "江西省立法条例",
+   "gbrq": "2025-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d60d4101920aa58da83b6e",
+   "title": "江西省立法条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612860fe3d2020",
+   "title": "江西省立法条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197bedef14e5cb8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197bedec46a5caa",
+   "title": "江西省人民代表大会关于修改《江西省立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bedee5bc0592",
+   "title": "关于《江西省立法条例（修正草案）》的说明(代表大会)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197bededdbd5cb3",
+   "title": "江西省第十四届人民代表大会法制委员会关于《江西省人民代表大会关于修改〈江西省立法条例〉的决定(草案)》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197beded6c8058d",
+   "title": "江西省第十四届人民代表大会法制委员会关于《江西省立法条例(修正草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197bedef6800597",
+   "title": "关于《江西省立法条例（修正草案）》的说明(常委会)",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197bedeff5055e2",
+   "title": "江西省人大法制委员会关于《江西省立法条例（修正草案二次审议稿）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197bedf04c65cbe",
+   "title": "江西省人大法制委员会关于《江西省立法条例（修正草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会",
+ "gbrq": "2025-01-20",
+ "sxrq": "2025-01-20",
+ "title": "江西省立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

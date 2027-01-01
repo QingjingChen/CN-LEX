@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817f3b9178017f909e0d906182",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/03f3b3b6b01e43bd87e6e344de8dea13.docx",
+  "ossWordOfdPath": "prod/20210929/03f3b3b6b01e43bd87e6e344de8dea13.ofd",
+  "ossWordOfdSize": 122449,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f3b9178017f909e0d906182",
+   "title": "湖南省中小学校幼儿园规划建设条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281faca96128",
+   "title": "湖南省中小学校幼儿园规划建设条例",
+   "gbrq": "2016-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f7c018768c88ed40bb5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018768c8d5920bbd",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018768c8c3a14279",
+   "title": "政府说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018768c8b1c64276",
+   "title": "修改情况汇报 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018768c8a0384270",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018768c8e6ca0bc0",
+   "title": "修改情况的再说明  ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖南省中小学校幼儿园规划建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e38f152298",
+ "ossFile": {
+  "ossWordPath": "prod/20090531/fee234f0a750416fbf8a19bf47faf344.docx",
+  "ossWordOfdPath": "prod/20090531/fee234f0a750416fbf8a19bf47faf344.ofd",
+  "ossWordOfdSize": 168367,
+  "ossPdfPath": "prod/20090531/46c67e60f4e146f4b5ab9c5f5eb873c6.pdf",
+  "ossPdfOfdPath": "prod/20090531/46c67e60f4e146f4b5ab9c5f5eb873c6.ofd",
+  "ossPdfOfdSize": 221014
+ },
+ "xgwj": [
+  {
+   "bbbs": "542f94be9a09499d8b327fab3798aadd",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市安全管理条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017406027deb4eb1",
+   "title": "深圳市安全管理条例",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e38f152298",
+   "title": "深圳市安全管理条例",
+   "gbrq": "2009-05-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2009-05-31",
+ "sxrq": null,
+ "title": "深圳市安全管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

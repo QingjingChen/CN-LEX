@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199e72aa4019a101276ff2bef",
+ "ossFile": {
+  "ossWordPath": "prod/20250929/882dbcf9ff984e96bf29a57af0913270.docx",
+  "ossWordOfdPath": "prod/20250929/882dbcf9ff984e96bf29a57af0913270.ofd",
+  "ossWordOfdSize": 181116,
+  "ossPdfPath": "prod/20250929/0e1b1ea88022460eb778bbc0ff497912.pdf",
+  "ossPdfOfdPath": "prod/20250929/0e1b1ea88022460eb778bbc0ff497912.ofd",
+  "ossPdfOfdSize": 4506970
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a152f094c3f34",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a152e9cca3df2",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市优化营商环境条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd019a152edf9d3dfe",
+   "title": "关于《东营市优化营商环境条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a152ec6553f2c",
+   "title": "关于《东营市优化营商环境条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a152eb1893f29",
+   "title": "关于《东营市优化营商环境条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2025-09-29",
+ "sxrq": "2025-11-01",
+ "title": "东营市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

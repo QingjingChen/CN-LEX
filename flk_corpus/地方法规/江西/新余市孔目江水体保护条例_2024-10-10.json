@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808181927f09310192e15ebac0628d",
+ "ossFile": {
+  "ossWordPath": "prod/20241010/a5069a61c55745e6aed0112b74d03109.docx",
+  "ossWordOfdPath": "prod/20241010/a5069a61c55745e6aed0112b74d03109.ofd",
+  "ossWordOfdSize": 154974,
+  "ossPdfPath": "prod/20241010/8daa6ebeeac14a26b3369f237e4520bb.pdf",
+  "ossPdfOfdPath": "prod/20241010/8daa6ebeeac14a26b3369f237e4520bb.ofd",
+  "ossPdfOfdSize": 255612
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192ff55ffcc5958",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff55e00f594a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff55f4585953",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff55ea045a89",
+   "title": "修改情况的汇报（草案）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff55ef535a8c",
+   "title": "修改情况的汇报 (草案二次审议稿)",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff55e4b5594d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff56046b595c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff5608c75a9a",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新余市人民代表大会常务委员会",
+ "gbrq": "2024-10-10",
+ "sxrq": "2025-01-01",
+ "title": "新余市孔目江水体保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

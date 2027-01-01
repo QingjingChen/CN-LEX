@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818187217f7c018768c7cf0f0b9b",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/e32f88b38d5e43dfbf8b1162ad1b7f17.docx",
+  "ossWordOfdPath": "prod/20210929/e32f88b38d5e43dfbf8b1162ad1b7f17.ofd",
+  "ossWordOfdSize": 69671,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f7c018768c7fa590b9e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e018768c8343b0bf9",
+   "title": "政府说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e018768c822050bf8",
+   "title": "修改情况汇报 ",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e018768c810b80bf6",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018768c8443a0bad",
+   "title": "修改情况的再说明  ",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161281faca96128",
+   "title": "湖南省中小学校幼儿园规划建设条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖南省人民代表大会常务委员会关于修改《湖南省中小学校幼儿园规划建设条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

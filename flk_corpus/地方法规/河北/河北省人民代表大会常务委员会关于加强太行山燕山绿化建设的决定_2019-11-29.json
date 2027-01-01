@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816fbc57c1016fc23d87b90b1b",
+ "ossFile": {
+  "ossWordPath": "prod/20191129/14cfcc16057144f0b5d040bf31797d09.docx",
+  "ossWordOfdPath": "prod/20191129/14cfcc16057144f0b5d040bf31797d09.ofd",
+  "ossWordOfdSize": 151050,
+  "ossPdfPath": "prod/20191129/a3e299c944c942b0957906d8476151a0.pdf",
+  "ossPdfOfdPath": "prod/20191129/a3e299c944c942b0957906d8476151a0.ofd",
+  "ossPdfOfdSize": 313096
+ },
+ "xgwj": [
+  {
+   "bbbs": "57744ae6f9e7464f835d8a64b12edfa4",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省专利条例》等两部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a278a929947246",
+   "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定",
+   "gbrq": "2026-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a0491cf3770b9",
+   "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定",
+   "gbrq": "2025-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fc23d87b90b1b",
+   "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定",
+   "gbrq": "2019-11-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2019-11-29",
+ "sxrq": "2020-01-01",
+ "title": "河北省人民代表大会常务委员会关于加强太行山燕山绿化建设的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

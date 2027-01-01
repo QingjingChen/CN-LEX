@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e00906b017e1010497d3b40",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/c3bc8c3dbe7e45fa81bc70f1ffd46c5f.doc",
+  "ossWordOfdPath": "prod/20211201/c3bc8c3dbe7e45fa81bc70f1ffd46c5f.ofd",
+  "ossWordOfdSize": 154043,
+  "ossPdfPath": "prod/20211201/48bef0fbdd8249e3a28842a7e3d0632b.pdf",
+  "ossPdfOfdPath": "prod/20211201/48bef0fbdd8249e3a28842a7e3d0632b.ofd",
+  "ossPdfOfdSize": 3526720
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ee2dcfd9c19ad",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2dcbe82163d",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2dcabbf19a6",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee2dc96db19a3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2022-01-01",
+ "title": "海南省铁路安全管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101709a7e53102a6c",
+ "ossFile": {
+  "ossWordPath": "prod/20191209/84329fa45ff44aa0bf4831e5e7c6bb56.doc",
+  "ossWordOfdPath": "prod/20191209/84329fa45ff44aa0bf4831e5e7c6bb56.ofd",
+  "ossWordOfdSize": 218843,
+  "ossPdfPath": "prod/20191209/ef8d847aa55d40a59adaee2b921d0edd.pdf",
+  "ossPdfOfdPath": "prod/20191209/ef8d847aa55d40a59adaee2b921d0edd.ofd",
+  "ossPdfOfdSize": 3645288
+ },
+ "xgwj": [
+  {
+   "bbbs": "9757faad205b4caba67c0e90f4b270ff",
+   "title": "衢州市人民代表大会常务委员会关于修改《衢州市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dce0c9aed3c1b",
+   "title": "衢州市物业管理条例",
+   "gbrq": "2026-04-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101709a7e53102a6c",
+   "title": "衢州市物业管理条例",
+   "gbrq": "2019-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衢州市人民代表大会常务委员会",
+ "gbrq": "2019-12-09",
+ "sxrq": "2020-03-01",
+ "title": "衢州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

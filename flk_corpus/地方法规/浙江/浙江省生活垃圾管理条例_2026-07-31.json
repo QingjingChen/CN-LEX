@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819ff54ab801a0653115470dad",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/1c06ccae0ec44b41b36debdf52148dc6.docx",
+  "ossWordOfdPath": "prod/20260731/1c06ccae0ec44b41b36debdf52148dc6.ofd",
+  "ossWordOfdSize": 194511,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0653115470dad",
+   "title": "浙江省生活垃圾管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176da9a8e7d04bf",
+   "title": "浙江省生活垃圾管理条例",
+   "gbrq": "2020-12-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2f63567d6d4340228adf1c99ff161d9f",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8795aeca13e74e3fb9c8012ae1c45228",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e0ac597d423426d86d365e9db9f1de0",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "浙江省生活垃圾管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

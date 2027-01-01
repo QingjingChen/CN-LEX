@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081817cea66e8017d029181675468",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/19b1688fb1094fd3bc0305f5efff80e4.docx",
+  "ossWordOfdPath": "prod/20210729/19b1688fb1094fd3bc0305f5efff80e4.ofd",
+  "ossWordOfdSize": 172400,
+  "ossPdfPath": "prod/20210729/7d325e2124404e03b301b90d1093542e.pdf",
+  "ossPdfOfdPath": "prod/20210729/7d325e2124404e03b301b90d1093542e.ofd",
+  "ossPdfOfdSize": 4329821
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea66e8017d029181675468",
+   "title": "山西省食品小作坊小经营店小摊点管理条例",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282f3a5b72ac",
+   "title": "山西省食品小作坊小经营店小摊点管理条例",
+   "gbrq": "2017-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fe0d953f26",
+   "title": "山西省食品生产加工小作坊和食品摊贩监督管理办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dad314fc9099b",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad315b23092d",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad31613908ff",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad316bb80902",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad3127ae0991",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad3135ce0927",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "山西省食品小作坊小经营店小摊点管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

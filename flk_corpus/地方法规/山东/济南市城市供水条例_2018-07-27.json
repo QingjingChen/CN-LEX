@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec0dba988147f",
+ "ossFile": {
+  "ossWordPath": "prod/20180727/a5da8b10f1fd442693b28ecefc3f15b5.docx",
+  "ossWordOfdPath": "prod/20180727/a5da8b10f1fd442693b28ecefc3f15b5.ofd",
+  "ossWordOfdSize": 154744,
+  "ossPdfPath": "prod/20180727/4163426cfe8e40a9ae64ed2450368dac.pdf",
+  "ossPdfOfdPath": "prod/20180727/4163426cfe8e40a9ae64ed2450368dac.ofd",
+  "ossPdfOfdSize": 4807463
+ },
+ "xgwj": [
+  {
+   "bbbs": "97de27f4195549f99b18231d90668d43",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a022a3a1f34ee3",
+   "title": "济南市城市供水条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0dba988147f",
+   "title": "济南市城市供水条例",
+   "gbrq": "2018-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2018-07-27",
+ "sxrq": "2018-07-27",
+ "title": "济南市城市供水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

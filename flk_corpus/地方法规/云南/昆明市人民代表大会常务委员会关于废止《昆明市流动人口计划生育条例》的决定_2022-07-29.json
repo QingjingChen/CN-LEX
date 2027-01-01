@@ -1,0 +1,61 @@
+{
+ "bbbs": "21238c2c8ec44dff97cbd19cd7c3c33b",
+ "ossFile": {
+  "ossWordPath": "prod/20220729/8d07ce0f651e4484811a33ce7cc5ea27.docx",
+  "ossWordOfdPath": "prod/20220729/8d07ce0f651e4484811a33ce7cc5ea27.ofd",
+  "ossWordOfdSize": 25194,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182c8d4c20182c9414d680047",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d0b50182c940e66c0034",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d4c20182c9410ead0044",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d40e0182c94170f70038",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebad29ce26be1",
+   "title": "昆明市流动人口计划生育条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2022-07-29",
+ "sxrq": "2022-07-29",
+ "title": "昆明市人民代表大会常务委员会关于废止《昆明市流动人口计划生育条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

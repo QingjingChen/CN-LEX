@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80808175265dd401761ce95c70400f",
+ "ossFile": {
+  "ossWordPath": "prod/20201027/c3082f1bf90148f89baf606cf45c04cf.docx",
+  "ossWordOfdPath": "prod/20201027/c3082f1bf90148f89baf606cf45c04cf.ofd",
+  "ossWordOfdSize": 172040,
+  "ossPdfPath": "prod/20201027/c79fac73a05a4ebab74db8521ed8e359.pdf",
+  "ossPdfOfdPath": "prod/20201027/c79fac73a05a4ebab74db8521ed8e359.ofd",
+  "ossPdfOfdSize": 255399
+ },
+ "xgwj": [
+  {
+   "bbbs": "93ee94fed1b14809b987d41264ddc6a9",
+   "title": "亳州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08507f38a2ae3",
+   "title": "亳州市文明行为促进条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd401761ce95c70400f",
+   "title": "亳州市文明行为促进条例",
+   "gbrq": "2020-10-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c3919ec6817be",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c391a151217c1",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c391a362c17c5",
+   "title": "关于《亳州市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3919c90517af",
+   "title": "关于《亳州市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c3919959117ac",
+   "title": "关于《亳州市文明行为促进条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2020-10-27",
+ "sxrq": "2021-01-01",
+ "title": "亳州市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

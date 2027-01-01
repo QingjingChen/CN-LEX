@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128573acd168a",
+ "ossFile": {
+  "ossWordPath": "prod/20160130/e4596865826c43fb82eb671f034274d2.docx",
+  "ossWordOfdPath": "prod/20160130/e4596865826c43fb82eb671f034274d2.ofd",
+  "ossWordOfdSize": 166679,
+  "ossPdfPath": "prod/20160130/a4b1a6fc16354df2af04d75374410006.pdf",
+  "ossPdfOfdPath": "prod/20160130/a4b1a6fc16354df2af04d75374410006.ofd",
+  "ossPdfOfdSize": 13054449
+ },
+ "xgwj": [
+  {
+   "bbbs": "6867ab53f6d1401787d15376ebd98196",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省地方立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b288414018b37b0b2101ee0",
+   "title": "广东省地方立法条例",
+   "gbrq": "2023-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128573acd168a",
+   "title": "广东省地方立法条例",
+   "gbrq": "2016-01-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会",
+ "gbrq": "2016-01-30",
+ "sxrq": null,
+ "title": "广东省地方立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

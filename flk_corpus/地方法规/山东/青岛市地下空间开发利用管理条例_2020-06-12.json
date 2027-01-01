@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808172b5f24f01732d6b5be83a27",
+ "ossFile": {
+  "ossWordPath": "prod/20200612/dedb14c6ca0c4e2a81ec87dcbb68d58c.docx",
+  "ossWordOfdPath": "prod/20200612/dedb14c6ca0c4e2a81ec87dcbb68d58c.ofd",
+  "ossWordOfdSize": 129238,
+  "ossPdfPath": "prod/20200612/b244263e3a2445d6a3cdd2e12a0a2d02.pdf",
+  "ossPdfOfdPath": "prod/20200612/b244263e3a2445d6a3cdd2e12a0a2d02.ofd",
+  "ossPdfOfdSize": 408086
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818187217f6e0188058955d74b16",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360188058976f601c7",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市地下空间开发利用管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee33601880589ab4501cf",
+   "title": "关于《青岛市地下空间开发利用管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e018805899c8b4b20",
+   "title": "关于《青岛市地下空间开发利用管理条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90188058966101091",
+   "title": "关于《青岛市地下空间开发利用管理条例（草案修改一稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2020-06-12",
+ "sxrq": "2020-07-01",
+ "title": "青岛市地下空间开发利用管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

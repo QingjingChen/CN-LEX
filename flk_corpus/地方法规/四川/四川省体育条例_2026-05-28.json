@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081819e48b493019ed9c62a9f2992",
+ "ossFile": {
+  "ossWordPath": "prod/20260528/e9a4ca6a9e6f48d2adf40708b05e940b.docx",
+  "ossWordOfdPath": "prod/20260528/e9a4ca6a9e6f48d2adf40708b05e940b.ofd",
+  "ossWordOfdSize": 176994,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b493019ed9c62a9f2992",
+   "title": "四川省体育条例",
+   "gbrq": "2026-05-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288270763b70",
+   "title": "四川省体育条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2e5a8ec2852348a49e20761369b39a2e",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第107号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "85a22cb424ad4c9aab0ac56e25432efc",
+   "title": "关于《四川省体育条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1526215c2064d7eab2a7a50a06253ec",
+   "title": "关于《四川省体育条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b3be8c83f2e4feba590d7643cf0d4c4",
+   "title": "关于《四川省体育条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-05-28",
+ "sxrq": "2026-08-08",
+ "title": "四川省体育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

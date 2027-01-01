@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081819c46fcc5019c9de668027e6e",
+ "ossFile": {
+  "ossWordPath": "prod/20260129/764bc5434a604f43a9341f7c7959683b.docx",
+  "ossWordOfdPath": "prod/20260129/764bc5434a604f43a9341f7c7959683b.ofd",
+  "ossWordOfdSize": 210570,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ded2f68f646243a58c8509889e4c891e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "92644e4f79874028b8a8c031bf541151",
+   "title": "常委会草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cea26a75e26747d1a67bffa4cecfc406",
+   "title": "人代会草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44ab1d48a4a54c1eb04adb7d7a92c989",
+   "title": "常委会草案修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac1cc708adc5497c802a8e3bcc85bba7",
+   "title": "常委会草案二次审议稿修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6b1e883b56bf4d90999d37e618d03ba9",
+   "title": "人代会审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5b59730d4d7e4d37ba152d6fa46c5a24",
+   "title": "常委会立法工作情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4310c80f435b419990c661e1342638b9",
+   "title": "人代会表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会",
+ "gbrq": "2026-01-29",
+ "sxrq": "2026-07-01",
+ "title": "北京市养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

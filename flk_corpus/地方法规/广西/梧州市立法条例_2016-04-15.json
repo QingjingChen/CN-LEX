@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c6c81a0797",
+ "ossFile": {
+  "ossWordPath": "prod/20160415/ae17849343bf49639b456a26b7c44588.docx",
+  "ossWordOfdPath": "prod/20160415/ae17849343bf49639b456a26b7c44588.ofd",
+  "ossWordOfdSize": 149725,
+  "ossPdfPath": "prod/20160415/81ccb74e16734faab0feed1090e45a69.pdf",
+  "ossPdfOfdPath": "prod/20160415/81ccb74e16734faab0feed1090e45a69.ofd",
+  "ossPdfOfdSize": 239443
+ },
+ "xgwj": [
+  {
+   "bbbs": "5eba869b16de46c985e92fa614eb730d",
+   "title": "梧州市人民代表大会常务委员会关于修改《梧州市立法条例》、《梧州市宝石加工环境污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019efe42632f5f35",
+   "title": "梧州市立法条例",
+   "gbrq": "2026-06-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c6c81a0797",
+   "title": "梧州市立法条例",
+   "gbrq": "2016-04-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "梧州市人民代表大会",
+ "gbrq": "2016-04-15",
+ "sxrq": "2016-04-15",
+ "title": "梧州市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

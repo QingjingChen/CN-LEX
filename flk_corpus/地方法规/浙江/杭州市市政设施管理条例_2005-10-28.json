@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ecd80c2c95",
+ "ossFile": {
+  "ossWordPath": "prod/20051028/f3a51f4945744491bdaf489245bfabc9.docx",
+  "ossWordOfdPath": "prod/20051028/f3a51f4945744491bdaf489245bfabc9.ofd",
+  "ossWordOfdSize": 166302,
+  "ossPdfPath": "prod/20051028/39350b4679374cf5a5d946ce818a7cd8.pdf",
+  "ossPdfOfdPath": "prod/20051028/39350b4679374cf5a5d946ce818a7cd8.ofd",
+  "ossPdfOfdSize": 5585719
+ },
+ "xgwj": [
+  {
+   "bbbs": "4fb90781b55b401e99a58c7eecac4c3a",
+   "title": "杭州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a1f7e1215c2e5a",
+   "title": "杭州市市政设施管理条例",
+   "gbrq": "2026-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ecd80c2c95",
+   "title": "杭州市市政设施管理条例",
+   "gbrq": "2005-10-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "杭州市人民代表大会常务委员会",
+ "gbrq": "2005-10-28",
+ "sxrq": null,
+ "title": "杭州市市政设施管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

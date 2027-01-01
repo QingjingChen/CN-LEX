@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081817d0ea7a5017d12ef33b909bb",
+ "ossFile": {
+  "ossWordPath": "prod/20211101/9552479696624be9be1ab7ee279504ce.docx",
+  "ossWordOfdPath": "prod/20211101/9552479696624be9be1ab7ee279504ce.ofd",
+  "ossWordOfdSize": 128083,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d0ea7a5017d12ef33b909bb",
+   "title": "黑龙江省动物防疫条例",
+   "gbrq": "2021-11-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ed035a1de301a",
+   "title": "黑龙江省动物防疫条例",
+   "gbrq": "2018-04-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280c7d6c4cf8",
+   "title": "黑龙江省动物防疫条例",
+   "gbrq": "2016-10-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d56666bf72346",
+   "title": "公告第42号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5666598923ba",
+   "title": "动物防疫条例修订草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d56664c7023b7",
+   "title": "动物防疫条例审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2021-11-01",
+ "sxrq": "2022-01-01",
+ "title": "黑龙江省动物防疫条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819e48b3aa019ed5413415395d",
+ "ossFile": {
+  "ossWordPath": "prod/20260529/24378b62db8a465aa9320268857fc001.docx",
+  "ossWordOfdPath": "prod/20260529/24378b62db8a465aa9320268857fc001.ofd",
+  "ossWordOfdSize": 169736,
+  "ossPdfPath": "prod/20260529/3acea99de050455d8adb6bfe7d2fdba2.pdf",
+  "ossPdfOfdPath": "prod/20260529/3acea99de050455d8adb6bfe7d2fdba2.ofd",
+  "ossPdfOfdSize": 315942
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019ed5413415395d",
+   "title": "福建省牲畜屠宰管理条例",
+   "gbrq": "2026-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285ad09c1a2e",
+   "title": "福建省牲畜屠宰管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "664919f986c844d2a4e5c748e04bb641",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "165308582fd64beebe77768be8203c77",
+   "title": "关于《福建省牲畜屠宰管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f95afbe90c064e2d9c1dbbb96e5c46ac",
+   "title": "关于《福建省牲畜屠宰管理条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "28846f86c4704973b9f6ad5566524da2",
+   "title": "关于《福建省牲畜屠宰管理条例（修订草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ba13cd70246439d9769beb7e5119b29",
+   "title": "关于《福建省牲畜屠宰管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-05-29",
+ "sxrq": "2026-10-01",
+ "title": "福建省牲畜屠宰管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

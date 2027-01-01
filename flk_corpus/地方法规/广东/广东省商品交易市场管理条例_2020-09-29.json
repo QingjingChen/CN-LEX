@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808175265dd401756434fcba2ffe",
+ "ossFile": {
+  "ossWordPath": "prod/20200929/7eb76d654cd6441f8154176618f722ec.docx",
+  "ossWordOfdPath": "prod/20200929/7eb76d654cd6441f8154176618f722ec.ofd",
+  "ossWordOfdSize": 141689,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "e52ec94e789f43c88c4171b233ebccad",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省实施〈中华人民共和国价格法〉办法》等五项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46f9bb019c9938da466568",
+   "title": "广东省商品交易市场管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd401756434fcba2ffe",
+   "title": "广东省商品交易市场管理条例",
+   "gbrq": "2020-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284df6640cac",
+   "title": "广东省商品交易市场管理条例",
+   "gbrq": "2012-07-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2020-09-29",
+ "sxrq": "2020-09-29",
+ "title": "广东省商品交易市场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817ddb1774017ddc10ffe80264",
+ "ossFile": {
+  "ossWordPath": "prod/20210818/0c5305108a444b6db4256a774d701e5e.docx",
+  "ossWordOfdPath": "prod/20210818/0c5305108a444b6db4256a774d701e5e.ofd",
+  "ossWordOfdSize": 125169,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d0195b68ec18a0234",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b68e421d021d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b68e79f60226",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195b68e670f021e",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b68e54950221",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130195b68e9d8a0227",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1209d0195b68eaf8e0230",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚州市人民代表大会常务委员会",
+ "gbrq": "2021-08-18",
+ "sxrq": "2021-10-01",
+ "title": "抚州市门前三包管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

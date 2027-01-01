@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808081736ba742017434bafbbc7d5d",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/3c0e3a7b77cc4921963fe703911ad916.doc",
+  "ossWordOfdPath": "prod/20190731/3c0e3a7b77cc4921963fe703911ad916.ofd",
+  "ossWordOfdSize": 148179,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba742017434bafbbc7d5d",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa83130165b1ccfaca1240",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e7e6bc271b",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2012-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fcf37df751921",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f9062c8017fcf37f0811929",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fcf37ec982da1",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省森林公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

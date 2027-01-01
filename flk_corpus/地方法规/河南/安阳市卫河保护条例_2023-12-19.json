@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818c24e05b018d0bdc157d4027",
+ "ossFile": {
+  "ossWordPath": "prod/20231219/64e6d77b84704a1390b8d371fded37ce.docx",
+  "ossWordOfdPath": "prod/20231219/64e6d77b84704a1390b8d371fded37ce.ofd",
+  "ossWordOfdSize": 160377,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4572f320f57c4290a3135ece0724ef66",
+   "title": "安阳市人民代表大会常务委员会关于修改《安阳市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e036e984977",
+   "title": "安阳市卫河保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018d0bdc157d4027",
+   "title": "安阳市卫河保护条例",
+   "gbrq": "2023-12-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d0d5e828d3856",
+   "title": "安阳市第十五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0d5e717d5a0c",
+   "title": "河南省人民代表大会常务委员会关于批准《安阳市卫河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0d5e78b65bbb",
+   "title": "关于《安阳市卫河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0d5e73853852",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0d5e88725bc5",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安阳市人民代表大会常务委员会",
+ "gbrq": "2023-12-19",
+ "sxrq": "2024-05-01",
+ "title": "安阳市卫河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

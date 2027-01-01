@@ -1,0 +1,78 @@
+{
+ "bbbs": "ff8080817282cc93017291ac87460874",
+ "ossFile": {
+  "ossWordPath": "prod/20200331/10f08c0922ab4b55a08c84d2089d951c.doc",
+  "ossWordOfdPath": "prod/20200331/10f08c0922ab4b55a08c84d2089d951c.ofd",
+  "ossWordOfdSize": 179352,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d34116b6e16342819d601943c46fdb8a",
+   "title": "石家庄市人民代表大会常务委员会关于修改《石家庄市河道管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a27cce05d80783",
+   "title": "石家庄市河道管理条例",
+   "gbrq": "2026-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080817282cc93017291ac87460874",
+   "title": "石家庄市河道管理条例",
+   "gbrq": "2020-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f01732bff77743709",
+   "title": "石家庄市河道管理条例",
+   "gbrq": "2018-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281d2ab85e64",
+   "title": "石家庄市河道管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af258f1017b2dd9d4a11386",
+   "title": "河道管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2dd9d5c01363",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2dd9d7381365",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2020-03-31",
+ "sxrq": "2020-05-01",
+ "title": "石家庄市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

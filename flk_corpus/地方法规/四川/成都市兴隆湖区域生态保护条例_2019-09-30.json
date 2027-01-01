@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf5109cb496b",
+ "ossFile": {
+  "ossWordPath": "prod/20190930/7b495e11e4fa45c5b29924ad3e4b01ea.docx",
+  "ossWordOfdPath": "prod/20190930/7b495e11e4fa45c5b29924ad3e4b01ea.ofd",
+  "ossWordOfdSize": 140430,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "269142e5461948eca629e67a402656af",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a1393140b91bbd",
+   "title": "成都市兴隆湖区域生态保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf5109cb496b",
+   "title": "成都市兴隆湖区域生态保护条例",
+   "gbrq": "2019-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2019-09-30",
+ "sxrq": "2019-09-30",
+ "title": "成都市兴隆湖区域生态保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

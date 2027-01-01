@@ -1,0 +1,69 @@
+{
+ "bbbs": "987399339c63496fa772b4e26ac88034",
+ "ossFile": {
+  "ossWordPath": "prod/20251205/07e74f631d1149b5a51d89a23edc42dd.docx",
+  "ossWordOfdPath": "prod/20251205/07e74f631d1149b5a51d89a23edc42dd.ofd",
+  "ossWordOfdSize": 41722,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "552ca77336644328ab9a2758e9708ecc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f85e125d1ba94c08bfa4776c2cdc5b9a",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0fc5ff0000a944359c3144a28506b95e",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2a44231d05764b46b75d4a695bdb6e47",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b006d9bca994118b1b88cce4515087c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818182ee3ce70182f2d1b98a0ef2",
+   "title": "深圳市员工工资支付条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2025-12-05",
+ "sxrq": "2025-12-05",
+ "title": "深圳市人民代表大会常务委员会关于修改《深圳市员工工资支付条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

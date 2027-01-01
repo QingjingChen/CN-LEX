@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1e8b321006144",
+ "ossFile": {
+  "ossWordPath": "prod/20260928/8a369f5375b2405fab02c65e2a65ccfe.docx",
+  "ossWordOfdPath": "prod/20260928/8a369f5375b2405fab02c65e2a65ccfe.ofd",
+  "ossWordOfdSize": 115410,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a1e8b321006144",
+   "title": "安徽省科学技术协会条例",
+   "gbrq": "2026-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ceb7a80ea4",
+   "title": "安徽省科学技术协会条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "404c715cac8c4c8a95c5b0082ff3778c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8bb465b5a00e405da11d794d73ed745a",
+   "title": "关于《安徽省科学技术协会条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a0518f6a4fb4509a1d6da23f59a0bf6",
+   "title": "关于《安徽省科学技术协会条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc13f949f3bc4faabebd4f1d2db77a19",
+   "title": "关于《安徽省科学技术协会条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a40ca4149c9d4eaf969d221a39f248d0",
+   "title": "关于《安徽省科学技术协会条例（修订草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2026-09-28",
+ "sxrq": "2027-01-01",
+ "title": "安徽省科学技术协会条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

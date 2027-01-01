@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c46fdc3019cb175ab070f34",
+ "ossFile": {
+  "ossWordPath": "prod/20251230/9bed0a2e629740c9b20030ec68344cb4.docx",
+  "ossWordOfdPath": "prod/20251230/9bed0a2e629740c9b20030ec68344cb4.ofd",
+  "ossWordOfdSize": 169508,
+  "ossPdfPath": "prod/20251230/bace96098b5f4abd9c11eb5716fcc6d6.pdf",
+  "ossPdfOfdPath": "prod/20251230/bace96098b5f4abd9c11eb5716fcc6d6.ofd",
+  "ossPdfOfdSize": 523409
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "677c2a980e11460faed678778e6af85c",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十九号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cd39426b41ba41c8b63462c2f336a863",
+   "title": "关于《上海市行业协会商会条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3f7c74d2bfe64efca877ed9f6da8006d",
+   "title": "《上海市行业协会商会条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "278978c4d48b4624b55f80070239df01",
+   "title": "《上海市行业协会商会条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e8e823c34f745f68e58e2875de6426e",
+   "title": "《上海市行业协会商会条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-12-30",
+ "sxrq": "2026-02-01",
+ "title": "上海市行业协会商会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,118 @@
+{
+ "bbbs": "ff808181821b1afc0182236f20982377",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/f12a1d11461841219b55739b71320376.doc",
+  "ossWordOfdPath": "prod/20220623/f12a1d11461841219b55739b71320376.ofd",
+  "ossWordOfdSize": 129271,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "09be498335304fc8b5f3af13f9408230",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981b4d9801982fffed6e6a36",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2025-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b1afc0182236f20982377",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbdbdbbd2c03",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128125b8752ec",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2004-06-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182f2f39dd71fba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f2d97e01c8",
+   "title": "废止决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f2f33eb01fae",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f3600b01cf",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f3be4e01d7",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f2f3dff51fb8",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f3fefb01db",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f41e7001dd",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市人民防空条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,112 @@
+{
+ "bbbs": "ff80808177e75f8801786866ec321871",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/b4d171f8729a4a4db1cc53ae898a84e4.docx",
+  "ossWordOfdPath": "prod/20210118/b4d171f8729a4a4db1cc53ae898a84e4.ofd",
+  "ossWordOfdSize": 143838,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c84b37e312c647f58af16f45654bfb11",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市制止价格欺诈和牟取暴利条例》等8部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019feecda98719d1",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819150415e019193468c0a42d6",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2024-07-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186024df301860c3d0af147be",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2022-09-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f8801786866ec321871",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f09310193e352abeb1563",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2018-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f798462614ac1",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849c5fd08b6",
+   "title": "西安市黑河引水系统保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01955edf7821206a",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01955edf8baa206e",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201955edfb3f2404f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01955edfdaf3207e",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201955edfa054404c",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市黑河引水系统保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

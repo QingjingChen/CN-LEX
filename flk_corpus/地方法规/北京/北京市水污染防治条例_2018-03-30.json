@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eea6bee016eed9dc2c802d5",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/2a48d2435fdb4f6ba783665d013be1c9.doc",
+  "ossWordOfdPath": "prod/20180330/2a48d2435fdb4f6ba783665d013be1c9.ofd",
+  "ossWordOfdSize": 218691,
+  "ossPdfPath": "prod/20180330/0707fff266be4f13bfd07af52a44a45f.pdf",
+  "ossPdfOfdPath": "prod/20180330/0707fff266be4f13bfd07af52a44a45f.ofd",
+  "ossPdfOfdSize": 82540670
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081819f691991019f6f0b60af1c97",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市实施〈中华人民共和国节约能源法〉办法》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc96801a283230cff2427",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c7932cd017c82fa4fb036be",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2021-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819f691a4a019f6e28d3f21876",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eed9dc2c802d5",
+   "title": "北京市水污染防治条例",
+   "gbrq": "2018-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-03-30",
+ "title": "北京市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

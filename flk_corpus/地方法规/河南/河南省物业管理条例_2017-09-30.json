@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282c75806f90",
+ "ossFile": {
+  "ossWordPath": "prod/20170930/5dea4e3c391e41348e3ef4f947ac58b3.docx",
+  "ossWordOfdPath": "prod/20170930/5dea4e3c391e41348e3ef4f947ac58b3.ofd",
+  "ossWordOfdSize": 244058,
+  "ossPdfPath": "prod/20170930/36b4136d4d7d473eb5b72e91143e237b.PDF",
+  "ossPdfOfdPath": "prod/20170930/36b4136d4d7d473eb5b72e91143e237b.ofd",
+  "ossPdfOfdSize": 11139893
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817af243ed017b4dfddee620b8",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省物业管理条例》《河南省大气污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b2f490f017b3356cd8c0612",
+   "title": "河南省物业管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282c75806f90",
+   "title": "河南省物业管理条例",
+   "gbrq": "2017-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128428c170207",
+   "title": "河南省物业管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2017-09-30",
+ "sxrq": "2018-01-01",
+ "title": "河南省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

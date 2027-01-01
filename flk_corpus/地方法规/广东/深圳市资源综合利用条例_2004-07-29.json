@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612841738500f0",
+ "ossFile": {
+  "ossWordPath": "prod/20040729/d98e11382f5f409d819ae76eb3f0b0e1.docx",
+  "ossWordOfdPath": "prod/20040729/d98e11382f5f409d819ae76eb3f0b0e1.ofd",
+  "ossWordOfdSize": 136568,
+  "ossPdfPath": "prod/20040729/b411f43f219640d6954f2dab74424388.pdf",
+  "ossPdfOfdPath": "prod/20040729/b411f43f219640d6954f2dab74424388.ofd",
+  "ossPdfOfdSize": 178777
+ },
+ "xgwj": [
+  {
+   "bbbs": "542f94be9a09499d8b327fab3798aadd",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市安全管理条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01740ffef7055bb1",
+   "title": "深圳市资源综合利用条例",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612841738500f0",
+   "title": "深圳市资源综合利用条例",
+   "gbrq": "2004-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2004-07-29",
+ "sxrq": null,
+ "title": "深圳市资源综合利用条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

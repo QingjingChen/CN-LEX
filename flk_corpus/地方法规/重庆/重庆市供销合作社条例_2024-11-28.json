@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181927f0e7b019399a4f2d92736",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/47c805b478104257866738795e353ac8.docx",
+  "ossWordOfdPath": "prod/20241128/47c805b478104257866738795e353ac8.ofd",
+  "ossWordOfdSize": 82554,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193ce27eb5d5e04",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ce28003c5e08",
+   "title": "市人大农业与农村委员会关于《重庆市供销合作社条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ce27d7345e02",
+   "title": "重庆市人大法制委员会关于《重庆市供销合作社条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-01-01",
+ "title": "重庆市供销合作社条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

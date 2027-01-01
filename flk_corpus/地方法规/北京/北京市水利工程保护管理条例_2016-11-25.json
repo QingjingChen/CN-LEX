@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eea6bee016eed67af2100f5",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/1d217a34a1e4457781ff804b855814e0.docx",
+  "ossWordOfdPath": "prod/19700101/1d217a34a1e4457781ff804b855814e0.ofd",
+  "ossWordOfdSize": 136410,
+  "ossPdfPath": "prod/19700101/53ea37371e3c47e7b618f5b77a06b880.pdf",
+  "ossPdfOfdPath": "prod/19700101/53ea37371e3c47e7b618f5b77a06b880.ofd",
+  "ossPdfOfdSize": 150530
+ },
+ "xgwj": [
+  {
+   "bbbs": "1a861356712b4aacb9dd38552e0cdc77",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b89730197d4648af85648",
+   "title": "北京市水利工程保护管理条例",
+   "gbrq": "2021-03-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eedac9aec037f",
+   "title": "北京市水利工程保护管理条例",
+   "gbrq": "2018-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eed67af2100f5",
+   "title": "北京市水利工程保护管理条例",
+   "gbrq": "2016-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eea6bee016eed706e240116",
+   "title": "北京市水利工程保护管理条例",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2016-11-25",
+ "sxrq": "2016-11-25",
+ "title": "北京市水利工程保护管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

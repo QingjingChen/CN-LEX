@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818188c8b06b018929f89e36499c",
+ "ossFile": {
+  "ossWordPath": "prod/20230612/6d5a5d12b53f418e8ba0e31b0ea3669b.docx",
+  "ossWordOfdPath": "prod/20230612/6d5a5d12b53f418e8ba0e31b0ea3669b.ofd",
+  "ossWordOfdSize": 102440,
+  "ossPdfPath": "prod/20230612/e554a8c34da14d9c80ffc28f2244798a.PDF",
+  "ossPdfOfdPath": "prod/20230612/e554a8c34da14d9c80ffc28f2244798a.ofd",
+  "ossPdfOfdSize": 3067540
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b018929f89e36499c",
+   "title": "苏州市人民代表大会常务委员会讨论、决定重大事项的规定",
+   "gbrq": "2023-06-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c50101645f4b4ea36875",
+   "title": "苏州市人民代表大会常务委员会讨论、决定重大事项的规定",
+   "gbrq": "2018-06-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d16c0a110e",
+   "title": "苏州市人民代表大会常务委员会讨论、决定重大事项的规定",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c01897649bcfb1804",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市人民代表大会常务委员会讨论、决定重大事项的规定》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fc37bc86a60b0",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市人民代表大会常务委员会讨论、决定重大事项的规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401897649cfa41861",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市人民代表大会常务委员会讨论、决定重大事项的规定》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601897649e55004aa",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市人民代表大会常务委员会讨论、决定重大事项的规定》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d5601897649fb5804ac",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市人民代表大会常务委员会讨论、决定重大事项的规定》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2023-06-12",
+ "sxrq": "2023-07-01",
+ "title": "苏州市人民代表大会常务委员会讨论、决定重大事项的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

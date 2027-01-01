@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e9b1ec8017ed8817747753e",
+ "ossFile": {
+  "ossWordPath": "prod/20211221/bce0c0028dce4509a06fd1bda290f6b9.docx",
+  "ossWordOfdPath": "prod/20211221/bce0c0028dce4509a06fd1bda290f6b9.ofd",
+  "ossWordOfdSize": 99188,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "79362f6238974265b3c2a06b9c4dff6c",
+   "title": "漯河市人民代表大会常务委员会关于修改《漯河市扬尘污染防治条例》等十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e25b8246f7f",
+   "title": "漯河市黑臭水体防治条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b1ec8017ed8817747753e",
+   "title": "漯河市黑臭水体防治条例",
+   "gbrq": "2021-12-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017eecbaf5b6207a",
+   "title": "漯河市第七届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eecbad2eb1d39",
+   "title": "河南省人民代表大会常务委员会关于批准《漯河市黑臭水体防治条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017eecbae02f2189",
+   "title": "关于《漯河市黑臭水体防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017eecbad9961d3b",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017eecbb00a5207c",
+   "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漯河市人民代表大会常务委员会",
+ "gbrq": "2021-12-21",
+ "sxrq": "2022-03-01",
+ "title": "漯河市黑臭水体防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

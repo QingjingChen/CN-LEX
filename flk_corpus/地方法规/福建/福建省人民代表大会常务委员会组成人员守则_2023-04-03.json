@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818793dad60187bc58ba49075e",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/9b2717b1de2749849f51990bb10c628d.docx",
+  "ossWordOfdPath": "prod/20230403/9b2717b1de2749849f51990bb10c628d.ofd",
+  "ossWordOfdSize": 98177,
+  "ossPdfPath": "prod/20230403/b2ce7934502d4ca58f703d1d4df7f3a3.pdf",
+  "ossPdfOfdPath": "prod/20230403/b2ce7934502d4ca58f703d1d4df7f3a3.ofd",
+  "ossPdfOfdSize": 205845
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187bc58ba49075e",
+   "title": "福建省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2023-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010162b943f592221c",
+   "title": "福建省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2018-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed5501889e965b684198",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c67bad88d0cff",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188b88956f77c55",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省人民代表大会常务委员会组成人员守则》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889e9632ea4260",
+   "title": "关于《福建省人民代表大会常务委员会组成人员守则修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889e96460c4264",
+   "title": "关于《福建省人民代表大会常务委员会组成人员守则修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-04-03",
+ "title": "福建省人民代表大会常务委员会组成人员守则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

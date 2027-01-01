@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181844232f70185763f26d15d3d",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/9923cebb1da6458885c4f950bb06d84d.docx",
+  "ossWordOfdPath": "prod/20221130/9923cebb1da6458885c4f950bb06d84d.ofd",
+  "ossWordOfdSize": 210666,
+  "ossPdfPath": "prod/20221130/0360050e9a254d8fbae501f534a7c6e5.pdf",
+  "ossPdfOfdPath": "prod/20221130/0360050e9a254d8fbae501f534a7c6e5.ofd",
+  "ossPdfOfdSize": 11151343
+ },
+ "xgwj": [
+  {
+   "bbbs": "f6e12be5065e44eca8f0f0515e3775ba",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市生态环境保护条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27db507f00d60",
+   "title": "唐山市生态环境保护条例",
+   "gbrq": "2026-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844232f70185763f26d15d3d",
+   "title": "唐山市生态环境保护条例",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fb0c01860ae36cb0069a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860ae327f0068c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860ae34a9e0694",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01860ae33ad40691",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2023-03-01",
+ "title": "唐山市生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817ca25a70017ca6b501eb0f6b",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/70940855eb5842f8a2369690493e1314.doc",
+  "ossWordOfdPath": "prod/20210416/70940855eb5842f8a2369690493e1314.ofd",
+  "ossWordOfdSize": 175084,
+  "ossPdfPath": "prod/20210416/4fb798c65f25418295c586ce5126a101.PDF",
+  "ossPdfOfdPath": "prod/20210416/4fb798c65f25418295c586ce5126a101.ofd",
+  "ossPdfOfdSize": 5591465
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817ca25a70017ca6b501eb0f6b",
+   "title": "常州市天目湖保护条例",
+   "gbrq": "2021-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282cad026fd0",
+   "title": "常州市天目湖保护条例",
+   "gbrq": "2017-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cc76d83017cde73e8080ead",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73ecd70dee",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73e9550de7",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73eb140de9",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde73ebef0dec",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-04-16",
+ "title": "常州市天目湖保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

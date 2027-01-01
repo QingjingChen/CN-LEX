@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818214c2ea0182330107601add",
+ "ossFile": {
+  "ossWordPath": "prod/20220607/a3609e30da4e4cbba70fd197091a84c3.docx",
+  "ossWordOfdPath": "prod/20220607/a3609e30da4e4cbba70fd197091a84c3.ofd",
+  "ossWordOfdSize": 80901,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818225624c018233018b4c00a9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182255851018233013cff00ab",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182255851018233015b8800ad",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea01823301a4921aec",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816e4e1a67016e5ac62d8735a8",
+   "title": "红河哈尼族彝族自治州蒙自城市管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "红河哈尼族彝族自治州人大常务委员会",
+ "gbrq": "2022-06-07",
+ "sxrq": "2022-06-20",
+ "title": "红河哈尼族彝族自治州人民代表大会常务委员会关于修改《红河哈尼族彝族自治州蒙自城市管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

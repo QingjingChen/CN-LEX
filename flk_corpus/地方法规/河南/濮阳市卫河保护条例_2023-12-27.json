@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d0c98f0018d16b198b2311c",
+ "ossFile": {
+  "ossWordPath": "prod/20231227/561fa1333a16433eaf69f281b73bdff9.docx",
+  "ossWordOfdPath": "prod/20231227/561fa1333a16433eaf69f281b73bdff9.ofd",
+  "ossWordOfdSize": 159883,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6beb55b53b2a4b5ba8b45d31b99a93ed",
+   "title": "濮阳市人民代表大会常务委员会关于修改《濮阳市大气污染防治条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08e34b0b9658b",
+   "title": "濮阳市卫河保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c98f0018d16b198b2311c",
+   "title": "濮阳市卫河保护条例",
+   "gbrq": "2023-12-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d31427ac37ba7",
+   "title": "濮阳市第九届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d314265717b9c",
+   "title": "河南省人民代表大会常务委员会关于批准《濮阳市卫河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d31426ecd7ba0",
+   "title": "关于《濮阳市卫河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d31426a2c7b9e",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d31427f827bab",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "濮阳市人民代表大会常务委员会",
+ "gbrq": "2023-12-27",
+ "sxrq": "2024-05-01",
+ "title": "濮阳市卫河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

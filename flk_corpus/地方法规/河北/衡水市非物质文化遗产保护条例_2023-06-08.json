@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818188c8adb801890b0bc10b5990",
+ "ossFile": {
+  "ossWordPath": "prod/20230608/1d723e49eba74ff4904665449211c6da.docx",
+  "ossWordOfdPath": "prod/20230608/1d723e49eba74ff4904665449211c6da.ofd",
+  "ossWordOfdSize": 134826,
+  "ossPdfPath": "prod/20230608/07c8bd9eeada4756ab236bf3dd675433.pdf",
+  "ossPdfOfdPath": "prod/20230608/07c8bd9eeada4756ab236bf3dd675433.ofd",
+  "ossPdfOfdSize": 328800
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189d40b007f27d9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d40ab32826dc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d40adb3026e1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d40ac7ae26e0",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "衡水市人民代表大会常务委员会",
+ "gbrq": "2023-06-08",
+ "sxrq": "2023-09-01",
+ "title": "衡水市非物质文化遗产保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

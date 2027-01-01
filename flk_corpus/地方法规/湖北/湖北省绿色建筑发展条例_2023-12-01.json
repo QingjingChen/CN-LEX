@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818c24da9e018c5d41f93659d3",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/6d5ffaead3c54784a4490d985ab39ba2.docx",
+  "ossWordOfdPath": "prod/20231201/6d5ffaead3c54784a4490d985ab39ba2.ofd",
+  "ossWordOfdSize": 162391,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c8a5986f91d5e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8a595e331d59",
+   "title": "关于《湖北省绿色建筑发展条例（草案）》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8a59475c1d79",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省绿色建筑发展条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8a592c5b1e20",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省绿色建筑发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c8a599a6a1d62",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8a59adb41e2c",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《湖北省绿色建筑发展条例(草案)》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-03-01",
+ "title": "湖北省绿色建筑发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

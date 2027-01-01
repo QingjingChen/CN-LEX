@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081818d0c93b6018d116c92c41cb2",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/96fa1606370c4244b71fdd1999c4f7be.docx",
+  "ossWordOfdPath": "prod/20231129/96fa1606370c4244b71fdd1999c4f7be.ofd",
+  "ossWordOfdSize": 144232,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "166c697f3f7f43f9af5d71e017c5ed05",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省中小企业促进条例》、《贵州省湿地保护条例》、《贵州省邮政条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05adc7d1b5e9c",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819aedd63e019b11d52f6b0241",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2025-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c93b6018d116c92c41cb2",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3521d042c",
+   "title": "贵州省湿地保护条例",
+   "gbrq": "2015-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d3b23d8ca0d61",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3bae81390ff6",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3b23d47b0bf2",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d3b23e0cd0bf6",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省湿地保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff808181922891870192795ec52c0fbb",
+ "ossFile": {
+  "ossWordPath": "prod/20240927/a75ba2fe22574f10bad80beae31f6c2f.docx",
+  "ossWordOfdPath": "prod/20240927/a75ba2fe22574f10bad80beae31f6c2f.ofd",
+  "ossWordOfdSize": 135213,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181922891870192795ec52c0fbb",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2024-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817db1b755017dbcf642be1ec5",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280888b34a83",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192d5f364993a7d",
+   "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d2e2da80365a",
+   "title": "修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192d2e2d5af359c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2024-11-01",
+ "title": "北京市各级人民代表大会常务委员会规范性文件备案审查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,112 @@
+{
+ "bbbs": "ff808181a1cf000801a1ec5a00700d8c",
+ "ossFile": {
+  "ossWordPath": "prod/20200420/ce416a8930a5406898391f90eba42222.docx",
+  "ossWordOfdPath": "prod/20200420/ce416a8930a5406898391f90eba42222.ofd",
+  "ossWordOfdSize": 229833,
+  "ossPdfPath": "prod/20200420/1551197f63164a53a8d84c4125b033df.pdf",
+  "ossPdfOfdPath": "prod/20200420/1551197f63164a53a8d84c4125b033df.ofd",
+  "ossPdfOfdSize": 403882
+ },
+ "xgwj": [
+  {
+   "bbbs": "0abb42fd24ea4675b083eaa02b428d27",
+   "title": "赣州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a1e8afacc36026",
+   "title": "赣州市城市管理条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181a1cf000801a1ec5a00700d8c",
+   "title": "赣州市城市管理条例",
+   "gbrq": "2020-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128294d376c21",
+   "title": "赣州市城市管理条例",
+   "gbrq": "2017-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1219b07261724399942a658b04dc9d98",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "445815df3ece44b0a396a3b22c2e5f01",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6434e396dde4afd8e9739fd479e6cdf",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "282dc25d0ee2446e824279273a20bf31",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "45a7c6969a864abc92f8ea288bcbbd95",
+   "title": "草案修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60ef509c7889421a932b1d3586bb4eec",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "135c405419b747d09f97238f7e4cafae",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a5aa40598584f33b57e78775ccdb26f",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2020-04-20",
+ "sxrq": "2020-04-20",
+ "title": "赣州市城市管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

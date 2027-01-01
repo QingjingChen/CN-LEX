@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff80808174681d4a017475cebe3310b8",
+ "ossFile": {
+  "ossWordPath": "prod/20200123/b23d5957bc1642d584d0aa0494f549d9.docx",
+  "ossWordOfdPath": "prod/20200123/b23d5957bc1642d584d0aa0494f549d9.ofd",
+  "ossWordOfdSize": 142000,
+  "ossPdfPath": "prod/20200123/2c35a024c0254ae2ad68cd0d2f4ee284.pdf",
+  "ossPdfOfdPath": "prod/20200123/2c35a024c0254ae2ad68cd0d2f4ee284.ofd",
+  "ossPdfOfdSize": 615743
+ },
+ "xgwj": [
+  {
+   "bbbs": "93c29febd88f4535a9486bb9c6acb41b",
+   "title": "大同市人民代表大会常务委员会关于修改《大同市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1a9413daf5037",
+   "title": "大同市大气污染防治条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174681d4a017475cebe3310b8",
+   "title": "大同市大气污染防治条例",
+   "gbrq": "2020-01-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2020-01-23",
+ "sxrq": "2020-03-01",
+ "title": "大同市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

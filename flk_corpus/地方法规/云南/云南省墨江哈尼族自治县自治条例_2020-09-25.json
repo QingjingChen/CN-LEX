@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808081752b7d430175886958bc55cd",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/598c883d508a45c7b79f2048a725cee3.docx",
+  "ossWordOfdPath": "prod/20200925/598c883d508a45c7b79f2048a725cee3.ofd",
+  "ossWordOfdSize": 204458,
+  "ossPdfPath": "prod/20200925/6ab12b5f2d19473598675e97ac048273.pdf",
+  "ossPdfOfdPath": "prod/20200925/6ab12b5f2d19473598675e97ac048273.ofd",
+  "ossPdfOfdSize": 260079
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d430175886958bc55cd",
+   "title": "云南省墨江哈尼族自治县自治条例",
+   "gbrq": "2020-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284b67d40a40",
+   "title": "云南省墨江哈尼族自治县自治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c102000370218",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c10204f290270",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1020b9250222",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c102013db026c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1020de630225",
+   "title": "云常备（2020）55号：云南省墨江哈尼族自治县自治条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1020fc2e0229",
+   "title": "修正案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "墨江哈尼族自治县人民代表大会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-11-01",
+ "title": "云南省墨江哈尼族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

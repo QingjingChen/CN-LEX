@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818c24df58018ce8af0f104293",
+ "ossFile": {
+  "ossWordPath": "prod/20231122/86f395119e3b4c4d8cea8064f762e733.docx",
+  "ossWordOfdPath": "prod/20231122/86f395119e3b4c4d8cea8064f762e733.ofd",
+  "ossWordOfdSize": 163224,
+  "ossPdfPath": "prod/20231122/f3b1c18b90254f30a41aeda5b10e7e20.pdf",
+  "ossPdfOfdPath": "prod/20231122/f3b1c18b90254f30a41aeda5b10e7e20.ofd",
+  "ossPdfOfdSize": 706456
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ce8af0f104293",
+   "title": "上海市实施《中华人民共和国土地管理法》办法",
+   "gbrq": "2023-11-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfdfce605f89",
+   "title": "上海市实施《中华人民共和国土地管理法》办法",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285b23981a7d",
+   "title": "上海市实施《中华人民共和国土地管理法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018dbfc9cd4306d5",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第十四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc9d85e0752",
+   "title": "关于《上海市实施〈中华人民共和国土地管理法〉办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc9db4406df",
+   "title": "上海市人民代表大会法制委员会关于《上海市实施〈中华人民共和国土地管理法〉办法（修订草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018dbfc9dfcc06e1",
+   "title": "上海市人民代表大会法制委员会关于《上海市实施〈中华人民共和国土地管理法〉办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018dbfc9e647075b",
+   "title": "上海市人民代表大会城市建设环境保护委员会关于《上海市实施〈中华人民共和国土地管理法〉办法（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-11-22",
+ "sxrq": "2024-01-01",
+ "title": "上海市实施《中华人民共和国土地管理法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

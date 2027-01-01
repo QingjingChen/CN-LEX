@@ -1,0 +1,45 @@
+{
+ "bbbs": "4028abcc612777930161285c359c1b7b",
+ "ossFile": {
+  "ossWordPath": "prod/20160729/b524cd7a247641d1bcc931b3b180252f.docx",
+  "ossWordOfdPath": "prod/20160729/b524cd7a247641d1bcc931b3b180252f.ofd",
+  "ossWordOfdSize": 138608,
+  "ossPdfPath": "prod/20160729/57d597372e6340c89ffed8d8dd05cf98.pdf",
+  "ossPdfOfdPath": "prod/20160729/57d597372e6340c89ffed8d8dd05cf98.ofd",
+  "ossPdfOfdSize": 775972
+ },
+ "xgwj": [
+  {
+   "bbbs": "bb36ca313a774239bb3dfe768243f70b",
+   "title": "浙江省人民代表大会常务委员会关于废止《浙江省信访条例》决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181841250d101842d5b3bce13fb",
+   "title": "浙江省人民代表大会常务委员会关于废止《浙江省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f7c018779ffaaec12e1",
+   "title": "浙江省人民代表大会常务委员会关于废止《浙江省信访条例》的决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2016-07-29",
+ "sxrq": null,
+ "title": "浙江省信访条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

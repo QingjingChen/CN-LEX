@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817dc68c03017ddac2dd321f11",
+ "ossFile": {
+  "ossWordPath": "prod/20211018/db9369a8ddd4469587c7b3df8064e40e.docx",
+  "ossWordOfdPath": "prod/20211018/db9369a8ddd4469587c7b3df8064e40e.ofd",
+  "ossWordOfdSize": 183133,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "024b0ecc9db04925b749ee39e424fbd1",
+   "title": "资阳市人民代表大会常务委员会关于修改《资阳市大气污染防治条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0478cf3c5794a",
+   "title": "资阳市大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68c03017ddac2dd321f11",
+   "title": "资阳市大气污染防治条例",
+   "gbrq": "2021-10-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e38f6a6654795",
+   "title": "（公告）《资阳市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e38f65ff7478c",
+   "title": "（决定）关于批准《资阳市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e38f67ea41524",
+   "title": "《资阳市大气污染防治条例》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e38f675324639",
+   "title": "（审议结果的报告）关于《资阳市大气污染防治条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "资阳市人民代表大会常务委员会",
+ "gbrq": "2021-10-18",
+ "sxrq": "2021-12-01",
+ "title": "资阳市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

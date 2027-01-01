@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817a6bd5c4017a7596076208a4",
+ "ossFile": {
+  "ossWordPath": "prod/20210603/1d14f72df2bb4fb289972c1a394110bc.docx",
+  "ossWordOfdPath": "prod/20210603/1d14f72df2bb4fb289972c1a394110bc.ofd",
+  "ossWordOfdSize": 144443,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d11276fb9a5e4449bdd07e96f2e0b239",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》、《南充市城镇环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191def79cfd1d3c",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": "2024-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a6bd5c4017a7596076208a4",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": "2021-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282139e062f3",
+   "title": "南充市城市园林绿化条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017beccbd0ce03b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017beccbd1b20395",
+   "title": "南充市人民代表大会常务委员会关于修改《南充市城市园林绿化条例》等三部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017beccbc95003b3",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017beccbcc5703b1",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017beccbcaad03b5",
+   "title": "《关于修改〈南充市城市园林绿化条例〉等三部法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南充市人民代表大会常务委员会",
+ "gbrq": "2021-06-03",
+ "sxrq": "2021-06-03",
+ "title": "南充市城市园林绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

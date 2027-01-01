@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181857bbb76018584df0c9c108f",
+ "ossFile": {
+  "ossWordPath": "prod/20221226/d36c9d97a125472aa4b5308d2fedffee.doc",
+  "ossWordOfdPath": "prod/20221226/d36c9d97a125472aa4b5308d2fedffee.ofd",
+  "ossWordOfdSize": 270344,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ec227ebab2dd4dbdbc76d55700e187f2",
+   "title": "黑龙江省人民代表大会常务委员会关于修改《黑龙江省优化营商环境条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819bdff392019be99be9a64c11",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2025-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bbb76018584df0c9c108f",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2022-12-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181857bca5e018594d55c5333b8",
+   "title": "黑龙江省优化营商环境条例",
+   "gbrq": "2019-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f4018600bde5bd4cf0",
+   "title": "公告第57号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600be1da34cfc",
+   "title": "关于《黑龙江省优化营商环境条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600be0a2f4cf9",
+   "title": "关于省优化营商环境条例修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600be37a74cff",
+   "title": "关于省优化营商环境条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2022-12-26",
+ "sxrq": "2023-03-01",
+ "title": "黑龙江省优化营商环境条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

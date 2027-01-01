@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819c46fdc3019c51845cb04d59",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/f5a47f15b53f41aeb0c85d593f0e6e5f.docx",
+  "ossWordOfdPath": "prod/20251126/f5a47f15b53f41aeb0c85d593f0e6e5f.ofd",
+  "ossWordOfdSize": 138987,
+  "ossPdfPath": "prod/20251126/33f74c5bcc734724933c8ef7f76b5e76.pdf",
+  "ossPdfOfdPath": "prod/20251126/33f74c5bcc734724933c8ef7f76b5e76.ofd",
+  "ossPdfOfdSize": 781423
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c51845cb04d59",
+   "title": "上海市少数民族权益保障条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f70d0e377f",
+   "title": "上海市少数民族权益保障条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ba4c1814fd1a4ed0a2f60ffd88c759fd",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fbdfbd37f96d432eb7c191cc060dd2e3",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f321905a8e94dadb26dae0d5de4fedd",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "072f3bb7a01a4319b221a6739d20d98f",
+   "title": "4件地方性法规和废止的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6a29749492f46fc9de48d21585898c0",
+   "title": "4件地方性法规和废止审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a836791736b44175a2ab6112b0021655",
+   "title": "4件地方性法规和废止的决定（草案）研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-11-27",
+ "title": "上海市少数民族权益保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

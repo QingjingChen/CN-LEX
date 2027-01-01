@@ -1,0 +1,73 @@
+{
+ "bbbs": "24372668c06b42f385caf70917dd2f54",
+ "ossFile": {
+  "ossWordPath": "prod/20191014/f7ec3b6a29c54651aff683bfd4d93c57.docx",
+  "ossWordOfdPath": "prod/20191014/f7ec3b6a29c54651aff683bfd4d93c57.ofd",
+  "ossWordOfdSize": 73127,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "2322d193872d473bb874c67db83ec987",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7603f02a4ec440398e3157b6923f4e24",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e6f999fe6b89432497a96a2ae8fcbfb4",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127ea5d5229d8",
+   "title": "深圳市市、区人民代表大会常务委员会执法检查条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161288daafb4410",
+   "title": "深圳市节约用水条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612848e23307e4",
+   "title": "深圳市人民代表大会常务委员会联系代表和保障代表执行职务的规定"
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167bb056d642661",
+   "title": "深圳市养犬管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e70a70262f",
+   "title": "深圳市人民代表大会代表建议、批评和意见办理规定"
+  },
+  {
+   "bbbs": "ff8081819b697220019bb185a4d2547d",
+   "title": "深圳市排水条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-10-14",
+ "sxrq": "2019-10-14",
+ "title": "深圳市人民代表大会常务委员会关于修改《深圳市市、区人民代表大会常务委员会执法检查条例》等六项法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

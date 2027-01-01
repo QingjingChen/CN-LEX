@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd63e019b1ff3137644f6",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/08e90466634b4f639461a577954da553.docx",
+  "ossWordOfdPath": "prod/20251126/08e90466634b4f639461a577954da553.ofd",
+  "ossWordOfdSize": 185740,
+  "ossPdfPath": "prod/20251126/b91037fa16ef4624b3e31a144c6f052c.pdf",
+  "ossPdfOfdPath": "prod/20251126/b91037fa16ef4624b3e31a144c6f052c.ofd",
+  "ossPdfOfdSize": 1804569
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ce38d2ef60ca4a8290cebf3fa42bb277",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b2f8278802f49f7be0ed7467b4bdc63",
+   "title": "关于《河北省永定河保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cff397a9b8e24117991c9cab448f7565",
+   "title": "关于《河北省永定河保护条例（草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5d2df4dc1ef84ba6b713a1a98395b87c",
+   "title": "关于《河北省永定河保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2026-01-01",
+ "title": "河北省永定河保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

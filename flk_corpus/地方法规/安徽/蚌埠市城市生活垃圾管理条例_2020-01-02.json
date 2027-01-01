@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1016fcae818ab179c",
+ "ossFile": {
+  "ossWordPath": "prod/20200102/e15065b4d4f94e82a3cb868f2b5852b5.doc",
+  "ossWordOfdPath": "prod/20200102/e15065b4d4f94e82a3cb868f2b5852b5.ofd",
+  "ossWordOfdSize": 161558,
+  "ossPdfPath": "prod/20200102/9ee0b20f18ae46a9819bd42eb1b4c813.pdf",
+  "ossPdfOfdPath": "prod/20200102/9ee0b20f18ae46a9819bd42eb1b4c813.ofd",
+  "ossPdfOfdSize": 203726
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018fbdaf0df04974",
+   "title": "蚌埠市人民代表大会常务委员会关于修改《蚌埠市城市生活垃圾管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d4301761ce63b5847f2",
+   "title": "蚌埠市城市生活垃圾管理条例",
+   "gbrq": "2020-10-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fcae818ab179c",
+   "title": "蚌埠市城市生活垃圾管理条例",
+   "gbrq": "2020-01-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "蚌埠市人民代表大会常务委员会",
+ "gbrq": "2020-01-02",
+ "sxrq": "2020-07-01",
+ "title": "蚌埠市城市生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff808181844230ec0185528bca584f8c",
+ "ossFile": {
+  "ossWordPath": "prod/20221125/691e2d1ecd6c424fb6dec68de25ccd06.doc",
+  "ossWordOfdPath": "prod/20221125/691e2d1ecd6c424fb6dec68de25ccd06.ofd",
+  "ossWordOfdSize": 135857,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c5d2b016632a8",
+   "title": "湖北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2023-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec0185528bca584f8c",
+   "title": "湖北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2022-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285d63991c99",
+   "title": "湖北省实施《中华人民共和国工会法》办法",
+   "gbrq": "2003-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f4018600d9c0ce4de3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d8d3a14d97",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600d9e6e24deb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600da0eb54df0",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b2018600d9fa3b4da9",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f4018600d9d4104de8",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-11-25",
+ "sxrq": "2022-11-25",
+ "title": "湖北省实施《中华人民共和国工会法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

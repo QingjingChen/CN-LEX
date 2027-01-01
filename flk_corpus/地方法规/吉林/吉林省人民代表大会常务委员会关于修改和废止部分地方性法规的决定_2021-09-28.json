@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817ed766ea017ee24e82881917",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/e6af507354374871bf3163a6cdc03b30.doc",
+  "ossWordOfdPath": "prod/20210928/e6af507354374871bf3163a6cdc03b30.ofd",
+  "ossWordOfdSize": 84889,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017ee24ea9401523",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee24e9053191d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee24e8ac11919",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284e43650cf6",
+   "title": "吉林省防震减灾条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161289244ce48e4",
+   "title": "吉林省建筑市场管理条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612837de597762",
+   "title": "吉林省计量管理条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f1b172317f",
+   "title": "吉林省国家通用语言文字条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612848266c0738",
+   "title": "吉林省道路运输条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f274ed324a",
+   "title": "吉林省水路交通条例"
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01684b70ae1a0b37",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "吉林省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

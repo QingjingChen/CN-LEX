@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817d7e735a017d997fdfa154b0",
+ "ossFile": {
+  "ossWordPath": "prod/20211127/00a1cb628e454a568fd942ce45bdcdae.doc",
+  "ossWordOfdPath": "prod/20211127/00a1cb628e454a568fd942ce45bdcdae.ofd",
+  "ossWordOfdSize": 158181,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017ddbd728a82c5a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddbd74f3c2daa",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddbd735672c52",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddbd73d4e2da5",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017ddbd749662c54",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鄂尔多斯市人民代表大会常务委员会",
+ "gbrq": "2021-11-27",
+ "sxrq": "2022-03-01",
+ "title": "鄂尔多斯市政务服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

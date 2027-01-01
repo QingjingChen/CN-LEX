@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181a22bcb4901a28334b120517e",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/fc13bea83bf34e18945e5fcd599efdd7.docx",
+  "ossWordOfdPath": "prod/20261127/fc13bea83bf34e18945e5fcd599efdd7.ofd",
+  "ossWordOfdSize": 174225,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a28334b120517e",
+   "title": "北京市建筑绿色发展条例",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24da9e018c90d0b6f81758",
+   "title": "北京市建筑绿色发展条例",
+   "gbrq": "2023-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ee560d9da0ee4fe2b07dc94f782fae47",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ae36da029b2e44ef915a8b5cfb7fba8d",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "53f249a0b60c4db5b1c75bf8f0136d78",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8fdff89577345fea8c06774c40a4327",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2026-11-27",
+ "title": "北京市建筑绿色发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

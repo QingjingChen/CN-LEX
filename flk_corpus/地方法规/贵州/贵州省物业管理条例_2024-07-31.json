@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819150444501915a3da75418da",
+ "ossFile": {
+  "ossWordPath": "prod/20240731/739a2a83dd55489ebe13df163e61e649.docx",
+  "ossWordOfdPath": "prod/20240731/739a2a83dd55489ebe13df163e61e649.ofd",
+  "ossWordOfdSize": 223864,
+  "ossPdfPath": "prod/20240731/cba67da9f70d403bbdef2e6d7551bd22.pdf",
+  "ossPdfOfdPath": "prod/20240731/cba67da9f70d403bbdef2e6d7551bd22.ofd",
+  "ossPdfOfdSize": 460585
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150444501915a3da75418da",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2024-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300f309650768",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ca05950ac1",
+   "title": "贵州省物业管理条例",
+   "gbrq": "2010-09-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019512a0a72c7965",
+   "title": "贵州省物业管理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019512a0b9ff530a",
+   "title": "关于贵州省物业管理条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019512a0f3e75317",
+   "title": "贵州省物业管理条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019512a0e0c55314",
+   "title": "贵州省物业管理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019512a0cce0530f",
+   "title": "物业管理条例修订草案修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-07-31",
+ "sxrq": "2025-01-01",
+ "title": "贵州省物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

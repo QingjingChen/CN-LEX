@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f0e7b01955fc0738f62e9",
+ "ossFile": {
+  "ossWordPath": "prod/20241231/01b4efb2b1684269a7694c6b4c3da5b8.docx",
+  "ossWordOfdPath": "prod/20241231/01b4efb2b1684269a7694c6b4c3da5b8.ofd",
+  "ossWordOfdSize": 183148,
+  "ossPdfPath": "prod/20241231/3450071bcae24ca59d69f90f2daf0a86.pdf",
+  "ossPdfOfdPath": "prod/20241231/3450071bcae24ca59d69f90f2daf0a86.ofd",
+  "ossPdfOfdSize": 677051
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01955fc0738f62e9",
+   "title": "上海市社会救助条例",
+   "gbrq": "2024-12-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9688824190168db79c4180c1f",
+   "title": "上海市社会救助条例",
+   "gbrq": "2018-11-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201956e1255194d2d",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e124be92d8d",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e1255264d2e",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e1269a52da1",
+   "title": "关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e126e802da3",
+   "title": "上海市人民代表大会法制委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e1272b94d44",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-12-31",
+ "sxrq": "2025-01-01",
+ "title": "上海市社会救助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

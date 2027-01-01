@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128120e0d5295",
+ "ossFile": {
+  "ossWordPath": "prod/20150923/4bff73b63cd64e90bbdee32d8840d644.docx",
+  "ossWordOfdPath": "prod/20150923/4bff73b63cd64e90bbdee32d8840d644.ofd",
+  "ossWordOfdSize": 166058,
+  "ossPdfPath": "prod/20150923/abd054a3621e47ca8ffb5490c3b00505.pdf",
+  "ossPdfOfdPath": "prod/20150923/abd054a3621e47ca8ffb5490c3b00505.ofd",
+  "ossPdfOfdSize": 247936
+ },
+ "xgwj": [
+  {
+   "bbbs": "94997d7da98646908bea4d7305feeea5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816facb59c016fb28079900b09",
+   "title": "湖北省农村五保供养条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128120e0d5295",
+   "title": "湖北省农村五保供养条例",
+   "gbrq": "2015-09-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2015-09-23",
+ "sxrq": "2015-12-01",
+ "title": "湖北省农村五保供养条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818b2884d0018b388ba51e297e",
+ "ossFile": {
+  "ossWordPath": "prod/20230807/e19d47b5e77044d98568966d5559d0a2.docx",
+  "ossWordOfdPath": "prod/20230807/e19d47b5e77044d98568966d5559d0a2.ofd",
+  "ossWordOfdSize": 119403,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197b1a5f10954a4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b1a608220461",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197b1a5dc875b98",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197b1a5c7d854a0",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b1a5b2a30456",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197b1a61c8c5b9c",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b1a6315b0467",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹰潭市人民代表大会常务委员会",
+ "gbrq": "2023-08-07",
+ "sxrq": "2024-01-01",
+ "title": "鹰潭市海绵城市规划建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

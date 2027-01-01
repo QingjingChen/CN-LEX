@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff808081736ba74201744daf497d0963",
+ "ossFile": {
+  "ossWordPath": "prod/20190809/1afab4db380f4bdc9748f24ed5b90523.doc",
+  "ossWordOfdPath": "prod/20190809/1afab4db380f4bdc9748f24ed5b90523.ofd",
+  "ossWordOfdSize": 131609,
+  "ossPdfPath": "prod/20190809/ad13ae0dcf29485ab5717b3674a265b1.pdf",
+  "ossPdfOfdPath": "prod/20190809/ad13ae0dcf29485ab5717b3674a265b1.ofd",
+  "ossPdfOfdSize": 520647
+ },
+ "xgwj": [
+  {
+   "bbbs": "93c29febd88f4535a9486bb9c6acb41b",
+   "title": "大同市人民代表大会常务委员会关于修改《大同市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1a9421a53504d",
+   "title": "大同市河道管理条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201744daf497d0963",
+   "title": "大同市河道管理条例",
+   "gbrq": "2019-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281337ef53c6",
+   "title": "大同市河道管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "大同市人民代表大会常务委员会",
+ "gbrq": "2019-08-09",
+ "sxrq": "2019-10-01",
+ "title": "大同市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

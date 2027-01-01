@@ -1,0 +1,85 @@
+{
+ "bbbs": "4c9d90a0522f4ad8a78cc6bea8dab22f",
+ "ossFile": {
+  "ossWordPath": "prod/20200512/4262e9ac26724f05a499a48b3631db95.docx",
+  "ossWordOfdPath": "prod/20200512/4262e9ac26724f05a499a48b3631db95.ofd",
+  "ossWordOfdSize": 92608,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "807ab2cb084c4bbf85717f2cc5bf8f3d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "99c6b8258f7848c4b904b8e94c550b31",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7b25f86f0b4542a797a37e37bc3b0200",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "86f028a294d349c1b32387b1de35e877",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f00a71a477cc47ea9638f4c8ea911090",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "971ce4a030cd4ccdb12e8c1eb6281343",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161282d154f7046",
+   "title": "佛山市扬尘污染防治条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127e72e062657",
+   "title": "佛山市历史文化街区和历史建筑保护条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281e300c5f7d",
+   "title": "佛山市治理货物运输车辆超限超载条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2020-05-12",
+ "sxrq": "2020-05-12",
+ "title": "佛山市人民代表大会常务委员会关于修改《佛山市历史文化街区和历史建筑保护条例》等三项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

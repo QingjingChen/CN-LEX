@@ -1,0 +1,53 @@
+{
+ "bbbs": "b7ab11dbff82458a94a15f7b26fe9c89",
+ "ossFile": {
+  "ossWordPath": "prod/20250604/5ecf45b5206f4acbb3c9436ea6c01b4e.docx",
+  "ossWordOfdPath": "prod/20250604/5ecf45b5206f4acbb3c9436ea6c01b4e.ofd",
+  "ossWordOfdSize": 49905,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "49ecbde5acd4463fb6d5eaec30ede1cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dd25b0becba5482692a040487ad91e16",
+   "title": "关于《山西省各级人民代表大会选举实施细则（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad08471fc0a04297b41ecf8687d12c37",
+   "title": "山西省人大法制委员会关于《山西省各级人民代表大会选举实施细则（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e757ac0177f6ed7f8d0dc4",
+   "title": "山西省各级人民代表大会选举实施细则"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2025-06-04",
+ "sxrq": "2025-06-04",
+ "title": "山西省人民代表大会常务委员会关于修改《山西省各级人民代表大会选举实施细则》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

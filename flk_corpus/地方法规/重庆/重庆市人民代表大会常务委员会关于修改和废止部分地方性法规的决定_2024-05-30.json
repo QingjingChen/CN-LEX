@@ -1,0 +1,73 @@
+{
+ "bbbs": "6b7e1b32e6354270b874047fd2a4b581",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/1ece9542450a43b8af7b96e90b6e5c27.docx",
+  "ossWordOfdPath": "prod/20240530/1ece9542450a43b8af7b96e90b6e5c27.ofd",
+  "ossWordOfdSize": 93321,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923f219acd2e1e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923f2175393136",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923f2162f02e16",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817b63b935017b7ae96f727940",
+   "title": "重庆市物业管理条例"
+  },
+  {
+   "bbbs": "ff808181842c261c01842d582086063d",
+   "title": "重庆市实施《中华人民共和国渔业法》办法"
+  },
+  {
+   "bbbs": "4028abcc612777930161281ac9fa5bd2",
+   "title": "重庆市实施全民义务植树条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb6720b30bc4",
+   "title": "重庆市绿化条例"
+  },
+  {
+   "bbbs": "4028abcc6127779301612819030759cf",
+   "title": "重庆市实施《中华人民共和国乡镇企业法》办法"
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7accb90002",
+   "title": "重庆市行政事业性收费管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-05-30",
+ "title": "重庆市人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

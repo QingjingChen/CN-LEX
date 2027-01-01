@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081817e6c4d1f017e751d3bbe03cd",
+ "ossFile": {
+  "ossWordPath": "prod/20211215/e4d49fec898743cc812a468fbbf21a20.docx",
+  "ossWordOfdPath": "prod/20211215/e4d49fec898743cc812a468fbbf21a20.ofd",
+  "ossWordOfdSize": 73296,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e6c466b017e751d8da703f8",
+   "title": "湘潭市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c4d1f017e751d606103d0",
+   "title": "湖南省人民代表大会常务委员会关于批准《湘潭市人大常委会关于修改〈湘潭市城市市容和环境卫生管理条例〉等三件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e751d797e03f5",
+   "title": "关于《湘潭市人民代表大会常务委员会关于修改〈湘潭市城市市容和环境卫生管理条例〉等三件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e6c466b017e751d70eb03f1",
+   "title": "湖南省人民代表大会法制委员会关于《湘潭市人大常委会关于修改〈湘潭市城市市容和环境卫生管理条例〉等三件地方性法规的决定》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5b9681cdbbd016859c70e0e0efe",
+   "title": "湘潭市城市绿化条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281b4a5b5c67",
+   "title": "湘潭市城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "2c90e5b9617a3e490161bb4aea5d048c",
+   "title": "湘潭市历史建筑和历史文化街区保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "湘潭市人民代表大会常务委员会",
+ "gbrq": "2021-12-15",
+ "sxrq": "2021-12-15",
+ "title": "湘潭市人大常委会关于修改《湘潭市城市市容和环境卫生管理条例》等三件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

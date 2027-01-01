@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818d0c9751018d116d48d111bd",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/8a493adcf4614c1fbe92ba966fe7d8b0.docx",
+  "ossWordOfdPath": "prod/20231129/8a493adcf4614c1fbe92ba966fe7d8b0.ofd",
+  "ossWordOfdSize": 208763,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b3aa019efc8467a24f4d",
+   "title": "贵州省消费者权益保护条例",
+   "gbrq": "2026-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c9751018d116d48d111bd",
+   "title": "贵州省消费者权益保护条例",
+   "gbrq": "2023-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f1276019300eac773478f",
+   "title": "贵州省消费者权益保护条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128453865048d",
+   "title": "贵州省消费者权益保护条例",
+   "gbrq": "2012-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019497daef5048ca",
+   "title": "《贵州省人民代表大会常务委员会关于修改贵州省乡镇人民代表大会工作条例等地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019497dab02748a8",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省乡镇人民代表大会工作条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019497dae9e11885",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019497daf5bd188b",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省土地登记条例〉等地方性法规的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省乡镇人民代表大会工作条例〉的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2024-01-01",
+ "title": "贵州省消费者权益保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

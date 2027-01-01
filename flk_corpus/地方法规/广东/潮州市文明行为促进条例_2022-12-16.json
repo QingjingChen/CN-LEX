@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181844232f7018556536beb2d7b",
+ "ossFile": {
+  "ossWordPath": "prod/20221216/7af179eebaca48079741e5bd0043f6da.docx",
+  "ossWordOfdPath": "prod/20221216/7af179eebaca48079741e5bd0043f6da.ofd",
+  "ossWordOfdSize": 218509,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181855675b3018556e6c6020107",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018556e6a08800f0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818185567186018556e6d93300f7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556e6eb60010f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181855675b3018556e6b2580102",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会常务委员会",
+ "gbrq": "2022-12-16",
+ "sxrq": "2023-01-01",
+ "title": "潮州市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

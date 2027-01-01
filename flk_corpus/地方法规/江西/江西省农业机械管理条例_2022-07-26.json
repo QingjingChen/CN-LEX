@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818364d9030183776bddf520d2",
+ "ossFile": {
+  "ossWordPath": "prod/20220726/ace20c2b2ded4709a87b7c3d501b6a14.docx",
+  "ossWordOfdPath": "prod/20220726/ace20c2b2ded4709a87b7c3d501b6a14.ofd",
+  "ossWordOfdSize": 158285,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d9030183776bddf520d2",
+   "title": "江西省农业机械管理条例",
+   "gbrq": "2022-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818191d60d410191d9d60af50b30",
+   "title": "江西省农业机械管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612861c0db20d3",
+   "title": "江西省农业机械管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c7de7c192db1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7de06882d7a",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省军人军属权益保障条例》等12件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7de06672d79",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省军人军属权益保障条例》等12件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7de70332dab",
+   "title": "关于《〈江西省军人军属权益保障条例〉等12件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7de69c42da9",
+   "title": "江西省人大法制委员会关于《〈江西省军人军属权益保障条例〉等12件地方性法规修正案（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7de64452da5",
+   "title": "江西省人大法制委员会关于《〈江西省军人军属权益保障条例〉等12件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2022-07-26",
+ "sxrq": "2022-08-01",
+ "title": "江西省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

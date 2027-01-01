@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818181a938250181b2403e65548e",
+ "ossFile": {
+  "ossWordPath": "prod/20220602/c4a6a589e78b408a9c6419594f01ebb6.docx",
+  "ossWordOfdPath": "prod/20220602/c4a6a589e78b408a9c6419594f01ebb6.ofd",
+  "ossWordOfdSize": 109328,
+  "ossPdfPath": "prod/20220602/bc22435d800d43f286fcf1a0a5db6cad.pdf",
+  "ossPdfOfdPath": "prod/20220602/bc22435d800d43f286fcf1a0a5db6cad.ofd",
+  "ossPdfOfdSize": 327449
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181a938250181b2403e65548e",
+   "title": "甘肃省水利工程设施管理保护条例",
+   "gbrq": "2022-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287b16403774",
+   "title": "甘肃省水利工程设施管理保护条例",
+   "gbrq": "2010-09-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181db8287ea1f2f",
+   "title": "甘肃省水利工程设施管理保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181db8260b317ac",
+   "title": "甘肃省水利工程设施管理保护条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181db824d5217a9",
+   "title": "甘肃省水利工程设施管理保护条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181db82398b1eb4",
+   "title": "甘肃省水利工程设施管理保护条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2022-06-02",
+ "sxrq": "2022-08-01",
+ "title": "甘肃省水利工程设施管理保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

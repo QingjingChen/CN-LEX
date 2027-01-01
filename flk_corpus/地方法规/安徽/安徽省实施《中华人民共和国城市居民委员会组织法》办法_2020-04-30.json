@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808172b5f6e30172ca512f300ab2",
+ "ossFile": {
+  "ossWordPath": "prod/20200430/79920b44f33f4b898502495aad9c2a69.docx",
+  "ossWordOfdPath": "prod/20200430/79920b44f33f4b898502495aad9c2a69.ofd",
+  "ossWordOfdSize": 112383,
+  "ossPdfPath": "prod/20200430/451c14ff1c6e4f80ab390b7b5008140e.pdf",
+  "ossPdfOfdPath": "prod/20200430/451c14ff1c6e4f80ab390b7b5008140e.ofd",
+  "ossPdfOfdSize": 310503
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808172b5f6e30172ca512f300ab2",
+   "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": "2020-04-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c47ad40553",
+   "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018fbe9d391d592a",
+   "title": "公告26",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbec8d26b5a59",
+   "title": "安徽省人民代表大会常务委员会关于修改《安徽省实施〈中华人民共和国村民委员会组织法〉办法》等三件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fbe9d72aa50a0",
+   "title": "修改三个法规说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbe9d5f4850f4",
+   "title": "修改三个法规的审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbe9d0daa5926",
+   "title": "修改三部法规审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-04-30",
+ "sxrq": "2020-04-30",
+ "title": "安徽省实施《中华人民共和国城市居民委员会组织法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

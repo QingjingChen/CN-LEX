@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818ba420dc018bb18db4f44790",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/adb24c1a98574db6a44a9003a07853b4.docx",
+  "ossWordOfdPath": "prod/20230927/adb24c1a98574db6a44a9003a07853b4.ofd",
+  "ossWordOfdSize": 127638,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bfa2fe5b36f0b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bfa2fcbac6f06",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bfa2fb7b56f01",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bfa2fa3ab6f72",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bfa2fec2e6f84",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-09-27",
+ "title": "湖北省人民代表大会常务委员会关于进一步加强新时代禁毒工作的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

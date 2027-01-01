@@ -1,0 +1,144 @@
+{
+ "bbbs": "ff808081736bb19d017410cb9bbb64af",
+ "ossFile": {
+  "ossWordPath": "prod/20200722/cc1c5a67e8cc4f58b06988ee3cb136e3.docx",
+  "ossWordOfdPath": "prod/20200722/cc1c5a67e8cc4f58b06988ee3cb136e3.ofd",
+  "ossWordOfdSize": 154056,
+  "ossPdfPath": "prod/20200722/763e3b1f70d14d228cfafeb20bf76ce5.pdf",
+  "ossPdfOfdPath": "prod/20200722/763e3b1f70d14d228cfafeb20bf76ce5.ofd",
+  "ossPdfOfdSize": 725248
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017edc90aa770235",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f9846017e9a6721d972e2",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2022-01-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017410cb9bbb64af",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2020-07-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612803c902456f",
+   "title": "青海省司法鉴定条例",
+   "gbrq": "2014-05-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c1e89017d5c45ddb4307d",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c45e6ce3036",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c478fde3065",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c47521e30a8",
+   "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c470a6e30a6",
+   "title": "青海省人大法制委员会关于对《〈青海省预算管理条例〉等五十四部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c45f08e2f83",
+   "title": "青海省人大财政经济委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中财经方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c46f5663052",
+   "title": "青海省人大教科文卫委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中教科文卫方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c47005f3053",
+   "title": "青海省人大民族侨务外事委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中民族侨务外事方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d5c475f21305d",
+   "title": "青海省人大环境资源保护委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中环境资源保护方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c476b6b2fad",
+   "title": "青海省人大监察和司法委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中监察和司法方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c0e94017d5c4777f22fae",
+   "title": "青海省人大农牧委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中农牧方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d5c47825e30af",
+   "title": "青海省人大社会建设委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中社会委职责方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-07-22",
+ "sxrq": "2020-07-22",
+ "title": "青海省司法鉴定条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

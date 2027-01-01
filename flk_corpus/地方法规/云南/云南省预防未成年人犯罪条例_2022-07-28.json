@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818182257d32018262bd9dc5332d",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/341de12e7d414c309e918b5b45d222fa.doc",
+  "ossWordOfdPath": "prod/20220728/341de12e7d414c309e918b5b45d222fa.ofd",
+  "ossWordOfdSize": 185359,
+  "ossPdfPath": "prod/20220728/8db81c2fec444db686ccae1683836eff.pdf",
+  "ossPdfOfdPath": "prod/20220728/8db81c2fec444db686ccae1683836eff.ofd",
+  "ossPdfOfdSize": 845550
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182257d32018262bd9dc5332d",
+   "title": "云南省预防未成年人犯罪条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8f5ce2846",
+   "title": "云南省预防未成年人犯罪条例",
+   "gbrq": "2010-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182c8d4c20182c94dd3d80059",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d0b50182c94d87ba0052",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182c8d0b50182c94d616f0050",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "云南省预防未成年人犯罪条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

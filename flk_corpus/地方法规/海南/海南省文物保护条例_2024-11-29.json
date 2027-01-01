@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f12760193b349a0095c1b",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/fc0f10e475f84b60b9381546d29a54e4.docx",
+  "ossWordOfdPath": "prod/20241129/fc0f10e475f84b60b9381546d29a54e4.ofd",
+  "ossWordOfdSize": 130309,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193fca0ba340005",
+   "title": "公告（海南省文物保护条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fca08dc500cc",
+   "title": "关于《海南省文物保护条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fca0788a00c8",
+   "title": "海南省人大法制委员会关于《海南省文物保护条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fca0631200c4",
+   "title": "海南省人大法制委员会关于《海南省文物保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fca0cf9b0009",
+   "title": "海南省人大常委会教科文卫工作委员会关于《海南省文物保护条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-03-01",
+ "title": "海南省文物保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

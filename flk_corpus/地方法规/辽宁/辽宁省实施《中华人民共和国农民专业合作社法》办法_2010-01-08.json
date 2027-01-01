@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fb02043be7",
+ "ossFile": {
+  "ossWordPath": "prod/20100108/1053471b4e4e488481443f1c8b8e9c7b.docx",
+  "ossWordOfdPath": "prod/20100108/1053471b4e4e488481443f1c8b8e9c7b.ofd",
+  "ossWordOfdSize": 127629,
+  "ossPdfPath": "prod/20100108/25c42deb4a0847e5abfc707bcbfc9762.pdf",
+  "ossPdfOfdPath": "prod/20100108/25c42deb4a0847e5abfc707bcbfc9762.ofd",
+  "ossPdfOfdSize": 7653389
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817af258f1017b2eed78f81584",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省社会组织管理条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b14a0ad017b2e4d471932ce",
+   "title": "辽宁省实施《中华人民共和国农民专业合作社法》办法",
+   "gbrq": "2021-05-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fb02043be7",
+   "title": "辽宁省实施《中华人民共和国农民专业合作社法》办法",
+   "gbrq": "2010-01-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2010-01-08",
+ "sxrq": null,
+ "title": "辽宁省实施《中华人民共和国农民专业合作社法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "8fe5cc3c0a09472a85fe370dcefe0724",
+ "ossFile": {
+  "ossWordPath": "prod/20240401/f1db73939c6c44cb949b5bb764e2fc38.docx",
+  "ossWordOfdPath": "prod/20240401/f1db73939c6c44cb949b5bb764e2fc38.ofd",
+  "ossWordOfdSize": 35643,
+  "ossPdfPath": "prod/20240401/9d01f00f02f0414cbc7f5425edd619f1.pdf",
+  "ossPdfOfdPath": "prod/20240401/9d01f00f02f0414cbc7f5425edd619f1.ofd",
+  "ossPdfOfdSize": 114386
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f0fe30f966f9c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fe324ec6fa0",
+   "title": "福建省人民代表大会常务委员会关于批准《厦门市人民代表大会常务委员会关于修改〈厦门市农村集体财务审计条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fe337f96fa4",
+   "title": "关于《厦门市人民代表大会常务委员会关于修改〈厦门市农村集体财务审计条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fe34c256fa7",
+   "title": "关于《福州市全域治水条例》《厦门市人民代表大会常务委员会关于修改〈厦门市农村集体财务审计条例〉的决定》审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612802d4f34474",
+   "title": "厦门市农村集体财务审计条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2024-04-01",
+ "sxrq": "2024-04-01",
+ "title": "厦门市人民代表大会常务委员会关于修改《厦门市农村集体财务审计条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

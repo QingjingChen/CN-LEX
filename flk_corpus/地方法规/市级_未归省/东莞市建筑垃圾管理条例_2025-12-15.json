@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819b697249019bde3d00e40e74",
+ "ossFile": {
+  "ossWordPath": "prod/20251215/06613f8ec9df46a88db5638b74bc437b.docx",
+  "ossWordOfdPath": "prod/20251215/06613f8ec9df46a88db5638b74bc437b.ofd",
+  "ossWordOfdSize": 150871,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd1d1d99f59641a0a39d47f82c8cbba6",
+   "title": "东莞市人民代表大会常务委员会关于修改《东莞市生态文明建设促进与保障条例》等四项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a2106b4b0d36ef",
+   "title": "东莞市建筑垃圾管理条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819b697249019bde3d00e40e74",
+   "title": "东莞市建筑垃圾管理条例",
+   "gbrq": "2025-12-15",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "28181110d7e849cb90d9df55d2ff3ece",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "24b96b1372e2498a98f9916041f00cd2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "26a0d9d1788d421bb186c3d8c208c16b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a7fa633857b43cbb26def3c452b034b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2025-12-15",
+ "sxrq": "2026-03-01",
+ "title": "东莞市建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

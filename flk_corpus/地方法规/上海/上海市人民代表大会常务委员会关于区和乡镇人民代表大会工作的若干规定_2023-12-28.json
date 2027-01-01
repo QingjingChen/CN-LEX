@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818d736e08018d784e528412d5",
+ "ossFile": {
+  "ossWordPath": "prod/20231228/70c6e1bf9f1a426ebb9e3622e1e7ea53.docx",
+  "ossWordOfdPath": "prod/20231228/70c6e1bf9f1a426ebb9e3622e1e7ea53.ofd",
+  "ossWordOfdSize": 136717,
+  "ossPdfPath": "prod/20231228/66a648ecc480421ca58bd2cc6e84612d.pdf",
+  "ossPdfOfdPath": "prod/20231228/66a648ecc480421ca58bd2cc6e84612d.ofd",
+  "ossPdfOfdSize": 784498
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018d784e528412d5",
+   "title": "上海市人民代表大会常务委员会关于区和乡镇人民代表大会工作的若干规定",
+   "gbrq": "2023-12-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f726ac379d",
+   "title": "上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定",
+   "gbrq": "2016-04-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191c556adcd7681",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191c556391b7fdc",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定》等5件地方性法规和废止《上海市预防职务犯罪工作若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c5564e947845",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定》等5件地方性法规和废止《上海市预防职务犯罪工作若干规定》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c556d737784e",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定〉》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191c556ec04784f",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市人民代表大会常务委员会关于区县和乡镇人民代表大会工作的若干规定〉》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-12-28",
+ "sxrq": "2023-12-28",
+ "title": "上海市人民代表大会常务委员会关于区和乡镇人民代表大会工作的若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

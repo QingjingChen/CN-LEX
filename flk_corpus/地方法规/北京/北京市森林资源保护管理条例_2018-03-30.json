@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eea6bee016eedc2187604a4",
+ "ossFile": {
+  "ossWordPath": "prod/20180330/9eb30b256b53487a8c4971c37e600fb6.doc",
+  "ossWordOfdPath": "prod/20180330/9eb30b256b53487a8c4971c37e600fb6.ofd",
+  "ossWordOfdSize": 150392,
+  "ossPdfPath": "prod/20180330/517b2e7337e9433283009a5440bf4423.pdf",
+  "ossPdfOfdPath": "prod/20180330/517b2e7337e9433283009a5440bf4423.ofd",
+  "ossPdfOfdSize": 82540667
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818199e72d6e019a0ab3bfe4291f",
+   "title": "北京市实施《中华人民共和国森林法》办法"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eea6bee016eedc2187604a4",
+   "title": "北京市森林资源保护管理条例",
+   "gbrq": "2018-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea3522a0007a",
+   "title": "北京市森林资源保护管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2018-03-30",
+ "sxrq": "2018-03-30",
+ "title": "北京市森林资源保护管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c1017075c491ab7c3d",
+ "ossFile": {
+  "ossWordPath": "prod/20200116/6e17af13336a420dad5ee49461f5cfea.docx",
+  "ossWordOfdPath": "prod/20200116/6e17af13336a420dad5ee49461f5cfea.ofd",
+  "ossWordOfdSize": 113339,
+  "ossPdfPath": "prod/20200116/cfc60049d3d84aaab493f7d90d5cf089.pdf",
+  "ossPdfOfdPath": "prod/20200116/cfc60049d3d84aaab493f7d90d5cf089.ofd",
+  "ossPdfOfdSize": 352419
+ },
+ "xgwj": [
+  {
+   "bbbs": "66ecaa341bf54f5092b7ae0cb8e5aaee",
+   "title": "威海市人民代表大会常务委员会关于修改《威海市城市风貌保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a02406928c68ed",
+   "title": "威海市危险废物管理办法",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017075c491ab7c3d",
+   "title": "威海市危险废物管理办法",
+   "gbrq": "2020-01-16",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2020-01-16",
+ "sxrq": "2020-03-01",
+ "title": "威海市危险废物管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819dba1254019dbda3b6f90bb2",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/e25ec3ed4ebd4d84a6164142ac3b1339.docx",
+  "ossWordOfdPath": "prod/20260402/e25ec3ed4ebd4d84a6164142ac3b1339.ofd",
+  "ossWordOfdSize": 151983,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dbda3b6f90bb2",
+   "title": "河池市立法条例",
+   "gbrq": "2026-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f373a73369",
+   "title": "河池市立法条例",
+   "gbrq": "2016-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f74ba0c3b9f8482980144bc8e8c17fbe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "926482d38505446ea6b2bf8132139b12",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "29675391161846d78d017c52bee91e42",
+   "title": "河池市人大常委会关于《河池市人民代表大会常务委员会关于修改〈河池市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b38ac9d78e244155a28ea2b8a46cd2db",
+   "title": "关于《修改〈河池市立法条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "956012cbfc0643908d191c2bc7eea3e2",
+   "title": "自治区人大法制委员会关于《河池市人民代表大会常务委员会关于修改〈河池市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河池市人民代表大会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-04-02",
+ "title": "河池市立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

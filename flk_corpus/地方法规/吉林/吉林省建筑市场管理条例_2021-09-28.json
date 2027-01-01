@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817dc68c03017dd59aa55713e1",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/32b26ae5fb514a5eb43f189b62064713.DOC",
+  "ossWordOfdPath": "prod/20210928/32b26ae5fb514a5eb43f189b62064713.ofd",
+  "ossWordOfdSize": 181344,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee24a390c18cf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee24a4e001847",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee24a205c14c2",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee24a1b8418cb",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee24a587018d7",
+   "title": "审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "吉林省建筑市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

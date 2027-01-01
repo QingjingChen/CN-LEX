@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebf2d9e084155",
+ "ossFile": {
+  "ossWordPath": "prod/20181011/10c682bc4ada404e856bf411ee7f26f4.docx",
+  "ossWordOfdPath": "prod/20181011/10c682bc4ada404e856bf411ee7f26f4.ofd",
+  "ossWordOfdSize": 123976,
+  "ossPdfPath": "prod/20181011/6a39854738924d36b37f1d7a4f5dc2c6.pdf",
+  "ossPdfOfdPath": "prod/20181011/6a39854738924d36b37f1d7a4f5dc2c6.ofd",
+  "ossPdfOfdSize": 2084341
+ },
+ "xgwj": [
+  {
+   "bbbs": "269142e5461948eca629e67a402656af",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1571588cb43b0",
+   "title": "成都市节约用水管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf2d9e084155",
+   "title": "成都市节约用水管理条例",
+   "gbrq": "2018-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161288489ae3ca3",
+   "title": "成都市节约用水管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2018-10-11",
+ "sxrq": "2018-10-11",
+ "title": "成都市节约用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

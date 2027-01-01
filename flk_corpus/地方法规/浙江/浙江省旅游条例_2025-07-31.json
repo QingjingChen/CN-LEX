@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818198a7eafa0198e020498508ef",
+ "ossFile": {
+  "ossWordPath": "prod/20250731/2ac13590a0ee4f01b036cdb4ebc365c6.docx",
+  "ossWordOfdPath": "prod/20250731/2ac13590a0ee4f01b036cdb4ebc365c6.ofd",
+  "ossWordOfdSize": 187393,
+  "ossPdfPath": "prod/20250731/3b444bace0fd4c79a052df6b0dfe60bb.pdf",
+  "ossPdfOfdPath": "prod/20250731/3b444bace0fd4c79a052df6b0dfe60bb.ofd",
+  "ossPdfOfdSize": 2515163
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993bc0c9b94239",
+   "title": "浙江省旅游条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc16aea416b",
+   "title": "浙江省旅游条例（草案说明)",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd01993bc16535428a",
+   "title": "浙江省旅游条例(审议结果报告)",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2025-07-31",
+ "sxrq": "2025-10-01",
+ "title": "浙江省旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

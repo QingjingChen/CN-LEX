@@ -1,0 +1,92 @@
+{
+ "bbbs": "ff8081817a333243017a3843af7607be",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/d6f427742bb9490fa2b8167356265e64.docx",
+  "ossWordOfdPath": "prod/20201230/d6f427742bb9490fa2b8167356265e64.ofd",
+  "ossWordOfdSize": 221537,
+  "ossPdfPath": "prod/20201230/23f7c0e658cb4c2a85107ab35e3a12ea.pdf",
+  "ossPdfOfdPath": "prod/20201230/23f7c0e658cb4c2a85107ab35e3a12ea.ofd",
+  "ossPdfOfdSize": 1215971
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d1e4f9d4bf24930ab43479c99485719",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736dae018d786cda671707",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2023-12-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181868d696401869275dcfb083c",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a333243017a3843af7607be",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2020-12-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba688825240168db7543880b93",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2018-11-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285516fc147f",
+   "title": "上海市住宅物业管理规定",
+   "gbrq": "2010-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b4e92cc017b572c0d7a01c8",
+   "title": "上海市人民代表大会常务委员会公告（第六十号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e7fa6017b572c0f1901c4",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b572c0b0701c3",
+   "title": "关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b572c09ea019e",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市住宅物业管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

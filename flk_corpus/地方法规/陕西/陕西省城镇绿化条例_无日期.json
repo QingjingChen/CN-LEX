@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e8e3f72833",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/c2b4945ca321486789404558164a1255.docx",
+  "ossWordOfdPath": "prod/19700101/c2b4945ca321486789404558164a1255.ofd",
+  "ossWordOfdSize": 136963,
+  "ossPdfPath": "prod/19700101/7a7819ca0144458ab05d06f18d617767.pdf",
+  "ossPdfOfdPath": "prod/19700101/7a7819ca0144458ab05d06f18d617767.ofd",
+  "ossPdfOfdSize": 3656465
+ },
+ "xgwj": [
+  {
+   "bbbs": "4b5a4684129a4effba33578c3dc372df",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省燃气管理条例》等八部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019c4f9c884b2c7b",
+   "title": "陕西省城镇绿化条例",
+   "gbrq": "2025-11-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e8e3f72833",
+   "title": "陕西省城镇绿化条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省城镇绿化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

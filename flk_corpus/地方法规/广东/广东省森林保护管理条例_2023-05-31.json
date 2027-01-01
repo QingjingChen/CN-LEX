@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181889567210188c1f333ec3439",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/4a446b34e96f400e8baa26705078ce81.docx",
+  "ossWordOfdPath": "prod/20230531/4a446b34e96f400e8baa26705078ce81.ofd",
+  "ossWordOfdSize": 239394,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181889567210188c1f333ec3439",
+   "title": "广东省森林保护管理条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612837201e76a6",
+   "title": "广东省森林保护管理条例",
+   "gbrq": "1998-01-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818189611d560189873bfa23087d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189873c89e51be6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189873d1b3c1b64",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189873e24c01b67",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-07-01",
+ "title": "广东省森林保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

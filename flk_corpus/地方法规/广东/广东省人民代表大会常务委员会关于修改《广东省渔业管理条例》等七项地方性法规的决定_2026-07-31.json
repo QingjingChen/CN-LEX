@@ -1,0 +1,77 @@
+{
+ "bbbs": "8bf00ecde9a24aaf91f2826e0694b588",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/0a6f13d431364e1d961df18c76e72bee.docx",
+  "ossWordOfdPath": "prod/20260731/0a6f13d431364e1d961df18c76e72bee.ofd",
+  "ossWordOfdSize": 160981,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "464d6d14a0444a7bbd01a93a37fcf07d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b391e6396be845bbb19de0a4d6d66360",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "373668a7bd5242209b53cca6c4109a10",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec4bfdd5a245a",
+   "title": "广东省渔业管理条例"
+  },
+  {
+   "bbbs": "ff80808175265dd40175642f960c2fe0",
+   "title": "广东省森林公园管理条例"
+  },
+  {
+   "bbbs": "ff80818181669aeb0181709149613fb6",
+   "title": "广东省土地管理条例"
+  },
+  {
+   "bbbs": "ff8081818b2884d0018b37aa90d11cd9",
+   "title": "广东省生态环境教育条例"
+  },
+  {
+   "bbbs": "ff808181842c261c0185055d2b7b78f8",
+   "title": "广东省湿地保护条例"
+  },
+  {
+   "bbbs": "ff808181971b86bf019777ddc09e3b8a",
+   "title": "广东省促进海洋经济高质量发展条例"
+  },
+  {
+   "bbbs": "ff80808175265dd4017660a313536c1a",
+   "title": "广东省城乡生活垃圾管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "广东省人民代表大会常务委员会关于修改《广东省渔业管理条例》等七项地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

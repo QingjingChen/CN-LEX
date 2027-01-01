@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbbc2332239a",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/a8502d6c57e649d0a7f92246be953ff9.docx",
+  "ossWordOfdPath": "prod/20171130/a8502d6c57e649d0a7f92246be953ff9.ofd",
+  "ossWordOfdSize": 194333,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a43a017de528eacd31c7",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省消防条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d99878a017da39f31eb2ba8",
+   "title": "浙江省消防条例",
+   "gbrq": "2021-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbbc2332239a",
+   "title": "浙江省消防条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285a0e73196f",
+   "title": "浙江省消防条例",
+   "gbrq": "2016-05-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2017-11-30",
+ "title": "浙江省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181989c86500198a7d103cd0571",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/049bb88a363a4ed981d0f94a1aba21b4.docx",
+  "ossWordOfdPath": "prod/20250801/049bb88a363a4ed981d0f94a1aba21b4.ofd",
+  "ossWordOfdSize": 127217,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf547f774ae8",
+   "title": "贵州省森林条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc84b50cd7",
+   "title": "贵州省森林条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198e0bf2a841280",
+   "title": "《贵州省人民代表大会常务委员会关于修改〈贵州省未成年人保护条例〉〈贵州省民办教育促进条例〉等八件地方性法规部分条款的决定》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e0be8d6e1271",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省未成年人保护条例》《贵州省民办教育促进条例》等八件地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198e0bed8fb1215",
+   "title": "关于《贵州省人民代表大会常务委员会关于废止〈贵州省政府投资建设项目审计监督条例〉〈贵州省城市公共交通条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省未成年人保护条例〉〈贵州省民办教育促进条例〉等八件地方性法规部分条款的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e0bf0263127c",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省政府投资建设项目审计监督条例〉〈贵州省城市公共交通条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省未成年人保护条例〉〈贵州省民办教育促进条例〉等八件地方性法规部分条款的决定（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198e0beeda31278",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省政府投资建设项目审计监督条例〉〈贵州省城市公共交通条例〉的决定（草案）》和《贵州省人民代表大会常务委员会关于修改〈贵州省未成年人保护条例〉〈贵州省民办教育促进条例〉等八件地方性法规部分条款的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-08-15",
+ "title": "贵州省森林条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

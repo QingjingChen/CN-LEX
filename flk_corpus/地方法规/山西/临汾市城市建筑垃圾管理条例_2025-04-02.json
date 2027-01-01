@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181968021090196add8f1e60863",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/ef70b13149164af0a42835f613122a4e.docx",
+  "ossWordOfdPath": "prod/20250402/ef70b13149164af0a42835f613122a4e.ofd",
+  "ossWordOfdSize": 142451,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "70e7e2cfa4f64cab939bd52501f124d4",
+   "title": "临汾市人民代表大会常务委员会关于修改《临汾市大气污染防治条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1239c4ac024cf",
+   "title": "临汾市城市建筑垃圾管理条例",
+   "gbrq": "2026-08-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181968021090196add8f1e60863",
+   "title": "临汾市城市建筑垃圾管理条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196cdb331284bd8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196cdb2ba5e4c36",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cdb2f5e94bc1",
+   "title": "关于《临汾市城市建筑垃圾管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196cdb2ceba4c3b",
+   "title": "临汾市人大法制委员会关于《临汾市城市建筑垃圾管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cdb2e1dd4bbe",
+   "title": "山西省人大法工委关于《临汾市城市建筑垃圾管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临汾市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-06-01",
+ "title": "临汾市城市建筑垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081736ba74201744c4807f30687",
+ "ossFile": {
+  "ossWordPath": "prod/20200720/8168d209fe08421b8356446532dde963.docx",
+  "ossWordOfdPath": "prod/20200720/8168d209fe08421b8356446532dde963.ofd",
+  "ossWordOfdSize": 192701,
+  "ossPdfPath": "prod/20200720/f283338a4e604e05a48a996683ca5bbf.pdf",
+  "ossPdfOfdPath": "prod/20200720/f283338a4e604e05a48a996683ca5bbf.ofd",
+  "ossPdfOfdSize": 275875
+ },
+ "xgwj": [
+  {
+   "bbbs": "ec2beccb5c99497e844bb8bd4c436179",
+   "title": "铜陵市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a4139615b7e",
+   "title": "铜陵市文明行为促进条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201744c4807f30687",
+   "title": "铜陵市文明行为促进条例",
+   "gbrq": "2020-07-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c3d5a48ac00ac",
+   "title": "铜陵市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3d5a09040113",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3d5a1fbd0116",
+   "title": "关于《铜陵市文明行为促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3d59f73000a4",
+   "title": "关于《铜陵市文明行为促进条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3d59de43010e",
+   "title": "关于《铜陵市文明行为促进条例》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜陵市人民代表大会常务委员会",
+ "gbrq": "2020-07-20",
+ "sxrq": "2020-09-01",
+ "title": "铜陵市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

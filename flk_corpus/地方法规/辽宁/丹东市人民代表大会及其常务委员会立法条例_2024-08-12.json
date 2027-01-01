@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818192289516019269dd99a44c16",
+ "ossFile": {
+  "ossWordPath": "prod/20240812/fc108c4b03f0422687c5e8513274e65f.docx",
+  "ossWordOfdPath": "prod/20240812/fc108c4b03f0422687c5e8513274e65f.ofd",
+  "ossWordOfdSize": 151638,
+  "ossPdfPath": "prod/20240812/1d1b8885fc894a4096585e0eb7d86bd5.pdf",
+  "ossPdfOfdPath": "prod/20240812/1d1b8885fc894a4096585e0eb7d86bd5.ofd",
+  "ossPdfOfdSize": 744428
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818192289516019269dd99a44c16",
+   "title": "丹东市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2024-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612813c18b5458",
+   "title": "丹东市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2016-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192d0e6c75e3258",
+   "title": "丹东市人民代表大会及其常务委员会立法条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192d0e708ee32ce",
+   "title": "丹东市人民代表大会常务委员会关于修改《丹东市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192746b187c42b1",
+   "title": "丹东市人民代表大会及其常务委员会立法条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192746b21f64526",
+   "title": "丹东市人民代表大会及其常务委员会立法条例修正说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192746b1cff42b4",
+   "title": "丹东市人民代表大会及其常务委员会立法条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192746b30cb4530",
+   "title": "丹东市人民代表大会及其常务委员会立法条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丹东市人民代表大会",
+ "gbrq": "2024-08-12",
+ "sxrq": "2024-08-12",
+ "title": "丹东市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

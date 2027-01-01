@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816ecb2302016eda83b1156229",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/27ec7cd74d6a47818957b48777c9c77b.doc",
+  "ossWordOfdPath": "prod/20190928/27ec7cd74d6a47818957b48777c9c77b.ofd",
+  "ossWordOfdSize": 111031,
+  "ossPdfPath": "prod/20190928/8e7a43cb3b7e4840a34e94d9a3d05642.pdf",
+  "ossPdfOfdPath": "prod/20190928/8e7a43cb3b7e4840a34e94d9a3d05642.ofd",
+  "ossPdfOfdSize": 4535383
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7c2e4017c309b15535124",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市房地产交易管理条例》等四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a27db59db03a9f",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2026-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bf35874017c1091ef981f6e",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2021-04-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eda83b1156229",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-11-01",
+ "title": "唐山市大气污染防治若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

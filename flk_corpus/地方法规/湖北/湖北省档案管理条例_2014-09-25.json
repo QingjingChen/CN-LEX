@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161286f64362d89",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/185522fc2e3c49739025f801aa47cb99.docx",
+  "ossWordOfdPath": "prod/20140925/185522fc2e3c49739025f801aa47cb99.ofd",
+  "ossWordOfdSize": 120520,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192ac95d9d35880",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2024-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816ea719d7016eb12d1d1f5ba4",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f64362d89",
+   "title": "湖北省档案管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": "2014-09-25",
+ "title": "湖北省档案管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

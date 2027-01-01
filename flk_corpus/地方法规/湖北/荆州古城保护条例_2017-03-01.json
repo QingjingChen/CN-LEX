@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016128264a8f68ce",
+ "ossFile": {
+  "ossWordPath": "prod/20170301/4fb7ea5aa52d4635bc31e85757934f68.docx",
+  "ossWordOfdPath": "prod/20170301/4fb7ea5aa52d4635bc31e85757934f68.ofd",
+  "ossWordOfdSize": 143791,
+  "ossPdfPath": "prod/20170301/98fde525dc9a466fa0110f5df55b985c.pdf",
+  "ossPdfOfdPath": "prod/20170301/98fde525dc9a466fa0110f5df55b985c.ofd",
+  "ossPdfOfdSize": 604448
+ },
+ "xgwj": [
+  {
+   "bbbs": "e1b13e1d6995413d99dd3a1262d980f4",
+   "title": "荆州市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0475832b7033d",
+   "title": "荆州古城保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128264a8f68ce",
+   "title": "荆州古城保护条例",
+   "gbrq": "2017-03-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆州市人民代表大会常务委员会",
+ "gbrq": "2017-03-01",
+ "sxrq": "2017-05-01",
+ "title": "荆州古城保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

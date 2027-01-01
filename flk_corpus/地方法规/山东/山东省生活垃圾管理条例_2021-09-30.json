@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb11b83f589c",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/da527a4e77dd46b78806577f7f57bf9b.docx",
+  "ossWordOfdPath": "prod/20210930/da527a4e77dd46b78806577f7f57bf9b.ofd",
+  "ossWordOfdSize": 154575,
+  "ossPdfPath": "prod/20210930/b8b3096606854f169319e7b172d3daa0.pdf",
+  "ossPdfOfdPath": "prod/20210930/b8b3096606854f169319e7b172d3daa0.ofd",
+  "ossPdfOfdSize": 3184481
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a01ed2f0d540ea",
+   "title": "山东省生活垃圾管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017ccb11b83f589c",
+   "title": "山东省生活垃圾管理条例",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d281d3cfc25eb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d281d4b5821a6",
+   "title": "关于《山东省生活垃圾管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d281d4f7325f1",
+   "title": "关于《山东省生活垃圾管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2022-03-01",
+ "title": "山东省生活垃圾管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

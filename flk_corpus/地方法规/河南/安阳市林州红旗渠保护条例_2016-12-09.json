@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e4e51f23ec",
+ "ossFile": {
+  "ossWordPath": "prod/20161209/afd56db04eae47b7ab491c035a40256c.docx",
+  "ossWordOfdPath": "prod/20161209/afd56db04eae47b7ab491c035a40256c.ofd",
+  "ossWordOfdSize": 107279,
+  "ossPdfPath": "prod/20161209/89e27195a473450d95e1d430bfb29666.pdf",
+  "ossPdfOfdPath": "prod/20161209/89e27195a473450d95e1d430bfb29666.ofd",
+  "ossPdfOfdSize": 560428
+ },
+ "xgwj": [
+  {
+   "bbbs": "4572f320f57c4290a3135ece0724ef66",
+   "title": "安阳市人民代表大会常务委员会关于修改《安阳市大气污染防治条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e062cc36d39",
+   "title": "安阳市林州红旗渠保护条例",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e4e51f23ec",
+   "title": "安阳市林州红旗渠保护条例",
+   "gbrq": "2016-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安阳市人民代表大会常务委员会",
+ "gbrq": "2016-12-09",
+ "sxrq": null,
+ "title": "安阳市林州红旗渠保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

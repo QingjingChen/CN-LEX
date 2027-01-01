@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff808181927f0e7b019633580260768e",
+ "ossFile": {
+  "ossWordPath": "prod/20250328/496aa5767abb496fb61d2ee4ef72f9e8.docx",
+  "ossWordOfdPath": "prod/20250328/496aa5767abb496fb61d2ee4ef72f9e8.ofd",
+  "ossWordOfdSize": 143618,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c6a944eed15d4cdb9a8f7fc9febff506",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区水资源管理条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15d72595a732a",
+   "title": "宁夏回族自治区绿色建筑发展条例",
+   "gbrq": "2026-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019633580260768e",
+   "title": "宁夏回族自治区绿色建筑发展条例",
+   "gbrq": "2025-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178c54fdfb47908",
+   "title": "宁夏回族自治区绿色建筑发展条例",
+   "gbrq": "2021-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba64fa8206016537f1f84f021b",
+   "title": "宁夏回族自治区绿色建筑发展条例",
+   "gbrq": "2018-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818195b1209d01963850ca5e1ec2",
+   "title": "公告（关于修改《宁夏回族自治区城市绿化管理条例》等五件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b110130196385046501dc9",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区城市绿化管理条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b1101301963850a1501dd3",
+   "title": "草案说明（关于修改《宁夏回族自治区城市绿化管理条例》等五件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818195b11013019638508d991dcf",
+   "title": "审议结果的报告（关于修改《宁夏回族自治区城市绿化管理条例》等五件地方性法规的决定）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2025-03-28",
+ "sxrq": "2025-03-28",
+ "title": "宁夏回族自治区绿色建筑发展条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

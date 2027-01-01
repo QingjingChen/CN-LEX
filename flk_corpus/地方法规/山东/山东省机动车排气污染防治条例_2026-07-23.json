@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081819ff541ea01a01ecdc91640cb",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/c9754b284108419b96dfa2ae78c9016f.docx",
+  "ossWordOfdPath": "prod/20260723/c9754b284108419b96dfa2ae78c9016f.ofd",
+  "ossWordOfdSize": 129541,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a01ecdc91640cb",
+   "title": "山东省机动车排气污染防治条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818180adcc8a0180d1179d726da5",
+   "title": "山东省机动车排气污染防治条例",
+   "gbrq": "2022-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfff34da6714",
+   "title": "山东省机动车排气污染防治条例",
+   "gbrq": "2018-01-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128352d607531",
+   "title": "山东省机动车排气污染防治条例",
+   "gbrq": "2013-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "bd5b582e874b4490ba7aef8240f3e3ed",
+   "title": "山东省人民代表大会常务委员会公告第150号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "71ac9a1ac6db4f6fada2043df03ee678",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省大气污染防治条例》等十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1f4d247b9fb447bd91ad485a4fdafaa3",
+   "title": "关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f482c1e430a74c9480bcff517933d05f",
+   "title": "山东省人大法制委员会关于《〈山东省大气污染防治条例〉等十九件地方性法规修正案（草案）和〈山东省环境噪声污染防治条例〉等十四件地方性法规废止案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "山东省机动车排气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

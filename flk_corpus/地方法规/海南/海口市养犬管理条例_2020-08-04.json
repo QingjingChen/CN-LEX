@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808175265dd40176888b79460748",
+ "ossFile": {
+  "ossWordPath": "prod/20200804/6dd83f3941e0446c8f155b302c113f61.docx",
+  "ossWordOfdPath": "prod/20200804/6dd83f3941e0446c8f155b302c113f61.ofd",
+  "ossWordOfdSize": 162060,
+  "ossPdfPath": "prod/20200804/729231b68ba54156ae6139459571e714.pdf",
+  "ossPdfOfdPath": "prod/20200804/729231b68ba54156ae6139459571e714.ofd",
+  "ossPdfOfdSize": 687181
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817fe93571018016ba66590ab9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93264018016ba58250aea",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018016ba601a0ab7",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe2df95018016ba45d31181",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fe93571018016ba6c8d0abe",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2020-08-04",
+ "sxrq": "2021-01-01",
+ "title": "海口市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

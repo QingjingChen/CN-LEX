@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818182b5a31a0182c345700a101d",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/59a749ee098842969d4bde2d70bf7484.docx",
+  "ossWordOfdPath": "prod/20220728/59a749ee098842969d4bde2d70bf7484.ofd",
+  "ossWordOfdSize": 160399,
+  "ossPdfPath": "prod/20220728/388f10826a1846128bd080927ab2faf8.pdf",
+  "ossPdfOfdPath": "prod/20220728/388f10826a1846128bd080927ab2faf8.ofd",
+  "ossPdfOfdSize": 3005745
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5cec0182d3045fec0299",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d304b9a40269",
+   "title": "关于《山东省公安机关警务辅助人员条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d304dc86026b",
+   "title": "关于《山东省公安机关警务辅助人员条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d30500db026d",
+   "title": "关于《山东省公安机关警务辅助人员条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-10-01",
+ "title": "山东省公安机关警务辅助人员条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

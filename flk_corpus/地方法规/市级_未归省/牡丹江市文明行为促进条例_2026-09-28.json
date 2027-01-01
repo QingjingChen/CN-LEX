@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a143908c4511f4",
+ "ossFile": {
+  "ossWordPath": "prod/20260928/37f9aa1288164149ae851f6477eeb2cb.docx",
+  "ossWordOfdPath": "prod/20260928/37f9aa1288164149ae851f6477eeb2cb.ofd",
+  "ossWordOfdSize": 161594,
+  "ossPdfPath": "prod/20260928/10be968b5b294f2595345f3b370a15a2.pdf",
+  "ossPdfOfdPath": "prod/20260928/10be968b5b294f2595345f3b370a15a2.ofd",
+  "ossPdfOfdSize": 352182
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a143908c4511f4",
+   "title": "牡丹江市文明行为促进条例",
+   "gbrq": "2026-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817bf35433017c2103824e1564",
+   "title": "牡丹江市文明行为促进条例",
+   "gbrq": "2021-08-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "fbb1517f71c14f48929d24ffe36482b7",
+   "title": "牡丹江市第十七届人民代表大会常务委员会公告第16号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b7b6bf5e8a5e4e05a6b456dda240ccad",
+   "title": "牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6bf9ac039b7d495499b4652d135fecd8",
+   "title": "黑龙江省人民代表大会常务委员会关于批准《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "731d2c0bccaa4dd6b2260dbaf50d7f00",
+   "title": "关于《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "314b868608b449fc915f094e95afd191",
+   "title": "关于《牡丹江市人民代表大会常务委员会关于集中修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "牡丹江市人民代表大会常务委员会",
+ "gbrq": "2026-09-28",
+ "sxrq": "2026-09-28",
+ "title": "牡丹江市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

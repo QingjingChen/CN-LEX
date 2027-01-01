@@ -1,0 +1,128 @@
+{
+ "bbbs": "ff8081818bd2739d018bf656f5ea0a1d",
+ "ossFile": {
+  "ossWordPath": "prod/20170821/69f186d4ce2d435daa36f1bb2953ea1a.docx",
+  "ossWordOfdPath": "prod/20170821/69f186d4ce2d435daa36f1bb2953ea1a.ofd",
+  "ossWordOfdSize": 161628,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "691ff8902e2b4b09ab690bfb0a5473f3",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818beaa195018bf5ba702033ae",
+   "title": "深圳经济特区人才工作条例",
+   "gbrq": "2023-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebc01c23e316f",
+   "title": "深圳经济特区人才工作条例",
+   "gbrq": "2019-09-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818bd2739d018bf656f5ea0a1d",
+   "title": "深圳经济特区人才工作条例",
+   "gbrq": "2017-08-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a46df074d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a51070751",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a16dd0743",
+   "title": "关于提请审议《深圳经济经济特区人才工作条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1a6a245f078a",
+   "title": "关于提请审议《深圳经济经济特区人才工作条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1a69fb84077e",
+   "title": "关于《深圳经济特区人才工作条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c1a6a0b370781",
+   "title": "关于《深圳经济特区人才工作条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a5a170754",
+   "title": "关于《深圳经济特区人才工作条例（草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a6dd6075c",
+   "title": "关于《深圳经济特区人才工作条例》创新变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a65120759",
+   "title": "关于《深圳经济特区人才工作条例（草案）》的初审意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c1a6a79ac0760",
+   "title": "关于《深圳经济特区人才工作条例》创新变通情况说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2017-08-21",
+ "sxrq": "2017-11-01",
+ "title": "深圳经济特区人才工作条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819aedd759019b50503d2c55e1",
+ "ossFile": {
+  "ossWordPath": "prod/20251127/52d8e87e8d64413fad314561a7035a2d.docx",
+  "ossWordOfdPath": "prod/20251127/52d8e87e8d64413fad314561a7035a2d.ofd",
+  "ossWordOfdSize": 168088,
+  "ossPdfPath": "prod/20251127/5ff5d52cfd114784b48db22d64e43360.pdf",
+  "ossPdfOfdPath": "prod/20251127/5ff5d52cfd114784b48db22d64e43360.ofd",
+  "ossPdfOfdSize": 733665
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd759019b50503d2c55e1",
+   "title": "甘肃省村民委员会选举办法",
+   "gbrq": "2025-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016c997ace184159",
+   "title": "甘肃省村民委员会选举办法",
+   "gbrq": "2019-07-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612866f0a125b3",
+   "title": "甘肃省村民委员会选举办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7a936c19635844e2a45bc08e905d40ac",
+   "title": "甘肃省村民委员会选举办法公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d89dc5823c44a47983ecb19f767266e",
+   "title": "甘肃省村民委员会选举办法说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "39656c0e7df14b4eb7500559cd4858e4",
+   "title": "甘肃省村民委员会选举办法修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "93eead543f13416f833753a0b90da7a8",
+   "title": "甘肃省村民委员会选举办法审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2025-11-27",
+ "sxrq": "2026-01-01",
+ "title": "甘肃省村民委员会选举办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

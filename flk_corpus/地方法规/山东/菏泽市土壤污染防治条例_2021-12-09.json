@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e008eb5017e0a3a8e86253a",
+ "ossFile": {
+  "ossWordPath": "prod/20211209/43cde89f31ce401e9584a25e5e870323.docx",
+  "ossWordOfdPath": "prod/20211209/43cde89f31ce401e9584a25e5e870323.ofd",
+  "ossWordOfdSize": 144725,
+  "ossPdfPath": "prod/20211209/13a8fadc4c0943fd8667a8a083c00f53.pdf",
+  "ossPdfOfdPath": "prod/20211209/13a8fadc4c0943fd8667a8a083c00f53.ofd",
+  "ossPdfOfdSize": 3036043
+ },
+ "xgwj": [
+  {
+   "bbbs": "62d961a437b34682979b4d687b08f53a",
+   "title": "菏泽市人民代表大会常务委员会关于修改《菏泽市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0246cb9ee6b6a",
+   "title": "菏泽市土壤污染防治条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008eb5017e0a3a8e86253a",
+   "title": "菏泽市土壤污染防治条例",
+   "gbrq": "2021-12-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e2e8bfa404263",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2e8c43d44160",
+   "title": "山东省人民代表大会常务委员会关于批准《菏泽市土壤污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2e8c1d924269",
+   "title": "关于《菏泽市土壤污染防治条例(草案)》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2e8c2c9c426b",
+   "title": "关于《菏泽市土壤污染防治条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2e8c380b415c",
+   "title": "关于《菏泽市土壤污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2021-12-09",
+ "sxrq": "2022-01-01",
+ "title": "菏泽市土壤污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

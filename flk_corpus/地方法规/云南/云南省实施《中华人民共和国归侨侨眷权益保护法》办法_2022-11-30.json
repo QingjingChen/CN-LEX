@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181844232f701856223ffcc466b",
+ "ossFile": {
+  "ossWordPath": "prod/20221130/8e255088ea8b4cc4a127dde55deccf42.docx",
+  "ossWordOfdPath": "prod/20221130/8e255088ea8b4cc4a127dde55deccf42.ofd",
+  "ossWordOfdSize": 139371,
+  "ossPdfPath": "prod/20221130/a8ffc1c85f804647bf69388b790f8187.pdf",
+  "ossPdfOfdPath": "prod/20221130/a8ffc1c85f804647bf69388b790f8187.ofd",
+  "ossPdfOfdSize": 657074
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f701856223ffcc466b",
+   "title": "云南省实施《中华人民共和国归侨侨眷权益保护法》办法",
+   "gbrq": "2022-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284d0bef0bcd",
+   "title": "云南省实施《中华人民共和国归侨侨眷权益保护法》办法",
+   "gbrq": "2002-01-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e9237997e3838",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ec065de6c477c",
+   "title": "云南省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e9237174c3703",
+   "title": "云南省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e923784633835",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e923770213748",
+   "title": "报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2022-11-30",
+ "sxrq": "2022-11-30",
+ "title": "云南省实施《中华人民共和国归侨侨眷权益保护法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016128668532254e",
+ "ossFile": {
+  "ossWordPath": "prod/20040925/df6ba11b62314aad88a904fd76dcf56c.docx",
+  "ossWordOfdPath": "prod/20040925/df6ba11b62314aad88a904fd76dcf56c.ofd",
+  "ossWordOfdSize": 116287,
+  "ossPdfPath": "prod/20040925/226a5386d7cb45ccbccf77c1f6502244.pdf",
+  "ossPdfOfdPath": "prod/20040925/226a5386d7cb45ccbccf77c1f6502244.ofd",
+  "ossPdfOfdSize": 2466066
+ },
+ "xgwj": [
+  {
+   "bbbs": "d6a95b04ef0342de84c38a896ecad44e",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省军人军属权益保障条例》等12件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a2f8ea4bc26ee",
+   "title": "江西省统计管理条例",
+   "gbrq": "2025-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181864a5e4501864dc07a9d095f",
+   "title": "江西省统计管理条例",
+   "gbrq": "2022-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128668532254e",
+   "title": "江西省统计管理条例",
+   "gbrq": "2004-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2004-09-25",
+ "sxrq": "2004-09-25",
+ "title": "江西省统计管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

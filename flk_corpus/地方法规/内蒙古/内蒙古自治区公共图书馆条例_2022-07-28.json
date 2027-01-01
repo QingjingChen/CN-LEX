@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818182d3f5810182d7dbbbb608e5",
+ "ossFile": {
+  "ossWordPath": "prod/20220728/0acffbcec1674731b46b038a555fd3fd.docx",
+  "ossWordOfdPath": "prod/20220728/0acffbcec1674731b46b038a555fd3fd.ofd",
+  "ossWordOfdSize": 108573,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182d3f5810182d7dbbbb608e5",
+   "title": "内蒙古自治区公共图书馆条例",
+   "gbrq": "2022-07-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612822a50b649a",
+   "title": "内蒙古自治区公共图书馆管理条例",
+   "gbrq": "2000-08-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c420fae320520",
+   "title": "内蒙古自治区第十三届人民代表大会常务委员会公告第八十八号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c420f4e5b0471",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区法制宣传教育条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c43fa097d060c",
+   "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区法制宣传教育条例》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c420fc3cb04b6",
+   "title": "关于《〈内蒙古自治区法制宣传教育条例〉等3件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c420fda2a047a",
+   "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区法制宣传教育条例〉等3件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-07-28",
+ "sxrq": "2022-09-01",
+ "title": "内蒙古自治区公共图书馆条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

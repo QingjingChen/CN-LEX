@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282aa4a76d92",
+ "ossFile": {
+  "ossWordPath": "prod/20170331/adfc5055ea1b4d44b7226b489d5416a5.docx",
+  "ossWordOfdPath": "prod/20170331/adfc5055ea1b4d44b7226b489d5416a5.ofd",
+  "ossWordOfdSize": 146196,
+  "ossPdfPath": "prod/20170331/500da711ca6a4feca96a3b0c38418cde.pdf",
+  "ossPdfOfdPath": "prod/20170331/500da711ca6a4feca96a3b0c38418cde.ofd",
+  "ossPdfOfdSize": 3550300
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d37e38a1f3b25",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省港口管理条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081752b7d43017689314bff17c9",
+   "title": "浙江省气象灾害防御条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282aa4a76d92",
+   "title": "浙江省气象灾害防御条例",
+   "gbrq": "2017-03-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2017-03-31",
+ "sxrq": "2017-07-01",
+ "title": "浙江省气象灾害防御条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

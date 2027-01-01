@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818179faa403017a2de6d3122f06",
+ "ossFile": {
+  "ossWordPath": "prod/20210528/36f7591701bb479b897db5c0ed1c14d8.doc",
+  "ossWordOfdPath": "prod/20210528/36f7591701bb479b897db5c0ed1c14d8.ofd",
+  "ossWordOfdSize": 40207,
+  "ossPdfPath": "prod/20210528/220991268482481ebdbe47f4f9a425e3.pdf",
+  "ossPdfOfdPath": "prod/20210528/220991268482481ebdbe47f4f9a425e3.ofd",
+  "ossPdfOfdSize": 128341
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a3db211b60ac0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a3db20dfb0aba",
+   "title": "关于《福建省儿童乘坐机动车使用安全座椅的规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a3db20ce00a60",
+   "title": "关于《福建省儿童乘坐机动车使用安全座椅的规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-05-28",
+ "sxrq": "2022-01-01",
+ "title": "福建省儿童乘坐机动车使用安全座椅的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

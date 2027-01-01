@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff80818194a5cf2901955fc5870c7116",
+ "ossFile": {
+  "ossWordPath": "prod/20241231/b817cd32ed744771aca6d7cd76011eb6.docx",
+  "ossWordOfdPath": "prod/20241231/b817cd32ed744771aca6d7cd76011eb6.ofd",
+  "ossWordOfdSize": 253671,
+  "ossPdfPath": "prod/20241231/d70bcd1af9234c639269812a4573e945.pdf",
+  "ossPdfOfdPath": "prod/20241231/d70bcd1af9234c639269812a4573e945.ofd",
+  "ossPdfOfdSize": 726058
+ },
+ "xgwj": [
+  {
+   "bbbs": "71c51f9b1234406aaa9edab8991d525c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市浦东新区建立高水平知识产权保护制度若干规定》等2件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019c518eb28e4d7d",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818194a5cf2901955fc5870c7116",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2024-12-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818364d9030183edbea6d831de",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2022-02-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128552644148f",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2013-12-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201956e12a6d04d5b",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第五十一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e1250072d90",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e12601a2d99",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公路管理条例》等10件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956e12b3b32dcf",
+   "title": "关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e12b8fa4d62",
+   "title": "上海市人民代表大会法制委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201956e12be4b4d67",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《〈上海市公路管理条例〉等10件地方性法规修正案（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2024-12-31",
+ "sxrq": "2025-01-01",
+ "title": "上海市未成年人保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

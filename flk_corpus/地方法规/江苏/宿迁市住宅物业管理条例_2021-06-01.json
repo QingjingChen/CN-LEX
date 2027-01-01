@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817a33336d017a37ed102b0784",
+ "ossFile": {
+  "ossWordPath": "prod/20210601/1e2d73caff504ed08356a809522c492c.doc",
+  "ossWordOfdPath": "prod/20210601/1e2d73caff504ed08356a809522c492c.ofd",
+  "ossWordOfdSize": 235099,
+  "ossPdfPath": "prod/20210601/317213a1d06e445a9b16b93e1839af5a.PDF",
+  "ossPdfOfdPath": "prod/20210601/317213a1d06e445a9b16b93e1839af5a.ofd",
+  "ossPdfOfdSize": 12633620
+ },
+ "xgwj": [
+  {
+   "bbbs": "2f29bb2429da402fabaeb60761dec444",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a571755613266",
+   "title": "宿迁市住宅物业管理条例",
+   "gbrq": "2025-10-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a33336d017a37ed102b0784",
+   "title": "宿迁市住宅物业管理条例",
+   "gbrq": "2021-06-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba617a3f5b01618ce7abe503f1",
+   "title": "宿迁市住宅物业管理条例",
+   "gbrq": "2017-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a334130017a42dc94e80e0d",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42dc96d90e12",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42dc98c50e15",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42dc9c470e1a",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a42dc9a7f0e19",
+   "title": "宿迁市人民代表大会常务委员会关于修改《宿迁市住宅物业管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿迁市人民代表大会常务委员会",
+ "gbrq": "2021-06-01",
+ "sxrq": "2021-06-01",
+ "title": "宿迁市住宅物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

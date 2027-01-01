@@ -1,0 +1,53 @@
+{
+ "bbbs": "f93557064284414188633d722ad0c67b",
+ "ossFile": {
+  "ossWordPath": "prod/20231129/aba8c8742a9b47788f752e38fa0c8fc4.docx",
+  "ossWordOfdPath": "prod/20231129/aba8c8742a9b47788f752e38fa0c8fc4.ofd",
+  "ossWordOfdSize": 42914,
+  "ossPdfPath": "prod/20231129/e605f37234d84f3f8344e87ce257df67.pdf",
+  "ossPdfOfdPath": "prod/20231129/e605f37234d84f3f8344e87ce257df67.ofd",
+  "ossPdfOfdSize": 839197
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c7abae092101b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c7abb0cf40fb7",
+   "title": "关于《天津市人民代表大会常务委员会关于修改〈天津市人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c7abb1ffe0fba",
+   "title": "关于《天津市人民代表大会常务委员会关于修改<天津市人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff808181857bbb7601858602b0aa17c0",
+   "title": "天津市人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2023-11-29",
+ "sxrq": "2023-11-29",
+ "title": "天津市人民代表大会常务委员会关于修改《天津市人民代表大会常务委员会关于加强新时代检察机关法律监督工作的决定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

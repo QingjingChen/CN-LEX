@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24da9e018cebe351d85720",
+ "ossFile": {
+  "ossWordPath": "prod/20231122/21c4b661641d4ad0b5c07b1192118467.docx",
+  "ossWordOfdPath": "prod/20231122/21c4b661641d4ad0b5c07b1192118467.ofd",
+  "ossWordOfdSize": 199999,
+  "ossPdfPath": "prod/20231122/84861c96be2c43d1ade9b7fafa27d66b.pdf",
+  "ossPdfOfdPath": "prod/20231122/84861c96be2c43d1ade9b7fafa27d66b.ofd",
+  "ossPdfOfdSize": 740498
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d0acb26e054a8",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第十六号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0acb51dc54b1",
+   "title": "关于《上海市体育发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0acb657b3159",
+   "title": "上海市人民代表大会法制委员会关于《上海市体育发展条例（草案）》（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0acb792254b7",
+   "title": "上海市人民代表大会法制委员会关于《上海市体育发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0acb3e2a54ad",
+   "title": "上海市人民代表大会社会建设委员会关于《上海市体育发展条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-11-22",
+ "sxrq": "2024-01-01",
+ "title": "上海市体育发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf000801a210638a63363d",
+ "ossFile": {
+  "ossWordPath": "prod/20260813/a5a9e2e95e6b4647af63c21e0a91b6b1.docx",
+  "ossWordOfdPath": "prod/20260813/a5a9e2e95e6b4647af63c21e0a91b6b1.ofd",
+  "ossWordOfdSize": 184494,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a210638a63363d",
+   "title": "河源市新丰江水库水质保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019bde43e2716509",
+   "title": "河源市新丰江水库水质保护条例",
+   "gbrq": "2025-12-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c57da09028594c6392eaaa4d5b5122bd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "35265364351e4034bdda3be31199194b",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f456cb1ad3a43b7b82e79fdb91e1409",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a5beabbfea54f9e932195c2b96754d7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c96f557c5834712931379d1e932e2a6",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河源市人民代表大会常务委员会",
+ "gbrq": "2026-08-13",
+ "sxrq": "2026-08-15",
+ "title": "河源市新丰江水库水质保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

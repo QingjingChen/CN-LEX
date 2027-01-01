@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80818189b5beeb018a1b1777c364fa",
+ "ossFile": {
+  "ossWordPath": "prod/20230731/4561e654de4641ada8f5f4fa44dca681.docx",
+  "ossWordOfdPath": "prod/20230731/4561e654de4641ada8f5f4fa44dca681.ofd",
+  "ossWordOfdSize": 249456,
+  "ossPdfPath": "prod/20230731/ede4a2429f7c43e59255406eb90824ef.pdf",
+  "ossPdfOfdPath": "prod/20230731/ede4a2429f7c43e59255406eb90824ef.ofd",
+  "ossPdfOfdSize": 795554
+ },
+ "xgwj": [
+  {
+   "bbbs": "cca124c296b94260b3f87a61c8e4cacb",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省建设工程质量条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b86bf0197969848642f65",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2025-05-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189b5beeb018a1b1777c364fa",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2023-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808176d5cbce0176d62d04030063",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6a291f86016ae978bef213c2",
+   "title": "辽宁省物业管理条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401971bf6332a0582",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971bf59d610c64",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971bf60aaa0c70",
+   "title": "关于《辽宁省娱乐饮食服务场所治安管理条例》等七部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001971bf5f77b0c6c",
+   "title": "关于修改《辽宁省节约能源条例》等七部地方性法规修正案（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2023-07-31",
+ "sxrq": "2023-07-31",
+ "title": "辽宁省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

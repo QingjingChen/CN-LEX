@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280efefe4f5c",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/919f1ee54fa54d589a431ea261ecf4a8.docx",
+  "ossWordOfdPath": "prod/20140925/919f1ee54fa54d589a431ea261ecf4a8.ofd",
+  "ossWordOfdSize": 116682,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a326408365a24624b5d63067f5cd2e1b",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019487ad84c25aaf",
+   "title": "湖北省人体器官捐献条例",
+   "gbrq": "2025-01-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280efefe4f5c",
+   "title": "湖北省人体器官捐献条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": null,
+ "title": "湖北省人体器官捐献条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

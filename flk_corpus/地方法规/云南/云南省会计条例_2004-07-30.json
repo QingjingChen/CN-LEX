@@ -1,0 +1,36 @@
+{
+ "bbbs": "4028abcc61277793016127dccb181b91",
+ "ossFile": {
+  "ossWordPath": "prod/20040730/543d701b7e85418d87cf028d5dba0c39.docx",
+  "ossWordOfdPath": "prod/20040730/543d701b7e85418d87cf028d5dba0c39.ofd",
+  "ossWordOfdSize": 134627,
+  "ossPdfPath": "prod/20040730/16f80587a84049d3b07338fc67845e5f.pdf",
+  "ossPdfOfdPath": "prod/20040730/16f80587a84049d3b07338fc67845e5f.ofd",
+  "ossPdfOfdSize": 2407841
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192932b78f82e19",
+   "title": "云南省会计条例",
+   "gbrq": "2018-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dccb181b91",
+   "title": "云南省会计条例",
+   "gbrq": "2004-07-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2004-07-30",
+ "sxrq": "2004-09-01",
+ "title": "云南省会计条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

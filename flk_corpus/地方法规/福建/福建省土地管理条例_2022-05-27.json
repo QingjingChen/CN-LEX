@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818182ee3a4d0182f6760a871945",
+ "ossFile": {
+  "ossWordPath": "prod/20220527/e90e853159cb4c35bdec39b6aeca4cb7.docx",
+  "ossWordOfdPath": "prod/20220527/e90e853159cb4c35bdec39b6aeca4cb7.ofd",
+  "ossWordOfdSize": 196423,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d6001831b2e0baf28b3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831b2e62ee291e",
+   "title": "关于《福建省土地管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831b2f8c7b2923",
+   "title": "关于《福建省土地管理条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d6001831b2fbd6f28be",
+   "title": "关于《福建省土地管理条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c01831b2e35a70b0f",
+   "title": "关于《福建省土地管理条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2022-05-27",
+ "sxrq": "2022-07-01",
+ "title": "福建省土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818190734f1d0190c3ad10d47971",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/e75fa4500c68429baa5d0802f0ec4bfa.docx",
+  "ossWordOfdPath": "prod/20240530/e75fa4500c68429baa5d0802f0ec4bfa.ofd",
+  "ossWordOfdSize": 166005,
+  "ossPdfPath": "prod/20240530/416a05832c2b42848a333ad2387e032f.pdf",
+  "ossPdfOfdPath": "prod/20240530/416a05832c2b42848a333ad2387e032f.ofd",
+  "ossPdfOfdSize": 4864130
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201944e158c510af3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944e15821d0aed",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944e157d780aea",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944e15775a5096",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-07-01",
+ "title": "山东省社区矫正工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

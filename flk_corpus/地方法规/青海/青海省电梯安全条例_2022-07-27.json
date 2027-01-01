@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364d90301838da3f7976d66",
+ "ossFile": {
+  "ossWordPath": "prod/20220727/f3e6b4446a4b4ce8bfe9dae80b5cddef.docx",
+  "ossWordOfdPath": "prod/20220727/f3e6b4446a4b4ce8bfe9dae80b5cddef.ofd",
+  "ossWordOfdSize": 175136,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "60c2845581464d71977fbc7858e52227",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f127601943ace47eb512a",
+   "title": "青海省电梯安全条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d90301838da3f7976d66",
+   "title": "青海省电梯安全条例",
+   "gbrq": "2022-07-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183d05217753780",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d052243c3784",
+   "title": "关于《青海省电梯安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d0523c5f379c",
+   "title": "青海省人大法制委员会关于《青海省电梯安全条例（草案修改稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d0522ff53798",
+   "title": "青海省人大法制委员会关于《青海省电梯安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-07-27",
+ "sxrq": "2022-10-01",
+ "title": "青海省电梯安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

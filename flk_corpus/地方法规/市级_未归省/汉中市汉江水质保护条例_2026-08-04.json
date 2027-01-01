@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a021b8ca656057",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/930b34ff067d44da8936ff63f8c17ce5.docx",
+  "ossWordOfdPath": "prod/20260804/930b34ff067d44da8936ff63f8c17ce5.ofd",
+  "ossWordOfdSize": 195846,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a021b8ca656057",
+   "title": "汉中市汉江水质保护条例",
+   "gbrq": "2026-08-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818187c29b14018828d6d030152e",
+   "title": "汉中市汉江水质保护条例",
+   "gbrq": "2022-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "608b6871ce67424693d3519c5ef46357",
+   "title": "《汉中市人民代表大会常务委员会关于修改〈汉中市大气污染防治条例〉等六部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "40870bd936064dd4bf1f8ec296275ea1",
+   "title": "汉中市人民代表大会常务委员会关于修改《汉中市大气污染防治条例》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c75b3b7d9fb0409d8eee821617353e01",
+   "title": "《汉中市人民代表大会常务委员会关于修改〈汉中市大气污染防治条例〉等六部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "191fc7df0b2f4d7a89c8312f72f33af1",
+   "title": "《汉中市人民代表大会常务委员会关于修改〈汉中市大气污染防治条例〉等六部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90a310cee3544fee9b8c090040980e44",
+   "title": "《汉中市人民代表大会常务委员会关于修改〈汉中市大气污染防治条例〉等六部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汉中市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "汉中市汉江水质保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

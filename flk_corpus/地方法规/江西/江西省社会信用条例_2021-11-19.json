@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e00906b017e0fa524ae3928",
+ "ossFile": {
+  "ossWordPath": "prod/20211119/43739b2eb4ee498fa9b5c1d0961d00e9.docx",
+  "ossWordOfdPath": "prod/20211119/43739b2eb4ee498fa9b5c1d0961d00e9.ofd",
+  "ossWordOfdSize": 179313,
+  "ossPdfPath": "prod/20211119/e8d9d6ed12c84f5a9b8307ad399417e7.pdf",
+  "ossPdfOfdPath": "prod/20211119/e8d9d6ed12c84f5a9b8307ad399417e7.ofd",
+  "ossPdfOfdSize": 379282
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e661c4af15334",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e661c3b06532f",
+   "title": "关于《江西省社会信用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e661c2f5d5501",
+   "title": "江西省人大法制委员会关于《江西省社会信用条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e661c252054ff",
+   "title": "江西省人大法制委员会关于《江西省江西省社会信用条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e661c53072262",
+   "title": "江西省人大财政经济委员会关于《江西省社会信用条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2021-11-19",
+ "sxrq": "2022-03-01",
+ "title": "江西省社会信用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

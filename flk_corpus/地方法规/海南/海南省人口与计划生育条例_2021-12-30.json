@@ -1,0 +1,99 @@
+{
+ "bbbs": "ff8081817e8f9b80017e96546c667bd6",
+ "ossFile": {
+  "ossWordPath": "prod/20211230/b5a3fd4a678448caa3933560f380448c.doc",
+  "ossWordOfdPath": "prod/20211230/b5a3fd4a678448caa3933560f380448c.ofd",
+  "ossWordOfdSize": 176629,
+  "ossPdfPath": "prod/20211230/314e312a4bff4ee2af3f4d763733be36.pdf",
+  "ossPdfOfdPath": "prod/20211230/314e312a4bff4ee2af3f4d763733be36.ofd",
+  "ossPdfOfdSize": 650477
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f9b80017e96546c667bd6",
+   "title": "海南省人口与计划生育条例",
+   "gbrq": "2021-12-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70166aa186cbe0802",
+   "title": "海南省人口与计划生育条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285e5ce71d91",
+   "title": "海南省人口与计划生育条例",
+   "gbrq": "2016-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee2bc474d1a19",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2bc14d91a0e",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a6c8da0804ac",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省人口与计划生育条例》等二件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2bc32c01a15",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2bc27cb1a13",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee2bc219215fa",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee2bc4cd81a1b",
+   "title": "初审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-12-30",
+ "sxrq": "2021-12-30",
+ "title": "海南省人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

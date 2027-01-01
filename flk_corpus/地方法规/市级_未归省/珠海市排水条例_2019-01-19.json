@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebff708e06596",
+ "ossFile": {
+  "ossWordPath": "prod/20190119/671716de317643928ab1a939b79a3849.docx",
+  "ossWordOfdPath": "prod/20190119/671716de317643928ab1a939b79a3849.ofd",
+  "ossWordOfdSize": 177622,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "db5c0fe8823d4393ad4ec6794c962d2f",
+   "title": "珠海市人民代表大会常务委员会关于废止《珠海市排水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebff708e06596",
+   "title": "珠海市排水条例",
+   "gbrq": "2019-01-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e31e38221f",
+   "title": "珠海市排水条例",
+   "gbrq": "2009-11-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2019-01-19",
+ "sxrq": "2019-01-19",
+ "title": "珠海市排水条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a084f1d7c92963",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/30a381f3a06d45a6be93b2eade00dcd7.docx",
+  "ossWordOfdPath": "prod/20260812/30a381f3a06d45a6be93b2eade00dcd7.ofd",
+  "ossWordOfdSize": 135071,
+  "ossPdfPath": "prod/20260812/64b1d10dff18476bbd380396da42bf44.PDF",
+  "ossPdfOfdPath": "prod/20260812/64b1d10dff18476bbd380396da42bf44.ofd",
+  "ossPdfOfdSize": 3605579
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084f1d7c92963",
+   "title": "镇江市扬尘污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a33336d017a37e758390765",
+   "title": "镇江市扬尘污染防治条例",
+   "gbrq": "2021-06-04",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e18c143880b1438fb48ae4298cb1bcae",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e19c7475b46475bb796124a91392e08",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a28c6cfc5f24106b794452ddc14473b",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba3fa33392184ca58119a05f6c018b52",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f5d9ce0945b547678c9c5a8d3e1f9454",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "镇江市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

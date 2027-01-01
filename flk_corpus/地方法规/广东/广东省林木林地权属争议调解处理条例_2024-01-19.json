@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818d6d9371018d73256c4111dd",
+ "ossFile": {
+  "ossWordPath": "prod/20240119/8b14dce521a64f9eaa2bdf5bdebd9a39.docx",
+  "ossWordOfdPath": "prod/20240119/8b14dce521a64f9eaa2bdf5bdebd9a39.ofd",
+  "ossWordOfdSize": 180708,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d6d9371018d73256c4111dd",
+   "title": "广东省林木林地权属争议调解处理条例",
+   "gbrq": "2024-01-19",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181668bed018170a8ebe14ba5",
+   "title": "广东省林木林地权属争议调解处理条例",
+   "gbrq": "2022-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127eabb702a3d",
+   "title": "广东省林木林地权属争议调解处理条例",
+   "gbrq": "2016-01-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e83b593792ef6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ed7485b0c5012",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省道路运输条例》等四项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e83b5a4d32ff6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e83b5b8f92ef9",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e83b5cb022efc",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2024-01-19",
+ "sxrq": "2024-01-19",
+ "title": "广东省林木林地权属争议调解处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

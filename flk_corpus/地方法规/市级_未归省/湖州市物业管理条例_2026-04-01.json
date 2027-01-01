@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819dba1254019dcdfc1fea2f4a",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/6cb5976b4e614a2ea6543d8f5ac5cdc3.docx",
+  "ossWordOfdPath": "prod/20260401/6cb5976b4e614a2ea6543d8f5ac5cdc3.ofd",
+  "ossWordOfdSize": 185576,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dcdfc1fea2f4a",
+   "title": "湖州市物业管理条例",
+   "gbrq": "2026-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f880178fc90717e492f",
+   "title": "湖州市物业管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "70448bd160164559852014db36ec4b8e",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市物业管理条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b9aeb00da784404796a276494278326b",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市物业管理条例》的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9138455df30a4cc8b9761c97e0c13d1f",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市物业管理条例》的决定（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8b5273348a4445584e827fb5776b8f2",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市物业管理条例》的决定（说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "868f9c547b4a44a182138b4d80fff9af",
+   "title": "关于《杭州市促进具身智能机器人产业发展条例》等十五件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖州市人民代表大会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-04-01",
+ "title": "湖州市物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

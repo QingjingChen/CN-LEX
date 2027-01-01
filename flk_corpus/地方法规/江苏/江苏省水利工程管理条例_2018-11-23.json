@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebb9aeab11c49",
+ "ossFile": {
+  "ossWordPath": "prod/20181123/6f93baa78b9a428a85502d4ae31b7677.doc",
+  "ossWordOfdPath": "prod/20181123/6f93baa78b9a428a85502d4ae31b7677.ofd",
+  "ossWordOfdSize": 180572,
+  "ossPdfPath": "prod/20181123/a10e4151931d4e87bc26f6441dcd55b4.PDF",
+  "ossPdfOfdPath": "prod/20181123/a10e4151931d4e87bc26f6441dcd55b4.ofd",
+  "ossPdfOfdSize": 13495628
+ },
+ "xgwj": [
+  {
+   "bbbs": "e86581b8860842e8b0eb276f886ed9a1",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bbbaa7f1621",
+   "title": "江苏省水利工程管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb9aeab11c49",
+   "title": "江苏省水利工程管理条例",
+   "gbrq": "2018-11-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2018-11-23",
+ "sxrq": "2018-11-23",
+ "title": "江苏省水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

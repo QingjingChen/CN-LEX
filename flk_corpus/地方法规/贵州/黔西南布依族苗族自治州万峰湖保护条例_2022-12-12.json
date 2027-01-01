@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818186266c7a0186300c27aa40d1",
+ "ossFile": {
+  "ossWordPath": "prod/20221212/78c9c3889bb442f0b800f0cd1399d0bd.docx",
+  "ossWordOfdPath": "prod/20221212/78c9c3889bb442f0b800f0cd1399d0bd.ofd",
+  "ossWordOfdSize": 146700,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "5c655961b24d4c6e96a2b34e5153ef44",
+   "title": "黔西南布依族苗族自治州人民代表大会常务委员会关于修改《黔西南布依族苗族自治州万峰湖保护条例》部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06648e098173a",
+   "title": "黔西南布依族苗族自治州万峰湖保护条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186266c7a0186300c27aa40d1",
+   "title": "黔西南布依族苗族自治州万峰湖保护条例",
+   "gbrq": "2022-12-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188b2a2f47944d7",
+   "title": "关于《黔西南布依族苗族自治州万峰湖保护条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b2a2a62d43cd",
+   "title": "贵州省人民代表大会常务委员会关于批准《黔西南布依族苗族自治州万峰湖保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b2a2cf3243d4",
+   "title": "关于《黔西南布依族苗族自治州万峰湖保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188b2a2ba4d43a0",
+   "title": "贵州省人民代表大会民族宗教委员会关于《黔西南布依族苗族自治州万峰湖保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188b2a3096f43dc",
+   "title": "关于《黔西南布依族苗族自治州万峰湖保护条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黔西南布依族苗族自治州人大常务委员会",
+ "gbrq": "2022-12-12",
+ "sxrq": "2023-01-01",
+ "title": "黔西南布依族苗族自治州万峰湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

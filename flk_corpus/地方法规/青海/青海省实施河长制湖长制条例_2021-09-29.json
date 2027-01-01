@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817cbadfae017cbb96557807c0",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/635a0fe3fc964c61a335b4f949dd7543.docx",
+  "ossWordOfdPath": "prod/20210929/635a0fe3fc964c61a335b4f949dd7543.ofd",
+  "ossWordOfdSize": 99458,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cbc5d24017cc05a57b800e3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cc05a58790110",
+   "title": "关于《青海省实施河长制湖长制条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc7d51017cc05a5ad60113",
+   "title": "青海省人大法制委员会关于《青海省实施河长制湖长制条例（草案修改稿）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cbc73b2017cc05a598f00f4",
+   "title": "青海省人大法制委员会关于《青海省实施河长制湖长制条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-11-01",
+ "title": "青海省实施河长制湖长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

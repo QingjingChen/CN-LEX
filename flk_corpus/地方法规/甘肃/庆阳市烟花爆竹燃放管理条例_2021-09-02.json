@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817bf35433017c16cf739031f4",
+ "ossFile": {
+  "ossWordPath": "prod/20210902/fa83733bf3864ce39383d909f3f181e3.docx",
+  "ossWordOfdPath": "prod/20210902/fa83733bf3864ce39383d909f3f181e3.ofd",
+  "ossWordOfdSize": 102121,
+  "ossPdfPath": "prod/20210902/aa33ab6e400647e58c613752c4aad9d4.pdf",
+  "ossPdfOfdPath": "prod/20210902/aa33ab6e400647e58c613752c4aad9d4.ofd",
+  "ossPdfOfdSize": 1995364
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817bf35433017c16cf739031f4",
+   "title": "庆阳市烟花爆竹燃放管理条例",
+   "gbrq": "2021-09-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172082b3201721237971c0778",
+   "title": "庆阳市烟花爆竹燃放管理条例",
+   "gbrq": "2020-04-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c9c6d0fff0d39",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c9c6d1e960d98",
+   "title": "庆阳市决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9c6d054d0d32",
+   "title": "省人大决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9c6d0ccf0d36",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c9c6cf93b0e9f",
+   "title": "审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c9c6d16070d42",
+   "title": "审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "庆阳市人民代表大会常务委员会",
+ "gbrq": "2021-09-02",
+ "sxrq": "2021-09-02",
+ "title": "庆阳市烟花爆竹燃放管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

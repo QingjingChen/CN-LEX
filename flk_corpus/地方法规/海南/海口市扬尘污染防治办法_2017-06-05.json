@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282ea7cb720f",
+ "ossFile": {
+  "ossWordPath": "prod/20170605/9acc0fbc732e4fd1be470b7afd86e2c5.docx",
+  "ossWordOfdPath": "prod/20170605/9acc0fbc732e4fd1be470b7afd86e2c5.ofd",
+  "ossWordOfdSize": 136556,
+  "ossPdfPath": "prod/20170605/6b7b8485f8784cbea4af32e167107903.pdf",
+  "ossPdfOfdPath": "prod/20170605/6b7b8485f8784cbea4af32e167107903.ofd",
+  "ossPdfOfdSize": 478796
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818071f235018073677c85005a",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市扬尘污染防治办法》等两件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9834101803a66ab424a23",
+   "title": "海口市扬尘污染防治办法",
+   "gbrq": "2022-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282ea7cb720f",
+   "title": "海口市扬尘污染防治办法",
+   "gbrq": "2017-06-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2017-06-05",
+ "sxrq": "2017-07-01",
+ "title": "海口市扬尘污染防治办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

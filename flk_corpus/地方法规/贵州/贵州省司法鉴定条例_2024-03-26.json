@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818e750883018ecab1297227d9",
+ "ossFile": {
+  "ossWordPath": "prod/20240326/b0824a081aa24727a54b623876df38ab.docx",
+  "ossWordOfdPath": "prod/20240326/b0824a081aa24727a54b623876df38ab.ofd",
+  "ossWordOfdSize": 190679,
+  "ossPdfPath": "prod/20240326/27d8d5dedb7d468b89dcb036e769b89a.pdf",
+  "ossPdfOfdPath": "prod/20240326/27d8d5dedb7d468b89dcb036e769b89a.ofd",
+  "ossPdfOfdSize": 391204
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750883018ecab1297227d9",
+   "title": "贵州省司法鉴定条例",
+   "gbrq": "2024-03-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c33269040c",
+   "title": "贵州省司法鉴定条例",
+   "gbrq": "2012-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018eeb16d5f55871",
+   "title": "《贵州省司法鉴定条例》的公告 ",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018eeb16e8f3580a",
+   "title": "《贵州省司法鉴定条例》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018eeb1732f9587b",
+   "title": "《贵州省司法鉴定条例》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018eeb16feb85878",
+   "title": "《贵州省司法鉴定条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018eeb1745e65929",
+   "title": "《贵州省司法鉴定条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2024-03-26",
+ "sxrq": "2024-07-10",
+ "title": "贵州省司法鉴定条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

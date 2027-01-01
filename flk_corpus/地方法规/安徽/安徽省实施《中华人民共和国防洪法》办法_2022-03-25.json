@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff8081818073c85f0180745584350d6a",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/6814492e9bb94274ad92d6534a0d3058.docx",
+  "ossWordOfdPath": "prod/20220325/6814492e9bb94274ad92d6534a0d3058.ofd",
+  "ossWordOfdSize": 190590,
+  "ossPdfPath": "prod/20220325/3f572e02b33d4c8fa98cd9249f6a49c8.pdf",
+  "ossPdfOfdPath": "prod/20220325/3f572e02b33d4c8fa98cd9249f6a49c8.ofd",
+  "ossPdfOfdSize": 382564
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c85f0180745584350d6a",
+   "title": "安徽省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ecee3c3ac0a47",
+   "title": "安徽省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2018-04-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284bdc4d0aae",
+   "title": "安徽省实施《中华人民共和国防洪法》办法",
+   "gbrq": "2015-03-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d265b8b9b71fc",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018ee45f704c54b3",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省实施《中华人民共和国防洪法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

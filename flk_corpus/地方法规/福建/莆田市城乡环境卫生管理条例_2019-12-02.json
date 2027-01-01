@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eea6bee016f0e6db44f66db",
+ "ossFile": {
+  "ossWordPath": "prod/20191202/693ac655e71c4a509aefe4b38ddbcdf4.docx",
+  "ossWordOfdPath": "prod/20191202/693ac655e71c4a509aefe4b38ddbcdf4.ofd",
+  "ossWordOfdSize": 190374,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "024629a36583415fb9989e96e7719b83",
+   "title": "莆田市人民代表大会常务委员会关于修改《莆田市东圳库区水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05583652f349e",
+   "title": "莆田市城乡环境卫生管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eea6bee016f0e6db44f66db",
+   "title": "莆田市城乡环境卫生管理条例",
+   "gbrq": "2019-12-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会常务委员会",
+ "gbrq": "2019-12-02",
+ "sxrq": "2020-05-01",
+ "title": "莆田市城乡环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

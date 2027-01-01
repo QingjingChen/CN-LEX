@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818186024e9601861698725165d0",
+ "ossFile": {
+  "ossWordPath": "prod/20230118/f7a4f0c2f4664bec8eaf4ae9db0d8d35.docx",
+  "ossWordOfdPath": "prod/20230118/f7a4f0c2f4664bec8eaf4ae9db0d8d35.ofd",
+  "ossWordOfdSize": 223703,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024e9601861698725165d0",
+   "title": "西藏自治区道路交通安全条例",
+   "gbrq": "2023-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016cb7abb1640f0c",
+   "title": "西藏自治区道路交通安全条例",
+   "gbrq": "2019-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286643032512",
+   "title": "西藏自治区道路交通安全条例",
+   "gbrq": "2011-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019759505093204e",
+   "title": "西藏自治区人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197594feb56196a",
+   "title": "西藏自治区人民代表大会常务委员会关于修改《西藏自治区道路交通安全条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001975950402c2046",
+   "title": "《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197595039f2198e",
+   "title": "西藏自治区人民代表大会法制委员会对《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197595055721995",
+   "title": "西藏自治区人民政府关于提请审议《关于修改〈西藏自治区道路交通安全条例〉等7件地方性法规和废止〈西藏自治区信访条例〉的决定》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西藏自治区人民代表大会常务委员会",
+ "gbrq": "2023-01-18",
+ "sxrq": "2023-01-18",
+ "title": "西藏自治区道路交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

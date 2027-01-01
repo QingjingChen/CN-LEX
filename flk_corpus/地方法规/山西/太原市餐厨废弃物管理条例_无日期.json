@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028855b61cc679a0161cc7b0adf003d",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/ddb68665875347249516a54ee588dfc1.docx",
+  "ossWordOfdPath": "prod/19700101/ddb68665875347249516a54ee588dfc1.ofd",
+  "ossWordOfdSize": 133567,
+  "ossPdfPath": "prod/19700101/14492137268942d6a5b6abdc4653beb2.pdf",
+  "ossPdfOfdPath": "prod/19700101/14492137268942d6a5b6abdc4653beb2.ofd",
+  "ossPdfOfdSize": 2754912
+ },
+ "xgwj": [
+  {
+   "bbbs": "1e81cd8af5544e8ba4db1caba2b9ff23",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市晋祠泉域水资源保护条例》等七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1809a976615dd",
+   "title": "太原市餐厨废弃物管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028855b61cc679a0161cc7b0adf003d",
+   "title": "太原市餐厨废弃物管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会",
+ "gbrq": null,
+ "sxrq": "2017-05-01",
+ "title": "太原市餐厨废弃物管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f12760193b96b0ad076e6",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/a207142feba8444ead1d32d771c4f966.docx",
+  "ossWordOfdPath": "prod/20200820/a207142feba8444ead1d32d771c4f966.ofd",
+  "ossWordOfdSize": 100604,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760193b96b0ad076e6",
+   "title": "广州市奖励和保护见义勇为人员条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284ad78d09b2",
+   "title": "广州市奖励和保护见义勇为人员条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "af5d961680a8421e85831881461c6a30",
+   "title": "决定的公告（不含法规文本）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a99d4f0973b41f8befae28378097b1c",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2642738a7b2544f99fef2ce370513ce7",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a0be33714a54a4babf8882d4297fc95",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3152af3496be440e9d88369b08e3d5e9",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a515b667578476bb66ab882f97263ca",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市奖励和保护见义勇为人员条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

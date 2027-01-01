@@ -1,0 +1,95 @@
+{
+ "bbbs": "ff8081819b697220019bc4daf9611464",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/5b26009aab10404190d7eef6359c22ad.docx",
+  "ossWordOfdPath": "prod/20251126/5b26009aab10404190d7eef6359c22ad.ofd",
+  "ossWordOfdSize": 225987,
+  "ossPdfPath": "prod/20251126/0906b2dd8aea4ac0b8a0c23236d78b80.pdf",
+  "ossPdfOfdPath": "prod/20251126/0906b2dd8aea4ac0b8a0c23236d78b80.ofd",
+  "ossPdfOfdSize": 970500
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bc4daf9611464",
+   "title": "江西省物业管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181907351a501913523e9a672f9",
+   "title": "江西省物业管理条例",
+   "gbrq": "2024-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d616940191d9d83b380b3f",
+   "title": "江西省物业管理条例",
+   "gbrq": "2019-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01644f368e59792f",
+   "title": "江西省物业管理条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612801c8f1434e",
+   "title": "江西省物业管理条例",
+   "gbrq": "2012-05-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d525399170654ffb996d47b70aeeacac",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "997a611780a846d3a4536bc68a52dac0",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a3e3d47a6694b7c95eb67bdf3c03aa1",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9c386e75f7d4b49aace324bf5d0e18d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1cb7f67b7ae41c7aa391214f20010f3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-12-01",
+ "title": "江西省物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

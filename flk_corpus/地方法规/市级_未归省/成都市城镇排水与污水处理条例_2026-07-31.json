@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a139ef24782530",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/edcfd81e696d470bb81f4e1bf68cda55.docx",
+  "ossWordOfdPath": "prod/20260731/edcfd81e696d470bb81f4e1bf68cda55.ofd",
+  "ossWordOfdSize": 167008,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a139ef24782530",
+   "title": "成都市城镇排水与污水处理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181844230ec01855cf36a85686e",
+   "title": "成都市城镇排水与污水处理条例",
+   "gbrq": "2022-10-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "19a9054e23554261b5d157b33254cec9",
+   "title": "成都市第十八届人民代表大会常务委员会公告（40号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dcd1123acbca467aa2a624a4e31e5615",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c0729e2ebfcc4d4cab1c7ac7337ecb46",
+   "title": "关于批准《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca51db1bcaae4fecb55fdeee40bb16f9",
+   "title": "成都市人民代表大会常务委员会关于修改《成都市水污染防治条例》等十五件地方性法规的决定的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ea2244c9f58c4844a885c1707006d554",
+   "title": "关于《成都市人民代表大会常务委员会关于修改〈成都市水污染防治条例〉等十五件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "成都市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "成都市城镇排水与污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

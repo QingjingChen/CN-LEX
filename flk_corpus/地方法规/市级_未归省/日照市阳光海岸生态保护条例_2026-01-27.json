@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081819c46fcc5019c548961e154c4",
+ "ossFile": {
+  "ossWordPath": "prod/20260127/ad88a7fa9c97471297b47bac95e214b7.docx",
+  "ossWordOfdPath": "prod/20260127/ad88a7fa9c97471297b47bac95e214b7.ofd",
+  "ossWordOfdSize": 167917,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "03fb92de66c84352ab119948602f9e73",
+   "title": "日照市人民代表大会常务委员会关于修改《日照市饮用水水源地保护条例》等五件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a02411ad7f6154",
+   "title": "日照市阳光海岸生态保护条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819c46fcc5019c548961e154c4",
+   "title": "日照市阳光海岸生态保护条例",
+   "gbrq": "2026-01-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "59a6a9fd6b564240b2105f5d921b8432",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "94ba2b7628884f60bc67cf1c51a476e6",
+   "title": "山东省人民代表大会常务委员会关于批准《日照市阳光海岸生态保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0e4186cbdf154cc09c9e843199aebe07",
+   "title": "关于《日照市阳光海岸生态保护条例（草案）》起草情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b15b3928c45042da975bd68fe14904c9",
+   "title": "日照市人大法制委员会关于《日照市阳光海岸生态保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "日照市人民代表大会常务委员会",
+ "gbrq": "2026-01-27",
+ "sxrq": "2026-05-01",
+ "title": "日照市阳光海岸生态保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

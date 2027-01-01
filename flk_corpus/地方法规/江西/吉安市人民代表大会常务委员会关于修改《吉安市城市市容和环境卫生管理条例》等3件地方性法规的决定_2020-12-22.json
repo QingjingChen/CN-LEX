@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808181944069720195260dd8640b90",
+ "ossFile": {
+  "ossWordPath": "prod/20201222/ca1f4949fe1e45119282dce0109e6a74.docx",
+  "ossWordOfdPath": "prod/20201222/ca1f4949fe1e45119282dce0109e6a74.ofd",
+  "ossWordOfdSize": 78022,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720195260e90760bab",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195260e172d0b9e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195260e7c6c0ba7",
+   "title": "关于《涉及机构改革的地方性法规修正案（草案）》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195260e68700ba5",
+   "title": "关于《涉及机构改革的地方性法规修正案(草案)》的审查报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720195260e53f30ba3",
+   "title": "关于《涉及机构改革的地方性法规修正案(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195260e2ad06938",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195260e3f2a693b",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb688822730168a7bc09d1097c",
+   "title": "吉安市烟花爆竹燃放管理条例"
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0162f5811e983bf8",
+   "title": "吉安市城市市容和环境卫生管理条例"
+  },
+  {
+   "bbbs": "2c90e5b9688824190168abfdcec209f6",
+   "title": "吉安市水库水质保护条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "吉安市人民代表大会常务委员会",
+ "gbrq": "2020-12-22",
+ "sxrq": "2020-12-22",
+ "title": "吉安市人民代表大会常务委员会关于修改《吉安市城市市容和环境卫生管理条例》等3件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

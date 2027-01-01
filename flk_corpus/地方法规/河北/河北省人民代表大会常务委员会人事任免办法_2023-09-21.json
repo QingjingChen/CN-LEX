@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818bd27b26018bdaea46642a9a",
+ "ossFile": {
+  "ossWordPath": "prod/20230921/ca0a7ffb448b495f9465b8f54b3352f0.docx",
+  "ossWordOfdPath": "prod/20230921/ca0a7ffb448b495f9465b8f54b3352f0.ofd",
+  "ossWordOfdSize": 109851,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdaea46642a9a",
+   "title": "河北省人民代表大会常务委员会人事任免办法",
+   "gbrq": "2023-09-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612859a6311909",
+   "title": "河北省人民代表大会常务委员会人事任免办法",
+   "gbrq": "2001-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cce6bf371379e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cce6bcb8d1481",
+   "title": "关于《河北省人民代表大会常务委员会人事任免办法（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cce6bb6d5147f",
+   "title": "关于《河北省人民代表大会常务委员会人事任免办法（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2023-09-21",
+ "sxrq": "2023-09-21",
+ "title": "河北省人民代表大会常务委员会人事任免办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

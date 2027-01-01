@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817c636282017c73c049ed0298",
+ "ossFile": {
+  "ossWordPath": "prod/20210927/8e8e8ccf9802459a9f53cf3eb06eb403.doc",
+  "ossWordOfdPath": "prod/20210927/8e8e8ccf9802459a9f53cf3eb06eb403.ofd",
+  "ossWordOfdSize": 136701,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c78a51b606bca",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c78a52b2a6bce",
+   "title": "关于《天津市促进智能制造发展条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c78a53a0b6bff",
+   "title": "关于《天津市促进智能制造发展条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c78a52a006c9d",
+   "title": "关于《天津市促进智能制造发展条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2021-09-27",
+ "sxrq": "2021-11-01",
+ "title": "天津市促进智能制造发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

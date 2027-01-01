@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818d1708e0018d68fdd1964c30",
+ "ossFile": {
+  "ossWordPath": "prod/20240124/98f5731e57c9443ab871ac3bf78a10b3.docx",
+  "ossWordOfdPath": "prod/20240124/98f5731e57c9443ab871ac3bf78a10b3.ofd",
+  "ossWordOfdSize": 171158,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d1708e0018d68fdd1964c30",
+   "title": "重庆市地方立法条例",
+   "gbrq": "2024-01-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612889a923407b",
+   "title": "重庆市地方立法条例",
+   "gbrq": "2017-01-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285fd9851f01",
+   "title": "重庆市人民代表大会常务委员会关于地方性法规解释的规定",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e8e63d1f0375c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e8e63e627375e",
+   "title": "重庆市人大法制委员会关于《重庆市地方立法条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8e63fb3d366d",
+   "title": "关于《重庆市地方立法条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8e640ec53670",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会 关于提请审议〈重庆市地方立法条例（修订 草案）〉的议案（代拟稿）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e8e63abb13664",
+   "title": "重庆市人大法制委员会关于《重庆市地方立法条例（修订草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8e6394743617",
+   "title": "重庆市第六届人民代表大会法制委员会关于《重庆市地方立法条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会",
+ "gbrq": "2024-01-24",
+ "sxrq": "2024-03-01",
+ "title": "重庆市地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

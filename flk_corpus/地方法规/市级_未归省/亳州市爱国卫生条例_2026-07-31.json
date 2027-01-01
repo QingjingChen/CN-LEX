@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a08508593b2aee",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/5c46901fff0e479eae72703b9246da4e.docx",
+  "ossWordOfdPath": "prod/20260731/5c46901fff0e479eae72703b9246da4e.ofd",
+  "ossWordOfdSize": 130150,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08508593b2aee",
+   "title": "亳州市爱国卫生条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818190734f1d0190819f8c482c61",
+   "title": "亳州市爱国卫生条例",
+   "gbrq": "2024-06-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e030f44c9a3847c8be22424580122f73",
+   "title": "亳州市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8498d8f2775741b8b2cb9a2e714df67b",
+   "title": "亳州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d5e6b404e9224e8ca73d78df87c4c3fe",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "298568bb27cb45cfa42955b59d476ec8",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d96191c9074a45af9f17d4a3e4fed3df",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cdc22477b04e4216b7873f994e8b7b1a",
+   "title": "关于《亳州市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "亳州市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "亳州市爱国卫生条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

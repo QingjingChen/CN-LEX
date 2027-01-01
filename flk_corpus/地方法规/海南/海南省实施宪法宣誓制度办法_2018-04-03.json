@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb6200722a0162f182ee0e3b9f",
+ "ossFile": {
+  "ossWordPath": "prod/20180403/23053833c56f475a95f5f68d457cc5f0.docx",
+  "ossWordOfdPath": "prod/20180403/23053833c56f475a95f5f68d457cc5f0.ofd",
+  "ossWordOfdSize": 61537,
+  "ossPdfPath": "prod/20180403/aae0352a50224e7cb2fa00ecd784982d.pdf",
+  "ossPdfOfdPath": "prod/20180403/aae0352a50224e7cb2fa00ecd784982d.ofd",
+  "ossPdfOfdSize": 202023
+ },
+ "xgwj": [
+  {
+   "bbbs": "bccd21c3e1224771b42e96148464486b",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省实施宪法宣誓制度办法》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819cf9f6cf019d4d7f6fd310c1",
+   "title": "海南省实施宪法宣誓制度办法",
+   "gbrq": "2026-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0162f182ee0e3b9f",
+   "title": "海南省实施宪法宣誓制度办法",
+   "gbrq": "2018-04-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128033c7544e6",
+   "title": "海南省实施宪法宣誓制度办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2018-04-03",
+ "sxrq": "2018-04-03",
+ "title": "海南省实施宪法宣誓制度办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

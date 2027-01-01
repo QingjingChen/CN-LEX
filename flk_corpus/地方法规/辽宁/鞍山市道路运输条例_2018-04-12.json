@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ec02b63246f5b",
+ "ossFile": {
+  "ossWordPath": "prod/20180412/5a28c489be5e4db08961d4cdc9a721f3.doc",
+  "ossWordOfdPath": "prod/20180412/5a28c489be5e4db08961d4cdc9a721f3.ofd",
+  "ossWordOfdSize": 153647,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817be7b934017c817c0feb73eb",
+   "title": "鞍山市人民代表大会常务委员会关于废止《鞍山市统计监督检查条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec02b63246f5b",
+   "title": "鞍山市道路运输条例",
+   "gbrq": "2018-04-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612805d7cc4783",
+   "title": "鞍山市道路运输条例",
+   "gbrq": "2012-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鞍山市人民代表大会常务委员会",
+ "gbrq": "2018-04-12",
+ "sxrq": "2018-04-12",
+ "title": "鞍山市道路运输条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

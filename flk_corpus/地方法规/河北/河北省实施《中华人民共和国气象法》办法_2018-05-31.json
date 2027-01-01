@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818c24df58018cce2eeade62b2",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/2c65badf9c094923b48d1329736e856b.docx",
+  "ossWordOfdPath": "prod/20180531/2c65badf9c094923b48d1329736e856b.ofd",
+  "ossWordOfdSize": 122332,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ca4f9c95f5147",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2023-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018cce2eeade62b2",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2018-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612853ae761345",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2005-01-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d283474017d457f361c652f",
+   "title": "河北省实施《中华人民共和国气象法》办法",
+   "gbrq": "2002-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d0b0f885432e5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018ee0c9899853d5",
+   "title": "河北省人民代表大会常务委员会关于修改部分法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d0b0f7df154f0",
+   "title": "关于《河北省人民代表大会常务委员会关于修改部分法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0b0f76e75654",
+   "title": "关于《河北省人民代表大会常务委员会关于修改部分法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "河北省实施《中华人民共和国气象法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

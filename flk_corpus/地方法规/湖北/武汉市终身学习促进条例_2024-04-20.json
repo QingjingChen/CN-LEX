@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818f19d3bc018f93f25794719c",
+ "ossFile": {
+  "ossWordPath": "prod/20240420/f4d9c99375724bdea747f2312fc57424.docx",
+  "ossWordOfdPath": "prod/20240420/f4d9c99375724bdea747f2312fc57424.ofd",
+  "ossWordOfdSize": 126315,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018fa26a36643b1d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa269ce9b3b14",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市终身学习促进条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa26a0d8e430a",
+   "title": "武汉市人民代表大会常务委员会关于《武汉市终身学习促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa269f88b4307",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市终身学习促进条例》修改建议的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018fa269e3893b18",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市终身学习促进条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa26a4b814311",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准《武汉市终身学习促进条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fa26a60434313",
+   "title": "武汉市人民代表大会常务委员会关于报请批准《武汉市终身学习促进条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2024-04-20",
+ "sxrq": "2024-06-01",
+ "title": "武汉市终身学习促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

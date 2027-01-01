@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817bf35874017c20fa656a1797",
+ "ossFile": {
+  "ossWordPath": "prod/20210825/77bee571073b467d876128d5d34ac9f1.doc",
+  "ossWordOfdPath": "prod/20210825/77bee571073b467d876128d5d34ac9f1.ofd",
+  "ossWordOfdSize": 158751,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7b934017c30c3434a5204",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30c337b751ce",
+   "title": "哈尔滨市民营企业决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c30c33e725201",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c30c337f1523f",
+   "title": "哈尔滨市民营企业审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c30c3439151d6",
+   "title": "哈尔滨市民营企业审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "哈尔滨市人民代表大会常务委员会",
+ "gbrq": "2021-08-25",
+ "sxrq": "2021-10-01",
+ "title": "哈尔滨市民营企业促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

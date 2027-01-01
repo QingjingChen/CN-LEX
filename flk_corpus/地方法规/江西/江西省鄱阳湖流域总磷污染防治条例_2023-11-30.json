@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24e05b018ce85d9b1b6287",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/7a1456ce085b488ab135e360b210aa95.docx",
+  "ossWordOfdPath": "prod/20231130/7a1456ce085b488ab135e360b210aa95.ofd",
+  "ossWordOfdSize": 144247,
+  "ossPdfPath": "prod/20231130/c110dbc0db7947bfbd0e08deb1c7e048.pdf",
+  "ossPdfOfdPath": "prod/20231130/c110dbc0db7947bfbd0e08deb1c7e048.ofd",
+  "ossPdfOfdSize": 334791
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d0cd4417c58d9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0cd413713707",
+   "title": "关于《江西省鄱阳湖流域总磷污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0cd400425a7b",
+   "title": "江西省人大法制委员会关于《江西省鄱阳湖流域总磷污染防治条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d0cd3ed1836ff",
+   "title": "江西省人大法制委员会关于《江西省鄱阳湖流域总磷污染防治条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d0cd452ce5a8a",
+   "title": "江西省人大环境与资源保护委员会关于《江西省鄱阳湖流域总磷污染防治条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "江西省鄱阳湖流域总磷污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

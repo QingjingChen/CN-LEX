@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808081752b7d4301761d1b93be489c",
+ "ossFile": {
+  "ossWordPath": "prod/20201020/50355b9fdf5448e6b9c1c7c7428a2e67.docx",
+  "ossWordOfdPath": "prod/20201020/50355b9fdf5448e6b9c1c7c7428a2e67.ofd",
+  "ossWordOfdSize": 119131,
+  "ossPdfPath": "prod/20201020/1d071db6fa1047838eebd48ee1842233.pdf",
+  "ossPdfOfdPath": "prod/20201020/1d071db6fa1047838eebd48ee1842233.ofd",
+  "ossPdfOfdSize": 177200
+ },
+ "xgwj": [
+  {
+   "bbbs": "4e8d3b2fb6f84166ad542d08f4d9ac6c",
+   "title": "黄山市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a6c185b5db5",
+   "title": "黄山市制止餐饮浪费行为条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d4301761d1b93be489c",
+   "title": "黄山市制止餐饮浪费行为条例",
+   "gbrq": "2020-10-20",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d5448836846ca",
+   "title": "黄山市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d5448a8df46d2",
+   "title": "决  议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d544870bd46c6",
+   "title": "关于《黄山市制止餐饮浪费行为条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d54485d3a46c3",
+   "title": "关于《黄山市制止餐饮浪费行为条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d5448961146ce",
+   "title": "关于《黄山市制止餐饮浪费行为条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黄山市人民代表大会常务委员会",
+ "gbrq": "2020-10-20",
+ "sxrq": "2020-11-01",
+ "title": "黄山市制止餐饮浪费行为条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

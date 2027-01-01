@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081819dba0be4019dd74882242b5c",
+ "ossFile": {
+  "ossWordPath": "prod/20260402/47c8353cb1e3419aad70b4f331b9a398.docx",
+  "ossWordOfdPath": "prod/20260402/47c8353cb1e3419aad70b4f331b9a398.ofd",
+  "ossWordOfdSize": 182295,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "488ce2454d4f4b12b009c6d5ee53a6a2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2c3ede9fddec4b73a7f29a2b96cd2a15",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b510d1030c8744949cf3fdb68d1a2fc3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bd734ed01e524e2880af9989de8197c0",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "01934945d6294660a3a97cef84fc2a5e",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f64d2e5f16e34e31af2d8622c6a552e1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2026-04-02",
+ "sxrq": "2026-05-01",
+ "title": "佛山市残疾人保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

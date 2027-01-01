@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbd4cfdb2962",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/275f678afe9d484d8ff73ae801b33cae.docx",
+  "ossWordOfdPath": "prod/20181129/275f678afe9d484d8ff73ae801b33cae.ofd",
+  "ossWordOfdSize": 201560,
+  "ossPdfPath": "prod/20181129/bb13d00a047e4031b1635c9bb3eed74a.pdf",
+  "ossPdfOfdPath": "prod/20181129/bb13d00a047e4031b1635c9bb3eed74a.ofd",
+  "ossPdfOfdSize": 644216
+ },
+ "xgwj": [
+  {
+   "bbbs": "c247bee9ae394c6d85cd058e23c9f952",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省生态环境保护条例》等二十五件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a05aee5d735fa1",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd4cfdb2962",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282dd0067123",
+   "title": "贵州省水污染防治条例",
+   "gbrq": "2017-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

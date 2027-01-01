@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80808176d83e4a0176dfc5af680b6b",
+ "ossFile": {
+  "ossWordPath": "prod/20201216/344b6ba558604b96a1d2719f9baf4330.docx",
+  "ossWordOfdPath": "prod/20201216/344b6ba558604b96a1d2719f9baf4330.ofd",
+  "ossWordOfdSize": 160960,
+  "ossPdfPath": "prod/20201216/3e25ee5c67d94f76bc9497426083fc1e.pdf",
+  "ossPdfOfdPath": "prod/20201216/3e25ee5c67d94f76bc9497426083fc1e.ofd",
+  "ossPdfOfdSize": 760362
+ },
+ "xgwj": [
+  {
+   "bbbs": "209dda00d8c944ce8f2da195d0663b50",
+   "title": "营口市人民代表大会常务委员会关于修改《营口市文明行为促进条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a1cb546018a3c45ac077a7d",
+   "title": "营口市城市供水用水管理条例",
+   "gbrq": "2023-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d83e4a0176dfc5af680b6b",
+   "title": "营口市城市供水用水管理条例",
+   "gbrq": "2020-12-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612813bb165450",
+   "title": "营口市城市供水用水管理条例",
+   "gbrq": "2016-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182d8c9b08205d6",
+   "title": "营口市人民代表大会常务委员会关于修改营口市城市供水用水管理条例的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5cec0182d8ca0c4705fc",
+   "title": "营口市人民代表大会常务委员会关于修改《营口市城市供水用水管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182d8ca2c7d05df",
+   "title": "营口市城市供水用水管理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182d8c98edf05d4",
+   "title": "营口市城市供水用水管理条例审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182d8ca4a3905d5",
+   "title": "关于《营口市人民代表大会常务委员会关于修改营口市城市供水用水管理条例的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5cec0182d8c9cfe605f5",
+   "title": "关于《营口市人民代表大会常务委员会关于修改营口市城市供水用水管理条例的决定(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "营口市人民代表大会常务委员会",
+ "gbrq": "2020-12-16",
+ "sxrq": "2020-12-16",
+ "title": "营口市城市供水用水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

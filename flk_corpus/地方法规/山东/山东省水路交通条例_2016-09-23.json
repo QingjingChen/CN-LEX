@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127cc3f170c8f",
+ "ossFile": {
+  "ossWordPath": "prod/20160923/940fdb04e24b4bfd9b20915dd4ed23d9.docx",
+  "ossWordOfdPath": "prod/20160923/940fdb04e24b4bfd9b20915dd4ed23d9.ofd",
+  "ossWordOfdSize": 170371,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a01ed64f703ca7",
+   "title": "山东省水路交通条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017424878ca1739a",
+   "title": "山东省水路交通条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cc3f170c8f",
+   "title": "山东省水路交通条例",
+   "gbrq": "2016-09-23",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2016-09-23",
+ "sxrq": null,
+ "title": "山东省水路交通条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8081817e00906b017e0a7757b4272e",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/1e25952ab4a6434ebaaac86a5ee2ba47.docx",
+  "ossWordOfdPath": "prod/20211203/1e25952ab4a6434ebaaac86a5ee2ba47.ofd",
+  "ossWordOfdSize": 151898,
+  "ossPdfPath": "prod/20211203/802b5f9c55c84d4283f69b39cb82bf37.pdf",
+  "ossPdfOfdPath": "prod/20211203/802b5f9c55c84d4283f69b39cb82bf37.ofd",
+  "ossPdfOfdSize": 3794236
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e24c33c2840de",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e24c34b280f74",
+   "title": "关于《山东省志愿服务条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-01-01",
+ "title": "山东省志愿服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1cf065401a2107d03c80423",
+ "ossFile": {
+  "ossWordPath": "prod/20260815/bb8b6a3fe0114bb9949a28a45f454b6b.docx",
+  "ossWordOfdPath": "prod/20260815/bb8b6a3fe0114bb9949a28a45f454b6b.ofd",
+  "ossWordOfdSize": 192557,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf065401a2107d03c80423",
+   "title": "云浮市排水与污水处理条例",
+   "gbrq": "2026-08-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b01944915e1396f8f",
+   "title": "云浮市排水与污水处理条例",
+   "gbrq": "2024-12-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4223991e664c4e378ab131bfe9578150",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1266dc4eae344e2391f3e552661b1765",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "485f57152d624c94a3f8080b8ae67a23",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad0b27afb57645a88483038ca0d1f4b6",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "45064092250142f0b7039835d6bd0512",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云浮市人民代表大会常务委员会",
+ "gbrq": "2026-08-15",
+ "sxrq": "2026-08-15",
+ "title": "云浮市排水与污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

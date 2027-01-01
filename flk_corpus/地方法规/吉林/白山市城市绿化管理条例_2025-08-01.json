@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818198a7eafa0198f067e32c5f2b",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/92c8d6a6e00f4113b8029ee5c767ec5d.docx",
+  "ossWordOfdPath": "prod/20250801/92c8d6a6e00f4113b8029ee5c767ec5d.ofd",
+  "ossWordOfdSize": 134459,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd01993bc1f84c42cb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc1dfe641a9",
+   "title": "吉林省人民代表大会常务委员会关于批准《白山市城市绿化管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc1eb9441af",
+   "title": "关于《白山市城市绿化管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819879212301993bc1e5f441aa",
+   "title": "白山市人民代表大会法制委员会关于《白山市城市绿化管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白山市人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-09-01",
+ "title": "白山市城市绿化管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

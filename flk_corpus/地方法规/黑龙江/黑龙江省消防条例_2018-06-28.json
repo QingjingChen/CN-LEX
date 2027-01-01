@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebaf56d927229",
+ "ossFile": {
+  "ossWordPath": "prod/20180628/7554cab312704c39b920c412b772edc1.doc",
+  "ossWordOfdPath": "prod/20180628/7554cab312704c39b920c412b772edc1.ofd",
+  "ossWordOfdSize": 196365,
+  "ossPdfPath": "prod/20180628/6f5615d5b00147c39a1200e756245117.pdf",
+  "ossPdfOfdPath": "prod/20180628/6f5615d5b00147c39a1200e756245117.ofd",
+  "ossPdfOfdSize": 5056796
+ },
+ "xgwj": [
+  {
+   "bbbs": "78c04fc5b1ac406da5b6f44a2333f7a4",
+   "title": "黑龙江省人民代表大会常务委员会关于修改和废止《黑龙江省体育发展条例》等15部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196a31fbebe031b",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d01737a68f3620b9b",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2020-06-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaf56d927229",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2018-06-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f2a5f23284",
+   "title": "黑龙江省消防条例",
+   "gbrq": "2010-08-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "黑龙江省人民代表大会常务委员会",
+ "gbrq": "2018-06-28",
+ "sxrq": "2018-06-28",
+ "title": "黑龙江省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

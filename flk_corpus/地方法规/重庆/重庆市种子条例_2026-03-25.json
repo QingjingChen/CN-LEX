@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819cf9f396019d751ed49d5ad5",
+ "ossFile": {
+  "ossWordPath": "prod/20260325/d30dde8f6f3d4c68a6aac28d684241b5.docx",
+  "ossWordOfdPath": "prod/20260325/d30dde8f6f3d4c68a6aac28d684241b5.ofd",
+  "ossWordOfdSize": 146400,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3d33635db57242c8adc2e6fca3079476",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c878a690649b45f69bf8e1b8229b7ba0",
+   "title": "重庆市人大农业与农村委员会关于《重庆市种子条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0bd21d3a223043799ecc8f0ea29eec83",
+   "title": "重庆市人大法制委员会关于《重庆市种子条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5aa4f5662dae4b22839e5cb7bb58fd6b",
+   "title": "重庆市人大法制委员会关于《重庆市种子条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-03-25",
+ "sxrq": "2026-06-01",
+ "title": "重庆市种子条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

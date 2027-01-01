@@ -1,0 +1,61 @@
+{
+ "bbbs": "5796cdbba50447968c61e616f05516dd",
+ "ossFile": {
+  "ossWordPath": "prod/20170401/d56d2e8700f546a18570ebb05c53b7ae.docx",
+  "ossWordOfdPath": "prod/20170401/d56d2e8700f546a18570ebb05c53b7ae.ofd",
+  "ossWordOfdSize": 35247,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "b6db1ac451b84101b10923dbb6411c88",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "90cd0d2b6a824418853479c610201149",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "777f7f4b0fba408299602bb3b2415293",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c8a39b1ea2e64feea1766ae056eb96e1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127f1c92f3195",
+   "title": "深圳市会计条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2017-04-01",
+ "sxrq": "2017-04-01",
+ "title": "深圳市人民代表大会常务委员会关于废止《深圳市会计条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,65 @@
+{
+ "bbbs": "ff8081818a21e6c3018bffb83cb67447",
+ "ossFile": {
+  "ossWordPath": "prod/20201009/659787080e10481b980e60a39fcd584a.docx",
+  "ossWordOfdPath": "prod/20201009/659787080e10481b980e60a39fcd584a.ofd",
+  "ossWordOfdSize": 117026,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bffb8a7b0744a",
+   "title": "公告36",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffb8f7c374d9",
+   "title": "《关于修改〈安徽省农产品质量安全条例〉等法规的决定（草案）》有关说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffb937d574e1",
+   "title": "关于修改《〈安徽省农产品质量安全条例〉等法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bffb8cf7e74d3",
+   "title": "《关于修改〈安徽省农产品质量安全条例〉等法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ec05c4e397991",
+   "title": "安徽省畜产品质量安全管理条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec066ed897b04",
+   "title": "安徽省农产品质量安全条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2020-10-09",
+ "sxrq": "2020-11-01",
+ "title": "安徽省人民代表大会常务委员会关于修改《安徽省农产品质量安全条例》等法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

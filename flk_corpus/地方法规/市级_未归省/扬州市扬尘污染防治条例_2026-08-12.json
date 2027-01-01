@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a084e4bf9e2852",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/d4c049ac420742599ac08b26921ba229.docx",
+  "ossWordOfdPath": "prod/20260812/d4c049ac420742599ac08b26921ba229.ofd",
+  "ossWordOfdSize": 168750,
+  "ossPdfPath": "prod/20260812/151c62b1d84548f090074ec3ddf731c9.PDF",
+  "ossPdfOfdPath": "prod/20260812/151c62b1d84548f090074ec3ddf731c9.ofd",
+  "ossPdfOfdSize": 6927517
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a084e4bf9e2852",
+   "title": "扬州市扬尘污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181857bbb760185852718e612d6",
+   "title": "扬州市扬尘污染防治条例",
+   "gbrq": "2022-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "152cc2e2a2f34510a8768a98d7489b14",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "201b80abc9b34d978e84082edc27c1ff",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dd51cd9c7ac04da8afe381990d195635",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a5b1adf55a054c67b252b9090b62666c",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2a8340c63ded47d2ba874312356d2a52",
+   "title": "扬州市人民代表大会常务委员会关于修改《扬州市扬尘污染防治条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "扬州市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "扬州市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

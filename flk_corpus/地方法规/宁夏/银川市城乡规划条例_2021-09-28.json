@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817c636282017c6e2ef3426f2c",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/68f037b23bf94431ae56d60e5b9b7394.docx",
+  "ossWordOfdPath": "prod/20210928/68f037b23bf94431ae56d60e5b9b7394.ofd",
+  "ossWordOfdSize": 166042,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c636282017c6e2ef3426f2c",
+   "title": "银川市城乡规划条例",
+   "gbrq": "2021-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128146cf75506",
+   "title": "银川市城乡规划条例",
+   "gbrq": "2010-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017ca5fdb21522da",
+   "title": "公告（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5fdc5ce21c1",
+   "title": "修改决定（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5fdb79c21b5",
+   "title": "批准决定（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017ca5fdcc1821ea",
+   "title": "说明（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017ca5fdbc9b21b9",
+   "title": "审查情况的报告（四件）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017ca5fda97222d4",
+   "title": "审查意见的报告（银川市市政设施管理条例等四件）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "银川市人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "银川市城乡规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

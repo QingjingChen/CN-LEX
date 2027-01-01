@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181857bc62f0185a91d436b5d5a",
+ "ossFile": {
+  "ossWordPath": "prod/20230106/10958b9e0ba246c8a6ea603717ec6366.docx",
+  "ossWordOfdPath": "prod/20230106/10958b9e0ba246c8a6ea603717ec6366.ofd",
+  "ossWordOfdSize": 136606,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4d37f5e15c964c58b33f28fa2f1be03f",
+   "title": "南阳市人民代表大会常务委员会关于修改《南阳市白河水系水环境保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0808e3170118d",
+   "title": "南阳市白河水系水环境保护条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bc62f0185a91d436b5d5a",
+   "title": "南阳市白河水系水环境保护条例",
+   "gbrq": "2023-01-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0b87ac00bed",
+   "title": "南阳市白河水系水环境保护条例",
+   "gbrq": "2019-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281ebd57601d",
+   "title": "南阳市白河水系水环境保护条例",
+   "gbrq": "2017-04-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185be6824f83142",
+   "title": "南阳市第六届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185be67266f31b5",
+   "title": "南阳市人民代表大会常务委员会关于修改《南阳市白河水系水环境保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185be67c6453137",
+   "title": "河南省人民代表大会常务委员会关于批准《南阳市人民代表大会常务委员会关于修改〈南阳市白河水系水环境保护条例〉的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185be67f90a31dd",
+   "title": "关于《南阳市人民代表大会常务委员会关于修改〈南阳市白河水系水环境保护条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185be67dd9331da",
+   "title": "关于郑州、洛阳、平顶山、鹤壁、新乡、焦作、濮阳、漯河、三门峡、南阳、商丘、周口、驻马店十三个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185be683b173144",
+   "title": "关于郑州、洛阳、平顶山、鹤壁、新乡、焦作、濮阳、漯河、三门峡、南阳、商丘、周口、驻马店十三个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南阳市人民代表大会常务委员会",
+ "gbrq": "2023-01-06",
+ "sxrq": "2023-01-06",
+ "title": "南阳市白河水系水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

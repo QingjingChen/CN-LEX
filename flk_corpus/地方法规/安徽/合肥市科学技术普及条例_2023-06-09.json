@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818188c8b06b0188dcf28f1849e4",
+ "ossFile": {
+  "ossWordPath": "prod/20230609/d1c02aee39754333ba3b6203c45c3002.docx",
+  "ossWordOfdPath": "prod/20230609/d1c02aee39754333ba3b6203c45c3002.ofd",
+  "ossWordOfdSize": 128424,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a012113f52cd8",
+   "title": "合肥市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a0120bc422dcc",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a0120ea631a50",
+   "title": "关于《合肥市科学技术普及条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a0120d5c11a4d",
+   "title": "关于《合肥市科学技术普及条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a012127c12dd0",
+   "title": "关于《合肥市科学技术普及条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2023-06-09",
+ "sxrq": "2023-07-01",
+ "title": "合肥市科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

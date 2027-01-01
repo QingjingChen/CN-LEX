@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816fbc57c101703768d8ea50d0",
+ "ossFile": {
+  "ossWordPath": "prod/20191204/7d71c706faa24d54820b27c0efdcd274.docx",
+  "ossWordOfdPath": "prod/20191204/7d71c706faa24d54820b27c0efdcd274.ofd",
+  "ossWordOfdSize": 183628,
+  "ossPdfPath": "prod/20191204/f3b2e2cee7c34e179b5ac96fdf778f1b.pdf",
+  "ossPdfOfdPath": "prod/20191204/f3b2e2cee7c34e179b5ac96fdf778f1b.ofd",
+  "ossPdfOfdSize": 666084
+ },
+ "xgwj": [
+  {
+   "bbbs": "be34b48fff334b47a315fe2c9c084098",
+   "title": "潍坊市人民代表大会常务委员会关于修改《潍坊市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a023deea9b7cee",
+   "title": "潍坊市海岸带保护条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c101703768d8ea50d0",
+   "title": "潍坊市海岸带保护条例",
+   "gbrq": "2019-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2019-12-04",
+ "sxrq": "2020-05-01",
+ "title": "潍坊市海岸带保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

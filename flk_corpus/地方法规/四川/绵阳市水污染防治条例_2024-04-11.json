@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818f19d612018f28e95109279d",
+ "ossFile": {
+  "ossWordPath": "prod/20240411/5a071a9c1a534d35a5919976c3cebd3b.docx",
+  "ossWordOfdPath": "prod/20240411/5a071a9c1a534d35a5919976c3cebd3b.ofd",
+  "ossWordOfdSize": 194623,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c1eb32cdcd1b46f497c8ee06d54471a6",
+   "title": "绵阳市人民代表大会常务委员会关于修改《绵阳市城市市容和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0426823a1534b",
+   "title": "绵阳市水污染防治条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d612018f28e95109279d",
+   "title": "绵阳市水污染防治条例",
+   "gbrq": "2024-04-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0163ba56b3766bea",
+   "title": "绵阳市水污染防治条例",
+   "gbrq": "2018-04-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818f197cf0018f3e3f6cd10d22",
+   "title": "绵阳市第八届人民代表大会常务委员会公告（第1号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f3e3f1ceb0d1f",
+   "title": "关于批准《绵阳市水污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f3e3f43180470",
+   "title": "关于《绵阳市水污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f3e3f2f2f046d",
+   "title": "关于《绵阳市水污染防治条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "绵阳市人民代表大会常务委员会",
+ "gbrq": "2024-04-11",
+ "sxrq": "2024-05-01",
+ "title": "绵阳市水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

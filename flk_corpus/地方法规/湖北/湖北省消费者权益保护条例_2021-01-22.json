@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808081777d0c940177c9db7be14a9e",
+ "ossFile": {
+  "ossWordPath": "prod/20210122/fb408e4fb0c64c52af8abbf4663f49ac.doc",
+  "ossWordOfdPath": "prod/20210122/fb408e4fb0c64c52af8abbf4663f49ac.ofd",
+  "ossWordOfdSize": 185547,
+  "ossPdfPath": "prod/20210122/aad21bb8db0e4a31b41d6076a9b1c5d3.pdf",
+  "ossPdfOfdPath": "prod/20210122/aad21bb8db0e4a31b41d6076a9b1c5d3.ofd",
+  "ossPdfOfdSize": 550475
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081777d0c940177c9db7be14a9e",
+   "title": "湖北省消费者权益保护条例",
+   "gbrq": "2021-01-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba617a3f5b0161b89a64d2043f",
+   "title": "湖北省消费者权益保护条例",
+   "gbrq": "2018-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dc813e5c1b61",
+   "title": "湖北省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc80acfc22d0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc8151ee1b62",
+   "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc8104b72222",
+   "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dc8119171b5e",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc80ed3322d6",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc80cc99221e",
+   "title": "湖北省人民政府关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-01-22",
+ "sxrq": "2021-01-22",
+ "title": "湖北省消费者权益保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

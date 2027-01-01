@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161288d540943b9",
+ "ossFile": {
+  "ossWordPath": "prod/20170331/07e47cffe95043cba27fb9acf51061a1.docx",
+  "ossWordOfdPath": "prod/20170331/07e47cffe95043cba27fb9acf51061a1.ofd",
+  "ossWordOfdSize": 156849,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817cc77460017ccb5b718e0589",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省促进科技成果转化条例》等七件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c92df1f017ca1b477f37ab7",
+   "title": "浙江省促进科技成果转化条例",
+   "gbrq": "2021-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288d540943b9",
+   "title": "浙江省促进科技成果转化条例",
+   "gbrq": "2017-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fecc303ffd",
+   "title": "浙江省促进科技成果转化条例",
+   "gbrq": "2004-01-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2017-03-31",
+ "sxrq": "2017-10-01",
+ "title": "浙江省促进科技成果转化条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

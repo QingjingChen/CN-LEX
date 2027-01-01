@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff80818180adcc8a0180df819f3770d0",
+ "ossFile": {
+  "ossWordPath": "prod/20220330/00a5acfac8d8411fb71237c6fa087dd0.doc",
+  "ossWordOfdPath": "prod/20220330/00a5acfac8d8411fb71237c6fa087dd0.ofd",
+  "ossWordOfdSize": 185716,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180adcc8a0180df819f3770d0",
+   "title": "山西省燃气管理条例",
+   "gbrq": "2022-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128725621305b",
+   "title": "山西省燃气管理条例",
+   "gbrq": "2014-11-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d40184700d787a14c8",
+   "title": "山西省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d0184700d49e91020",
+   "title": "山西省燃气管理条例起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d40184700d377b14c0",
+   "title": "山西省燃气管理条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2022-03-30",
+ "sxrq": "2022-07-01",
+ "title": "山西省燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

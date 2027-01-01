@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081819150444501917e7e90a6745f",
+ "ossFile": {
+  "ossWordPath": "prod/20240726/e0cc6a88582e4557b2b1d3988960e31e.docx",
+  "ossWordOfdPath": "prod/20240726/e0cc6a88582e4557b2b1d3988960e31e.ofd",
+  "ossWordOfdSize": 121514,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d01923b87e69d2b15",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201923b87bab2289d",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923b87a4892797",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2024-07-26",
+ "sxrq": "2025-01-01",
+ "title": "北京市实施《中华人民共和国动物防疫法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

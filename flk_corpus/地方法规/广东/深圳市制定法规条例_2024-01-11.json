@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818d170a71018d5e754e337a8e",
+ "ossFile": {
+  "ossWordPath": "prod/20240111/9966b0630122434587ccaf1c6b67be59.docx",
+  "ossWordOfdPath": "prod/20240111/9966b0630122434587ccaf1c6b67be59.ofd",
+  "ossWordOfdSize": 164709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d5e754e337a8e",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2024-01-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d0174208e8d367182",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2019-08-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612851149710d6",
+   "title": "深圳市制定法规条例",
+   "gbrq": "2016-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e309658321e71",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e63b998f425cb",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳市制定法规条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e30969cd11e44",
+   "title": "批准决定 ",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e3096aa751e4b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e3096a2711e47",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e30965e6a1e74",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2024-01-11",
+ "sxrq": "2024-01-11",
+ "title": "深圳市制定法规条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

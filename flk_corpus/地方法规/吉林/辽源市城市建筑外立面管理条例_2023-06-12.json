@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818189b5c3300189bf6907ce1d7f",
+ "ossFile": {
+  "ossWordPath": "prod/20230612/923b9fba33d4473187eafa2351160c8c.docx",
+  "ossWordOfdPath": "prod/20230612/923b9fba33d4473187eafa2351160c8c.ofd",
+  "ossWordOfdSize": 103363,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b9d534bf23c0d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9d52ef563c49",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b9d531ed33c4e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018b9d53068b145c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽源市人民代表大会常务委员会",
+ "gbrq": "2023-06-12",
+ "sxrq": "2023-08-01",
+ "title": "辽源市城市建筑外立面管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081818d736ac1018d87d3e7c61656",
+ "ossFile": {
+  "ossWordPath": "prod/20240128/02723677f52e4ade9f1154921326f691.docx",
+  "ossWordOfdPath": "prod/20240128/02723677f52e4ade9f1154921326f691.ofd",
+  "ossWordOfdSize": 159810,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b018e9e22ce2a3df4",
+   "title": "青海省人民代表大会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e9e22e1ae3df7",
+   "title": "关于《青海省人民代表大会及其常务委员会立法条例(草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e9e231def3c9a",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会及其常务委员会立法条例（草案）》审议情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e9e230b1b3cd1",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会及其常务委员会立法条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e9e22f6093dfa",
+   "title": "青海省人民代表大会常务委员会关于提请审议《青海省人民代表大会及其常务委员会立法条例(草案)》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e9e2332513c9d",
+   "title": "省人大常委会关于提请青海省第十四届人民代表大会第二次会议审议《青海省人民代表大会及其常务委员会立法条例（草案）》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会",
+ "gbrq": "2024-01-28",
+ "sxrq": "2024-03-01",
+ "title": "青海省人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

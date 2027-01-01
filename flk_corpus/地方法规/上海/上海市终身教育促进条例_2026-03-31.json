@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819e48b44c019eee6144950310",
+ "ossFile": {
+  "ossWordPath": "prod/20260331/8d4b7d5389a04691b69e0a558d54ed81.docx",
+  "ossWordOfdPath": "prod/20260331/8d4b7d5389a04691b69e0a558d54ed81.ofd",
+  "ossWordOfdSize": 111657,
+  "ossPdfPath": "prod/20260331/81e3a8aa40104c87b8b7160f333094a6.pdf",
+  "ossPdfOfdPath": "prod/20260331/81e3a8aa40104c87b8b7160f333094a6.ofd",
+  "ossPdfOfdSize": 431170
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019eee6144950310",
+   "title": "上海市终身教育促进条例",
+   "gbrq": "2026-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed99752d55",
+   "title": "上海市终身教育促进条例",
+   "gbrq": "2011-01-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c23f869359054b78af8b427649f33ab5",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第八十三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f63d10c39f20462da3b6f38cb949983c",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市浦东新区推进市场准营承诺即入制改革若干规定》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6677eb1a6e84fed91f57c2c34bae85a",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市浦东新区推进市场准营承诺即入制改革若干规定》等3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d82ddd90d10425bab228d701a1229b4",
+   "title": "3件地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "369f79be692744f18802409d7e89811d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2026-03-31",
+ "sxrq": "2026-04-01",
+ "title": "上海市终身教育促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

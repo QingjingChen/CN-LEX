@@ -1,0 +1,69 @@
+{
+ "bbbs": "ca2eacb35d154cc583374c9bb4ae133a",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/db8575610ce24bd1b36ba1d3a2b55943.docx",
+  "ossWordOfdPath": "prod/20260401/db8575610ce24bd1b36ba1d3a2b55943.ofd",
+  "ossWordOfdSize": 106706,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "4f0346b8333c4b40b079d27bd1a57ede",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3cac420244ec456a96fb04db634ab420",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bdc8682f3eaf4bfc87e22f1adb3156be",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e8256b56f34f4a66931c31cc3ef76525",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a70b62155914a11ba57dfc80f63ecea",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127ef8af72f5c",
+   "title": "揭阳市制定地方性法规条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-04-01",
+ "title": "揭阳市人民代表大会常务委员会关于修改《揭阳市制定地方性法规条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

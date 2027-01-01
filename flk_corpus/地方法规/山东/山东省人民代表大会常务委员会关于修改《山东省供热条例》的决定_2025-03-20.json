@@ -1,0 +1,61 @@
+{
+ "bbbs": "faae0eb63ccb483687f310ef2df9fad9",
+ "ossFile": {
+  "ossWordPath": "prod/20250320/34dba303b4784ad4b57dc261f9c7aa2e.docx",
+  "ossWordOfdPath": "prod/20250320/34dba303b4784ad4b57dc261f9c7aa2e.ofd",
+  "ossWordOfdSize": 48462,
+  "ossPdfPath": "prod/20250320/acadb744ed4f4d688b753c3dc530658e.pdf",
+  "ossPdfOfdPath": "prod/20250320/acadb744ed4f4d688b753c3dc530658e.ofd",
+  "ossPdfOfdSize": 740176
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667377001966bbf22ce01b1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966bbee80e01f0",
+   "title": "关于《山东省供热条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b01966bbefb3001f4",
+   "title": "山东省人大城乡建设与环境资源保护委员会关于《山东省供热条例（修正草案）》审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001966bbed2aa01a5",
+   "title": "山东省人大法制委员会关于《山东省供热条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817e008c43017e0e3b08712fa6",
+   "title": "山东省供热条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2025-03-20",
+ "sxrq": "2025-03-20",
+ "title": "山东省人民代表大会常务委员会关于修改《山东省供热条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

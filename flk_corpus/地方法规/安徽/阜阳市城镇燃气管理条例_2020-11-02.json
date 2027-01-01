@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808175265dd401761ce1f7183fff",
+ "ossFile": {
+  "ossWordPath": "prod/20201102/81167323446449c18ffbf556126a8eb3.docx",
+  "ossWordOfdPath": "prod/20201102/81167323446449c18ffbf556126a8eb3.ofd",
+  "ossWordOfdSize": 188486,
+  "ossPdfPath": "prod/20201102/d52cce46a8de4b50b7112d31c3fa1052.pdf",
+  "ossPdfOfdPath": "prod/20201102/d52cce46a8de4b50b7112d31c3fa1052.ofd",
+  "ossPdfOfdSize": 267457
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3cdbf6018c3cf44af4007d",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf41af00006",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf433910009",
+   "title": "关于《阜阳市城镇燃气管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf47e0c0014",
+   "title": "关于《阜阳市城镇燃气管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c3cf4648d0011",
+   "title": "关于《阜阳市城镇燃气管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2020-11-02",
+ "sxrq": "2020-12-01",
+ "title": "阜阳市城镇燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

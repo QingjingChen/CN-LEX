@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a04210aeba0a51",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/f3d7d93154164d309148f635a0dc48d7.docx",
+  "ossWordOfdPath": "prod/20260730/f3d7d93154164d309148f635a0dc48d7.ofd",
+  "ossWordOfdSize": 145324,
+  "ossPdfPath": "prod/20260730/30312854b2364678a2eb05566c84fc0d.pdf",
+  "ossPdfOfdPath": "prod/20260730/30312854b2364678a2eb05566c84fc0d.ofd",
+  "ossPdfOfdSize": 420225
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a04210aeba0a51",
+   "title": "甘肃省风景名胜区条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601657a5f75fa0a8d",
+   "title": "甘肃省风景名胜区条例",
+   "gbrq": "2018-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fcab033da6",
+   "title": "甘肃省风景名胜区条例",
+   "gbrq": "2014-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e78d8796070a448995b92f121cddf998",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0a87977bf63b42a98e9d9c16e9100665",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1856ab256629483a973cefee984816aa",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f1d93d12d30a4178932a69e97537d7d4",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "甘肃省风景名胜区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

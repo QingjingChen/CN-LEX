@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818b288414018b69d5e7cf2abb",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/c798a1e560314e9a9f2c746ddbef38c3.docx",
+  "ossWordOfdPath": "prod/20230927/c798a1e560314e9a9f2c746ddbef38c3.ofd",
+  "ossWordOfdSize": 158915,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b288414018b69d5e7cf2abb",
+   "title": "重庆市航道管理条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebadafad76da1",
+   "title": "重庆市航道管理条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281ace8b5bd7",
+   "title": "重庆市航道管理条例",
+   "gbrq": "2010-07-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bd319f4515777",
+   "title": "重庆市人大常委会公告（航道管理条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bd319c2b05772",
+   "title": "重庆市人民政府关于《重庆市航道管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bd319a18d2ee3",
+   "title": "重庆市人大法制委员会关于《重庆市航道管理条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bd319840d5770",
+   "title": "重庆市人大法制委员会关于《重庆市航道管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bd31a070957a9",
+   "title": "重庆市人大环境与资源保护委员会关于《重庆市航道管理条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2024-01-01",
+ "title": "重庆市航道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

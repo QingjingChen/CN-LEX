@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f9331139e2",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/5fa6c4b9d7aa44d998ba322963cbe936.docx",
+  "ossWordOfdPath": "prod/19700101/5fa6c4b9d7aa44d998ba322963cbe936.ofd",
+  "ossWordOfdSize": 130245,
+  "ossPdfPath": "prod/19700101/77d2081e3d8f46aea6d65bb5005f8335.pdf",
+  "ossPdfOfdPath": "prod/19700101/77d2081e3d8f46aea6d65bb5005f8335.ofd",
+  "ossPdfOfdSize": 418716
+ },
+ "xgwj": [
+  {
+   "bbbs": "0bc5fd44de6b469fbab8e4ace09f4377",
+   "title": "宁德市人民代表大会关于修改《宁德市人民代表大会及其常务委员会立法条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f1276019667680e510dfd",
+   "title": "宁德市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f9331139e2",
+   "title": "宁德市人民代表大会及其常务委员会立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "宁德市人民代表大会及其常务委员会立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

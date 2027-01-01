@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818189611b8101896b9da29e1bdc",
+ "ossFile": {
+  "ossWordPath": "prod/20210702/27b6f0645f06474595565e5e10dac7d8.docx",
+  "ossWordOfdPath": "prod/20210702/27b6f0645f06474595565e5e10dac7d8.ofd",
+  "ossWordOfdSize": 131326,
+  "ossPdfPath": "prod/20210702/332643fe9edf4f738d4429fbc2133e0c.pdf",
+  "ossPdfOfdPath": "prod/20210702/332643fe9edf4f738d4429fbc2133e0c.ofd",
+  "ossPdfOfdSize": 267571
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e226bed52fa41b0a4750d7ea3fe05c8",
+   "title": "云南省孟连傣族拉祜族佤族自治县人民代表大会关于修改《云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5c3300189cdac0c4e3a74",
+   "title": "云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例",
+   "gbrq": "2023-04-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818189611b8101896b9da29e1bdc",
+   "title": "云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例",
+   "gbrq": "2021-07-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018a4af33df60b0c",
+   "title": "孟连傣族拉祜族佤族自治县第十五届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a4af322e70b05",
+   "title": "云南省人民代表大会常务委员会关于批准《云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a4af344f70ab3",
+   "title": "关于《云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a4af32be30b08",
+   "title": "云南省人民代表大会民族委员会关于《云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "孟连傣族拉祜族佤族自治县人民代表大会",
+ "gbrq": "2021-07-02",
+ "sxrq": "2021-09-01",
+ "title": "云南省孟连傣族拉祜族佤族自治县南垒河流域保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817af6e6cd017b0463e6010863",
+ "ossFile": {
+  "ossWordPath": "prod/20210528/5759ba22f9954a17b06bb9e8c27f7fa8.docx",
+  "ossWordOfdPath": "prod/20210528/5759ba22f9954a17b06bb9e8c27f7fa8.ofd",
+  "ossWordOfdSize": 142893,
+  "ossPdfPath": "prod/20210528/2384ceb6f1f54536a0524b474fc899df.pdf",
+  "ossPdfOfdPath": "prod/20210528/2384ceb6f1f54536a0524b474fc899df.ofd",
+  "ossPdfOfdSize": 2590590
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817af258f1017b04b3c38404dd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b04b3bec6048b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b04b3bf9f04a5",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b04b3bd0204a2",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-05-28",
+ "sxrq": "2021-07-01",
+ "title": "甘肃省红十字会条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

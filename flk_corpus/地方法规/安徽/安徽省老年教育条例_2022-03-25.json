@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818073c85f0180746ce30111be",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/7ea48f3210ee4186a6bb73a7978ee0a6.docx",
+  "ossWordOfdPath": "prod/20220325/7ea48f3210ee4186a6bb73a7978ee0a6.ofd",
+  "ossWordOfdSize": 108173,
+  "ossPdfPath": "prod/20220325/5d823298489040edbe06313f94e12e2a.pdf",
+  "ossPdfOfdPath": "prod/20220325/5d823298489040edbe06313f94e12e2a.ofd",
+  "ossPdfOfdSize": 284645
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818073c85f0180746ce30111be",
+   "title": "安徽省老年教育条例",
+   "gbrq": "2022-03-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40176b7ee899c3bdf",
+   "title": "安徽省老年教育条例",
+   "gbrq": "2020-11-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d265c27c97232",
+   "title": "公告64",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ee483ab5455ac",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-03-25",
+ "title": "安徽省老年教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

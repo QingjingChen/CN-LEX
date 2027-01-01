@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818187c29b500188280fc3131a70",
+ "ossFile": {
+  "ossWordPath": "prod/20230416/8f1f3e70646a40648eda21516b8edc62.docx",
+  "ossWordOfdPath": "prod/20230416/8f1f3e70646a40648eda21516b8edc62.ofd",
+  "ossWordOfdSize": 165969,
+  "ossPdfPath": "prod/20230416/0a92537d410842dbbd4c6acec0e7fc44.pdf",
+  "ossPdfOfdPath": "prod/20230416/0a92537d410842dbbd4c6acec0e7fc44.ofd",
+  "ossPdfOfdSize": 4095885
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c29b500188280fc3131a70",
+   "title": "长春市机动车停车场管理条例",
+   "gbrq": "2023-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a016390b7f1525186",
+   "title": "长春市机动车停车场管理条例",
+   "gbrq": "2018-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec7a3a2c34",
+   "title": "长春市机动车停车场管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901904f1d2cdf0556",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001904f1cf0090e13",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001904f1d1a6f0e17",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001904f1d04ec0e15",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "长春市人民代表大会常务委员会",
+ "gbrq": "2023-04-16",
+ "sxrq": "2023-05-01",
+ "title": "长春市机动车停车场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

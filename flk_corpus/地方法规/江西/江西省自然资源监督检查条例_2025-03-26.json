@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181971b83ab0197c3abf12339d3",
+ "ossFile": {
+  "ossWordPath": "prod/20250326/93a6b5a9a40b43d1814abde9b5cedfc3.docx",
+  "ossWordOfdPath": "prod/20250326/93a6b5a9a40b43d1814abde9b5cedfc3.ofd",
+  "ossWordOfdSize": 105823,
+  "ossPdfPath": "prod/20250326/29e0fc09a5204921ad3a05759963b0fa.pdf",
+  "ossPdfOfdPath": "prod/20250326/29e0fc09a5204921ad3a05759963b0fa.ofd",
+  "ossPdfOfdSize": 223564
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "12ed08384c074e8394fc7b245e162967",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "60c7264e411b43e3a01011b5e702147a",
+   "title": "关于《江西省自然资源监督检查条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c4df6338e64846c0a9d2886854eafad8",
+   "title": "关于《江西省自然资源监督检查条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5e53b6af586b4ec59296dfa7f2d32afd",
+   "title": "关于《江西省自然资源监督检查条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "64d8f14b158b410094adfd96790e4780",
+   "title": "关于《江西省自然资源监督检查条例（草案）》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-03-26",
+ "sxrq": "2025-07-01",
+ "title": "江西省自然资源监督检查条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

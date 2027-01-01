@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818a1cb3c3018a21b0df631204",
+ "ossFile": {
+  "ossWordPath": "prod/20230731/46bbd3be3d024ed89d6302211f78cce0.docx",
+  "ossWordOfdPath": "prod/20230731/46bbd3be3d024ed89d6302211f78cce0.ofd",
+  "ossWordOfdSize": 112387,
+  "ossPdfPath": "prod/20230731/5a0d1a1838cb4b3f9d82613d1182fd02.pdf",
+  "ossPdfOfdPath": "prod/20230731/5a0d1a1838cb4b3f9d82613d1182fd02.ofd",
+  "ossPdfOfdSize": 232717
+ },
+ "xgwj": [
+  {
+   "bbbs": "c83a15eb046a4b4abfdbe228242f943a",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等十项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a047d5a1490f58",
+   "title": "漳州市农用地土壤污染防治办法",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818a1cb3c3018a21b0df631204",
+   "title": "漳州市农用地土壤污染防治办法",
+   "gbrq": "2023-07-31",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018a451d737009a7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a451d7a880975",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市农用地土壤污染防治办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a451d845e09d3",
+   "title": "关于《漳州市农用地土壤污染防治办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a451d88fd09ae",
+   "title": "关于《漳州市农用地土壤污染防治办法》等两部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2023-07-31",
+ "sxrq": "2023-10-01",
+ "title": "漳州市农用地土壤污染防治办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

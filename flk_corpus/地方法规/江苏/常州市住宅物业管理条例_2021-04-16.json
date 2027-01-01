@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817ca25a70017ca696dab10e9d",
+ "ossFile": {
+  "ossWordPath": "prod/20210416/6914e7117ed5432481720e3bf5359226.doc",
+  "ossWordOfdPath": "prod/20210416/6914e7117ed5432481720e3bf5359226.ofd",
+  "ossWordOfdSize": 274274,
+  "ossPdfPath": "prod/20210416/e7dada99cff7432dbf0a852dcbea07c3.PDF",
+  "ossPdfOfdPath": "prod/20210416/e7dada99cff7432dbf0a852dcbea07c3.ofd",
+  "ossPdfOfdSize": 16838982
+ },
+ "xgwj": [
+  {
+   "bbbs": "d2e92848d2354b22b94edc99313f7356",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819150444501919d684e3f325f",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817ca25a70017ca696dab10e9d",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2021-04-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba688825240168ac3428c30a26",
+   "title": "常州市住宅物业管理条例",
+   "gbrq": "2019-01-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817cc75d4a017cde7360260da6",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017cde7362230e7b",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde7361650daa",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc75d4a017cde7363840db0",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cc76d83017cde73644a0e7e",
+   "title": "常州市人民代表大会常务委员会关于修改《常州市住宅物业管理条例》等三件地方性法规的决定说明审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "常州市人民代表大会常务委员会",
+ "gbrq": "2021-04-16",
+ "sxrq": "2021-04-16",
+ "title": "常州市住宅物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

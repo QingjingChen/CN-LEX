@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54a6401a084d8bb260cf4",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/dce461ec1efe4b099a3521ea964a631e.docx",
+  "ossWordOfdPath": "prod/20260812/dce461ec1efe4b099a3521ea964a631e.ofd",
+  "ossWordOfdSize": 159246,
+  "ossPdfPath": "prod/20260812/308ef024f4ed429a84376a2a662d3774.PDF",
+  "ossPdfOfdPath": "prod/20260812/308ef024f4ed429a84376a2a662d3774.ofd",
+  "ossPdfOfdSize": 5901081
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084d8bb260cf4",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081819b697220019b737b85270d54",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d57cd4147b",
+   "title": "盐城市扬尘污染防治条例",
+   "gbrq": "2016-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b130f74cef974357994aad838172e7c5",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4d96b5c22353467686c9c670078ed2e0",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a119333013a94443ad3bc4e1f91a355c",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a812018f75b14b6aadc7b1f536c8a606",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7c0a2f3fc79b477981dbc19fe6e82863",
+   "title": "盐城市人民代表大会常务委员会关于修改《盐城市黄海湿地保护条例》等五件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "盐城市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "盐城市扬尘污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

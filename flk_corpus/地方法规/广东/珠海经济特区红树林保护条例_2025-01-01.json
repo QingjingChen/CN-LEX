@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f0e7b019449e7c66d7448",
+ "ossFile": {
+  "ossWordPath": "prod/20250101/06fbce02b67e46449d81c33d6ad2e6b4.docx",
+  "ossWordOfdPath": "prod/20250101/06fbce02b67e46449d81c33d6ad2e6b4.ofd",
+  "ossWordOfdSize": 166138,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194edd7b98b616a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194edd7932b356f",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194edd77f83356c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194edd7ccc6616d",
+   "title": "草案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194edd7df546172",
+   "title": "变通情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2025-01-01",
+ "sxrq": "2025-02-02",
+ "title": "珠海经济特区红树林保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

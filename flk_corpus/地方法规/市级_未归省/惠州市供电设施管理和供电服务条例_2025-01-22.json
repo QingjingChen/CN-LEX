@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181927f0e7b0194de2691a209b6",
+ "ossFile": {
+  "ossWordPath": "prod/20250122/e772fa19368b4bfc94389704cd13271f.docx",
+  "ossWordOfdPath": "prod/20250122/e772fa19368b4bfc94389704cd13271f.ofd",
+  "ossWordOfdSize": 163276,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e2fcab0fe6394a6fa7229b21cb25da60",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7eec94a9422e4e31b8759ec1307b00d6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7f88a25304454795ba81bb9d5226c877",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "affeebf18274464e9b897497aa019e3d",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b898637fec364136b839eeca8189f5c1",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "505c142474f84ff6a34f7f6941d99f5c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "惠州市人民代表大会常务委员会",
+ "gbrq": "2025-01-22",
+ "sxrq": "2025-04-01",
+ "title": "惠州市供电设施管理和供电服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

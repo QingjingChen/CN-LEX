@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff541ea01a0138d343a0325",
+ "ossFile": {
+  "ossWordPath": "prod/20260804/2ab3d0344b404ac9b7d2d784941c06df.docx",
+  "ossWordOfdPath": "prod/20260804/2ab3d0344b404ac9b7d2d784941c06df.ofd",
+  "ossWordOfdSize": 126650,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "3cec6066bd0d482a90881bcb02e0438e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b3d93d5cf2c04838abb80c6534fe79d0",
+   "title": "吉林省人民代表大会常务委员会关于批准《吉林市工业遗产保护与利用条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1e25c02899b4dfdb44b78aaaebad5a3",
+   "title": "关于《吉林市工业遗产保护与利用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca393be8a75e41098f16655c724abc91",
+   "title": "吉林市人大法制委员会关于《吉林市工业遗产保护与利用条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "394d8bbb4b39470e9d9a0b0244185daa",
+   "title": "吉林省人大法制委员会关于《吉林市工业遗产保护与利用条例》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2026-08-04",
+ "sxrq": "2026-08-15",
+ "title": "吉林市工业遗产保护与利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

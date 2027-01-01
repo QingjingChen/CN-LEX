@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081819ff54ab8019ff8e4153d0e74",
+ "ossFile": {
+  "ossWordPath": "prod/20190429/78a5a4c18893429992f8808b05de3e4b.docx",
+  "ossWordOfdPath": "prod/20190429/78a5a4c18893429992f8808b05de3e4b.ofd",
+  "ossWordOfdSize": 183536,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "9d12af675a5e4e578dd4ed9e72ed9b2a",
+   "title": "榆林市人民代表大会常务委员会关于修改《榆林市无定河流域水污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019feb10df111be7",
+   "title": "榆林市无定河流域水污染防治条例",
+   "gbrq": "2026-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff54ab8019ff8e4153d0e74",
+   "title": "榆林市无定河流域水污染防治条例",
+   "gbrq": "2019-04-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ca6de70d609d4c8fba87d1024e333b52",
+   "title": "《榆林市无定河流域水污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "27a6d02c20054c8983f0954c2a79ce35",
+   "title": "《榆林市无定河流域水污染防治条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "834eb08174e64b62b7c5bc14876ec366",
+   "title": "《榆林市无定河流域水污染防治条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca8dd9d225244c029915ff6e982af9ef",
+   "title": "《榆林市无定河流域水污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8f5ab8cb2b164625865afd1c5dda56ce",
+   "title": "《榆林市无定河流域水污染防治条例》审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "831800a933a64cb4bbd2d1af05f90106",
+   "title": "《榆林市无定河流域水污染防治条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "榆林市人民代表大会常务委员会",
+ "gbrq": "2019-04-29",
+ "sxrq": "2019-10-01",
+ "title": "榆林市无定河流域水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

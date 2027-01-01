@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80818186266c7a01862f239b6b30ad",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/7be6e737529d476687d2d0d79f22929d.docx",
+  "ossWordOfdPath": "prod/20221201/7be6e737529d476687d2d0d79f22929d.ofd",
+  "ossWordOfdSize": 135117,
+  "ossPdfPath": "prod/20221201/e560d8f224db4e599369799f5d90a5ff.pdf",
+  "ossPdfOfdPath": "prod/20221201/e560d8f224db4e599369799f5d90a5ff.ofd",
+  "ossPdfOfdSize": 927689
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186266c7a01862f239b6b30ad",
+   "title": "贵州省法律援助条例",
+   "gbrq": "2022-12-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb1799bd78ac",
+   "title": "贵州省法律援助条例",
+   "gbrq": "2019-03-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288de5464442",
+   "title": "贵州省法律援助条例",
+   "gbrq": "2009-03-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab01867341be620528",
+   "title": "关于《贵州省法律援助条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186734173d50501",
+   "title": "关于《贵州省法律援助条例（修订草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186734199410546",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省法律援助条例（修订草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee336018673415e8e053d",
+   "title": "关于《贵州省法律援助条例（修订草案三次审议修改稿)修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186734188e20502",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省法律援助条例（修订草案二次审议修改稿)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2023-03-01",
+ "title": "贵州省法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

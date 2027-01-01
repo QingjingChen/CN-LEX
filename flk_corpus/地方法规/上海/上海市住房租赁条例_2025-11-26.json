@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819c46fdc3019c51843f8b4d51",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/019ef1a886fd4d2f829c43faaa5551f1.docx",
+  "ossWordOfdPath": "prod/20251126/019ef1a886fd4d2f829c43faaa5551f1.ofd",
+  "ossWordOfdSize": 187883,
+  "ossPdfPath": "prod/20251126/8d7abc7ed01e4adcacf082643930e0ca.pdf",
+  "ossPdfOfdPath": "prod/20251126/8d7abc7ed01e4adcacf082643930e0ca.ofd",
+  "ossPdfOfdSize": 822899
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fdc3019c51843f8b4d51",
+   "title": "上海市住房租赁条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181868d64220186978c7b8304c1",
+   "title": "上海市住房租赁条例",
+   "gbrq": "2022-11-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "47dc96b0c5ba4e90a84e4781f9d3da81",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十三号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "543d2a620f3b4062b831af5d3e057de5",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2ed1a77c32ef46c8b88466ef0cb334d3",
+   "title": "4件地方性法规和废止的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d482699a091047838ee712e489fcf132",
+   "title": "4件地方性法规和废止的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f392f7fa308d42fcaf0ce0961c6fdd93",
+   "title": "4件地方性法规和废止审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1a1f2a26e7894aaca4aa053bb5767109",
+   "title": "4件地方性法规和废止的决定（草案）研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-11-27",
+ "title": "上海市住房租赁条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

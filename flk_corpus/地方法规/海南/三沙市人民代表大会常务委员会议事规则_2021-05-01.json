@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817b14a0ad017b2ed4db5735c2",
+ "ossFile": {
+  "ossWordPath": "prod/20210501/da0e6d5dc2e942548b317445fbc7a406.docx",
+  "ossWordOfdPath": "prod/20210501/da0e6d5dc2e942548b317445fbc7a406.ofd",
+  "ossWordOfdSize": 106662,
+  "ossPdfPath": "prod/20210501/bef2d15b9cf84c71a3e4eb07f5c31c03.pdf",
+  "ossPdfOfdPath": "prod/20210501/bef2d15b9cf84c71a3e4eb07f5c31c03.ofd",
+  "ossPdfOfdSize": 534192
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad4019019fc76182f07438",
+   "title": "三沙市人民代表大会常务委员会议事规则",
+   "gbrq": "2026-06-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817b14a0ad017b2ed4db5735c2",
+   "title": "三沙市人民代表大会常务委员会议事规则",
+   "gbrq": "2021-05-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af24e60017b3821acfc18c0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b3821a70518b6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b3821aa9318bb",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b3821a95b18b8",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af243ed017b3821a89b18fc",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三沙市人民代表大会常务委员会",
+ "gbrq": "2021-05-01",
+ "sxrq": "2021-05-01",
+ "title": "三沙市人民代表大会常务委员会议事规则",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

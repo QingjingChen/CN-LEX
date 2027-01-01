@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819ff54ab801a056c8326a340a",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/57c2b27b27564480b85b8de53324d5af.docx",
+  "ossWordOfdPath": "prod/20260731/57c2b27b27564480b85b8de53324d5af.ofd",
+  "ossWordOfdSize": 192044,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "decb3116a8064d3eb4d40379e25e27fe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f61a0f76167a4c77befb9f51a7638660",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "75836e7822bd487d8464a6763e6bc620",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8caf42cce859499eb1125b8e62ee3bb8",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-09-01",
+ "title": "北京市各级人民代表大会常务委员会监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180adc6080180d0a190bf62ee",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/1d537d112b184282b5bce232fcefa501.doc",
+  "ossWordOfdPath": "prod/20210531/1d537d112b184282b5bce232fcefa501.ofd",
+  "ossWordOfdSize": 157661,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180d51a47ee2ac7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180d51a150a2abc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d51a2d5a29d2",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180d51a210d29cf",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白山市人民代表大会常务委员会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2021-07-01",
+ "title": "白山市浑江流域水环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,118 @@
+{
+ "bbbs": "ff808181821b26290182236edd3b239d",
+ "ossFile": {
+  "ossWordPath": "prod/20220623/7c3300a6c150471fa5f9baec662cbf14.doc",
+  "ossWordOfdPath": "prod/20220623/7c3300a6c150471fa5f9baec662cbf14.ofd",
+  "ossWordOfdSize": 126403,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "17342a8144db48c9a015516bc2409f8a",
+   "title": "武汉市人民代表大会常务委员会关于集中修改、废止涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0478d92ed387d",
+   "title": "武汉市建筑节能与新型墙体材料应用管理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181821b26290182236edd3b239d",
+   "title": "武汉市建筑节能与新型墙体材料应用管理条例",
+   "gbrq": "2022-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd8d1332ac3",
+   "title": "武汉市建筑节能与新型墙体材料应用管理条例",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128089c0d4a98",
+   "title": "武汉市建筑节能与新型墙体材料应用管理条例",
+   "gbrq": "2006-08-17",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5d600182f2f8b18f1fcf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f2f777f41fc1",
+   "title": "废止决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c220182f2f8174b1fc6",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f85b1c01e7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d600182f2f8d9f21fd3",
+   "title": "审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f8fc1901ee",
+   "title": "请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f91e5c01f0",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182edee5c0182f2f9405801f2",
+   "title": "批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2022-06-23",
+ "sxrq": "2022-06-23",
+ "title": "武汉市建筑节能与新型墙体材料应用管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

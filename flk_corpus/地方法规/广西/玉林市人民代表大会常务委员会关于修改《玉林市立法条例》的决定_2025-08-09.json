@@ -1,0 +1,69 @@
+{
+ "bbbs": "d294185cae9f4dd197b7d6b550d426cf",
+ "ossFile": {
+  "ossWordPath": "prod/20250809/8481652ec1b740d081c9159a00c38ec7.docx",
+  "ossWordOfdPath": "prod/20250809/8481652ec1b740d081c9159a00c38ec7.ofd",
+  "ossWordOfdSize": 136374,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198794ccd0198f3edeb8422bd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198f3ed836822ad",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198f3edc2502240",
+   "title": "玉林市人大常委会关于《玉林市人民代表大会常务委员会关于修改〈玉林市立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198f3edacca22b5",
+   "title": "玉林市人大监察法制和司法委员会关于《玉林市人民代表大会常务委员会关于修改〈玉林市立法条例〉的决定（草案）》修改情况说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198f3ed985e223b",
+   "title": "自治区人大法制委员会关于《玉林市人民代表大会常务委员会关于修改〈玉林市立法条例〉的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127de6f991d36",
+   "title": "玉林市立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "玉林市人民代表大会常务委员会",
+ "gbrq": "2025-08-09",
+ "sxrq": "2025-08-09",
+ "title": "玉林市人民代表大会常务委员会关于修改《玉林市立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

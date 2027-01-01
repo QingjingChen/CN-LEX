@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817fd98625018063b7fd70267f",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/b8b7c3f26aa943a9a98d485e721b92a6.doc",
+  "ossWordOfdPath": "prod/20220331/b8b7c3f26aa943a9a98d485e721b92a6.ofd",
+  "ossWordOfdSize": 115011,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b962dcb8b79402891240a7b6764d264",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181844232f70185528b41a42660",
+   "title": "湖北省实施《中华人民共和国产品质量法》办法",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd98625018063b7fd70267f",
+   "title": "湖北省实施《中华人民共和国产品质量法》办法",
+   "gbrq": "2022-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286a1afd28ab",
+   "title": "湖北省实施《中华人民共和国产品质量法》办法",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180bb4bbbd31fd2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb4bc7f91fd5",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及行政处罚内容的省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180bb4bdf140906",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb4beaf51fde",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb4bf60e1fe0",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180bb4c017b1fe4",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-03-31",
+ "title": "湖北省实施《中华人民共和国产品质量法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

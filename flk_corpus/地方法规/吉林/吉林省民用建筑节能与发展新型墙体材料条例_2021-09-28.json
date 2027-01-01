@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff8081817dc68a44017dd5b38d0616dc",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/f4da9beb3109468796afb2e2b53a259e.DOC",
+  "ossWordOfdPath": "prod/20210928/f4da9beb3109468796afb2e2b53a259e.ofd",
+  "ossWordOfdSize": 132244,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d5bfc9afe02d4fbe9a733b6e9a45d74b",
+   "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省建设工程勘察设计管理条例》等7部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24da9e018c8a52442c6d52",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2023-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817dc68a44017dd5b38d0616dc",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2021-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd01684b70ae1a0b37",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e011a71efe",
+   "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+   "gbrq": "2010-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ee24b56261871",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee24b61a314f6",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee24b43e314ef",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee24b3e98186a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee24b67c018fd",
+   "title": "审议情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOC",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "吉林省民用建筑节能与发展新型墙体材料条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

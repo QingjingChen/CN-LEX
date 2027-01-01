@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161286277922183",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/2eb79aa40e5d4ff78e07c3729d62bb24.doc",
+  "ossWordOfdPath": "prod/19700101/2eb79aa40e5d4ff78e07c3729d62bb24.ofd",
+  "ossWordOfdSize": 128860,
+  "ossPdfPath": "prod/19700101/ebc98eb6b59248a7958433f40d386768.pdf",
+  "ossPdfOfdPath": "prod/19700101/ebc98eb6b59248a7958433f40d386768.ofd",
+  "ossPdfOfdSize": 1409533
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a66b816017a80415182175b",
+   "title": "西宁市人民代表大会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181907350630190e99f2e861f60",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2024-06-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179b2ae250179f403410179ca",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2021-05-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a763e08017a79568c2d0132",
+   "title": "西宁市水资源管理条例",
+   "gbrq": "2018-06-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286277922183",
+   "title": "西宁市水资源管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "西宁市水资源管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

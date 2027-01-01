@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818b2884d0018b37aa90d11cd9",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/f8eeca7f431849beb975c2fec8208f77.docx",
+  "ossWordOfdPath": "prod/20230927/f8eeca7f431849beb975c2fec8208f77.ofd",
+  "ossWordOfdSize": 118713,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8bf00ecde9a24aaf91f2826e0694b588",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省渔业管理条例》等七项地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018ba7b2085b4239",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba7b210e9423b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba7b21680426e",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018ba7b21d6a4270",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2024-01-01",
+ "title": "广东省生态环境教育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

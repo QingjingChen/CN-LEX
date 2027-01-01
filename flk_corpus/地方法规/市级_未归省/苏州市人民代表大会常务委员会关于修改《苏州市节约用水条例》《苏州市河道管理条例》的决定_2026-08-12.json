@@ -1,0 +1,65 @@
+{
+ "bbbs": "3a600b1654394821bdd4cb020cd9e3c0",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/b08ccab9320d4e449eee41053dd2dba8.docx",
+  "ossWordOfdPath": "prod/20260812/b08ccab9320d4e449eee41053dd2dba8.ofd",
+  "ossWordOfdSize": 102862,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f788abb62de74289a8b143fd63640516",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市节约用水条例》《苏州市河道管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "438636a907a54382bbe7dda9f0a53f16",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市节约用水条例》《苏州市河道管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0c28d7525f9f42d18a42c729efd387f3",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市节约用水条例》《苏州市河道管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b47cad3d90fd45f19d75e736674112d4",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市节约用水条例》《苏州市河道管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba6200715a01646462ed637f38",
+   "title": "苏州市节约用水条例"
+  },
+  {
+   "bbbs": "ff80818182ee363f0182f185883a05fe",
+   "title": "苏州市河道管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "苏州市人民代表大会常务委员会关于修改《苏州市节约用水条例》《苏州市河道管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

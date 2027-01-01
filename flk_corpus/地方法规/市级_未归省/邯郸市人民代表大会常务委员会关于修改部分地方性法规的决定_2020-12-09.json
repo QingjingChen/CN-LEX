@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181818ea4040181dc8fb9ce230d",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/3fa6781b51454166831011f615443094.doc",
+  "ossWordOfdPath": "prod/20201209/3fa6781b51454166831011f615443094.ofd",
+  "ossWordOfdSize": 110460,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dc90090c1b96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc9021af2252",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dc9038122317",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc906f712256",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128731b163113",
+   "title": "邯郸市水资源管理条例"
+  },
+  {
+   "bbbs": "ff8081818d170a71018d34336cab6968",
+   "title": "邯郸市城市绿化条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161287ca3b7382d",
+   "title": "邯郸市水土保持管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161287d023b385f",
+   "title": "邯郸市粉煤灰综合利用管理条例"
+  },
+  {
+   "bbbs": "ff808081752b7d430176b7694f9c4739",
+   "title": "邯郸市客运出租汽车管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-01-01",
+ "title": "邯郸市人民代表大会常务委员会关于修改部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

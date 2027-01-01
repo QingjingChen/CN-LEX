@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818234ccb501826c719ffd18f0",
+ "ossFile": {
+  "ossWordPath": "prod/20220428/688b110eec2f48d98cec4ab7e06cfa8a.docx",
+  "ossWordOfdPath": "prod/20220428/688b110eec2f48d98cec4ab7e06cfa8a.ofd",
+  "ossWordOfdSize": 41833,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818268074901826c75fbff009c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818234ccb501826c71dbc318f3",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c75b29d0098",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826c71ff13007e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba6a291d8f016b91ade5232786",
+   "title": "云南省西双版纳傣族自治州自然保护区管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "西双版纳傣族自治州人民代表大会",
+ "gbrq": "2022-04-28",
+ "sxrq": "2022-05-01",
+ "title": "云南省西双版纳傣族自治州人民代表大会关于修改《云南省西双版纳傣族自治州自然保护区管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

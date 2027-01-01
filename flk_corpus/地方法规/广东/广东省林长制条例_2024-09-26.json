@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181927f1276019299ce672850ab",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/9cce178593cd497cbc89d367bc0df3ec.docx",
+  "ossWordOfdPath": "prod/20240926/9cce178593cd497cbc89d367bc0df3ec.ofd",
+  "ossWordOfdSize": 109463,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193ae44509851be",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ae44667f51c2",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193ae447ac151c5",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2025-01-01",
+ "title": "广东省林长制条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

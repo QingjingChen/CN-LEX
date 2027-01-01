@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818793d8520187c055e18f5bee",
+ "ossFile": {
+  "ossWordPath": "prod/20230413/1c083d804fc746e0b22ccf66fbfe5d73.docx",
+  "ossWordOfdPath": "prod/20230413/1c083d804fc746e0b22ccf66fbfe5d73.ofd",
+  "ossWordOfdSize": 128043,
+  "ossPdfPath": "prod/20230413/8f9249b22c9143a8b5c50de5aa172b71.pdf",
+  "ossPdfOfdPath": "prod/20230413/8f9249b22c9143a8b5c50de5aa172b71.ofd",
+  "ossPdfOfdSize": 264746
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d0188c1be26617ede",
+   "title": "昆明市人民代表大会常务委员会公   告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188c1bdd9537ed8",
+   "title": "云南省人民代表大会常务委员会关于批准《昆明市特种行业和公共场所治安管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188c1be014e7d78",
+   "title": "关于《昆明市特种行业和公共场所治安管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188c1bdee1e7d75",
+   "title": "云南省人民代表大会法制委员会关于《昆明市特种行业和公共场所治安管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2023-04-13",
+ "sxrq": "2023-05-01",
+ "title": "昆明市特种行业和公共场所治安管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818191d62db00191ef861833699f",
+ "ossFile": {
+  "ossWordPath": "prod/20240807/be59cca499c54927b57748f78d1ce02c.docx",
+  "ossWordOfdPath": "prod/20240807/be59cca499c54927b57748f78d1ce02c.ofd",
+  "ossWordOfdSize": 227608,
+  "ossPdfPath": "prod/20240807/1eb033224a2b4334ba12c96e458403ce.pdf",
+  "ossPdfOfdPath": "prod/20240807/1eb033224a2b4334ba12c96e458403ce.ofd",
+  "ossPdfOfdSize": 919618
+ },
+ "xgwj": [
+  {
+   "bbbs": "4257ff90d8124e45890bebce64a64ac4",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019bdabead5a4c85",
+   "title": "丽水市物业管理条例",
+   "gbrq": "2026-01-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d62db00191ef861833699f",
+   "title": "丽水市物业管理条例",
+   "gbrq": "2024-08-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96a292396016a6d496f4207bc",
+   "title": "丽水市物业管理条例",
+   "gbrq": "2019-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c7df44092e0c",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市物业管理条例》的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7df1a0d2df4",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197206f74f30e7b",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7df2b972dfe",
+   "title": "浙江省人民代表大会常务委员会关于批准《丽水市人民代表大会常务委员会关于修改〈丽水市物业管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7df38602e07",
+   "title": "丽水市人民代表大会常务委员会关于修改《丽水市物业管理条例》的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7df31792e03",
+   "title": "关于《浙江天目山国家级自然保护区条例》等三件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽水市人民代表大会常务委员会",
+ "gbrq": "2024-08-07",
+ "sxrq": "2024-08-07",
+ "title": "丽水市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

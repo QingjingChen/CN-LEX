@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181883217dd01885272b06a5f9b",
+ "ossFile": {
+  "ossWordPath": "prod/20230420/e291534fa7f64e89acba6480fa1206f7.doc",
+  "ossWordOfdPath": "prod/20230420/e291534fa7f64e89acba6480fa1206f7.ofd",
+  "ossWordOfdSize": 212327,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181883217dd01885272b06a5f9b",
+   "title": "白沙黎族自治县自治条例",
+   "gbrq": "2023-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612855bfb5151f",
+   "title": "白沙黎族自治县自治条例",
+   "gbrq": "2007-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ea8d01889efa371e42c1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501889ef9311041cd",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889ef9d2a542b5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb2201889efa10d5418c",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01889ef9e93842b7",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed5501889ef9feb241e4",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白沙黎族自治县人民代表大会",
+ "gbrq": "2023-04-20",
+ "sxrq": "2023-04-20",
+ "title": "白沙黎族自治县自治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

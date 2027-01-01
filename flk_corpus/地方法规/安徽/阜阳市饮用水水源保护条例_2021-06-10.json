@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817a9a3557017aa29e586c2835",
+ "ossFile": {
+  "ossWordPath": "prod/20210610/14fd672e82b742c6ba93f652f53b9746.docx",
+  "ossWordOfdPath": "prod/20210610/14fd672e82b742c6ba93f652f53b9746.ofd",
+  "ossWordOfdSize": 156799,
+  "ossPdfPath": "prod/20210610/900fce5498a94d399db80900a47081ef.pdf",
+  "ossPdfOfdPath": "prod/20210610/900fce5498a94d399db80900a47081ef.ofd",
+  "ossPdfOfdSize": 236939
+ },
+ "xgwj": [
+  {
+   "bbbs": "b34dbca6e924440fbe4f497400c82f44",
+   "title": "阜阳市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08551f7ab2e65",
+   "title": "阜阳市饮用水水源保护条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a9a3557017aa29e586c2835",
+   "title": "阜阳市饮用水水源保护条例",
+   "gbrq": "2021-06-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817accaf34017ad1fc1c670392",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ad1fc0e840382",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817accaf34017ad1fc1780038b",
+   "title": "关于《阜阳市饮用水水源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc6618017ad1fc10dd03fe",
+   "title": "关于《阜阳市饮用水水源保护条例》的审查结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817acc5dc5017ad1fc13d4046f",
+   "title": "关于《阜阳市饮用水水源保护条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2021-06-10",
+ "sxrq": "2021-08-01",
+ "title": "阜阳市饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

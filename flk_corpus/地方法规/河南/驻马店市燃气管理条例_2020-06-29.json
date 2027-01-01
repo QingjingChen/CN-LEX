@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081736bb19d0173dcf547ff3213",
+ "ossFile": {
+  "ossWordPath": "prod/20200629/66948b432a2b4e02843e7e8e7e19eac8.docx",
+  "ossWordOfdPath": "prod/20200629/66948b432a2b4e02843e7e8e7e19eac8.ofd",
+  "ossWordOfdSize": 159115,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "157b16addc57483583c2e8511f790f76",
+   "title": "驻马店市人民代表大会常务委员会关于修改《驻马店市城市市容和环境卫生管理条例》等三部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818190734f1d0190a4565d0a6f2a",
+   "title": "驻马店市燃气管理条例",
+   "gbrq": "2024-07-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d0173dcf547ff3213",
+   "title": "驻马店市燃气管理条例",
+   "gbrq": "2020-06-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "驻马店市人民代表大会常务委员会",
+ "gbrq": "2020-06-29",
+ "sxrq": "2020-09-01",
+ "title": "驻马店市燃气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817e581772017e8f0dd2971ef3",
+ "ossFile": {
+  "ossWordPath": "prod/20211130/2ffb1d07214249059ce9bc3c008b6892.docx",
+  "ossWordOfdPath": "prod/20211130/2ffb1d07214249059ce9bc3c008b6892.ofd",
+  "ossWordOfdSize": 253155,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ded5f056f0f44de18be8b36f5c445744",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省嘉陵江流域生态环境保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d455bf13c42",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019406eb633624e9",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2024-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e581772017e8f0dd2971ef3",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2021-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee19fa5e3067c",
+   "title": "第十三届第103号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee19f90d50317",
+   "title": "关于《四川省嘉陵江流域生态环境保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee19f84b20672",
+   "title": "关于《四川省嘉陵江流域生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2021-11-30",
+ "sxrq": "2022-01-01",
+ "title": "四川省嘉陵江流域生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

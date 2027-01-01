@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818182ee363f0182f2c5cab00f0e",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/a77705de458c490a9873751e1130ad03.doc",
+  "ossWordOfdPath": "prod/20220804/a77705de458c490a9873751e1130ad03.ofd",
+  "ossWordOfdSize": 178730,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "d12cda171e454eada34121212858e692",
+   "title": "茂名市人民代表大会常务委员会关于修改《茂名市露天矿生态公园保护管理条例》 等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20ba81cc46f08",
+   "title": "茂名市文明行为促进条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818182ee363f0182f2c5cab00f0e",
+   "title": "茂名市文明行为促进条例",
+   "gbrq": "2022-08-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c2201831c1f51932ad1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831c1e42e22ac3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831c1ef7062ace",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831c1ecb902acb",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201831c1e99be2ac7",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5d6001831c1f7a6c2a94",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2022-09-01",
+ "title": "茂名市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

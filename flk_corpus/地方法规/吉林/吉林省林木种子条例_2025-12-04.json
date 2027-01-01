@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819b697220019b6de626061c03",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/f14919cee0724136836d24f0785ad94b.docx",
+  "ossWordOfdPath": "prod/20251204/f14919cee0724136836d24f0785ad94b.ofd",
+  "ossWordOfdSize": 159435,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b6de626061c03",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2025-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f093101941f6452a87497",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d43017640e898cd64ba",
+   "title": "吉林省林木种子条例",
+   "gbrq": "2020-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "770620f0c41b47268bcd452a4fe91935",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9e577643a24f4780914e63318435a81b",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省道路运输条例》等部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bc378126eade480797e11a8e28c86d00",
+   "title": "《关于修改〈吉林省道路运输条例〉等部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac1124f05a724c509474bf825eedc099",
+   "title": "吉林省人大法制委员会《关于修改〈吉林省道路运输条例〉等部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2025-12-04",
+ "title": "吉林省林木种子条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

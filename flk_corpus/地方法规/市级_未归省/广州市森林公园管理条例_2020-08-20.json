@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff808181927f0e7b0193b975745b7b9e",
+ "ossFile": {
+  "ossWordPath": "prod/20200820/338219617da9419391ff288dbe640367.docx",
+  "ossWordOfdPath": "prod/20200820/338219617da9419391ff288dbe640367.ofd",
+  "ossWordOfdSize": 123813,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193b975745b7b9e",
+   "title": "广州市森林公园管理条例",
+   "gbrq": "2020-08-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebfcbb6b45ab0",
+   "title": "广州市森林公园管理条例",
+   "gbrq": "2018-12-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612856e0b1162f",
+   "title": "广州市森林公园管理条例",
+   "gbrq": "2015-12-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2398f03e5eb944f7b7623dd807b9965e",
+   "title": "决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3462615845ca4e7eab477055f5d86f35",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "61240de22b6a4424830e3d582b0d3645",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f65b8f0b62e8485dbf25c9e26bf561c8",
+   "title": "说明文本",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2dfd49337b7c485b8954123f53ed253a",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e3a68ee99bd649eb8c8fdd59b89274f1",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2020-08-20",
+ "sxrq": "2020-08-20",
+ "title": "广州市森林公园管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817e9b236f017efc5da3e27f95",
+ "ossFile": {
+  "ossWordPath": "prod/20220120/b897a2fbbc3c4366b57fc8099bc5fd05.doc",
+  "ossWordOfdPath": "prod/20220120/b897a2fbbc3c4366b57fc8099bc5fd05.ofd",
+  "ossWordOfdSize": 182516,
+  "ossPdfPath": "prod/20220120/4337726bb6e54851a65e09500858b627.PDF",
+  "ossPdfOfdPath": "prod/20220120/4337726bb6e54851a65e09500858b627.ofd",
+  "ossPdfOfdSize": 6113873
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e9b236f017efc5da3e27f95",
+   "title": "徐州市旅游条例",
+   "gbrq": "2022-01-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb6200722a01641b26b5c67324",
+   "title": "徐州市旅游条例",
+   "gbrq": "2017-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48d6f4017f636664750c78",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f636652a10c9d",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f63666c8c0c7a",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48f067017f636684240c9b",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f636678fd0c7e",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2022-01-20",
+ "sxrq": "2022-03-01",
+ "title": "徐州市旅游条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

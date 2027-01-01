@@ -1,0 +1,37 @@
+{
+ "bbbs": "4028abcc61277793016127deb25c1d7b",
+ "ossFile": {
+  "ossWordPath": "prod/20110628/a9bc4a8330134b1fa137e2320800aca0.docx",
+  "ossWordOfdPath": "prod/20110628/a9bc4a8330134b1fa137e2320800aca0.ofd",
+  "ossWordOfdSize": 147583,
+  "ossPdfPath": "prod/20110628/e02a179b604f469fb081a11a2a69de98.pdf",
+  "ossPdfOfdPath": "prod/20110628/e02a179b604f469fb081a11a2a69de98.ofd",
+  "ossPdfOfdSize": 249714
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a1ad8cbc62943709ef88f8db4e78d16",
+   "title": "汕头市人民代表大会常务委员会关于废止《汕头市港口条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018972783aa9174d",
+   "title": "废止决定文本",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2011-06-28",
+ "sxrq": null,
+ "title": "汕头市港口条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

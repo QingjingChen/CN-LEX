@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff80818194a5cf2901959303145c626e",
+ "ossFile": {
+  "ossWordPath": "prod/20250123/3f76ed86e7734b6db0cad7bc86eef66e.docx",
+  "ossWordOfdPath": "prod/20250123/3f76ed86e7734b6db0cad7bc86eef66e.ofd",
+  "ossWordOfdSize": 150505,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019593a7dcda0290",
+   "title": "青海省人民代表大会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593a7f2ac6411",
+   "title": "关于《青海省人民代表大会议事规则（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593a82ca5641e",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会议事规则（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593a807a46414",
+   "title": "青海省人民代表大会常务委员会关于提请审议《青海省人民代表大会议事规则（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593a81a8c6419",
+   "title": "青海省人民代表大会常务委员会关于提请青海省第十四届人民代表大会第三次会议审议《青海省人民代表大会议事规则（草案）》的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019593a84ac96429",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会议事规则（草案二次审议稿）》审议情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会",
+ "gbrq": "2025-01-23",
+ "sxrq": "2025-03-01",
+ "title": "青海省人民代表大会议事规则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

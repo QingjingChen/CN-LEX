@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff80818199e72aa4019a48ec3178034d",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/79bec7f8236a4c38b1b99989ad8cdc26.docx",
+  "ossWordOfdPath": "prod/20251011/79bec7f8236a4c38b1b99989ad8cdc26.ofd",
+  "ossWordOfdSize": 155312,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a48ec3178034d",
+   "title": "广东省粮食安全保障条例",
+   "gbrq": "2025-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817ca2554e017ca7082bc5104a",
+   "title": "广东省粮食安全保障条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40175641a70fe2f49",
+   "title": "广东省粮食安全保障条例",
+   "gbrq": "2020-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128415e0300de",
+   "title": "广东省粮食安全保障条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a56f004be08d2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a56f017f408d8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a56f02b4c08de",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2026-01-01",
+ "title": "广东省粮食安全保障条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

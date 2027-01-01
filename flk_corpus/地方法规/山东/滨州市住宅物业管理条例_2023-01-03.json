@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181862ee02d0186350e2b541b95",
+ "ossFile": {
+  "ossWordPath": "prod/20230103/668df441e16d4354ac9255927d0a81ac.docx",
+  "ossWordOfdPath": "prod/20230103/668df441e16d4354ac9255927d0a81ac.ofd",
+  "ossWordOfdSize": 212482,
+  "ossPdfPath": "prod/20230103/ebe4d6dd6c924305875dde60024dd8cc.pdf",
+  "ossPdfOfdPath": "prod/20230103/ebe4d6dd6c924305875dde60024dd8cc.ofd",
+  "ossPdfOfdSize": 6544116
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181862ee02d0186350e2b541b95",
+   "title": "滨州市住宅物业管理条例",
+   "gbrq": "2023-01-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016cd745913b4d66",
+   "title": "滨州市住宅物业管理条例",
+   "gbrq": "2019-08-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181862ed6740186405bf61506f7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee0186405c3f5d0726",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6190186405c156d074e",
+   "title": "关于《滨州市住宅物业管理条例》等三部法规修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6ee0186405c230d0720",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市住宅物业管理条例（修订草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181862ed6190186405c318f0751",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市住宅物业管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2023-01-03",
+ "sxrq": "2023-01-03",
+ "title": "滨州市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

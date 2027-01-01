@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819e48b493019ecf4a49295e9d",
+ "ossFile": {
+  "ossWordPath": "prod/20260525/1c081c272b7a4e45a2121201d0f6203d.docx",
+  "ossWordOfdPath": "prod/20260525/1c081c272b7a4e45a2121201d0f6203d.ofd",
+  "ossWordOfdSize": 139450,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "0bbc28a8d2ab469f93da3bd802c7a757",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e9689c030f134c6da309928da79bbc50",
+   "title": "关于《安徽省矿山生态保护修复条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c1f4ab5bc717450983e2a3b7961389ca",
+   "title": "关于《安徽省矿山生态保护修复条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b126a45b2a0247a9b2ffa15005ee98ac",
+   "title": "关于《安徽省矿山生态保护修复条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f5c534583034ad4ad72efbf291efc00",
+   "title": "关于《安徽省矿山生态保护修复条例（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2026-05-25",
+ "sxrq": "2026-09-01",
+ "title": "安徽省矿区生态保护修复条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

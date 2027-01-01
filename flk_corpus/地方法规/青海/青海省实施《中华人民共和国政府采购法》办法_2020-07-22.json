@@ -1,0 +1,144 @@
+{
+ "bbbs": "ff808081736ba7420174104b4e7d5c09",
+ "ossFile": {
+  "ossWordPath": "prod/20200722/53017569307f47b7bb8e246d5328b472.doc",
+  "ossWordOfdPath": "prod/20200722/53017569307f47b7bb8e246d5328b472.ofd",
+  "ossWordOfdSize": 98050,
+  "ossPdfPath": "prod/20200722/b0729b6a4c4a47be8e8433a1b7958694.pdf",
+  "ossPdfOfdPath": "prod/20200722/b0729b6a4c4a47be8e8433a1b7958694.ofd",
+  "ossPdfOfdSize": 691931
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017edc90aa770235",
+   "title": "青海省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e8f9b80017e997f610f0162",
+   "title": "青海省实施《中华人民共和国政府采购法》办法",
+   "gbrq": "2022-01-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba7420174104b4e7d5c09",
+   "title": "青海省实施《中华人民共和国政府采购法》办法",
+   "gbrq": "2020-07-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286a5cf228ec",
+   "title": "青海省实施《中华人民共和国政府采购法》办法",
+   "gbrq": "2016-03-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d3828e7633e32",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d3828eef34b41",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d382935cf42da",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d38292c9142d6",
+   "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d382924f142d5",
+   "title": "青海省人大法制委员会关于对《〈青海省预算管理条例〉等五十四部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d3828c87a42c1",
+   "title": "青海省人大民族侨务外事委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中民族侨务外事方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d3828d4a83e2f",
+   "title": "青海省人大农牧委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中农牧方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d3828f9fe3e36",
+   "title": "青海省人大财政经济委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中财经方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d382902a33e39",
+   "title": "青海省人大环境资源保护委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中环境资源保护方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d38290a434b49",
+   "title": "青海省人大监察和司法委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中监察和司法方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d3829160d42cd",
+   "title": "青海省人大教科文卫委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中教科文卫方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d38291e464b4c",
+   "title": "青海省人大社会建设委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中社会委职责方面法规修正案（草案）的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-07-22",
+ "sxrq": "2020-07-22",
+ "title": "青海省实施《中华人民共和国政府采购法》办法",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

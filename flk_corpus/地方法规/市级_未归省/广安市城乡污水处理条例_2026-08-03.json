@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff541ea01a04775660304ee",
+ "ossFile": {
+  "ossWordPath": "prod/20260803/bd426b432285415a9859e93bf39e3745.docx",
+  "ossWordOfdPath": "prod/20260803/bd426b432285415a9859e93bf39e3745.ofd",
+  "ossWordOfdSize": 178736,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a04775660304ee",
+   "title": "广安市城乡污水处理条例",
+   "gbrq": "2026-08-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818199e72c4f019a24ba9aea705c",
+   "title": "广安市城乡污水处理条例",
+   "gbrq": "2025-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba65c68cf70167ee902fff4b81",
+   "title": "广安市城乡污水处理条例",
+   "gbrq": "2018-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4c7063111f3b4727a5eeaaeca84bbd77",
+   "title": "广安市第六届人民代表大会常务委员会公告（第30号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cf437bfc5c344f0fa3049cf648207968",
+   "title": "广安市人民代表大会常务委员会关于修改《广安市城乡污水处理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "31c315ab4b1641e78a67121558f8322f",
+   "title": "四川省人民代表大会常务委员会关于批准《广安市人民代表大会常务委员会关于修改〈广安市城乡污水处理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "358d25a8d6034765a72665254c484e25",
+   "title": "关于《广安市人民代表大会常务委员会关于修改广安市城乡污水处理条例的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9bf354f167014a66abf84fd823875534",
+   "title": "关于《广安市人民代表大会常务委员会关于修改〈广安市城乡污水处理条例〉的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广安市人民代表大会常务委员会",
+ "gbrq": "2026-08-03",
+ "sxrq": "2026-08-15",
+ "title": "广安市城乡污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

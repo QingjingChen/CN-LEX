@@ -1,0 +1,65 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebaed1f4770f2",
+ "ossFile": {
+  "ossWordPath": "prod/20181220/5720e8a5f8524ae88260ccd716a18550.docx",
+  "ossWordOfdPath": "prod/20181220/5720e8a5f8524ae88260ccd716a18550.ofd",
+  "ossWordOfdSize": 142303,
+  "ossPdfPath": "prod/20181220/6b3e9fc1c8cd432eac6c06f69afe2291.pdf",
+  "ossPdfOfdPath": "prod/20181220/6b3e9fc1c8cd432eac6c06f69afe2291.ofd",
+  "ossPdfOfdSize": 452384
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818459fb0c018464b2c5780c0e",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181868d696401869273ef1907f1",
+   "title": "上海市河道管理条例",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f3b9178017f4f5a3cbb754d",
+   "title": "上海市河道管理条例",
+   "gbrq": "2021-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaed1f4770f2",
+   "title": "上海市河道管理条例",
+   "gbrq": "2018-12-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebf3adc3744cd",
+   "title": "上海市河道管理条例",
+   "gbrq": "2018-11-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb7ebb7013ee",
+   "title": "上海市河道管理条例",
+   "gbrq": "2017-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612825bb5f6827",
+   "title": "上海市河道管理条例",
+   "gbrq": "2016-02-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2018-12-20",
+ "sxrq": "2019-01-01",
+ "title": "上海市河道管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

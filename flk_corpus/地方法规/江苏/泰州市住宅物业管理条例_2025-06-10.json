@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181971b83ab0197c4b5ea7e42c9",
+ "ossFile": {
+  "ossWordPath": "prod/20250610/2ea88f27ad7b4e98b199076cd52989fe.docx",
+  "ossWordOfdPath": "prod/20250610/2ea88f27ad7b4e98b199076cd52989fe.ofd",
+  "ossWordOfdSize": 233818,
+  "ossPdfPath": "prod/20250610/655bb0d945bf49108f77c396f889d483.PDF",
+  "ossPdfOfdPath": "prod/20250610/655bb0d945bf49108f77c396f889d483.ofd",
+  "ossPdfOfdSize": 15234838
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab0197c4b5ea7e42c9",
+   "title": "泰州市住宅物业管理条例",
+   "gbrq": "2025-06-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818182ee3ce70182f1a2bdf90796",
+   "title": "泰州市住宅物业管理条例",
+   "gbrq": "2022-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40175887994825295",
+   "title": "泰州市住宅物业管理条例",
+   "gbrq": "2020-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b40197ecbfa8c46b5e",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市住宅物业管理条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197ecbf56e81a5a",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市住宅物业管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197ecbfaea271c4",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市住宅物业管理条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ecbfb9ad6b64",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市住宅物业管理条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197ecbfb3ee6b62",
+   "title": "泰州市人民代表大会常务委员会关于修改《泰州市住宅物业管理条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泰州市人民代表大会常务委员会",
+ "gbrq": "2025-06-10",
+ "sxrq": "2025-06-10",
+ "title": "泰州市住宅物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

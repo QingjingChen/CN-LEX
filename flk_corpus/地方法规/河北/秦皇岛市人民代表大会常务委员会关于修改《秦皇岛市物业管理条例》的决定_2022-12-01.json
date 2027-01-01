@@ -1,0 +1,61 @@
+{
+ "bbbs": "c70701182d484c49bf0d637b2c6db142",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/9ec8145f35ea4935942f20975f457851.doc",
+  "ossWordOfdPath": "prod/20221201/9ec8145f35ea4935942f20975f457851.ofd",
+  "ossWordOfdSize": 132050,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185b40460531bf2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b4041dca1be5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b4043bba1beb",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185b4042c951be7",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5ba64fa820601657a60ef360a9c",
+   "title": "秦皇岛市物业管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "秦皇岛市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2022-12-01",
+ "title": "秦皇岛市人民代表大会常务委员会关于修改《秦皇岛市物业管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

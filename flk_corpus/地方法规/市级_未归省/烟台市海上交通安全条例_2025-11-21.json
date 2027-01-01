@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081819aedd63e019b356fe1980955",
+ "ossFile": {
+  "ossWordPath": "prod/20251121/7e1e5d72f3d44fd79e22d1b283185002.docx",
+  "ossWordOfdPath": "prod/20251121/7e1e5d72f3d44fd79e22d1b283185002.ofd",
+  "ossWordOfdSize": 190858,
+  "ossPdfPath": "prod/20251121/123a5f5e8c7a44e3958bd373c7f19197.pdf",
+  "ossPdfOfdPath": "prod/20251121/123a5f5e8c7a44e3958bd373c7f19197.ofd",
+  "ossPdfOfdSize": 4402938
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "f162f47c16864bcbbeefe01ff40419b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cfd604b4ca3047ebbaaa4270cf1cc228",
+   "title": "山东省人民代表大会常务委员会关于批准《烟台市海上交通安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d71625c548594452a70179201592ae06",
+   "title": "关于《烟台市海上交通安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c2278d98385a4840803ff2b91809793b",
+   "title": "关于《烟台市海上交通安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "烟台市人民代表大会常务委员会",
+ "gbrq": "2025-11-21",
+ "sxrq": "2026-01-01",
+ "title": "烟台市海上交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

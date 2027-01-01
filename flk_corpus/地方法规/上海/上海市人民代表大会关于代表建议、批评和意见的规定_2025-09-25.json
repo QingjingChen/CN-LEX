@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819a7c97b2019ac9c3259f1c87",
+ "ossFile": {
+  "ossWordPath": "prod/20250925/3029c9c7e7ca4928b4cafd8a5f533eea.docx",
+  "ossWordOfdPath": "prod/20250925/3029c9c7e7ca4928b4cafd8a5f533eea.ofd",
+  "ossWordOfdSize": 121969,
+  "ossPdfPath": "prod/20250925/a34fa2b9ecab467cbea3036ca4eb111e.pdf",
+  "ossPdfOfdPath": "prod/20250925/a34fa2b9ecab467cbea3036ca4eb111e.ofd",
+  "ossPdfOfdSize": 601513
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819a7c97b2019ac9c3259f1c87",
+   "title": "上海市人民代表大会关于代表建议、批评和意见的规定",
+   "gbrq": "2025-09-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181868d642201869285fbd60c24",
+   "title": "上海市人民代表大会关于代表建议、批评和意见的规定",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284931c20830",
+   "title": "上海市人民代表大会关于代表建议、批评和意见的规定",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "f8d39d112af14dca9a6742ec0a699a9b",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第六十五号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aa99aae4816d40cfb05066ab5366ba8c",
+   "title": "关于修改3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "d484c237a58b4a30b6d57ca704076a52",
+   "title": "关于修改3件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5ee9babdfd7c4c6caeb560b627f6977a",
+   "title": "关于修改3件地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2502695b83b14514bc11aa4ef6c95c8c",
+   "title": "关于修改3件地方性法规的决定（草案）（修改稿）修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0f4e9089e52345f5837d0609084f8e7b",
+   "title": "关于修改3件地方性法规的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-09-25",
+ "sxrq": "2025-09-26",
+ "title": "上海市人民代表大会关于代表建议、批评和意见的规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

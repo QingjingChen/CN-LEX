@@ -1,0 +1,66 @@
+{
+ "bbbs": "2c90e5ba64fa820601657a64f9a30aab",
+ "ossFile": {
+  "ossWordPath": "prod/20180408/2c32afea04ed4844996f1c54a93e8cd5.docx",
+  "ossWordOfdPath": "prod/20180408/2c32afea04ed4844996f1c54a93e8cd5.ofd",
+  "ossWordOfdSize": 127884,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf43815305464504a7fd9d5be253d5e8",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市河道采砂管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27e0d1f641183",
+   "title": "邢台市河道采砂管理条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601657a64f9a30aab",
+   "title": "邢台市河道采砂管理条例",
+   "gbrq": "2018-04-08",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e0313340d0484f53b485837acd4a7611",
+   "title": "《邢台市河道采砂管理条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aeb4199dfddc462abc2c5ca4b8972dbd",
+   "title": "河北省人民代表大会常务委员会关于批准《邢台市河道采砂管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3eeb3d8c52f6473bbed10e4bd18ea082",
+   "title": "邢台市人民代表大会常务委员会关于《邢台市河道采砂管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2018-04-08",
+ "sxrq": "2018-06-01",
+ "title": "邢台市河道采砂管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

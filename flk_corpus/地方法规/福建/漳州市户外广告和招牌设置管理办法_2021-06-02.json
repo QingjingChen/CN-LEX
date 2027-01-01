@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817a2e2085017a3116be1c0164",
+ "ossFile": {
+  "ossWordPath": "prod/20210602/1daf6518faad4061bc2d5bc4dd66f7f9.doc",
+  "ossWordOfdPath": "prod/20210602/1daf6518faad4061bc2d5bc4dd66f7f9.ofd",
+  "ossWordOfdSize": 128478,
+  "ossPdfPath": "prod/20210602/08645e0eb3e6410880bf5e870d24eeb7.pdf",
+  "ossPdfOfdPath": "prod/20210602/08645e0eb3e6410880bf5e870d24eeb7.ofd",
+  "ossPdfOfdSize": 255160
+ },
+ "xgwj": [
+  {
+   "bbbs": "c83a15eb046a4b4abfdbe228242f943a",
+   "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等十项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a047d1f3330236",
+   "title": "漳州市户外广告和招牌设置管理办法",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a2e2085017a3116be1c0164",
+   "title": "漳州市户外广告和招牌设置管理办法",
+   "gbrq": "2021-06-02",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a40cac6d10af4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a40cac0470b5b",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市户外广告和招牌设置管理办法》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a40cac2d60b5a",
+   "title": "关于《漳州市户外广告和招牌设置管理办法》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a40cac8860b60",
+   "title": "关于《福州市户外广告设置管理办法 》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2021-06-02",
+ "sxrq": "2021-09-01",
+ "title": "漳州市户外广告和招牌设置管理办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb6200722a0162d7485a6139a1",
+ "ossFile": {
+  "ossWordPath": "prod/20180329/f681dd4c35b345158fe4febc0b130ad2.docx",
+  "ossWordOfdPath": "prod/20180329/f681dd4c35b345158fe4febc0b130ad2.ofd",
+  "ossWordOfdSize": 61432,
+  "ossPdfPath": "prod/20180329/4bcb20785c114691b141f1fcbc2cac98.pdf",
+  "ossPdfOfdPath": "prod/20180329/4bcb20785c114691b141f1fcbc2cac98.ofd",
+  "ossPdfOfdSize": 1351951
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818234ccb5018238192b850117",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省人民代表大会常务委员会人事任免办法》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818180a2250181939e18250a42",
+   "title": "山东省实施宪法宣誓制度办法",
+   "gbrq": "2022-06-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0162d7485a6139a1",
+   "title": "山东省实施宪法宣誓制度办法",
+   "gbrq": "2018-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3775f0454",
+   "title": "山东省实施宪法宣誓制度办法",
+   "gbrq": "2015-12-03",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2018-03-29",
+ "sxrq": "2018-03-29",
+ "title": "山东省实施宪法宣誓制度办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

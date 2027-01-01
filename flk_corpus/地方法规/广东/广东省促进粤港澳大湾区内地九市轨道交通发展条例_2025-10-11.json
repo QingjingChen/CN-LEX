@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818199e72c4f019a48d8f0217182",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/a492acccd7dc467299b0252f366ca418.docx",
+  "ossWordOfdPath": "prod/20251011/a492acccd7dc467299b0252f366ca418.ofd",
+  "ossWordOfdSize": 142140,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a58007b000f80",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a580345c20fe4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a580351cb0fea",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a580359370ff0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2026-01-01",
+ "title": "广东省促进粤港澳大湾区内地九市轨道交通发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff80818188c8b06b01892e1b7cc1542b",
+ "ossFile": {
+  "ossWordPath": "prod/20230616/68bec0998b394dd0ae3f8986ee47c614.docx",
+  "ossWordOfdPath": "prod/20230616/68bec0998b394dd0ae3f8986ee47c614.ofd",
+  "ossWordOfdSize": 148037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b01892e1b7cc1542b",
+   "title": "梅州市森林火源管理条例",
+   "gbrq": "2023-06-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd01672f1a29d115e7",
+   "title": "梅州市森林火源管理条例",
+   "gbrq": "2018-10-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e2d677187",
+   "title": "梅州市森林火源管理条例",
+   "gbrq": "2017-02-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018bb854ddd5492f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4900e1d638ee",
+   "title": "梅州市人民代表大会常务委员会关于修改《梅州市森林火源管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bb854ae944924",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bb854cb1b492a",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bb854c02748ef",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bb854e7b520aa",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "梅州市人民代表大会常务委员会",
+ "gbrq": "2023-06-16",
+ "sxrq": "2023-06-16",
+ "title": "梅州市森林火源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

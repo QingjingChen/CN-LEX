@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff54a6401a06bbd183d1626",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/5df1844bbbe04e7cace00936073a6b19.docx",
+  "ossWordOfdPath": "prod/20260731/5df1844bbbe04e7cace00936073a6b19.ofd",
+  "ossWordOfdSize": 178902,
+  "ossPdfPath": "prod/20260731/838a0319324e4ca391a2810a5bc6b454.PDF",
+  "ossPdfOfdPath": "prod/20260731/838a0319324e4ca391a2810a5bc6b454.ofd",
+  "ossPdfOfdSize": 7974480
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a06bbd183d1626",
+   "title": "江苏省河道管理条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cc993a91a4825",
+   "title": "江苏省河道管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb68882273016898b2e22502a0",
+   "title": "江苏省河道管理条例",
+   "gbrq": "2017-09-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "b2e5454b082e4fa08288b696bf36a526",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1e3bd7894c64e44b6ce5b9bc8c002d3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74d8541cb6104090a8976843acba7529",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b647fcfc425649c08cb77010fcd29b07",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "689733488138438fbcc2060ef574c599",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省河道管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

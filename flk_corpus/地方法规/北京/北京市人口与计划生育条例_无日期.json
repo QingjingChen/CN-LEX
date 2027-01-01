@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612860b6261fd8",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/269812e5703b4daf98aead7f28686792.docx",
+  "ossWordOfdPath": "prod/19700101/269812e5703b4daf98aead7f28686792.ofd",
+  "ossWordOfdSize": 128722,
+  "ossPdfPath": "prod/19700101/5594aa2167564bbb98eb0c3fa6fb6af2.pdf",
+  "ossPdfOfdPath": "prod/19700101/5594aa2167564bbb98eb0c3fa6fb6af2.ofd",
+  "ossPdfOfdSize": 155267
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017de0f6e8c72e73",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市人口与计划生育条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d99878a017db82d98345523",
+   "title": "北京市人口与计划生育条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612860b6261fd8",
+   "title": "北京市人口与计划生育条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "北京市人口与计划生育条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

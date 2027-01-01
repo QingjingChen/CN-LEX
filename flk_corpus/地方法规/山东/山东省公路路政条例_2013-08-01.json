@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d01a820fe7",
+ "ossFile": {
+  "ossWordPath": "prod/20130801/54ce2f3a5b714a6396622a9fc4fa74e3.docx",
+  "ossWordOfdPath": "prod/20130801/54ce2f3a5b714a6396622a9fc4fa74e3.ofd",
+  "ossWordOfdSize": 145223,
+  "ossPdfPath": "prod/20130801/60fb81def47a43be9c3c22ba5d9f71cc.pdf",
+  "ossPdfOfdPath": "prod/20130801/60fb81def47a43be9c3c22ba5d9f71cc.ofd",
+  "ossPdfOfdSize": 3822874
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181865ee3360186d8a76ef724ff",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省农民专业合作社条例》等十二件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d01742481ddd97382",
+   "title": "山东省公路路政条例",
+   "gbrq": "2020-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d01a820fe7",
+   "title": "山东省公路路政条例",
+   "gbrq": "2013-08-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2013-08-01",
+ "sxrq": null,
+ "title": "山东省公路路政条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

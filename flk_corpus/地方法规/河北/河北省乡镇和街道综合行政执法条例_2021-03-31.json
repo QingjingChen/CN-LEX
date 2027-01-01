@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f88017906e6b5ea5b65",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/384b9dc3fea14302b2bccb33a77d0efd.docx",
+  "ossWordOfdPath": "prod/20210331/384b9dc3fea14302b2bccb33a77d0efd.ofd",
+  "ossWordOfdSize": 161074,
+  "ossPdfPath": "prod/20210331/abbffc2c8552492a9e99434b8607a5c4.pdf",
+  "ossPdfOfdPath": "prod/20210331/abbffc2c8552492a9e99434b8607a5c4.ofd",
+  "ossPdfOfdSize": 1455389
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a43a017dadf29fc40c2f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dadf2c7230c36",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dadf2bbb50bc5",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dadf2b23b0c32",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dadf2ce460bf9",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-07-15",
+ "title": "河北省乡镇和街道综合行政执法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

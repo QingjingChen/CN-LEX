@@ -1,0 +1,99 @@
+{
+ "bbbs": "ff8081817cbadfae017cc5d8552337dc",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/417876209c16487abb695cb8614393ec.docx",
+  "ossWordOfdPath": "prod/20210929/417876209c16487abb695cb8614393ec.ofd",
+  "ossWordOfdSize": 192277,
+  "ossPdfPath": "prod/20210929/c784dc9473f24177a132ed3d079b7e9f.pdf",
+  "ossPdfOfdPath": "prod/20210929/c784dc9473f24177a132ed3d079b7e9f.ofd",
+  "ossPdfOfdSize": 6416922
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819e48b44c019efc664aa14a30",
+   "title": "湖北省水路交通条例",
+   "gbrq": "2026-05-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbadfae017cc5d8552337dc",
+   "title": "湖北省水路交通条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286f4cf22d73",
+   "title": "湖北省水路交通条例",
+   "gbrq": "2016-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ceadf53017cff2164691555",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff216aac15ba",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dc547dc22142",
+   "title": "湖北省人民代表大会常务委员会关于集中修改涉及长江保护法省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf89017cff2167aa15b5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff216934155f",
+   "title": "修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceadf53017cff216a101562",
+   "title": "审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ceae12f017cff216ce81618",
+   "title": "议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "湖北省水路交通条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

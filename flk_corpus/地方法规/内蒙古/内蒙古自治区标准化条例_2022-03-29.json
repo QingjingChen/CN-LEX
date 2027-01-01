@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181806a99b401806fb5d1003f28",
+ "ossFile": {
+  "ossWordPath": "prod/20220329/d38b903d66b046c68aa96d7d25670c60.doc",
+  "ossWordOfdPath": "prod/20220329/d38b903d66b046c68aa96d7d25670c60.ofd",
+  "ossWordOfdSize": 109266,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818119c135018136a274b90777",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018136a2846607b1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018136a2a43d07b9",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818119c86b018136a2946507b5",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+ "gbrq": "2022-03-29",
+ "sxrq": "2022-05-01",
+ "title": "内蒙古自治区标准化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f880177ec8c488906f5",
+ "ossFile": {
+  "ossWordPath": "prod/20210128/37babf57415a4e3f9b7715763e50fda5.docx",
+  "ossWordOfdPath": "prod/20210128/37babf57415a4e3f9b7715763e50fda5.ofd",
+  "ossWordOfdSize": 175064,
+  "ossPdfPath": "prod/20210128/ee3d76c60d394a1189b21cac9660de32.pdf",
+  "ossPdfOfdPath": "prod/20210128/ee3d76c60d394a1189b21cac9660de32.ofd",
+  "ossPdfOfdSize": 3653014
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d124368017d37c118833a82",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d37c12c4a3ed8",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市城镇容貌和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d37c134f73a87",
+   "title": "关于《临沂市城镇容貌和环境卫生管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d37c1204e3ed6",
+   "title": "关于《临沂市城镇容貌和环境卫生管理条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37c13bc4476d",
+   "title": "关于《临沂市城镇容貌和环境卫生管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2021-01-28",
+ "sxrq": "2021-05-01",
+ "title": "临沂市城镇容貌和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

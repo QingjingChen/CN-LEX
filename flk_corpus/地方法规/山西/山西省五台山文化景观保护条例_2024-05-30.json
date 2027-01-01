@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff808181907350630190a64c1a3556b3",
+ "ossFile": {
+  "ossWordPath": "prod/20240530/e634ef543a84418daf0c3b862cd70d17.docx",
+  "ossWordOfdPath": "prod/20240530/e634ef543a84418daf0c3b862cd70d17.ofd",
+  "ossWordOfdSize": 148261,
+  "ossPdfPath": "prod/20240530/27657eefd4634f859371be85ef6a23c9.pdf",
+  "ossPdfOfdPath": "prod/20240530/27657eefd4634f859371be85ef6a23c9.ofd",
+  "ossPdfOfdSize": 2620127
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a424b0191b0c047c26e5e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440191e02dd04003f0",
+   "title": "关于《山西省五台山文化景观保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0191e02dad7e063e",
+   "title": "山西省人大法制委员会关于《山西省五台山文化景观保护条例（草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2024-05-30",
+ "sxrq": "2024-06-26",
+ "title": "山西省五台山文化景观保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

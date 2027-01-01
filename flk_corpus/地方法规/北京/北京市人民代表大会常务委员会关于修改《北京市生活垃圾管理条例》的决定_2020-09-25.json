@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081818f197cf001900f5299fa710e",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/476f3ebb3fb64f38ab65f27502b8b2c4.docx",
+  "ossWordOfdPath": "prod/20200925/476f3ebb3fb64f38ab65f27502b8b2c4.ofd",
+  "ossWordOfdSize": 80805,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a463901900f52a5be6809",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b01900f52ba67683b",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a463901900f52af54680c",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eea6bee016f11bc769f67e9",
+   "title": "北京市生活垃圾管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "北京市人民代表大会常务委员会关于修改《北京市生活垃圾管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

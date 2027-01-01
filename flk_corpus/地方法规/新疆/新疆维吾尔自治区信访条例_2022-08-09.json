@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818345d258018353e482af1251",
+ "ossFile": {
+  "ossWordPath": "prod/20220809/fcd784b05557474994a2244ca7e79408.docx",
+  "ossWordOfdPath": "prod/20220809/fcd784b05557474994a2244ca7e79408.ofd",
+  "ossWordOfdSize": 104254,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818345d258018353e482af1251",
+   "title": "新疆维吾尔自治区信访条例",
+   "gbrq": "2022-08-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808174bf92f10175113e72d729b7",
+   "title": "新疆维吾尔自治区信访条例",
+   "gbrq": "2020-09-19",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb114018369ec8a0b1a08",
+   "title": "新疆维吾尔自治区第十三届人民代表大会常务委员会公告（第 74号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018369ecab3b1a7e",
+   "title": "关于《新疆维吾尔自治区信访条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018369ecb5c01a80",
+   "title": "关于《新疆维吾尔自治区信访条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "新疆维吾尔自治区人大常务委员会",
+ "gbrq": "2022-08-09",
+ "sxrq": "2022-08-09",
+ "title": "新疆维吾尔自治区信访条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

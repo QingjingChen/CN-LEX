@@ -1,0 +1,73 @@
+{
+ "bbbs": "7fc9cec2d1a442b282587cf67bdc235c",
+ "ossFile": {
+  "ossWordPath": "prod/20240605/27166b5950804b78acc09fac518970b4.docx",
+  "ossWordOfdPath": "prod/20240605/27166b5950804b78acc09fac518970b4.ofd",
+  "ossWordOfdSize": 46275,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019305bd9d3c66ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019305bd63ed65c3",
+   "title": "关于批准《石家庄市人民代表大会常务委员会关于废止〈石家庄市农村集体经济组织财务审计条例〉等四部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305bd898366b7",
+   "title": "关于《石家庄市人民代表大会常务委员会关于废止〈石家庄市农村集体经济组织财务审计条例〉等四部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019305bd76e566b2",
+   "title": "关于《石家庄市人民代表大会常务委员会关于废止〈石家庄市农村集体经济组织财务审计条例〉等四部地方性法规的决定》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808172b5fee80172caaf16740a48",
+   "title": "石家庄市水土保持条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161287d45f4387e",
+   "title": "石家庄市粉煤灰综合利用管理条例"
+  },
+  {
+   "bbbs": "4028abcc612777930161281ca50a5dd3",
+   "title": "石家庄市农村集体经济组织财务审计条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016128791b173682",
+   "title": "石家庄市邮政通信管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2024-06-05",
+ "sxrq": "2024-06-05",
+ "title": "石家庄市人民代表大会常务委员会关于废止《石家庄市农村集体经济组织财务审计条例》等四部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081818b288414018b37a417571de2",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/34519c48c66b487194d45c07e623936a.docx",
+  "ossWordOfdPath": "prod/20230927/34519c48c66b487194d45c07e623936a.ofd",
+  "ossWordOfdSize": 160105,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b288414018b37a417571de2",
+   "title": "广东省燃气管理条例",
+   "gbrq": "2023-09-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283fec4b7f6a",
+   "title": "广东省燃气管理条例",
+   "gbrq": "2010-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018ba49a322e1942",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba49a497d4126",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018ba49a5c914127",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-09-27",
+ "sxrq": "2023-12-01",
+ "title": "广东省燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

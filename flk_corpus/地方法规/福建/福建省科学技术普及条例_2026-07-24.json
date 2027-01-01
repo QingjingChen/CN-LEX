@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54a6401a0460b4bbf1f5d",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/e26a633021714e4294e3314fdc1cc4e6.docx",
+  "ossWordOfdPath": "prod/20260724/e26a633021714e4294e3314fdc1cc4e6.ofd",
+  "ossWordOfdSize": 141402,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0460b4bbf1f5d",
+   "title": "福建省科学技术普及条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016a9faa08000a93",
+   "title": "福建省科学技术普及条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "06767ec9b53e42afb602640e2fc0bf29",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82ebf38bc0cd412b96cc4ce463680aaa",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省科学技术普及条例》等五项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "69bc5c6b540e4a27b48fbc08bab8100e",
+   "title": "关于《〈福建省科学技术普及条例〉等五项地方性法规修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c6136d8eccda4c29bc631ac78d8a9934",
+   "title": "关于《〈福建省科学技术普及条例〉等五项地方性法规修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "77765084af9b40c19b92793efc6b23c8",
+   "title": "关于《〈福建省科学技术普及条例〉等五项地方性法规修正草案》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-07-24",
+ "title": "福建省科学技术普及条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

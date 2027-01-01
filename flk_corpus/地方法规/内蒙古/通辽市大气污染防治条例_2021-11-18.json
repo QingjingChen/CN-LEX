@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817d99878a017d9ea94a680db5",
+ "ossFile": {
+  "ossWordPath": "prod/20211118/ad4d9ea731634894a08e18d72b5e7e66.doc",
+  "ossWordOfdPath": "prod/20211118/ad4d9ea731634894a08e18d72b5e7e66.ofd",
+  "ossWordOfdSize": 158062,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6702e86116b647f3a3d49b416276658c",
+   "title": "通辽市人民代表大会常务委员会关于修改《通辽市大气污染防治条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0570166b03815",
+   "title": "通辽市大气污染防治条例",
+   "gbrq": "2026-08-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d99878a017d9ea94a680db5",
+   "title": "通辽市大气污染防治条例",
+   "gbrq": "2021-11-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f01732c7181bc37e1",
+   "title": "通辽市大气污染防治条例",
+   "gbrq": "2020-01-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017ddc625e382cfb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddc6277092e53",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc6285192d05",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017ddc62661e2cfd",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddc6270f32e4f",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017ddc628ce92e57",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "通辽市人民代表大会常务委员会",
+ "gbrq": "2021-11-18",
+ "sxrq": "2021-11-18",
+ "title": "通辽市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

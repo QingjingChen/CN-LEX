@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817d0ea263017d12223054077f",
+ "ossFile": {
+  "ossWordPath": "prod/20211013/fdc967cbbe934e5f9f2de464a4b06063.docx",
+  "ossWordOfdPath": "prod/20211013/fdc967cbbe934e5f9f2de464a4b06063.ofd",
+  "ossWordOfdSize": 157656,
+  "ossPdfPath": "prod/20211013/ec706ba23730432eaaf0935dbd31b24b.pdf",
+  "ossPdfOfdPath": "prod/20211013/ec706ba23730432eaaf0935dbd31b24b.ofd",
+  "ossPdfOfdSize": 2498140
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d3c0e94017d564fc881225f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d564faded22c8",
+   "title": "山西省人民代表大会常务委员会关于批准《临汾市电动自行车管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3c1e89017d564fc0ac22cd",
+   "title": "临汾市电动自行车管理条例的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d3be44f017d564fb9d8227d",
+   "title": "关于《临汾市电动自行车管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临汾市人民代表大会常务委员会",
+ "gbrq": "2021-10-13",
+ "sxrq": "2022-01-01",
+ "title": "临汾市电动自行车管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

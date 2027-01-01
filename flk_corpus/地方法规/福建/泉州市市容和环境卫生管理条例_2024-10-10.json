@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181927f12760192b81dff244380",
+ "ossFile": {
+  "ossWordPath": "prod/20241010/3c88267fc62544af807e9f06f05e781a.docx",
+  "ossWordOfdPath": "prod/20241010/3c88267fc62544af807e9f06f05e781a.ofd",
+  "ossWordOfdSize": 218804,
+  "ossPdfPath": "prod/20241010/0ed833dd65d1404c911d6e77bef72c20.pdf",
+  "ossPdfOfdPath": "prod/20241010/0ed833dd65d1404c911d6e77bef72c20.ofd",
+  "ossPdfOfdSize": 384705
+ },
+ "xgwj": [
+  {
+   "bbbs": "27370d3a943145eea14ac36f8d93dd25",
+   "title": "泉州市人民代表大会常务委员会关于修改《泉州市市区内沟河保护管理条例》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1855571662fc0",
+   "title": "泉州市市容和环境卫生管理条例",
+   "gbrq": "2026-10-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760192b81dff244380",
+   "title": "泉州市市容和环境卫生管理条例",
+   "gbrq": "2024-10-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430175726c7f5c433e",
+   "title": "泉州市市容和环境卫生管理条例",
+   "gbrq": "2020-10-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c7de464b2d96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192cd34c5ba30e5",
+   "title": "泉州市人民代表大会常务委员会关于修改《泉州市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019720188c780dfb",
+   "title": "泉州市人民代表大会常务委员会关于修改《泉州市市容和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7de4cb42d99",
+   "title": "福建省人民代表大会常务委员会关于批准《泉州市人民代表大会常务委员会关于修改〈泉州市市容和环境卫生管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7de52192d9e",
+   "title": "关于《泉州市人民代表大会常务委员会关于修改〈泉州市市容和环境卫生管理条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7de58782da0",
+   "title": "关于《漳州市海绵城市建设管理条例》等七部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泉州市人民代表大会常务委员会",
+ "gbrq": "2024-10-10",
+ "sxrq": "2024-10-10",
+ "title": "泉州市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

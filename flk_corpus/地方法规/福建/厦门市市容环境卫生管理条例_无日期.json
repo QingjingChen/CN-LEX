@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127f4c7af34e6",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/81f264b7864f4505877f5dbe0436185c.docx",
+  "ossWordOfdPath": "prod/19700101/81f264b7864f4505877f5dbe0436185c.ofd",
+  "ossWordOfdSize": 184293,
+  "ossPdfPath": "prod/19700101/5c09b94b707b43479f79a9446de23d33.pdf",
+  "ossPdfOfdPath": "prod/19700101/5c09b94b707b43479f79a9446de23d33.ofd",
+  "ossPdfOfdSize": 408100
+ },
+ "xgwj": [
+  {
+   "bbbs": "3804c1d7d7294b509f4886cf593d6dd3",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市环境保护条例》等两部法规和废止《厦门市城市供水节水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a181b45e6720d3",
+   "title": "厦门市市容环境卫生管理条例",
+   "gbrq": "2026-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4c7af34e6",
+   "title": "厦门市市容环境卫生管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "厦门市市容环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

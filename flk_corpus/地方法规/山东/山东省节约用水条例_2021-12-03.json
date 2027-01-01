@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817e008c43017e0a43018f2456",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/b6a80ec7cfe44a68a157743d98f95fd9.docx",
+  "ossWordOfdPath": "prod/20211203/b6a80ec7cfe44a68a157743d98f95fd9.ofd",
+  "ossWordOfdSize": 158005,
+  "ossPdfPath": "prod/20211203/e051da1c0d644db095e8d9a704861c5a.pdf",
+  "ossPdfOfdPath": "prod/20211203/e051da1c0d644db095e8d9a704861c5a.ofd",
+  "ossPdfOfdSize": 3697298
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a01ed0614040df",
+   "title": "山东省节约用水条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e0a43018f2456",
+   "title": "山东省节约用水条例",
+   "gbrq": "2021-12-03",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e2eb011cd429c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2eb02bd81015",
+   "title": "关于《山东省节约用水条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2eb03a371017",
+   "title": "关于《山东省节约用水条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-01-01",
+ "title": "山东省节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181869cd8610186a11b80b450fd",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/9a1c00ab6a084a31b9d4de20ae99010b.docx",
+  "ossWordOfdPath": "prod/20230110/9a1c00ab6a084a31b9d4de20ae99010b.ofd",
+  "ossWordOfdSize": 99103,
+  "ossPdfPath": "prod/20230110/4fa3ce1bfd7a46ce99b7f4d7574d0c11.pdf",
+  "ossPdfOfdPath": "prod/20230110/4fa3ce1bfd7a46ce99b7f4d7574d0c11.ofd",
+  "ossPdfOfdSize": 1571238
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360186fde7ef4c2ff6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fde844e03002",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市节约用水条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fde812112ffb",
+   "title": "关于《济宁市节约用水条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186fde825c62d5f",
+   "title": "关于《济宁市节约用水条例（草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186fde8341f3000",
+   "title": "关于《济宁市节约用水条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-04-01",
+ "title": "济宁市节约用水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

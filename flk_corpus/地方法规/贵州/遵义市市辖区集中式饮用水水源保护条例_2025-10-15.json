@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff80818199e72aa4019a331e34a947c6",
+ "ossFile": {
+  "ossWordPath": "prod/20251015/f02a94af773340e8a6289d0ed35e3b11.docx",
+  "ossWordOfdPath": "prod/20251015/f02a94af773340e8a6289d0ed35e3b11.ofd",
+  "ossWordOfdSize": 170340,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "79a8619841cf4e799140af3cef89cb10",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市湘江保护条例》等四件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a069e93d6c016d",
+   "title": "遵义市市辖区集中式饮用水水源保护条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72aa4019a331e34a947c6",
+   "title": "遵义市市辖区集中式饮用水水源保护条例",
+   "gbrq": "2025-10-15",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281e12725f5d",
+   "title": "遵义市市辖区集中式饮用水水源保护条例",
+   "gbrq": "2016-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019a8134952f13bf",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市市辖区集中式饮用水水源保护条例》部分条款的决定的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81346eeb139f",
+   "title": "遵义市人民代表大会常务委员会关于修改《遵义市市辖区集中式饮用水水源保护条例》部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81349e5a13c5",
+   "title": "贵州省人民代表大会常务委员会关于批准《遵义市人民代表大会常务委员会关于修改〈遵义市市辖区集中式饮用水水源保护条例〉部分条款的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a813401e2134a",
+   "title": "关于《遵义市人民代表大会常务委员会关于修改〈遵义市市辖区集中式饮用水水源保护条例〉部分条款的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a813407c01350",
+   "title": "贵州省人民代表大会法制委员会关于《遵义市人民代表大会常务委员会关于修改〈遵义市市辖区集中式饮用水水源保护条例〉部分条款的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019a81340dbf1356",
+   "title": "贵州省人民代表大会法制委员会关于《遵义市人民代表大会常务委员会关于修改〈遵义市市辖区集中式饮用水水源保护条例〉部分条款的决定》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "遵义市人民代表大会常务委员会",
+ "gbrq": "2025-10-15",
+ "sxrq": "2025-12-01",
+ "title": "遵义市市辖区集中式饮用水水源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

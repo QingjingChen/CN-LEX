@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817b2df293017b2e041b20004c",
+ "ossFile": {
+  "ossWordPath": "prod/20210527/b80e7e36cfa54c80b5013b5f85208cd9.doc",
+  "ossWordOfdPath": "prod/20210527/b80e7e36cfa54c80b5013b5f85208cd9.ofd",
+  "ossWordOfdSize": 127841,
+  "ossPdfPath": "prod/20210527/c6b7a687615648538c4e4288461292b1.pdf",
+  "ossPdfOfdPath": "prod/20210527/c6b7a687615648538c4e4288461292b1.ofd",
+  "ossPdfOfdSize": 584529
+ },
+ "xgwj": [
+  {
+   "bbbs": "07365442ff404d079bbae75578f89c74",
+   "title": "辽宁省人民代表大会常务委员会关于废止《辽宁省农业环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b2df293017b2e041b20004c",
+   "title": "辽宁省社会组织管理条例",
+   "gbrq": "2021-05-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd016882a95bb61760",
+   "title": "辽宁省社会组织管理条例",
+   "gbrq": "2018-10-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817af258f1017b2eece73c1530",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省社会组织管理条例》等6件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2eece88714ce",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省社会组织管理条例》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2eece4a114c4",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省社会组织管理条例》等6件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817af24e60017b2eece35614c1",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省社会组织管理条例》等6件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2021-05-27",
+ "sxrq": "2021-05-27",
+ "title": "辽宁省社会组织管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

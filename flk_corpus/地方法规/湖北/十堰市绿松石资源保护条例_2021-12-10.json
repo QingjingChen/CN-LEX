@@ -1,0 +1,98 @@
+{
+ "bbbs": "ff8081817e008c43017e09040b821e8c",
+ "ossFile": {
+  "ossWordPath": "prod/20211210/c700c33c3d2149f3a3a567d1f0e53527.doc",
+  "ossWordOfdPath": "prod/20211210/c700c33c3d2149f3a3a567d1f0e53527.ofd",
+  "ossWordOfdSize": 134388,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a999ba3eede841b498145e9d370a9034",
+   "title": "十堰市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08e34e2cb4e74",
+   "title": "十堰市绿松石资源保护条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e09040b821e8c",
+   "title": "十堰市绿松石资源保护条例",
+   "gbrq": "2021-12-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed766ea017ee7742bc11d91",
+   "title": "十堰市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee774010c1c8a",
+   "title": "湖北省人民代表大会常务委员会关于批准《十堰市绿松石资源保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee77419fb1c92",
+   "title": "十堰市人民代表大会常务委员会关于《十堰市绿松石资源保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee77406a11d8a",
+   "title": "湖北省人民代表大会法制委员会关于《十堰市绿松石资源保护条例》的审议意见",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017ee77413091970",
+   "title": "湖北省人民代表大会法制委员会关于《十堰市绿松石资源保护条例》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee77437391c97",
+   "title": "湖北省人民代表大会常务委员会关于十堰市人民代表大会常务委员会报请批准《十堰市绿松石资源保护条例》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017ee7743d721d96",
+   "title": "十堰市人民代表大会常务委员会关于报请批准《十堰市绿松石资源保护条例》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "十堰市人民代表大会常务委员会",
+ "gbrq": "2021-12-10",
+ "sxrq": "2022-03-01",
+ "title": "十堰市绿松石资源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

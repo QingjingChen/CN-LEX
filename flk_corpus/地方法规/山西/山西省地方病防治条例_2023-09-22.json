@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818bd27b26018bdcaf685840ff",
+ "ossFile": {
+  "ossWordPath": "prod/20230922/ed3e009f3c484fccb345ebb3ebd4b48d.docx",
+  "ossWordOfdPath": "prod/20230922/ed3e009f3c484fccb345ebb3ebd4b48d.ofd",
+  "ossWordOfdSize": 107447,
+  "ossPdfPath": "prod/20230922/4961eff7412140a4b24ceeb8d8ddfdc9.pdf",
+  "ossPdfOfdPath": "prod/20230922/4961eff7412140a4b24ceeb8d8ddfdc9.ofd",
+  "ossPdfOfdSize": 1577591
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818bd27b26018bdcaf685840ff",
+   "title": "山西省地方病防治条例",
+   "gbrq": "2023-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f4e5fd3508",
+   "title": "山西省地方病防治条例",
+   "gbrq": "1995-09-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639019049b1606201a5",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019049b123df0a80",
+   "title": "关于《山西省地方病防治条例 (修订草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019049b10e670a7e",
+   "title": "山西省人大法制委员会关于《山西省地方病防治条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0019049b178030a86",
+   "title": "山西省人大常委会教科文卫工作委员会关于《山西省地方病防治条例(修订草案)》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2023-09-22",
+ "sxrq": "2023-12-01",
+ "title": "山西省地方病防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

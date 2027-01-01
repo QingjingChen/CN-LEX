@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818e750bc6018ee5e4030c3881",
+ "ossFile": {
+  "ossWordPath": "prod/20240327/9b085d2266e14c938cafd1eea86e8610.docx",
+  "ossWordOfdPath": "prod/20240327/9b085d2266e14c938cafd1eea86e8610.ofd",
+  "ossWordOfdSize": 188217,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f1e3969657a2c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f1e39427102a3",
+   "title": "关于《湖北省平安建设条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f1e392dcc7a67",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省平安建设条例（草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f1e3918337a64",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省平安建设条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f1e397fb102aa",
+   "title": "湖北省人民代表大会监察和司法委员会关于提请审议《湖北省平安建设条例（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2024-03-27",
+ "sxrq": "2024-07-01",
+ "title": "湖北省平安建设条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

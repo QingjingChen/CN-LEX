@@ -1,0 +1,108 @@
+{
+ "bbbs": "ff8081819ff54ab8019ffa27ed2e187d",
+ "ossFile": {
+  "ossWordPath": "prod/20170509/ea9bbc9bfc864b46a47f6aae0244b10a.docx",
+  "ossWordOfdPath": "prod/20170509/ea9bbc9bfc864b46a47f6aae0244b10a.ofd",
+  "ossWordOfdSize": 144617,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4a11f911f876418780f0ef02a5f00e82",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市城市饮用水源污染防治管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feec8786919fe",
+   "title": "西安市城市污水处理和再生水利用条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff54ab8019ffa4812471997",
+   "title": "西安市城市污水处理和再生水利用条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff54a64019ffa3412f12210",
+   "title": "西安市城市污水处理和再生水利用条例",
+   "gbrq": "2018-11-02",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819ff54ab8019ffa27ed2e187d",
+   "title": "西安市城市污水处理和再生水利用条例",
+   "gbrq": "2017-05-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ea92702a14",
+   "title": "西安市城市污水处理和再生水利用条例",
+   "gbrq": "2012-11-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "3048e4bf07a743d98f6f8a32a75d6c60",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e6e520f9d3844d2fb5fe142a461fe5d7",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等49部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f2120fcc3d154222b4e547b5c3ad5316",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "260b285faf6741729cdfaf631a4ff762",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e7fbffe2c19e4c10945fc358bac63e9a",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dabfbcfdcdf64ab897369ce266a67fb6",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2017-05-09",
+ "sxrq": "2017-05-09",
+ "title": "西安市城市污水处理和再生水利用条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

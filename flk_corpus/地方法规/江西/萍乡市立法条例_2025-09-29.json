@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff80818199e72d6e019a4dbbe0660b36",
+ "ossFile": {
+  "ossWordPath": "prod/20250929/742c7529c3414c7ea10afdbf0ecdd3bc.docx",
+  "ossWordOfdPath": "prod/20250929/742c7529c3414c7ea10afdbf0ecdd3bc.ofd",
+  "ossWordOfdSize": 141953,
+  "ossPdfPath": "prod/20250929/7d509f66d08640d79d11e8cde54ba74f.pdf",
+  "ossPdfOfdPath": "prod/20250929/7d509f66d08640d79d11e8cde54ba74f.ofd",
+  "ossPdfOfdSize": 3794506
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a4dbbe0660b36",
+   "title": "萍乡市立法条例",
+   "gbrq": "2025-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282b46fa6e40",
+   "title": "萍乡市立法条例",
+   "gbrq": "2017-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a5898434c15ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a5878247914da",
+   "title": "萍乡市人民代表大会常务委员会关于修改《萍乡市立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a5897f03815a2",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a58981b1f15ae",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a589805a515a8",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a589857ed15c0",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a58986c6b15c6",
+   "title": "决定的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "萍乡市人民代表大会",
+ "gbrq": "2025-09-29",
+ "sxrq": "2025-09-29",
+ "title": "萍乡市立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

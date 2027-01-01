@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282e48fd71a8",
+ "ossFile": {
+  "ossWordPath": "prod/20170419/e449a1b5f16d4b17bb01b399ad4b5c29.doc",
+  "ossWordOfdPath": "prod/20170419/e449a1b5f16d4b17bb01b399ad4b5c29.ofd",
+  "ossWordOfdSize": 159550,
+  "ossPdfPath": "prod/20170419/a95e7dcbde554f8fbb658faabe921969.pdf",
+  "ossPdfOfdPath": "prod/20170419/a95e7dcbde554f8fbb658faabe921969.ofd",
+  "ossPdfOfdSize": 196727
+ },
+ "xgwj": [
+  {
+   "bbbs": "36bba864117e40b4bf7931cc52ae3242",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0855ac0e4151c",
+   "title": "淮南市文明行为促进条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282e48fd71a8",
+   "title": "淮南市文明行为促进条例",
+   "gbrq": "2017-04-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2017-04-19",
+ "sxrq": "2017-05-01",
+ "title": "淮南市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

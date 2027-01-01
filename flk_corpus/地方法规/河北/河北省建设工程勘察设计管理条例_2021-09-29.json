@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccb130e0058c4",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/5511067233e54ecca981dad51e85ef7c.docx",
+  "ossWordOfdPath": "prod/20210929/5511067233e54ecca981dad51e85ef7c.ofd",
+  "ossWordOfdSize": 143133,
+  "ossPdfPath": "prod/20210929/334cb01ffa244c51b0532134f7473f71.pdf",
+  "ossPdfOfdPath": "prod/20210929/334cb01ffa244c51b0532134f7473f71.ofd",
+  "ossPdfOfdSize": 1581868
+ },
+ "xgwj": [
+  {
+   "bbbs": "845c0be4f36f482c88aca522e5b0a48c",
+   "title": "河北省人民代表大会常务委员会关于废止《河北省建设工程抗震管理条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccb130e0058c4",
+   "title": "河北省建设工程勘察设计管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287046f42e60",
+   "title": "河北省建设工程勘察设计管理条例",
+   "gbrq": "2016-09-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d27cf68a51e01",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d27cf6ff21e03",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183ff50d3925407",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省技术市场条例》等十四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d27cf5a1219a5",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d27cf519c19a3",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "河北省建设工程勘察设计管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

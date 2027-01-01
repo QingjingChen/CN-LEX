@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff80818185c967e20185cd3f6ba93242",
+ "ossFile": {
+  "ossWordPath": "prod/20221129/7b818f8774ad4fceb06d3071fb6467a0.docx",
+  "ossWordOfdPath": "prod/20221129/7b818f8774ad4fceb06d3071fb6467a0.ofd",
+  "ossWordOfdSize": 154093,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "79e6b9b7061c4653a09a2145a29cfc76",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省罚款和没收财物管理条例》等3部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d170a71018d1b4cb6920eb5",
+   "title": "青海省气象条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818185c967e20185cd3f6ba93242",
+   "title": "青海省气象条例",
+   "gbrq": "2022-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb67e5ca0c11",
+   "title": "青海省气象条例",
+   "gbrq": "2018-03-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f32972d62",
+   "title": "青海省气象条例",
+   "gbrq": "2006-07-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec1f40185fce87e104b86",
+   "title": "青海省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185fce764bd4b74",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省邮政条例》等五部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fce88e6e4b4b",
+   "title": "关于《青海省邮政条例》等五部地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fce8a6384b4f",
+   "title": "青海省人大法制委员会关于《〈青海省邮政条例〉等五部地方性法规修正案（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185fce8d1b74b53",
+   "title": "青海省人大农牧委员会关于青海省人民政府关于提请审议《〈青海省邮政条例〉等五部地方性法规修正案（草案）》的议案中农牧方面法规的审议意见（书面）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2022-11-29",
+ "sxrq": "2022-11-29",
+ "title": "青海省气象条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

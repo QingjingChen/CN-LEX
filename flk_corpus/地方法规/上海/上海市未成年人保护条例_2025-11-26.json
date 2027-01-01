@@ -1,0 +1,89 @@
+{
+ "bbbs": "ff8081819c46fcc5019c518eb28e4d7d",
+ "ossFile": {
+  "ossWordPath": "prod/20251126/cda6b93cf96145008394c19280ad4f7a.docx",
+  "ossWordOfdPath": "prod/20251126/cda6b93cf96145008394c19280ad4f7a.ofd",
+  "ossWordOfdSize": 256522,
+  "ossPdfPath": "prod/20251126/98a50fe0398f4cf8b3b36ba9c9a2d404.pdf",
+  "ossPdfOfdPath": "prod/20251126/98a50fe0398f4cf8b3b36ba9c9a2d404.ofd",
+  "ossPdfOfdSize": 879153
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819c46fcc5019c518eb28e4d7d",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2025-11-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818194a5cf2901955fc5870c7116",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9030183edbea6d831de",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2022-02-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128552644148f",
+   "title": "上海市未成年人保护条例",
+   "gbrq": "2013-12-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a7b7d1df513846fa80d9e563d14fd1d7",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第七十四号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "89c461ba089f479d99ed2003dd9e4f2d",
+   "title": "2件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f1d72ef026ce40b5befa555eeb68d3e7",
+   "title": "2件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b00c8caa371e42c88fa90d120d8e24f3",
+   "title": "2件地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2017f2ebb81e469eacb6ebac098a096b",
+   "title": "2件地方性法规的决定（草案）审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2025-11-26",
+ "sxrq": "2025-11-27",
+ "title": "上海市未成年人保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

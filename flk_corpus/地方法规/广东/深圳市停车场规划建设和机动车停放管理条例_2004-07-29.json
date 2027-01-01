@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612857e0f21734",
+ "ossFile": {
+  "ossWordPath": "prod/20040729/1cd3dccc0d5e4a4bb6ac3c89fa6ee317.docx",
+  "ossWordOfdPath": "prod/20040729/1cd3dccc0d5e4a4bb6ac3c89fa6ee317.ofd",
+  "ossWordOfdSize": 153489,
+  "ossPdfPath": "prod/20040729/974133f33ad44a26bd78eef93be0c2c0.pdf",
+  "ossPdfOfdPath": "prod/20040729/974133f33ad44a26bd78eef93be0c2c0.ofd",
+  "ossPdfOfdSize": 203636
+ },
+ "xgwj": [
+  {
+   "bbbs": "668fa4aafcf942f6b6639b7af0c25b7b",
+   "title": "深圳市人民代表大会常务委员会关于修改 《深圳市制定法规条例》等十三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750bc6018e88ed5ab86455",
+   "title": "深圳市停车场规划建设和机动车停放管理条例",
+   "gbrq": "2019-08-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612857e0f21734",
+   "title": "深圳市停车场规划建设和机动车停放管理条例",
+   "gbrq": "2004-07-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2004-07-29",
+ "sxrq": null,
+ "title": "深圳市停车场规划建设和机动车停放管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

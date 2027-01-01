@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a144173201a18001db41474c",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/7b8f0ad3e66d49d1ae236669178d5b61.docx",
+  "ossWordOfdPath": "prod/20260929/7b8f0ad3e66d49d1ae236669178d5b61.ofd",
+  "ossWordOfdSize": 185867,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a18001db41474c",
+   "title": "福州市生活垃圾分类管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dfb41bdbd031e",
+   "title": "福州市生活垃圾分类管理条例",
+   "gbrq": "2019-10-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "461cf8a9d2c74e2eadc078469858137e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac598a4e894b4972ba18a7222e5fa64e",
+   "title": "福州市人民代表大会常务委员会关于修改《福州市环境噪声污染防治若干规定》等九项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e2d0a41746544ffd8ceae3d524f7323c",
+   "title": "福建省人民代表大会常务委员会关于批准《福州市人民代表大会常务委员会关于修改〈福州市环境噪声污染防治若干规定〉等九项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4be2ea5833204ef2bdbd77dd54374926",
+   "title": "关于《福州市人民代表大会常务委员会关于修改  〈福州市环境噪声污染防治若干规定〉等九项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b56c48302f6b4c13a295315dc31fa4fe",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福州市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "福州市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

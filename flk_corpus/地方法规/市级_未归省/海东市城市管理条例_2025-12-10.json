@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819aedd494019b2681d76309aa",
+ "ossFile": {
+  "ossWordPath": "prod/20251210/493343b51a7f499bb120871780bf63b8.docx",
+  "ossWordOfdPath": "prod/20251210/493343b51a7f499bb120871780bf63b8.ofd",
+  "ossWordOfdSize": 224450,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd494019b2681d76309aa",
+   "title": "海东市城市管理条例",
+   "gbrq": "2025-12-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb64fa831301658e0bcd7710a1",
+   "title": "海东市城市管理条例",
+   "gbrq": "2018-08-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7ea5fb785a7a456e817c5c58f0333cfd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d801df155ba41fbb87b2a9e83e5ff70",
+   "title": "青海省人民代表大会常务委员会关于批准《海东市城市管理条例（修订）》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "703ff3cb22cd4ec1a42048f097e42574",
+   "title": "关于《海东市城市管理条例（修订）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "38e9d5570b1b4713a7fa66a202eddf84",
+   "title": "青海省人大环境资源保护委员会关于《海东市城市管理条例（修订）》修改情况的汇报（书面）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a36bf2e0e2f4374aafac26c5fd0dbec",
+   "title": "省人大环境资源保护委员会关于《海东市城市管理条例（修订）》的审查报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海东市人民代表大会常务委员会",
+ "gbrq": "2025-12-10",
+ "sxrq": "2026-01-01",
+ "title": "海东市城市管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

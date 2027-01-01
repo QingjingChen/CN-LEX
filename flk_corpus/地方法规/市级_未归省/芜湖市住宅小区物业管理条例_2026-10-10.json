@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181a1cf04ce01a1e8dbff736289",
+ "ossFile": {
+  "ossWordPath": "prod/20261010/2b74cf59a48940a582d54225966d3999.docx",
+  "ossWordOfdPath": "prod/20261010/2b74cf59a48940a582d54225966d3999.ofd",
+  "ossWordOfdSize": 171879,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "c670a4ce1b064e77a68a87d9b146623c",
+   "title": "芜湖市第十七届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bed176dbc54f4bdb9ba13338ad5f1800",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de93f70981704e8380ad09c87c0f988d",
+   "title": "关于《芜湖市住宅小区物业管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82f812de8cd54023bab60ec3e70a2844",
+   "title": "关于《芜湖市住宅小区物业管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a284b27129f4e68ac08bd22e10d103e",
+   "title": "关于《芜湖市住宅小区物业管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2026-10-10",
+ "sxrq": "2027-04-01",
+ "title": "芜湖市住宅小区物业管理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

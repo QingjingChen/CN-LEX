@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819014e99a01905ccecf6726e9",
+ "ossFile": {
+  "ossWordPath": "prod/20240611/1ef93e75d3e24981ac16f4fca630ed15.docx",
+  "ossWordOfdPath": "prod/20240611/1ef93e75d3e24981ac16f4fca630ed15.ofd",
+  "ossWordOfdSize": 188257,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819014e99a01905ccecf6726e9",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2024-06-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736bb19d01740aa2a4595211",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2020-07-06",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ef60102f32",
+   "title": "深圳市海上交通安全条例",
+   "gbrq": "2005-06-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201948c9f4e9d3fe4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9eb4480d35",
+   "title": "\t深圳市人民代表大会常务委员会关于修改《深圳市节约用水条例》等三项法规的决定 ",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9f38f80d7c",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f43c73fdc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9f3e680d7f",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9f535a3fe7",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2024-06-11",
+ "sxrq": "2024-06-11",
+ "title": "深圳市海上交通安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

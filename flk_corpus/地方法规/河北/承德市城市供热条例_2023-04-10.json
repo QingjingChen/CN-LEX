@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818793d8520187b72d1dd750a5",
+ "ossFile": {
+  "ossWordPath": "prod/20230410/009b879f1cd047c29368f5d0a9f9cf05.docx",
+  "ossWordOfdPath": "prod/20230410/009b879f1cd047c29368f5d0a9f9cf05.ofd",
+  "ossWordOfdSize": 153150,
+  "ossPdfPath": "prod/20230410/7c6bcf3baab54ae6992f8dab86b218ff.pdf",
+  "ossPdfOfdPath": "prod/20230410/7c6bcf3baab54ae6992f8dab86b218ff.ofd",
+  "ossPdfOfdSize": 3023240
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793d8520187b72d1dd750a5",
+   "title": "承德市城市供热条例",
+   "gbrq": "2023-04-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f6e30173084818ea256b",
+   "title": "承德市城市供热条例",
+   "gbrq": "2020-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187c20bc54377bb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639019087514cc93739",
+   "title": "承德市人民代表大会常务委员会关于修改《承德市城市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018be07d531a5ec0",
+   "title": "承德市人民代表大会常务委员会关于修改《承德市城市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c20b7c0c77ae",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187c20ba4fc415d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c20b90c777b2",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2023-04-10",
+ "sxrq": "2023-04-10",
+ "title": "承德市城市供热条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

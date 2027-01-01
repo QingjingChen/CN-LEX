@@ -1,0 +1,56 @@
+{
+ "bbbs": "4028abcc6127779301612812b05b5336",
+ "ossFile": {
+  "ossWordPath": "prod/20120530/e853e21da99842b1b4924eb1ad8e3dba.docx",
+  "ossWordOfdPath": "prod/20120530/e853e21da99842b1b4924eb1ad8e3dba.ofd",
+  "ossWordOfdSize": 105501,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce31f018cfcee7a1e4c13",
+   "title": "邯郸市人民代表大会常务委员会关于修改《邯郸市城市绿化条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0192ae60848e6679",
+   "title": "邯郸市建筑垃圾处置条例",
+   "gbrq": "2024-10-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f420ac8017f499ae7672f5a",
+   "title": "邯郸市建筑垃圾处置条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612812b05b5336",
+   "title": "邯郸市建筑垃圾处置条例",
+   "gbrq": "2012-05-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f2b33bc1c2007",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2012-05-30",
+ "sxrq": "2012-08-01",
+ "title": "邯郸市建筑垃圾处置条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

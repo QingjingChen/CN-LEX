@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181927f127601956057b3d676b7",
+ "ossFile": {
+  "ossWordPath": "prod/20181018/909de470d36b4eb08a36f54081f621a1.docx",
+  "ossWordOfdPath": "prod/20181018/909de470d36b4eb08a36f54081f621a1.ofd",
+  "ossWordOfdSize": 197545,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0195601158c91b05",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f88017863fbb5241267",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f127601956057b3d676b7",
+   "title": "西安市公共汽车客运条例",
+   "gbrq": "2018-10-18",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818194406972019567214a18467b",
+   "title": "《西安市公共汽车客运条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0195672121ab26b6",
+   "title": "《西安市公共汽车客运条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019567215dfd467d",
+   "title": "《西安市公共汽车客运条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01956721708826c2",
+   "title": "《西安市公共汽车客运条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2018-10-18",
+ "sxrq": "2018-12-01",
+ "title": "西安市公共汽车客运条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff80808171e9e181017206c845ab3ae1",
+ "ossFile": {
+  "ossWordPath": "prod/20200330/96d8701865084847b52750dbc20ba9cd.doc",
+  "ossWordOfdPath": "prod/20200330/96d8701865084847b52750dbc20ba9cd.ofd",
+  "ossWordOfdSize": 192176,
+  "ossPdfPath": "prod/20200330/c795c37cf1d744d9b1a46cbd7daad3b8.pdf",
+  "ossPdfOfdPath": "prod/20200330/c795c37cf1d744d9b1a46cbd7daad3b8.ofd",
+  "ossPdfOfdSize": 731454
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff808181826bc2d001826d77360e0165",
+   "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省城镇房地产交易管理条例》等12件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818180e0a44101811403ef750ecf",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2022-04-21",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808176d5d4d80176d66c2367019c",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2020-11-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808171e9e181017206c845ab3ae1",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2020-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612810a0355103",
+   "title": "辽宁省消费者权益保护条例",
+   "gbrq": "2016-03-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "辽宁省人民代表大会常务委员会",
+ "gbrq": "2020-03-30",
+ "sxrq": "2020-03-30",
+ "title": "辽宁省消费者权益保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

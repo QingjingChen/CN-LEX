@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a0477fdc287797",
+ "ossFile": {
+  "ossWordPath": "prod/20260806/38203b4074d247d3be8a3daa3efee9ae.docx",
+  "ossWordOfdPath": "prod/20260806/38203b4074d247d3be8a3daa3efee9ae.ofd",
+  "ossWordOfdSize": 172583,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0477fdc287797",
+   "title": "巴中市城乡污水处理条例",
+   "gbrq": "2026-08-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1016fd0ce6dc42689",
+   "title": "巴中市城乡污水处理条例",
+   "gbrq": "2019-12-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a4719c4c438f4bb19287f370c3acce53",
+   "title": "巴中市第五届人民代表大会常务委员会公告第40号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e5711af6f08d4c9fa38dc4d6446036a4",
+   "title": "巴中市人民代表大会常务委员会关于修改《巴中市城市饮用水水源保护条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a6cf0e7dfd6e4c5cab0ede507c411f15",
+   "title": "四川省人民代表大会常务委员会关于批准《巴中市人民代表大会常务委员会关于修改〈巴中市城市饮用水水源保护条例〉等六件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "fdfa624484954ef289dc5b6dc547a6d5",
+   "title": "关于《巴中市人民代表大会常务委员会关于修改〈巴中市城市饮用水水源保护条例〉等六件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5fa6839fc8a249798d219a3c1c846452",
+   "title": "关于《巴中市人民代表大会常务委员会关于修改〈巴中市城市饮用水水源保护条例〉等六件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "巴中市人民代表大会常务委员会",
+ "gbrq": "2026-08-06",
+ "sxrq": "2026-08-15",
+ "title": "巴中市城乡污水处理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

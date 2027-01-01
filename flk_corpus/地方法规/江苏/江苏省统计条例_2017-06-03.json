@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc6127779301612892ae8c494b",
+ "ossFile": {
+  "ossWordPath": "prod/20170603/cea540f1b12b4a1e9b4eab2ae6df8e1b.doc",
+  "ossWordOfdPath": "prod/20170603/cea540f1b12b4a1e9b4eab2ae6df8e1b.ofd",
+  "ossWordOfdSize": 145727,
+  "ossPdfPath": "prod/20170603/7f9ad053258e4943bd89ddfa0a92814a.PDF",
+  "ossPdfOfdPath": "prod/20170603/7f9ad053258e4943bd89ddfa0a92814a.ofd",
+  "ossPdfOfdSize": 9523174
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d124368017d1c5008530bf3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a199ac5d7f7701",
+   "title": "江苏省统计条例",
+   "gbrq": "2026-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae136017ccad26f664b52",
+   "title": "江苏省统计条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612892ae8c494b",
+   "title": "江苏省统计条例",
+   "gbrq": "2017-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c846c40929",
+   "title": "江苏省统计条例",
+   "gbrq": "2014-01-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2017-06-03",
+ "sxrq": "2017-07-01",
+ "title": "江苏省统计条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

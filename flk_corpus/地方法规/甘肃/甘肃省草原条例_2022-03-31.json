@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817fd98625018063aedb982618",
+ "ossFile": {
+  "ossWordPath": "prod/20220331/28b96b3ca8244924a7284698f130e666.docx",
+  "ossWordOfdPath": "prod/20220331/28b96b3ca8244924a7284698f130e666.ofd",
+  "ossWordOfdSize": 126032,
+  "ossPdfPath": "prod/20220331/bde0711fafec42ddbe302b60c65c94fc.pdf",
+  "ossPdfOfdPath": "prod/20220331/bde0711fafec42ddbe302b60c65c94fc.ofd",
+  "ossPdfOfdSize": 469431
+ },
+ "xgwj": [
+  {
+   "bbbs": "7b6489bde4fc492ea92262fe4dde6a91",
+   "title": "甘肃省人民代表大会常务委员会关于修改《甘肃省黄河流域生态保护和高质量发展条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0420b8e6b4f91",
+   "title": "甘肃省草原条例",
+   "gbrq": "2026-07-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd98625018063aedb982618",
+   "title": "甘肃省草原条例",
+   "gbrq": "2022-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128086e674a68",
+   "title": "甘肃省草原条例",
+   "gbrq": "2006-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181804a236a01806e4a7b290c2c",
+   "title": "甘肃省草原条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a236a01806e4a61e80c29",
+   "title": "甘肃省草原条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1c5001806e4a56ff0cb0",
+   "title": "甘肃省草原条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181804a1f1a01806e4a4c740cbe",
+   "title": "甘肃省草原条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2022-03-31",
+ "sxrq": "2022-05-01",
+ "title": "甘肃省草原条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

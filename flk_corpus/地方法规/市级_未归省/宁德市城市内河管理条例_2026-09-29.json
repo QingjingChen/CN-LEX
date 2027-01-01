@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a144173201a19bad38554f31",
+ "ossFile": {
+  "ossWordPath": "prod/20260929/821acc7d6ef34a6fbd8861a18b476060.docx",
+  "ossWordOfdPath": "prod/20260929/821acc7d6ef34a6fbd8861a18b476060.ofd",
+  "ossWordOfdSize": 139055,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a144173201a19bad38554f31",
+   "title": "宁德市城市内河管理条例",
+   "gbrq": "2026-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818188c8b06b0188dda47e2c4e89",
+   "title": "宁德市城市内河管理条例",
+   "gbrq": "2023-06-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "988227dbd2534d5f95f5df68414f99ec",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6e585421f7c14b18ac76e8f2023cb053",
+   "title": "宁德市人民代表大会常务委员会关于修改《宁德市霍童溪流域保护条例》等五项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1fade359c4ae4d1aa0f012acb8185a90",
+   "title": "福建省人民代表大会常务委员会关于批准《宁德市人民代表大会常务委员会关于修改〈宁德市霍童溪流域保护条例〉等五项地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1858baf4121f499babecb9d16117c20d",
+   "title": "关于《宁德市人民代表大会常务委员会关于修改〈宁德市霍童溪流域保护条例〉等五项地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8156d641fce64e34a21dd0304c03e2b6",
+   "title": "关于涉及生态环境法典清理的三十八部设区的市法规和《三明市防汛避险人员转移规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁德市人民代表大会常务委员会",
+ "gbrq": "2026-09-29",
+ "sxrq": "2026-09-29",
+ "title": "宁德市城市内河管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

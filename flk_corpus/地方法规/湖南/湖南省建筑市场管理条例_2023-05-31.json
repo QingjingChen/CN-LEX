@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818188d322d50189069b23b644c8",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/88fd81e688e643a9ab3c6ef328b20203.docx",
+  "ossWordOfdPath": "prod/20230531/88fd81e688e643a9ab3c6ef328b20203.ofd",
+  "ossWordOfdSize": 113256,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188d322d50189069b23b644c8",
+   "title": "湖南省建筑市场管理条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817b9fa4e9017bba88a4d657f7",
+   "title": "湖南省建筑市场管理条例",
+   "gbrq": "2021-03-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286f88682dad",
+   "title": "湖南省建筑市场管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189c0f0c8342639",
+   "title": "公告（第2号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189cafbd612256d",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189c0f0b6ee252f",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189c0f09e212635",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案））》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "湖南省建筑市场管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

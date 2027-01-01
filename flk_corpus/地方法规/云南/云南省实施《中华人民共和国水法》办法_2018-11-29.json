@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff808181927f0e7b019292f215bb2c51",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/836c988a4bc74141bab9a8ed10436ee0.docx",
+  "ossWordOfdPath": "prod/20181129/836c988a4bc74141bab9a8ed10436ee0.ofd",
+  "ossWordOfdSize": 159192,
+  "ossPdfPath": "prod/20181129/1d03b00d3ed74e2fa4a39552fa4e9411.pdf",
+  "ossPdfOfdPath": "prod/20181129/1d03b00d3ed74e2fa4a39552fa4e9411.ofd",
+  "ossPdfOfdSize": 740517
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b3c3a0f6efc422eb80f5cc58c4b6716",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a1380051f5264a",
+   "title": "云南省实施《中华人民共和国水法》办法",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019292f215bb2c51",
+   "title": "云南省实施《中华人民共和国水法》办法",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161284ae40309bc",
+   "title": "云南省实施《中华人民共和国水法》办法",
+   "gbrq": "2015-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192bc2710452087",
+   "title": "云南省第十三届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc2653562009",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc2706ab2062",
+   "title": "关于废止和修改部分地方性法规的决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192bc2700e62060",
+   "title": "云南省人民代表大会法制委员会关于云南省人民政府提请审议的《关于废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "云南省实施《中华人民共和国水法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

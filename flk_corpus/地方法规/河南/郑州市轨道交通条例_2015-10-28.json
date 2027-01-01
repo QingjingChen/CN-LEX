@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc61277793016127dcb6bc1b7e",
+ "ossFile": {
+  "ossWordPath": "prod/20151028/5ca027b4cc8a44ba88094762675d8241.docx",
+  "ossWordOfdPath": "prod/20151028/5ca027b4cc8a44ba88094762675d8241.ofd",
+  "ossWordOfdSize": 204041,
+  "ossPdfPath": "prod/20151028/72cd45aaafb542fc977b286351989120.pdf",
+  "ossPdfOfdPath": "prod/20151028/72cd45aaafb542fc977b286351989120.ofd",
+  "ossPdfOfdSize": 807141
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817ed76995017eed4261f6220b",
+   "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0809965d51239",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181857bc62f01858153a7320a4a",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2022-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e9b2546017ed8d0f4100ba4",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2022-01-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127dcb6bc1b7e",
+   "title": "郑州市轨道交通条例",
+   "gbrq": "2015-10-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2015-10-28",
+ "sxrq": "2016-01-01",
+ "title": "郑州市轨道交通条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96a292396016bb724503b2c28",
+ "ossFile": {
+  "ossWordPath": "prod/20190610/7101a96161d946d4a0fe037e67ec56b9.doc",
+  "ossWordOfdPath": "prod/20190610/7101a96161d946d4a0fe037e67ec56b9.ofd",
+  "ossWordOfdSize": 179402,
+  "ossPdfPath": "prod/20190610/0d95662793f646ab8a34ddf42f63d250.PDF",
+  "ossPdfOfdPath": "prod/20190610/0d95662793f646ab8a34ddf42f63d250.ofd",
+  "ossPdfOfdSize": 5228813
+ },
+ "xgwj": [
+  {
+   "bbbs": "9ab3cff4ba4842ad9e7844358529d2f7",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市水环境保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a080601d340ed1",
+   "title": "无锡市生活垃圾分类管理条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96a292396016bb724503b2c28",
+   "title": "无锡市生活垃圾分类管理条例",
+   "gbrq": "2019-06-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2019-06-10",
+ "sxrq": "2019-09-01",
+ "title": "无锡市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

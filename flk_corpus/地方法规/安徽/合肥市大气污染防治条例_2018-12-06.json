@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb65c68cfd0167e2ffe4f644b3",
+ "ossFile": {
+  "ossWordPath": "prod/20181206/6656097f7f414d4d87bcb6f33f47a5dc.doc",
+  "ossWordOfdPath": "prod/20181206/6656097f7f414d4d87bcb6f33f47a5dc.ofd",
+  "ossWordOfdSize": 142406,
+  "ossPdfPath": "prod/20181206/fe9a1ea96e954e3f8ae13836618f9413.pdf",
+  "ossPdfOfdPath": "prod/20181206/fe9a1ea96e954e3f8ae13836618f9413.ofd",
+  "ossPdfOfdSize": 416123
+ },
+ "xgwj": [
+  {
+   "bbbs": "0e64c53e77404bef88f2d178e76b70e0",
+   "title": "合肥市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084f91b561006",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167e2ffe4f644b3",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": "2018-12-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127dd2a261bee",
+   "title": "合肥市大气污染防治条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "合肥市人民代表大会常务委员会",
+ "gbrq": "2018-12-06",
+ "sxrq": "2019-01-01",
+ "title": "合肥市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

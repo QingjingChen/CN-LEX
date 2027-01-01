@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161288645493de6",
+ "ossFile": {
+  "ossWordPath": "prod/20141124/d913fbcbf4a74fde85f395e3cf87de9c.doc",
+  "ossWordOfdPath": "prod/20141124/d913fbcbf4a74fde85f395e3cf87de9c.ofd",
+  "ossWordOfdSize": 124047,
+  "ossPdfPath": "prod/20141124/bc1d01fd5598486c8026e1b982fd3d3d.pdf",
+  "ossPdfOfdPath": "prod/20141124/bc1d01fd5598486c8026e1b982fd3d3d.ofd",
+  "ossPdfOfdSize": 866193
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818c3ce31f018c41f2307c046c",
+   "title": "呼和浩特市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a056be4e2f335a",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2026-08-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818199e72d6e019a2d72f2ca0e68",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188c8b06b01892a13ba7e4b50",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2021-08-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288645493de6",
+   "title": "呼和浩特市城市房地产交易管理条例",
+   "gbrq": "2014-11-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "呼和浩特市人民代表大会常务委员会",
+ "gbrq": "2014-11-24",
+ "sxrq": "2014-11-24",
+ "title": "呼和浩特市城市房地产交易管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

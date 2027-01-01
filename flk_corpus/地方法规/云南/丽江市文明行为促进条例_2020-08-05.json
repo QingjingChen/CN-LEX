@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808174915f3601749f096cd505d5",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/ca26c7ab49444b2a865b5d88f6876805.docx",
+  "ossWordOfdPath": "prod/20200805/ca26c7ab49444b2a865b5d88f6876805.ofd",
+  "ossWordOfdSize": 165970,
+  "ossPdfPath": "prod/20200805/af0e495d63294436a609b75774f8b1d7.pdf",
+  "ossPdfOfdPath": "prod/20200805/af0e495d63294436a609b75774f8b1d7.ofd",
+  "ossPdfOfdSize": 241479
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c13e1686c0352",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13e1e9a50395",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c13e23e780399",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c13e1c0a70356",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c13e273c6035e",
+   "title": "云常备（2020）47号丽江市文明行为促进条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-09-01",
+ "title": "丽江市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

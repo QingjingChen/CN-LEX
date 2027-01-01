@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161287099082eb3",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/6fcc6d06726646519e5a9d6f82e0d4ba.docx",
+  "ossWordOfdPath": "prod/20100917/6fcc6d06726646519e5a9d6f82e0d4ba.ofd",
+  "ossWordOfdSize": 118766,
+  "ossPdfPath": "prod/20100917/88688d3e733a466fa8c46d05df3d6c4e.pdf",
+  "ossPdfOfdPath": "prod/20100917/88688d3e733a466fa8c46d05df3d6c4e.ofd",
+  "ossPdfOfdSize": 199504
+ },
+ "xgwj": [
+  {
+   "bbbs": "8e6d4e4cddf842e08d55ee50b56a8af0",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b3229e75197d",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2024-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364da140183c631b9c4648a",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161287099082eb3",
+   "title": "贵州省母婴保健条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": "2010-09-17",
+ "title": "贵州省母婴保健条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

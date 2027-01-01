@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818188c8b06b0189069c100353b1",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/16aede2fd709450b8a5145901f20ab77.docx",
+  "ossWordOfdPath": "prod/20230531/16aede2fd709450b8a5145901f20ab77.ofd",
+  "ossWordOfdSize": 113591,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188c8b06b0189069c100353b1",
+   "title": "湖南省建设工程监理条例",
+   "gbrq": "2023-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287d0d733863",
+   "title": "湖南省建设工程监理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d744540189d4217b3a2807",
+   "title": "公告（第2号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189d9f4bde428f7",
+   "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d4216a552717",
+   "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d42155c12713",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案））》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "湖南省建设工程监理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

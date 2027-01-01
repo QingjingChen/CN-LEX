@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff808181791bc99d01797802b4b53300",
+ "ossFile": {
+  "ossWordPath": "prod/20210423/b03226f3b8474fe898cd2fc0ecba55e8.doc",
+  "ossWordOfdPath": "prod/20210423/b03226f3b8474fe898cd2fc0ecba55e8.ofd",
+  "ossWordOfdSize": 197575,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6ebe74ba65b94829accdbfc1141d31ad",
+   "title": "伊春市人民代表大会常务委员会关于废止《伊春市城市综合管理条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6e2b017988c0db5e195a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017988c0d06c1990",
+   "title": "伊春市城市综合管理条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a05017988c0d6191996",
+   "title": "伊春市城市综合管理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b017988c0d3bd1952",
+   "title": "伊春市城市综合管理条例审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "伊春市人民代表大会常务委员会",
+ "gbrq": "2021-04-23",
+ "sxrq": "2021-05-01",
+ "title": "伊春市城市综合管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

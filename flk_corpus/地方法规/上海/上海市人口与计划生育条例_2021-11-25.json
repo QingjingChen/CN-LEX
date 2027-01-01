@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817f3b9178017f4f90542e04f4",
+ "ossFile": {
+  "ossWordPath": "prod/20211125/5f177dcf1fc34b9d887e7db0791543ab.docx",
+  "ossWordOfdPath": "prod/20211125/5f177dcf1fc34b9d887e7db0791543ab.ofd",
+  "ossWordOfdSize": 145946,
+  "ossPdfPath": "prod/20211125/b8f5b4b901b44321b85c65b259a0de45.pdf",
+  "ossPdfOfdPath": "prod/20211125/b8f5b4b901b44321b85c65b259a0de45.ofd",
+  "ossPdfOfdSize": 434616
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f3b9178017f4f90542e04f4",
+   "title": "上海市人口与计划生育条例",
+   "gbrq": "2021-11-25",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285506fd1472",
+   "title": "上海市人口与计划生育条例",
+   "gbrq": "2016-02-23",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f48f067017f6ccc9c831060",
+   "title": "上海市人民代表大会常务委员会公告（〔十五届〕第九十七号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6ccca9bb1008",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市人口与计划生育条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017f6ccc86681005",
+   "title": "关于《上海市人口与计划生育条例修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6ccc802c0fec",
+   "title": "上海市人民代表大会法制委员会关于《上海市人口与计划生育条例修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d6f4017f6cccb6140ff4",
+   "title": "上海市人民代表大会教育科学文化卫生委员会关于《上海市人口与计划生育条例修正案（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2021-11-25",
+ "sxrq": "2021-11-25",
+ "title": "上海市人口与计划生育条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

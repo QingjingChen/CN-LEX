@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ae8b25b019aedafd2ca3c19",
+ "ossFile": {
+  "ossWordPath": "prod/20251128/7facc142192448ec961fd2aa3ed8a9b5.docx",
+  "ossWordOfdPath": "prod/20251128/7facc142192448ec961fd2aa3ed8a9b5.ofd",
+  "ossWordOfdSize": 152419,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b011155130cb4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b01112fa30ca8",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b01111bd30ca1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b011167dc0cba",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b01117bc90cc1",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2025-11-28",
+ "sxrq": "2026-04-01",
+ "title": "北京市房屋建筑使用安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

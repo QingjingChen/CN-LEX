@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f12760196ad88f07f354b",
+ "ossFile": {
+  "ossWordPath": "prod/20250403/f56817628b18466d9ca157956883f31f.docx",
+  "ossWordOfdPath": "prod/20250403/f56817628b18466d9ca157956883f31f.ofd",
+  "ossWordOfdSize": 120116,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700196cde96c7f4c75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196cde8f8e24ccf",
+   "title": "关于批准《晋城市民宿促进与管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cde933494c69",
+   "title": "关于《晋城市民宿促进与管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196cde90cea4cd3",
+   "title": "山西省人大法制委员会关于《晋城市民宿促进与管理条例》（草案）审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700196cde920464c65",
+   "title": "晋城市人民代表大会法制委员会关于《晋城市民宿促进与管理条例》（草案）审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "晋城市人民代表大会常务委员会",
+ "gbrq": "2025-04-03",
+ "sxrq": "2025-05-01",
+ "title": "晋城市民宿促进与管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

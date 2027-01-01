@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c2962001880ee699810361",
+ "ossFile": {
+  "ossWordPath": "prod/20230416/2fa26cf5ab3b44a5a05fd6034e14ab35.docx",
+  "ossWordOfdPath": "prod/20230416/2fa26cf5ab3b44a5a05fd6034e14ab35.ofd",
+  "ossWordOfdSize": 216020,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189a177107120ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189a176fa7020b6",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a177221b0df0",
+   "title": "修改意见报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d744540189a1776eb62177",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189a17735a90df3",
+   "title": "初审意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2023-04-16",
+ "sxrq": "2023-05-01",
+ "title": "海南自由贸易港土地管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

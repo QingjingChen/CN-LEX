@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127fea0ec3fce",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/eae87baf5743499f95fde22e2dc90238.doc",
+  "ossWordOfdPath": "prod/19700101/eae87baf5743499f95fde22e2dc90238.ofd",
+  "ossWordOfdSize": 109660,
+  "ossPdfPath": "prod/19700101/9cb724862d4642ba90d187d1703c9f51.pdf",
+  "ossPdfOfdPath": "prod/19700101/9cb724862d4642ba90d187d1703c9f51.ofd",
+  "ossPdfOfdSize": 1292187
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817a66b816017a80415182175b",
+   "title": "西宁市人民代表大会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818179c0e42e0179cfc4c1951fb7",
+   "title": "西宁市防御雷电灾害条例",
+   "gbrq": "2021-05-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179c0e42e0179cb87dad010a8",
+   "title": "西宁市防御雷电灾害条例",
+   "gbrq": "2018-06-22",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fea0ec3fce",
+   "title": "西宁市防御雷电灾害条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西宁市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "西宁市防御雷电灾害条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

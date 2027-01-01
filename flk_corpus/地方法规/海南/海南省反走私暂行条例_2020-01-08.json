@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8080816fbc57c101700dd79bab38cf",
+ "ossFile": {
+  "ossWordPath": "prod/20200108/dffbc6a7a9fa4b48867a9788eeabaaa6.docx",
+  "ossWordOfdPath": "prod/20200108/dffbc6a7a9fa4b48867a9788eeabaaa6.ofd",
+  "ossWordOfdSize": 155020,
+  "ossPdfPath": "prod/20200108/b41fcbad35414d5f84f56714355c5f5b.pdf",
+  "ossPdfOfdPath": "prod/20200108/b41fcbad35414d5f84f56714355c5f5b.ofd",
+  "ossPdfOfdSize": 346366
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff80818198a7eafa0198c019ba947a87",
+   "title": "海南自由贸易港反走私条例（试行）"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093f2360180abab09a70f28",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180abab5f4e103b",
+   "title": "关于《海南省反走私条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180abab3b400f2f",
+   "title": "海南省人大法制委员会关于《海南省反走私暂行条例（草案三次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180abab1b4c0f2a",
+   "title": "海南省人大法制委员会关于《海南省反走私条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180abab2c631038",
+   "title": "海南省人大法制委员会关于《海南省反走私暂行条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180abab6fcb1046",
+   "title": "海南省人大常委会内务司法工作委员会关于《海南省反走私条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2020-01-08",
+ "sxrq": "2020-04-01",
+ "title": "海南省反走私暂行条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

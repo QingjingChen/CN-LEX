@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818e750aac018ebb5ab5305d50",
+ "ossFile": {
+  "ossWordPath": "prod/20240328/d254f83e45ec4bd8925fd319d4cb103b.docx",
+  "ossWordOfdPath": "prod/20240328/d254f83e45ec4bd8925fd319d4cb103b.ofd",
+  "ossWordOfdSize": 203833,
+  "ossPdfPath": "prod/20240328/0c76d64e0bc64570a67d54f4313d2024.pdf",
+  "ossPdfOfdPath": "prod/20240328/0c76d64e0bc64570a67d54f4313d2024.ofd",
+  "ossPdfOfdSize": 1523715
+ },
+ "xgwj": [
+  {
+   "bbbs": "64d787a656b54d36b1b8e61550a9c8b6",
+   "title": "河北省人民代表大会常务委员会关于修改《河北省统计条例》等三部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818198a7ecd40198e93ccb064f43",
+   "title": "河北省电力条例",
+   "gbrq": "2025-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818e750aac018ebb5ab5305d50",
+   "title": "河北省电力条例",
+   "gbrq": "2024-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fb771e3c62",
+   "title": "河北省电力条例",
+   "gbrq": "2014-05-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f0fe983fd6fc8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fe972016fc6",
+   "title": "关于《河北省电力条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f0fe95c686fc2",
+   "title": "关于《河北省电力条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f0fe99a0c7058",
+   "title": "关于《河北省电力条例（修订草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-03-28",
+ "sxrq": "2024-05-01",
+ "title": "河北省电力条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

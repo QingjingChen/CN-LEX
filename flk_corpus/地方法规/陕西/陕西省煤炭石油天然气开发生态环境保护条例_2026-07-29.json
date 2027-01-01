@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819fad31e2019fee64eb760ead",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/531d75c139f54fdabb092f373f1b3142.docx",
+  "ossWordOfdPath": "prod/20260729/531d75c139f54fdabb092f373f1b3142.ofd",
+  "ossWordOfdSize": 175776,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad31e2019fee64eb760ead",
+   "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081736ba742017434285f5c7a0e",
+   "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+   "gbrq": "2019-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283e2ccb7da9",
+   "title": "陕西省煤炭石油天然气开发环境保护条例",
+   "gbrq": "2007-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "986a52a0cc1d4c77ab78d0d3b1dd8a72",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3dd5ecfa85bd46e18590bb8b2ed22e09",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省大气污染防治条例》等十部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c02a2212e7434acba8e8f99e3fc1a2d6",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "97af92028910437588fb2f46fd100e90",
+   "title": "《陕西省人民代表大会常务委员会关于修改陕西省大气污染防治条例等十部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "陕西省煤炭石油天然气开发生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

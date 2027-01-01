@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc61277793016127cd96fb0da7",
+ "ossFile": {
+  "ossWordPath": "prod/20120330/92d5aa9ee9db435db60fd62328e90852.docx",
+  "ossWordOfdPath": "prod/20120330/92d5aa9ee9db435db60fd62328e90852.ofd",
+  "ossWordOfdSize": 204345,
+  "ossPdfPath": "prod/20120330/a5f8992a517a41a1adae1f109570cf20.pdf",
+  "ossPdfOfdPath": "prod/20120330/a5f8992a517a41a1adae1f109570cf20.ofd",
+  "ossPdfOfdSize": 775417
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c9751018d1167b31a1173",
+   "title": "贵州省高速公路管理条例",
+   "gbrq": "2023-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019300da60b806e4",
+   "title": "贵州省高速公路管理条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cd96fb0da7",
+   "title": "贵州省高速公路管理条例",
+   "gbrq": "2012-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2012-03-30",
+ "sxrq": "2012-03-30",
+ "title": "贵州省高速公路管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

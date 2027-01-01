@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081818def527b018e54c1a5b37c7a",
+ "ossFile": {
+  "ossWordPath": "prod/20240221/1688fe5dfed14d30a445b4d5f0741a58.docx",
+  "ossWordOfdPath": "prod/20240221/1688fe5dfed14d30a445b4d5f0741a58.ofd",
+  "ossWordOfdSize": 156128,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818def527b018e54c1a5b37c7a",
+   "title": "西安市会展业促进条例",
+   "gbrq": "2024-02-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f8801786871a9e61940",
+   "title": "西安市会展业促进条例",
+   "gbrq": "2021-01-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e123312008",
+   "title": "西安市会展业促进条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018e93cab5ea37e7",
+   "title": "《西安市会展业促进条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018e93caa3493829",
+   "title": "《西安市会展业促进条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e93caf3cb37ee",
+   "title": "《西安市会展业促进条例》修订草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e93cacb8937ea",
+   "title": "《西安市会展业促进条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e93cadefa37ec",
+   "title": "《西安市会展业促进条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2024-02-21",
+ "sxrq": "2024-03-01",
+ "title": "西安市会展业促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

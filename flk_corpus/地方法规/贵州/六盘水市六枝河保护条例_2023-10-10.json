@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818b8f7dc5018b943707241a49",
+ "ossFile": {
+  "ossWordPath": "prod/20231010/0fe2a56fe47742148d1f352e7cf7464f.docx",
+  "ossWordOfdPath": "prod/20231010/0fe2a56fe47742148d1f352e7cf7464f.ofd",
+  "ossWordOfdSize": 116848,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "94192796868d4f2fa8e61443161ad226",
+   "title": "六盘水市人民代表大会常务委员会关于修改《六盘水市水城河保护条例》等七件地方性法规和《六盘水市人大常委会关于加强韭菜坪景区共同保护的决定》部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a06611698d149d",
+   "title": "六盘水市六枝河保护条例",
+   "gbrq": "2026-08-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818b8f7dc5018b943707241a49",
+   "title": "六盘水市六枝河保护条例",
+   "gbrq": "2023-10-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c9f23f3742626",
+   "title": "《六盘水市六枝河保护条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9f2393f2261d",
+   "title": "关于批准《六盘水市六枝河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9f23c7622623",
+   "title": "《六盘水市六枝河保护条例》起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c9f23af6e2620",
+   "title": "《六盘水市六枝河保护条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9f2406052612",
+   "title": "关于《六盘水市六枝河保护条例》审议意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "六盘水市人民代表大会常务委员会",
+ "gbrq": "2023-10-10",
+ "sxrq": "2024-01-01",
+ "title": "六盘水市六枝河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

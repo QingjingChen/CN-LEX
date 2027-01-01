@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817ddb1774017df9656e0b3041",
+ "ossFile": {
+  "ossWordPath": "prod/20211103/77d834b6f86848679bd246e328a4fc0b.doc",
+  "ossWordOfdPath": "prod/20211103/77d834b6f86848679bd246e328a4fc0b.ofd",
+  "ossWordOfdSize": 122243,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e3920318f46a0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e391ff2ac4699",
+   "title": "哈尔滨市房地产经纪决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e392019331595",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e391ffcca1592",
+   "title": "哈尔滨市房地产经纪审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "哈尔滨市人民代表大会常务委员会",
+ "gbrq": "2021-11-03",
+ "sxrq": "2022-01-01",
+ "title": "哈尔滨市房地产经纪管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

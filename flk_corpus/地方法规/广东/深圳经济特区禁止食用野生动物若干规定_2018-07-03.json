@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb64fa8313016546d151e10417",
+ "ossFile": {
+  "ossWordPath": "prod/20180703/08878d213e3a48f2ba8cdfd96330a1db.docx",
+  "ossWordOfdPath": "prod/20180703/08878d213e3a48f2ba8cdfd96330a1db.ofd",
+  "ossWordOfdSize": 72824,
+  "ossPdfPath": "prod/20180703/dbe8c5257efc4432af84945f84ff1dde.pdf",
+  "ossPdfOfdPath": "prod/20180703/dbe8c5257efc4432af84945f84ff1dde.ofd",
+  "ossPdfOfdSize": 1532439
+ },
+ "xgwj": [
+  {
+   "bbbs": "691ff8902e2b4b09ab690bfb0a5473f3",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区人才工作条例》等二十九项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816eb1afb8016ebf0324d23ac2",
+   "title": "深圳经济特区禁止食用野生动物若干规定",
+   "gbrq": "2019-09-05",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb64fa8313016546d151e10417",
+   "title": "深圳经济特区禁止食用野生动物若干规定",
+   "gbrq": "2018-07-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281b7ffb5ca5",
+   "title": "深圳经济特区禁止食用野生动物若干规定",
+   "gbrq": "2003-09-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2018-07-03",
+ "sxrq": "2018-07-03",
+ "title": "深圳经济特区禁止食用野生动物若干规定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

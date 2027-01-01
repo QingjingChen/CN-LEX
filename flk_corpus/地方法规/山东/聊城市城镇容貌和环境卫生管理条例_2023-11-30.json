@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818c24df58018ce8091daa37d6",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/a9882b972f2e4ed3a88ccfb12b9c26a3.docx",
+  "ossWordOfdPath": "prod/20231130/a9882b972f2e4ed3a88ccfb12b9c26a3.ofd",
+  "ossWordOfdSize": 226957,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8e02716f4717492bba4fdad5af684e32",
+   "title": "聊城市人民代表大会常务委员会关于废止《聊城市城镇容貌和环境卫生管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018ce8091daa37d6",
+   "title": "聊城市城镇容貌和环境卫生管理条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c1017075c954707cad",
+   "title": "聊城市城镇容貌和环境卫生管理条例",
+   "gbrq": "2020-01-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018ced6c2d2e4239",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cf6e4d6d54664",
+   "title": "聊城市人民代表大会常务委员会关于修改《聊城市城镇容貌和环境卫生管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ced6c12e542d3",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市人民代表大会常务委员会关于修改〈聊城市城镇容貌和环境卫生管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018ced6c1d9d1f8a",
+   "title": "关于《聊城市城镇容貌和环境卫生管理条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ced6c18a842d7",
+   "title": "关于《聊城市城镇容貌和环境卫生管理条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2023-11-30",
+ "title": "聊城市城镇容貌和环境卫生管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

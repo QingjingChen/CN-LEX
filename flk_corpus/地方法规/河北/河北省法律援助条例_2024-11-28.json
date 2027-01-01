@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff808181927f0e7b0193afbae2a35968",
+ "ossFile": {
+  "ossWordPath": "prod/20241128/252fc9eb160b4abe9c5ef69576d76a5b.docx",
+  "ossWordOfdPath": "prod/20241128/252fc9eb160b4abe9c5ef69576d76a5b.ofd",
+  "ossWordOfdSize": 162683,
+  "ossPdfPath": "prod/20241128/6f00d18771cd4655b0cc7cdd693d8be0.pdf",
+  "ossPdfOfdPath": "prod/20241128/6f00d18771cd4655b0cc7cdd693d8be0.ofd",
+  "ossPdfOfdSize": 1842599
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0193afbae2a35968",
+   "title": "河北省法律援助条例",
+   "gbrq": "2024-11-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612803d3784579",
+   "title": "河北省法律援助条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6dbacec6be4e40118f9648b53891d932",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "717aae03ad914a8992610e220d3d2359",
+   "title": "关于《河北省法律援助条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4f8b1124ef3840b9ba5b61a476fab189",
+   "title": "关于《河北省法律援助条例（修订草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9814c4d36f3e41be8b5d81d9f74c3819",
+   "title": "关于《河北省法律援助条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2024-11-28",
+ "sxrq": "2025-01-01",
+ "title": "河北省法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

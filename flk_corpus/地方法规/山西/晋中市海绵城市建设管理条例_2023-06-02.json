@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818996d8fa01899a6fb59717d9",
+ "ossFile": {
+  "ossWordPath": "prod/20230602/322e69e4f8914e6ba31462e15e192aa8.docx",
+  "ossWordOfdPath": "prod/20230602/322e69e4f8914e6ba31462e15e192aa8.ofd",
+  "ossWordOfdSize": 105664,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a1b295f8f33e7",
+   "title": "晋中市人大常委会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a1b28e87233e0",
+   "title": "山西省人民代表大会常务委员会关于批准《晋中市海绵城市建设管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a1b291ca832b3",
+   "title": "关于《晋中市海绵城市建设管理条例（草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a1b2904c52015",
+   "title": "关于《晋中市海绵城市建设管理条例(草案)》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "晋中市人民代表大会常务委员会",
+ "gbrq": "2023-06-02",
+ "sxrq": "2023-10-01",
+ "title": "晋中市海绵城市建设管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

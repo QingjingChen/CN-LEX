@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818181d821ec0181f6ab24f95e57",
+ "ossFile": {
+  "ossWordPath": "prod/20220526/6184d7c115cd4e4081f6afe40e32c240.docx",
+  "ossWordOfdPath": "prod/20220526/6184d7c115cd4e4081f6afe40e32c240.ofd",
+  "ossWordOfdSize": 166005,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181d821ec0181f6ab24f95e57",
+   "title": "湖南省实施《中华人民共和国义务教育法》办法",
+   "gbrq": "2022-05-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b685a2d34491",
+   "title": "湖南省实施《中华人民共和国义务教育法》办法",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286d356e2b95",
+   "title": "湖南省实施《中华人民共和国义务教育法》办法",
+   "gbrq": "2012-03-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818214c2ea018223f1ee7b181d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c2ea018223f12ede1813",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省水能资源开发利用管理条例》等九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c669018223f1b31f1898",
+   "title": "关于《〈湖南省水能资源开发利用管理条例〉等十件地方性法规修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818214c669018223f18c9e1894",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省水能资源开发利用管理条例〉等十件地方性法规修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2022-05-26",
+ "sxrq": "2022-05-26",
+ "title": "湖南省实施《中华人民共和国义务教育法》办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

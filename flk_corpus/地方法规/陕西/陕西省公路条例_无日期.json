@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127de5d431d21",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/db28269af6604c6a99176e7d65223431.docx",
+  "ossWordOfdPath": "prod/19700101/db28269af6604c6a99176e7d65223431.ofd",
+  "ossWordOfdSize": 173248,
+  "ossPdfPath": "prod/19700101/96ef6890228b4c9d8f0842a3d7c5c25c.pdf",
+  "ossPdfOfdPath": "prod/19700101/96ef6890228b4c9d8f0842a3d7c5c25c.ofd",
+  "ossPdfOfdSize": 9301856
+ },
+ "xgwj": [
+  {
+   "bbbs": "8cc5090f77d4479dbe3fc06da166f9cc",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省水路交通管理条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72d6e019a29a503ba74bf",
+   "title": "陕西省公路条例",
+   "gbrq": "2025-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127de5d431d21",
+   "title": "陕西省公路条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "陕西省公路条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff8081819c46fcc5019c9e59dfb20dec",
+ "ossFile": {
+  "ossWordPath": "prod/20260119/5def6394cd414bee9962bdf3230e3c1a.docx",
+  "ossWordOfdPath": "prod/20260119/5def6394cd414bee9962bdf3230e3c1a.ofd",
+  "ossWordOfdSize": 169523,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "eac1a24610444fcab3f221abd148c3e5",
+   "title": "渭南市人民代表大会常务委员会关于修改《渭南市湿地保护条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019fd6697bd23548",
+   "title": "渭南市大气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819c46fcc5019c9e59dfb20dec",
+   "title": "渭南市大气污染防治条例",
+   "gbrq": "2026-01-19",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "756039bbcb9f48dea2d23ebbd0a07fbf",
+   "title": "《渭南市大气污染防治条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "22b63fc1542e4251a304012b6fee6838",
+   "title": "《渭南市大气污染防治条例》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9f7e4dfd0631468894c7fbf84d98cc5d",
+   "title": "《渭南市大气污染防治条例》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d5a57bcb0a24d098039bad32869bbdb",
+   "title": "《渭南市大气污染防治条例》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ba8221529c194fa3b89eadbde7ad07bc",
+   "title": "《渭南市大气污染防治条例》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "87ce9072be3b4754b8a5cc436fb9a18b",
+   "title": "《渭南市大气污染防治条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "渭南市人民代表大会常务委员会",
+ "gbrq": "2026-01-19",
+ "sxrq": "2026-03-01",
+ "title": "渭南市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

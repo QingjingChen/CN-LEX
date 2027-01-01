@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081817fd98625017fda6923c722e8",
+ "ossFile": {
+  "ossWordPath": "prod/20170509/4b4105e817c44b799d07f0a19c3b84da.docx",
+  "ossWordOfdPath": "prod/20170509/4b4105e817c44b799d07f0a19c3b84da.ofd",
+  "ossWordOfdSize": 114224,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "b5ee8c7c9c3643a8aa64f2ebeb700826",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市市政工程设施管理条例》等二十部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819fad3f6e019feecfdd771a7e",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b019448ca43766b58",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2024-10-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd98625017fda6923c722e8",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2017-05-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612849e3ee08d0",
+   "title": "西安市蔬菜基地管理条例",
+   "gbrq": "2010-11-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817fddac6e017fdf7489f5045b",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddab91017fdf7490540409",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fdf7477042072",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddab91017fdf747e120407",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817fddac6e017fdf749774045f",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》上报说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817faa5dbe017fdf749dbd2083",
+   "title": "《西安市人民代表大会常务委员会关于修改＜西安市保护消费者合法权益条例＞等49部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2017-05-09",
+ "sxrq": "2017-05-09",
+ "title": "西安市蔬菜基地管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

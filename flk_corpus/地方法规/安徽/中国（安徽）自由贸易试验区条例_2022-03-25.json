@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818073c77c018074231b560a87",
+ "ossFile": {
+  "ossWordPath": "prod/20220325/074ed10764514e1f87c6092a7ed294c1.docx",
+  "ossWordOfdPath": "prod/20220325/074ed10764514e1f87c6092a7ed294c1.ofd",
+  "ossWordOfdSize": 199160,
+  "ossPdfPath": "prod/20220325/ee01b727ac564e0aa8a4748f25087980.pdf",
+  "ossPdfOfdPath": "prod/20220325/ee01b727ac564e0aa8a4748f25087980.ofd",
+  "ossPdfOfdSize": 280033
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018c0048d38c788b",
+   "title": "公告61",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c0048779c78f4",
+   "title": "关于《中国（安徽）自由贸易试验区条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c004891a778f9",
+   "title": "关于《中国（安徽）自由贸易试验区条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c004863c57884",
+   "title": "关于《中国（安徽）自由贸易试验区条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c0048be947889",
+   "title": "关于《中国（安徽）自由贸易试验区条例（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-03-25",
+ "sxrq": "2022-05-01",
+ "title": "中国（安徽）自由贸易试验区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818187c29b5001882498f9f40461",
+ "ossFile": {
+  "ossWordPath": "prod/20230413/91a18e04fc9248b09b2e89e04be29921.docx",
+  "ossWordOfdPath": "prod/20230413/91a18e04fc9248b09b2e89e04be29921.ofd",
+  "ossWordOfdSize": 192794,
+  "ossPdfPath": "prod/20230413/e986b97c7872486aa1cc5c1cae5b5482.pdf",
+  "ossPdfOfdPath": "prod/20230413/e986b97c7872486aa1cc5c1cae5b5482.ofd",
+  "ossPdfOfdSize": 4383803
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d74454018a015d86b12e6c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c018a015d4c582d78",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a015d99842e6d",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a015d73432e68",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d74454018a015d5f0c2e66",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "白山市人民代表大会常务委员会",
+ "gbrq": "2023-04-13",
+ "sxrq": "2023-05-01",
+ "title": "白山市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

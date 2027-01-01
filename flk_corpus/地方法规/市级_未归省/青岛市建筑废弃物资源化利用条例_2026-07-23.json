@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a023539c5f56fe",
+ "ossFile": {
+  "ossWordPath": "prod/20260723/6b1b7c6003cf46d389f13a1cef87dcbb.docx",
+  "ossWordOfdPath": "prod/20260723/6b1b7c6003cf46d389f13a1cef87dcbb.ofd",
+  "ossWordOfdSize": 110384,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023539c5f56fe",
+   "title": "青岛市建筑废弃物资源化利用条例",
+   "gbrq": "2026-07-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb48d31a02c8",
+   "title": "青岛市建筑废弃物资源化利用条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "4b0aba67bdf34973bbe305ff8a5f9210",
+   "title": "青岛市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "96e8fb59ce8149e88e81a0a48c89d940",
+   "title": "青岛市人民代表大会常务委员会关于修改《青岛市大气污染防治条例》等六件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aef7762ba85d472d94d26042f74883cd",
+   "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市大气污染防治条例〉等六件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2a6fb7efed8a4dadad54fb542cbd5fdd",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》和《〈青岛市环境噪声管理规定〉等五件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "592c9f2ac23b45539b4c62933596825e",
+   "title": "关于《〈青岛市大气污染防治条例〉等六件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "青岛市人民代表大会常务委员会",
+ "gbrq": "2026-07-23",
+ "sxrq": "2026-08-15",
+ "title": "青岛市建筑废弃物资源化利用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

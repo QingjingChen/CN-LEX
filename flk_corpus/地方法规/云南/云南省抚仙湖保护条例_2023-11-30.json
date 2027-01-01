@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081818c24da9e018c90809ac413aa",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/4e2e6ed6f0af4141830fe20106d7bd57.docx",
+  "ossWordOfdPath": "prod/20231130/4e2e6ed6f0af4141830fe20106d7bd57.ofd",
+  "ossWordOfdSize": 253015,
+  "ossPdfPath": "prod/20231130/050b36d33457458ca76e7bb06ca98634.pdf",
+  "ossPdfOfdPath": "prod/20231130/050b36d33457458ca76e7bb06ca98634.ofd",
+  "ossPdfOfdSize": 761122
+ },
+ "xgwj": [
+  {
+   "bbbs": "3b3c3a0f6efc422eb80f5cc58c4b6716",
+   "title": "云南省人民代表大会常务委员会关于废止和修改《云南省珍贵树种保护条例》等19件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a0bc9b0a01a1380dc5450a11",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": "2026-09-18",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018c90809ac413aa",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": "2023-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128412b4400b2",
+   "title": "云南省抚仙湖保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cb322bc0d0acd",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cb322951f2df4",
+   "title": "关于《云南省抚仙湖保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cb3226fda2dc0",
+   "title": "修改情况的报告（第六次会议）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cb322833a2dc3",
+   "title": "修改情况的报告（第五次会议）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cb32255ce0ac2",
+   "title": "云南省人民代表大会法制委员会关于《云南省抚仙湖保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cb322d0380acf",
+   "title": "云南省人民代表大会环境与资源保护委员会关于《云南省抚仙湖保护条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-01-01",
+ "title": "云南省抚仙湖保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

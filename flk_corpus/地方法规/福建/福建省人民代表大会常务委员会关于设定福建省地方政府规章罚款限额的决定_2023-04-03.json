@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818793d8520187bc9298c051c3",
+ "ossFile": {
+  "ossWordPath": "prod/20230403/3a7ded1abe5d43308a7ede3f4ac0f7c5.docx",
+  "ossWordOfdPath": "prod/20230403/3a7ded1abe5d43308a7ede3f4ac0f7c5.ofd",
+  "ossWordOfdSize": 41156,
+  "ossPdfPath": "prod/20230403/8eb59736e5d141799ad1c5de5db8435e.pdf",
+  "ossPdfOfdPath": "prod/20230403/8eb59736e5d141799ad1c5de5db8435e.ofd",
+  "ossPdfOfdSize": 127719
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb220188413a22de20ba",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ed550188413a3a782099",
+   "title": "关于提请审议我省地方政府规章设定罚款限额的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188413a60da2195",
+   "title": "关于《福建省人民政府关于提请审议我省地方政府规章设定罚款限额的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d0188413a4ccc2193",
+   "title": "关于《福建省人民政府关于提请审议我省地方政府规章设定罚款限额的议案》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "DOCX",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-04-03",
+ "sxrq": "2023-04-03",
+ "title": "福建省人民代表大会常务委员会关于设定福建省地方政府规章罚款限额的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

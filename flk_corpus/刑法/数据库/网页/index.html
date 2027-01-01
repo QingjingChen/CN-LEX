@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>刑法条文核对</title>
+<meta name="claude:search" content="刑法历次修改的逐条核对工具，共225处。左边选修法文件和条文，右边并排显示原始条文、修法部分、修改后条文，删去的字划线，新增的字标红。可以标记核对无误或有疑问、写备注、复制疑问清单。灰底白板，红色标注，类似文档修订对比、redline、diff。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--pan:light-dark(#fff,#221f1c);--ink:light-dark(#161412,#f0ece6);--mut:light-dark(#645e57,#a8a099);--line:light-dark(#cfcac2,#3d3833);--red:light-dark(#b92f17,#ff8f78);--redbg:light-dark(#fde5df,#4a2018);--delbg:light-dark(#e9e7e3,#35312d);--sel:light-dark(#161412,#f0ece6);--selink:light-dark(#fff,#161412)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip;display:grid;grid-template:auto minmax(0,1fr)/280px minmax(0,1fr)}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding:10px 20px;border-bottom:2px solid var(--ink)}
+h1{font-size:22px;line-height:1.3;margin:0}
+#sum{flex:1 1 200px;font-size:14px;color:var(--mut)}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--pan);border:1px solid var(--line);border-radius:4px;min-height:44px;padding:6px 12px}
+button{cursor:pointer}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+nav{display:flex;flex-direction:column;border-right:1px solid var(--line);min-height:0}
+#tools{display:grid;gap:8px;padding:12px}
+#tools>*{width:100%}
+#list{overflow-y:auto;flex:1;min-height:0;padding:0 12px 12px}
+#list h2{font-size:13px;line-height:1.4;font-weight:600;color:var(--mut);margin:14px 0 4px}
+#list button{display:flex;gap:8px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:4px 10px;font-size:15px}
+#list button span:first-child{flex:1}
+#list small{font-size:13px;color:var(--mut)}
+#list .ok small{color:var(--ink)}#list .q small{color:var(--red);font-weight:600}
+#list button[aria-current=true]{background:var(--sel);color:var(--selink)}
+#list button[aria-current=true] small{color:inherit}
+main{overflow-y:auto;padding:16px 20px 0}
+#head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+#head h2{font-size:28px;line-height:1.25;margin:0}
+#meta{font-size:14px;color:var(--mut)}
+#hint{font-size:14px;margin:6px 0 0;color:var(--red)}
+#cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+section{background:var(--pan);padding:12px 16px 16px;border-top:3px solid var(--ink)}
+section h3{font-size:15px;margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+section h3 small{font-weight:400;font-size:13px;color:var(--mut)}
+section p{margin:0 0 .7em;white-space:pre-wrap;overflow-wrap:anywhere}
+del{background:var(--delbg);color:var(--mut);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+ins{background:var(--redbg);color:var(--red);text-decoration:underline;text-underline-offset:4px}
+#law b{font-weight:700}
+.none{color:var(--mut)}
+#act{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;position:sticky;bottom:0;background:var(--bg);padding-block:8px}
+select{appearance:none;-webkit-appearance:none;padding-right:30px;background-image:linear-gradient(45deg,#0000 50%,var(--mut) 50%),linear-gradient(-45deg,#0000 50%,var(--mut) 50%);background-size:6px 6px;background-repeat:no-repeat;background-position:right 17px center,right 11px center}
+#act button[aria-pressed=true]{background:var(--sel);color:var(--selink);border-color:var(--sel)}
+#q[aria-pressed=true]{background:var(--red)!important;border-color:var(--red)!important;color:light-dark(#fff,#161412)!important}
+#note{flex:1 1 220px;resize:vertical;height:44px;line-height:1.6}
+#keys,#msg{font-size:13px;color:var(--mut);margin:0 0 8px}
+@media(max-width:1080px){#cols{grid-template-columns:1fr 1fr}#cols section:nth-child(2){grid-column:1/-1;order:-1}}
+@media(max-width:900px){body{grid-template-columns:210px minmax(0,1fr)}main{padding-inline:16px}#cols{gap:8px}section{padding-inline:12px}}
+@media(max-width:620px){html,body{height:auto}body{display:block}header{padding-inline:16px}nav{border:0}#tools{grid-template-columns:1fr 1fr;padding-inline:16px}#fa{grid-column:1/-1}#list{max-height:190px;margin-inline:16px;padding:0 4px;border:1px solid var(--line)}#cols{grid-template-columns:1fr}#cols section:nth-child(2){order:0}#keys{display:none}}
+</style></head><body>
+<header><h1>刑法条文核对</h1><span id="sum" role="status">正在载入…</span><button id="copy">复制疑问清单</button></header>
+<nav aria-label="条文列表"><div id="tools">
+<select id="fa" aria-label="修法文件"><option value="">全部修法文件</option></select>
+<select id="fs" aria-label="核对状态"><option value="">全部状态</option><option value="todo">未核对</option><option value="ok">已核对</option><option value="q">有疑问</option></select>
+<input id="fq" type="search" placeholder="搜条号或字句" aria-label="搜索，如 133 或 受贿"></div>
+<div id="list"></div></nav>
+<main id="main" hidden>
+<div id="head"><h2 id="art"></h2><span id="meta"></span></div><p id="hint" hidden></p>
+<div id="cols">
+<section><h3>原始条文 <small id="v0"></small></h3><div id="old"></div></section>
+<section><h3>修法部分 <small>粗体是修改指令</small></h3><div id="law"></div></section>
+<section><h3>修改后条文 <small id="v1"></small></h3><div id="new"></div></section></div>
+<div id="act"><button id="prev">上一条</button><button id="ok" aria-pressed="false">核对无误</button><button id="q" aria-pressed="false">有疑问</button><button id="next">下一条</button><textarea id="note" aria-label="备注" placeholder="备注"></textarea></div>
+<p id="keys">键盘：← → 换条，Y 核对无误并跳到下一条，N 有疑问</p><p id="msg" role="status"></p>
+</main>
+<script type="application/json" id="inline"></script>
+<script>{
+const $=i=>document.getElementById(i),KEY='xf-check-v1',NAME={ok:'已核对',q:'有疑问'};
+const HINT={'v3-190':'已知差异：官方2020年文本在本条多两个逗号，1998年决定原文没有，这里按决定原文。'};
+let rows=[],shown=[],cur='',marks={},db=null,dirty=new Set(),timer=0;
+try{marks=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const el=(t,s,c)=>{const e=document.createElement(t);if(s!=null)e.textContent=s;if(c)e.className=c;return e};
+const short=a=>a.replace('中华人民共和国','').replace('全国人民代表大会常务委员会','');
+const st=id=>marks[id]?.s||'';
+const oldOf=r=>r.d.map(p=>p.filter(x=>x[0]!='add')),newOf=r=>r.d.map(p=>p.filter(x=>x[0]!='del'));
+
+function paras(box,ps,none){box.replaceChildren();for(const p of ps){if(!p.length)continue;const e=el('p');for(const [t,s] of p)e.append(t=='same'?s:el(t=='add'?'ins':'del',s));box.append(e)}if(!box.childNodes.length)box.append(el('p',none,'none'))}
+function filter(){const a=$('fa').value,s=$('fs').value,q=$('fq').value.trim();
+  shown=rows.filter(r=>(!a||r.v1==a)&&(!s||(s=='todo'?!st(r.id):st(r.id)==s))&&(!q||(/^\d+(-\d+)?$/.test(q)?r.num==q||r.num.startsWith(q+'-'):r.text.includes(q))))}
+function list(){const box=$('list'),top=box.scrollTop;box.replaceChildren();let v='';
+  for(const r of shown){if(r.v1!=v){v=r.v1;box.append(el('h2',short(r.act)+'，'+r.pass))}
+    const b=el('button',null,st(r.id));b.dataset.id=r.id;b.append(el('span',r.art),el('small',NAME[st(r.id)]||r.op));b.setAttribute('aria-current',r.id==cur);box.append(b)}
+  if(!shown.length)box.append(el('p','没有符合条件的条文','none'));box.scrollTop=top;sum()}
+function sum(){const n=k=>rows.filter(r=>st(r.id)==k).length,a=n('ok'),q=n('q');$('sum').textContent=`共 ${rows.length} 处修改，已核对 ${a}，有疑问 ${q}，未核对 ${rows.length-a-q}`}
+function state(){for(const k of['ok','q'])$(k).setAttribute('aria-pressed',st(cur)==k);if(document.activeElement!=$('note'))$('note').value=marks[cur]?.n||'';
+  const i=shown.findIndex(r=>r.id==cur);$('prev').disabled=!shown.length||i==0;$('next').disabled=!shown.length||i==shown.length-1}
+function show(id,scroll=true){const r=rows.find(x=>x.id==id);if(!r)return;$('note').blur();cur=id;
+  $('art').textContent=r.art;$('meta').textContent=`${short(r.act)}第${r.item}项，${r.op}${r.where&&r.where!='整条'?'（'+r.where+'）':''}，${r.eff} 起施行`;
+  $('hint').hidden=!HINT[id];$('hint').textContent=HINT[id]||'';$('v0').textContent=r.v0;$('v1').textContent=r.v1;
+  paras($('old'),oldOf(r),'原来没有这一条');paras($('new'),newOf(r),'已删去');
+  const l=$('law');l.replaceChildren();const p=el('p');for(const [k,s] of r.law)p.append(k?s:el('b',s));l.append(p);
+  for(const b of $('list').querySelectorAll('button'))b.setAttribute('aria-current',b.dataset.id==id);
+  if(scroll)seen();$('main').scrollTop=0;state();try{history.replaceState(null,'','#'+id)}catch{}}
+function seen(){const b=$('list').querySelector('[aria-current=true]'),L=$('list');if(b){const d=b.getBoundingClientRect(),e=L.getBoundingClientRect();if(d.top<e.top+30||d.bottom>e.bottom)L.scrollTop+=d.top-e.top-e.height/3}}
+function go(step){const i=shown.findIndex(r=>r.id==cur),r=i<0?shown[0]:shown[i+step];if(r)show(r.id)}
+function save(id,ch){marks[id]={s:'',n:'',...marks[id],...ch,t:Date.now()};let ok=true;try{localStorage.setItem(KEY,JSON.stringify(marks))}catch{ok=false}
+  dirty.add(id);clearTimeout(timer);timer=setTimeout(push,500);if(!db)$('msg').textContent=ok?'已保存在这个浏览器里':'这个浏览器不允许保存，关掉页面后标记会丢失'}
+let busy=false;
+async function push(){if(!db||busy)return;busy=true;try{while(dirty.size){const id=[...dirty][0],m=marks[id];await db.doc('marks/'+id).set({s:m.s,n:m.n,t:m.t});if(marks[id].t==m.t)dirty.delete(id)}$('msg').textContent='已保存'}catch{$('msg').textContent='没能存到网页数据库，目前只保存在这个浏览器里'}busy=false}
+function mark(k){if(!cur)return;const i=shown.findIndex(r=>r.id==cur),nx=shown[i+1],on=st(cur)!=k;save(cur,{s:on?k:''});
+  filter();list();if(on&&k=='ok'&&nx)show(nx.id);else state()}
+function refilter(){filter();list();if(shown.length&&!shown.some(r=>r.id==cur))show(shown[0].id);else{state();seen()}}
+
+$('list').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.id,false)};
+$('fa').onchange=$('fs').onchange=$('fq').oninput=refilter;
+$('ok').onclick=()=>mark('ok');$('q').onclick=()=>mark('q');$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('note').oninput=e=>save(cur,{n:e.target.value});
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.isComposing||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||!rows.length)return;
+  const f={ArrowLeft:()=>go(-1),ArrowRight:()=>go(1),y:()=>mark('ok'),n:()=>mark('q')}[e.key.length==1?e.key.toLowerCase():e.key];if(f){e.preventDefault();f()}});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('copy').onclick=async()=>{const x=rows.filter(r=>st(r.id)=='q'||marks[r.id]?.n);const b=$('copy');let m='已复制 '+x.length+' 条';
+  if(!x.length)m='还没有疑问或备注';else try{await navigator.clipboard.writeText(x.map(r=>`${short(r.act)}第${r.item}项 ${r.art}（${r.op}）${NAME[st(r.id)]||'未核对'}：${marks[r.id].n||'无备注'}`).join('\n'))}catch{m='浏览器不允许复制'}
+  b.textContent=m;setTimeout(()=>b.textContent='复制疑问清单',2000)};
+
+async function load(){const t=$('inline').textContent.trim();if(t)return JSON.parse(t);
+  const r=await fetch('data.json');if(!r.ok)throw 0;const rd=r.body.getReader(),c=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;c.push(value);n+=value.length;$('sum').textContent=`正在载入，已收到 ${n>>10} KB`}return JSON.parse(await new Blob(c).text())}
+async function start(s){try{rows=await load()}catch{$('sum').textContent='条文数据没有载入，请刷新页面';return}
+  for(const r of rows){r.num=r.id.slice(r.id.indexOf('-')+1);r.text=r.art+r.d.flat().map(x=>x[1]).join('')+r.law.map(x=>x[1]).join('')+newOf(r).flat().map(x=>x[1]).join('')}
+  for(const v of new Set(rows.map(r=>r.v1))){const g=rows.filter(r=>r.v1==v),o=el('option',`${short(g[0].act)}（${g.length}）`);o.value=v;$('fa').append(o)}
+  if(s?.f)['fa','fs','fq'].forEach((k,i)=>$(k).value=s.f[i]);
+  $('main').hidden=false;filter();list();const h=location.hash.slice(1),want=[s?.cur,h].find(i=>rows.some(r=>r.id==i));
+  show(want||(shown.find(r=>!st(r.id))||shown[0]||rows[0]).id);
+  db=await window.claude?.use?.('db')||null;if(!db)return;
+  db.collection('marks').onSnapshot(sn=>{const got={};for(const d of sn.docs){const m=d.data();got[d.id]=m.t||0;if((m.t||0)>(marks[d.id]?.t||0))marks[d.id]={s:NAME[m.s]?m.s:'',n:String(m.n||''),t:m.t}}
+    if(!sn.metadata?.fromCache){for(const i in marks)if((marks[i].t||0)>(got[i]||0))dirty.add(i);if(dirty.size){clearTimeout(timer);timer=setTimeout(push,500)}}
+    try{localStorage.setItem(KEY,JSON.stringify(marks))}catch{}
+    for(const b of $('list').querySelectorAll('button')){const i=b.dataset.id,r=rows.find(x=>x.id==i);b.className=st(i);b.lastChild.textContent=NAME[st(i)]||r.op}sum();state()},()=>{$('msg').textContent='网页数据库暂时连不上，标记先存在这个浏览器里'})}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({cur,f:['fa','fs','fq'].map(k=>$(k).value)}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280969934b4b",
+ "ossFile": {
+  "ossWordPath": "prod/20110330/3b7882f6c16f4480886253d02de0855f.docx",
+  "ossWordOfdPath": "prod/20110330/3b7882f6c16f4480886253d02de0855f.ofd",
+  "ossWordOfdSize": 140756,
+  "ossPdfPath": "prod/20110330/70cbf552b56d4d418a7b521332d36ca2.pdf",
+  "ossPdfOfdPath": "prod/20110330/70cbf552b56d4d418a7b521332d36ca2.ofd",
+  "ossPdfOfdSize": 402424
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017e588a0a7551fd",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市物业管理若干规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e008c43017e08c59c561c61",
+   "title": "厦门市物业管理若干规定",
+   "gbrq": "2021-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280969934b4b",
+   "title": "厦门市物业管理若干规定",
+   "gbrq": "2011-03-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": "2011-03-30",
+ "sxrq": null,
+ "title": "厦门市物业管理若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

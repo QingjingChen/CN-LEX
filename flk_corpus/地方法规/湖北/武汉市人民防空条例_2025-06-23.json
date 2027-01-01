@@ -1,0 +1,113 @@
+{
+ "bbbs": "ff808181981b4d9801982fffed6e6a36",
+ "ossFile": {
+  "ossWordPath": "prod/20250623/0245415e5c784a868162c2f78d3279c2.docx",
+  "ossWordOfdPath": "prod/20250623/0245415e5c784a868162c2f78d3279c2.ofd",
+  "ossWordOfdSize": 136475,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181981b4d9801982fffed6e6a36",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2025-06-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181821b1afc0182236f20982377",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2022-06-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbdbdbbd2c03",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2019-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128125b8752ec",
+   "title": "武汉市人民防空条例",
+   "gbrq": "2004-06-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019831a71f211f96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a6f7dd1f83",
+   "title": "武汉市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a7065c17de",
+   "title": "湖北省人民代表大会常务委员会关于批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a7118117e6",
+   "title": "武汉市人民代表大会常务委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a70c4d1f8d",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》审议情况的说明",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a7257817ee",
+   "title": "湖北省人民代表大会法制委员会关于《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b4019831a72aed17f0",
+   "title": "武汉市人民代表大会常务委员会关于报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019831a7311e1f9f",
+   "title": "湖北省人民代表大会常务委员会关于武汉市人民代表大会常务委员会报请批准《武汉市人民代表大会常务委员会关于修改部分地方性法规的决定》的请示的批复",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武汉市人民代表大会常务委员会",
+ "gbrq": "2025-06-23",
+ "sxrq": "2025-06-23",
+ "title": "武汉市人民防空条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f12760194024608a42082",
+ "ossFile": {
+  "ossWordPath": "prod/20241129/98eecde531cf46fe8fde7a5cb69c5042.docx",
+  "ossWordOfdPath": "prod/20241129/98eecde531cf46fe8fde7a5cb69c5042.ofd",
+  "ossWordOfdSize": 191040,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01944f6642d25673",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01944f6647565677",
+   "title": "关于《河南省燃气管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f6653bd0fe2",
+   "title": "关于《河南省燃气管理条例（草案）》审议修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f6658ac0fe5",
+   "title": "关于《河南省燃气管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201944f664cfd0fdf",
+   "title": "关于《河南省燃气管理条例（草案）》初审情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2024-11-29",
+ "sxrq": "2025-04-01",
+ "title": "河南省燃气管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

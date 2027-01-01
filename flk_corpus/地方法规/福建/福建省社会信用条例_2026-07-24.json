@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819ff54ab801a04272295553e9",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/efd6bf920f0b44838caa35da53c4e18d.docx",
+  "ossWordOfdPath": "prod/20260724/efd6bf920f0b44838caa35da53c4e18d.ofd",
+  "ossWordOfdSize": 179510,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "124f329d1b3047258c692c798a7f8225",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "66f421f9f8034189b765e3aee4464042",
+   "title": "关于《福建省社会信用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e1c9541a0b854362b5431e8fe2be50c8",
+   "title": "关于《福建省社会信用条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2ee4c1be8b5d44be95393609874c9fee",
+   "title": "关于《福建省社会信用条例（草案修改稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "dc0adf0b64d64afbbdcfbde0fa966789",
+   "title": "关于《福建省社会信用条例（草案）》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-09-16",
+ "title": "福建省社会信用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

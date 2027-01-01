@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817d283474017d46b4a3836f3a",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/de8bd85256f24724a5681539d23bc736.docx",
+  "ossWordOfdPath": "prod/20210929/de8bd85256f24724a5681539d23bc736.ofd",
+  "ossWordOfdSize": 133725,
+  "ossPdfPath": "prod/20210929/14f8be1db90247feaf082cac7d56ac2f.pdf",
+  "ossPdfOfdPath": "prod/20210929/14f8be1db90247feaf082cac7d56ac2f.ofd",
+  "ossPdfOfdSize": 216507
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d283474017d46b4a3836f3a",
+   "title": "云南省违法建筑处置规定",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282bc40d6eca",
+   "title": "云南省违法建筑处置规定",
+   "gbrq": "2017-04-07",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b382b0ee07da0",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018db59cdf1a05a2",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b382afd367d9c",
+   "title": "决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b382af28f7e18",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b382b1bc97d02",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "云南省违法建筑处置规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

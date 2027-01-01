@@ -1,0 +1,47 @@
+{
+ "bbbs": "2c90e5bb64fa83130165b1ccfaca1240",
+ "ossFile": {
+  "ossWordPath": "prod/20180531/0d8fe10b34494efabe266455d70b739f.docx",
+  "ossWordOfdPath": "prod/20180531/0d8fe10b34494efabe266455d70b739f.ofd",
+  "ossWordOfdSize": 146800,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736ba742017434bafbbc7d5d",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb64fa83130165b1ccfaca1240",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2018-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e7e6bc271b",
+   "title": "陕西省森林公园条例",
+   "gbrq": "2012-05-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2018-05-31",
+ "sxrq": "2018-05-31",
+ "title": "陕西省森林公园条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

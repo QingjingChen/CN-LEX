@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081818364d9030183c630919a6f2d",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/60a71d6ac2734b578b8ab1278338d106.docx",
+  "ossWordOfdPath": "prod/20210929/60a71d6ac2734b578b8ab1278338d106.ofd",
+  "ossWordOfdSize": 167491,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "4a49af193a45436083ba0e4de6b24acb",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省未成年人保护条例》《贵州省民办教育促进条例》等八件地方性法规部分条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181989c86500198a7d3ae8905cf",
+   "title": "贵州省城镇燃气管理条例",
+   "gbrq": "2025-08-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9030183c630919a6f2d",
+   "title": "贵州省城镇燃气管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816e5f2a0a016e6292270a14f8",
+   "title": "贵州省城镇燃气管理条例",
+   "gbrq": "2019-09-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181847fb0410184bca5d8460ce9",
+   "title": "黔常备〔2021〕28号--《贵州省人民代表大会常务委员会关于修改〈贵州省林地管理条例〉等地方性法规部分条款的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184bc6101140cf3",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会常务委员会关于修改《贵州省林地管理条例》等地方性法规部分条款的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fb0410184bca62a840cec",
+   "title": "黔常备〔2021〕28号-- 关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》和《贵州省人民代表大会常务委的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181847fae550184bca674e90d28",
+   "title": "黔常备〔2021〕28号--贵州省人民代表大会法制委员会关于《贵州省人民代表大会常务委员会关于废止〈贵州省经纪人管理条例〉〈贵州省乡镇企业条例〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-10-01",
+ "title": "贵州省城镇燃气管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

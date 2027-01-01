@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff54ab801a046b7e9566ac5",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/40e8225eea734847ab838db5f3a32e80.docx",
+  "ossWordOfdPath": "prod/20260724/40e8225eea734847ab838db5f3a32e80.ofd",
+  "ossWordOfdSize": 210625,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a046b7e9566ac5",
+   "title": "福建省生态环境保护条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817fd9859b0180461520ee17a9",
+   "title": "福建省生态环境保护条例",
+   "gbrq": "2022-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "756f9293563f4586a3776dcb735f508a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed99373a628049cf9fe4b96bb0dbe7a2",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省生态环境保护条例》等十五项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1b6107ae8db94c3ab6f9dfca03226468",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "014177de3adc4b68ab2753a43842b5ce",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1e12a3e8275647b7848f5aa966421042",
+   "title": "关于《〈福建省生态环境保护条例〉等十五项地方性法规修正草案》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "福建省生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

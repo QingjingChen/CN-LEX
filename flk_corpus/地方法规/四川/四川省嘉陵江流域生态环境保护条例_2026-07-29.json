@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54ab801a03d455bf13c42",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/99a91ae282e54748b28e21b4b8876c83.docx",
+  "ossWordOfdPath": "prod/20260729/99a91ae282e54748b28e21b4b8876c83.ofd",
+  "ossWordOfdSize": 272296,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d455bf13c42",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f0e7b019406eb633624e9",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2024-12-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e581772017e8f0dd2971ef3",
+   "title": "四川省嘉陵江流域生态环境保护条例",
+   "gbrq": "2021-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6faee0983bcd4d6a8b338333c2459c94",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第113号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8980bba791340e1ace169fdc1e97828",
+   "title": "关于修改《四川省赤水河流域保护条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7704aad8fbf045d4b907e678c30c8f62",
+   "title": "关于《〈四川省赤水河流域保护条例〉等四件地方性法规（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "65a1c7e658aa48d39753547a5069057c",
+   "title": "关于《〈四川省赤水河流域保护条例〉等四件地方性法规（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省嘉陵江流域生态环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

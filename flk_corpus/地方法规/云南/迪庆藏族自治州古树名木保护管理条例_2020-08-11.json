@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808174a08f0e0174a0bf1d5a00e3",
+ "ossFile": {
+  "ossWordPath": "prod/20200811/8f0211b9c5644c45b82ec8108640657a.docx",
+  "ossWordOfdPath": "prod/20200811/8f0211b9c5644c45b82ec8108640657a.ofd",
+  "ossWordOfdSize": 135262,
+  "ossPdfPath": "prod/20200811/8c82c3aa271848dd99f1bb232e6329d7.pdf",
+  "ossPdfOfdPath": "prod/20200811/8c82c3aa271848dd99f1bb232e6329d7.ofd",
+  "ossPdfOfdSize": 216911
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018c3e17ea5202ce",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3e1813b3037d",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3e1825ca0380",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3e17ffc0037c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c3e1838170385",
+   "title": "云常备（2020）48号迪庆藏族自治州古树名木保护管理条例",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "迪庆藏族自治州人大常务委员会",
+ "gbrq": "2020-08-11",
+ "sxrq": "2021-01-01",
+ "title": "迪庆藏族自治州古树名木保护管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808081736bb19d017434bed2eb000a",
+ "ossFile": {
+  "ossWordPath": "prod/20190731/ea288037df1f499696a4d7cf7e9a1123.doc",
+  "ossWordOfdPath": "prod/20190731/ea288037df1f499696a4d7cf7e9a1123.ofd",
+  "ossWordOfdSize": 167575,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "98238fb5d73f457ea456e9f0e4371994",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省农业机械管理条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019400cb316c7f8f",
+   "title": "陕西省实施《中华人民共和国残疾人保障法》办法",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736bb19d017434bed2eb000a",
+   "title": "陕西省实施《中华人民共和国残疾人保障法》办法",
+   "gbrq": "2019-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128374f3c76ce",
+   "title": "陕西省实施《中华人民共和国残疾人保障法》办法",
+   "gbrq": "2012-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817f9062c8017fce53137c187f",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fce53302c2d03",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f48d8de017fce5328cd2d01",
+   "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2019-07-31",
+ "sxrq": "2019-07-31",
+ "title": "陕西省实施《中华人民共和国残疾人保障法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

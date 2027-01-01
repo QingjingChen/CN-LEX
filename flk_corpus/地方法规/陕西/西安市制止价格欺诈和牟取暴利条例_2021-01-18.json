@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff808181927f09310193e1bee1b27e6e",
+ "ossFile": {
+  "ossWordPath": "prod/20210118/b74ed6dbe713464bb9e42a9e921de740.docx",
+  "ossWordOfdPath": "prod/20210118/b74ed6dbe713464bb9e42a9e921de740.ofd",
+  "ossWordOfdSize": 136101,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c84b37e312c647f58af16f45654bfb11",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市制止价格欺诈和牟取暴利条例》等8部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818186024df301860c4de42f49ab",
+   "title": "西安市制止价格欺诈和牟取暴利条例",
+   "gbrq": "2022-09-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193e1bee1b27e6e",
+   "title": "西安市制止价格欺诈和牟取暴利条例",
+   "gbrq": "2021-01-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817f3b2e8d017f79bc28235cf1",
+   "title": "西安市制止价格欺诈和牟取暴利条例",
+   "gbrq": "2017-05-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612849fbb608e8",
+   "title": "西安市制止价格欺诈和牟取暴利条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193fb9808567f30",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fb966ade7da4",
+   "title": "西安市人民代表大会常务委员会关于修改《西安市保护消费者合法权益条例》等65部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb97f07a7f26",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193fb97fc5c7f29",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fb97f6197e5f",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193fb9810c77e6e",
+   "title": "《西安市人民代表大会常务委员会关于修改〈西安市保护消费者合法权益条例〉等65部地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "西安市人民代表大会常务委员会",
+ "gbrq": "2021-01-18",
+ "sxrq": "2021-01-18",
+ "title": "西安市制止价格欺诈和牟取暴利条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

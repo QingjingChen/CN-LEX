@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff808081752b7d430175dfe1809d132c",
+ "ossFile": {
+  "ossWordPath": "prod/20201105/43a671704b834ef0bc437083b1bc4f12.docx",
+  "ossWordOfdPath": "prod/20201105/43a671704b834ef0bc437083b1bc4f12.ofd",
+  "ossWordOfdSize": 199180,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8015c2bccca7487cb3ea79e866197704",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区排水条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a760efcd47c7f",
+   "title": "深圳经济特区排水条例",
+   "gbrq": "2025-11-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081752b7d430175dfe1809d132c",
+   "title": "深圳经济特区排水条例",
+   "gbrq": "2020-11-05",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2020-11-05",
+ "sxrq": "2021-01-01",
+ "title": "深圳经济特区排水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

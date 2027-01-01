@@ -1,0 +1,83 @@
+{
+ "bbbs": "2c90e5b9617a3e490161d5c16a290a1e",
+ "ossFile": {
+  "ossWordPath": "prod/20170818/fced9abe7dd740b7b68c20415abe7e73.docx",
+  "ossWordOfdPath": "prod/20170818/fced9abe7dd740b7b68c20415abe7e73.ofd",
+  "ossWordOfdSize": 116515,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "2c90e5b9617a3e490161d5c16a290a1e",
+   "title": "吉林市中小学校校园校舍管理条例",
+   "gbrq": "2017-08-18",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818190734f1d019101e7ffdb731c",
+   "title": "吉林市中小学校校园校舍管理条例",
+   "gbrq": "2010-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288e970944eb",
+   "title": "吉林市中小学校校园校舍管理条例",
+   "gbrq": "2001-03-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a46390191a11300a66a4e",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191a112ea136a47",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf00191a113068373ab",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b0191a112fa5a6bf9",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a46390191a1130d4c6a53",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林市人民代表大会常务委员会",
+ "gbrq": "2017-08-18",
+ "sxrq": "2017-10-01",
+ "title": "吉林市中小学校校园校舍管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081819ff541ea01a06531428c1c50",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/1786bdc493bd4b60a609befaee8c1395.docx",
+  "ossWordOfdPath": "prod/20260731/1786bdc493bd4b60a609befaee8c1395.ofd",
+  "ossWordOfdSize": 209366,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06531428c1c50",
+   "title": "浙江省土壤污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24e05b018c6c3eadc55192",
+   "title": "浙江省土壤污染防治条例",
+   "gbrq": "2023-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "eb3479a468df49eab456104047313950",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "67b08fe64ff3425a8ed6c1d87104a77e",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0cb1a169353f4970840ca360dcea5b0f",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省土壤污染防治条例》等三件地方性法规的决定（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "浙江省土壤污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

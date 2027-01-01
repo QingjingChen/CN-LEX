@@ -1,0 +1,110 @@
+{
+ "bbbs": "ff80818179faa403017a18b221691718",
+ "ossFile": {
+  "ossWordPath": "prod/20210531/2509b349ea9d4574b0f3adb348e6a8ca.docx",
+  "ossWordOfdPath": "prod/20210531/2509b349ea9d4574b0f3adb348e6a8ca.ofd",
+  "ossWordOfdSize": 151938,
+  "ossPdfPath": "prod/20210531/45a33e09d59b4eacafd5c5b2c98b0723.pdf",
+  "ossPdfOfdPath": "prod/20210531/45a33e09d59b4eacafd5c5b2c98b0723.ofd",
+  "ossPdfOfdSize": 2932635
+ },
+ "xgwj": [
+  {
+   "bbbs": "fcffa12683a14528b6f16ba315d87f12",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市太河水库饮用水源地保护管理条例》《淄博市田庄水库保护管理条例》《淄博市萌山水库保护管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0236e7fce59c7",
+   "title": "淄博市田庄水库保护管理条例",
+   "gbrq": "2026-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818179faa403017a18b221691718",
+   "title": "淄博市田庄水库保护管理条例",
+   "gbrq": "2021-05-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec0ac4763086f",
+   "title": "淄博市田庄水库保护管理条例",
+   "gbrq": "2018-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d4a7f213b0",
+   "title": "淄博市田庄水库保护管理条例",
+   "gbrq": "2010-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a33ce48017a3d886ab209b2",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a3d886c5e09d4",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市田庄水库保护管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865eebab0186d8aad1e922f8",
+   "title": "淄博市人民代表大会常务委员会关于修改《淄博市田庄水库保护管理条例》等四件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a33ce48017a3d88120c099f",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市人民代表大会常务委员会关于修改〈淄博市田庄水库保护管理条例〉等四件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a337031017a3d88669a09ca",
+   "title": "关于《〈淄博市田庄水库保护管理条例〉等七件地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a3d88162409e8",
+   "title": "淄博市人大法制委员会关于《〈淄博市田庄水库保护管理条例〉等四件地方性法规修正案（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a334130017a3d8813ca09e4",
+   "title": "淄博市人大法制委员会关于《〈淄博市田庄水库保护管理条例〉等七件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2021-05-31",
+ "sxrq": "2021-05-31",
+ "title": "淄博市田庄水库保护管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

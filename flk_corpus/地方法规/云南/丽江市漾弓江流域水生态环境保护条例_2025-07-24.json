@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff808181987f0d790198981dfd7b0bdc",
+ "ossFile": {
+  "ossWordPath": "prod/20250724/312af2c91d0b44bdbd84496e7a42b5b0.docx",
+  "ossWordOfdPath": "prod/20250724/312af2c91d0b44bdbd84496e7a42b5b0.ofd",
+  "ossWordOfdSize": 127422,
+  "ossPdfPath": "prod/20250724/f9e2a5af00014294976e1676a9e1e785.pdf",
+  "ossPdfOfdPath": "prod/20250724/f9e2a5af00014294976e1676a9e1e785.ofd",
+  "ossPdfOfdSize": 604897
+ },
+ "xgwj": [
+  {
+   "bbbs": "87b1aa0668ff459d8c433fffefbe6b23",
+   "title": "丽江市人民代表大会常务委员会关于修改《丽江市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a2a1c6aebf42b4",
+   "title": "丽江市漾弓江流域水生态环境保护条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181987f0d790198981dfd7b0bdc",
+   "title": "丽江市漾弓江流域水生态环境保护条例",
+   "gbrq": "2025-07-24",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181987921230198d0d34f520c90",
+   "title": "丽江市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d0d2fd970c99",
+   "title": "云南省人民代表大会常务委员会关于批准《丽江市漾弓江流域水生态环境保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d0d3272f0c89",
+   "title": "关于《丽江市漾弓江流域水生态环境保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d0d312e70c86",
+   "title": "丽江市人民代表大会法制委员会关于《丽江市漾弓江流域水生态环境保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198794ccd0198d0d365500ca5",
+   "title": "云南省人民代表大会法制委员会关于《丽江市漾弓江流域水生态环境保护条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181987921230198d0d37ada0c98",
+   "title": "丽江市人民代表大会常务委员会农业农村工作委员会关于《丽江市漾弓江流域水生态环境保护条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丽江市人民代表大会常务委员会",
+ "gbrq": "2025-07-24",
+ "sxrq": "2025-10-01",
+ "title": "丽江市漾弓江流域水生态环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

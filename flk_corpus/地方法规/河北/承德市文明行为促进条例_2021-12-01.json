@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817e008c43017e052947d10ca1",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/fb0c1bed6097452cbef6195cb0809aa5.doc",
+  "ossWordOfdPath": "prod/20211201/fb0c1bed6097452cbef6195cb0809aa5.ofd",
+  "ossWordOfdSize": 189107,
+  "ossPdfPath": "prod/20211201/4f11a29f5f0f4c25a690272269cddaa4.pdf",
+  "ossPdfOfdPath": "prod/20211201/4f11a29f5f0f4c25a690272269cddaa4.ofd",
+  "ossPdfOfdSize": 19953672
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817dea9c18017e3915d17c1575",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3915b34c47d5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e3915c2a21571",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e3915bccb47d6",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "承德市人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2022-01-01",
+ "title": "承德市文明行为促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80808177e75f88017842d9f0535ad7",
+ "ossFile": {
+  "ossWordPath": "prod/20201021/74a712641d354aa6a6929c47cf694e95.docx",
+  "ossWordOfdPath": "prod/20201021/74a712641d354aa6a6929c47cf694e95.ofd",
+  "ossWordOfdSize": 124461,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817edd5786017efcb328502797",
+   "title": "《贵州省政府数据共享开放条例》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017efcb336f9279a",
+   "title": "关于《贵州省政府数据共享开放条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017efcb30d992ada",
+   "title": "关于《贵州省政府数据共享开放条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed766ea017efcb2fccb2b63",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省政府数据共享开放条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817edd5786017efcb315342793",
+   "title": "贵州省人民代表大会法制委员会关于《贵州省政府数据共享开放条例（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2020-10-21",
+ "sxrq": "2020-12-01",
+ "title": "贵州省政府数据共享开放条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

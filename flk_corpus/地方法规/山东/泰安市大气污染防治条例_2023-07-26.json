@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f12760194ed8514e84411",
+ "ossFile": {
+  "ossWordPath": "prod/20230726/afb4c031cf5f436abdae344745a917ea.docx",
+  "ossWordOfdPath": "prod/20230726/afb4c031cf5f436abdae344745a917ea.ofd",
+  "ossWordOfdSize": 181798,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "21963605fea4441d8c3b889da1806a77",
+   "title": "泰安市人民代表大会常务委员会关于修改《泰安市文明行为促进条例》《泰安市生活垃圾分类管理条例》《泰安市大气污染防治条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a023f854047d3b",
+   "title": "泰安市大气污染防治条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f12760194ed8514e84411",
+   "title": "泰安市大气污染防治条例",
+   "gbrq": "2023-07-26",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a57fecb790e25",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fe94ea0e19",
+   "title": "山东省人民代表大会常务委员会关于批准《泰安市大气污染防治条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fee2020e31",
+   "title": "关于《泰安市大气污染防治条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fee77e0e37",
+   "title": "泰安市人大法制委员会关于《泰安市大气污染防治条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a57fe8de10e13",
+   "title": "泰安市人大法制委员会关于《泰安市大气污染防治条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泰安市人民代表大会常务委员会",
+ "gbrq": "2023-07-26",
+ "sxrq": "2023-09-01",
+ "title": "泰安市大气污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

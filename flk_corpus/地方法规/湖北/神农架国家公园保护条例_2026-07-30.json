@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081819ff541ea01a040dc70db52a1",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/28e7e5513f3d4cc2846a2ef4cf7c0172.docx",
+  "ossWordOfdPath": "prod/20260730/28e7e5513f3d4cc2846a2ef4cf7c0172.ofd",
+  "ossWordOfdSize": 201492,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040dc70db52a1",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816facb59c016fb246165c08a6",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2019-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f534e72cc",
+   "title": "神农架国家公园保护条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "8ee0526e9a6548db8db2957c5e8c6e39",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5f58b5fc8c9e482db32162dc6a0f6252",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b8bc6badc9c145a9a9646cfd18aa8346",
+   "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ad623f4946324bd6a07469669f8e34cd",
+   "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c59ea55b2fe5430a8a3c03a346472a4d",
+   "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "72eb587c223244bd937d5f7e3231c3b9",
+   "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "神农架国家公园保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

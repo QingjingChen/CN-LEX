@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081817bf35874017c1091ef981f6e",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/994b97dabfc04a3694de7cf7cff5545c.docx",
+  "ossWordOfdPath": "prod/20210406/994b97dabfc04a3694de7cf7cff5545c.ofd",
+  "ossWordOfdSize": 111441,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "f6e12be5065e44eca8f0f0515e3775ba",
+   "title": "唐山市人民代表大会常务委员会关于修改《唐山市生态环境保护条例》等四部法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a27db59db03a9f",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2026-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bf35874017c1091ef981f6e",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eda83b1156229",
+   "title": "唐山市大气污染防治若干规定",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7c2e4017c30891c925074",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c308924f35040",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c30891487506d",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c30891f725078",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c3089172c5071",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "唐山市人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-04-06",
+ "title": "唐山市大气污染防治若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

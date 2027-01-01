@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5bb6200722a0164882eac9002eb",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/e8fd254106164e0ea0314c2b561a286b.docx",
+  "ossWordOfdPath": "prod/19700101/e8fd254106164e0ea0314c2b561a286b.ofd",
+  "ossWordOfdSize": 80920,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "499ad222c87a4b8691a9d2c119fc4a43",
+   "title": "北京市人民代表大会常务委员会关于修改《北京市大气污染防治条例》等十四部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a283378c3e255d",
+   "title": "北京经济技术开发区条例",
+   "gbrq": "2026-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb6200722a0164882eac9002eb",
+   "title": "北京经济技术开发区条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "北京经济技术开发区条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

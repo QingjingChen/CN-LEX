@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181844230ec018560964d9d7061",
+ "ossFile": {
+  "ossWordPath": "prod/20221121/c1caca1fa7d7498bb95123571d27f48a.doc",
+  "ossWordOfdPath": "prod/20221121/c1caca1fa7d7498bb95123571d27f48a.ofd",
+  "ossWordOfdSize": 166037,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ae5d1e289c614ad5b92cafec08beeaa0",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760194d9fdc30f622b",
+   "title": "安徽省实施《中华人民共和国土壤污染防治法》办法",
+   "gbrq": "2024-12-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec018560964d9d7061",
+   "title": "安徽省实施《中华人民共和国土壤污染防治法》办法",
+   "gbrq": "2022-11-21",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181859482c501859617f46400de",
+   "title": "公告81",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c5018596179ff500cf",
+   "title": "关于《安徽省实施〈中华人民共和国土壤污染防治法〉办法（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859617b64c00d3",
+   "title": "关于安徽省实施《中华人民共和国土壤污染防治法》办法修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c50185961784e200cc",
+   "title": "关于《安徽省实施〈中华人民共和国土壤污染防治法〉办法（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859617cc8100ca",
+   "title": "关于《安徽省实施〈中华人民共和国土壤污染防治法〉办法（草案）》审查意见的汇报",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2022-11-21",
+ "sxrq": "2023-01-01",
+ "title": "安徽省实施《中华人民共和国土壤污染防治法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

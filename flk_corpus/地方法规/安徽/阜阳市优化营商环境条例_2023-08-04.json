@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818a1cb3c3018a203f471c07a9",
+ "ossFile": {
+  "ossWordPath": "prod/20230804/130eb8982401491f9d41a7a5db39f075.docx",
+  "ossWordOfdPath": "prod/20230804/130eb8982401491f9d41a7a5db39f075.ofd",
+  "ossWordOfdSize": 173257,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018a5e2919730e6e",
+   "title": "阜阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018a5e28fbea0f46",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018a5e290c7c0eed",
+   "title": "关于《阜阳市优化营商环境条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a5e2904490e6a",
+   "title": "关于《阜阳市优化营商环境条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018a5e29206a0e6f",
+   "title": "关于《阜阳市优化营商环境条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "阜阳市人民代表大会常务委员会",
+ "gbrq": "2023-08-04",
+ "sxrq": "2023-09-01",
+ "title": "阜阳市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

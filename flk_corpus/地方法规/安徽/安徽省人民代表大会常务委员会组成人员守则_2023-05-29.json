@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff80818188d322d50188dce578ea3239",
+ "ossFile": {
+  "ossWordPath": "prod/20230529/0b4af05f78da43c6b36d9fe98af83bac.docx",
+  "ossWordOfdPath": "prod/20230529/0b4af05f78da43c6b36d9fe98af83bac.ofd",
+  "ossWordOfdSize": 110785,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818188d322d50188dce578ea3239",
+   "title": "安徽省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2023-05-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a0164c49f03eb0507",
+   "title": "安徽省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2017-11-17",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128884d1c3f8d",
+   "title": "安徽省人民代表大会常务委员会组成人员守则",
+   "gbrq": "2014-07-21",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c018a160db773318b",
+   "title": "公告2",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a160d89c41f04",
+   "title": "关于《安徽省人民代表大会常务委员会组成人员守则（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d56018a160d75aa1f01",
+   "title": "组成人员守则（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2023-05-29",
+ "sxrq": "2023-07-01",
+ "title": "安徽省人民代表大会常务委员会组成人员守则",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

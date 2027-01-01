@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282f465772bc",
+ "ossFile": {
+  "ossWordPath": "prod/20171130/919ef7022d4d40c2b25f78d86cf9251b.docx",
+  "ossWordOfdPath": "prod/20171130/919ef7022d4d40c2b25f78d86cf9251b.ofd",
+  "ossWordOfdSize": 219585,
+  "ossPdfPath": "prod/20171130/f7768a2f7e124ddb8065c3379b288fdc.pdf",
+  "ossPdfOfdPath": "prod/20171130/f7768a2f7e124ddb8065c3379b288fdc.ofd",
+  "ossPdfOfdSize": 987543
+ },
+ "xgwj": [
+  {
+   "bbbs": "3e56ffb1eecc48d08fe74a498ab607b5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d9acb03608ef",
+   "title": "江西省特种设备安全条例",
+   "gbrq": "2019-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f465772bc",
+   "title": "江西省特种设备安全条例",
+   "gbrq": "2017-11-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286ac87c2951",
+   "title": "江西省特种设备安全监察条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2017-11-30",
+ "sxrq": "2018-03-01",
+ "title": "江西省特种设备安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

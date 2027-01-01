@@ -1,0 +1,42 @@
+{
+ "bbbs": "4028abcc612777930161281346de53d2",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/37e11edb3fab4536b64a4bdcbb8453e9.docx",
+  "ossWordOfdPath": "prod/19700101/37e11edb3fab4536b64a4bdcbb8453e9.ofd",
+  "ossWordOfdSize": 147002,
+  "ossPdfPath": "prod/19700101/c680de45d36844f191c6d29dec08ed45.pdf",
+  "ossPdfOfdPath": "prod/19700101/c680de45d36844f191c6d29dec08ed45.ofd",
+  "ossPdfOfdSize": 5904152
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a15360dec634b6",
+   "title": "河北省地下水管理条例",
+   "gbrq": "2026-09-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb688822730168a71023330861",
+   "title": "河北省地下水管理条例",
+   "gbrq": "2018-09-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281346de53d2",
+   "title": "河北省地下水管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "河北省地下水管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

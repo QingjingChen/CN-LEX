@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127fbd7003cc9",
+ "ossFile": {
+  "ossWordPath": "prod/19961213/fda974494eee47c19f67bf3bf7cb5392.docx",
+  "ossWordOfdPath": "prod/19961213/fda974494eee47c19f67bf3bf7cb5392.ofd",
+  "ossWordOfdSize": 42249,
+  "ossPdfPath": "prod/19961213/76ba14ed17f04ef49e7a717045f50645.pdf",
+  "ossPdfOfdPath": "prod/19961213/76ba14ed17f04ef49e7a717045f50645.ofd",
+  "ossPdfOfdSize": 646508
+ },
+ "xgwj": [
+  {
+   "bbbs": "59af68a8bcf0458ab28a2ed93fa3d26e",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省规章设定罚款限额规定》等二件法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182257d32018272b156915c6d",
+   "title": "海南省规章设定罚款限额规定",
+   "gbrq": "2022-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127fbd7003cc9",
+   "title": "海南省规章设定罚款限额规定",
+   "gbrq": "1996-12-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "1996-12-13",
+ "sxrq": "1996-12-13",
+ "title": "海南省规章设定罚款限额规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,81 @@
+{
+ "bbbs": "ff8081818c24df58018c5d2c313532d3",
+ "ossFile": {
+  "ossWordPath": "prod/20231123/fc863a76ac9f4c56b76bdd5eb39c539e.docx",
+  "ossWordOfdPath": "prod/20231123/fc863a76ac9f4c56b76bdd5eb39c539e.ofd",
+  "ossWordOfdSize": 179329,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24df58018c5d2c313532d3",
+   "title": "广东省公路条例",
+   "gbrq": "2023-11-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80818181669d24018170a45ad04c89",
+   "title": "广东省公路条例",
+   "gbrq": "2022-06-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817cbae2b2017cbfa1683d10fd",
+   "title": "广东省公路条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612858307c1784",
+   "title": "广东省公路条例",
+   "gbrq": "2014-11-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c9fa4a210264d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018ce9e114c940f3",
+   "title": "广东省人民代表大会常务委员会关于修改《广东省河道采砂管理条例》等六项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018c9fa4b75f264f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018c9fa4cb3b0318",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2023-11-23",
+ "sxrq": "2023-11-23",
+ "title": "广东省公路条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

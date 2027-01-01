@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818b287dfc018b45cc82760af5",
+ "ossFile": {
+  "ossWordPath": "prod/20231012/31f8bb49a54745429a76e48a7a97d775.docx",
+  "ossWordOfdPath": "prod/20231012/31f8bb49a54745429a76e48a7a97d775.ofd",
+  "ossWordOfdSize": 194338,
+  "ossPdfPath": "prod/20231012/bf518677cb2e4d398d6d315d4dd1e953.pdf",
+  "ossPdfOfdPath": "prod/20231012/bf518677cb2e4d398d6d315d4dd1e953.ofd",
+  "ossPdfOfdSize": 1739549
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018bac86fa664419",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018bac86a0e1440f",
+   "title": "关于批准《廊坊市公共卫生服务促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bac86cf531bcc",
+   "title": "关于制定《廊坊市公共卫生服务促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bac86ba5a1bcb",
+   "title": "关于《廊坊市公共卫生服务促进条例》审查意见的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "廊坊市人民代表大会常务委员会",
+ "gbrq": "2023-10-12",
+ "sxrq": "2023-12-01",
+ "title": "廊坊市公共卫生服务促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127cddfa50de1",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/4403b7f6c2c747fd8fcc43de4eeb98b0.docx",
+  "ossWordOfdPath": "prod/19700101/4403b7f6c2c747fd8fcc43de4eeb98b0.ofd",
+  "ossWordOfdSize": 66641,
+  "ossPdfPath": "prod/19700101/37bca41f73f34353bd78789bcba424bd.PDF",
+  "ossPdfOfdPath": "prod/19700101/37bca41f73f34353bd78789bcba424bd.ofd",
+  "ossPdfOfdSize": 1082213
+ },
+ "xgwj": [
+  {
+   "bbbs": "5a5e16013f6e4c4d907e2df5a60748a4",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省水资源管理条例》等二十件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01953c1e0b334855",
+   "title": "江苏省人民代表大会常务委员会关于加强人民法院执行工作的决定",
+   "gbrq": "2025-01-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127cddfa50de1",
+   "title": "江苏省人民代表大会常务委员会关于加强人民法院执行工作的决定",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "江苏省人民代表大会常务委员会关于加强人民法院执行工作的决定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff808081713927d1017185fdbad65e9d",
+ "ossFile": {
+  "ossWordPath": "prod/20200410/e893f31e869c4f439ab2488ef5993d96.docx",
+  "ossWordOfdPath": "prod/20200410/e893f31e869c4f439ab2488ef5993d96.ofd",
+  "ossWordOfdSize": 160748,
+  "ossPdfPath": "prod/20200410/304988d79d7e40edade4fe95d3fedcdf.pdf",
+  "ossPdfOfdPath": "prod/20200410/304988d79d7e40edade4fe95d3fedcdf.ofd",
+  "ossPdfOfdSize": 235766
+ },
+ "xgwj": [
+  {
+   "bbbs": "3a7430d6fb944d1db0f57acba22748be",
+   "title": "铜陵市人民代表大会常务委员会关于修改《铜陵市生活垃圾分类管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a08a419045379a",
+   "title": "铜陵市生活垃圾分类管理条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c296200187efe1868274b9",
+   "title": "铜陵市生活垃圾分类管理条例",
+   "gbrq": "2023-04-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081713927d1017185fdbad65e9d",
+   "title": "铜陵市生活垃圾分类管理条例",
+   "gbrq": "2020-04-10",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e8b2018c0068e6ea79ad",
+   "title": "铜陵市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c00695da47931",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c006984847936",
+   "title": "关于《铜陵市生活垃圾分类管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018c0069387c792d",
+   "title": "关于《铜陵市生活垃圾分类管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018c0069a22879b8",
+   "title": "关于《铜陵市生活垃圾分类管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "铜陵市人民代表大会常务委员会",
+ "gbrq": "2020-04-10",
+ "sxrq": "2020-06-01",
+ "title": "铜陵市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

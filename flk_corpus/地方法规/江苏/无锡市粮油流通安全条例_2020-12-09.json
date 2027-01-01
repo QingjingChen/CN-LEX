@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff80808175265dd40176d558a1274bec",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/56b7ff534ae94d0e8d2468f28cb08433.doc",
+  "ossWordOfdPath": "prod/20201209/56b7ff534ae94d0e8d2468f28cb08433.ofd",
+  "ossWordOfdSize": 152633,
+  "ossPdfPath": "prod/20201209/e07465c0e0e24b61b198b76d30db6d06.PDF",
+  "ossPdfOfdPath": "prod/20201209/e07465c0e0e24b61b198b76d30db6d06.ofd",
+  "ossPdfOfdSize": 7335373
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72aa4019a52ad49d022d6",
+   "title": "无锡市粮油流通安全条例",
+   "gbrq": "2025-10-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808175265dd40176d558a1274bec",
+   "title": "无锡市粮油流通安全条例",
+   "gbrq": "2020-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c6a4bc0773",
+   "title": "无锡市粮油流通安全条例",
+   "gbrq": "2015-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d37ea0cc93fd2",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市社会医疗机构管理条例》《无锡市粮油流通安全条例》的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37e9ea604845",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市社会医疗机构管理条例》《无锡市粮油流通安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d37ea179c3fd3",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市社会医疗机构管理条例》《无锡市粮油流通安全条例》的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d37ea25e3484c",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市社会医疗机构管理条例》《无锡市粮油流通安全条例》的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d37ea02123fce",
+   "title": "无锡市人民代表大会常务委员会关于修改《无锡市社会医疗机构管理条例》《无锡市粮油流通安全条例》的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "无锡市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-01-01",
+ "title": "无锡市粮油流通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

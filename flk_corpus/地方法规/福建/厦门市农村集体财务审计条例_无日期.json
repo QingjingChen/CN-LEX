@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612802d4f34474",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/2b1127e8b1494dbcafb574369719b402.docx",
+  "ossWordOfdPath": "prod/19700101/2b1127e8b1494dbcafb574369719b402.ofd",
+  "ossWordOfdSize": 126187,
+  "ossPdfPath": "prod/19700101/00bf8b2f48ec42328e39cd72bad8e94b.pdf",
+  "ossPdfOfdPath": "prod/19700101/00bf8b2f48ec42328e39cd72bad8e94b.ofd",
+  "ossPdfOfdSize": 282192
+ },
+ "xgwj": [
+  {
+   "bbbs": "8fe5cc3c0a09472a85fe370dcefe0724",
+   "title": "厦门市人民代表大会常务委员会关于修改《厦门市农村集体财务审计条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818e750883018f0a54a7dc4f80",
+   "title": "厦门市农村集体财务审计条例",
+   "gbrq": "2024-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612802d4f34474",
+   "title": "厦门市农村集体财务审计条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "厦门市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "厦门市农村集体财务审计条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

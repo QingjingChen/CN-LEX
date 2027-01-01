@@ -1,0 +1,61 @@
+{
+ "bbbs": "5d7167f32e124ed4b3cce92837291342",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/34419eea893e4161a351fdab2a04af3c.docx",
+  "ossWordOfdPath": "prod/20250402/34419eea893e4161a351fdab2a04af3c.ofd",
+  "ossWordOfdSize": 105696,
+  "ossPdfPath": "prod/20250402/cadbcc37ea7b4d4faf51af052b7896b0.pdf",
+  "ossPdfOfdPath": "prod/20250402/cadbcc37ea7b4d4faf51af052b7896b0.ofd",
+  "ossPdfOfdSize": 206285
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019670da314d086f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019670da439e0873",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市人民代表大会关于修改〈龙岩市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019670da568608c8",
+   "title": "关于《龙岩市人民代表大会关于修改〈龙岩市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019670da68d308cd",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128038fac453c",
+   "title": "龙岩市人民代表大会及其常务委员会立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "龙岩市人民代表大会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-04-02",
+ "title": "龙岩市人民代表大会关于修改《龙岩市人民代表大会及其常务委员会立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

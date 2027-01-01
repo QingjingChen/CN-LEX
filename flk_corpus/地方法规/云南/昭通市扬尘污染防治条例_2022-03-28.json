@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081817fd9859b018027480e746890",
+ "ossFile": {
+  "ossWordPath": "prod/20220328/5400e63c15fb4acea1f97104ee81dc54.docx",
+  "ossWordOfdPath": "prod/20220328/5400e63c15fb4acea1f97104ee81dc54.ofd",
+  "ossWordOfdSize": 140148,
+  "ossPdfPath": "prod/20220328/e5870f5627964b308b1fce3eda89cdc9.pdf",
+  "ossPdfOfdPath": "prod/20220328/e5870f5627964b308b1fce3eda89cdc9.ofd",
+  "ossPdfOfdSize": 295932
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c49e2212edd4186b48e94c36de122bc",
+   "title": "昭通市人民代表大会常务委员会关于修改《昭通市城市管理条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2ba2227d64bfc",
+   "title": "昭通市扬尘污染防治条例",
+   "gbrq": "2026-12-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817fd9859b018027480e746890",
+   "title": "昭通市扬尘污染防治条例",
+   "gbrq": "2022-03-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181802d285301803b6ea072011f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803b6e670f011f",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803b6e8fad0120",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d285301803b6ea6840122",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昭通市人民代表大会常务委员会",
+ "gbrq": "2022-03-28",
+ "sxrq": "2022-06-01",
+ "title": "昭通市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

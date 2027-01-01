@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a22bcb4901a29676c5497f1c",
+ "ossFile": {
+  "ossWordPath": "prod/20261127/2a21c86984bf4f859dadfab2d74c78a2.docx",
+  "ossWordOfdPath": "prod/20261127/2a21c86984bf4f859dadfab2d74c78a2.ofd",
+  "ossWordOfdSize": 143656,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bcb4901a29676c5497f1c",
+   "title": "北京市实施《中华人民共和国水法》办法",
+   "gbrq": "2026-11-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181971b897301978c389f5d37ae",
+   "title": "北京市实施《中华人民共和国水法》办法",
+   "gbrq": "2025-05-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818186024e9601862577f8770991",
+   "title": "北京市实施《中华人民共和国水法》办法",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ab046df5446a4bed880617a1962e7c7c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "74c6536570fa435d828e060fc59161e6",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "43192755506845a5ad19ac5c03ccb324",
+   "title": "修正草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "687c0420b0554f959d5230bd760847c1",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2026-11-27",
+ "sxrq": "2027-03-22",
+ "title": "北京市实施《中华人民共和国水法》办法",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

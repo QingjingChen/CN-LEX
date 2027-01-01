@@ -1,0 +1,94 @@
+{
+ "bbbs": "ff80808175265dd401769960a0091ef0",
+ "ossFile": {
+  "ossWordPath": "prod/20201209/c0fb81964fa94568a9f856d24ec0b14e.doc",
+  "ossWordOfdPath": "prod/20201209/c0fb81964fa94568a9f856d24ec0b14e.ofd",
+  "ossWordOfdSize": 129755,
+  "ossPdfPath": "prod/20201209/0768d7721a7c425681a690064821a418.pdf",
+  "ossPdfOfdPath": "prod/20201209/0768d7721a7c425681a690064821a418.ofd",
+  "ossPdfOfdSize": 442776
+ },
+ "xgwj": [
+  {
+   "bbbs": "b58b4ba547414982b0183420b98e67b0",
+   "title": "邯郸市人民代表大会常务委员会关于废止《邯郸市客运出租汽车管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80808175265dd401769960a0091ef0",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2020-12-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d430176b7694f9c4739",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2018-04-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286989d52823",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2010-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817f26b5f7017f2ad528f74854",
+   "title": "邯郸市客运出租汽车管理条例",
+   "gbrq": "2001-01-10",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181a8104b0181dbee6e271965",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dbee845620e7",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea4040181dbeeb28420ea",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181dbeec775196d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181dbee9ac92054",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2020-12-09",
+ "sxrq": "2021-01-01",
+ "title": "邯郸市客运出租汽车管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

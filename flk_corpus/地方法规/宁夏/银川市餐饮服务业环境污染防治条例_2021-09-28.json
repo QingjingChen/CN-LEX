@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff8081817c63656c017c6e3bc0361bac",
+ "ossFile": {
+  "ossWordPath": "prod/20210928/56fbc7b0a82b44afbf0b772e5dbc678d.docx",
+  "ossWordOfdPath": "prod/20210928/56fbc7b0a82b44afbf0b772e5dbc678d.ofd",
+  "ossWordOfdSize": 128349,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0ec240a718e6413bb156ef0475f86856",
+   "title": "银川市人民代表大会常务委员会关于修改《银川市全民义务植树条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736e08018dd02f3b8d1a69",
+   "title": "银川市餐饮服务业环境污染防治条例",
+   "gbrq": "2024-01-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817c63656c017c6e3bc0361bac",
+   "title": "银川市餐饮服务业环境污染防治条例",
+   "gbrq": "2021-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080817217c6df01726eedeb7a2ab0",
+   "title": "银川市餐饮服务业环境污染防治条例",
+   "gbrq": "2018-07-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c734d9f146629",
+   "title": "公告（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7c2e4017c734d985466c4",
+   "title": "修改决定（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c734d9d36662a",
+   "title": "批准决定（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c734d9ae36622",
+   "title": "说明（修改银川市学生校外就餐休息场所卫生管理条例等六件）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c734d9931661f",
+   "title": "审查情况的报告（四件）",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c734d9725661c",
+   "title": "审查意见的报告（银川市市政设施管理条例等四件）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "银川市人民代表大会常务委员会",
+ "gbrq": "2021-09-28",
+ "sxrq": "2021-09-28",
+ "title": "银川市餐饮服务业环境污染防治条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

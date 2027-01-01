@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081817dea9c18017e5c6bae881fd3",
+ "ossFile": {
+  "ossWordPath": "prod/20211221/1902275ee2304e459fcb856cd48be0ea.docx",
+  "ossWordOfdPath": "prod/20211221/1902275ee2304e459fcb856cd48be0ea.ofd",
+  "ossWordOfdSize": 69976,
+  "ossPdfPath": "prod/20211221/2b89c9f8187842c191d7e850c09493e4.pdf",
+  "ossPdfOfdPath": "prod/20211221/2b89c9f8187842c191d7e850c09493e4.ofd",
+  "ossPdfOfdSize": 198982
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e5c6bcaca5260",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c6bb8671fd6",
+   "title": "福建省人民代表大会常务委员会关于批准《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等四部地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e5c6bbf221fd8",
+   "title": "关于《漳州市人民代表大会常务委员会关于修改〈漳州市市容和环境卫生“门前三包”责任区管理若干规定〉等四部地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e5c6bd12c5263",
+   "title": "关于《福州市寿山石雕刻技艺保护规定》等五部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8080816eea6bee016f0e65e46766b2",
+   "title": "漳州市生活垃圾管理办法"
+  },
+  {
+   "bbbs": "ff808081713927d101718737fff164ad",
+   "title": "漳州市建筑垃圾管理办法"
+  },
+  {
+   "bbbs": "2c90e5b96c128b4c016dfb4f2b584fcb",
+   "title": "漳州市饮用水水源保护办法"
+  },
+  {
+   "bbbs": "2c90e5bb692e8155016998fcd9f8691e",
+   "title": "漳州市市容和环境卫生“门前三包”责任区管理若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "漳州市人民代表大会常务委员会",
+ "gbrq": "2021-12-21",
+ "sxrq": "2021-12-21",
+ "title": "漳州市人民代表大会常务委员会关于修改《漳州市市容和环境卫生“门前三包”责任区管理若干规定》等四部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

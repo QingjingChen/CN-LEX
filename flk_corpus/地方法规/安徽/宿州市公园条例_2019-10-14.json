@@ -1,0 +1,41 @@
+{
+ "bbbs": "2c90e5b96e213d25016e24dc956d0053",
+ "ossFile": {
+  "ossWordPath": "prod/20191014/ee8edf896edc40e99a47f5fde0dd5990.doc",
+  "ossWordOfdPath": "prod/20191014/ee8edf896edc40e99a47f5fde0dd5990.ofd",
+  "ossWordOfdSize": 179931,
+  "ossPdfPath": "prod/20191014/19c8fb85a629471f995ea8e3515f6646.pdf",
+  "ossPdfOfdPath": "prod/20191014/19c8fb85a629471f995ea8e3515f6646.ofd",
+  "ossPdfOfdSize": 217950
+ },
+ "xgwj": [
+  {
+   "bbbs": "c4f86afd551e4d908ceba21c508c74c1",
+   "title": "宿州市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a08534b5fb2d4f",
+   "title": "宿州市公园条例",
+   "gbrq": "2026-08-04",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5b96e213d25016e24dc956d0053",
+   "title": "宿州市公园条例",
+   "gbrq": "2019-10-14",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宿州市人民代表大会常务委员会",
+ "gbrq": "2019-10-14",
+ "sxrq": "2020-01-01",
+ "title": "宿州市公园条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

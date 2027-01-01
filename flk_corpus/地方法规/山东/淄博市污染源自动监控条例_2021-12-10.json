@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817e008c43017e0a7974612688",
+ "ossFile": {
+  "ossWordPath": "prod/20211210/49d90c7c2006419db1bc710f23d01be8.docx",
+  "ossWordOfdPath": "prod/20211210/49d90c7c2006419db1bc710f23d01be8.ofd",
+  "ossWordOfdSize": 127600,
+  "ossPdfPath": "prod/20211210/c56c5e51a386436390113f2a8cab2991.pdf",
+  "ossPdfOfdPath": "prod/20211210/c56c5e51a386436390113f2a8cab2991.ofd",
+  "ossPdfOfdSize": 2990984
+ },
+ "xgwj": [
+  {
+   "bbbs": "2baf74db27ef41b39e09b9b88dd6bb9a",
+   "title": "淄博市人民代表大会常务委员会关于废止《淄博市煤炭清洁利用监督管理条例》《淄博市污染源自动监控条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a651017e37cfc9a443ee",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e37cfe5c412c8",
+   "title": "山东省人民代表大会常务委员会关于批准《淄博市污染源自动监控条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e37cfd7fd12c2",
+   "title": "关于《淄博市污染源自动监控条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e37cfdf394519",
+   "title": "淄博市人大法制委员会关于《淄博市污染源自动监控条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淄博市人民代表大会常务委员会",
+ "gbrq": "2021-12-10",
+ "sxrq": "2022-03-01",
+ "title": "淄博市污染源自动监控条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

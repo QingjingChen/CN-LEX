@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80808177e75f880177fc6c205c1727",
+ "ossFile": {
+  "ossWordPath": "prod/20201203/8a9f3b2895c5462a883bf7e3abd3a01d.doc",
+  "ossWordOfdPath": "prod/20201203/8a9f3b2895c5462a883bf7e3abd3a01d.ofd",
+  "ossWordOfdSize": 189222,
+  "ossPdfPath": "prod/20201203/39864e0768ec41d58be9e5a132a9e3a2.pdf",
+  "ossPdfOfdPath": "prod/20201203/39864e0768ec41d58be9e5a132a9e3a2.ofd",
+  "ossPdfOfdSize": 503589
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859482c501859b0fc0b80400",
+   "title": "晋城市第七届人民代表大会常务委员会公告第10号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859b0fea460408",
+   "title": "山西省人民代表大会常务委员会关于批准《晋城市养老服务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818594800701859b0fd59e03cd",
+   "title": "关于《晋城市养老服务条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859482c501859b100069040d",
+   "title": "晋城市人民代表大会法制委员会关于《晋城市养老服务条例（草案）》《晋城市生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "晋城市人民代表大会常务委员会",
+ "gbrq": "2020-12-03",
+ "sxrq": "2021-05-01",
+ "title": "晋城市养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

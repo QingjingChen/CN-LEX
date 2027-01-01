@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff80818182257d32018261f775a92e79",
+ "ossFile": {
+  "ossWordPath": "prod/20220721/db6b1fd31b3548dcb2df16965d51412f.docx",
+  "ossWordOfdPath": "prod/20220721/db6b1fd31b3548dcb2df16965d51412f.ofd",
+  "ossWordOfdSize": 174297,
+  "ossPdfPath": "prod/20220721/488a800ada964bf88485bec5ca6b5b2e.pdf",
+  "ossPdfOfdPath": "prod/20220721/488a800ada964bf88485bec5ca6b5b2e.ofd",
+  "ossPdfOfdSize": 652880
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182257d32018261f775a92e79",
+   "title": "丹东市城乡规划条例",
+   "gbrq": "2022-07-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816fbc57c10171051c3c776ca7",
+   "title": "丹东市城乡规划条例",
+   "gbrq": "2019-08-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818234ccb501826c0455c118cb",
+   "title": "关于修改《丹东市城乡规划条例》的公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018ff1b2249c6c25",
+   "title": "丹东市人民代表大会常务委员会关于修改《丹东市城乡规划条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181826bc2d001826c03d6020048",
+   "title": "关于修改《丹东市城乡规划条例》的决定的批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c04170a006e",
+   "title": "关于修改《丹东市城乡规划条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c03f667006c",
+   "title": "关于修改《丹东市城乡规划条例》审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818268074901826c046fa10074",
+   "title": "关于修改《丹东市城乡规划条例》审查情况的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "丹东市人民代表大会常务委员会",
+ "gbrq": "2022-07-21",
+ "sxrq": "2022-07-21",
+ "title": "丹东市城乡规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

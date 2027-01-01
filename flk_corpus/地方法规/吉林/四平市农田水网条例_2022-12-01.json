@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818185e7f7ab018601636452174a",
+ "ossFile": {
+  "ossWordPath": "prod/20221201/fec1fc4862824ff4953cce2215cc86fa.doc",
+  "ossWordOfdPath": "prod/20221201/fec1fc4862824ff4953cce2215cc86fa.ofd",
+  "ossWordOfdSize": 79022,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818616df7f0186203e0d85005d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203d97da0037",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203ded3e0057",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818616df7f0186203dcaf7003d",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四平市人民代表大会常务委员会",
+ "gbrq": "2022-12-01",
+ "sxrq": "2022-12-01",
+ "title": "四平市农田水网条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

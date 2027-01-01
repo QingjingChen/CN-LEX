@@ -1,0 +1,64 @@
+{
+ "bbbs": "2c90e5b96c128b4c016dd8bb2b814a5e",
+ "ossFile": {
+  "ossWordPath": "prod/20190927/cf7c68ae25514fb380f7589107f581d3.doc",
+  "ossWordOfdPath": "prod/20190927/cf7c68ae25514fb380f7589107f581d3.ofd",
+  "ossWordOfdSize": 139636,
+  "ossPdfPath": "prod/20190927/37373c839c3948998ea3e21cd5d5d21c.pdf",
+  "ossPdfOfdPath": "prod/20190927/37373c839c3948998ea3e21cd5d5d21c.ofd",
+  "ossPdfOfdSize": 666359
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818180926a570180a806063f0cb1",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a805e6d90bd3",
+   "title": "关于《海南省大数据开发和应用条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a805bba70bcb",
+   "title": "海南省人大法制委员会关于《海南省大数据开发应用条例（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180a805ca820bcf",
+   "title": "海南省人大法制委员会关于《海南省大数据开发和应用条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180a805d9610cab",
+   "title": "海南省人大常委会财政经济工作委员会关于《海南省大数据开发和应用条例（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2019-09-27",
+ "sxrq": "2019-11-01",
+ "title": "海南省大数据开发应用条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

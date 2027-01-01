@@ -1,0 +1,67 @@
+{
+ "bbbs": "ff8081819ff54ab801a0136bf4e47fb3",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/8824627cb866407fa08e09c158dfcea5.docx",
+  "ossWordOfdPath": "prod/20260730/8824627cb866407fa08e09c158dfcea5.ofd",
+  "ossWordOfdSize": 150794,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0136bf4e47fb3",
+   "title": "吉林省湿地保护条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9617a3e49016183a1861d0096",
+   "title": "吉林省湿地保护条例",
+   "gbrq": "2017-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d37c4d12b0",
+   "title": "吉林省湿地保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "54c8b5654f2848ca83c1f0935123d604",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ed9f084cf4c24c4b9932d672d92605a7",
+   "title": "关于《吉林省湿地保护条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0b44c6e21cc5400ba82f07ed9a457b28",
+   "title": "吉林省人大法制委员会《吉林省湿地保护条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-11-01",
+ "title": "吉林省湿地保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

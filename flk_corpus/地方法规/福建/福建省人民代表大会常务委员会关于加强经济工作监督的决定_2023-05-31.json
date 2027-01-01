@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff80818188d322d50188dd2438423646",
+ "ossFile": {
+  "ossWordPath": "prod/20230531/2ea78f2da8524f85bd0de587374aa564.docx",
+  "ossWordOfdPath": "prod/20230531/2ea78f2da8524f85bd0de587374aa564.ofd",
+  "ossWordOfdSize": 122412,
+  "ossPdfPath": "prod/20230531/0dd1c84d2538481bac14ad082abf6180.pdf",
+  "ossPdfOfdPath": "prod/20230531/0dd1c84d2538481bac14ad082abf6180.ofd",
+  "ossPdfOfdSize": 229927
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7430b01893de04ceb0f9f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445401893de079bb0fa0",
+   "title": "关于《福建省人民代表大会常务委员会关于加强经济工作监督的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7430b01893de062bd0fa0",
+   "title": "关于《福建省人民代表大会常务委员会关于加强经济工作监督的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2023-05-31",
+ "sxrq": "2023-05-31",
+ "title": "福建省人民代表大会常务委员会关于加强经济工作监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081817cbae136017ccb366aee5314",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/b8ca3518d5d34ec3999f360bf8f261f6.doc",
+  "ossWordOfdPath": "prod/20210929/b8ca3518d5d34ec3999f360bf8f261f6.ofd",
+  "ossWordOfdSize": 137736,
+  "ossPdfPath": "prod/20210929/d3ac61ef19e64e9b8c5f3693c50585c6.PDF",
+  "ossPdfOfdPath": "prod/20210929/d3ac61ef19e64e9b8c5f3693c50585c6.ofd",
+  "ossPdfOfdSize": 4249170
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae136017ccb366aee5314",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161287f66543986",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c83f620921",
+   "title": "江苏省机动车维修管理条例",
+   "gbrq": "2006-01-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d1c8ff2be1066",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d1c900b950c41",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d1c8ff9161069",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d1c9003ec106b",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省河道管理条例》等二十九件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "江苏省机动车维修管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,99 @@
+{
+ "bbbs": "ff8081817cbae2b2017ccc10a1385ff4",
+ "ossFile": {
+  "ossWordPath": "prod/20210930/7779e55225ad41f5aff365307a92b7c9.doc",
+  "ossWordOfdPath": "prod/20210930/7779e55225ad41f5aff365307a92b7c9.ofd",
+  "ossWordOfdSize": 202294,
+  "ossPdfPath": "prod/20210930/83979fd4c135413294a7c80650a5d497.pdf",
+  "ossPdfOfdPath": "prod/20210930/83979fd4c135413294a7c80650a5d497.ofd",
+  "ossPdfOfdSize": 764367
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cbae2b2017ccc10a1385ff4",
+   "title": "海南省南渡江生态环境保护规定",
+   "gbrq": "2021-09-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b96214c5010162b7d9b6a12152",
+   "title": "海南省南渡江生态环境保护规定",
+   "gbrq": "2017-09-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280d8e014e02",
+   "title": "海南省南渡江生态环境保护规定",
+   "gbrq": "2006-06-05",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d04b213017d2bf8ed83264f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2bf8f5962f44",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093f2360180a6e22c210505",
+   "title": "海南省人民代表大会常务委员会关于修改《海南省生活垃圾管理条例》等六件法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2bf8e0e02f3d",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d124368017d2bf8da6e2200",
+   "title": "南渡江审查意见",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817cff4ccc017d2bf8d1562f39",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e99a7e8830448",
+   "title": "南渡江审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-09-30",
+ "sxrq": "2021-09-30",
+ "title": "海南省南渡江生态环境保护规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

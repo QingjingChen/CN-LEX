@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819c46fcc5019cad6c442f25bf",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/6a3ccc7064fb4df392ee384dd2e1aee4.docx",
+  "ossWordOfdPath": "prod/20201230/6a3ccc7064fb4df392ee384dd2e1aee4.ofd",
+  "ossWordOfdSize": 91954,
+  "ossPdfPath": "prod/20201230/0dfcec8ffac6402bb1c719da096ea9ba.pdf",
+  "ossPdfOfdPath": "prod/20201230/0dfcec8ffac6402bb1c719da096ea9ba.ofd",
+  "ossPdfOfdSize": 241626
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b01955fdf3bfb74d2",
+   "title": "上海市合同格式条款监督条例",
+   "gbrq": "2024-12-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081819c46fcc5019cad6c442f25bf",
+   "title": "上海市合同格式条款监督条例",
+   "gbrq": "2020-12-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127ed34302cf4",
+   "title": "上海市合同格式条款监督条例",
+   "gbrq": "2000-07-14",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "48509a9effc648568891b1be11064c3e",
+   "title": "上海市人民代表大会常务委员会公告〔十五届〕第六十号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9e753d3d91c4299aafb9c41caea062f",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "93881b90085f49ad8d6c04212154381f",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e15bad5a539c4dc2ad6363ff71967bf8",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市合同格式条款监督条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

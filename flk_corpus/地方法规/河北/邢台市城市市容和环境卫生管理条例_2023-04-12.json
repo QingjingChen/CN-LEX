@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80818187aa33300187b736cc582548",
+ "ossFile": {
+  "ossWordPath": "prod/20230412/f0235bba78b04879ad351bd94b2156cf.docx",
+  "ossWordOfdPath": "prod/20230412/f0235bba78b04879ad351bd94b2156cf.ofd",
+  "ossWordOfdSize": 210402,
+  "ossPdfPath": "prod/20230412/f60afff5d3d74ebfb984069c0393cf18.pdf",
+  "ossPdfOfdPath": "prod/20230412/f60afff5d3d74ebfb984069c0393cf18.ofd",
+  "ossPdfOfdSize": 4845375
+ },
+ "xgwj": [
+  {
+   "bbbs": "cf43815305464504a7fd9d5be253d5e8",
+   "title": "邢台市人民代表大会常务委员会关于修改《邢台市河道采砂管理条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a27e0f718011a6",
+   "title": "邢台市城市市容和环境卫生管理条例",
+   "gbrq": "2026-12-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187aa33300187b736cc582548",
+   "title": "邢台市城市市容和环境卫生管理条例",
+   "gbrq": "2023-04-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181865ee3360187c7a96a7b78c6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c7a9183d78ba",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c7a944b178c1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c7a931f978bd",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邢台市人民代表大会常务委员会",
+ "gbrq": "2023-04-12",
+ "sxrq": "2023-05-01",
+ "title": "邢台市城市市容和环境卫生管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

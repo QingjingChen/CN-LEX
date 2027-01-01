@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081819ff541ea01a06bb39ceb47df",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/6b3371c2d78f4fc998c128e2a4dcc941.docx",
+  "ossWordOfdPath": "prod/20260731/6b3371c2d78f4fc998c128e2a4dcc941.ofd",
+  "ossWordOfdSize": 182083,
+  "ossPdfPath": "prod/20260731/b177fb967b2b4e50b71794458008cfb5.PDF",
+  "ossPdfOfdPath": "prod/20260731/b177fb967b2b4e50b71794458008cfb5.ofd",
+  "ossPdfOfdSize": 9064642
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06bb39ceb47df",
+   "title": "江苏省机动车和非道路移动机械排气污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181857bca5e018584b065e91188",
+   "title": "江苏省机动车和非道路移动机械排气污染防治条例",
+   "gbrq": "2022-11-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a318812ab44649789dae15792f5993e7",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "108d26e4cd874cc0b3f8b175ecb7eed3",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ccb9394c221144f188eedd90bfe3e985",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2173ba04d5ae44689d97abfb7c5265e5",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4c1e0c247ae643329527e2b71a2cc4db",
+   "title": "江苏省人民代表大会常务委员会关于修改《江苏省生态环境保护条例》等二十三件地方性法规的决定审查意见报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江苏省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "江苏省机动车和非道路移动机械排气污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

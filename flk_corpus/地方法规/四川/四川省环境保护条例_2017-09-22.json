@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161288d3ebe43a4",
+ "ossFile": {
+  "ossWordPath": "prod/20170922/56d044b196524c81bdfebfadf17bec25.docx",
+  "ossWordOfdPath": "prod/20170922/56d044b196524c81bdfebfadf17bec25.ofd",
+  "ossWordOfdSize": 207914,
+  "ossPdfPath": "prod/20170922/0125f3892553477b88a0a31e5f11ef79.pdf",
+  "ossPdfOfdPath": "prod/20170922/0125f3892553477b88a0a31e5f11ef79.ofd",
+  "ossPdfOfdSize": 6349802
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "4028abcc612777930161288d3ebe43a4",
+   "title": "四川省环境保护条例",
+   "gbrq": "2017-09-22",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128867eea3e15",
+   "title": "四川省环境保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2017-09-22",
+ "sxrq": "2018-01-01",
+ "title": "四川省环境保护条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

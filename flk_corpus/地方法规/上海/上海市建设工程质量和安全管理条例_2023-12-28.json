@@ -1,0 +1,91 @@
+{
+ "bbbs": "ff8081818d736ac1018d786c32501a93",
+ "ossFile": {
+  "ossWordPath": "prod/20231228/ce7db42873ed4f76ad31bde87673f550.docx",
+  "ossWordOfdPath": "prod/20231228/ce7db42873ed4f76ad31bde87673f550.ofd",
+  "ossWordOfdSize": 187277,
+  "ossPdfPath": "prod/20231228/9489607c61744a2fab1696490a181639.pdf",
+  "ossPdfOfdPath": "prod/20231228/9489607c61744a2fab1696490a181639.ofd",
+  "ossPdfOfdSize": 824749
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d736ac1018d786c32501a93",
+   "title": "上海市建设工程质量和安全管理条例",
+   "gbrq": "2023-12-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081817a333243017a387b3b090870",
+   "title": "上海市建设工程质量和安全管理条例",
+   "gbrq": "2020-12-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ec37492bed",
+   "title": "上海市建设工程质量和安全管理条例",
+   "gbrq": "2011-12-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4464018e8d13ff8a3417",
+   "title": "上海市人民代表大会常务委员会公告〔十六届〕第二十二号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018ec6b9b1394ac1",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e8d13a34e34fd",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市养老服务条例》等12件地方性法规和废止《上海市保护和发展邮电通信规定》等6件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018e8d1411513508",
+   "title": "关于《上海市人民代表大会常务委员会关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d1425a833db",
+   "title": "上海市人民代表大会法制委员会关于《关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018e8d1439ff33dc",
+   "title": "上海市人民代表大会常务委员会法制工作委员会关于《关于修改〈上海市养老服务条例〉等12件地方性法规和废止〈上海市保护和发展邮电通信规定〉等6件地方性法规的决定（草案）》研究意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2023-12-28",
+ "sxrq": "2023-12-28",
+ "title": "上海市建设工程质量和安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

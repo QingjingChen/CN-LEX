@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f0e7b0192c2660d293c24",
+ "ossFile": {
+  "ossWordPath": "prod/20230927/5c7f4f3e48a64d1ca81fbd66ee47ba0b.docx",
+  "ossWordOfdPath": "prod/20230927/5c7f4f3e48a64d1ca81fbd66ee47ba0b.ofd",
+  "ossWordOfdSize": 194045,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192f5e356a34ef7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f5e341714e27",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市历史文化名城保护条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192f5e34b754ef1",
+   "title": "关于《潍坊市历史文化名城保护条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192f5e346ec4e2b",
+   "title": "关于《潍坊市历史文化名城保护条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2024-09-27",
+ "sxrq": "2024-11-01",
+ "title": "潍坊市历史文化名城保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

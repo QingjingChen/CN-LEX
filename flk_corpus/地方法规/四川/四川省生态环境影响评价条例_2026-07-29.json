@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a03d76ed0773f7",
+ "ossFile": {
+  "ossWordPath": "prod/20260729/b686ee4893f149f09be3b3141868a466.docx",
+  "ossWordOfdPath": "prod/20260729/b686ee4893f149f09be3b3141868a466.ofd",
+  "ossWordOfdSize": 124255,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03d76ed0773f7",
+   "title": "四川省生态环境影响评价条例",
+   "gbrq": "2026-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6a291d8f016dfbb3f0bd0469",
+   "title": "四川省《中华人民共和国环境影响评价法》实施办法",
+   "gbrq": "2019-09-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612820e9316294",
+   "title": "四川省《中华人民共和国环境影响评价法》实施办法",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "87d6135165db490a907178727c4cde98",
+   "title": "四川省第十四届人民代表大会常务委员会公告（第114号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c35e7a38012f46e7a15a14b74adbd89b",
+   "title": "关于修改和废止部分地方性法规的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8271ce5e9e3845de9e716e402c6dad71",
+   "title": "关于《四川省人民政府关于提请审议修改和废止部分地方性法规的议案》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "59cbcbf0ad844bd1adcc8cce770af871",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2026-07-29",
+ "sxrq": "2026-08-15",
+ "title": "四川省生态环境影响评价条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

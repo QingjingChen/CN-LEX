@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff80818199e72d6e019a382cbe9d4ded",
+ "ossFile": {
+  "ossWordPath": "prod/20250924/76fa5f791635488eb460e795932c41e7.docx",
+  "ossWordOfdPath": "prod/20250924/76fa5f791635488eb460e795932c41e7.ofd",
+  "ossWordOfdSize": 183863,
+  "ossPdfPath": "prod/20250924/ed01b0ff777744fab53f3693c937ef23.pdf",
+  "ossPdfOfdPath": "prod/20250924/ed01b0ff777744fab53f3693c937ef23.ofd",
+  "ossPdfOfdSize": 417298
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819a4dd06d019a52bfe69b06c3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a52bfc00506b7",
+   "title": "关于《江西省档案条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a52bfab8506b1",
+   "title": "江西省人大法制委员会关于《江西省档案条例（草案）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a52bf983c06ab",
+   "title": "江西省人大法制委员会关于《江西省档案条例（草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a4dd06d019a52bffa6506c9",
+   "title": "江西省人大教育科学文化卫生委员会关于《江西省档案条例(草案)》的审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2025-09-24",
+ "sxrq": "2026-01-01",
+ "title": "江西省档案条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

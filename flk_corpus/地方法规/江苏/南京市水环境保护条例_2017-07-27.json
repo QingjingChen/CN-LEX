@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161288c29d242c5",
+ "ossFile": {
+  "ossWordPath": "prod/20170727/551804c2e37a4d119144b8567c697ce2.doc",
+  "ossWordOfdPath": "prod/20170727/551804c2e37a4d119144b8567c697ce2.ofd",
+  "ossWordOfdSize": 221515,
+  "ossPdfPath": "prod/20170727/df154cf200734c43b7b1bc8853bb3f79.PDF",
+  "ossPdfOfdPath": "prod/20170727/df154cf200734c43b7b1bc8853bb3f79.ofd",
+  "ossPdfOfdSize": 14390959
+ },
+ "xgwj": [
+  {
+   "bbbs": "ea409aadea9b45489892e3f620460232",
+   "title": "南京市人民代表大会常务委员会关于修改《南京市水环境保护条例》等两件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0803ac8bc6ec2",
+   "title": "南京市水环境保护条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288c29d242c5",
+   "title": "南京市水环境保护条例",
+   "gbrq": "2017-07-27",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127c88cf2096b",
+   "title": "南京市水环境保护条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南京市人民代表大会常务委员会",
+ "gbrq": "2017-07-27",
+ "sxrq": "2018-01-01",
+ "title": "南京市水环境保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

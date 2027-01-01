@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181971b83ab01977c1d706a67b1",
+ "ossFile": {
+  "ossWordPath": "prod/20250402/1f9a6ac5c4b6483a97ad4dbe02180dba.docx",
+  "ossWordOfdPath": "prod/20250402/1f9a6ac5c4b6483a97ad4dbe02180dba.ofd",
+  "ossWordOfdSize": 198709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181971b83ab01977c1d706a67b1",
+   "title": "拉萨市城乡规划条例",
+   "gbrq": "2025-04-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808171e9e1810171f7791a4e2329",
+   "title": "拉萨市城乡规划条例",
+   "gbrq": "2019-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181971552b401977d395a372d2f",
+   "title": "拉萨市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001977d38af4933b3",
+   "title": "拉萨市人民代表大会常务委员会关于修改《拉萨市水利工程管理条例》等5件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401977d3902e82d21",
+   "title": "西藏自治区人民代表大会常务委员会关于批准《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b401977d392d7a2d28",
+   "title": "关于《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001977d3916f633ba",
+   "title": "西藏自治区人民代表大会法制委员会关于《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "df727fcbc95e466da2b95bd249e5e766",
+   "title": "拉萨市人民代表大会常务委员会关于报请批准《拉萨市人民代表大会常务委员会关于修改〈拉萨市水利工程管理条例〉等5件地方性法规的决定》的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "拉萨市人民代表大会常务委员会",
+ "gbrq": "2025-04-02",
+ "sxrq": "2025-04-02",
+ "title": "拉萨市城乡规划条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

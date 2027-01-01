@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081819f12cba7019f221ffeda52a1",
+ "ossFile": {
+  "ossWordPath": "prod/20080424/0cade1605f3e4c869dd97f1b81381f85.docx",
+  "ossWordOfdPath": "prod/20080424/0cade1605f3e4c869dd97f1b81381f85.ofd",
+  "ossWordOfdSize": 40716,
+  "ossPdfPath": "prod/20080424/c90e23f16a1b42e5960b400717645bc3.pdf",
+  "ossPdfOfdPath": "prod/20080424/c90e23f16a1b42e5960b400717645bc3.ofd",
+  "ossPdfOfdSize": 522915
+ },
+ "xgwj": [
+  {
+   "bbbs": "6be3760f0dfc4bd0b80d365700ffac3c",
+   "title": "上海市人民代表大会常务委员会关于对部分法律性问题的决定和地方性法规解释宣告失效的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e6a53a8efed542329bd40524b658c668",
+   "title": "上海市人民代表大会常务委员会公告〔十三届〕第一号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "667471bf837b463299e6dcb444406de3",
+   "title": "上海市人民政府关于建议上海市人民代表大会常务委员会作出《停止执行两件地方性法规中涉及有关行政事业性收费规定的决定》议案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "46f21819846f4bceb6dcc75688728c9b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2008-04-24",
+ "sxrq": "2008-04-24",
+ "title": "上海市人民代表大会常务委员会关于停止执行两件地方性法规中涉及有关行政事业性收费规定的决定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

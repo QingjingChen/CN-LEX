@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181857bbb7601858515202d123b",
+ "ossFile": {
+  "ossWordPath": "prod/20221227/fda4aef704204557a443b8a96a188aa2.doc",
+  "ossWordOfdPath": "prod/20221227/fda4aef704204557a443b8a96a188aa2.ofd",
+  "ossWordOfdSize": 114543,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181859ec4b20185c3049c493fe4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c3044b293fdb",
+   "title": "哈尔滨道路停车条例决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec1f40185c30482b93fc3",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181859ec4b20185c30465863fdf",
+   "title": "哈尔滨道路停车泊位审查结果",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "哈尔滨市人民代表大会常务委员会",
+ "gbrq": "2022-12-27",
+ "sxrq": "2023-03-01",
+ "title": "哈尔滨市城市道路机动车停车泊位管理规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

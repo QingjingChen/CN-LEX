@@ -1,0 +1,61 @@
+{
+ "bbbs": "1844ca926a974e918963042bc25f437e",
+ "ossFile": {
+  "ossWordPath": "prod/20241203/a4b90c454a254f5a9ee2d008cc52c43b.docx",
+  "ossWordOfdPath": "prod/20241203/a4b90c454a254f5a9ee2d008cc52c43b.ofd",
+  "ossWordOfdSize": 41231,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019401ef998107a8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019401efa5e5073b",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市商品交易市场管理若干规定〉等三部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a019401efab7607b5",
+   "title": "关于《天津市人民代表大会常务委员会关于废止〈天津市商品交易市场管理若干规定〉等三部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127c965860a45",
+   "title": "天津市空间发展战略规划条例"
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef985858b3a62",
+   "title": "天津经济技术开发区劳动管理规定"
+  },
+  {
+   "bbbs": "ff8080816eea6bee016ef9187ac136cb",
+   "title": "天津市商品交易市场管理若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2024-12-03",
+ "sxrq": "2024-12-03",
+ "title": "天津市人民代表大会常务委员会关于废止《天津市商品交易市场管理若干规定》等三部地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181927f127601965c7a8325195e",
+ "ossFile": {
+  "ossWordPath": "prod/20250328/ca38d9611e894fb797b0710a457db6c5.docx",
+  "ossWordOfdPath": "prod/20250328/ca38d9611e894fb797b0710a457db6c5.ofd",
+  "ossWordOfdSize": 113135,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081819667441b01967262332c09bf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967261e9c20955",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019672620e7809b7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001967261fc38095b",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b0196726245b709c1",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2025-03-28",
+ "sxrq": "2025-07-01",
+ "title": "揭阳市全民义务植树条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

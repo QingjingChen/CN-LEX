@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f09310192fb61c5974caf",
+ "ossFile": {
+  "ossWordPath": "prod/20241012/933ea239de3e41f6b3aa34bece29b7e7.docx",
+  "ossWordOfdPath": "prod/20241012/933ea239de3e41f6b3aa34bece29b7e7.ofd",
+  "ossWordOfdSize": 196341,
+  "ossPdfPath": "prod/20241012/86d22eef3b744ddab4a2ce568e06df0d.pdf",
+  "ossPdfOfdPath": "prod/20241012/86d22eef3b744ddab4a2ce568e06df0d.ofd",
+  "ossPdfOfdSize": 5298765
+ },
+ "xgwj": [
+  {
+   "bbbs": "de73cb98a7904759b4d1812c94e5da2e",
+   "title": "陇南市人民代表大会常务委员会关于修改《陇南市饮用水水源地保护条例》《陇南市城乡环境卫生综合治理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a065a2612b0ff2",
+   "title": "陇南市城乡环境卫生综合治理条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192fb61c5974caf",
+   "title": "陇南市城乡环境卫生综合治理条例",
+   "gbrq": "2024-10-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0193eef5bd6d75a6",
+   "title": "陇南市城乡环境卫生综合治理条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193eef56850759a",
+   "title": "陇南市城乡环境卫生综合治理条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193eef5924c767c",
+   "title": "陇南市城乡环境卫生综合治理条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193eef57d5d759d",
+   "title": "陇南市城乡环境卫生综合治理条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193eef5d1b17685",
+   "title": "陇南市城乡环境卫生综合治理条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陇南市人民代表大会常务委员会",
+ "gbrq": "2024-10-12",
+ "sxrq": "2024-12-01",
+ "title": "陇南市城乡环境卫生综合治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

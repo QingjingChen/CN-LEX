@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f12760196674cea7d07e1",
+ "ossFile": {
+  "ossWordPath": "prod/20250328/36f924f7ebc44873a9205683b7800d92.docx",
+  "ossWordOfdPath": "prod/20250328/36f924f7ebc44873a9205683b7800d92.ofd",
+  "ossWordOfdSize": 159582,
+  "ossPdfPath": "prod/20250328/9a7af78c18cb4e9cbaa421c552d43bbf.pdf",
+  "ossPdfOfdPath": "prod/20250328/9a7af78c18cb4e9cbaa421c552d43bbf.ofd",
+  "ossPdfOfdSize": 301840
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196674cea7d07e1",
+   "title": "莆田市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2025-03-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f861f338fc",
+   "title": "莆田市人民代表大会及其常务委员会立法条例",
+   "gbrq": "2016-04-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818196673770019674c31dcf0afe",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c30c750b4c",
+   "title": "莆田市人民代表大会关于修改《莆田市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197f8b776c226a8",
+   "title": "莆田市人民代表大会关于修改《莆田市人民代表大会及其常务委员会立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667441b019674c322630b58",
+   "title": "福建省人民代表大会常务委员会关于批准《莆田市人民代表大会关于修改〈莆田市人民代表大会及其常务委员会立法条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c327740b04",
+   "title": "关于《莆田市人民代表大会关于修改〈莆田市人民代表大会及其常务委员会立法条例〉的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818196673770019674c32d270b07",
+   "title": "关于《福州市人民代表大会关于修改〈福州市人民代表大会及其常务委员会立法条例〉的决定》等八部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "莆田市人民代表大会",
+ "gbrq": "2025-03-28",
+ "sxrq": "2025-03-28",
+ "title": "莆田市人民代表大会及其常务委员会立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

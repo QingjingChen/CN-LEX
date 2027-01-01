@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181a1440bbc01a1c3768eec3f40",
+ "ossFile": {
+  "ossWordPath": "prod/20260924/1d39e68f3bd342a68abc9c177da5b12b.docx",
+  "ossWordOfdPath": "prod/20260924/1d39e68f3bd342a68abc9c177da5b12b.ofd",
+  "ossWordOfdSize": 137842,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440bbc01a1c3768eec3f40",
+   "title": "山西省开发区条例",
+   "gbrq": "2026-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808172b5f24f0172b6be9b760079",
+   "title": "山西省开发区条例",
+   "gbrq": "2019-01-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "c5671f05901b4aedb5011e94e56931f3",
+   "title": "山西省人民代表大会常务委员会公告（第八十二号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "80cf742b36f048ac90ba881e510240e9",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省开发区条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8cd8b4f17445455fbe8d341a88381693",
+   "title": "省商务厅开发区条例修正草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "57bbfb7f709e470ba3f019f2c8f2cedc",
+   "title": "法制委开发区条例修改决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1d1cbebb4dbf4b9da8d4d72250b9f704",
+   "title": "法制委开发区条例修正草案审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2026-09-24",
+ "sxrq": "2026-09-24",
+ "title": "山西省开发区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

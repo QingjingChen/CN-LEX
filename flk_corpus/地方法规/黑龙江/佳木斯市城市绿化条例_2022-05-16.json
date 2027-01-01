@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff80818180e0a5d00180f4010a032a33",
+ "ossFile": {
+  "ossWordPath": "prod/20220516/0f1abf7b786f4e8280ce6a1dbecc3b05.doc",
+  "ossWordOfdPath": "prod/20220516/0f1abf7b786f4e8280ce6a1dbecc3b05.ofd",
+  "ossWordOfdSize": 142473,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818093af5c0180f55fe2b63281",
+   "title": "佳木斯市城市绿化条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818093af5c0180f55f9fce3278",
+   "title": "《佳木斯市城市绿化条例》决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180ad8e2b0180f55fc4d619cc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818180926a570180f55fb62033c2",
+   "title": "《佳木斯市城市绿化条例》审查结果 ",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佳木斯市人民代表大会常务委员会",
+ "gbrq": "2022-05-16",
+ "sxrq": "2022-08-01",
+ "title": "佳木斯市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

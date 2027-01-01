@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff808181a22bc20001a2778a0f65650b",
+ "ossFile": {
+  "ossWordPath": "prod/20261124/b47ad331422e4b0384786303495859e1.docx",
+  "ossWordOfdPath": "prod/20261124/b47ad331422e4b0384786303495859e1.ofd",
+  "ossWordOfdSize": 206066,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a22bc20001a2778a0f65650b",
+   "title": "河北省矿产资源管理条例",
+   "gbrq": "2026-11-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818e750bc6018ebc99bcca7308",
+   "title": "河北省矿产资源管理条例",
+   "gbrq": "2024-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612876fdf334ea",
+   "title": "河北省矿产资源管理条例",
+   "gbrq": "2011-11-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "08a673cb75c146ee955379d19141ec04",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2b030bf66b4d43e680e7844d5455fcbd",
+   "title": "关于《河北省矿产资源管理条例（修订草案）》的起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a87c7f2930484df2a59d0520e25e32e1",
+   "title": "关于《河北省矿产资源管理条例（修订草案）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "5875f3dbf8d04317a2142e5de54a068a",
+   "title": "关于《河北省矿产资源管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2026-11-24",
+ "sxrq": "2027-01-01",
+ "title": "河北省矿产资源管理条例",
+ "sxx": 4,
+ "content": null,
+ "xfFlag": 0
+}

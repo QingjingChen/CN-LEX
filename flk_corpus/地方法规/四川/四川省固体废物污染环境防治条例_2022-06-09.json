@@ -1,0 +1,102 @@
+{
+ "bbbs": "ff8081818345fada018359fefa60377e",
+ "ossFile": {
+  "ossWordPath": "prod/20220609/e0dea6507bea41b292a1996e42fb9782.doc",
+  "ossWordOfdPath": "prod/20220609/e0dea6507bea41b292a1996e42fb9782.ofd",
+  "ossWordOfdSize": 163856,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "45e12145e73648d9a6df660951971725",
+   "title": "四川省人民代表大会常务委员会关于修改和废止部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a03d76b8a173e8",
+   "title": "四川省固体废物污染防治条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818345fada018359fefa60377e",
+   "title": "四川省固体废物污染环境防治条例",
+   "gbrq": "2022-06-09",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba64fa820601656b010643083b",
+   "title": "四川省固体废物污染环境防治条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612815ee4356b9",
+   "title": "四川省固体废物污染环境防治条例",
+   "gbrq": "2013-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb114018364c7492817ce",
+   "title": "第十三届第115号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018364c7229117c6",
+   "title": "关于《四川省固体废物污染环境防治条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f018364c72d56186b",
+   "title": "关于《四川省固体废物污染环境防治条例（修订草案）》修改说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018364c710cf1843",
+   "title": "四川省人大法制委员会关于《四川省固体废物污染环境防治条例（修订草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fa420018364c6f7151840",
+   "title": "四川省人大法制委员会关于《四川省固体废物污染环境防治条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb114018364c7067e17c1",
+   "title": "四川省人大城乡建设环境资源保护委员会关于《四川省固体废物污染环境防治条例（修订草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-06-09",
+ "sxrq": "2022-09-01",
+ "title": "四川省固体废物污染环境防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

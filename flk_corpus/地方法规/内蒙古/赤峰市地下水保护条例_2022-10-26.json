@@ -1,0 +1,96 @@
+{
+ "bbbs": "ff808181844230ec01853f3421e62edd",
+ "ossFile": {
+  "ossWordPath": "prod/20221026/38a3c47390b841c2bbbe3b2fa0eb4900.doc",
+  "ossWordOfdPath": "prod/20221026/38a3c47390b841c2bbbe3b2fa0eb4900.ofd",
+  "ossWordOfdSize": 122716,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "8c68000f1a40444a858c4f1bf2d5c955",
+   "title": "赤峰市人民代表大会常务委员会关于修改《赤峰市扬尘污染防治条例》等5件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a0570db7097b79",
+   "title": "赤峰市地下水保护条例",
+   "gbrq": "2026-08-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01853f3421e62edd",
+   "title": "赤峰市地下水保护条例",
+   "gbrq": "2022-10-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb688822730168ef44e0d41338",
+   "title": "赤峰市地下水保护条例",
+   "gbrq": "2018-12-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818600fff80186154821f70b3a",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01861547b5940f1f",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff80186154837d40b3d",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff8018615484e750b41",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fb0c01861548646e0f31",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818600fff80186154878b90b47",
+   "title": "审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "赤峰市人民代表大会常务委员会",
+ "gbrq": "2022-10-26",
+ "sxrq": "2022-10-26",
+ "title": "赤峰市地下水保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

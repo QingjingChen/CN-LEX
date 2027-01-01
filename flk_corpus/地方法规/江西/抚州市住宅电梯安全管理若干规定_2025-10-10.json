@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818199e72d6e019a29a412c4748f",
+ "ossFile": {
+  "ossWordPath": "prod/20251010/04eb1277adac4d4984386db4bb6374c3.docx",
+  "ossWordOfdPath": "prod/20251010/04eb1277adac4d4984386db4bb6374c3.ofd",
+  "ossWordOfdSize": 129832,
+  "ossPdfPath": "prod/20251010/1bad48dc32344cc180adfa875c521acf.pdf",
+  "ossPdfOfdPath": "prod/20251010/1bad48dc32344cc180adfa875c521acf.ofd",
+  "ossPdfOfdSize": 257620
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818198792123019a47675cb6640b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4766959d63f0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4766ad2e6400",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a4766a2d763fb",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a47669c8463f5",
+   "title": "草案二次审议稿审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a476764136412",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a47676c5b6418",
+   "title": "法规的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818198792123019a476771ff641e",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "抚州市人民代表大会常务委员会",
+ "gbrq": "2025-10-10",
+ "sxrq": "2026-01-01",
+ "title": "抚州市住宅电梯安全管理若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

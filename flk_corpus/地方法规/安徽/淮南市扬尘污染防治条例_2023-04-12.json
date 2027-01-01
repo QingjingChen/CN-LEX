@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818187c29b140187efd88c650515",
+ "ossFile": {
+  "ossWordPath": "prod/20230412/046ef06d46154e74a572eac0caf292d4.doc",
+  "ossWordOfdPath": "prod/20230412/046ef06d46154e74a572eac0caf292d4.ofd",
+  "ossWordOfdSize": 140982,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "36bba864117e40b4bf7931cc52ae3242",
+   "title": "淮南市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a0855b8e9e2ecd",
+   "title": "淮南市扬尘污染防治条例",
+   "gbrq": "2026-08-10",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b140187efd88c650515",
+   "title": "淮南市扬尘污染防治条例",
+   "gbrq": "2023-04-12",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808eb22018813b2338e05f7",
+   "title": "淮南市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018813b1e6730657",
+   "title": "决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018813b20e40065c",
+   "title": "关于《淮南市扬尘污染防治条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018813b1fb66065a",
+   "title": "关于《淮南市扬尘污染防治条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d018813b245490663",
+   "title": "关于《淮南市扬尘污染防治条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "淮南市人民代表大会常务委员会",
+ "gbrq": "2023-04-12",
+ "sxrq": "2023-05-01",
+ "title": "淮南市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

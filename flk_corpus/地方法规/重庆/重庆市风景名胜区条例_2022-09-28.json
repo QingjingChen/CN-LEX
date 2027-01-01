@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181842c283a01842d64279f059a",
+ "ossFile": {
+  "ossWordPath": "prod/20220928/f7c0f7050b5a42f690641f30658a64f1.doc",
+  "ossWordOfdPath": "prod/20220928/f7c0f7050b5a42f690641f30658a64f1.ofd",
+  "ossWordOfdSize": 191025,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a01842d64279f059a",
+   "title": "重庆市风景名胜区条例",
+   "gbrq": "2022-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb2ff4f67cd4",
+   "title": "重庆市风景名胜区条例",
+   "gbrq": "2018-07-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286494892386",
+   "title": "重庆市风景名胜区条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818459fb0c018474dbc1fd1206",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c018474db305911f3",
+   "title": "《关于修改〈重庆市旅游条例〉等二十三件地方性法规的决定》文本",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459f94d018474db8f3311dd",
+   "title": "重庆市人民政府关于提请审议《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018474db7a6d1684",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等二十三件地方性法规审议结果的报告（表决稿）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818454d1d4018474db9ecf168c",
+   "title": "重庆市人大法制委员会关于《关于修改〈重庆市旅游条例〉等23件地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2022-09-28",
+ "sxrq": "2022-11-01",
+ "title": "重庆市风景名胜区条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

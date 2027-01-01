@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819b697220019b6de480e01bf5",
+ "ossFile": {
+  "ossWordPath": "prod/20251204/aee7d5ee06df43a8b2b5f200c74eaff6.docx",
+  "ossWordOfdPath": "prod/20251204/aee7d5ee06df43a8b2b5f200c74eaff6.ofd",
+  "ossWordOfdSize": 194698,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b6de480e01bf5",
+   "title": "吉林省城市市容和环境卫生管理条例",
+   "gbrq": "2025-12-04",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818c24e05b018c8a519db30af4",
+   "title": "吉林省城市市容和环境卫生管理条例",
+   "gbrq": "2023-12-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e009e11ef5",
+   "title": "吉林省城市市容和环境卫生管理条例",
+   "gbrq": "2008-11-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "1e64ec6495574244a5c6f06c2edd0998",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4b6e0a771f124efcb3077df9f7f76476",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省道路运输条例》等部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "076b6fe5d4dc44439e2ead1429aa5bf9",
+   "title": "《关于修改〈吉林省道路运输条例〉等部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "830810867a75458c97a128c00114c761",
+   "title": "吉林省人大法制委员会《关于修改〈吉林省道路运输条例〉等部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2025-12-04",
+ "sxrq": "2025-12-04",
+ "title": "吉林省城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

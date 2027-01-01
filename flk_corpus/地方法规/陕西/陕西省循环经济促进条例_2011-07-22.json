@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127e5bb4924d0",
+ "ossFile": {
+  "ossWordPath": "prod/20110722/43e9b365d724487b8177956ed105cb87.docx",
+  "ossWordOfdPath": "prod/20110722/43e9b365d724487b8177956ed105cb87.ofd",
+  "ossWordOfdSize": 162522,
+  "ossPdfPath": "prod/20110722/1a0871c215f840fda28b17f6178b29ee.pdf",
+  "ossPdfOfdPath": "prod/20110722/1a0871c215f840fda28b17f6178b29ee.ofd",
+  "ossPdfOfdSize": 3252273
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fc0f0f0017fd4fae0a7133e",
+   "title": "陕西省循环经济促进条例",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e5bb4924d0",
+   "title": "陕西省循环经济促进条例",
+   "gbrq": "2011-07-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2011-07-22",
+ "sxrq": "2011-12-01",
+ "title": "陕西省循环经济促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

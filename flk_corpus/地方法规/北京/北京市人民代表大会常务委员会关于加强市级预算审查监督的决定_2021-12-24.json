@@ -1,0 +1,40 @@
+{
+ "bbbs": "ff8081817e5817ac017e71a009b10663",
+ "ossFile": {
+  "ossWordPath": "prod/20211224/ef7271b3b9e94d8c872916469a8ddfc4.docx",
+  "ossWordOfdPath": "prod/20211224/ef7271b3b9e94d8c872916469a8ddfc4.ofd",
+  "ossWordOfdSize": 156032,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8b8935017ed34ddcd00acf",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b6cd8017ed34dcdb30ab9",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-12-24",
+ "sxrq": "2022-01-01",
+ "title": "北京市人民代表大会常务委员会关于加强市级预算审查监督的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

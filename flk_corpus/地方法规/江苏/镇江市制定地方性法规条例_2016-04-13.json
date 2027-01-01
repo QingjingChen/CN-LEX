@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c3c02504a5",
+ "ossFile": {
+  "ossWordPath": "prod/20160413/f01371704369435c83616e6c16580aab.docx",
+  "ossWordOfdPath": "prod/20160413/f01371704369435c83616e6c16580aab.ofd",
+  "ossWordOfdSize": 147108,
+  "ossPdfPath": "prod/20160413/796a6cda865d450eb1bb2014969d02bb.PDF",
+  "ossPdfOfdPath": "prod/20160413/796a6cda865d450eb1bb2014969d02bb.ofd",
+  "ossPdfOfdSize": 3980742
+ },
+ "xgwj": [
+  {
+   "bbbs": "b4e83b2e249d48309189e47a169ce8ee",
+   "title": "镇江市人民代表大会关于修改《镇江市制定地方性法规条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818f19d70e018f61ed54f35ab8",
+   "title": "镇江市制定地方性法规条例",
+   "gbrq": "2024-04-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c3c02504a5",
+   "title": "镇江市制定地方性法规条例",
+   "gbrq": "2016-04-13",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会",
+ "gbrq": "2016-04-13",
+ "sxrq": null,
+ "title": "镇江市制定地方性法规条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

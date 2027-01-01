@@ -1,0 +1,48 @@
+{
+ "bbbs": "ff8081818c24df58018c46fd33116c80",
+ "ossFile": {
+  "ossWordPath": "prod/20231130/81ca11371b72455f9ef9c663f5d4d6dd.docx",
+  "ossWordOfdPath": "prod/20231130/81ca11371b72455f9ef9c663f5d4d6dd.ofd",
+  "ossWordOfdSize": 107312,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018c8666ff05192d",
+   "title": "湖南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018c8666daf9191b",
+   "title": "关于《湖南省城市生活污水管网建设运行管理若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3cdbf6018c8666c4c519e0",
+   "title": "湖南省人民代表大会法制委员会关于《湖南省城市生活污水管网建设运行管理若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2023-11-30",
+ "sxrq": "2024-03-01",
+ "title": "湖南省城镇污水管网建设运行管理若干规定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

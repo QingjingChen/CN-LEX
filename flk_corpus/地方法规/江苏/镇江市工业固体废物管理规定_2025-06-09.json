@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff808181971b83ab0197c4a5623041f9",
+ "ossFile": {
+  "ossWordPath": "prod/20250609/c2160d1e7f86488c9853bde2809eee5b.docx",
+  "ossWordOfdPath": "prod/20250609/c2160d1e7f86488c9853bde2809eee5b.ofd",
+  "ossWordOfdSize": 106698,
+  "ossPdfPath": "prod/20250609/3b0e67fcb0804df289c38d6d7283855b.PDF",
+  "ossPdfOfdPath": "prod/20250609/3b0e67fcb0804df289c38d6d7283855b.ofd",
+  "ossPdfOfdSize": 2889370
+ },
+ "xgwj": [
+  {
+   "bbbs": "2c759db4ed4a4de3a1989d135a830d87",
+   "title": "镇江市人民代表大会常务委员会关于修改《镇江市长江岸线资源保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a084f3220c0f51",
+   "title": "镇江市工业固体废物管理规定",
+   "gbrq": "2026-08-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181971b83ab0197c4a5623041f9",
+   "title": "镇江市工业固体废物管理规定",
+   "gbrq": "2025-06-09",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818197af9ccc0197defa2cd9176f",
+   "title": "镇江市工业固体废物管理规定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197defa41236ebf",
+   "title": "镇江市工业固体废物管理规定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197defa68a36ec3",
+   "title": "镇江市工业固体废物管理规定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197defa55316ec2",
+   "title": "镇江市工业固体废物管理规定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "镇江市人民代表大会常务委员会",
+ "gbrq": "2025-06-09",
+ "sxrq": "2025-08-01",
+ "title": "镇江市工业固体废物管理规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

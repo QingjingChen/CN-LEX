@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612870abbe2ec4",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/9a74aac3f9ed4c4fbbbb87b2c61337e0.doc",
+  "ossWordOfdPath": "prod/19700101/9a74aac3f9ed4c4fbbbb87b2c61337e0.ofd",
+  "ossWordOfdSize": 149083,
+  "ossPdfPath": "prod/19700101/19381d0fb12044e19ff995652d23494e.pdf",
+  "ossPdfOfdPath": "prod/19700101/19381d0fb12044e19ff995652d23494e.ofd",
+  "ossPdfOfdSize": 724840
+ },
+ "xgwj": [
+  {
+   "bbbs": "0b17b2af8a984fcf9c229e0e39410679",
+   "title": "太原市人民代表大会常务委员会关于修改《太原市立法条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819223a4100192273f3b810b01",
+   "title": "太原市立法条例",
+   "gbrq": "2024-08-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612870abbe2ec4",
+   "title": "太原市立法条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "太原市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "太原市立法条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

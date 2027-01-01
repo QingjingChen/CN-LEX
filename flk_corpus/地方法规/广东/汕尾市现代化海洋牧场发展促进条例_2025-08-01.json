@@ -1,0 +1,90 @@
+{
+ "bbbs": "ff80818198a7ecd40198e440cf593a36",
+ "ossFile": {
+  "ossWordPath": "prod/20250801/d8076a75476b4c1c83cab0f7051c2d84.docx",
+  "ossWordOfdPath": "prod/20250801/d8076a75476b4c1c83cab0f7051c2d84.ofd",
+  "ossWordOfdSize": 144567,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "62c981aa6558422ebcf08acd388f4c2f",
+   "title": "汕尾市人民代表大会常务委员会关于修改《汕尾市水环境保护条例》等九项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a20b42a05a676e",
+   "title": "汕尾市现代化海洋牧场发展促进条例",
+   "gbrq": "2026-10-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818198a7ecd40198e440cf593a36",
+   "title": "汕尾市现代化海洋牧场发展促进条例",
+   "gbrq": "2025-08-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819a77678a019b1092cd831cf4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b10926ae21cd6",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b1092a6811ce8",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b109292971ce2",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b10927ebe1cdc",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819a77678a019b1092e1041cfa",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "汕尾市人民代表大会常务委员会",
+ "gbrq": "2025-08-01",
+ "sxrq": "2025-10-01",
+ "title": "汕尾市现代化海洋牧场发展促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

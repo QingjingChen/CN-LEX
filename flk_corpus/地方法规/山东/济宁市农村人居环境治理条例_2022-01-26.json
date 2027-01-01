@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817f20f69f017f24c82ee73ebb",
+ "ossFile": {
+  "ossWordPath": "prod/20220126/960414cb82e5449f975f4942e725e7b7.docx",
+  "ossWordOfdPath": "prod/20220126/960414cb82e5449f975f4942e725e7b7.ofd",
+  "ossWordOfdSize": 140769,
+  "ossPdfPath": "prod/20220126/80d582c4e9b346bfb0a9cd4d26dd0c5a.pdf",
+  "ossPdfOfdPath": "prod/20220126/80d582c4e9b346bfb0a9cd4d26dd0c5a.ofd",
+  "ossPdfOfdSize": 2671322
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817f072c99017f3035689b223f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f3036a87d2250",
+   "title": "山东省人民代表大会常务委员会关于批准《济宁市农村人居环境治理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f30359c2b2246",
+   "title": "关于《济宁市农村人居环境治理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f25e032017f30369f1e0610",
+   "title": "关于《济宁市农村人居环境治理条例（草案修改稿）》修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817f072c99017f30368d36224c",
+   "title": "关于《济宁市农村人居环境治理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济宁市人民代表大会常务委员会",
+ "gbrq": "2022-01-26",
+ "sxrq": "2022-05-01",
+ "title": "济宁市农村人居环境治理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

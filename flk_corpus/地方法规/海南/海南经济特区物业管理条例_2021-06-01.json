@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817fd9862501802c1bd5cd20c5",
+ "ossFile": {
+  "ossWordPath": "prod/20210601/b97157390bce4c569206d09c0c5ba9dd.doc",
+  "ossWordOfdPath": "prod/20210601/b97157390bce4c569206d09c0c5ba9dd.ofd",
+  "ossWordOfdSize": 219752,
+  "ossPdfPath": "prod/20210601/eb5b9d164cc44262ac72e1bd8467d4f4.pdf",
+  "ossPdfOfdPath": "prod/20210601/eb5b9d164cc44262ac72e1bd8467d4f4.ofd",
+  "ossPdfOfdSize": 7994281
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817fd9862501802c1bd5cd20c5",
+   "title": "海南经济特区物业管理条例",
+   "gbrq": "2021-06-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fd19223e1d",
+   "title": "海南经济特区物业管理条例",
+   "gbrq": "2010-08-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181802d285301803f83688802b3",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803f835bb602b0",
+   "title": "关于《海南经济特区物业管理条例（修订草案）》的修订说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803f83555102ae",
+   "title": "海南省人大法制委员会关于《海南经济特区物业管理条例（修订草案三次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d2a8001803f833f2202aa",
+   "title": "海南省人大法制委员会关于《海南经济特区物业管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d1fd601803f834a30029d",
+   "title": "海南省人大法制委员会关于《海南经济特区物业管理条例（修订草案二次审议稿）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181802d285301803f836f6602b5",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南经济特区物业管理条例（修订草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-06-01",
+ "sxrq": "2021-11-01",
+ "title": "海南经济特区物业管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

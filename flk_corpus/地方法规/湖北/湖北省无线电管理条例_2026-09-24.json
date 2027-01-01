@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff54ab801a11ea4c458199a",
+ "ossFile": {
+  "ossWordPath": "prod/20260924/f7243b6874f54e228014a1223e98148a.docx",
+  "ossWordOfdPath": "prod/20260924/f7243b6874f54e228014a1223e98148a.ofd",
+  "ossWordOfdSize": 159937,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a11ea4c458199a",
+   "title": "湖北省无线电管理条例",
+   "gbrq": "2026-09-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612868a7d7274d",
+   "title": "湖北省无线电管理条例",
+   "gbrq": "2011-12-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d3b1be3b586e4c3397020125a15236cc",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8b1fa9e3f00b42c6a9623f756d2573df",
+   "title": "关于《湖北省无线电管理条例（修订草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6f127f81c5084497993a72acb8751792",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省无线电管理条例（修订草案二审稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "04743c6923ee45cfb18efaad5696d8c4",
+   "title": "湖北省人民代表大会法制委员会关于《湖北省无线电管理条例（修订草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ca79e8a2b9f04671bfad215d99989ed8",
+   "title": "湖北省人民代表大会财政经济委员会关于《湖北省无线电管理条例（修订草案）》的审议意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a4200ef6cd04c99a206663f9f804f1a",
+   "title": "湖北省人民政府关于提请审议《湖北省无线电管理条例（修订草案）》的议案",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2026-09-24",
+ "sxrq": "2026-12-01",
+ "title": "湖北省无线电管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

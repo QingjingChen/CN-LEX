@@ -1,0 +1,37 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebad29ce26be1",
+ "ossFile": {
+  "ossWordPath": "prod/20190807/6c6e030abf4f422da54e9ee62c841ffe.docx",
+  "ossWordOfdPath": "prod/20190807/6c6e030abf4f422da54e9ee62c841ffe.ofd",
+  "ossWordOfdSize": 123637,
+  "ossPdfPath": "prod/20190807/780bb475d5604470a19f3778e0e67871.pdf",
+  "ossPdfOfdPath": "prod/20190807/780bb475d5604470a19f3778e0e67871.ofd",
+  "ossPdfOfdSize": 632253
+ },
+ "xgwj": [
+  {
+   "bbbs": "21238c2c8ec44dff97cbd19cd7c3c33b",
+   "title": "昆明市人民代表大会常务委员会关于废止《昆明市流动人口计划生育条例》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818182c8d4c20182c940c02d003e",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "昆明市人民代表大会常务委员会",
+ "gbrq": "2019-08-07",
+ "sxrq": "2019-08-07",
+ "title": "昆明市流动人口计划生育条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

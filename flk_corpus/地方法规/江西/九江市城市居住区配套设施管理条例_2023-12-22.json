@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff8081818d170a71018d207b1ff12118",
+ "ossFile": {
+  "ossWordPath": "prod/20231222/66a408a938c446b1bb7adaf8238117b9.docx",
+  "ossWordOfdPath": "prod/20231222/66a408a938c446b1bb7adaf8238117b9.ofd",
+  "ossWordOfdSize": 145012,
+  "ossPdfPath": "prod/20231222/63959cbe49034516b008f6f875ba9c41.pdf",
+  "ossPdfOfdPath": "prod/20231222/63959cbe49034516b008f6f875ba9c41.ofd",
+  "ossPdfOfdSize": 923542
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018d2736444650b9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2735e94372f9",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2736219b72fe",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d27360c927485",
+   "title": "修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d2735f9bd7480",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d2736598e7307",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d27366980748a",
+   "title": "修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d27367c30748c",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "九江市人民代表大会常务委员会",
+ "gbrq": "2023-12-22",
+ "sxrq": "2024-05-01",
+ "title": "九江市城市居住区配套设施管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a085acb7823d9d",
+ "ossFile": {
+  "ossWordPath": "prod/20260810/12959982112c4384b05639dbb0c69d1a.docx",
+  "ossWordOfdPath": "prod/20260810/12959982112c4384b05639dbb0c69d1a.ofd",
+  "ossWordOfdSize": 101020,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a085acb7823d9d",
+   "title": "海口市人民代表大会常务委员会讨论决定重大事项办法",
+   "gbrq": "2026-08-10",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280db8264e28",
+   "title": "海口市人民代表大会常务委员会讨论决定重大事项办法",
+   "gbrq": "2011-01-18",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "238b800d33f44ec1abc3a979cf95f524",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "3fc6b033d752438fb1dc875763682c9d",
+   "title": "海口市人民代表大会常务委员会关于修改《海口市人民代表大会常务委员会讨论决定重大事项办法》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4a6495d37eca4e52b67c48ca6bf2eba1",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "de6321bb16f44951892eda238f95333c",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "cc0e8ffd44ae4188bec0dc384d3c7780",
+   "title": "审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "aa67b303607241228de739128b139198",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2026-08-10",
+ "sxrq": "2026-08-10",
+ "title": "海口市人民代表大会常务委员会讨论决定重大事项办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

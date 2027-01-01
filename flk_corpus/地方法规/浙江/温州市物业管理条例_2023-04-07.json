@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818187c29b500187e58046d24ea6",
+ "ossFile": {
+  "ossWordPath": "prod/20230407/3801c205e5c449b69302beeb7d8112bc.docx",
+  "ossWordOfdPath": "prod/20230407/3801c205e5c449b69302beeb7d8112bc.ofd",
+  "ossWordOfdSize": 209034,
+  "ossPdfPath": "prod/20230407/3d64935d72614db4a437ac4580b58e81.pdf",
+  "ossPdfOfdPath": "prod/20230407/3d64935d72614db4a437ac4580b58e81.ofd",
+  "ossPdfOfdSize": 5184067
+ },
+ "xgwj": [
+  {
+   "bbbs": "571d5b8744cc430d858d5610ad61c8d4",
+   "title": "温州市人民代表大会常务委员会关于修改《温州市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dcde6768f3a0f",
+   "title": "温州市物业管理条例",
+   "gbrq": "2026-04-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818187c29b500187e58046d24ea6",
+   "title": "温州市物业管理条例",
+   "gbrq": "2023-04-07",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161283007847390",
+   "title": "温州市物业管理条例",
+   "gbrq": "2017-04-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818808ed5501886590d63c280f",
+   "title": "温州市物业管理条例（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808eb220188659084982816",
+   "title": "温州市物业管理条例（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886590ad5728f6",
+   "title": "温州市物业管理条例（草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818808ea8d01886590999c28f4",
+   "title": "关于《杭州市优化营商环境条例》等十三件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "温州市人民代表大会常务委员会",
+ "gbrq": "2023-04-07",
+ "sxrq": "2023-05-01",
+ "title": "温州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

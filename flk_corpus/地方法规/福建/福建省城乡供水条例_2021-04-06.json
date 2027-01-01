@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80808177e75f880178fd0ec2a14c5d",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/2b8f46fd0307495993b4e92f367dac73.doc",
+  "ossWordOfdPath": "prod/20210406/2b8f46fd0307495993b4e92f367dac73.ofd",
+  "ossWordOfdSize": 194527,
+  "ossPdfPath": "prod/20210406/4eebe3ce98dc42e3a5897f2e8e9b4b81.pdf",
+  "ossPdfOfdPath": "prod/20210406/4eebe3ce98dc42e3a5897f2e8e9b4b81.ofd",
+  "ossPdfOfdSize": 347871
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80808177e75f880178fd0ec2a14c5d",
+   "title": "福建省城乡供水条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161282907546bd8",
+   "title": "福建省城乡供水条例",
+   "gbrq": "2017-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818179eca1ec0179efd8730a1a73",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179efd878141a76",
+   "title": "福建省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179efd87d511925",
+   "title": "关于《废止＜福建省公证工作若干规定＞的建议（草案）》和《＜福建省城乡供水条例＞等三项地方性法规修正案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca34d0179efd87b8f1922",
+   "title": "关于《废止和修改部分地方性法规》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818179eca1ec0179efd87a421a79",
+   "title": "关于《废止和修改部分地方性法规》初步审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-04-06",
+ "title": "福建省城乡供水条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

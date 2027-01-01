@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff8081817a9d9766017a9df7136200ad",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/0e603da3aa134296a1eec67e5b73d7ae.docx",
+  "ossWordOfdPath": "prod/20201230/0e603da3aa134296a1eec67e5b73d7ae.ofd",
+  "ossWordOfdSize": 22937,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9d8bef017a9df717f900c7",
+   "title": "上海市人民代表大会常务委员会公告（第六十一号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9d8bef017a9df71b2100cd",
+   "title": "关于《上海市人民代表大会常务委员会关于废止〈上海市机动车道路交通事故赔偿责任若干规定〉的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9d9fb4017a9df71c8000a5",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于废止〈上海市机动车道路交通事故赔偿责任若干规定〉的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016127ef1b482ef0",
+   "title": "上海市机动车道路交通事故赔偿责任若干规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市人民代表大会常务委员会关于废止《上海市机动车道路交通事故赔偿责任若干规定》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

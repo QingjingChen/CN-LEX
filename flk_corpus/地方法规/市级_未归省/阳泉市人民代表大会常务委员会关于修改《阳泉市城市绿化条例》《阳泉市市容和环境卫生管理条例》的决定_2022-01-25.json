@@ -1,0 +1,57 @@
+{
+ "bbbs": "ff8081818454d1d40184742bcf4315f0",
+ "ossFile": {
+  "ossWordPath": "prod/20220125/8610fcc4d41047c5a97807cabb0e77d2.docx",
+  "ossWordOfdPath": "prod/20220125/8610fcc4d41047c5a97807cabb0e77d2.ofd",
+  "ossWordOfdSize": 54740,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818454d1d40184742d19441602",
+   "title": "阳泉市人大常委会公告（14号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c0184742c5d951171",
+   "title": "关于批准《阳泉市人民代表大会常务委员会关于修改〈阳泉市城市绿化条例〉〈阳泉市市容和环境卫生管理条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818459fb0c0184742ca3cb1178",
+   "title": "阳泉市两部条例修改决定审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808177e757ac0177fc53198315fd",
+   "title": "阳泉市城市绿化条例"
+  },
+  {
+   "bbbs": "ff80808177e757ac0177fc5c05af1657",
+   "title": "阳泉市市容和环境卫生管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "阳泉市人民代表大会常务委员会",
+ "gbrq": "2022-01-25",
+ "sxrq": "2022-01-25",
+ "title": "阳泉市人民代表大会常务委员会关于修改《阳泉市城市绿化条例》《阳泉市市容和环境卫生管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff8081818793dad60187a19cb7dd1465",
+ "ossFile": {
+  "ossWordPath": "prod/20230330/e724402c356243f6ac10bbc09f133ba1.docx",
+  "ossWordOfdPath": "prod/20230330/e724402c356243f6ac10bbc09f133ba1.ofd",
+  "ossWordOfdSize": 162566,
+  "ossPdfPath": "prod/20230330/159d4602bec3410782ad0474f878851a.pdf",
+  "ossPdfOfdPath": "prod/20230330/159d4602bec3410782ad0474f878851a.ofd",
+  "ossPdfOfdSize": 565345
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818793dad60187a19cb7dd1465",
+   "title": "甘肃省电网建设与保护条例",
+   "gbrq": "2023-03-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127f0ac92306e",
+   "title": "甘肃省电网建设与保护条例",
+   "gbrq": "2012-11-28",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187f0388caa0cf7",
+   "title": "甘肃省电网建设与保护条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187f038657a0cf4",
+   "title": "甘肃省电网建设与保护条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187f03852f50cf2",
+   "title": "甘肃省电网建设与保护条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187f038436d474e",
+   "title": "甘肃省电网建设与保护条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2023-03-30",
+ "sxrq": "2023-05-01",
+ "title": "甘肃省电网建设与保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

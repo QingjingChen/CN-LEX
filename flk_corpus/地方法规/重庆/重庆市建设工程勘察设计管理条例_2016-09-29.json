@@ -1,0 +1,41 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbf01c3c303e",
+ "ossFile": {
+  "ossWordPath": "prod/20160929/d8dff5ef36bb4b8aa30ffb52914a092e.docx",
+  "ossWordOfdPath": "prod/20160929/d8dff5ef36bb4b8aa30ffb52914a092e.ofd",
+  "ossWordOfdSize": 137591,
+  "ossPdfPath": "prod/20160929/548aea54ac6e4544b39685574fa4a298.pdf",
+  "ossPdfOfdPath": "prod/20160929/548aea54ac6e4544b39685574fa4a298.ofd",
+  "ossPdfOfdSize": 773104
+ },
+ "xgwj": [
+  {
+   "bbbs": "b71a01eb5dee43f0b3022d51b76de594",
+   "title": "重庆市人民代表大会常务委员会关于修改《重庆市旅游条例》等二十三件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181842c283a01842d5ef9660565",
+   "title": "重庆市建设工程勘察设计管理条例",
+   "gbrq": "2022-09-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbf01c3c303e",
+   "title": "重庆市建设工程勘察设计管理条例",
+   "gbrq": "2016-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2016-09-29",
+ "sxrq": "2016-09-29",
+ "title": "重庆市建设工程勘察设计管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

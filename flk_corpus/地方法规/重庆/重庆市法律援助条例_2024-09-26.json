@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff808181927f12760192b20616af124e",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/f673a87f833b4e2780dfd38f942971cf.docx",
+  "ossWordOfdPath": "prod/20240926/f673a87f833b4e2780dfd38f942971cf.ofd",
+  "ossWordOfdSize": 106401,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760192b20616af124e",
+   "title": "重庆市法律援助条例",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612862fdd3220a",
+   "title": "重庆市法律援助条例",
+   "gbrq": "2014-03-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0193aa6499ff5153",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa646f0c50e9",
+   "title": "重庆市人民政府关于《重庆市法律援助条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa6459c850e6",
+   "title": "重庆市人大法制委关于《重庆市法律援助条例（草案）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193aa6444a450e3",
+   "title": "重庆市人大法制委关于《重庆市法律援助条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193aa64aedc5155",
+   "title": "重庆市人大监察司法委关于《重庆市法律援助条例（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2025-01-01",
+ "title": "重庆市法律援助条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

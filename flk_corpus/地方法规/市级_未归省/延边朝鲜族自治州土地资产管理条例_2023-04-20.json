@@ -1,0 +1,88 @@
+{
+ "bbbs": "ff80818187c2962001882951a7b87e55",
+ "ossFile": {
+  "ossWordPath": "prod/20230420/2e64397bd5bb43e1b6a82aa1cc567c8d.docx",
+  "ossWordOfdPath": "prod/20230420/2e64397bd5bb43e1b6a82aa1cc567c8d.ofd",
+  "ossWordOfdSize": 142878,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7a5d80b522f146f4ac2a46e07e32bc7b",
+   "title": "延边朝鲜族自治州人民代表大会关于废止《延边朝鲜族自治州牧业用地管理条例》等4部单行条例的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818187c2962001882951a7b87e55",
+   "title": "延边朝鲜族自治州土地资产管理条例",
+   "gbrq": "2023-04-20",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808177e75f88017862c4b3b30af1",
+   "title": "延边朝鲜族自治州土地资产管理条例",
+   "gbrq": "2020-06-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f04f12300e",
+   "title": "延边朝鲜族自治州土地资产管理条例",
+   "gbrq": "1997-04-16",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b5299a57e0d96",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cafbecef92cd1",
+   "title": "关于修改和废止《延边朝鲜族自治州企业和企业经营者权益保护条例》等4部单行条例的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b5299435f0d8e",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b529978cf0eb0",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b529962390ead",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "延边朝鲜族自治州人民代表大会",
+ "gbrq": "2023-04-20",
+ "sxrq": "2023-04-20",
+ "title": "延边朝鲜族自治州土地资产管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

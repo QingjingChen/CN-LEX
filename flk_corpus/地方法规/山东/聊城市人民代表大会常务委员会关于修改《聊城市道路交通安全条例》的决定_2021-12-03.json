@@ -1,0 +1,61 @@
+{
+ "bbbs": "ff8081817dea9c18017e2ec8d2841019",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/fa2e662efa544863b7bcf44a85f8685b.docx",
+  "ossWordOfdPath": "prod/20211203/fa2e662efa544863b7bcf44a85f8685b.ofd",
+  "ossWordOfdSize": 178036,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e2ec8de6a42a9",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2ec8f8b41025",
+   "title": "山东省人民代表大会常务委员会关于批准《聊城市人民代表大会常务委员会关于修改〈聊城市道路交通安全条例〉的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2ec8ece542ad",
+   "title": "关于《聊城市道路交通安全条例(修正草案)》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2ec8f30142b0",
+   "title": "关于《聊城市道路交通安全条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc6127779301612814d6285574",
+   "title": "聊城市道路交通安全条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "聊城市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2021-12-03",
+ "title": "聊城市人民代表大会常务委员会关于修改《聊城市道路交通安全条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

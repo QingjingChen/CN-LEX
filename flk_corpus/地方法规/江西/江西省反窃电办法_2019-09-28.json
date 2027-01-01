@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818191d62db00191d9989e3407dd",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/e71de97cd0e24a868e974e4959384dcb.docx",
+  "ossWordOfdPath": "prod/20190928/e71de97cd0e24a868e974e4959384dcb.ofd",
+  "ossWordOfdSize": 120697,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818191d62db00191d9989e3407dd",
+   "title": "江西省反窃电办法",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128677eb22638",
+   "title": "江西省反窃电办法",
+   "gbrq": "2012-11-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191db104401923d3465242afd",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923d347fef2e34",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192373acbdf255e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d0192373ab844255a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省反窃电办法",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

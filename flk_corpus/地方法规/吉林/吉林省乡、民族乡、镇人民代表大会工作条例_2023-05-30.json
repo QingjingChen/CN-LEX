@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818996d8fa0189a0cbfbd20fac",
+ "ossFile": {
+  "ossWordPath": "prod/20230530/b4501dc2d02b40ed9e0134ded61a807e.docx",
+  "ossWordOfdPath": "prod/20230530/b4501dc2d02b40ed9e0134ded61a807e.ofd",
+  "ossWordOfdSize": 132709,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818996d8fa0189a0cbfbd20fac",
+   "title": "吉林省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": "2023-05-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612883fad03c3c",
+   "title": "吉林省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": "2017-07-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161284cdaf30b9f",
+   "title": "吉林省乡、民族乡、镇人民代表大会工作条例",
+   "gbrq": "1996-11-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21e6c3018b6febce421e21",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4a8fbcd03a06",
+   "title": "吉林省人民代表大会常务委员会关于修改《吉林省人民代表大会专门委员会工作条例》等3部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b6febb7351e7c",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018b6feba5341e78",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "吉林省人民代表大会常务委员会",
+ "gbrq": "2023-05-30",
+ "sxrq": "2023-05-30",
+ "title": "吉林省乡、民族乡、镇人民代表大会工作条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

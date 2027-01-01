@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818f19d3bc018f4d23804775b7",
+ "ossFile": {
+  "ossWordPath": "prod/20240408/1cf7a59edc0e4334a43efbd13eba8a13.docx",
+  "ossWordOfdPath": "prod/20240408/1cf7a59edc0e4334a43efbd13eba8a13.ofd",
+  "ossWordOfdSize": 169759,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018f80ce87fb227f",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f80ce341e2ae5",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018f80ce63732ae9",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018f80ce49ea22be",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4639018f80cea01d2284",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广州市人民代表大会常务委员会",
+ "gbrq": "2024-04-08",
+ "sxrq": "2024-05-01",
+ "title": "广州市支持民营经济发展条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f0e7b01945ed02dfb3ed4",
+ "ossFile": {
+  "ossWordPath": "prod/20241217/e5d072b56a394aa9a98fc378104995cd.docx",
+  "ossWordOfdPath": "prod/20241217/e5d072b56a394aa9a98fc378104995cd.ofd",
+  "ossWordOfdSize": 154573,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d820c5c71a84482961543121a437c07",
+   "title": "焦作市人民代表大会常务委员会关于修改《焦作市国土空间规划管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba0be4019dbd47160207f9",
+   "title": "焦作市国土空间规划管理条例",
+   "gbrq": "2026-04-16",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f0e7b01945ed02dfb3ed4",
+   "title": "焦作市国土空间规划管理条例",
+   "gbrq": "2024-12-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081819440697201947831a1472f37",
+   "title": "焦作市第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947831a6b22f3b",
+   "title": "河南省人民代表大会常务委员会关于批准《焦作市国土空间规划管理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947831abdf2f3f",
+   "title": "关于《焦作市国土空间规划管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947831b70b7a04",
+   "title": "关于平顶山、鹤壁、焦作、三门峡、信阳、周口六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947831b1b62f44",
+   "title": "关于平顶山、鹤壁、焦作、三门峡、信阳、周口六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "焦作市人民代表大会常务委员会",
+ "gbrq": "2024-12-17",
+ "sxrq": "2025-03-01",
+ "title": "焦作市国土空间规划管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

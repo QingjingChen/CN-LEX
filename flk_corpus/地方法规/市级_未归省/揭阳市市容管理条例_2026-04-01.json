@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819dba131e019dd78d015c41a9",
+ "ossFile": {
+  "ossWordPath": "prod/20260401/1becc1c7584446369a13c479616c6e73.docx",
+  "ossWordOfdPath": "prod/20260401/1becc1c7584446369a13c479616c6e73.ofd",
+  "ossWordOfdSize": 187897,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba131e019dd78d015c41a9",
+   "title": "揭阳市市容管理条例",
+   "gbrq": "2026-04-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40175e5de9ab2101b",
+   "title": "揭阳市市容管理条例",
+   "gbrq": "2020-10-20",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "a297e8f377864dc6b69190e8ed483b16",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f7ebd8681867433ca286d699468768f3",
+   "title": "揭阳市人民代表大会常务委员会关于修改《揭阳市市容管理条例》《揭阳市停车场管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a5a4708e23c24a1fa2bcab6863973dfb",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6a266137046d468bb13a161d5a2cac2b",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b93de80fd35c4ba0a30675acf9c594cd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "bf35848b2b584f7e856fce85e72e6335",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2026-04-01",
+ "sxrq": "2026-04-01",
+ "title": "揭阳市市容管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

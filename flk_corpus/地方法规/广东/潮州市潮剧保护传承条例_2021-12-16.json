@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e8f9b80017e9569dd383537",
+ "ossFile": {
+  "ossWordPath": "prod/20211216/097fc332f9924e4c953e15f1ef528214.doc",
+  "ossWordOfdPath": "prod/20211216/097fc332f9924e4c953e15f1ef528214.ofd",
+  "ossWordOfdSize": 121564,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817ed76995017ee7cbfd8d1ddb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7cbd74b1dd3",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7cbebe91dd7",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7cbe3861dd4",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817ed76995017ee7cc0a951ddd",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潮州市人民代表大会常务委员会",
+ "gbrq": "2021-12-16",
+ "sxrq": "2022-01-01",
+ "title": "潮州市潮剧保护传承条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

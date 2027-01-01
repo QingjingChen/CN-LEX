@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161283863e577dc",
+ "ossFile": {
+  "ossWordPath": "prod/20141127/8e7ce674479744baa4bbeaf1efc0b5cc.docx",
+  "ossWordOfdPath": "prod/20141127/8e7ce674479744baa4bbeaf1efc0b5cc.ofd",
+  "ossWordOfdSize": 205401,
+  "ossPdfPath": "prod/20141127/bdde1ae76d844babb60f3744ef982a1c.pdf",
+  "ossPdfOfdPath": "prod/20141127/bdde1ae76d844babb60f3744ef982a1c.ofd",
+  "ossPdfOfdSize": 9368273
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817fddac6e017fe4a126150f9b",
+   "title": "陕西省人民代表大会常务委员会关于修改《陕西省产品质量监督管理条例》等二十七部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019400cb23e40739",
+   "title": "陕西省实施《中华人民共和国老年人权益保障法》办法",
+   "gbrq": "2024-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba742017434c4770d7dd1",
+   "title": "陕西省实施《中华人民共和国老年人权益保障法》办法",
+   "gbrq": "2019-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283863e577dc",
+   "title": "陕西省实施《中华人民共和国老年人权益保障法》办法",
+   "gbrq": "2014-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "陕西省人民代表大会常务委员会",
+ "gbrq": "2014-11-27",
+ "sxrq": "2015-03-01",
+ "title": "陕西省实施《中华人民共和国老年人权益保障法》办法",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

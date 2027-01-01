@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818d0c98f0018d114f6dfb147a",
+ "ossFile": {
+  "ossWordPath": "prod/20231221/5a3d4141894946668e42ed63f17c8e7a.docx",
+  "ossWordOfdPath": "prod/20231221/5a3d4141894946668e42ed63f17c8e7a.ofd",
+  "ossWordOfdSize": 140538,
+  "ossPdfPath": "prod/20231221/53730eca6d8b46a9bae8ab19ef37e675.pdf",
+  "ossPdfOfdPath": "prod/20231221/53730eca6d8b46a9bae8ab19ef37e675.ofd",
+  "ossPdfOfdSize": 3449769
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818d0c98f0018d114f6dfb147a",
+   "title": "兰州市什川古梨树保护条例",
+   "gbrq": "2023-12-21",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b9681cdbbd0168359c38480866",
+   "title": "兰州市什川古梨树保护条例",
+   "gbrq": "2018-12-12",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018d4f99bfd73f6a",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a4464018d714a4910004c",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d4f99aad03cf5",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d4f99b3201bfa",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f99ae173f64",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d4f99c4f73f6d",
+   "title": "兰州市人民代表大会常务委员会关于修改《兰州市航道管理条例》等四部法规的决定审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "兰州市人民代表大会常务委员会",
+ "gbrq": "2023-12-21",
+ "sxrq": "2024-01-01",
+ "title": "兰州市什川古梨树保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

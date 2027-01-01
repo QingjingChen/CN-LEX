@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817a388fca017a50308b5d1269",
+ "ossFile": {
+  "ossWordPath": "prod/20210329/4e326a3d533849c98d528918b6d595e2.docx",
+  "ossWordOfdPath": "prod/20210329/4e326a3d533849c98d528918b6d595e2.ofd",
+  "ossWordOfdSize": 192418,
+  "ossPdfPath": "prod/20210329/736f0d1c59e54f7eabb9675e1e00e710.pdf",
+  "ossPdfOfdPath": "prod/20210329/736f0d1c59e54f7eabb9675e1e00e710.ofd",
+  "ossPdfOfdSize": 714880
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817a388fca017a50308b5d1269",
+   "title": "安徽省城市市容和环境卫生管理条例",
+   "gbrq": "2021-03-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612836020275e7",
+   "title": "安徽省城市市容和环境卫生管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639018fbec71c3851a9",
+   "title": "公告43",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fdd5e132b5c76",
+   "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbec70a3d520d",
+   "title": "关于拟对民法典涉及部分地方性法规进行修改和废止的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018fbec6f5335209",
+   "title": "关于省人民政府《关于对民法典涉及部分地方  性法规进行修改和废止的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf0018fbec730b55a4f",
+   "title": "关于安徽省人民政府《关于对民法典涉及部分地方性法规进行修改和废止的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2021-03-29",
+ "sxrq": "2021-03-29",
+ "title": "安徽省城市市容和环境卫生管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

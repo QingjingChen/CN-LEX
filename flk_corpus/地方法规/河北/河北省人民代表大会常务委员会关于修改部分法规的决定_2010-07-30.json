@@ -1,0 +1,53 @@
+{
+ "bbbs": "454a64eab3684137b330a99fbdaf8ba2",
+ "ossFile": {
+  "ossWordPath": "prod/20100730/84e6b882a37f48048a5c29e69bc4f37b.docx",
+  "ossWordOfdPath": "prod/20100730/84e6b882a37f48048a5c29e69bc4f37b.ofd",
+  "ossWordOfdSize": 132412,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818d6a4639019108268d574498",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818f197cf001910826bace4dad",
+   "title": "关于《河北省人民代表大会常务委员会关于修改部分法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819667377001985e883ef6315d",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817d283644017d362242c433c9",
+   "title": "河北省计量监督管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "河北省人民代表大会常务委员会",
+ "gbrq": "2010-07-30",
+ "sxrq": "2010-07-30",
+ "title": "河北省人民代表大会常务委员会关于修改部分法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

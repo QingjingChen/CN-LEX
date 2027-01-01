@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181869cda400186a1243f8c7421",
+ "ossFile": {
+  "ossWordPath": "prod/20230110/affaf6fa05d64982b3dcf719c6092c87.docx",
+  "ossWordOfdPath": "prod/20230110/affaf6fa05d64982b3dcf719c6092c87.ofd",
+  "ossWordOfdSize": 119996,
+  "ossPdfPath": "prod/20230110/fee56f4a854442a69134f9b25c9e43d5.pdf",
+  "ossPdfOfdPath": "prod/20230110/fee56f4a854442a69134f9b25c9e43d5.ofd",
+  "ossPdfOfdSize": 2121881
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865edc140186a7129a001a3c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186a712de8b1a46",
+   "title": "山东省人民代表大会常务委员会关于批准《潍坊市快递条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360186a712bcf71ae9",
+   "title": "关于《潍坊市快递业促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186a712cea11a43",
+   "title": "关于《潍坊市快递业促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "潍坊市人民代表大会常务委员会",
+ "gbrq": "2023-01-10",
+ "sxrq": "2023-03-15",
+ "title": "潍坊市快递条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

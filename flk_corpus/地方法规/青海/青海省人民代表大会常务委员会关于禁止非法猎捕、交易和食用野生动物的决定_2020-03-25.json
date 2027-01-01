@@ -1,0 +1,53 @@
+{
+ "bbbs": "ff808081713927d10171ab2c7feb1050",
+ "ossFile": {
+  "ossWordPath": "prod/20200325/1c91ebd430594053ab51b2ab06a8f94c.docx",
+  "ossWordOfdPath": "prod/20200325/1c91ebd430594053ab51b2ab06a8f94c.ofd",
+  "ossWordOfdSize": 80320,
+  "ossPdfPath": "prod/20200325/819ef6faf0764126a5e976d8ed57cb0b.pdf",
+  "ossPdfOfdPath": "prod/20200325/819ef6faf0764126a5e976d8ed57cb0b.ofd",
+  "ossPdfOfdSize": 529555
+ },
+ "xgwj": [
+  {
+   "bbbs": "f1707ba245134557bb7537db8bd8576a",
+   "title": "青海省人民代表大会常务委员会关于修改《青海省国家生态文明高地建设条例》和废止《青海省人民代表大会常务委员会关于禁止非法猎捕、交易和食用野生动物的决定》的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817cff4ccc017d380bfb30494b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d380c0e4a40da",
+   "title": "省人大环境资源保护委员会关于《青海省人民代表大会常务委员会关于禁止非法猎捕、交易和食用野生动物的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d04b213017d380c051940d9",
+   "title": "青海省人大法制委员会关于《青海省人民代表大会常务委员会关于禁止非法猎捕、交易和食用野生动物的决定（草案）》审议结果的报告（书面）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "青海省人民代表大会常务委员会",
+ "gbrq": "2020-03-25",
+ "sxrq": "2020-03-25",
+ "title": "青海省人民代表大会常务委员会关于禁止非法猎捕、交易和食用野生动物的决定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

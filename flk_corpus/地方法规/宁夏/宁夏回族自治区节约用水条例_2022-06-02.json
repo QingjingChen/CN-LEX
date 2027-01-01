@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff80818181951d9b0181a48e538a33e3",
+ "ossFile": {
+  "ossWordPath": "prod/20220602/f02206c67ce54043854cc413e474e07e.docx",
+  "ossWordOfdPath": "prod/20220602/f02206c67ce54043854cc413e474e07e.ofd",
+  "ossWordOfdSize": 143260,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f12760196333e6a005cd1",
+   "title": "宁夏回族自治区节约用水条例",
+   "gbrq": "2025-03-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181951d9b0181a48e538a33e3",
+   "title": "宁夏回族自治区节约用水条例",
+   "gbrq": "2022-06-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128450b020470",
+   "title": "宁夏回族自治区节约用水条例",
+   "gbrq": "2012-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181818ea4040181c36f5ef815b6",
+   "title": "公告（修改节约用水条例等两件条例）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181c36f6f340e2a",
+   "title": "宁夏回族自治区人民代表大会常务委员会关于修改《宁夏回族自治区节约用水条例》等两件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181a8104b0181c36f4c9a0e25",
+   "title": "说明（修改节约用水条例等两件条例）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181818ea1a50181c36f3b9e1566",
+   "title": "审议结果的报告（修改节约用水条例等两件条例）",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "宁夏回族自治区人大常务委员会",
+ "gbrq": "2022-06-02",
+ "sxrq": "2022-06-02",
+ "title": "宁夏回族自治区节约用水条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181842c261c018529fea7e42bad",
+ "ossFile": {
+  "ossWordPath": "prod/20221202/a45c7e615d454927be099c685947e190.docx",
+  "ossWordOfdPath": "prod/20221202/a45c7e615d454927be099c685947e190.ofd",
+  "ossWordOfdSize": 175670,
+  "ossPdfPath": "prod/20221202/3e22e3834f2341609af6565279b33efe.pdf",
+  "ossPdfOfdPath": "prod/20221202/3e22e3834f2341609af6565279b33efe.ofd",
+  "ossPdfOfdSize": 318743
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7866018530180f051755",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7866018530181f65175a",
+   "title": "福建省人民代表大会常务委员会关于批准《泉州市文化旅游发展促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7866018530182fde175f",
+   "title": "关于《泉州市文化旅游发展促进条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc78660185301840bf1762",
+   "title": "关于《福州市闽江河口湿地自然保护区管理办法》等四部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "泉州市人民代表大会常务委员会",
+ "gbrq": "2022-12-02",
+ "sxrq": "2023-01-01",
+ "title": "泉州市文化旅游发展促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

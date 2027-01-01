@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f09310192bc641c964ab1",
+ "ossFile": {
+  "ossWordPath": "prod/20240929/b0541916d52642d988df9dcb068bb1e1.docx",
+  "ossWordOfdPath": "prod/20240929/b0541916d52642d988df9dcb068bb1e1.ofd",
+  "ossWordOfdSize": 137240,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "a0fe9966ace7497fbd19ef3d6ffab8a4",
+   "title": "滨州市人民代表大会常务委员会关于修改《滨州市城镇容貌和环境卫生管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0245d2fa56b34",
+   "title": "滨州市生活垃圾分类管理条例",
+   "gbrq": "2026-07-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310192bc641c964ab1",
+   "title": "滨州市生活垃圾分类管理条例",
+   "gbrq": "2024-09-29",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a0192ff52c93e59b7",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff52e37859c6",
+   "title": "山东省人民代表大会常务委员会关于批准《滨州市生活垃圾分类管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff52d4215891",
+   "title": "滨州市人民政府关于《滨州市生活垃圾分类管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192ff52d91e5893",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市生活垃圾分类管理条例（草案修改稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192ff52dea859c2",
+   "title": "滨州市人民代表大会法制委员会关于《滨州市生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "滨州市人民代表大会常务委员会",
+ "gbrq": "2024-09-29",
+ "sxrq": "2024-12-01",
+ "title": "滨州市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

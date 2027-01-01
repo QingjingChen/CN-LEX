@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161280c952e4d0d",
+ "ossFile": {
+  "ossWordPath": "prod/20160930/fbe96211d42d47bb8c0f4a54f181d366.docx",
+  "ossWordOfdPath": "prod/20160930/fbe96211d42d47bb8c0f4a54f181d366.ofd",
+  "ossWordOfdSize": 165918,
+  "ossPdfPath": "prod/20160930/d09f183a86584d5bb79ef346b983f15f.pdf",
+  "ossPdfOfdPath": "prod/20160930/d09f183a86584d5bb79ef346b983f15f.ofd",
+  "ossPdfOfdSize": 6004049
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817e6c466b017e7689ce4605e4",
+   "title": "三亚市人民代表大会常务委员会关于修改《三亚市山体保护条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817e3404aa017e43ef73081581",
+   "title": "三亚市山体保护条例",
+   "gbrq": "2021-12-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161280c952e4d0d",
+   "title": "三亚市山体保护条例",
+   "gbrq": "2016-09-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "三亚市人民代表大会常务委员会",
+ "gbrq": "2016-09-30",
+ "sxrq": "2016-11-01",
+ "title": "三亚市山体保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

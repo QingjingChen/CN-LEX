@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161282f0a0e7277",
+ "ossFile": {
+  "ossWordPath": "prod/20171101/8e835894ce6c48529861869b4084bbd0.docx",
+  "ossWordOfdPath": "prod/20171101/8e835894ce6c48529861869b4084bbd0.ofd",
+  "ossWordOfdSize": 157852,
+  "ossPdfPath": "prod/20171101/2ad71fbf34d14bcc87dc268084f283c4.pdf",
+  "ossPdfOfdPath": "prod/20171101/2ad71fbf34d14bcc87dc268084f283c4.ofd",
+  "ossPdfOfdSize": 512195
+ },
+ "xgwj": [
+  {
+   "bbbs": "e1b13e1d6995413d99dd3a1262d980f4",
+   "title": "荆州市人民代表大会常务委员会关于集中修改涉及生态环境法典地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a04758fe2f7540",
+   "title": "荆州市文明行为促进条例",
+   "gbrq": "2026-08-15",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282f0a0e7277",
+   "title": "荆州市文明行为促进条例",
+   "gbrq": "2017-11-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "荆州市人民代表大会常务委员会",
+ "gbrq": "2017-11-01",
+ "sxrq": "2018-01-01",
+ "title": "荆州市文明行为促进条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

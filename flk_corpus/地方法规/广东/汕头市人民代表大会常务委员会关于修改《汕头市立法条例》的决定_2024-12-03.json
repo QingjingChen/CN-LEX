@@ -1,0 +1,69 @@
+{
+ "bbbs": "64a1218afd4c41a68a32275e3646756f",
+ "ossFile": {
+  "ossWordPath": "prod/20241203/66e4c60a0e2b4d2b843a91d0840fda49.docx",
+  "ossWordOfdPath": "prod/20241203/66e4c60a0e2b4d2b843a91d0840fda49.ofd",
+  "ossWordOfdSize": 116715,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01947e3f9b4d7e75",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947e3f4a7f33e0",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947e3f72a37e6d",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01947e3f5e957e6c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201947e3faded33ef",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80818198a7eafa0198e068757e0f4a",
+   "title": "汕头市立法条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "汕头市人民代表大会常务委员会",
+ "gbrq": "2024-12-03",
+ "sxrq": "2024-12-03",
+ "title": "汕头市人民代表大会常务委员会关于修改《汕头市立法条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

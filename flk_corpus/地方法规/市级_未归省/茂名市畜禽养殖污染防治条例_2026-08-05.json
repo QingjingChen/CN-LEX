@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181a1cf000801a20b96452f1ba2",
+ "ossFile": {
+  "ossWordPath": "prod/20260805/30e54b955f624315bbf3aec8eeb18dd1.docx",
+  "ossWordOfdPath": "prod/20260805/30e54b955f624315bbf3aec8eeb18dd1.ofd",
+  "ossWordOfdSize": 159509,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a20b96452f1ba2",
+   "title": "茂名市畜禽养殖污染防治条例",
+   "gbrq": "2026-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181842c283a0184366bd8062b81",
+   "title": "茂名市畜禽养殖污染防治条例",
+   "gbrq": "2022-10-09",
+   "highLight": false
+  },
+  {
+   "bbbs": "2c90e5bb692e815501695b8f82703924",
+   "title": "茂名市畜禽养殖污染防治条例",
+   "gbrq": "2019-02-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "2e08add09f0d4f57a59396128c35b5b4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "be433ac443b84106845a2a9be31c22f7",
+   "title": "该决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "43bccafcc859429aade3012c3d834dce",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6416cfba5b5942c8a00ca6c5e27f67b1",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "62cb3ea0029c41db9a21023b5e87c2a8",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "茂名市人民代表大会常务委员会",
+ "gbrq": "2026-08-05",
+ "sxrq": "2026-08-15",
+ "title": "茂名市畜禽养殖污染防治条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

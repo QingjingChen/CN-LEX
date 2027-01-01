@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff80818181951ad50181c83e3a1d3273",
+ "ossFile": {
+  "ossWordPath": "prod/20220401/4f62f04ecb0f4474a42e30f8e1149d5c.docx",
+  "ossWordOfdPath": "prod/20220401/4f62f04ecb0f4474a42e30f8e1149d5c.ofd",
+  "ossWordOfdSize": 165618,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "1503c034eb2b4aafa16b801a09cabc4f",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省水资源条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a03d2d20223b81",
+   "title": "四川省水资源条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818f19d70e018f2925c9393838",
+   "title": "四川省水资源条例",
+   "gbrq": "2024-04-03",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818181951ad50181c83e3a1d3273",
+   "title": "四川省水资源条例",
+   "gbrq": "2022-04-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818181eb65270181f072d71801c1",
+   "title": "第十三届第110号公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181f072a82101bb",
+   "title": "四川省人大农业与农村委员会关于《四川省水资源条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb65270181f0728ede01b8",
+   "title": "四川省人大法制委员会关于《四川省水资源条例（草案修改稿）》的修改说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818181eb5b8f0181f07271c801d3",
+   "title": "四川省人大法制委员会关于《四川省水资源条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2022-04-01",
+ "sxrq": "2022-07-01",
+ "title": "四川省水资源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

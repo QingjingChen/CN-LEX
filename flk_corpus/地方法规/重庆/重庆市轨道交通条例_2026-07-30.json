@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff54a6401a05ac09f1f1192",
+ "ossFile": {
+  "ossWordPath": "prod/20260730/6251f545653447bfa832ad27e51fbf9e.docx",
+  "ossWordOfdPath": "prod/20260730/6251f545653447bfa832ad27e51fbf9e.ofd",
+  "ossWordOfdSize": 208495,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a05ac09f1f1192",
+   "title": "重庆市轨道交通条例",
+   "gbrq": "2026-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181927f1276019619672d884286",
+   "title": "重庆市轨道交通条例",
+   "gbrq": "2025-03-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161281a525d5b4b",
+   "title": "重庆市轨道交通条例",
+   "gbrq": "2011-03-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6730a5e8bb414e7fb8a6496de695a974",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "19baa38a119046c4afc92214b165e8e6",
+   "title": "重庆市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "daac6e7833d741b8a206163e190f0712",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e358d31dbe464440891ff180c1e058a6",
+   "title": "重庆市人大法制委员会关于《重庆市人民代表大会常务委员会关于修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "重庆市人民代表大会常务委员会",
+ "gbrq": "2026-07-30",
+ "sxrq": "2026-08-15",
+ "title": "重庆市轨道交通条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

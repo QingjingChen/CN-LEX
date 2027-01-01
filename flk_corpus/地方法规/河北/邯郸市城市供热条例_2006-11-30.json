@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081818c24da9e018ccd8090060992",
+ "ossFile": {
+  "ossWordPath": "prod/20061130/2b677eb57b4e491ba435a2f5d34f8dbc.docx",
+  "ossWordOfdPath": "prod/20061130/2b677eb57b4e491ba435a2f5d34f8dbc.ofd",
+  "ossWordOfdSize": 138507,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817f420ac8017f4989d1852c2d",
+   "title": "邯郸市城市供热条例",
+   "gbrq": "2018-04-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24e05b018ccd7abbbc7d56",
+   "title": "邯郸市城市供热条例",
+   "gbrq": "2015-10-19",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24da9e018ccd8090060992",
+   "title": "邯郸市城市供热条例",
+   "gbrq": "2006-11-30",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cd32877e438bb",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd32826f5386b",
+   "title": "关于批准《邯郸市城市供热条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd328518f3872",
+   "title": "关于《邯郸市城市供热条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd3283ca8386e",
+   "title": "关于《邯郸市城市供热条例》的审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "邯郸市人民代表大会常务委员会",
+ "gbrq": "2006-11-30",
+ "sxrq": "2007-03-01",
+ "title": "邯郸市城市供热条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

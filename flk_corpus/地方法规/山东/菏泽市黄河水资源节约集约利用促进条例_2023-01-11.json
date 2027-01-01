@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff808181869cd8610186a11904934fd5",
+ "ossFile": {
+  "ossWordPath": "prod/20230111/0a3d14ccfcb349068d9d3fc1dc066c8f.docx",
+  "ossWordOfdPath": "prod/20230111/0a3d14ccfcb349068d9d3fc1dc066c8f.ofd",
+  "ossWordOfdSize": 92296,
+  "ossPdfPath": "prod/20230111/f1af3470651b4e268832af1d3ae04800.pdf",
+  "ossPdfOfdPath": "prod/20230111/f1af3470651b4e268832af1d3ae04800.ofd",
+  "ossPdfOfdSize": 1365197
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181865eebab0186eea194192c17",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186eea1e6d72dd7",
+   "title": "山东省人民代表大会常务委员会关于批准《菏泽市黄河水资源节约集约利用促进条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186eea1b66e2dcc",
+   "title": "关于《菏泽市黄河水资源节约集约利用促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186eea1c63e2dd0",
+   "title": "关于《菏泽市黄河水资源节约集约利用促进条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865edc140186eea1d5fb2dd4",
+   "title": "关于《菏泽市黄河水资源节约集约利用促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "菏泽市人民代表大会常务委员会",
+ "gbrq": "2023-01-11",
+ "sxrq": "2023-04-01",
+ "title": "菏泽市黄河水资源节约集约利用促进条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

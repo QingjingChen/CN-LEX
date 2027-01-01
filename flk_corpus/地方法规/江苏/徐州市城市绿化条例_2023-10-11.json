@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081818b6b8423018b6ef931600a92",
+ "ossFile": {
+  "ossWordPath": "prod/20231011/ab3f2e4c5aa54c94aa9706962e3253fa.docx",
+  "ossWordOfdPath": "prod/20231011/ab3f2e4c5aa54c94aa9706962e3253fa.ofd",
+  "ossWordOfdSize": 178576,
+  "ossPdfPath": "prod/20231011/f54f63a7b2a84d859b2610e4d1cda009.PDF",
+  "ossPdfOfdPath": "prod/20231011/f54f63a7b2a84d859b2610e4d1cda009.ofd",
+  "ossPdfOfdSize": 5897279
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818b6b8423018b6ef931600a92",
+   "title": "徐州市城市绿化条例",
+   "gbrq": "2023-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127cb2db40b7f",
+   "title": "徐州市城市绿化条例",
+   "gbrq": "2013-10-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c9108eb018cfd77fe592a89",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d029c77c44eb5",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cfd77ea934e42",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定批准通知",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cfd7827704d36",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cfd783a704d38",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市消防条例》等三件地方性法规的决定审议意见报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2023-10-11",
+ "sxrq": "2024-01-01",
+ "title": "徐州市城市绿化条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081817cea645d017d0295123957e9",
+ "ossFile": {
+  "ossWordPath": "prod/20210729/304e759e080345909038941d81d83d8f.docx",
+  "ossWordOfdPath": "prod/20210729/304e759e080345909038941d81d83d8f.ofd",
+  "ossWordOfdSize": 138235,
+  "ossPdfPath": "prod/20210729/ee46da91bdec4a9ea45cb0c1d3ef02ac.pdf",
+  "ossPdfOfdPath": "prod/20210729/ee46da91bdec4a9ea45cb0c1d3ef02ac.ofd",
+  "ossPdfOfdSize": 2852955
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817cea645d017d0295123957e9",
+   "title": "山西省永久性生态公益林保护条例",
+   "gbrq": "2021-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127fa513b3b16",
+   "title": "山西省永久性生态公益林保护条例",
+   "gbrq": "2016-12-08",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017dad3825bf0947",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad38306f09e5",
+   "title": "山西省人民代表大会常务委员会公告（第九十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a43a017dad37eb6b09da",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad37f8080962",
+   "title": "山西省人民代表大会常务委员会关于修改《山西省规章设定罚款限额规定》等六部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017dad37fde60964",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017dad380864093f",
+   "title": "关于《山西省人民代表大会常务委员会关于修改（山西省规章设定罚款限额规定〉等六部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-07-29",
+ "sxrq": "2021-07-29",
+ "title": "山西省永久性生态公益林保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

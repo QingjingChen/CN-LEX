@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282d154f7046",
+ "ossFile": {
+  "ossWordPath": "prod/20171204/07014ca2d2804fac829c6c14d58bed38.docx",
+  "ossWordOfdPath": "prod/20171204/07014ca2d2804fac829c6c14d58bed38.ofd",
+  "ossWordOfdSize": 157619,
+  "ossPdfPath": "prod/20171204/1114fa4a916d46a284f0f546ca0c02df.pdf",
+  "ossPdfOfdPath": "prod/20171204/1114fa4a916d46a284f0f546ca0c02df.ofd",
+  "ossPdfOfdSize": 1979979
+ },
+ "xgwj": [
+  {
+   "bbbs": "4c9d90a0522f4ad8a78cc6bea8dab22f",
+   "title": "佛山市人民代表大会常务委员会关于修改《佛山市历史文化街区和历史建筑保护条例》等三项地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf04ce01a210507317055d",
+   "title": "佛山市扬尘污染防治条例",
+   "gbrq": "2026-08-11",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808081736ba74201740f4c221255af",
+   "title": "佛山市扬尘污染防治条例",
+   "gbrq": "2020-05-12",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282d154f7046",
+   "title": "佛山市扬尘污染防治条例",
+   "gbrq": "2017-12-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "佛山市人民代表大会常务委员会",
+ "gbrq": "2017-12-04",
+ "sxrq": "2018-01-01",
+ "title": "佛山市扬尘污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

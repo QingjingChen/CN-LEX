@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc6127779301612880192339f5",
+ "ossFile": {
+  "ossWordPath": "prod/20101201/b0d4c2e774004814b82645c650836453.docx",
+  "ossWordOfdPath": "prod/20101201/b0d4c2e774004814b82645c650836453.ofd",
+  "ossWordOfdSize": 124506,
+  "ossPdfPath": "prod/20101201/86b41b478eb34a39b0a834f03ceb1851.PDF",
+  "ossPdfOfdPath": "prod/20101201/86b41b478eb34a39b0a834f03ceb1851.ofd",
+  "ossPdfOfdSize": 1685635
+ },
+ "xgwj": [
+  {
+   "bbbs": "3bf3c8ba21e34308a7d4a5a3052adc76",
+   "title": "徐州市人民代表大会常务委员会关于修改《徐州市档案条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019b73201daa78c1",
+   "title": "徐州市地名管理条例",
+   "gbrq": "2025-12-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612880192339f5",
+   "title": "徐州市地名管理条例",
+   "gbrq": "2010-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "徐州市人民代表大会常务委员会",
+ "gbrq": "2010-12-01",
+ "sxrq": null,
+ "title": "徐州市地名管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

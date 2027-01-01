@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127c6f9c307cf",
+ "ossFile": {
+  "ossWordPath": "prod/19700101/3074f385ceef4820857dc73837981f5f.docx",
+  "ossWordOfdPath": "prod/19700101/3074f385ceef4820857dc73837981f5f.ofd",
+  "ossWordOfdSize": 124810,
+  "ossPdfPath": "prod/19700101/ea61ce697eb841ce9a1bac7ab3215d7f.PDF",
+  "ossPdfOfdPath": "prod/19700101/ea61ce697eb841ce9a1bac7ab3215d7f.ofd",
+  "ossPdfOfdSize": 2064515
+ },
+ "xgwj": [
+  {
+   "bbbs": "250d1acdd036464a95bb7e4aa1343674",
+   "title": "苏州市人民代表大会常务委员会关于修改《苏州市教育督导条例》《苏州市长江防洪工程管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818a22132f018a251c675b06c4",
+   "title": "苏州市长江防洪工程管理条例",
+   "gbrq": "2023-08-08",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127c6f9c307cf",
+   "title": "苏州市长江防洪工程管理条例",
+   "gbrq": null,
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "苏州市人民代表大会常务委员会",
+ "gbrq": null,
+ "sxrq": null,
+ "title": "苏州市长江防洪工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

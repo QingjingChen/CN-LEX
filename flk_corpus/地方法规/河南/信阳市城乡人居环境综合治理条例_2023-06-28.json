@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff80818188d322d5018996aea4f0302c",
+ "ossFile": {
+  "ossWordPath": "prod/20230628/bcfb8d9d23d0403e8e3f66be7b00ecc7.docx",
+  "ossWordOfdPath": "prod/20230628/bcfb8d9d23d0403e8e3f66be7b00ecc7.ofd",
+  "ossWordOfdSize": 149604,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ac9cda441acb42f984ffebcc3354cf66",
+   "title": "信阳市人民代表大会常务委员会关于修改《信阳市大气污染防治条例》等六部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08e774cac793e",
+   "title": "信阳市城乡人居环境综合治理条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818188d322d5018996aea4f0302c",
+   "title": "信阳市城乡人居环境综合治理条例",
+   "gbrq": "2023-06-28",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818188d7445c0189d3ec6e272688",
+   "title": "信阳市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d3ec1407267e",
+   "title": "河南省人民代表大会常务委员会关于批准《信阳市城乡人居环境综合治理条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d3ec40492683",
+   "title": "关于《信阳市城乡人居环境综合治理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818189611d560189d3ec290013fb",
+   "title": "关于开封、安阳、南阳、商丘、信阳、驻马店六个设区的市地方性法规审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818188d7445c0189d3ec85a5268b",
+   "title": "关于开封、安阳、南阳、商丘、信阳、驻马店六个设区的市地方性法规审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "信阳市人民代表大会常务委员会",
+ "gbrq": "2023-06-28",
+ "sxrq": "2023-09-01",
+ "title": "信阳市城乡人居环境综合治理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

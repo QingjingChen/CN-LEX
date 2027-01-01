@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817e008c43017e04df95a509b9",
+ "ossFile": {
+  "ossWordPath": "prod/20211201/f0b22b576aed45f493246eefc6e8f3c3.docx",
+  "ossWordOfdPath": "prod/20211201/f0b22b576aed45f493246eefc6e8f3c3.ofd",
+  "ossWordOfdSize": 111848,
+  "ossPdfPath": "prod/20211201/5a091d3a4fc34494887d6172b4b0a49f.pdf",
+  "ossPdfOfdPath": "prod/20211201/5a091d3a4fc34494887d6172b4b0a49f.ofd",
+  "ossPdfOfdSize": 2845176
+ },
+ "xgwj": [
+  {
+   "bbbs": "67bf7db7256c48e183fdadf80dc14255",
+   "title": "海南省人民代表大会常务委员会关于修改《海南自由贸易港安居房建设和管理若干规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697220019b71fb233650f4",
+   "title": "海南自由贸易港安居房建设和管理若干规定",
+   "gbrq": "2026-01-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817e008c43017e04df95a509b9",
+   "title": "海南自由贸易港安居房建设和管理若干规定",
+   "gbrq": "2021-12-01",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181944069720194f8f6f3796e84",
+   "title": "海南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f8f6dfb86e82",
+   "title": "关于《海南自由贸易港安居房建设和管理若干规定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0194f8f6cc9944fb",
+   "title": "海南省人大法制委员会关于《海南自由贸易港安居房建设和管理若干规定（草案二次审议稿）》修改意见的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f8f6b9076e7d",
+   "title": "海南省人大法制委员会关于《海南自由贸易港安居房建设和管理若干规定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181944069720194f8f707ff6e88",
+   "title": "海南省人大常委会环境资源工作委员会关于《海南自由贸易港安居房建设和管理若干规定（草案）》的审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "海南省人民代表大会常务委员会",
+ "gbrq": "2021-12-01",
+ "sxrq": "2022-01-01",
+ "title": "海南自由贸易港安居房建设和管理若干规定",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819014ec3f01905db7809d5399",
+ "ossFile": {
+  "ossWordPath": "prod/20240611/d8f68579f8c34f72b1347b26c9549434.docx",
+  "ossWordOfdPath": "prod/20240611/d8f68579f8c34f72b1347b26c9549434.ofd",
+  "ossWordOfdSize": 114712,
+  "ossPdfPath": "prod/20240611/d717f4ddf8ef408f87d3c6a3948f929e.pdf",
+  "ossPdfOfdPath": "prod/20240611/d717f4ddf8ef408f87d3c6a3948f929e.ofd",
+  "ossPdfOfdSize": 294827
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192b80c05fc1953",
+   "title": "武威市献血条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b80ba5821916",
+   "title": "武威市献血条例批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192b80bcb77191c",
+   "title": "武威市献血条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b80bb9241946",
+   "title": "武威市献血条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192b80bf38f1950",
+   "title": "武威市献血条例审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "武威市人民代表大会常务委员会",
+ "gbrq": "2024-06-11",
+ "sxrq": "2024-07-01",
+ "title": "武威市献血条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

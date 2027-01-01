@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081817b96962b017b9f43e93d119b",
+ "ossFile": {
+  "ossWordPath": "prod/20210802/17d7b1514989455b8b72e27374bef290.doc",
+  "ossWordOfdPath": "prod/20210802/17d7b1514989455b8b72e27374bef290.ofd",
+  "ossWordOfdSize": 107695,
+  "ossPdfPath": "prod/20210802/aa84b5d4299c4f968b949728fafcd653.pdf",
+  "ossPdfOfdPath": "prod/20210802/aa84b5d4299c4f968b949728fafcd653.ofd",
+  "ossPdfOfdSize": 2990397
+ },
+ "xgwj": [
+  {
+   "bbbs": "58fac9ed904b404f87daa297ccde4c5a",
+   "title": "石家庄市人民代表大会常务委员会关于废止《石家庄市城市居民委员会组织条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b96962b017b9f43e93d119b",
+   "title": "石家庄市城市居民委员会组织条例",
+   "gbrq": "2021-08-02",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161281caa5a5ddb",
+   "title": "石家庄市城市居民委员会组织条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817bbfcb02017bc9484583068d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bc948480806be",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfc2c9017bc94840ba06b9",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bc94843490688",
+   "title": "起草说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817bbfcb02017bc948423e0684",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2021-08-02",
+ "sxrq": "2021-08-02",
+ "title": "石家庄市城市居民委员会组织条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

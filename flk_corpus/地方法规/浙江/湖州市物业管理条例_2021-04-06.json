@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff80808177e75f880178fc90717e492f",
+ "ossFile": {
+  "ossWordPath": "prod/20210406/0b8ab3daadd14d8db372336c8f4acf2b.docx",
+  "ossWordOfdPath": "prod/20210406/0b8ab3daadd14d8db372336c8f4acf2b.ofd",
+  "ossWordOfdSize": 184028,
+  "ossPdfPath": "prod/20210406/a93f16d7cb434ac9906e72d60524f8c0.pdf",
+  "ossPdfOfdPath": "prod/20210406/a93f16d7cb434ac9906e72d60524f8c0.ofd",
+  "ossPdfOfdSize": 3355419
+ },
+ "xgwj": [
+  {
+   "bbbs": "e7ddac20f21644b796d5f0822cd8aacf",
+   "title": "湖州市人民代表大会常务委员会关于修改《湖州市物业管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819dba1254019dcdfc1fea2f4a",
+   "title": "湖州市物业管理条例",
+   "gbrq": "2026-04-01",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808177e75f880178fc90717e492f",
+   "title": "湖州市物业管理条例",
+   "gbrq": "2021-04-06",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181796a6a0501797f58cebc0bb2",
+   "title": "湖州市物业管理条例(公告)",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a636a01797f58d5550c0a",
+   "title": "湖州市物业管理条例（批准决定）",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6e2b01797f58d70f0bdc",
+   "title": "湖州市物业管理条例(草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181796a6a0501797f58d1c40bb5",
+   "title": "关于《宁波市法治乡村建设促进条例》等十三件报批法规审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖州市人民代表大会",
+ "gbrq": "2021-04-06",
+ "sxrq": "2021-05-01",
+ "title": "湖州市物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

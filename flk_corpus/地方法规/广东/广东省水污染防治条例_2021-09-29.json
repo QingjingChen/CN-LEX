@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff808181842c261c01845b80d35b07b4",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/aa4402ed7cf44d1f89b3e78e6d69eb5b.docx",
+  "ossWordOfdPath": "prod/20210929/aa4402ed7cf44d1f89b3e78e6d69eb5b.ofd",
+  "ossWordOfdSize": 237690,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1cf000801a210ab6a8d3b46",
+   "title": "广东省水污染防治条例",
+   "gbrq": "2026-07-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181842c261c01845b80d35b07b4",
+   "title": "广东省水污染防治条例",
+   "gbrq": "2021-09-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808081752b7d4301766ac04f4f7f04",
+   "title": "广东省水污染防治条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d01854c75f8042150",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc786601854c7537652140",
+   "title": "决定文本(九项法规修改决定)",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854c7612472153",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854c7622b42156",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818184cc7d4d01854c76334a215a",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2021-09-29",
+ "title": "广东省水污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

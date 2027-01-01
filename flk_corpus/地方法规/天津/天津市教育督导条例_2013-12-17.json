@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ccb4940d04",
+ "ossFile": {
+  "ossWordPath": "prod/20131217/a5658efcdee347f1ab388f34eb3dec9d.doc",
+  "ossWordOfdPath": "prod/20131217/a5658efcdee347f1ab388f34eb3dec9d.ofd",
+  "ossWordOfdSize": 90302,
+  "ossPdfPath": "prod/20131217/fdc8d62b6bee4163823ca6aff3427582.pdf",
+  "ossPdfOfdPath": "prod/20131217/fdc8d62b6bee4163823ca6aff3427582.ofd",
+  "ossPdfOfdSize": 3356958
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017dd6b371582a74",
+   "title": "天津市人民代表大会常务委员会关于修改《天津市促进科技成果转化条例》等五部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817d7e729d017d8eacbcbc20c5",
+   "title": "天津市教育督导条例",
+   "gbrq": "2021-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ccb4940d04",
+   "title": "天津市教育督导条例",
+   "gbrq": "2013-12-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "天津市人民代表大会常务委员会",
+ "gbrq": "2013-12-17",
+ "sxrq": null,
+ "title": "天津市教育督导条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

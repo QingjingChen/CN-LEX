@@ -1,0 +1,65 @@
+{
+ "bbbs": "94bb23d2377d4834aef72bdddf1ab532",
+ "ossFile": {
+  "ossWordPath": "prod/20261203/863823bfbac048e88072ea4193fc29ce.docx",
+  "ossWordOfdPath": "prod/20261203/863823bfbac048e88072ea4193fc29ce.ofd",
+  "ossWordOfdSize": 120347,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "19d2f3d434a34341acca928f66541284",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9a4c76f0e7654bc5a0d3f0165b7ac963",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "2d5801af4d6d4d8f826b19a79939d5c0",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8e34ce6e9787451ca74cbfadc343af71",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "2c90e5bb692e8155016931e24d3c0a91",
+   "title": "揭阳市重点流域水环境保护条例"
+  },
+  {
+   "bbbs": "4028abcc61277793016127f1e2dc31b1",
+   "title": "揭阳市扬尘污染防治条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "揭阳市人民代表大会常务委员会",
+ "gbrq": "2026-12-03",
+ "sxrq": "2026-12-03",
+ "title": "揭阳市人民代表大会常务委员会关于修改《揭阳市扬尘污染防治条例》、《揭阳市重点流域水环境保护条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

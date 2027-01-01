@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127ce3e6d0e35",
+ "ossFile": {
+  "ossWordPath": "prod/20150327/f675240e0a714d04916dfa18d5862576.docx",
+  "ossWordOfdPath": "prod/20150327/f675240e0a714d04916dfa18d5862576.ofd",
+  "ossWordOfdSize": 154393,
+  "ossPdfPath": "prod/20150327/4b3b40fea42247198e4d812bce7c25b8.pdf",
+  "ossPdfOfdPath": "prod/20150327/4b3b40fea42247198e4d812bce7c25b8.ofd",
+  "ossPdfOfdSize": 412105
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0931019300efff5468db",
+   "title": "贵州省专利条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ce3e6d0e35",
+   "title": "贵州省专利条例",
+   "gbrq": "2015-03-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2015-03-27",
+ "sxrq": "2015-05-01",
+ "title": "贵州省专利条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

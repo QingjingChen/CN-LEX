@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161283ae4b77a57",
+ "ossFile": {
+  "ossWordPath": "prod/19980327/67714f2d25e04d94aee2f4c45117ffdb.docx",
+  "ossWordOfdPath": "prod/19980327/67714f2d25e04d94aee2f4c45117ffdb.ofd",
+  "ossWordOfdSize": 116086,
+  "ossPdfPath": "prod/19980327/e1688432e8e44e7785c7c0f58ea7f223.pdf",
+  "ossPdfOfdPath": "prod/19980327/e1688432e8e44e7785c7c0f58ea7f223.ofd",
+  "ossPdfOfdSize": 193676
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b019300de530206f6",
+   "title": "贵州省农业技术推广条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161283ae4b77a57",
+   "title": "贵州省农业技术推广条例",
+   "gbrq": "1998-03-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "1998-03-27",
+ "sxrq": null,
+ "title": "贵州省农业技术推广条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

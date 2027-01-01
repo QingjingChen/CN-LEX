@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc6127779301612875076732ee",
+ "ossFile": {
+  "ossWordPath": "prod/20101223/7c1460e26dc04e819a188a16d97f9e1e.docx",
+  "ossWordOfdPath": "prod/20101223/7c1460e26dc04e819a188a16d97f9e1e.ofd",
+  "ossWordOfdSize": 130219,
+  "ossPdfPath": "prod/20101223/c3efc03e715e4bf98d2b7a237c466274.pdf",
+  "ossPdfOfdPath": "prod/20101223/c3efc03e715e4bf98d2b7a237c466274.ofd",
+  "ossPdfOfdSize": 268253
+ },
+ "xgwj": [
+  {
+   "bbbs": "0bb7806a009148479f93e5fbe9945df6",
+   "title": "北京市人民代表大会常务委员会关于修改部分地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817c793497017c8313ebbb3884",
+   "title": "北京市招标投标条例",
+   "gbrq": "2021-09-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc6127779301612875076732ee",
+   "title": "北京市招标投标条例",
+   "gbrq": "2010-12-23",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816ecb2302016eea52dc1901fd",
+   "title": "北京市招标投标条例",
+   "gbrq": "2002-09-06",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2010-12-23",
+ "sxrq": "2010-12-23",
+ "title": "北京市招标投标条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

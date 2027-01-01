@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8080816fbc57c1016fcb0661fd1922",
+ "ossFile": {
+  "ossWordPath": "prod/20200103/7dcb60ec44f24de39fbd175f7b22f3c8.docx",
+  "ossWordOfdPath": "prod/20200103/7dcb60ec44f24de39fbd175f7b22f3c8.ofd",
+  "ossWordOfdSize": 48111,
+  "ossPdfPath": "prod/20200103/2c0b015f2bf9408c8e7b4036ee980de3.pdf",
+  "ossPdfOfdPath": "prod/20200103/2c0b015f2bf9408c8e7b4036ee980de3.ofd",
+  "ossPdfOfdSize": 464434
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818071f2350180736c41670092",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc0180736c004b0089",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818071fafb0180736c26a90097",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc0180736c15cd008e",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181807208fc0180736c56e1009d",
+   "title": "审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "海口市人民代表大会常务委员会",
+ "gbrq": "2020-01-03",
+ "sxrq": "2020-01-03",
+ "title": "海口市人民代表大会常务委员会关于市人民政府机构改革涉及本市地方性法规规定的行政机关职责调整问题的决定",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc61277793016127d5d5e614d7",
+ "ossFile": {
+  "ossWordPath": "prod/20091127/cbb8f498197b44f383fd203e85c50a7b.docx",
+  "ossWordOfdPath": "prod/20091127/cbb8f498197b44f383fd203e85c50a7b.ofd",
+  "ossWordOfdSize": 236239,
+  "ossPdfPath": "prod/20091127/22105580f0ff42ec83694fbceac04c00.pdf",
+  "ossPdfOfdPath": "prod/20091127/22105580f0ff42ec83694fbceac04c00.ofd",
+  "ossPdfOfdSize": 478343
+ },
+ "xgwj": [
+  {
+   "bbbs": "9c8cce3cbcae40fbb55baab362b1fea2",
+   "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区物业管理条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818c24e05b018c803cac2773f9",
+   "title": "广西壮族自治区道路交通安全条例",
+   "gbrq": "2023-11-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d5d5e614d7",
+   "title": "广西壮族自治区道路交通安全条例",
+   "gbrq": "2009-11-27",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广西壮族自治区人大常务委员会",
+ "gbrq": "2009-11-27",
+ "sxrq": null,
+ "title": "广西壮族自治区道路交通安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

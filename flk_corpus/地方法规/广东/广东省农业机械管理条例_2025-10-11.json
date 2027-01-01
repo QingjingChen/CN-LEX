@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818199e72c4f019a4905d0c1738f",
+ "ossFile": {
+  "ossWordPath": "prod/20251011/a6540cc9e11c4bccb5e90ed1016f9ef2.docx",
+  "ossWordOfdPath": "prod/20251011/a6540cc9e11c4bccb5e90ed1016f9ef2.ofd",
+  "ossWordOfdSize": 124247,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818199e72c4f019a4905d0c1738f",
+   "title": "广东省农业机械管理条例",
+   "gbrq": "2025-10-11",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612839ce78793c",
+   "title": "广东省农业机械管理条例",
+   "gbrq": "2014-09-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "d82c811580c0458cbf5f7d14e601d669",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e59fdb6207374f2f834b16797223e56e",
+   "title": "修改决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a7597417b0ee47d4b9e722ed64a54390",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "43ec9f8e7d954b539b304debd42d98c0",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "180502bca06148ec8e131a0a04f6a370",
+   "title": "初步审查意见",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2025-10-11",
+ "sxrq": "2025-10-11",
+ "title": "广东省农业机械管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

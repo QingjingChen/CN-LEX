@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081819ff541ea01a08a31fe705a7c",
+ "ossFile": {
+  "ossWordPath": "prod/20260812/1bf6aa18c88c42d4a2b7f275936d698e.docx",
+  "ossWordOfdPath": "prod/20260812/1bf6aa18c88c42d4a2b7f275936d698e.ofd",
+  "ossWordOfdSize": 134946,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a08a31fe705a7c",
+   "title": "芜湖市生活垃圾分类管理条例",
+   "gbrq": "2026-08-12",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8081818d1708e0018d1f6465942268",
+   "title": "芜湖市生活垃圾分类管理条例",
+   "gbrq": "2024-01-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "7ebd06d2788248c3ae372f4d5a1d8b46",
+   "title": "芜湖市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ccd7df66a8dd49d4abc14959a9a12f36",
+   "title": "芜湖市人民代表大会常务委员会关于修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "1fef471554f142a8b9e4d7dda61e2a65",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "625436ff9d6b4d24b28738a9131ad951",
+   "title": "关于《芜湖市人民代表大会常务委员会关于修改部分地方性法规的决定》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "06efe812ef13417b8a94e45dff4139bf",
+   "title": "关于《芜湖市人民代表大会常务委员会关于修改部分地方性法规的决定》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0505a760f4d74de79aac50cbb8c26321",
+   "title": "关于《芜湖市人民代表大会常务委员会关于修改部分地方性法规的决定》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2026-08-12",
+ "sxrq": "2026-08-15",
+ "title": "芜湖市生活垃圾分类管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

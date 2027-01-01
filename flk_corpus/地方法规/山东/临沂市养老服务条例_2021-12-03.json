@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081817e008eb5017e0a4af6642688",
+ "ossFile": {
+  "ossWordPath": "prod/20211203/0490381e939245eba52098a8101581a0.docx",
+  "ossWordOfdPath": "prod/20211203/0490381e939245eba52098a8101581a0.ofd",
+  "ossWordOfdSize": 193449,
+  "ossPdfPath": "prod/20211203/655fc5e048854519982ae580a9c4cd75.pdf",
+  "ossPdfOfdPath": "prod/20211203/655fc5e048854519982ae580a9c4cd75.ofd",
+  "ossPdfOfdSize": 5312908
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017e2ef1f9124319",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2ef23b694202",
+   "title": "山东省人民代表大会常务委员会关于批准《临沂市养老服务条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017e2ef216bc431d",
+   "title": "关于《临沂市养老服务促进条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017e2ef222d2109a",
+   "title": "关于《临沂市养老服务促进条例（草案修改稿）》修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017e2ef22f2d4201",
+   "title": "关于《临沂市养老服务促进条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "临沂市人民代表大会常务委员会",
+ "gbrq": "2021-12-03",
+ "sxrq": "2022-05-01",
+ "title": "临沂市养老服务条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

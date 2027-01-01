@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff808181927f093101938f548c4f4601",
+ "ossFile": {
+  "ossWordPath": "prod/20240926/4d7c97d8c2a146e09115bd6039814191.docx",
+  "ossWordOfdPath": "prod/20240926/4d7c97d8c2a146e09115bd6039814191.ofd",
+  "ossWordOfdSize": 156461,
+  "ossPdfPath": "prod/20240926/0fb4b49f2a02415b89dedebdb014daf5.pdf",
+  "ossPdfOfdPath": "prod/20240926/0fb4b49f2a02415b89dedebdb014daf5.ofd",
+  "ossPdfOfdSize": 873582
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f093101938f548c4f4601",
+   "title": "云南省司法鉴定管理条例",
+   "gbrq": "2024-09-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016127e6dc2a2603",
+   "title": "云南省司法鉴定管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b2d1a019399940c734dc7",
+   "title": "云南省人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193999348424cd9",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0193999352474ce0",
+   "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0193999400d44dc0",
+   "title": "对《关于废止和修改部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01939993fa844dbb",
+   "title": "云南省人民代表大会法制委员会关于《废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a01939994121e4dcb",
+   "title": "云南省人民代表大会常务委员会法制工作委员会关于《废止和修改部分地方性法规的决定（草案）》审议意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "云南省人民代表大会常务委员会",
+ "gbrq": "2024-09-26",
+ "sxrq": "2024-09-26",
+ "title": "云南省司法鉴定管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

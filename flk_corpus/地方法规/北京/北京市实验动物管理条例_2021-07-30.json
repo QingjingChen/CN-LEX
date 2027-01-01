@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff8081817b39d2f9017b3e9258f106de",
+ "ossFile": {
+  "ossWordPath": "prod/20210730/7650232146074c94acad6594c0d7d70b.doc",
+  "ossWordOfdPath": "prod/20210730/7650232146074c94acad6594c0d7d70b.ofd",
+  "ossWordOfdSize": 127271,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081817b39d2f9017b3e9258f106de",
+   "title": "北京市实验动物管理条例",
+   "gbrq": "2021-07-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161286e3e5e2c7d",
+   "title": "北京市实验动物管理条例",
+   "gbrq": "2004-12-02",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817b4e7fa6017b521694650103",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e92cc017b521695250111",
+   "title": "决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b521691ef00f0",
+   "title": "草案的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b521690e200ed",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817b4e9497017b52169ad300f8",
+   "title": "表决稿的说明",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "北京市人民代表大会常务委员会",
+ "gbrq": "2021-07-30",
+ "sxrq": "2021-07-30",
+ "title": "北京市实验动物管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

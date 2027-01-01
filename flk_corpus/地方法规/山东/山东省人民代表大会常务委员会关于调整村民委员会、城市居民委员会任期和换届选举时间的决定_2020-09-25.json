@@ -1,0 +1,45 @@
+{
+ "bbbs": "ff80808175265dd401757876fcb1460a",
+ "ossFile": {
+  "ossWordPath": "prod/20200925/73173bbf3b01448fb7ff2062027df46d.docx",
+  "ossWordOfdPath": "prod/20200925/73173bbf3b01448fb7ff2062027df46d.ofd",
+  "ossWordOfdSize": 42230,
+  "ossPdfPath": "prod/20200925/8fa2358f2fab481c99136f4acec3d773.pdf",
+  "ossPdfOfdPath": "prod/20200925/8fa2358f2fab481c99136f4acec3d773.ofd",
+  "ossPdfOfdSize": 195886
+ },
+ "xgwj": [
+  {
+   "bbbs": "94cc679916404d7c8d859db1c33f651a",
+   "title": "山东省人民代表大会常务委员会关于废止《山东省农村初级卫生保健条例》等三件地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818b81a45d018bdbae571a33fa",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818b81a45d018bdbae77fb33fc",
+   "title": "关于《关于调整村民委员会、城市居民委员会任期和换届选举时间的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "法规性决定",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2020-09-25",
+ "sxrq": "2020-09-25",
+ "title": "山东省人民代表大会常务委员会关于调整村民委员会、城市居民委员会任期和换届选举时间的决定",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

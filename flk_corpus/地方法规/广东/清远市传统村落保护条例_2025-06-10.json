@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff808181971b86bf0197ab5f60c73570",
+ "ossFile": {
+  "ossWordPath": "prod/20250610/3410c02006a140e7aec9f935caf2810d.docx",
+  "ossWordOfdPath": "prod/20250610/3410c02006a140e7aec9f935caf2810d.ofd",
+  "ossWordOfdSize": 132051,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197c3f4cc256202",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197c3f466465af4",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c3f4a3b461fa",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c3f48eab61f6",
+   "title": "修改情况报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197c3f47b970a9c",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197c3f4e0d26204",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "清远市人民代表大会常务委员会",
+ "gbrq": "2025-06-10",
+ "sxrq": "2025-07-01",
+ "title": "清远市传统村落保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

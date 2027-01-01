@@ -1,0 +1,69 @@
+{
+ "bbbs": "4aaf3ce2eb8f4fdd956b447a204602f3",
+ "ossFile": {
+  "ossWordPath": "prod/20260331/5ba8646505f548388de44f68b373a2f7.docx",
+  "ossWordOfdPath": "prod/20260331/5ba8646505f548388de44f68b373a2f7.ofd",
+  "ossWordOfdSize": 149514,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "9a59a9660e384ddd9a31989e28032e1c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b5fc42893314465ea273c70149bbb7ce",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a14d6fc119e14eb381fe26a4c2fd71b4",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "94db6b4588cd452093bbe74094d99484",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6ee041a7dd9f49a49ee324727b444b85",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff80808176f4df370176f6623f94029f",
+   "title": "阳江市公园绿地管理条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "阳江市人民代表大会常务委员会",
+ "gbrq": "2026-03-31",
+ "sxrq": "2026-03-31",
+ "title": "阳江市人民代表大会常务委员会关于修改《阳江市公园绿地管理条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

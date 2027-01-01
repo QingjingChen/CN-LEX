@@ -1,0 +1,53 @@
+{
+ "bbbs": "5277b44f2c3645c4ad0adf6fe43c52e1",
+ "ossFile": {
+  "ossWordPath": "prod/20260605/3116b4f152ce429fb9450b01e7b05aae.docx",
+  "ossWordOfdPath": "prod/20260605/3116b4f152ce429fb9450b01e7b05aae.ofd",
+  "ossWordOfdSize": 88892,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "5007064cafa545d7a739405062f3fa33",
+   "title": "山西省人民代表大会常务委员会公告（第七十三号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "8a1c81854ba34599a99d1915c6ca3737",
+   "title": "关于《山西省动物防疫条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "708831d7b28e47ef9ec614ba0e3103dd",
+   "title": "关于《山西省动物防疫条例》修正草案的审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081817cdb0404017cde6dd9fb1321",
+   "title": "山西省动物防疫条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2026-06-05",
+ "sxrq": "2026-06-05",
+ "title": "山西省人民代表大会常务委员会关于修改《山西省动物防疫条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,83 @@
+{
+ "bbbs": "ff8081819ff541ea01a022ac40225457",
+ "ossFile": {
+  "ossWordPath": "prod/20260724/46fbeca1e30c44ddaf65548db0a535db.docx",
+  "ossWordOfdPath": "prod/20260724/46fbeca1e30c44ddaf65548db0a535db.ofd",
+  "ossWordOfdSize": 143394,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a022ac40225457",
+   "title": "济南市水资源管理条例",
+   "gbrq": "2026-07-24",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff808181907350630190c490bc283467",
+   "title": "济南市水资源管理条例",
+   "gbrq": "2024-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127d5f1c414f3",
+   "title": "济南市水资源管理条例",
+   "gbrq": "2013-03-29",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "54862d3e54f847218b1cb52db2c1db24",
+   "title": "济南市人民代表大会常务委员会公告第41号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "44f95cb74f264e36920897230e7ab924",
+   "title": "济南市人民代表大会常务委员会关于修改《济南市大气污染防治条例》等八件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a25952fd8ae94352bb6dbc1c6de3595e",
+   "title": "山东省人民代表大会常务委员会关于批准《济南市人民代表大会常务委员会关于修改〈济南市大气污染防治条例〉等八件地方性法规的决定》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "6d4857d7498549079771813d578d1b4b",
+   "title": "关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》和《〈济南市城市建筑垃圾管理条例〉等三件地方性法规废止案（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "4ad874ae38a64d1688cd568d3f634afe",
+   "title": "济南市人民代表大会法制委员会关于《〈济南市大气污染防治条例〉等八件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "济南市人民代表大会常务委员会",
+ "gbrq": "2026-07-24",
+ "sxrq": "2026-08-15",
+ "title": "济南市水资源管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819aedd63e019b4e0d29aa0e8d",
+ "ossFile": {
+  "ossWordPath": "prod/20251205/fa0662f9fa3345bfab6ae47b7259623e.docx",
+  "ossWordOfdPath": "prod/20251205/fa0662f9fa3345bfab6ae47b7259623e.ofd",
+  "ossWordOfdSize": 149403,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819aedd63e019b4e0d29aa0e8d",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2025-12-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec033e70d71c6",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127e9c26d2928",
+   "title": "河南省地质环境保护条例",
+   "gbrq": "2012-04-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "6c8f2b43bb62401db225f4e25e10a323",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a1144e4fb3f347dca318b4943e03367e",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "e04a2d139d694d87a49d9606b879e5b9",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ac6f5582ecc1452a811b42e129e90ae2",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2025-12-05",
+ "sxrq": "2025-12-05",
+ "title": "河南省地质环境保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bbbs": "ff80818189b5beeb0189f739191227b7",
+ "ossFile": {
+  "ossWordPath": "prod/20230726/2ddd233fafb04d30a19e2e6bfe7ea120.docx",
+  "ossWordOfdPath": "prod/20230726/2ddd233fafb04d30a19e2e6bfe7ea120.ofd",
+  "ossWordOfdSize": 161780,
+  "ossPdfPath": "prod/20230726/05ffd1c769d44838a44c1bc0c2655669.pdf",
+  "ossPdfOfdPath": "prod/20230726/05ffd1c769d44838a44c1bc0c2655669.ofd",
+  "ossPdfOfdSize": 6376383
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818189b5beeb0189f739191227b7",
+   "title": "山东省地方立法条例",
+   "gbrq": "2023-07-26",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba61755c3d016178c42788007e",
+   "title": "山东省地方立法条例",
+   "gbrq": "2017-02-11",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818a21dc13018b645dbea0182b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818d6a424b018feb16a90f5fd3",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e8b2018bdbd0fc915cf9",
+   "title": "山东省人民代表大会常务委员会关于修改《山东省地方立法条例》的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21e6c3018b645db36b1913",
+   "title": "关于《山东省地方立法条例（修正草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818a21dc13018b645dab0b1824",
+   "title": "山东省人大法制委员会关于《山东省地方立法条例（修正草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山东省人民代表大会常务委员会",
+ "gbrq": "2023-07-26",
+ "sxrq": "2023-07-26",
+ "title": "山东省地方立法条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

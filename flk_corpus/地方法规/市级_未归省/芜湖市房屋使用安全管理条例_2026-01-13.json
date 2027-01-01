@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081819c230ed9019c4559ca2a51a5",
+ "ossFile": {
+  "ossWordPath": "prod/20260113/42cd5a87b5f54787af275691ce0a898f.docx",
+  "ossWordOfdPath": "prod/20260113/42cd5a87b5f54787af275691ce0a898f.ofd",
+  "ossWordOfdSize": 142561,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "b82ace44efbf4c769a9dffe09b4cd43a",
+   "title": "芜湖市人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "12f0b5d82a9642e0b65781bec870ae1d",
+   "title": "批准决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ada606f4c32648fd90954cdb3ef973af",
+   "title": "关于《芜湖市房屋使用安全管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9cd8cb4b87bd469e8576a19015ba8e10",
+   "title": "关于《芜湖市房屋使用安全管理条例》审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "b6a8d60968624c078a4f2fbb70c1fd29",
+   "title": "关于《芜湖市房屋使用安全管理条例》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "芜湖市人民代表大会常务委员会",
+ "gbrq": "2026-01-13",
+ "sxrq": "2026-07-01",
+ "title": "芜湖市房屋使用安全管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc612777930161288bca7e4265",
+ "ossFile": {
+  "ossWordPath": "prod/20170603/0a5d21ad1eaa41ebaec1725615c8e7c1.docx",
+  "ossWordOfdPath": "prod/20170603/0a5d21ad1eaa41ebaec1725615c8e7c1.ofd",
+  "ossWordOfdSize": 157241,
+  "ossPdfPath": "prod/20170603/642fa18bdfb149aab6e7e63f5f995f55.pdf",
+  "ossPdfOfdPath": "prod/20170603/642fa18bdfb149aab6e7e63f5f995f55.ofd",
+  "ossPdfOfdSize": 3419549
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081817d99a39f017e387c8a2545f7",
+   "title": "四川省人民代表大会常务委员会关于修改《四川省水利工程管理条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a03d7a1407484d",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817d556746017d753f0a2818b9",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161288bca7e4265",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "2017-06-03",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc61277793016128234ffb6560",
+   "title": "四川省水利工程管理条例",
+   "gbrq": "1998-08-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "四川省人民代表大会常务委员会",
+ "gbrq": "2017-06-03",
+ "sxrq": "2017-08-01",
+ "title": "四川省水利工程管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,64 @@
+{
+ "bbbs": "ff8081818c24e05b018cafb2f26b3153",
+ "ossFile": {
+  "ossWordPath": "prod/20231201/7b04aaffbeab436c8696d021b1466cf2.docx",
+  "ossWordOfdPath": "prod/20231201/7b04aaffbeab436c8696d021b1466cf2.ofd",
+  "ossWordOfdSize": 139581,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce31f018cd390a4cf39a6",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd3910ea53947",
+   "title": "山东省人民代表大会常务委员会关于批准《威海市城乡供水安全条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018cd390cf653941",
+   "title": "关于《威海市城乡供水安全条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018cd390e1cb39ae",
+   "title": "关于《威海市城乡供水安全条例（草案修改稿）》修改情况的说明_",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018cd390f5961672",
+   "title": "关于《威海市城乡供水安全条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "威海市人民代表大会常务委员会",
+ "gbrq": "2023-12-01",
+ "sxrq": "2024-01-01",
+ "title": "威海市城乡供水安全条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

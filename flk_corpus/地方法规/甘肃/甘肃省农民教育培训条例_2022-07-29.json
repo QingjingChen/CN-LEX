@@ -1,0 +1,69 @@
+{
+ "bbbs": "ff80818182d3e4cf0182d408b63c0114",
+ "ossFile": {
+  "ossWordPath": "prod/20220729/d3b89907f98f495fa112d9e15b10822d.docx",
+  "ossWordOfdPath": "prod/20220729/d3b89907f98f495fa112d9e15b10822d.ofd",
+  "ossWordOfdSize": 103626,
+  "ossPdfPath": "prod/20220729/173fcf8b6fe645deb9a6d173e757040f.pdf",
+  "ossPdfOfdPath": "prod/20220729/173fcf8b6fe645deb9a6d173e757040f.ofd",
+  "ossPdfOfdSize": 387042
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff80818182d3e4cf0182d408b63c0114",
+   "title": "甘肃省农民教育培训条例",
+   "gbrq": "2022-07-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280587a1472b",
+   "title": "甘肃省农民教育培训条例",
+   "gbrq": "2011-04-01",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818182cf5c2201833b4641e53147",
+   "title": "甘肃省农民教育培训条例公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201833b45abb8313f",
+   "title": "甘肃省农民教育培训条例说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201833b4584a3313d",
+   "title": "甘肃省农民教育培训条例修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818182cf5c2201833b4562e0313b",
+   "title": "甘肃省农民教育培训条例审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2022-07-29",
+ "sxrq": "2022-11-01",
+ "title": "甘肃省农民教育培训条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

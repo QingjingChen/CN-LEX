@@ -1,0 +1,37 @@
+{
+ "bbbs": "4028abcc61277793016128513ad510f9",
+ "ossFile": {
+  "ossWordPath": "prod/20120726/d3e2aca76bcc448798eb500bba30cf52.docx",
+  "ossWordOfdPath": "prod/20120726/d3e2aca76bcc448798eb500bba30cf52.ofd",
+  "ossWordOfdSize": 67717,
+  "ossPdfPath": "prod/20120726/7ce46e61e370486dad64e6124f8bbfb1.pdf",
+  "ossPdfOfdPath": "prod/20120726/7ce46e61e370486dad64e6124f8bbfb1.ofd",
+  "ossPdfOfdSize": 149445
+ },
+ "xgwj": [
+  {
+   "bbbs": "582a364f34b64e1bbcb7c155e44962c3",
+   "title": "广东省人民代表大会常务委员会关于废止《广东省农民负担管理条例》和《广东省行政执法队伍管理条例》两项地方性法规的决定"
+  }
+ ],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818184cc7d4d01854ce4ba0e224f",
+   "title": "废止决定",
+   "titleHighLight": null,
+   "busiType": "废止决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "广东省人民代表大会常务委员会",
+ "gbrq": "2012-07-26",
+ "sxrq": null,
+ "title": "广东省行政执法队伍管理条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

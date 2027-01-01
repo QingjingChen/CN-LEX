@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081818793d8520187b733ee955112",
+ "ossFile": {
+  "ossWordPath": "prod/20230404/078ee190caa645fba66b1d2642eec77f.docx",
+  "ossWordOfdPath": "prod/20230404/078ee190caa645fba66b1d2642eec77f.ofd",
+  "ossWordOfdSize": 195468,
+  "ossPdfPath": "prod/20230404/a61efdc8229b43579f3e12e0fe5afeb2.pdf",
+  "ossPdfOfdPath": "prod/20230404/a61efdc8229b43579f3e12e0fe5afeb2.ofd",
+  "ossPdfOfdSize": 740757
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818187aa32f90187c20855080641",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187217f6e0187c2080837411f",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181865ee3360187c2083100777f",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818187aa32f90187c2081d5c063a",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "石家庄市人民代表大会常务委员会",
+ "gbrq": "2023-04-04",
+ "sxrq": "2023-05-01",
+ "title": "石家庄市优化营商环境条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

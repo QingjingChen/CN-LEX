@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff80818191d60d410191d99af11508ae",
+ "ossFile": {
+  "ossWordPath": "prod/20190928/85d776d315434ed2b2db5f2bc6aa4c91.docx",
+  "ossWordOfdPath": "prod/20190928/85d776d315434ed2b2db5f2bc6aa4c91.ofd",
+  "ossWordOfdSize": 170815,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "7dbc4e58bff54c04af1f63f7d21193e8",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省旅游条例》等6件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819b697249019bc4cdbb9035a0",
+   "title": "江西省河道采砂管理条例",
+   "gbrq": "2025-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80818191d60d410191d99af11508ae",
+   "title": "江西省河道采砂管理条例",
+   "gbrq": "2019-09-28",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5ba6200715a01644ef5157a7856",
+   "title": "江西省河道采砂管理条例",
+   "gbrq": "2018-05-31",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ff4fce408e",
+   "title": "江西省河道采砂管理条例",
+   "gbrq": "2016-09-22",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff80818191d66d8d0192409e299631f3",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db10440192409e5eb62ef5",
+   "title": "江西省人民代表大会常务委员会关于修改《江西省反窃电办法》等45件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db1044019238410c7323ff",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923841075823fd",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "江西省人民代表大会常务委员会",
+ "gbrq": "2019-09-28",
+ "sxrq": "2019-09-28",
+ "title": "江西省河道采砂管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

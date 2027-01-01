@@ -1,0 +1,75 @@
+{
+ "bbbs": "ff8081819ff541ea01a040e2766e531a",
+ "ossFile": {
+  "ossWordPath": "prod/20260801/86cc8519d9fc4e31a523fe458aa4ce9c.docx",
+  "ossWordOfdPath": "prod/20260801/86cc8519d9fc4e31a523fe458aa4ce9c.ofd",
+  "ossWordOfdSize": 145136,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a040e2766e531a",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2026-08-01",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec02fda3b70bb",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2018-09-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127ebfc232bae",
+   "title": "河南省云台山景区保护条例",
+   "gbrq": "2013-09-26",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "5daa75ca02c94a8a81cabf89d0810604",
+   "title": "河南省第十四届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "7b8e75b6175648e29d76badd65a064fe",
+   "title": "河南省人民代表大会常务委员会关于修改《河南省大气污染防治条例》等十九部地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f4ddc62a119b456e92918bbb06a94b86",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "a8cf8ad32adc41abaf832ee6ce4932f7",
+   "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省大气污染防治条例〉等十九部地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "河南省人民代表大会常务委员会",
+ "gbrq": "2026-08-01",
+ "sxrq": "2026-08-15",
+ "title": "河南省云台山景区保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

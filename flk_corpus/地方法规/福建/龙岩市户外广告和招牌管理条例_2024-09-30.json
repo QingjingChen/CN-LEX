@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff808181927f0e7b0192b85e36051e51",
+ "ossFile": {
+  "ossWordPath": "prod/20240930/05b69508c2aa4fd9b373add72b5944c6.docx",
+  "ossWordOfdPath": "prod/20240930/05b69508c2aa4fd9b373add72b5944c6.ofd",
+  "ossWordOfdSize": 156518,
+  "ossPdfPath": "prod/20240930/344aec23259a4025abb152ffc8abb347.pdf",
+  "ossPdfOfdPath": "prod/20240930/344aec23259a4025abb152ffc8abb347.ofd",
+  "ossPdfOfdSize": 289528
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b0192c7dd6ec42d36",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7dd75472d37",
+   "title": "福建省人民代表大会常务委员会关于批准《龙岩市户外广告和招牌管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b2d1a0192c7dd7b9f2d2f",
+   "title": "关于《龙岩市户外广告和招牌管理条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b0192c7dd81f02d3f",
+   "title": "关于《漳州市海绵城市建设管理条例》等七部法规审查的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "龙岩市人民代表大会常务委员会",
+ "gbrq": "2024-09-30",
+ "sxrq": "2025-01-01",
+ "title": "龙岩市户外广告和招牌管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,72 @@
+{
+ "bbbs": "ff8081817dc68c03017dc7675f5b04ab",
+ "ossFile": {
+  "ossWordPath": "prod/20210929/2a04f39593f94fbab9d96e2ceea3b47c.docx",
+  "ossWordOfdPath": "prod/20210929/2a04f39593f94fbab9d96e2ceea3b47c.ofd",
+  "ossWordOfdSize": 133337,
+  "ossPdfPath": "prod/20210929/6c663d47ba144f97b28b3ab6d76dafc9.pdf",
+  "ossPdfOfdPath": "prod/20210929/6c663d47ba144f97b28b3ab6d76dafc9.ofd",
+  "ossPdfOfdSize": 5039995
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817d99a39f017deb20bd5a336c",
+   "title": "山西省人民代表大会常务委员会公告（第一百号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a651017deb20ceab3325",
+   "title": "山西省人民代表大会常务委员会公告（第一百号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817dea9c18017deb2080ef0093",
+   "title": "关于《山西省预算审查监督条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb208ef93365",
+   "title": "关于《山西省预算审查监督条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb206340335f",
+   "title": "山西省人大法制委员会关于《山西省预算审查监督条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817d99a39f017deb2074e43361",
+   "title": "山西省人大法制委员会关于《山西省预算审查监督条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "pdf",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "山西省人民代表大会常务委员会",
+ "gbrq": "2021-09-29",
+ "sxrq": "2022-01-01",
+ "title": "山西省预算审查监督条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

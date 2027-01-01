@@ -1,0 +1,89 @@
+{
+ "bbbs": "ae5d1e289c614ad5b92cafec08beeaa0",
+ "ossFile": {
+  "ossWordPath": "prod/20241223/2183fac722f8483c95aeaca936a066e7.docx",
+  "ossWordOfdPath": "prod/20241223/2183fac722f8483c95aeaca936a066e7.ofd",
+  "ossWordOfdSize": 106095,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01950268d5684d2b",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01950268ae804d24",
+   "title": "关于修改和废止部分地方性法规决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019502689c504d22",
+   "title": "关于省人民政府《关于修改和废止部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201950268e9c674d4",
+   "title": "《关于修改和废止部分地方性法规的决定（草案）》审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "ff8081818073c95d0180746e8a461147",
+   "title": "安徽省实施《中华人民共和国归侨侨眷权益保护法》办法"
+  },
+  {
+   "bbbs": "ff808181844230ec018560964d9d7061",
+   "title": "安徽省实施《中华人民共和国土壤污染防治法》办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016127d12e0c10d4",
+   "title": "安徽省劳动合同条例"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec069b8947bb3",
+   "title": "安徽省气象管理条例"
+  },
+  {
+   "bbbs": "ff80818187c29b500187efef526076fe",
+   "title": "安徽省道路运输管理条例"
+  },
+  {
+   "bbbs": "ff8080816ecb2302016ecee9877a0b27",
+   "title": "安徽省实施《中华人民共和国水土保持法》办法"
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ec071b5457d4f",
+   "title": "安徽省实施《中华人民共和国森林法》办法"
+  },
+  {
+   "bbbs": "4028abcc61277793016127c931730a0a",
+   "title": "安徽省华侨捐赠条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "安徽省人民代表大会常务委员会",
+ "gbrq": "2024-12-23",
+ "sxrq": "2024-12-23",
+ "title": "安徽省人民代表大会常务委员会关于修改和废止部分地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

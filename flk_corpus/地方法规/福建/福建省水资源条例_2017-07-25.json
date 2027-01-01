@@ -1,0 +1,47 @@
+{
+ "bbbs": "4028abcc612777930161282cdf7b7005",
+ "ossFile": {
+  "ossWordPath": "prod/20170725/8e38a3adda4b45ec8adbac8fa81f150a.docx",
+  "ossWordOfdPath": "prod/20170725/8e38a3adda4b45ec8adbac8fa81f150a.ofd",
+  "ossWordOfdSize": 144457,
+  "ossPdfPath": "prod/20170725/cd1de83099cb4fe49476ed88060d6941.pdf",
+  "ossPdfOfdPath": "prod/20170725/cd1de83099cb4fe49476ed88060d6941.ofd",
+  "ossPdfOfdSize": 785873
+ },
+ "xgwj": [
+  {
+   "bbbs": "fc66d853cfc24d7b9f95623a71cdb267",
+   "title": "福建省人民代表大会常务委员会关于修改《福建省水资源条例》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a046c121726aeb",
+   "title": "福建省水资源条例",
+   "gbrq": "2026-07-24",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818c24df58018cf0f0351b00e2",
+   "title": "福建省水资源条例",
+   "gbrq": "2023-11-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161282cdf7b7005",
+   "title": "福建省水资源条例",
+   "gbrq": "2017-07-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "福建省人民代表大会常务委员会",
+ "gbrq": "2017-07-25",
+ "sxrq": "2017-10-01",
+ "title": "福建省水资源条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

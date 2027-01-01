@@ -1,0 +1,69 @@
+{
+ "bbbs": "5a49e8209e594a4ca11ce8b2ad4b2a23",
+ "ossFile": {
+  "ossWordPath": "prod/20240802/3ba34adddc9f439999e48c8f77d21ce4.docx",
+  "ossWordOfdPath": "prod/20240802/3ba34adddc9f439999e48c8f77d21ce4.ofd",
+  "ossWordOfdSize": 102100,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff80818191db552201923a1ab07326a1",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191d66d8d01923a1a626c28dc",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201923a1a89592699",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db104401923a1a75f325ad",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818191db552201923a1ac3f726a3",
+   "title": "审查报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc612777930161284c726d0b39",
+   "title": "珠海市制定法规条例"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "珠海市人民代表大会常务委员会",
+ "gbrq": "2024-08-02",
+ "sxrq": "2024-08-02",
+ "title": "珠海市人民代表大会常务委员会关于修改《珠海市制定法规条例》的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

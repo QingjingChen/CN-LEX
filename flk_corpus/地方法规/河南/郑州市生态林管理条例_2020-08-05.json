@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff80808174bf97d20174c4351fa0038c",
+ "ossFile": {
+  "ossWordPath": "prod/20200805/be6abf37f4484cd386f1e3a0b41a106e.docx",
+  "ossWordOfdPath": "prod/20200805/be6abf37f4484cd386f1e3a0b41a106e.ofd",
+  "ossWordOfdSize": 137390,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "cd0cc89136f74a02a81db5fae9c0b388",
+   "title": "郑州市人民代表大会常务委员会关于修改《郑州市大气污染防治条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54a6401a080ad234f759b",
+   "title": "郑州市生态林管理条例",
+   "gbrq": "2026-08-13",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff80808174bf97d20174c4351fa0038c",
+   "title": "郑州市生态林管理条例",
+   "gbrq": "2020-08-05",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161285192f4114d",
+   "title": "郑州市生态林管理条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "郑州市人民代表大会常务委员会",
+ "gbrq": "2020-08-05",
+ "sxrq": "2020-08-05",
+ "title": "郑州市生态林管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

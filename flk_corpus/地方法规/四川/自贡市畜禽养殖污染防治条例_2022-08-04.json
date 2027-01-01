@@ -1,0 +1,74 @@
+{
+ "bbbs": "ff8081818364d90301837cd2a2b038d7",
+ "ossFile": {
+  "ossWordPath": "prod/20220804/c492f7f7fad54aeca14b3dfbc0555558.docx",
+  "ossWordOfdPath": "prod/20220804/c492f7f7fad54aeca14b3dfbc0555558.ofd",
+  "ossWordOfdSize": 106235,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "55051756fedf4d40ba8b3bc0198b0e0d",
+   "title": "自贡市人民代表大会常务委员会关于修改《自贡市集中式饮用水水源地保护条例》等六件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181a1440cda01a1538d54a43603",
+   "title": "自贡市畜禽养殖污染防治条例",
+   "gbrq": "2026-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d90301837cd2a2b038d7",
+   "title": "自贡市畜禽养殖污染防治条例",
+   "gbrq": "2022-08-04",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181835fb1140183d086e9c838bb",
+   "title": "市州公告-自贡市畜禽养殖污染防治条例-自贡市人大常委会公告第4号",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d086b07038e2",
+   "title": "批准决定-自贡市畜禽养殖污染防治条例",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb1140183d086cc4438b6",
+   "title": "条例说明-自贡市畜禽养殖污染防治条例",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181835fb68f0183d086bdbc38e6",
+   "title": "审议报告-自贡市畜禽养殖污染防治条例",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "自贡市人民代表大会常务委员会",
+ "gbrq": "2022-08-04",
+ "sxrq": "2023-01-01",
+ "title": "自贡市畜禽养殖污染防治条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

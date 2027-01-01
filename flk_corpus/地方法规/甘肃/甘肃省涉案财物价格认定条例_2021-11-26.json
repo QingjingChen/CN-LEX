@@ -1,0 +1,56 @@
+{
+ "bbbs": "ff8081817ddb134a017ddfd4730b062d",
+ "ossFile": {
+  "ossWordPath": "prod/20211126/301c8f31e47b46ae87018e2c62406cbe.docx",
+  "ossWordOfdPath": "prod/20211126/301c8f31e47b46ae87018e2c62406cbe.ofd",
+  "ossWordOfdSize": 95285,
+  "ossPdfPath": "prod/20211126/68b4b32f3cb74de89b470c2e060c2291.pdf",
+  "ossPdfOfdPath": "prod/20211126/68b4b32f3cb74de89b470c2e060c2291.ofd",
+  "ossPdfOfdSize": 330737
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "ff8081817e8ba40f017e9592a2c902c8",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e9592877202c5",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8ba40f017e9592750d02c2",
+   "title": "修改情况的报告",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817e8b8935017e9592678f027b",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "甘肃省人民代表大会常务委员会",
+ "gbrq": "2021-11-26",
+ "sxrq": "2022-01-01",
+ "title": "甘肃省涉案财物价格认定条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

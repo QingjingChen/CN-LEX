@@ -1,0 +1,59 @@
+{
+ "bbbs": "ff8080816eb1afb8016ebbd0434727d4",
+ "ossFile": {
+  "ossWordPath": "prod/20181129/6a76319769234eb2804c773daa7df7a1.docx",
+  "ossWordOfdPath": "prod/20181129/6a76319769234eb2804c773daa7df7a1.ofd",
+  "ossWordOfdSize": 129429,
+  "ossPdfPath": "prod/20181129/5073abdce59443098133714cd04d9817.pdf",
+  "ossPdfOfdPath": "prod/20181129/5073abdce59443098133714cd04d9817.ofd",
+  "ossPdfOfdSize": 586848
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a05ae1a94050bc",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2026-07-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818364d9030183c6415014718e",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2021-11-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019352fc49b367b5",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebbd0434727d4",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2018-11-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc612777930161280a23514b95",
+   "title": "贵州省水资源保护条例",
+   "gbrq": "2016-11-24",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2018-11-29",
+ "sxrq": "2018-11-29",
+ "title": "贵州省水资源保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

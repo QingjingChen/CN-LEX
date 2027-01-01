@@ -1,0 +1,53 @@
+{
+ "bbbs": "4028abcc61277793016128249f0166e4",
+ "ossFile": {
+  "ossWordPath": "prod/20100917/51f7af9db77547a78ebfb4deef01a7d9.docx",
+  "ossWordOfdPath": "prod/20100917/51f7af9db77547a78ebfb4deef01a7d9.ofd",
+  "ossWordOfdSize": 156596,
+  "ossPdfPath": "prod/20100917/1e33c2a9288f45c681bf45aa882f106d.pdf",
+  "ossPdfOfdPath": "prod/20100917/1e33c2a9288f45c681bf45aa882f106d.ofd",
+  "ossPdfOfdSize": 425849
+ },
+ "xgwj": [
+  {
+   "bbbs": "31c8e3b7736140e4b9cbbf4c5fb25911",
+   "title": "贵州省人民代表大会常务委员会关于修改《贵州省道路交通安全条例》等地方性法规个别条款的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181927f0e7b0196138661df4bf3",
+   "title": "贵州省消防条例",
+   "gbrq": "2025-03-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181844230ec01848a7ad7d47845",
+   "title": "贵州省消防条例",
+   "gbrq": "2021-09-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f1276019300d718e24738",
+   "title": "贵州省消防条例",
+   "gbrq": "2020-09-25",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016128249f0166e4",
+   "title": "贵州省消防条例",
+   "gbrq": "2010-09-17",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "贵州省人民代表大会常务委员会",
+ "gbrq": "2010-09-17",
+ "sxrq": "2011-01-01",
+ "title": "贵州省消防条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,86 @@
+{
+ "bbbs": "ff8081817a332fe2017a3863ccfe086f",
+ "ossFile": {
+  "ossWordPath": "prod/20201230/6f7810c7521944da91b7eb58e34dde2b.docx",
+  "ossWordOfdPath": "prod/20201230/6f7810c7521944da91b7eb58e34dde2b.ofd",
+  "ossWordOfdSize": 151593,
+  "ossPdfPath": "prod/20201230/cdab8fcded32421994a9fa8f287807c0.pdf",
+  "ossPdfOfdPath": "prod/20201230/cdab8fcded32421994a9fa8f287807c0.ofd",
+  "ossPdfOfdSize": 525212
+ },
+ "xgwj": [
+  {
+   "bbbs": "6d1e4f9d4bf24930ab43479c99485719",
+   "title": "上海市人民代表大会常务委员会关于修改《上海市公共场所控制吸烟条例》等5件地方性法规和废止《上海市企业名称登记管理规定》的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff808181868d696401869274dcfb081a",
+   "title": "上海市建筑市场管理条例",
+   "gbrq": "2022-10-28",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817a332fe2017a3863ccfe086f",
+   "title": "上海市建筑市场管理条例",
+   "gbrq": "2020-12-30",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebaf593db723a",
+   "title": "上海市建筑市场管理条例",
+   "gbrq": "2018-12-20",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161285c25b21b6a",
+   "title": "上海市建筑市场管理条例",
+   "gbrq": "2014-07-25",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817a9ec324017aa83ed679081c",
+   "title": "上海市人民代表大会常务委员会公告（第六十号）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa83ed7c907cb",
+   "title": "上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ef267017aa83ed47607c0",
+   "title": "关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817a9ec324017aa83ed3100816",
+   "title": "上海市人民代表大会法制委员会关于《上海市人民代表大会常务委员会关于修改本市部分地方性法规的决定（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "上海市人民代表大会常务委员会",
+ "gbrq": "2020-12-30",
+ "sxrq": "2021-01-01",
+ "title": "上海市建筑市场管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

@@ -1,0 +1,85 @@
+{
+ "bbbs": "ff8081818364d90301838e118d046e33",
+ "ossFile": {
+  "ossWordPath": "prod/20220829/71519c15cafe4ad4ab1fe342111731d6.docx",
+  "ossWordOfdPath": "prod/20220829/71519c15cafe4ad4ab1fe342111731d6.ofd",
+  "ossWordOfdSize": 173597,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081818364d90301838e118d046e33",
+   "title": "东莞市养犬管理条例",
+   "gbrq": "2022-08-29",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40175e5f3b7e91071",
+   "title": "东莞市养犬管理条例",
+   "gbrq": "2020-09-30",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b01948ca0105c0de4",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948c9ec1b10d3d",
+   "title": "东莞市人民代表大会常务委员会关于修改《东莞市养犬管理条例》《东莞市饮用水源水质保护条例》两项地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9ff68b4048",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948ca0040f0ddc",
+   "title": "说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081819440697201948c9ffe51404a",
+   "title": "审议结果报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b01948ca0167f0de7",
+   "title": "其他（审查报告）",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东莞市人民代表大会常务委员会",
+ "gbrq": "2022-08-29",
+ "sxrq": "2022-08-29",
+ "title": "东莞市养犬管理条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

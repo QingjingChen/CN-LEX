@@ -1,0 +1,73 @@
+{
+ "bbbs": "ff8081819ff541ea01a0652bf7721bfb",
+ "ossFile": {
+  "ossWordPath": "prod/20260731/f7c83ebaf3564e378673e6948be4bc85.docx",
+  "ossWordOfdPath": "prod/20260731/f7c83ebaf3564e378673e6948be4bc85.ofd",
+  "ossWordOfdSize": 166516,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a0652bf7721bfb",
+   "title": "浙江省饮用水水源保护条例",
+   "gbrq": "2026-07-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "ff80808175265dd40176895c61610b06",
+   "title": "浙江省饮用水水源保护条例",
+   "gbrq": "2020-11-27",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816eb1afb8016ebb4784a9026d",
+   "title": "浙江省饮用水水源保护条例",
+   "gbrq": "2018-11-30",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc61277793016127f503be3528",
+   "title": "浙江省饮用水水源保护条例",
+   "gbrq": "2011-12-13",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "e404451cee514cefaed46ab58c84281c",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省水污染防治条例》等三件地方性法规的决定（公告）",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "33cf9d1dedef48c4b2be92be6ed63037",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省水污染防治条例》等三件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "c9db4479f3634ddcbc6051f6589fd610",
+   "title": "浙江省人民代表大会常务委员会关于修改《浙江省水污染防治条例》等三件地方性法规的决定(草案说明）",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "浙江省人民代表大会常务委员会",
+ "gbrq": "2026-07-31",
+ "sxrq": "2026-08-15",
+ "title": "浙江省饮用水水源保护条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}

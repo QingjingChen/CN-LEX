@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff808181927f09310193f78dc487512f",
+ "ossFile": {
+  "ossWordPath": "prod/20241122/d9f5e5d25df741adabb00b0bbc6d0bc7.docx",
+  "ossWordOfdPath": "prod/20241122/d9f5e5d25df741adabb00b0bbc6d0bc7.ofd",
+  "ossWordOfdSize": 169569,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "05beb37798c5499bb83e9a2a4d7ab971",
+   "title": "东营市人民代表大会常务委员会关于修改《东营市大气污染防治条例》等四件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff54ab801a023977f185da9",
+   "title": "东营市生活垃圾分类管理条例",
+   "gbrq": "2026-07-23",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff808181927f09310193f78dc487512f",
+   "title": "东营市生活垃圾分类管理条例",
+   "gbrq": "2024-11-22",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181927b083b019449e2cd864bac",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019449e2b99e4ba8",
+   "title": "山东省人民代表大会常务委员会关于批准《东营市生活垃圾分类管理条例》的决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019449e281a20698",
+   "title": "关于《东营市生活垃圾分类管理条例（草案）》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181927b083b019449e2943a4ba4",
+   "title": "关于《东营市生活垃圾分类管理条例（草案修改稿）》修改情况的说明",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818194406972019449e2a613069f",
+   "title": "关于《东营市生活垃圾分类管理条例（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "东营市人民代表大会常务委员会",
+ "gbrq": "2024-11-22",
+ "sxrq": "2025-07-01",
+ "title": "东营市生活垃圾分类管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

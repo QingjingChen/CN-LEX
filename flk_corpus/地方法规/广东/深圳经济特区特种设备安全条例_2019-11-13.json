@@ -1,0 +1,47 @@
+{
+ "bbbs": "ff8080816fbc57c10170a87e63684182",
+ "ossFile": {
+  "ossWordPath": "prod/20191113/4565eaf1344d4140b079dbd7061604c9.doc",
+  "ossWordOfdPath": "prod/20191113/4565eaf1344d4140b079dbd7061604c9.ofd",
+  "ossWordOfdSize": 183677,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "c98df94e33134ed1bdb63df3237dbde3",
+   "title": "深圳市人民代表大会常务委员会关于修改《深圳经济特区特种设备安全条例》等三项法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818197ef4c3f01981b3edd08116b",
+   "title": "深圳经济特区特种设备安全条例",
+   "gbrq": "2025-07-07",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8080816fbc57c10170a87e63684182",
+   "title": "深圳经济特区特种设备安全条例",
+   "gbrq": "2019-11-13",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5bb65c68cfd0167a532d6e11ec3",
+   "title": "深圳经济特区特种设备安全条例",
+   "gbrq": "2013-11-15",
+   "highLight": false
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "深圳市人民代表大会常务委员会",
+ "gbrq": "2019-11-13",
+ "sxrq": "2019-11-13",
+ "title": "深圳经济特区特种设备安全条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

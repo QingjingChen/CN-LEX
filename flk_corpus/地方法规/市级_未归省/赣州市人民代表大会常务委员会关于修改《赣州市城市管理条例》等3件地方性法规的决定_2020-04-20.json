@@ -1,0 +1,93 @@
+{
+ "bbbs": "37a997f865c34ce3a29c8ac9658f83c7",
+ "ossFile": {
+  "ossWordPath": "prod/20200420/2b2f57c4421843d4a7af9a563d0dae14.docx",
+  "ossWordOfdPath": "prod/20200420/2b2f57c4421843d4a7af9a563d0dae14.ofd",
+  "ossWordOfdSize": 69041,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": null,
+ "xgzl": [
+  {
+   "fileId": "e01e10b41b4044c2ab44ed571e343c3c",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "82c47013b9704c36b9de55bfcb52872b",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "232d5ade58234cb7a746e6032488367e",
+   "title": "草案说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "0d2f293470534c4b875cabe2e09ebcfc",
+   "title": "草案修改情况的汇报",
+   "titleHighLight": null,
+   "busiType": "修改情况的汇报",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "f78edc288756457ea1db3a0d6123b959",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "37af25bdf9624c9ca8bb163d220b285f",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "9bcdf59845c24529b86b99670bcd11ae",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": [
+  {
+   "bbbs": "4028abcc61277793016128294d376c21",
+   "title": "赣州市城市管理条例"
+  },
+  {
+   "bbbs": "2c90e5ba688825240168a82ba88e0977",
+   "title": "赣南客家围屋保护条例"
+  },
+  {
+   "bbbs": "2c90e5bb64fa831301657a81424e0aef",
+   "title": "赣州市城市道路车辆通行管理规定"
+  }
+ ],
+ "flxz": "修改、废止的决定",
+ "zdjgName": "赣州市人民代表大会常务委员会",
+ "gbrq": "2020-04-20",
+ "sxrq": "2020-04-20",
+ "title": "赣州市人民代表大会常务委员会关于修改《赣州市城市管理条例》等3件地方性法规的决定",
+ "sxx": null,
+ "content": null,
+ "xfFlag": 0
+}

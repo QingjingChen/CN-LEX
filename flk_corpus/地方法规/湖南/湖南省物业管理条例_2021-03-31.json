@@ -1,0 +1,80 @@
+{
+ "bbbs": "ff8081817bc3006d017bc30c91c80083",
+ "ossFile": {
+  "ossWordPath": "prod/20210331/683e8ad6804f49afaa99ae46fa27dced.docx",
+  "ossWordOfdPath": "prod/20210331/683e8ad6804f49afaa99ae46fa27dced.ofd",
+  "ossWordOfdSize": 207390,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "0025d34b8cc64621aff2e12d3d64f5c2",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省水能资源开发利用管理条例》等九件地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff80818181d821ec0181f6c525be6071",
+   "title": "湖南省物业管理条例",
+   "gbrq": "2022-05-26",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081817bc3006d017bc30c91c80083",
+   "title": "湖南省物业管理条例",
+   "gbrq": "2021-03-31",
+   "highLight": true
+  },
+  {
+   "bbbs": "2c90e5b964f38f880164f9efa99500e3",
+   "title": "湖南省物业管理条例",
+   "gbrq": "2018-07-31",
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081817be7bfc9017c1178266227db",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c11787eaa27e5",
+   "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7bfc9017c1179b65e27f2",
+   "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081817be7b934017c11796e862856",
+   "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖南省人民代表大会常务委员会",
+ "gbrq": "2021-03-31",
+ "sxrq": "2021-03-31",
+ "title": "湖南省物业管理条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

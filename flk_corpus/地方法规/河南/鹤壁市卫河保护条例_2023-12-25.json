@@ -1,0 +1,82 @@
+{
+ "bbbs": "ff8081818d0c98f0018d16b6e9cc314b",
+ "ossFile": {
+  "ossWordPath": "prod/20231225/656cb0d6ea63408fa856b333e4bbcd92.docx",
+  "ossWordOfdPath": "prod/20231225/656cb0d6ea63408fa856b333e4bbcd92.ofd",
+  "ossWordOfdSize": 159566,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "dd4c756e291e4ecfba087e0a3f1083c2",
+   "title": "鹤壁市人民代表大会常务委员会关于修改《鹤壁市大气污染防治条例》等九部地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8081819ff541ea01a06f1c95945405",
+   "title": "鹤壁市卫河保护条例",
+   "gbrq": "2026-08-14",
+   "highLight": false
+  },
+  {
+   "bbbs": "ff8081818d0c98f0018d16b6e9cc314b",
+   "title": "鹤壁市卫河保护条例",
+   "gbrq": "2023-12-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff8081818c3ce0ed018d1a4b2d8d63dd",
+   "title": "鹤壁市第十二届人民代表大会常务委员会公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d1a4ad85d659d",
+   "title": "河南省人民代表大会常务委员会关于批准《鹤壁市卫河保护条例》的决议",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c9108eb018d1a4b04e54241",
+   "title": "关于《鹤壁市卫河保护条例》的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce0ed018d1a4af2ca63d7",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff8081818c3ce31f018d1a4b407f65a9",
+   "title": "关于安阳、鹤壁、新乡、焦作、濮阳五个设区的市卫河保护条例审查情况的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "docx",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "鹤壁市人民代表大会常务委员会",
+ "gbrq": "2023-12-25",
+ "sxrq": "2024-05-01",
+ "title": "鹤壁市卫河保护条例",
+ "sxx": 2,
+ "content": null,
+ "xfFlag": 0
+}

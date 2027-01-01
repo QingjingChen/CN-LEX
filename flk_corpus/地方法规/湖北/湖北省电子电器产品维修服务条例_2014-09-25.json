@@ -1,0 +1,41 @@
+{
+ "bbbs": "4028abcc612777930161286b02942985",
+ "ossFile": {
+  "ossWordPath": "prod/20140925/9125be2c8c574a1f8b924099fc4b7a6b.docx",
+  "ossWordOfdPath": "prod/20140925/9125be2c8c574a1f8b924099fc4b7a6b.ofd",
+  "ossWordOfdSize": 102613,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [
+  {
+   "bbbs": "ff8081818d6a4639018f09cf92336aa0",
+   "title": "湖北省人民代表大会常务委员会关于集中修改、废止部分省本级地方性法规的决定"
+  }
+ ],
+ "lsyg": [
+  {
+   "bbbs": "ff8080816ea719d7016eb114fb205919",
+   "title": "湖北省电子电器产品维修服务条例",
+   "gbrq": "2017-11-29",
+   "highLight": false
+  },
+  {
+   "bbbs": "4028abcc612777930161286b02942985",
+   "title": "湖北省电子电器产品维修服务条例",
+   "gbrq": "2014-09-25",
+   "highLight": true
+  }
+ ],
+ "xgzl": [],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "湖北省人民代表大会常务委员会",
+ "gbrq": "2014-09-25",
+ "sxrq": "2014-09-25",
+ "title": "湖北省电子电器产品维修服务条例",
+ "sxx": 1,
+ "content": null,
+ "xfFlag": 0
+}

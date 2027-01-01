@@ -1,0 +1,93 @@
+{
+ "bbbs": "ff808081736bb19d017452f535d41104",
+ "ossFile": {
+  "ossWordPath": "prod/20191216/3639c70b109d4198943bf25e12f36187.docx",
+  "ossWordOfdPath": "prod/20191216/3639c70b109d4198943bf25e12f36187.ofd",
+  "ossWordOfdSize": 142978,
+  "ossPdfPath": null,
+  "ossPdfOfdPath": null,
+  "ossPdfOfdSize": null
+ },
+ "xgwj": [],
+ "lsyg": [
+  {
+   "bbbs": "ff808081736bb19d017452f535d41104",
+   "title": "南昌市公园条例",
+   "gbrq": "2019-12-16",
+   "highLight": true
+  },
+  {
+   "bbbs": "4028abcc6127779301612819f6be5ae9",
+   "title": "南昌市公园条例",
+   "gbrq": null,
+   "highLight": false
+  }
+ ],
+ "xgzl": [
+  {
+   "fileId": "ff808181966737700197b00ac856585d",
+   "title": "公告",
+   "titleHighLight": null,
+   "busiType": "公告",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b009f1f900e8",
+   "title": "南昌市人民代表大会常务委员会关于废止2件和一揽子修改13件地方性法规的决定",
+   "titleHighLight": null,
+   "busiType": "修改决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181966737700197b00ace875860",
+   "title": "批准决定",
+   "titleHighLight": null,
+   "busiType": "批准决定",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff808181971552b40197b00ad64f5196",
+   "title": "决定（草案）的说明",
+   "titleHighLight": null,
+   "busiType": "草案的说明",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b00ac29d0136",
+   "title": "审议结果的报告",
+   "titleHighLight": null,
+   "busiType": "审议结果的报告",
+   "fileType": "docx",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b00ab7360131",
+   "title": "审查意见的报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  },
+  {
+   "fileId": "ff80818197af9ccc0197b00abc9e0135",
+   "title": "审查意见的补充报告",
+   "titleHighLight": null,
+   "busiType": "其他",
+   "fileType": "doc",
+   "titleHightLightList": null
+  }
+ ],
+ "flfg": null,
+ "flxz": "地方法规",
+ "zdjgName": "南昌市人民代表大会常务委员会",
+ "gbrq": "2019-12-16",
+ "sxrq": "2019-12-16",
+ "title": "南昌市公园条例",
+ "sxx": 3,
+ "content": null,
+ "xfFlag": 0
+}
