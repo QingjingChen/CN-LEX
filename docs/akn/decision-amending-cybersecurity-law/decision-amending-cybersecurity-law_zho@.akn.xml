@@ -1,0 +1,1205 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns" xmlns:tlx="https://github.com/QingjingChen/TemporalLex/ns">
+ <act name="decision-amending-cybersecurity-law">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/!main"/>
+     <FRBRuri value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law"/>
+     <FRBRalias value="Decision amending the Cybersecurity Law" name="English title (unofficial)"/>
+     <FRBRdate date="2025-10-28" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRcountry value="cn"/>
+     <FRBRname value="全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定"/>
+     <FRBRprescriptive value="true"/>
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@/!main"/>
+     <FRBRuri value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@"/>
+     <FRBRdate date="2025-10-28" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRauthoritative value="true"/>
+     <FRBRlanguage language="zho"/>
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@/!main.xml"/>
+     <FRBRuri value="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@.akn"/>
+     <FRBRdate date="2027-01-02" name="generation"/>
+     <FRBRauthor href="#tlx"/>
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2025-10-28" source="#original" type="generation"/>
+    <eventRef eId="evt_2" date="2026-01-01" source="#original" type="generation"/>
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="insertion">
+      <source href="#art_1__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_3"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">网络安全工作坚持中国共产党的领导，贯彻总体国家安全观，统筹发展和安全，推进网络强国建设。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_2" type="repeal">
+      <source href="#art_2__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_18__para_2"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">国家支持创新网络安全管理方式，运用网络新技术，提升网络安全保护水平。</cnlex:words>
+      </old>
+     </textualMod>
+     <textualMod eId="amod_3" type="insertion">
+      <source href="#art_3__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_20"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">国家支持人工智能基础理论研究和算法等关键技术研发，推进训练数据资源、算力等基础设施建设，完善人工智能伦理规范，加强风险监测评估和安全监管，促进人工智能应用和健康发展。
+国家支持创新网络安全管理方式，运用人工智能等新技术，提升网络安全保护水平。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_4" type="insertion">
+      <source href="#art_4__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_42__para_2"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">网络运营者处理个人信息，应当遵守本法和《中华人民共和国民法典》、《中华人民共和国个人信息保护法》等法律、行政法规的规定。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_5" type="substitution">
+      <source href="#art_5__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_59"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">网络运营者不履行本法第二十一条、第二十五条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告；拒不改正或者导致危害网络安全等后果的，处一万元以上十万元以下罚款，对直接负责的主管人员处五千元以上五万元以下罚款。
+关键信息基础设施的运营者不履行本法第三十三条、第三十四条、第三十六条、第三十八条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告；拒不改正或者导致危害网络安全等后果的，处十万元以上一百万元以下罚款，对直接负责的主管人员处一万元以上十万元以下罚款。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">网络运营者不履行本法第二十三条、第二十七条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告，可以处一万元以上五万元以下罚款；拒不改正或者导致危害网络安全等后果的，处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+关键信息基础设施的运营者不履行本法第三十五条、第三十六条、第三十八条、第四十条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告，可以处五万元以上十万元以下罚款；拒不改正或者导致危害网络安全等后果的，处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+有前两款行为，造成大量数据泄露、关键信息基础设施丧失局部功能等严重危害网络安全后果的，由有关主管部门处五十万元以上二百万元以下罚款，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款；造成关键信息基础设施丧失主要功能等特别严重危害网络安全后果的，处二百万元以上一千万元以下罚款，对直接负责的主管人员和其他直接责任人员处二十万元以上一百万元以下罚款。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_6" type="insertion">
+      <source href="#art_6__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_62__para_2"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">有前款第一项、第二项行为，造成本法第六十一条第三款规定的后果的，依照该款规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_7" type="insertion">
+      <source href="#art_7__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_63"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">违反本法第二十五条规定，销售或者提供未经安全认证、安全检测或者安全认证不合格、安全检测不符合要求的网络关键设备和网络安全专用产品的，由有关主管部门责令停止销售或者提供，给予警告，没收违法所得；没有违法所得或者违法所得不足十万元的，并处二万元以上十万元以下罚款；违法所得十万元以上的，并处违法所得一倍以上五倍以下罚款；情节严重的，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照。法律、行政法规另有规定的，依照其规定。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_8" type="substitution">
+      <source href="#art_8__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_61"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">网络运营者违反本法第二十四条第一款规定，未要求用户提供真实身份信息，或者对不提供真实身份信息的用户提供相关服务的，由有关主管部门责令改正；拒不改正或者情节严重的，处五万元以上五十万元以下罚款，并可以由有关主管部门责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">网络运营者违反本法第二十六条第一款规定，未要求用户提供真实身份信息，或者对不提供真实身份信息的用户提供相关服务的，由有关主管部门责令改正；拒不改正或者情节严重的，处五万元以上五十万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_9" type="substitution">
+      <source href="#art_9__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_62"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">违反本法第二十六条规定，开展网络安全认证、检测、风险评估等活动，或者向社会发布系统漏洞、计算机病毒、网络攻击、网络侵入等网络安全信息的，由有关主管部门责令改正，给予警告；拒不改正或者情节严重的，处一万元以上十万元以下罚款，并可以由有关主管部门责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五千元以上五万元以下罚款。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">违反本法第二十八条规定，开展网络安全认证、检测、风险评估等活动，或者向社会发布系统漏洞、计算机病毒、网络攻击、网络侵入等网络安全信息的，由有关主管部门责令改正，给予警告，可以处一万元以上十万元以下罚款；拒不改正或者情节严重的，处十万元以上一百万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+有前款行为，造成本法第六十一条第三款规定的后果的，依照该款规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_10" type="substitution">
+      <source href="#art_10__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_65"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">关键信息基础设施的运营者违反本法第三十五条规定，使用未经安全审查或者安全审查未通过的网络产品或者服务的，由有关主管部门责令停止使用，处采购金额一倍以上十倍以下罚款；对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">关键信息基础设施的运营者违反本法第三十七条规定，使用未经安全审查或者安全审查未通过的网络产品或者服务的，由有关主管部门责令限期改正、停止使用、消除对国家安全的影响，处采购金额一倍以上十倍以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_11" type="join">
+      <source href="#art_11__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_68"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_69__para_1__list_1__point_1"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">网络运营者违反本法第四十七条规定，对法律、行政法规禁止发布或者传输的信息未停止传输、采取消除等处置措施、保存有关记录的，由有关主管部门责令改正，给予警告，没收违法所得；拒不改正或者情节严重的，处十万元以上五十万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+电子信息发送服务提供者、应用软件下载服务提供者，不履行本法第四十八条第二款规定的安全管理义务的，依照前款规定处罚。
+不按照有关部门的要求对法律、行政法规禁止发布或者传输的信息，采取停止传输、消除等处置措施的；</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">网络运营者违反本法第四十九条规定，对法律、行政法规禁止发布或者传输的信息未停止传输、采取消除等处置措施、保存有关记录、向有关主管部门报告，或者违反本法第五十二条规定，不按照有关部门的要求对法律、行政法规禁止发布或者传输的信息停止传输、采取消除等处置措施、保存有关记录的，由有关主管部门责令改正，给予警告、予以通报，可以处五万元以上五十万元以下罚款；拒不改正或者情节严重的，处五十万元以上二百万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款。
+有前款行为，造成特别严重影响、特别严重后果的，由有关主管部门处二百万元以上一千万元以下罚款，责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处二十万元以上一百万元以下罚款。
+电子信息发送服务提供者、应用软件下载服务提供者，不履行本法第五十条第二款规定的安全管理义务的，依照前两款规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_12" type="join">
+      <source href="#art_12__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_64"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_66"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_70"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">网络运营者、网络产品或者服务的提供者违反本法第二十二条第三款、第四十一条至第四十三条规定，侵害个人信息依法得到保护的权利的，由有关主管部门责令改正，可以根据情节单处或者并处警告、没收违法所得、处违法所得一倍以上十倍以下罚款，没有违法所得的，处一百万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款；情节严重的，并可以责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照。
+违反本法第四十四条规定，窃取或者以其他非法方式获取、非法出售或者非法向他人提供个人信息，尚不构成犯罪的，由公安机关没收违法所得，并处违法所得一倍以上十倍以下罚款，没有违法所得的，处一百万元以下罚款。
+关键信息基础设施的运营者违反本法第三十七条规定，在境外存储网络数据，或者向境外提供网络数据的，由有关主管部门责令改正，给予警告，没收违法所得，处五万元以上五十万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照；对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+发布或者传输本法第十二条第二款和其他法律、行政法规禁止发布或者传输的信息的，依照有关法律、行政法规的规定处罚。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">有下列行为之一的，依照有关法律、行政法规的规定处理、处罚：
+（一）发布或者传输本法第十三条第二款和其他法律、行政法规禁止发布或者传输的信息的；
+（二）违反本法第二十四条第三款、第四十三条至第四十五条规定，侵害个人信息权益的；
+（三）违反本法第三十九条规定，关键信息基础设施的运营者在境外存储个人信息和重要数据，或者向境外提供个人信息和重要数据的。
+违反本法第四十六条规定，窃取或者以其他非法方式获取、非法出售或者非法向他人提供个人信息，尚不构成犯罪的，由公安机关依照有关法律、行政法规的规定处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_13" type="insertion">
+      <source href="#art_13__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28/!main~art_73"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">违反本法规定，但具有《中华人民共和国行政处罚法》规定的从轻、减轻或者不予处罚情形的，依照其规定从轻、减轻或者不予处罚。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_14" type="substitution">
+      <source href="#art_14__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_75"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">境外的机构、组织、个人从事攻击、侵入、干扰、破坏等危害中华人民共和国的关键信息基础设施的活动，造成严重后果的，依法追究法律责任；国务院公安部门和有关部门并可以决定对该机构、组织、个人采取冻结财产或者其他必要的制裁措施。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">境外的机构、组织、个人从事危害中华人民共和国网络安全的活动的，依法追究法律责任；造成严重后果的，国务院公安部门和有关部门并可以决定对该机构、组织、个人采取冻结财产或者其他必要的制裁措施。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_15" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_3"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_16" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_4"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_17" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_5"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_18" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_6"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_19" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_7"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_20" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_8"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_21" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_9"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_22" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_10"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_23" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_11"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_24" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_12"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十三条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_25" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_13"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_26" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_14"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_27" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_15"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_28" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_16"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_29" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_17"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_30" type="renumbering">
+      <source href="#art_2__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_18"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_31" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_19"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_32" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_20"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_33" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_21"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十三条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_34" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_22"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_35" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_23"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_36" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_24"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_37" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_25"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_38" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_26"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_39" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_27"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第二十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_40" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_28"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_41" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_29"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第二十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_42" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_30"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_43" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_31"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十三条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_44" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_32"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_45" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_33"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_46" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_34"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_47" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_35"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_48" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_36"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_49" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_37"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第三十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_50" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_38"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_51" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_39"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第三十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_52" type="renumbering">
+      <source href="#art_4__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_40"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_53" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_41"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十三条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_54" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_42"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_55" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_43"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_56" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_44"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_57" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_45"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_58" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_46"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_59" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_47"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第四十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_60" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_48"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_61" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_49"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第四十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_62" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_50"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_63" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_51"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十三条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_64" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_52"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_65" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_53"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_66" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_54"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_67" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_55"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_68" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_56"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_69" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_57"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第五十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_70" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_58"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_71" type="renumbering">
+      <source href="#art_5__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_59"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第五十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_72" type="renumbering">
+      <source href="#art_6__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_60"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_73" type="renumbering">
+      <source href="#art_8__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_61"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_74" type="renumbering">
+      <source href="#art_9__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_62"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_75" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_63"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_76" type="renumbering">
+      <source href="#art_10__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_65"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_77" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_67"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第六十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_78" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_69"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_79" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_71"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十一条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十二条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_80" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_72"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十二条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十四条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_81" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_73"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十三条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十五条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_82" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_74"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十四条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十六条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_83" type="renumbering">
+      <source href="#art_14__para_1__mod_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_75"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十五条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十七条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_84" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_76"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十六条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十八条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_85" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_77"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十七条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十九条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_86" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_78"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十八条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第八十条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_87" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_79"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第七十九条</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第八十一条</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_88" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_69__para_1__list_1__point_2"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十九条第一款第（二）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十条第一款第（一）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_89" type="renumbering">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_69__para_1__list_1__point_3"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第六十九条第一款第（三）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第七十条第一款第（二）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_90" type="substitution">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_63__para_1"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">违反本法第二十七条规定，从事危害网络安全的活动，或者提供专门用于从事危害网络安全活动的程序、工具，或者为他人从事危害网络安全的活动提供技术支持、广告推广、支付结算等帮助，尚不构成犯罪的，由公安机关没收违法所得，处五日以下拘留，可以并处五万元以上五十万元以下罚款；情节较重的，处五日以上十五日以下拘留，可以并处十万元以上一百万元以下罚款。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">违反本法第二十九条规定，从事危害网络安全的活动，或者提供专门用于从事危害网络安全活动的程序、工具，或者为他人从事危害网络安全的活动提供技术支持、广告推广、支付结算等帮助，尚不构成犯罪的，由公安机关没收违法所得，处五日以下拘留，可以并处五万元以上五十万元以下罚款；情节较重的，处五日以上十五日以下拘留，可以并处十万元以上一百万元以下罚款。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_91" type="substitution">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_63__para_3"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">违反本法第二十七条规定，受到治安管理处罚的人员，五年内不得从事网络安全管理和网络运营关键岗位的工作；受到刑事处罚的人员，终身不得从事网络安全管理和网络运营关键岗位的工作。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">违反本法第二十九条规定，受到治安管理处罚的人员，五年内不得从事网络安全管理和网络运营关键岗位的工作；受到刑事处罚的人员，终身不得从事网络安全管理和网络运营关键岗位的工作。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_92" type="substitution">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_67__para_1"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">违反本法第四十六条规定，设立用于实施违法犯罪活动的网站、通讯群组，或者利用网络发布涉及实施违法犯罪活动的信息，尚不构成犯罪的，由公安机关处五日以下拘留，可以并处一万元以上十万元以下罚款；情节较重的，处五日以上十五日以下拘留，可以并处五万元以上五十万元以下罚款。关闭用于实施违法犯罪活动的网站、通讯群组。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">违反本法第四十八条规定，设立用于实施违法犯罪活动的网站、通讯群组，或者利用网络发布涉及实施违法犯罪活动的信息，尚不构成犯罪的，由公安机关处五日以下拘留，可以并处一万元以上十万元以下罚款；情节较重的，处五日以上十五日以下拘留，可以并处五万元以上五十万元以下罚款。关闭用于实施违法犯罪活动的网站、通讯群组。</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_93" type="substitution">
+      <source href="#hcontainer_1"/>
+      <destination href="/akn/cn/act/2016-11-07/cybersecurity-law/zho@/!main~art_73__para_1"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">网信部门和有关部门违反本法第三十条规定，将在履行网络安全保护职责中获取的信息用于其他用途的，对直接负责的主管人员和其他直接责任人员依法给予处分。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">网信部门和有关部门违反本法第三十二条规定，将在履行网络安全保护职责中获取的信息用于其他用途的，对直接负责的主管人员和其他直接责任人员依法给予处分。</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_2" refersTo="#inForce"/>
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@" showAs="全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定"/>
+    <activeRef eId="target" href="/akn/cn/act/2016-11-07/cybersecurity-law/zho" showAs="中华人民共和国网络安全法"/>
+    <TLCOrganization eId="npc" href="/akn/ontology/organization/cn/npc" showAs="National People's Congress"/>
+    <TLCOrganization eId="npcsc" href="/akn/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress"/>
+    <TLCOrganization eId="tlx" href="/akn/ontology/organization/temporallex" showAs="TemporalLex"/>
+    <TLCConcept eId="inForce" href="/akn/ontology/concept/inForce" showAs="in force"/>
+   </references>
+   <proprietary source="#tlx">
+    <tlx:provenance status="official-text" source="National Database of Laws and Regulations (flk.npc.gov.cn)" href="https://flk.npc.gov.cn/detail?id=621d029681d4457ab5fc56ec7c7464a1"/>
+   </proprietary>
+  </meta>
+  <preface>
+   <p class="title"><docTitle>全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定</docTitle></p>
+   <p>（2025年10月28日第十四届全国人民代表大会常务委员会第十八次会议通过）</p>
+  </preface>
+  <preamble>
+   <p>第十四届全国人民代表大会常务委员会第十八次会议决定对《中华人民共和国网络安全法》作如下修改：</p>
+  </preamble>
+  <body>
+   <article eId="art_1">
+    <num>一、</num>
+    <paragraph eId="art_1__para_1">
+     <content>
+      <p><mod eId="art_1__para_1__mod_1">增加一条，作为第三条：<quotedStructure eId="art_1__para_1__mod_1__qstr_1"><p>“网络安全工作坚持中国共产党的领导，贯彻总体国家安全观，统筹发展和安全，推进网络强国建设。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_2">
+    <num>二、</num>
+    <paragraph eId="art_2__para_1">
+     <content>
+      <p><mod eId="art_2__para_1__mod_1">将第十八条改为第十九条，删去第二款。</mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_3">
+    <num>三、</num>
+    <paragraph eId="art_3__para_1">
+     <content>
+      <p><mod eId="art_3__para_1__mod_1">增加一条，作为第二十条：<quotedStructure eId="art_3__para_1__mod_1__qstr_1"><p>“国家支持人工智能基础理论研究和算法等关键技术研发，推进训练数据资源、算力等基础设施建设，完善人工智能伦理规范，加强风险监测评估和安全监管，促进人工智能应用和健康发展。</p><p>“国家支持创新网络安全管理方式，运用人工智能等新技术，提升网络安全保护水平。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_4">
+    <num>四、</num>
+    <paragraph eId="art_4__para_1">
+     <content>
+      <p><mod eId="art_4__para_1__mod_1">将第四十条改为第四十二条，增加一款，作为第二款：<quotedStructure eId="art_4__para_1__mod_1__qstr_1"><p>“网络运营者处理个人信息，应当遵守本法和《中华人民共和国民法典》、《中华人民共和国个人信息保护法》等法律、行政法规的规定。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_5">
+    <num>五、</num>
+    <paragraph eId="art_5__para_1">
+     <content>
+      <p><mod eId="art_5__para_1__mod_1">将第五十九条改为第六十一条，修改为：<quotedStructure eId="art_5__para_1__mod_1__qstr_1"><p>“网络运营者不履行本法第二十三条、第二十七条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告，可以处一万元以上五万元以下罚款；拒不改正或者导致危害网络安全等后果的，处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</p><p>“关键信息基础设施的运营者不履行本法第三十五条、第三十六条、第三十八条、第四十条规定的网络安全保护义务的，由有关主管部门责令改正，给予警告，可以处五万元以上十万元以下罚款；拒不改正或者导致危害网络安全等后果的，处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</p><p>“有前两款行为，造成大量数据泄露、关键信息基础设施丧失局部功能等严重危害网络安全后果的，由有关主管部门处五十万元以上二百万元以下罚款，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款；造成关键信息基础设施丧失主要功能等特别严重危害网络安全后果的，处二百万元以上一千万元以下罚款，对直接负责的主管人员和其他直接责任人员处二十万元以上一百万元以下罚款。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_6">
+    <num>六、</num>
+    <paragraph eId="art_6__para_1">
+     <content>
+      <p><mod eId="art_6__para_1__mod_1">将第六十条改为第六十二条，增加一款，作为第二款：<quotedStructure eId="art_6__para_1__mod_1__qstr_1"><p>“有前款第一项、第二项行为，造成本法第六十一条第三款规定的后果的，依照该款规定处罚。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_7">
+    <num>七、</num>
+    <paragraph eId="art_7__para_1">
+     <content>
+      <p><mod eId="art_7__para_1__mod_1">增加一条，作为第六十三条：<quotedStructure eId="art_7__para_1__mod_1__qstr_1"><p>“违反本法第二十五条规定，销售或者提供未经安全认证、安全检测或者安全认证不合格、安全检测不符合要求的网络关键设备和网络安全专用产品的，由有关主管部门责令停止销售或者提供，给予警告，没收违法所得；没有违法所得或者违法所得不足十万元的，并处二万元以上十万元以下罚款；违法所得十万元以上的，并处违法所得一倍以上五倍以下罚款；情节严重的，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照。法律、行政法规另有规定的，依照其规定。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_8">
+    <num>八、</num>
+    <paragraph eId="art_8__para_1">
+     <content>
+      <p><mod eId="art_8__para_1__mod_1">将第六十一条改为第六十四条，其中的<quotedText eId="art_8__para_1__mod_1__qtext_1" startQuote="“" endQuote="”">并可以由有关主管部门责令暂停相关业务、停业整顿、关闭网站、吊销相关业务许可证或者吊销营业执照</quotedText>修改为<quotedText eId="art_8__para_1__mod_1__qtext_2" startQuote="“" endQuote="”">并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照</quotedText>。</mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_9">
+    <num>九、</num>
+    <paragraph eId="art_9__para_1">
+     <content>
+      <p><mod eId="art_9__para_1__mod_1">将第六十二条改为第六十五条，修改为：<quotedStructure eId="art_9__para_1__mod_1__qstr_1"><p>“违反本法第二十八条规定，开展网络安全认证、检测、风险评估等活动，或者向社会发布系统漏洞、计算机病毒、网络攻击、网络侵入等网络安全信息的，由有关主管部门责令改正，给予警告，可以处一万元以上十万元以下罚款；拒不改正或者情节严重的，处十万元以上一百万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。</p><p>“有前款行为，造成本法第六十一条第三款规定的后果的，依照该款规定处罚。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_10">
+    <num>十、</num>
+    <paragraph eId="art_10__para_1">
+     <content>
+      <p><mod eId="art_10__para_1__mod_1">将第六十五条改为第六十七条，修改为：<quotedStructure eId="art_10__para_1__mod_1__qstr_1"><p>“关键信息基础设施的运营者违反本法第三十七条规定，使用未经安全审查或者安全审查未通过的网络产品或者服务的，由有关主管部门责令限期改正、停止使用、消除对国家安全的影响，处采购金额一倍以上十倍以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_11">
+    <num>十一、</num>
+    <paragraph eId="art_11__para_1">
+     <content>
+      <p><mod eId="art_11__para_1__mod_1">将第六十八条、第六十九条第一项合并，作为第六十九条，修改为：<quotedStructure eId="art_11__para_1__mod_1__qstr_1"><p>“网络运营者违反本法第四十九条规定，对法律、行政法规禁止发布或者传输的信息未停止传输、采取消除等处置措施、保存有关记录、向有关主管部门报告，或者违反本法第五十二条规定，不按照有关部门的要求对法律、行政法规禁止发布或者传输的信息停止传输、采取消除等处置措施、保存有关记录的，由有关主管部门责令改正，给予警告、予以通报，可以处五万元以上五十万元以下罚款；拒不改正或者情节严重的，处五十万元以上二百万元以下罚款，并可以责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款。</p><p>“有前款行为，造成特别严重影响、特别严重后果的，由有关主管部门处二百万元以上一千万元以下罚款，责令暂停相关业务、停业整顿、关闭网站或者应用程序、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处二十万元以上一百万元以下罚款。</p><p>“电子信息发送服务提供者、应用软件下载服务提供者，不履行本法第五十条第二款规定的安全管理义务的，依照前两款规定处罚。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_12">
+    <num>十二、</num>
+    <paragraph eId="art_12__para_1">
+     <content>
+      <p><mod eId="art_12__para_1__mod_1">将第六十四条、第六十六条、第七十条合并，作为第七十一条，修改为：<quotedStructure eId="art_12__para_1__mod_1__qstr_1"><p>“有下列行为之一的，依照有关法律、行政法规的规定处理、处罚：</p><p>“（一）发布或者传输本法第十三条第二款和其他法律、行政法规禁止发布或者传输的信息的；</p><p>“（二）违反本法第二十四条第三款、第四十三条至第四十五条规定，侵害个人信息权益的；</p><p>“（三）违反本法第三十九条规定，关键信息基础设施的运营者在境外存储个人信息和重要数据，或者向境外提供个人信息和重要数据的。</p><p>“违反本法第四十六条规定，窃取或者以其他非法方式获取、非法出售或者非法向他人提供个人信息，尚不构成犯罪的，由公安机关依照有关法律、行政法规的规定处罚。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_13">
+    <num>十三、</num>
+    <paragraph eId="art_13__para_1">
+     <content>
+      <p><mod eId="art_13__para_1__mod_1">增加一条，作为第七十三条：<quotedStructure eId="art_13__para_1__mod_1__qstr_1"><p>“违反本法规定，但具有《中华人民共和国行政处罚法》规定的从轻、减轻或者不予处罚情形的，依照其规定从轻、减轻或者不予处罚。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_14">
+    <num>十四、</num>
+    <paragraph eId="art_14__para_1">
+     <content>
+      <p><mod eId="art_14__para_1__mod_1">将第七十五条改为第七十七条，修改为：<quotedStructure eId="art_14__para_1__mod_1__qstr_1"><p>“境外的机构、组织、个人从事危害中华人民共和国网络安全的活动的，依法追究法律责任；造成严重后果的，国务院公安部门和有关部门并可以决定对该机构、组织、个人采取冻结财产或者其他必要的制裁措施。”</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <hcontainer eId="hcontainer_1" name="finalProvision">
+    <content>
+     <p>本决定自2026年1月1日起施行。</p>
+     <p>《中华人民共和国网络安全法》根据本决定作相应修改并对条文顺序作相应调整，重新公布。</p>
+    </content>
+   </hcontainer>
+  </body>
+ </act>
+</akomaNtoso>

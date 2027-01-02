@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CN-LEX: Chinese laws in Akoma Ntoso</title>
+<meta name="description" content="Point-in-time documents of Chinese laws in OASIS Akoma Ntoso 3.0. Pick a date and read each law as it was in force on that day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#121011);--ink:light-dark(#17120f,#eee8e4);--mute:light-dark(#625952,#a89f99);
+--line:light-dark(#e3dcd6,#332e2b);--card:light-dark(#f8f5f2,#1b1819);--link:light-dark(#8f1d21,#f0a3a0);
+--red:#8f1d21;--seg:light-dark(#d9cfc8,#453d39);--segink:light-dark(#3b322c,#e4dcd6);
+--ok:light-dark(#11663a,#9be3b4);--okbg:light-dark(#dcf3e3,#173823);--warn:light-dark(#7a4a00,#f3cf8a);--warnbg:light-dark(#fdeecf,#3d2e12);
+--def:light-dark(#fff3c9,#3b3213);--sans:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--disp:"Space Grotesk","Noto Sans SC",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+a{color:var(--link)}
+button,select,input{font:inherit;color:var(--ink)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+header{background:var(--red);color:#fff;padding-block:28px 24px}
+h1{font:700 clamp(28px,4vw,42px)/1.1 var(--disp);margin:0 0 8px}
+header p{margin:0;max-width:68ch;color:#f6e1e0}
+.pick{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:20px}
+.pick label{font-weight:600}
+.pick input,.pick button{min-height:44px;border-radius:8px;border:1px solid #ffffff66;background:#fff;color:#17120f;padding:0 12px;color-scheme:light}
+.pick button{background:transparent;color:#fff;cursor:pointer}
+.pick button:hover{background:#6f1417}
+header :focus-visible{outline-color:#fff}
+.tl{padding-block:22px 18px;border-bottom:1px solid var(--line)}
+.row,.axis{display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center}
+.row{min-height:48px}
+.row button.nm{all:unset;cursor:pointer;line-height:1.3;padding:4px 0}
+.row button.nm:hover b{text-decoration:underline}
+.row button.nm:focus-visible{outline:2px solid var(--red)}
+.nm b{display:block;font-size:15px}.nm span{font-size:13px;color:var(--mute)}
+.row[aria-current=true] .nm b{color:var(--link)}
+.track{position:relative;height:30px}
+.sg{position:absolute;top:0;height:30px;border:0;border-inline-end:2px solid var(--bg);border-radius:3px;background:var(--seg);color:var(--segink);font-size:12px;padding:0 6px;text-align:start;white-space:nowrap;overflow:hidden;cursor:pointer;font-variant-numeric:tabular-nums}
+.sg:hover{filter:brightness(.93)}
+.sg.now{background:light-dark(#8a7466,#7d6a5e);color:#fff}
+.sg[aria-pressed=true]{background:var(--red);color:#fff}
+.ax{position:relative;height:20px;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ax span{position:absolute;transform:translateX(-50%)}
+.rows{position:relative}
+.cur{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);pointer-events:none}
+.leg{margin:10px 0 0;font-size:14px;color:var(--mute)}.leg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 6px 0 12px;vertical-align:-1px}.leg .now{background:light-dark(#8a7466,#7d6a5e)}.leg .sel{background:var(--red)}
+.more{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:12px;font-size:14px;color:var(--mute)}
+select{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 10px;max-width:100%}
+.head{padding-block:24px 0}
+h2{font:700 clamp(22px,3vw,30px)/1.25 var(--disp);margin:0}
+.en{margin:2px 0 12px;color:var(--mute)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.bd{font-size:14px;padding:4px 10px;border-radius:6px;background:var(--card);border:1px solid var(--line)}
+.bd.ok{background:var(--okbg);color:var(--ok);border-color:transparent}.bd.wr{background:var(--warnbg);color:var(--warn);border-color:transparent}
+.iri{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;margin:0 0 12px;color:var(--mute)}
+.iri b{color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-decoration:none;color:var(--ink);font-size:15px}
+.btn:hover{border-color:var(--mute)}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line)}
+.tabs button{border:0;background:none;min-height:46px;padding:0 14px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--red)}
+.view{display:grid;grid-template-columns:250px minmax(0,1fr);gap:36px;padding-block:20px 60px}
+.view.one{grid-template-columns:minmax(0,1fr)}
+.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding-block:8px;font-size:14px}
+.toc a{display:block;padding:5px 8px;text-decoration:none;color:var(--ink);border-radius:5px;line-height:1.4}
+.toc a:hover{background:var(--card)}
+.toc .l2{padding-inline-start:22px;color:var(--mute)}
+.law{max-width:46em;line-height:1.9;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.law h3{font-size:21px;margin:36px 0 10px;text-align:center}.law h4{font-size:17px;margin:24px 0 8px;text-align:center}
+.law .ttl{font-size:24px;font-weight:700;text-align:center;margin:8px 0}
+.law .cap{color:var(--mute);text-align:center;font-size:15px}
+.art{margin:0 0 14px;scroll-margin-top:16px}
+.art p{margin:0 0 4px}
+.num{font-weight:700;margin-inline-end:.8em}
+.pt{padding-inline-start:2em;scroll-margin-top:16px}.pg{scroll-margin-top:16px}
+.fin{margin-top:24px}
+.hit{animation:hit 2.4s}@keyframes hit{0%,60%{background:var(--def)}}
+dfn{font-style:normal;background:var(--def);border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+dfn .term{font-weight:700}
+.law a.ref{text-decoration-thickness:1px;text-underline-offset:3px}
+.chg{display:none}
+.show .chg{display:block;font:14px/1.6 var(--sans);margin:4px 0 8px;padding:8px 12px;background:var(--okbg);color:var(--ok);border-radius:6px}
+.show .chg.ren{background:var(--card);color:var(--mute);padding-block:4px}
+.chg details{color:var(--ink);margin-top:2px}.chg summary{cursor:pointer}
+.chg .o{white-space:pre-line;font-family:"Noto Sans SC",sans-serif}
+.rmk{color:var(--mute);font:14px/1.6 var(--sans)}
+pre{font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;max-height:80vh;overflow:auto}
+pre .t{color:light-dark(#8f1d21,#f0a3a0)}pre .a{color:light-dark(#7a4a00,#e9c46a)}pre .v{color:light-dark(#11663a,#9be3b4)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.z{white-space:pre-line;min-width:15em;font-family:"Noto Sans SC",sans-serif}
+.meta th{width:210px}.meta td{overflow-wrap:anywhere}
+.nowrap{white-space:nowrap}
+footer{border-top:1px solid var(--line);padding-block:24px 48px;font-size:14px;color:var(--mute)}
+footer p{max-width:85ch;margin:0 0 8px}
+.msg{padding:40px 0;color:var(--mute)}
+@media(max-width:820px){.row,.axis{grid-template-columns:minmax(0,1fr);gap:2px}.row{margin-bottom:12px}.view{grid-template-columns:minmax(0,1fr)}.toc{position:static;max-height:220px;border:1px solid var(--line);border-radius:8px}.axis>span:first-child{display:none}.cur{display:none}.meta th{width:120px}}
+@media(prefers-reduced-motion:reduce){.hit{animation:none;background:var(--def)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Chinese laws in Akoma Ntoso</h1>
+<p>Choose a date to read each law as the whole document in force on that day. Every document here is an OASIS Akoma Ntoso 3.0 file, displayed from its XML.</p>
+<div class="pick"><label for="date">In force on</label><input type="date" id="date" min="1997-10-01"><button id="today" type="button">Today</button></div>
+</div></header>
+
+<section class="tl" aria-label="Timeline of documents"><div class="wrap">
+<div class="rows" id="rows"></div>
+<div class="axis"><span></span><div class="ax" id="ax"></div></div>
+<p class="leg">Each block is one version of the document, labelled by adoption date. <i class="now"></i>In force on the chosen date <i class="sel"></i>Shown below</p>
+<div class="more"><label for="acts">Amending acts</label><select id="acts"><option value="">Open an amending act…</option></select>
+<a href="criminal-law-amendments/">Criminal Law amendments, article by article</a></div>
+</div></section>
+
+<main class="wrap" id="main"><p class="msg">Loading documents…</p></main>
+
+<footer><div class="wrap">
+<p>Texts come from official sources only: the National Database of Laws and Regulations (flk.npc.gov.cn), the Gazette of the State Council and gov.cn. Each document names its source under Metadata. Versions marked “Reconstructed text” were built by applying the official amending acts, because no official consolidated text was available in the database.</p>
+<p>The XML encoding and the English titles are unofficial. Definitions were found by drafting formula and have not yet been reviewed by legal experts.</p>
+</div></footer>
+
+<script>
+(()=>{
+const A='http://docs.oasis-open.org/legaldocml/ns/akn/3.0',C='https://github.com/QingjingChen/CN-LEX/ns',T='https://github.com/QingjingChen/TemporalLex/ns';
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const d0=new Date(),TODAY=new Date(d0-d0.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const TYPES={insertion:'Inserted',substitution:'Amended',repeal:'Repealed',renumbering:'Renumbered',join:'Merged'};
+let works=[],byIri={},date=TODAY,cur=null,xml=null,raw='',tab=({xml:'xml',modifications:'mods',definitions:'defs',metadata:'meta'})[new URLSearchParams(location.search).get('view')]||'doc',showChg=new URLSearchParams(location.search).get('view')==='changes',want=null,seq=0;
+const cache={};
+const inForce=(v,d)=>v.from<=d&&(!v.to||d<v.to);
+const at=(w,d)=>w.expressions.find(v=>inForce(v,d));
+const els=(n,t)=>[...n.getElementsByTagNameNS(A,t)],one=(n,t)=>els(n,t)[0];
+const kid=(n,t)=>[...n.children].find(c=>c.localName===t);
+
+/* ---- routing: #<expression IRI>[~eId], or the virtual expression #<work IRI>/zho:<date>[~eId] (AKN-NC 4.6.2) ---- */
+function parse(h){
+  h=decodeURIComponent(h.replace(/^#/,''));let frag=null;const i=h.indexOf('~');
+  if(i>0){frag=h.slice(i+1);h=h.slice(0,i)}
+  h=h.replace(/\/!main\/?$|\/$/,'');
+  let m=h.match(/^(\/akn\/.+?)\/zho(?::(\d{4}-\d\d-\d\d))?$/);
+  if(m){const w=works.find(x=>x.uri===m[1]);return w&&{w,date:m[2]||TODAY,frag}}
+  const v=byIri[h];return v&&{w:v.w,v,frag};
+}
+function route(){
+  const r=parse(location.hash)||{w:works[0],date:TODAY};
+  if(r.date){date=r.date;cur={w:r.w,v:at(r.w,date)||null,virtual:true}}
+  else{
+    cur={w:r.w,v:r.v,virtual:false};
+    if(!inForce(r.v,date))date=inForce(r.v,TODAY)?TODAY:r.v.from;
+  }
+  want=r.frag;$('date').value=date;timeline();load();
+}
+const go=h=>{if(decodeURIComponent(location.hash)==='#'+h)route();else location.hash=h};
+
+/* ---- timeline of documents ---- */
+const T0=Date.UTC(1997,0,1),T1=Date.UTC(new Date().getUTCFullYear()+1,0,1),x=d=>(Date.parse(d+'T00:00:00Z')-T0)/(T1-T0)*100;
+function timeline(){
+  const W=Math.max(200,$('ax').offsetWidth);
+  $('rows').innerHTML=works.filter(w=>w.kind==='law').map(w=>`<div class="row" aria-current="${cur&&cur.w===w}"><button class="nm" data-go="${w.uri}/zho:${date}"><b>${esc(w.en)}</b><span lang="zh">${esc(w.title.replace('中华人民共和国',''))}</span></button><div class="track">`+
+    w.expressions.map(v=>{const a=x(v.from),b=v.to?x(v.to):x(TODAY);
+      return`<button class="sg${inForce(v,date)?' now':''}" aria-pressed="${!!cur&&cur.v===v}" style="left:${a}%;width:${Math.max(b-a,.5)}%" data-go="${v.iri}" title="${esc(w.en)}, version of ${v.adopted}. In force ${v.from} to ${v.to||'present'}" aria-label="${esc(w.en)}, version of ${v.adopted}, in force from ${v.from}${v.to?' to '+v.to:''}">${(b-a)/100*W>92?v.adopted:''}</button>`}).join('')+`</div></div>`).join('')+'<div class="cur" id="cur"></div>';
+  const tr=document.querySelector('.track'),c=$('cur'),p=x(date);
+  if(p>=0&&p<=100)c.style.left=`calc(${tr.offsetLeft}px + ${tr.offsetWidth}px * ${p/100})`;else c.hidden=true;
+}
+function axis(){let h='';for(let y=2000;y<=new Date().getUTCFullYear();y+=5)h+=`<span style="left:${x(y+'-01-01')}%">${y}</span>`;$('ax').innerHTML=h}
+
+/* ---- loading ---- */
+async function load(){
+  const me=++seq,{w,v}=cur;
+  if(!v){
+    const f=w.expressions[0];xml=null;
+    $('main').innerHTML=`<div class="head"><h2 lang="zh">${esc(w.title)}</h2><p class="en">${esc(w.en)}</p></div><p class="msg">This law was not in force on ${fmt(date)}. Its first version entered into force on <a href="#${f.iri}">${fmt(f.from)}</a>.</p>`;return}
+  if(!cache[v.file]){
+    $('main').innerHTML='<p class="msg">Loading document…</p>';
+    try{const r=await fetch(v.file);if(!r.ok)throw Error(r.status);cache[v.file]=await r.text()}
+    catch(e){if(me===seq)$('main').innerHTML='<p class="msg">The document could not be loaded. Check your connection and reload the page.</p>';return}
+  }
+  if(me!==seq)return;
+  raw=cache[v.file];xml=new DOMParser().parseFromString(raw,'application/xml');
+  if(want)tab='doc';
+  page();
+}
+function page(){
+  const {w,v,virtual}=cur,law=w.kind==='law',i=w.expressions.indexOf(v),nx=w.expressions[i+1];
+  const on=inForce(v,date);
+  const mods=els(xml,'textualMod').length,defs=xml.getElementsByTagNameNS(T,'definition').length;
+  const status=law?(on?`<span class="bd ok">In force on ${fmt(date)}</span>`:`<span class="bd wr">Not in force on ${fmt(date)}</span>`):`<span class="bd">Amending act, in force from ${fmt(v.from)}</span>`;
+  const per=law?`<span class="bd">${v.to?`In force ${fmt(v.from)} to ${fmt(prev(v.to))}`:`In force since ${fmt(v.from)}`}</span>`:'';
+  const tabs=[['doc','Document'],['xml','AKN XML'],['mods',`Modifications (${mods})`],...(law?[['defs',`Definitions (${defs})`]]:[]),['meta','Metadata']];
+  if(!tabs.some(t=>t[0]===tab))tab='doc';
+  $('main').innerHTML=`<div class="head"><h2 lang="zh">${esc(w.title)}</h2><p class="en">${esc(w.en)}</p>
+  <div class="badges">${status}${per}<span class="bd${v.official?'':' wr'}">${v.official?'Official text':'Reconstructed text'}</span></div>
+  <p class="iri">${virtual&&law?`${esc(w.uri)}/zho:${date} → `:''}<b>${esc(v.iri)}</b></p>
+  <div class="bar">${law&&w.expressions.length>1?`<label for="ver">Version</label><select id="ver">${w.expressions.map(e=>`<option value="${e.iri}"${e===v?' selected':''}>${e.adopted}${e===w.expressions[0]?' (first version)':''}, in force ${e.from}${e.to?' to '+prev(e.to):' to present'}</option>`).join('')}</select>`:''}
+  <a class="btn" href="${v.file}" download>Download XML</a>${law&&i>0?`<button class="btn" id="chg" aria-pressed="${showChg}">${showChg?'Hide':'Show'} changes in this version</button>`:''}</div>
+  <div class="tabs" role="tablist">${tabs.map(t=>`<button role="tab" aria-selected="${t[0]===tab}" data-tab="${t[0]}">${t[1]}</button>`).join('')}</div></div><div id="view"></div>`;
+  view();
+}
+const prev=d=>new Date(Date.parse(d+'T00:00:00Z')-864e5).toISOString().slice(0,10);
+function view(){
+  const V=$('view');
+  V.innerHTML={doc:docView,xml:xmlView,mods:modView,defs:defView,meta:metaView}[tab]();
+  if(tab==='doc'&&want){const e=document.getElementById(want);want=null;if(e){e.scrollIntoView({block:'start'});e.classList.add('hit')}}
+}
+
+/* ---- rendering of the AKN document ---- */
+const label=e=>{const m=e.match(/^art_(\d+)(?:_(\d+))?(?:__para_(\d+))?(?:__list_1__point_(\d+))?/);if(!m)return e.startsWith('hcontainer')?'Final clause':e;return`Art. ${m[1]}${m[2]?'-'+m[2]:''}${m[3]?`(${m[3]})`:''}${m[4]?` item ${m[4]}`:''}`};
+function inl(n){let h='';for(const c of n.childNodes){
+  if(c.nodeType===3){h+=esc(c.data);continue}if(c.nodeType!==1)continue;
+  const t=c.localName,b=inl(c);
+  if(t==='ref')h+=`<a class="ref" href="#${cur.v.iri}~${c.getAttribute('href').slice(1)}">${b}</a>`;
+  else if(t==='def')h+=`<dfn id="${c.getAttribute('eId')}">${b}</dfn>`;
+  else if(t==='term')h+=`<span class="term">${b}</span>`;
+  else if(t==='remark')h+=`<span class="rmk">${b}</span>`;
+  else if(t==='quotedText')h+=esc(c.getAttribute('startQuote')||'')+b+esc(c.getAttribute('endQuote')||'');
+  else if(t==='quotedStructure')h+=[...c.children].map(p=>'<br>'+inl(p)).join('').replace(/^<br>/,'');
+  else h+=b}return h}
+let changes={};
+function collect(){
+  changes={};const i=cur.w.expressions.indexOf(cur.v);if(cur.w.kind!=='law'||i<1)return;
+  const act=`#tg_${i+1}`;
+  for(const m of els(xml,'textualMod')){
+    if(one(m,'force')?.getAttribute('period')!==act)continue;
+    const id=one(m,'destination').getAttribute('href').slice(1);(changes[id]??=[]).push(m)}
+}
+const words=(m,t)=>{const e=kid(m,t);return e?[...e.getElementsByTagNameNS(C,'words')].map(x=>x.textContent).join('\n'):''};
+function chg(id){return(changes[id]||[]).map(m=>{
+  const t=m.getAttribute('type'),o=words(m,'old'),p=kid(m,'previous')?.getAttribute('href').split('~')[1];
+  if(t==='renumbering')return`<div class="chg ren">${p?'Formerly '+label(p):'Renumbered'}</div>`;
+  return`<div class="chg">${TYPES[t]} by the act of ${cur.v.adopted}${o?`<details><summary>${t==='repeal'?'Repealed text':'Previous text'}</summary><div class="o" lang="zh">${esc(o)}</div></details>`:''}</div>`}).join('')}
+function art(a){
+  const id=a.getAttribute('eId');let first=`<span class="num">${esc(kid(a,'num')?.textContent||'')}</span>`,h='';
+  const P=p=>{let s=`<p>${first}${inl(p)}</p>`;first='';return s};
+  for(const p of a.children){if(p.localName!=='paragraph')continue;
+    const pid=p.getAttribute('eId');h+=`<div class="pg" id="${pid}">`;
+    const l=kid(p,'list');
+    if(l){h+=[...kid(l,'intro').children].map(P).join('');
+      for(const q of l.children)if(q.localName==='point'){const qid=q.getAttribute('eId');h+=`<div class="pt" id="${qid}"><p>${esc(kid(q,'num').textContent)}${[...kid(q,'content').children].map(inl).join('<br>')}</p>${chg(qid)}</div>`}}
+    else h+=[...kid(p,'content').children].map(P).join('');
+    h+=chg(pid)+'</div>'}
+  return`<div class="art" id="${id}">${h}${chg(id)}</div>`}
+function docView(){
+  collect();let toc='';
+  const walk=(n,d)=>[...n.children].map(c=>{const t=c.localName;
+    if(t==='article')return art(c);
+    if(t==='hcontainer')return`<div class="fin" id="${c.getAttribute('eId')}">${els(c,'p').map(p=>`<p>${inl(p)}</p>`).join('')}</div>`;
+    if(!['book','part','chapter','section'].includes(t))return'';
+    const s=(kid(c,'num')?kid(c,'num').textContent+'　':'')+(kid(c,'heading')?.textContent||''),id=c.getAttribute('eId');
+    toc+=`<a class="${d?'l2':''}" href="#${cur.v.iri}~${id}" lang="zh">${esc(s)}</a>`;
+    return`<div id="${id}"><${d?'h4':'h3'}>${esc(s)}</${d?'h4':'h3'}>${walk(c,d+1)}</div>`}).join('');
+  const body=walk(one(xml,'body'),0),pf=[...one(xml,'preface').children],pa=one(xml,'preamble');
+  if(!toc)toc=cur.w.kind==='law'?'':els(one(xml,'body'),'article').map(a=>`<a href="#${cur.v.iri}~${a.getAttribute('eId')}" lang="zh">${esc((kid(a,'num')?.textContent||'')+(one(a,'p')?.textContent||'').slice(0,16))}…</a>`).join('');
+  return`<div class="view"><nav class="toc" aria-label="Contents">${toc}</nav><div class="law${showChg?' show':''}" id="law" lang="zh">${pf.map((p,i)=>`<p class="${i?'cap':'ttl'}">${inl(p)}</p>`).join('')}${pa?[...pa.children].map(p=>`<p>${inl(p)}</p>`).join(''):''}${body}</div></div>`}
+
+/* ---- other tabs ---- */
+function xmlView(){
+  let s=esc(raw);
+  if(raw.length<9e5)s=s.replace(/&lt;(\/?[\w:?]+)((?:\s+[\w:]+=(?:&quot;|&#39;).*?(?:&quot;|&#39;))*)/g,(m,t,a)=>`&lt;<span class="t">${t}</span>`+a.replace(/([\w:]+)=((?:&quot;|&#39;).*?(?:&quot;|&#39;))/g,'<span class="a">$1</span>=<span class="v">$2</span>'));
+  return`<div class="view one"><pre tabindex="0">${s}</pre></div>`}
+function link(h){const[u,f]=h.split('/!main~'),v=u===''||h[0]==='#'?cur.v:byIri[u],e=h[0]==='#'?h.slice(1):f;
+  return v?`<a href="#${v.iri}${e?'~'+e:''}">${h[0]==='#'?label(e):`${esc(v.w===cur.w?'version '+(v===v.w.expressions[0]?'zho@':v.adopted):v.w.en)}${e?', '+(v.w.kind==='law'?label(e):label(e).replace('Art. ','item ')):''}`}</a>`:esc(h)}
+function modView(){
+  const ms=els(xml,'textualMod'),act=cur.w.kind!=='law';
+  if(!ms.length)return'<p class="msg">This is the first version of the law. It contains no modifications.</p>';
+  return`<div class="view one"><div class="scroll"><table><thead><tr><th>Type</th><th>${act?'Provision changed':'Provision in this version'}</th><th>${act?'Instruction':'Changed by'}</th><th>Old text</th><th>New text</th></tr></thead><tbody>${ms.map(m=>{
+    const src=one(m,'source').getAttribute('href'),amd=src.match(/^#amd_(\d+)$/);
+    const from=amd?(()=>{const u=els(xml,'passiveRef').find(r=>r.getAttribute('eId')==='amd_'+amd[1]).getAttribute('href');return link(u)})():link(src.replace(/__mod_\d+$/,''));
+    const pv=kid(m,'previous')?.getAttribute('href');
+    return`<tr><td class="nowrap">${TYPES[m.getAttribute('type')]||m.getAttribute('type')}</td><td>${els(m,'destination').map(d=>link(d.getAttribute('href'))).join('<br>')}${pv?`<br><span class="rmk">was ${label(pv.split('~')[1])}</span>`:''}</td><td>${from}</td><td class="z" lang="zh">${esc(words(m,'old'))||'—'}</td><td class="z" lang="zh">${esc(words(m,'new'))||'—'}</td></tr>`}).join('')}</tbody></table></div></div>`}
+const FORM={intext:['In-text definition','本法所称X，是指…'],list:['Definition list','用语的含义：（一）X，是指…'],direct:['Direct definition','X是…'],enumeration:['Enumeration','X包括…等']};
+function defView(){
+  const ds=[...xml.getElementsByTagNameNS(T,'definition')];
+  return`<div class="view one"><div class="scroll"><table><thead><tr><th>Term</th><th>Definition</th><th>Formula</th><th>Provision</th></tr></thead><tbody>${ds.map(d=>{const f=FORM[d.getAttribute('formula')],h=d.getAttribute('href').slice(1),n=(d.getAttribute('notes')||'').split(' ').filter(Boolean);
+    return`<tr><td lang="zh" class="nowrap"><b>${esc(d.getAttribute('term'))}</b></td><td class="z" lang="zh">${esc(d.textContent)}</td><td>${f[0]}<br><span class="rmk" lang="zh">${f[1]}</span>${n.length?`<br><span class="rmk">with ${n.join(', ')}</span>`:''}</td><td class="nowrap"><a href="#${cur.v.iri}~${h}">${label(h)}</a></td></tr>`}).join('')}</tbody></table></div></div>`}
+function metaView(){
+  const val=(p,t)=>{const e=one(one(xml,p),t);return e?(e.getAttribute('value')??e.getAttribute('date')??e.getAttribute('href')??e.getAttribute('language')):''};
+  const pr=xml.getElementsByTagNameNS(T,'provenance')[0],pub=one(xml,'publication'),href=pr?.getAttribute('href'),al=pr?.getAttribute('checkedAgainst');
+  const rows=[['Work (FRBRWork)',esc(val('FRBRWork','FRBRuri'))],['Expression (FRBRExpression)',esc(val('FRBRExpression','FRBRuri'))],['Manifestation (FRBRManifestation)',esc(val('FRBRManifestation','FRBRuri'))],
+   ['Expression date',esc(val('FRBRExpression','FRBRdate'))],['Authoritative text',val('FRBRExpression','FRBRauthoritative')==='true'?'Yes':'No'],
+   ...(pub?[['Publication',`${esc(pub.getAttribute('showAs'))}, ${esc(pub.getAttribute('date'))}`]]:[]),
+   ...(pr?[['Source',`<a href="${esc(href)}">${esc(pr.getAttribute('source'))}</a>${al?`<br>Also published at <a href="${esc(al)}">${esc(new URL(al).hostname)}</a>`:''}${pr.textContent.trim()?'<br>'+esc(pr.textContent):''}`]]:[]),
+   ['Lifecycle',`<table><thead><tr><th>Event</th><th>Date</th><th>Type</th><th>Source</th></tr></thead><tbody>${els(xml,'eventRef').map(e=>{let s=e.getAttribute('source');if(s[0]==='#'){const r=els(one(xml,'references'),'*').concat([...one(xml,'references').children]).find(n=>n.getAttribute('eId')===s.slice(1));s=r.getAttribute('href')}
+     const v=byIri[s];return`<tr><td>${e.getAttribute('eId')}</td><td class="nowrap">${e.getAttribute('date')}</td><td>${e.getAttribute('type')}</td><td>${v?`<a href="#${v.iri}">${esc(v.w.en)}</a>`:esc(s)}</td></tr>`}).join('')}</tbody></table>`]];
+  return`<div class="view one"><table class="meta"><tbody>${rows.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</tbody></table></div>`}
+
+/* ---- events ---- */
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');if(g)return go(g.dataset.go);
+  const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;page();document.querySelector(`[data-tab="${tab}"]`).focus();return}
+  if(e.target.closest('#chg')){showChg=!showChg;tab='doc';page();$('chg').focus();return}
+  const a=e.target.closest('a[href^="#/akn"]');if(a&&decodeURIComponent(a.hash)===decodeURIComponent(location.hash)){e.preventDefault();route()}
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='ver')go(e.target.value);
+  if(e.target.id==='acts'&&e.target.value){go(e.target.value);e.target.value=''}
+  if(e.target.id==='date'&&/^\d{4}-\d\d-\d\d$/.test(e.target.value)&&e.target.value>='1900'){const w=cur.w.kind==='law'?cur.w:works[0];go(`${w.uri}/zho:${e.target.value}`)}
+});
+$('today').onclick=()=>{const w=cur.w.kind==='law'?cur.w:works[0];go(`${w.uri}/zho:${TODAY}`)};
+addEventListener('hashchange',route);addEventListener('resize',()=>cur&&timeline());
+fetch('akn/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  works=j.works;for(const w of works)for(const v of w.expressions){v.w=w;byIri[v.iri]=v}
+  $('acts').innerHTML+=works.filter(w=>w.kind!=='law').sort((a,b)=>b.expressions[0].adopted.localeCompare(a.expressions[0].adopted)).map(w=>`<option value="${w.expressions[0].iri}">${w.expressions[0].adopted} ${esc(w.en)}</option>`).join('');
+  axis();route();
+}).catch(()=>{$('main').innerHTML='<p class="msg">The list of documents could not be loaded. Reload the page.</p>'});
+})();
+</script>
+</body>
+</html>

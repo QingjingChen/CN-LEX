@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns" xmlns:tlx="https://github.com/QingjingChen/TemporalLex/ns">
+ <act name="criminal-law-amendment-2">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2001-08-31/criminal-law-amendment-2/!main"/>
+     <FRBRuri value="/akn/cn/act/2001-08-31/criminal-law-amendment-2"/>
+     <FRBRalias value="Criminal Law Amendment 2" name="English title (unofficial)"/>
+     <FRBRdate date="2001-08-31" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRcountry value="cn"/>
+     <FRBRname value="中华人民共和国刑法修正案（二）"/>
+     <FRBRprescriptive value="true"/>
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@/!main"/>
+     <FRBRuri value="/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@"/>
+     <FRBRdate date="2001-08-31" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRauthoritative value="true"/>
+     <FRBRlanguage language="zho"/>
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@/!main.xml"/>
+     <FRBRuri value="/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@.akn"/>
+     <FRBRdate date="2027-01-02" name="generation"/>
+     <FRBRauthor href="#tlx"/>
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2001-08-31" source="#original" type="generation"/>
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="substitution">
+      <source href="#art_1__para_1__mod_1"/>
+      <destination href="/akn/cn/act/1997-03-14/criminal-law/zho@1999-12-25/!main~art_342"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">违反土地管理法规，非法占用耕地改作他用，数量较大，造成耕地大量毁坏的，处五年以下有期徒刑或者拘役，并处或者单处罚金。</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">违反土地管理法规，非法占用耕地、林地等农用地，改变被占用土地用途，数量较大，造成耕地、林地等农用地大量毁坏的，处五年以下有期徒刑或者拘役，并处或者单处罚金。</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_1" refersTo="#inForce"/>
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@" showAs="中华人民共和国刑法修正案（二）"/>
+    <activeRef eId="target" href="/akn/cn/act/1997-03-14/criminal-law/zho" showAs="中华人民共和国刑法"/>
+    <TLCOrganization eId="npc" href="/akn/ontology/organization/cn/npc" showAs="National People's Congress"/>
+    <TLCOrganization eId="npcsc" href="/akn/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress"/>
+    <TLCOrganization eId="tlx" href="/akn/ontology/organization/temporallex" showAs="TemporalLex"/>
+    <TLCConcept eId="inForce" href="/akn/ontology/concept/inForce" showAs="in force"/>
+   </references>
+   <proprietary source="#tlx">
+    <tlx:provenance status="official-text" source="National Database of Laws and Regulations (flk.npc.gov.cn)" href="https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6887d0465"/>
+   </proprietary>
+  </meta>
+  <preface>
+   <p class="title"><docTitle>中华人民共和国刑法修正案（二）</docTitle></p>
+   <p>（2001年8月31日第九届全国人民代表大会常务委员会第二十三次会议通过）</p>
+  </preface>
+  <body>
+   <article eId="art_1">
+    <paragraph eId="art_1__para_1">
+     <content>
+      <p><mod eId="art_1__para_1__mod_1">为了惩治毁林开垦和乱占滥用林地的犯罪，切实保护森林资源，将刑法第三百四十二条修改为：</mod></p>
+      <p>“违反土地管理法规，非法占用耕地、林地等农用地，改变被占用土地用途，数量较大，造成耕地、林地等农用地大量毁坏的，处五年以下有期徒刑或者拘役，并处或者单处罚金。”</p>
+     </content>
+    </paragraph>
+   </article>
+   <hcontainer eId="hcontainer_1" name="finalProvision">
+    <content>
+     <p>本修正案自公布之日起施行。</p>
+    </content>
+   </hcontainer>
+  </body>
+ </act>
+</akomaNtoso>

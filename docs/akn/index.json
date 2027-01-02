@@ -1,0 +1,783 @@
+{
+ "generated": "2027-01-02",
+ "works": [
+  {
+   "uri": "/akn/cn/act/2016-11-07/cybersecurity-law",
+   "title": "中华人民共和国网络安全法",
+   "en": "Cybersecurity Law",
+   "kind": "law",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2016-11-07/cybersecurity-law/zho@",
+     "file": "akn/cybersecurity-law/cybersecurity-law_zho@.akn.xml",
+     "adopted": "2016-11-07",
+     "from": "2017-06-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8276f093d",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 5,
+     "mods": 0,
+     "articles": 79,
+     "to": "2026-01-01"
+    },
+    {
+     "iri": "/akn/cn/act/2016-11-07/cybersecurity-law/zho@2025-10-28",
+     "file": "akn/cybersecurity-law/cybersecurity-law_zho@2025-10-28.akn.xml",
+     "adopted": "2025-10-28",
+     "from": "2026-01-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=021e7d7684474107b8f3febbb1c4f8b5",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 5,
+     "mods": 93,
+     "articles": 81
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2004-08-28/electronic-signature-law",
+   "title": "中华人民共和国电子签名法",
+   "en": "Electronic Signature Law",
+   "kind": "law",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2004-08-28/electronic-signature-law/zho@",
+     "file": "akn/electronic-signature-law/electronic-signature-law_zho@.akn.xml",
+     "adopted": "2004-08-28",
+     "from": "2005-04-01",
+     "official": true,
+     "source": {
+      "url": "https://www.gov.cn/gongbao/content/2004/content_62978.htm",
+      "name": "Gazette of the State Council 2004, No. 31"
+     },
+     "note": null,
+     "definitions": 7,
+     "mods": 0,
+     "articles": 36,
+     "to": "2015-04-24"
+    },
+    {
+     "iri": "/akn/cn/act/2004-08-28/electronic-signature-law/zho@2015-04-24",
+     "file": "akn/electronic-signature-law/electronic-signature-law_zho@2015-04-24.akn.xml",
+     "adopted": "2015-04-24",
+     "from": "2015-04-24",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7b29607d5",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 7,
+     "mods": 8,
+     "articles": 36,
+     "to": "2019-04-23"
+    },
+    {
+     "iri": "/akn/cn/act/2004-08-28/electronic-signature-law/zho@2019-04-23",
+     "file": "akn/electronic-signature-law/electronic-signature-law_zho@2019-04-23.akn.xml",
+     "adopted": "2019-04-23",
+     "from": "2019-04-23",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f2163e4261aa1",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 7,
+     "mods": 12,
+     "articles": 36
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2021-08-20/personal-information-protection-law",
+   "title": "中华人民共和国个人信息保护法",
+   "en": "Personal Information Protection Law",
+   "kind": "law",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2021-08-20/personal-information-protection-law/zho@",
+     "file": "akn/personal-information-protection-law/personal-information-protection-law_zho@.akn.xml",
+     "adopted": "2021-08-20",
+     "from": "2021-11-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff8081817b6472a3017b656cc2040044",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 7,
+     "mods": 0,
+     "articles": 74
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2020-05-28/civil-code",
+   "title": "中华人民共和国民法典",
+   "en": "Civil Code",
+   "kind": "law",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2020-05-28/civil-code/zho@",
+     "file": "akn/civil-code/civil-code_zho@.akn.xml",
+     "adopted": "2020-05-28",
+     "from": "2021-01-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff808081729d1efe01729d50b5c500bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 52,
+     "mods": 0,
+     "articles": 1260
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/1997-03-14/criminal-law",
+   "title": "中华人民共和国刑法",
+   "en": "Criminal Law",
+   "kind": "law",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@",
+     "file": "akn/criminal-law/criminal-law_zho@.akn.xml",
+     "adopted": "1997-03-14",
+     "from": "1997-10-01",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed from the official 2009 database text by undoing the 2009 decision (征收、征用 → 征用, Arts. 381 and 410).",
+     "definitions": 20,
+     "mods": 0,
+     "articles": 452,
+     "to": "1998-12-29"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@1998-12-29",
+     "file": "akn/criminal-law/criminal-law_zho@1998-12-29.akn.xml",
+     "adopted": "1998-12-29",
+     "from": "1998-12-29",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 1,
+     "articles": 452,
+     "to": "1999-12-25"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@1999-12-25",
+     "file": "akn/criminal-law/criminal-law_zho@1999-12-25.akn.xml",
+     "adopted": "1999-12-25",
+     "from": "1999-12-25",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 10,
+     "articles": 453,
+     "to": "2001-08-31"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2001-08-31",
+     "file": "akn/criminal-law/criminal-law_zho@2001-08-31.akn.xml",
+     "adopted": "2001-08-31",
+     "from": "2001-08-31",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 11,
+     "articles": 453,
+     "to": "2001-12-29"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2001-12-29",
+     "file": "akn/criminal-law/criminal-law_zho@2001-12-29.akn.xml",
+     "adopted": "2001-12-29",
+     "from": "2001-12-29",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 19,
+     "articles": 455,
+     "to": "2002-12-28"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2002-12-28",
+     "file": "akn/criminal-law/criminal-law_zho@2002-12-28.akn.xml",
+     "adopted": "2002-12-28",
+     "from": "2002-12-28",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 28,
+     "articles": 456,
+     "to": "2005-02-28"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2005-02-28",
+     "file": "akn/criminal-law/criminal-law_zho@2005-02-28.akn.xml",
+     "adopted": "2005-02-28",
+     "from": "2005-02-28",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 31,
+     "articles": 457,
+     "to": "2006-06-29"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2006-06-29",
+     "file": "akn/criminal-law/criminal-law_zho@2006-06-29.akn.xml",
+     "adopted": "2006-06-29",
+     "from": "2006-06-29",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 52,
+     "articles": 465,
+     "to": "2009-02-28"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2009-02-28",
+     "file": "akn/criminal-law/criminal-law_zho@2009-02-28.akn.xml",
+     "adopted": "2009-02-28",
+     "from": "2009-02-28",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 69,
+     "articles": 469,
+     "to": "2009-08-27"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2009-08-27",
+     "file": "akn/criminal-law/criminal-law_zho@2009-08-27.akn.xml",
+     "adopted": "2009-08-27",
+     "from": "2009-08-27",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 71,
+     "articles": 469,
+     "to": "2011-05-01"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2011-02-25",
+     "file": "akn/criminal-law/criminal-law_zho@2011-02-25.akn.xml",
+     "adopted": "2011-02-25",
+     "from": "2011-05-01",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 122,
+     "articles": 476,
+     "to": "2015-11-01"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2015-08-29",
+     "file": "akn/criminal-law/criminal-law_zho@2015-08-29.akn.xml",
+     "adopted": "2015-08-29",
+     "from": "2015-11-01",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 180,
+     "articles": 491,
+     "to": "2017-11-04"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2017-11-04",
+     "file": "akn/criminal-law/criminal-law_zho@2017-11-04.akn.xml",
+     "adopted": "2017-11-04",
+     "from": "2017-11-04",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6922504bf",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 20,
+     "mods": 181,
+     "articles": 491,
+     "to": "2021-03-01"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2020-12-26",
+     "file": "akn/criminal-law/criminal-law_zho@2020-12-26.akn.xml",
+     "adopted": "2020-12-26",
+     "from": "2021-03-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff808181796a636a0179822a19640c92",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 17,
+     "mods": 228,
+     "articles": 505,
+     "to": "2024-03-01"
+    },
+    {
+     "iri": "/akn/cn/act/1997-03-14/criminal-law/zho@2023-12-29",
+     "file": "akn/criminal-law/criminal-law_zho@2023-12-29.akn.xml",
+     "adopted": "2023-12-29",
+     "from": "2024-03-01",
+     "official": false,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff808181796a636a0179822a19640c92",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": "Reconstructed by applying the official amending acts to the earlier text; no official consolidated text of this version is available in the national database.",
+     "definitions": 17,
+     "mods": 235,
+     "articles": 505
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law",
+   "title": "全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定",
+   "en": "Decision amending the Cybersecurity Law",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2025-10-28/decision-amending-cybersecurity-law/zho@",
+     "file": "akn/decision-amending-cybersecurity-law/decision-amending-cybersecurity-law_zho@.akn.xml",
+     "adopted": "2025-10-28",
+     "from": "2026-01-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=621d029681d4457ab5fc56ec7c7464a1",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 93,
+     "articles": 14
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws",
+   "title": "全国人民代表大会常务委员会关于修改《中华人民共和国电力法》等六部法律的决定",
+   "en": "Decision amending the Electric Power Law and five other laws",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@",
+     "file": "akn/decision-amending-electric-power-law-and-other-laws/decision-amending-electric-power-law-and-other-laws_zho@.akn.xml",
+     "adopted": "2015-04-24",
+     "from": "2015-04-24",
+     "official": true,
+     "source": {
+      "url": "https://www.gov.cn/zhengce/2015-04/25/content_2853649.htm",
+      "name": "Central People's Government, www.gov.cn"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 8,
+     "articles": 6
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2019-04-23/decision-amending-construction-law-and-other-laws",
+   "title": "全国人民代表大会常务委员会关于修改《中华人民共和国建筑法》等八部法律的决定",
+   "en": "Decision amending the Construction Law and seven other laws",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2019-04-23/decision-amending-construction-law-and-other-laws/zho@",
+     "file": "akn/decision-amending-construction-law-and-other-laws/decision-amending-construction-law-and-other-laws_zho@.akn.xml",
+     "adopted": "2019-04-23",
+     "from": "2019-04-23",
+     "official": true,
+     "source": {
+      "url": "https://www.gov.cn/xinwen/2019-04/23/content_5385561.htm",
+      "name": "Central People's Government, www.gov.cn"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 4,
+     "articles": 8
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/1998-12-29/decision-foreign-exchange-crimes",
+   "title": "全国人民代表大会常务委员会关于惩治骗购外汇、逃汇和非法买卖外汇犯罪的决定",
+   "en": "Decision on punishing foreign-exchange crimes",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/1998-12-29/decision-foreign-exchange-crimes/zho@",
+     "file": "akn/decision-foreign-exchange-crimes/decision-foreign-exchange-crimes_zho@.akn.xml",
+     "adopted": "1998-12-29",
+     "from": "1998-12-29",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf683480451",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 1,
+     "articles": 9
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/1999-12-25/criminal-law-amendment-1",
+   "title": "中华人民共和国刑法修正案",
+   "en": "Criminal Law Amendment 1",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/1999-12-25/criminal-law-amendment-1/zho@",
+     "file": "akn/criminal-law-amendment-1/criminal-law-amendment-1_zho@.akn.xml",
+     "adopted": "1999-12-25",
+     "from": "1999-12-25",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf683f9045b",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 9,
+     "articles": 9
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2001-08-31/criminal-law-amendment-2",
+   "title": "中华人民共和国刑法修正案（二）",
+   "en": "Criminal Law Amendment 2",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2001-08-31/criminal-law-amendment-2/zho@",
+     "file": "akn/criminal-law-amendment-2/criminal-law-amendment-2_zho@.akn.xml",
+     "adopted": "2001-08-31",
+     "from": "2001-08-31",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6887d0465",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 1,
+     "articles": 1
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2001-12-29/criminal-law-amendment-3",
+   "title": "中华人民共和国刑法修正案（三）",
+   "en": "Criminal Law Amendment 3",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2001-12-29/criminal-law-amendment-3/zho@",
+     "file": "akn/criminal-law-amendment-3/criminal-law-amendment-3_zho@.akn.xml",
+     "adopted": "2001-12-29",
+     "from": "2001-12-29",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf688fb046f",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 8,
+     "articles": 9
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2002-12-28/criminal-law-amendment-4",
+   "title": "中华人民共和国刑法修正案（四）",
+   "en": "Criminal Law Amendment 4",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2002-12-28/criminal-law-amendment-4/zho@",
+     "file": "akn/criminal-law-amendment-4/criminal-law-amendment-4_zho@.akn.xml",
+     "adopted": "2002-12-28",
+     "from": "2002-12-28",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6897b0479",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 9,
+     "articles": 9
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2005-02-28/criminal-law-amendment-5",
+   "title": "中华人民共和国刑法修正案（五）",
+   "en": "Criminal Law Amendment 5",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2005-02-28/criminal-law-amendment-5/zho@",
+     "file": "akn/criminal-law-amendment-5/criminal-law-amendment-5_zho@.akn.xml",
+     "adopted": "2005-02-28",
+     "from": "2005-02-28",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf68a0e0483",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 3,
+     "articles": 4
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2006-06-29/criminal-law-amendment-6",
+   "title": "中华人民共和国刑法修正案（六）",
+   "en": "Criminal Law Amendment 6",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2006-06-29/criminal-law-amendment-6/zho@",
+     "file": "akn/criminal-law-amendment-6/criminal-law-amendment-6_zho@.akn.xml",
+     "adopted": "2006-06-29",
+     "from": "2006-06-29",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf68a8f048d",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 21,
+     "articles": 21
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2009-02-28/criminal-law-amendment-7",
+   "title": "中华人民共和国刑法修正案（七）",
+   "en": "Criminal Law Amendment 7",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2009-02-28/criminal-law-amendment-7/zho@",
+     "file": "akn/criminal-law-amendment-7/criminal-law-amendment-7_zho@.akn.xml",
+     "adopted": "2009-02-28",
+     "from": "2009-02-28",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf68b460497",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 17,
+     "articles": 15
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2009-08-27/decision-amending-certain-laws",
+   "title": "全国人民代表大会常务委员会关于修改部分法律的决定",
+   "en": "Decision amending certain laws",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2009-08-27/decision-amending-certain-laws/zho@",
+     "file": "akn/decision-amending-certain-laws/decision-amending-certain-laws_zho@.akn.xml",
+     "adopted": "2009-08-27",
+     "from": "2009-08-27",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff808081777d0c940177846af9b508e8",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 2,
+     "articles": 5
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2011-02-25/criminal-law-amendment-8",
+   "title": "中华人民共和国刑法修正案（八）",
+   "en": "Criminal Law Amendment 8",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2011-02-25/criminal-law-amendment-8/zho@",
+     "file": "akn/criminal-law-amendment-8/criminal-law-amendment-8_zho@.akn.xml",
+     "adopted": "2011-02-25",
+     "from": "2011-05-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf68be604a1",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 51,
+     "articles": 50
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2015-08-29/criminal-law-amendment-9",
+   "title": "中华人民共和国刑法修正案（九）",
+   "en": "Criminal Law Amendment 9",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2015-08-29/criminal-law-amendment-9/zho@",
+     "file": "akn/criminal-law-amendment-9/criminal-law-amendment-9_zho@.akn.xml",
+     "adopted": "2015-08-29",
+     "from": "2015-11-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf690bb04ab",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 58,
+     "articles": 52
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2017-11-04/criminal-law-amendment-10",
+   "title": "中华人民共和国刑法修正案（十）",
+   "en": "Criminal Law Amendment 10",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2017-11-04/criminal-law-amendment-10/zho@",
+     "file": "akn/criminal-law-amendment-10/criminal-law-amendment-10_zho@.akn.xml",
+     "adopted": "2017-11-04",
+     "from": "2017-11-04",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf691ac04b5",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 1,
+     "articles": 1
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2020-12-26/criminal-law-amendment-11",
+   "title": "中华人民共和国刑法修正案（十一）",
+   "en": "Criminal Law Amendment 11",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2020-12-26/criminal-law-amendment-11/zho@",
+     "file": "akn/criminal-law-amendment-11/criminal-law-amendment-11_zho@.akn.xml",
+     "adopted": "2020-12-26",
+     "from": "2021-03-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff808081752b7d430176a8a177e9358b",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 47,
+     "articles": 48
+    }
+   ]
+  },
+  {
+   "uri": "/akn/cn/act/2023-12-29/criminal-law-amendment-12",
+   "title": "中华人民共和国刑法修正案（十二）",
+   "en": "Criminal Law Amendment 12",
+   "kind": "amending act",
+   "expressions": [
+    {
+     "iri": "/akn/cn/act/2023-12-29/criminal-law-amendment-12/zho@",
+     "file": "akn/criminal-law-amendment-12/criminal-law-amendment-12_zho@.akn.xml",
+     "adopted": "2023-12-29",
+     "from": "2024-03-01",
+     "official": true,
+     "source": {
+      "url": "https://flk.npc.gov.cn/detail?id=ff8081818c3ce31f018cb6a6bc412f55",
+      "name": "National Database of Laws and Regulations (flk.npc.gov.cn)"
+     },
+     "note": null,
+     "definitions": 0,
+     "mods": 7,
+     "articles": 8
+    }
+   ]
+  }
+ ]
+}

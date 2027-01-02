@@ -4,7 +4,7 @@
 
 ## 全国人民代表大会常务委员会关于惩治骗购外汇、逃汇和非法买卖外汇犯罪的决定
 
-通过 1998-12-29 · 施行 1998-12-29 · [AKN](../data/akn/amendments/decision-foreign-exchange-crimes_zho@1998-12-29.akn.xml)
+通过 1998-12-29 · 施行 1998-12-29 · [AKN](../../docs/akn/decision-foreign-exchange-crimes/decision-foreign-exchange-crimes_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@
 
 ## 中华人民共和国刑法修正案
 
-通过 1999-12-25 · 施行 1999-12-25 · [AKN](../data/akn/amendments/criminal-law-amendment-1_zho@1999-12-25.akn.xml)
+通过 1999-12-25 · 施行 1999-12-25 · [AKN](../../docs/akn/criminal-law-amendment-1/criminal-law-amendment-1_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@
 
 ## 中华人民共和国刑法修正案（二）
 
-通过 2001-08-31 · 施行 2001-08-31 · [AKN](../data/akn/amendments/criminal-law-amendment-2_zho@2001-08-31.akn.xml)
+通过 2001-08-31 · 施行 2001-08-31 · [AKN](../../docs/akn/criminal-law-amendment-2/criminal-law-amendment-2_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@
 
 ## 中华人民共和国刑法修正案（三）
 
-通过 2001-12-29 · 施行 2001-12-29 · [AKN](../data/akn/amendments/criminal-law-amendment-3_zho@2001-12-29.akn.xml)
+通过 2001-12-29 · 施行 2001-12-29 · [AKN](../../docs/akn/criminal-law-amendment-3/criminal-law-amendment-3_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@
 
 ## 中华人民共和国刑法修正案（四）
 
-通过 2002-12-28 · 施行 2002-12-28 · [AKN](../data/akn/amendments/criminal-law-amendment-4_zho@2002-12-28.akn.xml)
+通过 2002-12-28 · 施行 2002-12-28 · [AKN](../../docs/akn/criminal-law-amendment-4/criminal-law-amendment-4_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@
 
 ## 中华人民共和国刑法修正案（五）
 
-通过 2005-02-28 · 施行 2005-02-28 · [AKN](../data/akn/amendments/criminal-law-amendment-5_zho@2005-02-28.akn.xml)
+通过 2005-02-28 · 施行 2005-02-28 · [AKN](../../docs/akn/criminal-law-amendment-5/criminal-law-amendment-5_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -84,7 +84,7 @@
 
 ## 中华人民共和国刑法修正案（六）
 
-通过 2006-06-29 · 施行 2006-06-29 · [AKN](../data/akn/amendments/criminal-law-amendment-6_zho@2006-06-29.akn.xml)
+通过 2006-06-29 · 施行 2006-06-29 · [AKN](../../docs/akn/criminal-law-amendment-6/criminal-law-amendment-6_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -112,7 +112,7 @@
 
 ## 中华人民共和国刑法修正案（七）
 
-通过 2009-02-28 · 施行 2009-02-28 · [AKN](../data/akn/amendments/criminal-law-amendment-7_zho@2009-02-28.akn.xml)
+通过 2009-02-28 · 施行 2009-02-28 · [AKN](../../docs/akn/criminal-law-amendment-7/criminal-law-amendment-7_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -136,7 +136,7 @@
 
 ## 全国人民代表大会常务委员会关于修改部分法律的决定
 
-通过 2009-08-27 · 施行 2009-08-27 · [AKN](../data/akn/amendments/decision-amending-certain-laws_zho@2009-08-27.akn.xml)
+通过 2009-08-27 · 施行 2009-08-27 · [AKN](../../docs/akn/decision-amending-certain-laws/decision-amending-certain-laws_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -145,7 +145,7 @@
 
 ## 中华人民共和国刑法修正案（八）
 
-通过 2011-02-25 · 施行 2011-05-01 · [AKN](../data/akn/amendments/criminal-law-amendment-8_zho@2011-02-25.akn.xml)
+通过 2011-02-25 · 施行 2011-05-01 · [AKN](../../docs/akn/criminal-law-amendment-8/criminal-law-amendment-8_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -203,7 +203,7 @@
 
 ## 中华人民共和国刑法修正案（九）
 
-通过 2015-08-29 · 施行 2015-11-01 · [AKN](../data/akn/amendments/criminal-law-amendment-9_zho@2015-08-29.akn.xml)
+通过 2015-08-29 · 施行 2015-11-01 · [AKN](../../docs/akn/criminal-law-amendment-9/criminal-law-amendment-9_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -268,7 +268,7 @@
 
 ## 中华人民共和国刑法修正案（十）
 
-通过 2017-11-04 · 施行 2017-11-04 · [AKN](../data/akn/amendments/criminal-law-amendment-10_zho@2017-11-04.akn.xml)
+通过 2017-11-04 · 施行 2017-11-04 · [AKN](../../docs/akn/criminal-law-amendment-10/criminal-law-amendment-10_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -276,7 +276,7 @@
 
 ## 中华人民共和国刑法修正案（十一）
 
-通过 2020-12-26 · 施行 2021-03-01 · [AKN](../data/akn/amendments/criminal-law-amendment-11_zho@2020-12-26.akn.xml)
+通过 2020-12-26 · 施行 2021-03-01 · [AKN](../../docs/akn/criminal-law-amendment-11/criminal-law-amendment-11_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|
@@ -330,7 +330,7 @@
 
 ## 中华人民共和国刑法修正案（十二）
 
-通过 2023-12-29 · 施行 2024-03-01 · [AKN](../data/akn/amendments/criminal-law-amendment-12_zho@2023-12-29.akn.xml)
+通过 2023-12-29 · 施行 2024-03-01 · [AKN](../../docs/akn/criminal-law-amendment-12/criminal-law-amendment-12_zho@.akn.xml)
 
 | 项 | 操作 | 条款 | 修改前 | 修改后 |
 |---|---|---|---|---|

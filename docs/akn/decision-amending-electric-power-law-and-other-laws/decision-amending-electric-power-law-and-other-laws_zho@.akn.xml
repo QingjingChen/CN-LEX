@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:cnlex="https://github.com/QingjingChen/CN-LEX/ns" xmlns:tlx="https://github.com/QingjingChen/TemporalLex/ns">
+ <act name="decision-amending-electric-power-law-and-other-laws">
+  <meta>
+   <identification source="#tlx">
+    <FRBRWork>
+     <FRBRthis value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/!main"/>
+     <FRBRuri value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws"/>
+     <FRBRalias value="Decision amending the Electric Power Law and five other laws" name="English title (unofficial)"/>
+     <FRBRdate date="2015-04-24" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRcountry value="cn"/>
+     <FRBRname value="全国人民代表大会常务委员会关于修改《中华人民共和国电力法》等六部法律的决定"/>
+     <FRBRprescriptive value="true"/>
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@/!main"/>
+     <FRBRuri value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@"/>
+     <FRBRdate date="2015-04-24" name="adoption"/>
+     <FRBRauthor href="#npcsc"/>
+     <FRBRauthoritative value="true"/>
+     <FRBRlanguage language="zho"/>
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@/!main.xml"/>
+     <FRBRuri value="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@.akn"/>
+     <FRBRdate date="2027-01-02" name="generation"/>
+     <FRBRauthor href="#tlx"/>
+    </FRBRManifestation>
+   </identification>
+   <publication date="2015-04-24" name="presidentialOrder" number="24" showAs="中华人民共和国主席令第二十四号"/>
+   <lifecycle source="#tlx">
+    <eventRef eId="evt_1" date="2015-04-24" source="#original" type="generation"/>
+   </lifecycle>
+   <analysis source="#tlx">
+    <activeModifications>
+     <textualMod eId="amod_1" type="insertion">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@2015-04-24/!main~art_17__para_1__list_1__point_1"/>
+      <force period="#tg_1"/>
+      <new>
+       <cnlex:words n="1">取得企业法人资格；</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_2" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_17__para_1__list_1__point_1"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条第一款第（一）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条第一款第（二）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_3" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_17__para_1__list_1__point_2"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条第一款第（二）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条第一款第（三）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_4" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_17__para_1__list_1__point_3"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条第一款第（三）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条第一款第（四）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_5" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_17__para_1__list_1__point_4"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条第一款第（四）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条第一款第（五）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_6" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_17__para_1__list_1__point_5"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十七条第一款第（五）项</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十七条第一款第（六）项</cnlex:words>
+      </new>
+     </textualMod>
+     <textualMod eId="amod_7" type="repeal">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_18__para_2"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">申请人应当持电子认证许可证书依法向工商行政管理部门办理企业登记手续。</cnlex:words>
+      </old>
+     </textualMod>
+     <textualMod eId="amod_8" type="renumbering">
+      <source href="#art_5"/>
+      <destination href="/akn/cn/act/2004-08-28/electronic-signature-law/zho@/!main~art_18__para_3"/>
+      <force period="#tg_1"/>
+      <old>
+       <cnlex:words n="1">第十八条第三款</cnlex:words>
+      </old>
+      <new>
+       <cnlex:words n="1">第十八条第二款</cnlex:words>
+      </new>
+     </textualMod>
+    </activeModifications>
+   </analysis>
+   <temporalData source="#tlx">
+    <temporalGroup eId="tg_1">
+     <timeInterval start="#evt_1" refersTo="#inForce"/>
+    </temporalGroup>
+   </temporalData>
+   <references source="#tlx">
+    <original eId="original" href="/akn/cn/act/2015-04-24/decision-amending-electric-power-law-and-other-laws/zho@" showAs="全国人民代表大会常务委员会关于修改《中华人民共和国电力法》等六部法律的决定"/>
+    <activeRef eId="target" href="/akn/cn/act/2004-08-28/electronic-signature-law/zho" showAs="中华人民共和国电子签名法"/>
+    <TLCOrganization eId="npc" href="/akn/ontology/organization/cn/npc" showAs="National People's Congress"/>
+    <TLCOrganization eId="npcsc" href="/akn/ontology/organization/cn/npcsc" showAs="Standing Committee of the National People's Congress"/>
+    <TLCOrganization eId="tlx" href="/akn/ontology/organization/temporallex" showAs="TemporalLex"/>
+    <TLCConcept eId="inForce" href="/akn/ontology/concept/inForce" showAs="in force"/>
+   </references>
+   <proprietary source="#tlx">
+    <tlx:provenance status="official-text" source="Central People's Government, www.gov.cn" href="https://www.gov.cn/zhengce/2015-04/25/content_2853649.htm"/>
+   </proprietary>
+  </meta>
+  <preface>
+   <p class="title"><docTitle>全国人民代表大会常务委员会关于修改《中华人民共和国电力法》等六部法律的决定</docTitle></p>
+   <p>（2015年4月24日第十二届全国人民代表大会常务委员会第十四次会议通过）</p>
+  </preface>
+  <preamble>
+   <p>第十二届全国人民代表大会常务委员会第十四次会议决定，对下列法律中有关工商登记前置审批的规定作出修改：</p>
+  </preamble>
+  <body>
+   <article eId="art_1">
+    <num>一、</num>
+    <paragraph eId="art_1__para_1">
+     <content>
+      <p>对《中华人民共和国电力法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_1__para_2">
+     <content>
+      <p>删去第二十五条第三款中的“供电营业机构持《供电营业许可证》向工商行政管理部门申请领取营业执照，方可营业。”</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_2">
+    <num>二、</num>
+    <paragraph eId="art_2__para_1">
+     <content>
+      <p>对《中华人民共和国拍卖法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_2__para_2">
+     <content>
+      <p>（一）将第十一条修改为：“企业取得从事拍卖业务的许可必须经所在地的省、自治区、直辖市人民政府负责管理拍卖业的部门审核批准。拍卖企业可以在设区的市设立。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_2__para_3">
+     <content>
+      <p>（二）将第十二条中的“设立拍卖企业”修改为“企业申请取得从事拍卖业务的许可”。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_2__para_4">
+     <content>
+      <p>（三）将第六十条中的“未经许可登记设立拍卖企业的”修改为“未经许可从事拍卖业务的”。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_2__para_5">
+     <content>
+      <p>（四）删去第六十八条。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_3">
+    <num>三、</num>
+    <paragraph eId="art_3__para_1">
+     <content>
+      <p>对《中华人民共和国老年人权益保障法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_3__para_2">
+     <content>
+      <p>（一）将第四十条第二款中的“非营利性养老服务设施用地”修改为“公益性养老服务设施用地”。</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_3__para_3">
+     <content>
+      <p>（二）将第四十四条第一款修改为：“设立公益性养老机构应当向县级以上人民政府民政部门申请行政许可；经许可的，依法办理相应的登记。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_3__para_4">
+     <content>
+      <p>增加一款，作为第二款：“设立经营性养老机构应当在工商行政管理部门办理登记后，向县级以上人民政府民政部门申请行政许可。”</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_4">
+    <num>四、</num>
+    <paragraph eId="art_4__para_1">
+     <content>
+      <p>对《中华人民共和国动物防疫法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_4__para_2">
+     <content>
+      <p>（一）删去第二十条第一款中的“需要办理工商登记的，申请人凭动物防疫条件合格证向工商行政管理部门申请办理登记注册手续。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_4__para_3">
+     <content>
+      <p>（二）删去第五十一条中的“申请人凭动物诊疗许可证向工商行政管理部门申请办理登记注册手续，取得营业执照后，方可从事动物诊疗活动。”</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_4__para_4">
+     <content>
+      <p>（三）删去第五十二条第二款中的“并依法办理工商变更登记手续”。</p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_5">
+    <num>五、</num>
+    <paragraph eId="art_5__para_1">
+     <content>
+      <p>对《中华人民共和国电子签名法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_5__para_2">
+     <content>
+      <p><mod eId="art_5__para_2__mod_1">（一）第十七条增加一项，作为第一项：<quotedStructure eId="art_5__para_2__mod_1__qstr_1"><p>“（一）取得企业法人资格”。</p></quotedStructure></mod></p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_5__para_3">
+     <content>
+      <p><mod eId="art_5__para_3__mod_1">（二）删去第十八条第二款。</mod></p>
+     </content>
+    </paragraph>
+   </article>
+   <article eId="art_6">
+    <num>六、</num>
+    <paragraph eId="art_6__para_1">
+     <content>
+      <p>对《中华人民共和国就业促进法》作出修改</p>
+     </content>
+    </paragraph>
+    <paragraph eId="art_6__para_2">
+     <content>
+      <p>将第四十条第二款修改为：“设立职业中介机构应当在工商行政管理部门办理登记后，向劳动行政部门申请行政许可。”</p>
+     </content>
+    </paragraph>
+   </article>
+   <hcontainer eId="hcontainer_1" name="finalProvision">
+    <content>
+     <p>本决定自公布之日起施行。</p>
+     <p>《中华人民共和国电力法》、《中华人民共和国拍卖法》、《中华人民共和国老年人权益保障法》、《中华人民共和国动物防疫法》、《中华人民共和国电子签名法》、《中华人民共和国就业促进法》根据本决定作相应修改，重新公布。</p>
+    </content>
+   </hcontainer>
+  </body>
+ </act>
+</akomaNtoso>
